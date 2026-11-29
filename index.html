@@ -1153,8 +1153,8 @@ function testCards(){
   return `<div class="tlist">
       <a class="tcard" href="#test">${BADGE.open}<h3>Full-Length Test 1</h3><p>98 questions · 2 h 14 min</p></a>
       <div class="tcard">${BADGE.building}<h3>Full-Length Test 2</h3><p>98 questions · 2 h 14 min</p></div>
-      <div class="tcard">${BADGE.soon}<h3>Adaptive Test 1</h3><p>The second module of each section changes with your answers</p></div>
-      <div class="tcard">${BADGE.soon}<h3>Adaptive Test 2</h3><p>The second module of each section changes with your answers</p></div>
+      <a class="tcard" href="#test">${BADGE.open}<h3>Adaptive Test 1</h3><p>The second module of each section changes with your answers</p></a>
+      <div class="tcard">${BADGE.building}<h3>Adaptive Test 2</h3><p>The second module of each section changes with your answers</p></div>
     </div>`;
 }
 
@@ -1312,8 +1312,11 @@ function viewIntro(){
 // Each test: 4 modules in the real order (R&W 1, R&W 2, 10-minute break, Math 1, Math 2).
 const FULL_TESTS = [
  {id:"free-test-1", name:"Free Full-Length Test 1", file:"tests/free-test-1.json", free:true,
-  blurb:"98 original questions in the digital SAT format, with an explanation for every question."}
+  blurb:"98 original questions in the digital SAT format, with an explanation for every question. Both modules in each section mix easy, medium and hard questions."},
+ {id:"adaptive-test-1", name:"Adaptive Full-Length Test 1", file:"tests/adaptive-test-1.json", adaptive:true,
+  blurb:"Adapts like the real SAT. How you do in Module 1 of each section decides whether Module 2 is easier or harder, and the harder path is the only way to the top scores."}
 ];
+const ROUTE_AT = 0.6;   // share of Module 1 answered correctly that moves a student to the harder Module 2
 const DOMAIN_ID = {"Information and Ideas":"info","Craft and Structure":"craft","Standard English Conventions":"conv","Expression of Ideas":"expr",
   "Algebra":"alg","Advanced Math":"adv","Problem-Solving and Data Analysis":"psda","Geometry and Trigonometry":"geo"};
 const BREAK_SECS = 600;
@@ -1352,7 +1355,7 @@ function loadTest(id){
   return fetch(meta.file).then(r=>{ if(!r.ok) throw new Error(r.status); return r.json(); }).then(data=>{
     const qby={}, mods=data.modules.map(m=>{
       const ids=m.questions.map(raw=>{ const q=adaptQ(raw,m.section); qby[q.id]=q; return q.id; });
-      return {key:m.section, name:m.section==="rw"?"Reading and Writing":"Math", module:m.module, secs:m.minutes*60, ids};
+      return {key:m.section, name:m.section==="rw"?"Reading and Writing":"Math", module:m.module, tier:m.tier||null, secs:m.minutes*60, ids};
     });
     return FT[id]={meta, mods, qby, note:data.note};
   });
@@ -1386,7 +1389,15 @@ function makeOrder(ft, prev){
   });
   return ord;
 }
-const tmods = () => FT[T.tid].mods;
+// The modules a student actually takes. An adaptive test holds two versions of Module 2 per
+// section; the student gets the one chosen after Module 1 (easier until it is chosen).
+function pathMods(t){
+  const ft=FT[t.tid]; if(!ft.meta.adaptive) return ft.mods;
+  const sec=k=>{ const tier=(t.route&&t.route[k])||"easier";
+    return [ft.mods.find(m=>m.key===k&&m.tier==="routing"), ft.mods.find(m=>m.key===k&&m.module===2&&m.tier===tier)]; };
+  return [...sec("rw"), ...sec("math")];
+}
+const tmods = () => pathMods(T);
 
 /* ---- saving an attempt in this browser ---- */
 function saveT(){ if(T) store.set("attempt",T); }
@@ -1399,10 +1410,14 @@ const WEIGHT={easy:1, medium:1.25, hard:1.5};
 function tally(t){
   const ft=FT[t.tid], out={};
   ["rw","math"].forEach(sec=>{
-    const ids=ft.mods.filter(m=>m.key===sec).flatMap(m=>m.ids);
+    const ids=pathMods(t).filter(m=>m.key===sec).flatMap(m=>m.ids);
     let w=0, wc=0, c=0;
     ids.forEach(id=>{ const q=qv(ft.qby[id],t), ok=isCorrect(q,t.ans[id]); w+=WEIGHT[q.diff]; if(ok){wc+=WEIGHT[q.diff]; c++;} });
-    out[sec]={c, t:ids.length, score:Math.round((200+600*wc/w)/10)*10};
+    // Adaptive tests: the easier Module 2 path is placed on 200-600 and the harder path on 300-800,
+    // so, as on the real SAT, the top scores are reachable only through the harder module.
+    const s=wc/w, tier=ft.meta.adaptive?((t.route&&t.route[sec])||"easier"):null;
+    const raw= tier==="harder" ? 300+500*s : tier==="easier" ? 200+400*s : 200+600*s;
+    out[sec]={c, t:ids.length, tier, score:Math.round(raw/10)*10};
   });
   out.total=out.rw.score+out.math.score; return out;
 }
@@ -1412,45 +1427,56 @@ function viewTestIntro(){
   setNav("test"); clearInterval(tick); if(T&&T.phase!=="done") saveT();
   if(!T){ const saved=store.get("attempt",null); if(saved&&saved.phase!=="done") T=saved; }
   const hist=store.get("hist",[]).filter(h=>h.tid);
-  const t0=FULL_TESTS[0];
   const inProgress = T && T.phase!=="done";
+  const tname=id=>(FULL_TESTS.find(t=>t.id===id)||{name:"Practice test"}).name;
   const rows=[["Reading and Writing","Module 1","27 questions","32 min"],["Reading and Writing","Module 2","27 questions","32 min"],["Break","","Optional","10 min"],["Math","Module 1","22 questions","35 min"],["Math","Module 2","22 questions","35 min"]];
+  const card=t=>{ const mine=inProgress&&T.tid===t.id;
+    return `<div class="panel stack" style="gap:14px" id="t-${t.id}">
+      <div class="row" style="justify-content:space-between;align-items:flex-start">
+        <div class="stack" style="gap:6px"><span class="row" style="gap:6px">${BADGE.open}${t.adaptive?`<span class="tag">Adaptive</span>`:""}</span><h2>${t.name}</h2><p class="note" style="color:var(--ink);max-width:60ch">${t.blurb}</p></div>
+        <div class="row">${mine
+          ? `<button class="btn pencil" data-resume="${t.id}">Resume test</button><button class="btn ghost sm" data-restart="${t.id}">Start over</button>`
+          : `<button class="btn pencil" data-start="${t.id}">Start the test</button>`}</div>
+      </div>
+      <div class="confirm" data-ask="${t.id}" hidden><p>${mine?"Start over? Your answers in the test you started will be cleared.":inProgress?`You have ${tname(T.tid)} in progress. Starting this test will clear it.`:""}</p><div class="row"><button class="btn sm" data-yes="${t.id}">${mine?"Yes, start over":"Yes, start this test"}</button><button class="btn ghost sm" data-no="${t.id}">${mine?"Keep my progress":"Cancel"}</button></div></div>
+      ${mine?`<p class="note">You have this test in progress: ${tmodName(T.mi)}, question ${T.qi+1}.</p>`:""}
+    </div>`; };
   app.innerHTML = `<div class="stack">
     <span class="eyebrow">Practice tests</span><h1>Full-length practice tests</h1>
     <p class="lead">Each test follows the format of the digital SAT: two sections, two timed modules in each, and a 10-minute break in the middle. You get an estimated score and an explanation for every question when you finish.</p>
-    <div class="panel stack" style="gap:18px">
-      <div class="row" style="justify-content:space-between;align-items:flex-start">
-        <div class="stack" style="gap:6px"><span class="tag">Free</span><h2>${t0.name}</h2><p class="note" style="color:var(--ink)">${t0.blurb}</p></div>
-        <div class="row">${inProgress
-          ? `<button class="btn pencil" id="resume">Resume test</button><button class="btn ghost sm" id="restart">Start over</button>`
-          : `<button class="btn pencil" id="start">Start the test</button>`}</div>
-      </div>
-      <div id="restartAsk" class="confirm" hidden><p>Start over? Your answers in the test you started will be cleared.</p><div class="row"><button class="btn sm" id="restartYes">Yes, start over</button><button class="btn ghost sm" id="restartNo">Keep my progress</button></div></div>
-      ${inProgress?`<p class="note">You have a test in progress: ${tmodName(T.mi)}, question ${T.qi+1}.</p>`:""}
+    ${FULL_TESTS.map(card).join("")}
+    <div class="panel stack" style="gap:10px">
+      <h3>Every test has the same plan</h3>
       <div class="plan">${rows.map(r=>`<div class="${r[0]==="Break"?"brk":""}"><b>${r[0]}</b><span>${r[1]}</span><span>${r[2]}</span><span class="tm">${r[3]}</span></div>`).join("")}</div>
       <p class="note">About 2 hours 14 minutes of testing time, plus the break.</p>
     </div>
     <div class="panel stack" style="gap:10px">
-      <h3>How the test works</h3>
+      <h3>How the tests work</h3>
       <ul style="margin:0;padding-left:1.2em;display:flex;flex-direction:column;gap:6px">
         <li>Each module has its own timer. When time runs out, the module ends and your answers are saved. You'll get a warning when 5 minutes are left.</li>
         <li>Within a module you can move between questions, mark questions for review, and cross out choices you've ruled out.</li>
         <li>Once you finish a module, you can't go back to it, just like on test day.</li>
+        <li>On an adaptive test, Module 1 of each section mixes easy, medium and hard questions. If you answer about 60% or more correctly, Module 2 is harder; otherwise it's easier. You won't be told which one you got until your score report, just like the real test.</li>
         <li>In Math you can open the formula sheet and a built-in calculator. The real test uses the Desmos graphing calculator, so practice with it on the Desmos website too.</li>
         <li>Wrong answers don't cost points, so answer every question.</li>
+        <li>The answer choices are shuffled each time you take a test.</li>
         <li>Your progress is saved in this browser. If you close the page, the timer pauses and you can pick up where you left off.</li>
       </ul>
-      <p class="note">This free test doesn't adapt to you: both modules in each section mix easy, medium and hard questions. More full-length tests are on the way.</p>
     </div>
-    ${hist.length?`<div class="panel"><h3>Your past scores</h3>${hist.slice(-5).reverse().map(h=>`<div class="domrow"><span>${new Date(h.at).toLocaleDateString(undefined,{month:"short",day:"numeric",year:"numeric"})}</span><span class="note">R&amp;W ${h.rw} · Math ${h.m}</span><span class="v">${h.total}</span></div>`).join("")}
+    ${hist.length?`<div class="panel"><h3>Your past scores</h3>${hist.slice(-6).reverse().map(h=>`<div class="domrow"><span>${tname(h.tid)}<br><span class="note">${new Date(h.at).toLocaleDateString(undefined,{month:"short",day:"numeric",year:"numeric"})}</span></span><span class="note">R&amp;W ${h.rw} · Math ${h.m}</span><span class="v">${h.total}</span></div>`).join("")}
       ${store.get("lastAttempt",null)?`<p style="margin-top:12px"><a href="#results">See your latest score report</a></p>`:""}</div>`:""}
     ${footer()}</div>`;
-  const begin=po=>loadTest(t0.id).then(()=>{ const la=store.get("lastAttempt",null); T={tid:t0.id, ord:makeOrder(FT[t0.id], po||(T&&T.tid===t0.id&&T.ord)||(la&&la.tid===t0.id&&la.ord)||null), mi:0, qi:0, ans:{}, mark:{}, elim:{}, left:FT[t0.id].mods[0].secs, hide:false, ref:false, calc:false, review:false, phase:"module", warned:false, used:[]}; saveT(); startTimer(); renderExam(); }).catch(loadFail);
-  const s=$("#start"); if(s) s.onclick=()=>begin();
-  const r=$("#resume"); if(r) r.onclick=()=>loadTest(T.tid).then(()=>{ startTimer(); renderExam(); }).catch(loadFail);
-  const rs=$("#restart"); if(rs) rs.onclick=()=>{ $("#restartAsk").hidden=false; };
-  const ry=$("#restartYes"); if(ry) ry.onclick=()=>{ clearInterval(tick); const po=T&&T.ord; T=null; clearT(); begin(po); };
-  const rn=$("#restartNo"); if(rn) rn.onclick=()=>{ $("#restartAsk").hidden=true; };
+  const begin=(id,po)=>loadTest(id).then(()=>{ const la=store.get("lastAttempt",null); T={tid:id, ord:makeOrder(FT[id], po||(T&&T.tid===id&&T.ord)||(la&&la.tid===id&&la.ord)||null), route:{}, mi:0, qi:0, ans:{}, mark:{}, elim:{}, left:FT[id].mods[0].secs, hide:false, ref:false, calc:false, review:false, phase:"module", warned:false, used:[]}; saveT(); startTimer(); renderExam(); }).catch(loadFail);
+  const ask=id=>{ const a=document.querySelector(`[data-ask="${id}"]`); a.hidden=false; a.querySelector("[data-yes]").focus(); };
+  app.onclick=e=>{
+    const b=e.target.closest("[data-start],[data-resume],[data-restart],[data-yes],[data-no]"); if(!b) return;
+    const d=b.dataset;
+    if(d.start){ if(inProgress) ask(d.start); else begin(d.start); }
+    else if(d.resume){ loadTest(T.tid).then(()=>{ startTimer(); renderExam(); }).catch(loadFail); }
+    else if(d.restart){ ask(d.restart); }
+    else if(d.yes){ clearInterval(tick); const po=T&&T.tid===d.yes?T.ord:null; T=null; clearT(); begin(d.yes,po); }
+    else if(d.no){ document.querySelector(`[data-ask="${d.no}"]`).hidden=true; }
+  };
 }
 function loadFail(err){ if(err) console.error(err); app.insertAdjacentHTML("afterbegin",`<p class="panel" style="border-color:var(--wrong)">The test questions didn't load. Check your connection and try again.</p>`); }
 function tmodName(mi){ const m=FT[T.tid]?tmods()[mi]:null; return m?`${m.name}, Module ${m.module}`:["Reading and Writing, Module 1","Reading and Writing, Module 2","Math, Module 1","Math, Module 2"][mi]; }
@@ -1551,8 +1577,14 @@ function finishModule(timeUp){
   const mods=tmods(); T.used[T.mi]=mods[T.mi].secs-Math.max(0,T.left);
   T.review=false; T.ref=false; T.calc=false; T.qi=0; T.warned=false;
   if(T.mi===mods.length-1){ return finishTest(); }
-  const from=T.mi; T.mi++; T.left=mods[T.mi].secs;
-  if(mods[from].key!==mods[T.mi].key){ T.phase="break"; T.breakLeft=BREAK_SECS; }
+  const from=T.mi, M=mods[from];
+  if(M.tier==="routing"){   // adaptive test: Module 1 decides which Module 2 comes next
+    const c=M.ids.filter(id=>isCorrect(tq(id),T.ans[id])).length;
+    T.route=T.route||{}; T.routeC=T.routeC||{};
+    T.route[M.key]= c/M.ids.length>=ROUTE_AT ? "harder" : "easier"; T.routeC[M.key]=c;
+  }
+  const next=tmods(); T.mi++; T.left=next[T.mi].secs;
+  if(next[from].key!==next[T.mi].key){ T.phase="break"; T.breakLeft=BREAK_SECS; }
   T.note = timeUp ? `Time ran out on ${tmodName(from)}, so your answers were submitted.` : "";
   saveT(); renderExam();
 }
@@ -1625,10 +1657,10 @@ function viewResults(){
   const A=store.get("lastAttempt",null);
   if(!A){ return viewTestIntro(); }
   if(!FT[A.tid]){ app.innerHTML=`<p class="note">Loading your score report…</p>`; return loadTest(A.tid).then(viewResults).catch(loadFail); }
-  const ft=FT[A.tid], r=tally(A);
-  const dom=DOMAINS.map(d=>{ const ids=Object.keys(ft.qby).filter(id=>ft.qby[id].d===d.id); const c=ids.filter(id=>isCorrect(qv(ft.qby[id],A),A.ans[id])).length; return {d,c,t:ids.length}; });
+  const ft=FT[A.tid], r=tally(A), taken=pathMods(A), takenIds=taken.flatMap(m=>m.ids);
+  const dom=DOMAINS.map(d=>{ const ids=takenIds.filter(id=>ft.qby[id].d===d.id); const c=ids.filter(id=>isCorrect(qv(ft.qby[id],A),A.ans[id])).length; return {d,c,t:ids.length}; });
   const order=dom.filter(x=>x.t).sort((a,b)=>a.c/a.t-b.c/b.t);
-  const byDiff=["easy","medium","hard"].map(k=>{ const ids=Object.keys(ft.qby).filter(id=>ft.qby[id].diff===k); return {k,c:ids.filter(id=>isCorrect(qv(ft.qby[id],A),A.ans[id])).length,t:ids.length}; });
+  const byDiff=["easy","medium","hard"].map(k=>{ const ids=takenIds.filter(id=>ft.qby[id].diff===k); return {k,c:ids.filter(id=>isCorrect(qv(ft.qby[id],A),A.ans[id])).length,t:ids.length}; });
   const col=p=>p>=.75?"var(--right)":p>=.5?"var(--pencil)":"var(--wrong)";
   app.innerHTML=`<div class="stack">
     <span class="eyebrow">${ft.meta.name} · Score report</span>
@@ -1639,6 +1671,10 @@ function viewResults(){
         <div><span class="eyebrow">Math</span><div class="n">${r.math.score}</div><span class="note">${r.math.c} of ${r.math.t} correct</span></div>
       </div>
     </div>
+    ${ft.meta.adaptive?`<div class="panel"><h3>Your path through the test</h3>
+      ${["rw","math"].map(k=>{ const m1=taken.find(m=>m.key===k&&m.tier==="routing"), hard=r[k].tier==="harder";
+        return `<p style="margin:10px 0 0"><b>${k==="rw"?"Reading and Writing":"Math"}:</b> ${(A.routeC||{})[k]??"?"} of ${m1.ids.length} correct in Module 1, so you took the <b>${hard?"harder":"easier"} Module 2</b>.</p>`; }).join("")}
+      <p class="note" style="margin-top:10px">Answering ${Math.round(ROUTE_AT*100)}% or more of Module 1 correctly leads to the harder Module 2. On the easier path a section score can reach about 600; the harder path opens the full range up to 800.</p></div>`:""}
     <p class="note">This is an estimate. Harder questions count a little more, then your result is placed on the 200–800 scale for each section. Official SAT scores come from the College Board and can differ.</p>
     <div class="panel"><h3>By skill area</h3>
       ${dom.map(x=>`<div class="domrow"><a href="#topic-${x.d.id}">${x.d.name}</a><span class="bar"><i style="width:${x.t?x.c/x.t*100:0}%;background:${col(x.c/x.t)}"></i></span><span class="v">${x.c}/${x.t}</span></div>`).join("")}
@@ -1651,7 +1687,7 @@ function viewResults(){
     <div class="row"><a class="btn pencil" href="#test">Back to practice tests</a><a class="btn ghost" href="#study">Go to lessons</a></div>
     <div class="panel"><h2>Answer review</h2><p class="note" style="margin-top:6px">Open any question to see the correct answer and the explanation.</p>
       <div class="row" style="margin-top:12px" id="rf"><button class="flag on" data-f="all">All questions</button><button class="flag" data-f="miss">Incorrect or skipped only</button></div>
-      <div id="rv">${ft.mods.map(m=>`<h3 style="margin-top:20px">${m.name}: Module ${m.module}</h3>${m.ids.map((id,i)=>{ const q=qv(ft.qby[id],A), v=A.ans[id], skip=v==null||v==="", ok=isCorrect(q,v);
+      <div id="rv">${taken.map(m=>`<h3 style="margin-top:20px">${m.name}: Module ${m.module}${m.tier&&m.tier!=="routing"?` (${m.tier})`:""}</h3>${m.ids.map((id,i)=>{ const q=qv(ft.qby[id],A), v=A.ans[id], skip=v==null||v==="", ok=isCorrect(q,v);
         return `<details class="review-item" data-ok="${ok?1:0}"><summary><span class="dot ${ok?"ok":skip?"skip":"no"}"></span>Question ${i+1} <span class="tag">${q.sk}</span><span class="note">${ok?"Correct":skip?"Not answered":"Incorrect"} · ${q.diff}</span></summary>
         ${q.p?`<div class="passage">${q.p}</div>`:""}${q.pre||""}<div class="qstem">${q.q}</div>${q.spr?`<p>Your answer: <b>${skip?"none":esc(v)}</b></p>`:choicesHTML(q,v,"review")}${explainHTML(q,v)}</details>`; }).join("")}`).join("")}</div>
     </div>${footer()}</div>`;
