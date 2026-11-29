@@ -1152,9 +1152,9 @@ function viewHome(){
 function testCards(){
   return `<div class="tlist">
       <a class="tcard" href="#test">${BADGE.open}<h3>Full-Length Test 1</h3><p>98 questions · 2 h 14 min</p></a>
-      <div class="tcard">${BADGE.building}<h3>Full-Length Test 2</h3><p>98 questions · 2 h 14 min</p></div>
+      <a class="tcard" href="#test">${BADGE.open}<h3>Full-Length Test 2</h3><p>98 questions · 2 h 14 min</p></a>
       <a class="tcard" href="#test">${BADGE.open}<h3>Adaptive Test 1</h3><p>The second module of each section changes with your answers</p></a>
-      <div class="tcard">${BADGE.building}<h3>Adaptive Test 2</h3><p>The second module of each section changes with your answers</p></div>
+      <a class="tcard" href="#test">${BADGE.open}<h3>Adaptive Test 2</h3><p>The second module of each section changes with your answers</p></a>
     </div>`;
 }
 
@@ -1313,8 +1313,12 @@ function viewIntro(){
 const FULL_TESTS = [
  {id:"free-test-1", name:"Free Full-Length Test 1", file:"tests/free-test-1.json", free:true,
   blurb:"98 original questions in the digital SAT format, with an explanation for every question. Both modules in each section mix easy, medium and hard questions."},
+ {id:"free-test-2", name:"Free Full-Length Test 2", file:"tests/free-test-2.json", free:true,
+  blurb:"98 new original questions in the digital SAT format, with an explanation for every question. Both modules in each section mix easy, medium and hard questions."},
  {id:"adaptive-test-1", name:"Adaptive Full-Length Test 1", file:"tests/adaptive-test-1.json", adaptive:true,
-  blurb:"Adapts like the real SAT. How you do in Module 1 of each section decides whether Module 2 is easier or harder, and the harder path is the only way to the top scores."}
+  blurb:"Adapts like the real SAT. How you do in Module 1 of each section decides whether Module 2 is easier or harder, and the harder path is the only way to the top scores."},
+ {id:"adaptive-test-2", name:"Adaptive Full-Length Test 2", file:"tests/adaptive-test-2.json", adaptive:true,
+  blurb:"A second adaptive test with all new questions. Module 1 of each section decides whether Module 2 is easier or harder, just like the real SAT."}
 ];
 const ROUTE_AT = 0.6;   // share of Module 1 answered correctly that moves a student to the harder Module 2
 const DOMAIN_ID = {"Information and Ideas":"info","Craft and Structure":"craft","Standard English Conventions":"conv","Expression of Ideas":"expr",
