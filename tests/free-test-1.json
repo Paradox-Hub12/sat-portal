@@ -1,0 +1,1875 @@
+{
+ "id": "free-test-1",
+ "title": "Free Full-Length Practice Test 1",
+ "adaptive": false,
+ "note": "All questions are original and were written for SAT Portal. Some passages describe hypothetical studies; data labeled hypothetical are invented for practice.",
+ "modules": [
+  {
+   "section": "rw",
+   "module": 1,
+   "minutes": 32,
+   "questions": [
+    {
+     "id": "rw1-01",
+     "number": 1,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Words in Context",
+     "difficulty": "easy",
+     "passage": "Before the invention of mechanical refrigeration, many households relied on icehouses, insulated buildings packed with sawdust or straw. Blocks of ice cut from frozen lakes in winter could remain ______ for months inside these structures, allowing families to keep food cold well into the summer.",
+     "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+     "choices": {
+      "A": "solid",
+      "B": "visible",
+      "C": "distant",
+      "D": "fragile"
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer because the text explains that icehouses were insulated so that ice cut in winter could still be used to keep food cold in summer. In this context, the ice would need to remain “solid,” or frozen, for months. Choice B is incorrect because whether the ice was “visible” has nothing to do with its usefulness for cooling food. Choice C is incorrect because “distant” would mean far away, which doesn’t make sense for ice stored inside a family’s icehouse. Choice D is incorrect because the purpose of the insulation was to preserve the ice, not to make it “fragile,” or easily broken."
+    },
+    {
+     "id": "rw1-02",
+     "number": 2,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Words in Context",
+     "difficulty": "easy",
+     "passage": "Although she did not begin working as a botanical collector until her fifties, Ynés Mexía proved remarkably ______: over roughly thirteen years of expeditions in Mexico and South America, she gathered more than 100,000 plant specimens, hundreds of which turned out to be species new to science.",
+     "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+     "choices": {
+      "A": "hesitant",
+      "B": "productive",
+      "C": "conventional",
+      "D": "secretive"
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer because the text describes Mexía gathering more than 100,000 specimens, including hundreds of new species, in about thirteen years. This context indicates that she was “productive,” or achieved a great deal. Choice A is incorrect because nothing in the text suggests that Mexía was “hesitant,” or reluctant; she undertook years of expeditions. Choice C is incorrect because the text emphasizes how unusual her achievements were, starting late and collecting so much, not that she was “conventional.” Choice D is incorrect because the text gives no indication that Mexía hid her work; her specimens became known to science."
+    },
+    {
+     "id": "rw1-03",
+     "number": 3,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Words in Context",
+     "difficulty": "medium",
+     "passage": "In many tropical coastal regions, mangrove forests ______ the impact of storm surges: their dense, tangled roots slow incoming water and reduce the height of waves before they reach the shore, protecting the communities behind them.",
+     "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+     "choices": {
+      "A": "magnify",
+      "B": "predict",
+      "C": "mitigate",
+      "D": "record"
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer because the text explains that mangrove roots slow water and reduce wave height, which protects nearby communities. In this context, “mitigate” means to make less severe, which is exactly what the mangroves do to storm surges. Choice A is incorrect because “magnify” would mean to increase, the opposite of what the text describes. Choice B is incorrect because the text describes how mangroves physically reduce the force of surges, not how they “predict” them. Choice D is incorrect because the text says nothing about mangroves keeping a “record” of storm surges."
+    },
+    {
+     "id": "rw1-04",
+     "number": 4,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Words in Context",
+     "difficulty": "hard",
+     "passage": "The historian’s account of the city’s decline is notably ______: rather than asserting a single cause, she weighs several competing explanations and repeatedly acknowledges where the surviving records are too sparse to support firm conclusions.",
+     "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+     "choices": {
+      "A": "polemical",
+      "B": "exhaustive",
+      "C": "speculative",
+      "D": "circumspect"
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer because the text describes a historian who avoids asserting a single cause, weighs competing explanations, and points out where evidence is too limited for firm conclusions. In this context, “circumspect” means careful and cautious, which fits this description. Choice A is incorrect because a “polemical” account would strongly argue one side, whereas the historian weighs several explanations. Choice B is incorrect because the text emphasizes the historian’s caution, not that her account covers every possible detail; in fact, she notes gaps in the records. Choice C is incorrect because “speculative” would suggest drawing conclusions without enough evidence, which is the opposite of what the historian is described as doing."
+    },
+    {
+     "id": "rw1-05",
+     "number": 5,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Text Structure and Purpose",
+     "difficulty": "medium",
+     "passage": "For much of the twentieth century, researchers assumed that the deep seafloor, cold and permanently dark, could support only scattered, sparse life. Then, in 1977, scientists diving in the submersible Alvin near the Galápagos Islands came upon dense communities of tube worms, clams, and crabs clustered around hydrothermal vents. These animals depend not on sunlight but on bacteria that draw energy from chemicals, such as hydrogen sulfide, released by the vents. The discovery forced biologists to reconsider the conditions under which complex ecosystems can arise.",
+     "prompt": "Which choice best describes the overall structure of the text?",
+     "choices": {
+      "A": "It describes a research method, identifies a flaw in that method, and then proposes an alternative approach.",
+      "B": "It presents a long-held assumption, describes a discovery that contradicted it, and explains the discovery’s broader significance.",
+      "C": "It compares two deep-sea ecosystems and then argues that one is more productive than the other.",
+      "D": "It recounts a disagreement between two groups of scientists and then explains how the disagreement was resolved."
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer because the text begins with the assumption that the deep seafloor supported little life, then describes the 1977 discovery of dense vent communities that contradicted this assumption, and ends by explaining that the discovery changed how biologists think about where ecosystems can arise. Choice A is incorrect because the text doesn’t identify a flaw in a research method. Choice C is incorrect because the text describes only one kind of ecosystem and doesn’t argue that one ecosystem is more productive than another. Choice D is incorrect because the text doesn’t describe a disagreement between two groups of scientists; it describes a general assumption that a discovery overturned."
+    },
+    {
+     "id": "rw1-06",
+     "number": 6,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Text Structure and Purpose",
+     "difficulty": "hard",
+     "passage": "The following text is from a short story written for this test. Mara has returned to the farmhouse where she grew up.\n\nThe kitchen was smaller than she remembered, though nothing in it had moved. The blue enamel kettle still sat on the back burner; the calendar by the door still advertised a feed store that had closed years ago. <u>Mara set her suitcase down and stood very still, as if any sudden motion might disturb something she had not yet decided whether she wanted to keep.</u>",
+     "prompt": "Which choice best describes the function of the underlined sentence in the text as a whole?",
+     "choices": {
+      "A": "It explains why the kitchen seems smaller to Mara than it did when she was a child.",
+      "B": "It suggests that Mara has already decided to sell the farmhouse and its contents.",
+      "C": "It conveys Mara’s uncertainty about her feelings toward her old home, in contrast to the unchanged objects around her.",
+      "D": "It introduces a conflict between Mara and a family member who still lives in the farmhouse."
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer because the underlined sentence shows Mara standing still “as if any sudden motion might disturb something she had not yet decided whether she wanted to keep.” This conveys her uncertainty about how she feels toward the home and its memories, which contrasts with the preceding description of a kitchen where “nothing in it had moved.” Choice A is incorrect because the underlined sentence doesn’t explain why the kitchen seems smaller. Choice B is incorrect because the sentence emphasizes that Mara has “not yet decided” something, so it doesn’t suggest she has already made a decision to sell. Choice D is incorrect because no other family member appears in the text."
+    },
+    {
+     "id": "rw1-07",
+     "number": 7,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Cross-Text Connections",
+     "difficulty": "hard",
+     "passage": "Text 1\nSediment cores taken from lakes on Mexico’s Yucatán Peninsula record a series of severe droughts between roughly 800 and 1000 CE, the same period in which many Classic Maya cities in the southern lowlands were abandoned. To some researchers, the timing is decisive: prolonged drought, they argue, would have devastated the maize harvests on which these cities depended, making large urban populations impossible to sustain.\n\nText 2\nDrought undoubtedly strained Maya society, but attributing the abandonment of the southern cities to climate alone overlooks the evidence of escalating warfare and political instability that preceded it in many places. Moreover, some cities in the drier northern lowlands, such as Chichén Itzá, flourished during this same period. Climate, in this view, was one pressure among many, and its effects depended on how each city’s institutions responded.",
+     "prompt": "Based on the texts, how would the author of Text 2 most likely respond to the researchers’ argument in Text 1?",
+     "choices": {
+      "A": "By agreeing that the droughts occurred but questioning whether drought alone can explain why the southern cities were abandoned",
+      "B": "By arguing that sediment cores cannot provide reliable evidence about the climate of the past",
+      "C": "By claiming that warfare, rather than drought, was responsible for the decline in maize harvests",
+      "D": "By suggesting that the droughts were more severe in the northern lowlands than in the southern lowlands"
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer because the author of Text 2 accepts that “drought undoubtedly strained Maya society” but argues that attributing the abandonment “to climate alone” overlooks other factors, such as warfare and political instability. This author would therefore agree that the droughts happened but question whether they alone explain the abandonment. Choice B is incorrect because Text 2 doesn’t challenge the reliability of sediment cores; it accepts that the droughts occurred. Choice C is incorrect because Text 2 doesn’t claim that warfare reduced maize harvests; it presents warfare as a separate pressure on Maya cities. Choice D is incorrect because Text 2 describes the northern lowlands as “drier” but doesn’t claim the droughts were more severe there, and the point about northern cities is that they flourished despite the climate."
+    },
+    {
+     "id": "rw1-08",
+     "number": 8,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Central Ideas and Details",
+     "difficulty": "easy",
+     "passage": "On hot summer afternoons, densely built city neighborhoods can be several degrees warmer than nearby rural areas. Dark surfaces such as asphalt and roofing absorb sunlight during the day and release the stored heat slowly, and the scarcity of trees reduces both shade and the cooling effect of water evaporating from leaves. In response, some cities have begun planting trees and installing reflective roofs to lower neighborhood temperatures.",
+     "prompt": "Which choice best states the main idea of the text?",
+     "choices": {
+      "A": "Cities are often warmer than surrounding rural areas because of their surfaces and lack of trees, a problem some cities are trying to address.",
+      "B": "Reflective roofs are more effective than trees at lowering temperatures in city neighborhoods.",
+      "C": "Rural areas are cooler than cities mainly because they receive less sunlight.",
+      "D": "Planting trees is the most effective way for cities to lower temperatures in their neighborhoods."
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer because the text explains that city neighborhoods can be warmer than rural areas, identifies dark surfaces and a lack of trees as causes, and notes that some cities are responding by planting trees and installing reflective roofs. Choice B is incorrect because the text mentions both solutions without comparing their effectiveness. Choice C is incorrect because the text attributes the temperature difference to surfaces and vegetation, not to differences in sunlight. Choice D is incorrect because, although the text mentions planting trees as one response, it doesn’t claim that this is the most effective way to lower temperatures, and this detail isn’t the text’s main focus."
+    },
+    {
+     "id": "rw1-09",
+     "number": 9,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Central Ideas and Details",
+     "difficulty": "medium",
+     "passage": "The following text is from a short story written for this test. Teodoro has repaired clocks for more than forty years.\n\nCustomers often asked Teodoro why he still repaired old clocks by hand when a new clock cost less than his fee. He never argued with them. Instead, he would open the back of whatever clock they had brought and show them the gears, worn smooth in places by decades of turning, and point out the tiny scratches where some earlier repairer had left a mark. “Somebody kept this going for you,” he would say. “I’m only taking my turn.”",
+     "prompt": "Which choice best states the main idea of the text?",
+     "choices": {
+      "A": "Teodoro is frustrated that his customers no longer value clocks made by hand.",
+      "B": "Teodoro views his repair work as part of a long tradition of caring for objects across generations.",
+      "C": "Teodoro believes that new clocks are more poorly made than old clocks.",
+      "D": "Teodoro values the marks left by earlier repairers more than he values the clocks themselves."
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer because Teodoro shows customers the marks left by “some earlier repairer” and says, “Somebody kept this going for you. I’m only taking my turn.” This indicates that he sees his work as one part of a long chain of people who have cared for the same object. Choice A is incorrect because the text says Teodoro “never argued” with customers, and nothing suggests he is frustrated. Choice C is incorrect because Teodoro never compares the quality of new and old clocks. Choice D is incorrect because, although Teodoro points out earlier repairers’ marks, he uses them to explain his role in keeping the clock running, and the text doesn’t suggest he values the marks more than the clocks."
+    },
+    {
+     "id": "rw1-10",
+     "number": 10,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Command of Evidence: Textual",
+     "difficulty": "medium",
+     "passage": "Researchers studying American crows on a university campus wore a distinctive rubber mask while briefly trapping and banding several birds, which were then released unharmed. The researchers hypothesized that crows can learn to associate a particular human face with danger and that this association can spread to crows that never experienced the threat directly.",
+     "prompt": "Which finding, if true, would most directly support the researchers’ hypothesis?",
+     "choices": {
+      "A": "Crows that had been trapped avoided the area where the trapping took place for several weeks afterward.",
+      "B": "Crows on the campus were more likely to approach people carrying food than people with empty hands.",
+      "C": "Crows that had never been trapped scolded and mobbed people wearing the mask but not people wearing a different, neutral mask.",
+      "D": "Crows on the campus produced a wider variety of calls than crows living in nearby rural areas."
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer because the hypothesis has two parts: crows associate a particular face with danger, and this association spreads to crows that were never threatened. If crows that were never trapped reacted aggressively to the mask worn during trapping, but not to a different mask, that finding would support both parts. Choice A is incorrect because it concerns only crows that had been trapped, and it describes avoiding a place rather than recognizing a face. Choice B is incorrect because it concerns food, not the recognition of a face associated with danger. Choice D is incorrect because the variety of crows’ calls says nothing about whether crows associate specific faces with danger."
+    },
+    {
+     "id": "rw1-11",
+     "number": 11,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Command of Evidence: Textual",
+     "difficulty": "hard",
+     "passage": "In many familiar North American and European songbirds, only males sing, and biologists long assumed that this was the ancestral condition. However, a survey of more than 1,000 songbird species found that female song is widespread, especially among tropical species, and analyses of the songbird family tree suggest that the common ancestor of modern songbirds likely had singing females. One hypothesis holds that female song was later lost in many temperate species because those species are migratory: their short breeding seasons leave little time for females to defend territories, a function that song often serves.",
+     "prompt": "Which finding, if true, would most directly weaken the hypothesis presented in the text?",
+     "choices": {
+      "A": "In tropical species, females that sing often use song to defend territories throughout the year.",
+      "B": "Male song in migratory species tends to be more complex than male song in nonmigratory species.",
+      "C": "Some tropical songbird species have lost female song over the course of their evolution.",
+      "D": "Among temperate songbird species, female song is no more common in nonmigratory species than in migratory species."
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer because the hypothesis claims that female song was lost in temperate species because they are migratory. If that were true, female song should be more common in temperate species that don’t migrate. Finding that female song is no more common in nonmigratory temperate species than in migratory ones would therefore weaken the hypothesis. Choice A is incorrect because it supports the idea that song helps females defend territories, which is consistent with the hypothesis. Choice B is incorrect because the hypothesis is about female song, not the complexity of male song. Choice C is incorrect because the loss of female song in some tropical species doesn’t address whether migration explains its loss in temperate species."
+    },
+    {
+     "id": "rw1-12",
+     "number": 12,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Command of Evidence: Quantitative",
+     "difficulty": "medium",
+     "table": {
+      "title": "Average Number of Weekday Cyclists on Four Streets Before and After Protected Bike Lanes Were Added (hypothetical data)",
+      "headers": [
+       "Street",
+       "Before bike lanes",
+       "After bike lanes"
+      ],
+      "rows": [
+       [
+        "Elm Avenue",
+        "210",
+        "480"
+       ],
+       [
+        "Harbor Street",
+        "95",
+        "150"
+       ],
+       [
+        "Mill Road",
+        "330",
+        "340"
+       ],
+       [
+        "Pine Street",
+        "60",
+        "210"
+       ]
+      ]
+     },
+     "passage": "A city transportation department counted cyclists on four streets before and after adding protected bike lanes. A student analyzing the department’s data notes that although the number of cyclists rose on all four streets, the effect of the lanes was far from uniform: ______",
+     "prompt": "Which choice most effectively uses data from the table to complete the statement?",
+     "choices": {
+      "A": "Mill Road, which had the most cyclists before the lanes were added, saw an increase of only 10 cyclists, while Elm Avenue saw an increase of 270.",
+      "B": "Pine Street saw a larger increase in cyclists than any of the other three streets.",
+      "C": "the number of cyclists at least doubled on every street after the lanes were added.",
+      "D": "Harbor Street had more cyclists after the lanes were added than Elm Avenue had before the lanes were added."
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer because it accurately describes data from the table showing that the increase in cyclists varied greatly from street to street: Mill Road went from 330 to 340 (an increase of 10), while Elm Avenue went from 210 to 480 (an increase of 270). This supports the claim that the effect of the lanes was not uniform. Choice B is incorrect because Pine Street’s increase was 150, which is smaller than Elm Avenue’s increase of 270. Choice C is incorrect because Harbor Street and Mill Road didn’t double their counts, and in any case, a uniform doubling would undermine the student’s claim. Choice D is incorrect because Harbor Street had 150 cyclists after the lanes were added, fewer than the 210 Elm Avenue had before."
+    },
+    {
+     "id": "rw1-13",
+     "number": 13,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Command of Evidence: Quantitative",
+     "difficulty": "hard",
+     "table": {
+      "title": "Percentage of Seeds That Germinated at Different Soil Temperatures (hypothetical data)",
+      "headers": [
+       "Soil temperature (°C)",
+       "Variety X",
+       "Variety Y"
+      ],
+      "rows": [
+       [
+        "5",
+        "12",
+        "30"
+       ],
+       [
+        "10",
+        "45",
+        "62"
+       ],
+       [
+        "15",
+        "81",
+        "79"
+       ],
+       [
+        "20",
+        "90",
+        "84"
+       ],
+       [
+        "25",
+        "88",
+        "71"
+       ],
+       [
+        "30",
+        "60",
+        "38"
+       ]
+      ]
+     },
+     "passage": "Agronomists developing wheat for regions with cool springs tested whether Variety Y, bred from cold-tolerant parent plants, germinates more reliably than the widely grown Variety X in cold soil. They concluded that Variety Y offers an advantage in cold soil but that this advantage disappears, and even reverses, as soil temperatures rise.",
+     "prompt": "Which choice best describes data from the table that support the agronomists’ conclusion?",
+     "choices": {
+      "A": "Both varieties had their highest germination rates at 20°C, and both had lower germination rates at 25°C and 30°C.",
+      "B": "At 5°C and 10°C, Variety Y had higher germination rates than Variety X did, but at 15°C and above, Variety X had higher germination rates than Variety Y did.",
+      "C": "Variety Y had higher germination rates than Variety X did at every soil temperature below 20°C.",
+      "D": "The largest difference between the two varieties occurred at 30°C, where Variety X’s germination rate was 22 percentage points higher than Variety Y’s."
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer because it shows both parts of the conclusion. Variety Y outperformed Variety X at 5°C (30% versus 12%) and 10°C (62% versus 45%), showing an advantage in cold soil, while Variety X outperformed Variety Y at 15°C and every higher temperature, showing that the advantage disappears and reverses as soil warms. Choice A is incorrect because, although accurate, it describes a pattern shared by both varieties rather than a comparison between them. Choice C is incorrect because at 15°C Variety X (81%) had a higher rate than Variety Y (79%). Choice D is incorrect because, although accurate, it addresses only the reversal at high temperatures and says nothing about Variety Y’s advantage in cold soil."
+    },
+    {
+     "id": "rw1-14",
+     "number": 14,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Inferences",
+     "difficulty": "medium",
+     "passage": "Most stars in the Milky Way are red dwarfs, which are smaller, cooler, and dimmer than the Sun. Because a red dwarf gives off relatively little energy, a planet would have to orbit very close to one to be warm enough for liquid water to exist on its surface. Red dwarfs, however, are prone to frequent, powerful flares that can strip away the atmospheres of planets near them. Thus, the orbital distance that would give a planet around a red dwarf a suitable surface temperature ______",
+     "prompt": "Which choice most logically completes the text?",
+     "choices": {
+      "A": "is greater than the distance between Earth and the Sun.",
+      "B": "makes it likely that such a planet would be larger than Earth.",
+      "C": "prevents astronomers from detecting such a planet with telescopes.",
+      "D": "would also expose the planet to flares that could make it difficult for the planet to keep its atmosphere."
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer because the text explains that a planet must orbit very close to a red dwarf to be warm enough for liquid water, and that flares can strip the atmospheres of planets near red dwarfs. It follows that the same close orbit that gives a suitable temperature would expose the planet to those damaging flares. Choice A is incorrect because the text indicates that a planet would need to orbit “very close” to a dim red dwarf, which suggests a smaller distance, not a greater one. Choice B is incorrect because the text says nothing about the size of planets. Choice C is incorrect because the text doesn’t discuss how astronomers detect planets."
+    },
+    {
+     "id": "rw1-15",
+     "number": 15,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Form, Structure, and Sense",
+     "difficulty": "easy",
+     "passage": "The collection of letters exchanged between the two astronomers ______ valuable insight into how scientific ideas spread across Europe in the eighteenth century.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "offers",
+      "B": "offer",
+      "C": "are offering",
+      "D": "have offered"
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer because the singular verb “offers” agrees in number with the singular subject “the collection.” The plural nouns “letters” and “astronomers” are part of the phrase that describes the collection and aren’t the subject. Choices B, C, and D are incorrect because the plural verbs “offer,” “are offering,” and “have offered” don’t agree with the singular subject."
+    },
+    {
+     "id": "rw1-16",
+     "number": 16,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Form, Structure, and Sense",
+     "difficulty": "easy",
+     "passage": "In 1869, after years of studying the properties of the known chemical elements, Russian chemist Dmitri Mendeleev ______ a table that arranged the elements by atomic weight and left gaps for elements that had not yet been discovered.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "publishes",
+      "B": "will publish",
+      "C": "published",
+      "D": "has been publishing"
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer because the simple past tense verb “published” is consistent with the text’s description of a completed action that took place in 1869. Choice A is incorrect because the present tense “publishes” isn’t appropriate for an action completed in the past. Choice B is incorrect because the future tense “will publish” doesn’t make sense for an event in 1869. Choice D is incorrect because “has been publishing” describes an ongoing action that continues into the present, which doesn’t fit a single completed event in 1869."
+    },
+    {
+     "id": "rw1-17",
+     "number": 17,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Form, Structure, and Sense",
+     "difficulty": "medium",
+     "passage": "Sea otters are among the few mammals known to use tools. Floating on ______ backs, they crack open clams and other shellfish by striking them against rocks balanced on their chests.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "it’s",
+      "B": "their",
+      "C": "its",
+      "D": "they’re"
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer because the plural possessive pronoun “their” agrees in number with “sea otters” and correctly indicates that the backs belong to the otters. Choice A is incorrect because “it’s” is a contraction of “it is” or “it has,” not a possessive pronoun. Choice C is incorrect because the singular pronoun “its” doesn’t agree with the plural noun “sea otters.” Choice D is incorrect because “they’re” is a contraction of “they are,” not a possessive pronoun."
+    },
+    {
+     "id": "rw1-18",
+     "number": 18,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Boundaries",
+     "difficulty": "easy",
+     "passage": "Architect Zaha Hadid was the first woman to win the Pritzker Architecture Prize, often described as the most prestigious award in her ______ she received it in 2004.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "field,",
+      "B": "field",
+      "C": "field and",
+      "D": "field;"
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer because it uses a semicolon to correctly join two independent clauses: “Architect Zaha Hadid was the first woman…in her field” and “she received it in 2004.” Choice A is incorrect because joining two independent clauses with only a comma creates a comma splice. Choice B is incorrect because joining two independent clauses with no punctuation or conjunction creates a run-on sentence. Choice C is incorrect because when a coordinating conjunction such as “and” joins two longer independent clauses like these, it should be preceded by a comma."
+    },
+    {
+     "id": "rw1-19",
+     "number": 19,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Boundaries",
+     "difficulty": "medium",
+     "passage": "The Antikythera mechanism, an ancient Greek device of bronze gears recovered from a shipwreck in 1901, could model several astronomical ______ the positions of the Sun and Moon, the phases of the Moon, and the timing of eclipses.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "cycles,",
+      "B": "cycles;",
+      "C": "cycles:",
+      "D": "cycles"
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer because a colon is used correctly after an independent clause to introduce a list that explains it. Here, the colon introduces the list of astronomical cycles the device could model. Choice A is incorrect because a comma doesn’t clearly signal that the list that follows explains “several astronomical cycles,” and it makes the sentence confusing. Choice B is incorrect because a semicolon is used to join independent clauses, and the list that follows isn’t an independent clause. Choice D is incorrect because without punctuation, the list runs directly into “cycles,” making the sentence unclear."
+    },
+    {
+     "id": "rw1-20",
+     "number": 20,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Boundaries",
+     "difficulty": "medium",
+     "passage": "Mae Jemison—a physician, an engineer, and a former Peace Corps medical ______ became the first African American woman to travel to space when she flew aboard the space shuttle Endeavour in 1992.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "officer—",
+      "B": "officer,",
+      "C": "officer;",
+      "D": "officer"
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer because the phrase “a physician, an engineer, and a former Peace Corps medical officer” is supplementary information that begins with a dash, so it must also end with a dash. Choice B is incorrect because supplementary information that opens with a dash can’t be closed with a comma. Choice C is incorrect because a semicolon can’t be used to separate a subject from its verb, “became.” Choice D is incorrect because it fails to close the supplementary phrase with a dash, which leaves the sentence unclear."
+    },
+    {
+     "id": "rw1-21",
+     "number": 21,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Boundaries",
+     "difficulty": "hard",
+     "passage": "People in many early photographs appear unsmiling and serious. A common explanation is that long exposure times made it difficult for subjects to hold a smile while keeping ______ note, though, that by the 1850s some exposures lasted only a few seconds, which suggests that cultural expectations about how to look in a portrait also played a role.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "still, historians",
+      "B": "still. Historians",
+      "C": "still historians",
+      "D": "still, and historians"
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer because it uses a period to correctly separate two independent clauses: “A common explanation is that…while keeping still” and “historians note, though, that…also played a role.” Choice A is incorrect because joining two independent clauses with only a comma creates a comma splice. Choice C is incorrect because joining the clauses with no punctuation creates a run-on sentence. Choice D is incorrect because “and” suggests the second clause simply adds to the first, when in fact it challenges it, and the resulting sentence would be extremely long and unclear."
+    },
+    {
+     "id": "rw1-22",
+     "number": 22,
+     "type": "mc",
+     "domain": "Expression of Ideas",
+     "skill": "Transitions",
+     "difficulty": "easy",
+     "passage": "Monarch butterflies that hatch in late summer differ from those born earlier in the year. Monarchs from the spring and summer generations typically live only a few weeks as adults. ______ monarchs from the late-summer generation can live for up to eight months, long enough to migrate thousands of kilometers to their winter sites in central Mexico.",
+     "prompt": "Which choice completes the text with the most logical transition?",
+     "choices": {
+      "A": "Similarly,",
+      "B": "For example,",
+      "C": "Therefore,",
+      "D": "In contrast,"
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer because “in contrast” logically signals that the information in this sentence, that late-summer monarchs live up to eight months, differs from the information in the previous sentence, that earlier generations live only a few weeks. Choice A is incorrect because “similarly” signals a likeness, but the lifespans described are very different. Choice B is incorrect because the sentence isn’t an example of the previous claim about short lifespans. Choice C is incorrect because the long lifespan of late-summer monarchs isn’t a result of the short lifespan of earlier monarchs."
+    },
+    {
+     "id": "rw1-23",
+     "number": 23,
+     "type": "mc",
+     "domain": "Expression of Ideas",
+     "skill": "Transitions",
+     "difficulty": "medium",
+     "passage": "In the 1960s, many experts predicted that the world’s population would soon outgrow its food supply, leading to widespread famine. ______ the development of high-yield crop varieties, along with expanded irrigation and fertilizer use, dramatically increased harvests in many countries over the following decades.",
+     "prompt": "Which choice completes the text with the most logical transition?",
+     "choices": {
+      "A": "Consequently,",
+      "B": "Additionally,",
+      "C": "However,",
+      "D": "For instance,"
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer because “however” logically signals that the information in this sentence, that harvests increased dramatically, contrasts with the prediction in the previous sentence that food supplies would fall short. Choice A is incorrect because the increase in harvests wasn’t a consequence of experts’ predictions of famine. Choice B is incorrect because the sentence doesn’t add to the prediction; it describes developments that contradicted it. Choice D is incorrect because the increase in harvests isn’t an example of the predicted famine."
+    },
+    {
+     "id": "rw1-24",
+     "number": 24,
+     "type": "mc",
+     "domain": "Expression of Ideas",
+     "skill": "Transitions",
+     "difficulty": "hard",
+     "passage": "Early critics dismissed the photographer’s portraits as technically crude: the images are often slightly blurred, and the lighting is uneven. ______ these same qualities, the very ones critics faulted, are now cited by admirers as the source of the portraits’ intimacy, giving viewers the sense that they have glimpsed the subjects in private, unposed moments.",
+     "prompt": "Which choice completes the text with the most logical transition?",
+     "choices": {
+      "A": "Ironically,",
+      "B": "Accordingly,",
+      "C": "Similarly,",
+      "D": "In other words,"
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer because “ironically” logically signals that the qualities critics once saw as flaws, blurring and uneven lighting, are now praised as the source of the portraits’ appeal, an outcome opposite to what might be expected. Choice B is incorrect because admirers’ praise isn’t a logical result of critics’ dismissal. Choice C is incorrect because admirers’ view of the qualities isn’t similar to critics’ view; it’s the reverse. Choice D is incorrect because the sentence doesn’t restate the previous sentence; it presents a contrasting view."
+    },
+    {
+     "id": "rw1-25",
+     "number": 25,
+     "type": "mc",
+     "domain": "Expression of Ideas",
+     "skill": "Rhetorical Synthesis",
+     "difficulty": "easy",
+     "passage": "While researching a topic, a student has taken the following notes:\n• Srinivasa Ramanujan (1887–1920) was an Indian mathematician.\n• He was largely self-taught.\n• In 1913, he wrote to the British mathematician G. H. Hardy, including pages of his results.\n• Hardy invited Ramanujan to the University of Cambridge, where he arrived in 1914.\n• Ramanujan produced nearly 3,900 mathematical results during his short life.",
+     "prompt": "The student wants to introduce Ramanujan to an audience unfamiliar with him. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+     "choices": {
+      "A": "In 1913, a letter arrived for G. H. Hardy containing pages of mathematical results.",
+      "B": "Hardy invited Ramanujan to the University of Cambridge in England.",
+      "C": "Ramanujan arrived at the University of Cambridge in 1914, the year after he wrote to Hardy.",
+      "D": "Srinivasa Ramanujan (1887–1920) was a largely self-taught Indian mathematician who produced nearly 3,900 mathematical results."
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer because it introduces Ramanujan to an unfamiliar audience by giving his full name, his dates, his nationality and profession, and a sense of his accomplishments. Choice A is incorrect because it doesn’t mention Ramanujan at all. Choice B is incorrect because it mentions Ramanujan without explaining who he was. Choice C is incorrect because it focuses on the timing of his arrival at Cambridge and assumes the audience already knows who Ramanujan and Hardy are."
+    },
+    {
+     "id": "rw1-26",
+     "number": 26,
+     "type": "mc",
+     "domain": "Expression of Ideas",
+     "skill": "Rhetorical Synthesis",
+     "difficulty": "medium",
+     "passage": "While researching a topic, a student has taken the following notes:\n• The Hubble Space Telescope was launched in 1990.\n• Hubble orbits about 540 kilometers above Earth.\n• Hubble observes mainly visible and ultraviolet light.\n• The James Webb Space Telescope was launched in 2021.\n• Webb is located about 1.5 million kilometers from Earth.\n• Webb observes mainly infrared light.",
+     "prompt": "The student wants to emphasize a difference between the kinds of light the two telescopes observe. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+     "choices": {
+      "A": "While the Hubble Space Telescope observes mainly visible and ultraviolet light, the James Webb Space Telescope observes mainly infrared light.",
+      "B": "The Hubble Space Telescope orbits about 540 kilometers above Earth, while the James Webb Space Telescope is about 1.5 million kilometers away.",
+      "C": "The Hubble Space Telescope, which observes mainly visible and ultraviolet light, was launched in 1990, while the James Webb Space Telescope was launched in 2021.",
+      "D": "The Hubble Space Telescope was launched in 1990, more than thirty years before the James Webb Space Telescope."
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer because it emphasizes a difference in the kinds of light the telescopes observe: Hubble observes mainly visible and ultraviolet light, while Webb observes mainly infrared light. Choice B is incorrect because it emphasizes a difference in the telescopes’ locations, not the light they observe. Choice C is incorrect because, although it mentions the kinds of light Hubble observes, it doesn’t say what light Webb observes, so it emphasizes a difference in launch dates rather than in the light the telescopes observe. Choice D is incorrect because it emphasizes a difference in launch dates, not the light the telescopes observe."
+    },
+    {
+     "id": "rw1-27",
+     "number": 27,
+     "type": "mc",
+     "domain": "Expression of Ideas",
+     "skill": "Rhetorical Synthesis",
+     "difficulty": "medium",
+     "passage": "While researching a topic, a student has taken the following notes:\n• Cahokia was a city built by people of the Mississippian culture.\n• It was located near present-day St. Louis, Missouri.\n• At its peak, around 1100 CE, Cahokia had an estimated 10,000 to 20,000 residents.\n• London, England, had a population of roughly the same size at that time.\n• Cahokia’s largest structure, Monks Mound, is the largest earthen mound in the Americas.",
+     "prompt": "The student wants to compare Cahokia’s population with that of a European city of the same period. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+     "choices": {
+      "A": "Cahokia, located near present-day St. Louis, Missouri, was home to an estimated 10,000 to 20,000 people and to Monks Mound, the largest earthen mound in the Americas.",
+      "B": "Monks Mound, Cahokia’s largest structure, is the largest earthen mound in the Americas.",
+      "C": "Around 1100 CE, Cahokia had an estimated 10,000 to 20,000 residents, making it roughly the same size as London at the time.",
+      "D": "At its peak, around 1100 CE, Cahokia had an estimated 10,000 to 20,000 residents."
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer because it compares Cahokia’s population around 1100 CE with that of London, a European city of the same period. Choice A is incorrect because, although it gives Cahokia’s population, it doesn’t compare that population with that of any European city. Choice B is incorrect because it describes the size of a structure, not the size of Cahokia’s population. Choice D is incorrect because, although it gives Cahokia’s population, it doesn’t compare that population with any European city’s."
+    }
+   ]
+  },
+  {
+   "section": "rw",
+   "module": 2,
+   "minutes": 32,
+   "questions": [
+    {
+     "id": "rw2-01",
+     "number": 1,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Words in Context",
+     "difficulty": "easy",
+     "passage": "The restaurant’s menu changes with the seasons, so diners who return in autumn will find dishes quite ______ from those served in spring: root vegetables replace tender greens, and hearty stews take the place of chilled soups.",
+     "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+     "choices": {
+      "A": "indistinguishable",
+      "B": "distinct",
+      "C": "borrowed",
+      "D": "absent"
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer because the text describes how autumn dishes differ from spring dishes, with root vegetables replacing greens and stews replacing chilled soups. In this context, “distinct” means clearly different. Choice A is incorrect because “indistinguishable” would mean impossible to tell apart, the opposite of what the text describes. Choice C is incorrect because the text doesn’t suggest that the autumn dishes are “borrowed” from the spring dishes. Choice D is incorrect because the autumn dishes are on the menu, so it wouldn’t make sense to call them “absent.”"
+    },
+    {
+     "id": "rw2-02",
+     "number": 2,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Words in Context",
+     "difficulty": "medium",
+     "passage": "Although the painter’s early landscapes were praised for their technical precision, some reviewers found them ______, admiring the skill with which they were made while feeling little emotional connection to the scenes they depicted.",
+     "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+     "choices": {
+      "A": "chaotic",
+      "B": "ambitious",
+      "C": "unfinished",
+      "D": "detached"
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer because the text says that reviewers admired the paintings’ skill but felt “little emotional connection” to them. In this context, “detached” means emotionally distant or cool, which fits this reaction. Choice A is incorrect because the paintings were praised for their “technical precision,” which is the opposite of “chaotic.” Choice B is incorrect because nothing in the text suggests that reviewers objected to the paintings being “ambitious.” Choice C is incorrect because the text praises the paintings’ precision and doesn’t suggest they were “unfinished.”"
+    },
+    {
+     "id": "rw2-03",
+     "number": 3,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Words in Context",
+     "difficulty": "medium",
+     "passage": "The proposal to build a new reservoir has proven ______: residents agree that the region needs a more reliable water supply, but they disagree sharply about where the reservoir should be built and who should pay for it.",
+     "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+     "choices": {
+      "A": "obsolete",
+      "B": "unanimous",
+      "C": "contentious",
+      "D": "inexpensive"
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer because the text explains that residents “disagree sharply” about key details of the proposal. In this context, “contentious” means likely to cause disagreement or argument. Choice A is incorrect because the text indicates that the region still needs more water, so the proposal isn’t “obsolete,” or out of date. Choice B is incorrect because “unanimous” would mean that everyone agrees, which contradicts the sharp disagreement described. Choice D is incorrect because the text describes a dispute over who should pay for the reservoir, which doesn’t suggest that it is “inexpensive.”"
+    },
+    {
+     "id": "rw2-04",
+     "number": 4,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Words in Context",
+     "difficulty": "hard",
+     "passage": "Far from being a ______ figure in the movement, as some early histories implied, the organizer shaped its strategy at nearly every turn, drafting its most important documents and negotiating its key alliances with other groups.",
+     "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+     "choices": {
+      "A": "peripheral",
+      "B": "controversial",
+      "C": "charismatic",
+      "D": "pioneering"
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer because the phrase “far from being” signals a contrast with the rest of the sentence, which describes the organizer as central to the movement’s strategy. In this context, “peripheral” means minor or on the edges, the opposite of central. Choice B is incorrect because the text doesn’t address whether the organizer was “controversial,” and being controversial isn’t the opposite of shaping strategy. Choice C is incorrect because being “charismatic” wouldn’t contrast with the organizer’s central role. Choice D is incorrect because “pioneering” would fit the organizer’s importance rather than contrast with it, so it doesn’t make sense after “far from being.”"
+    },
+    {
+     "id": "rw2-05",
+     "number": 5,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Text Structure and Purpose",
+     "difficulty": "medium",
+     "passage": "Most of the world’s coffee comes from just two species: Coffea arabica, prized for its flavor, and Coffea canephora, known as robusta. Arabica, however, grows well only within a narrow range of temperatures, making it vulnerable as the climate warms. Researchers have recently turned their attention to Coffea stenophylla, a wild species from West Africa that was once cultivated but had been largely forgotten. In taste tests, judges have compared stenophylla’s flavor favorably with arabica’s, and the species can grow at average temperatures several degrees warmer.",
+     "prompt": "Which choice best states the main purpose of the text?",
+     "choices": {
+      "A": "To argue that robusta coffee should replace arabica coffee as the world’s most widely grown coffee",
+      "B": "To introduce a little-known coffee species that may help address a weakness of a widely grown one",
+      "C": "To explain why farmers in West Africa stopped growing Coffea stenophylla",
+      "D": "To describe the methods judges use to evaluate the flavor of different coffees"
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer because the text identifies a weakness of arabica coffee, its sensitivity to temperature, and then introduces stenophylla, a largely forgotten species that tastes similar to arabica but tolerates warmer temperatures. Choice A is incorrect because the text doesn’t argue that robusta should replace arabica. Choice C is incorrect because the text mentions that stenophylla was once cultivated but doesn’t explain why farmers stopped growing it. Choice D is incorrect because the text mentions taste tests only briefly and doesn’t describe how judges evaluate flavor."
+    },
+    {
+     "id": "rw2-06",
+     "number": 6,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Text Structure and Purpose",
+     "difficulty": "medium",
+     "passage": "The following text is from a poem written for this test.\n\nAll morning the river argued with the stones,\npushing, retreating, pushing again,\nas if it could talk them into moving.\nBy noon I understood: the river was not losing.\nEach stone it touched was a little rounder than before.",
+     "prompt": "Which choice best describes the overall structure of the text?",
+     "choices": {
+      "A": "The speaker contrasts the river’s behavior in the morning with its behavior at night.",
+      "B": "The speaker recalls a childhood memory and then explains why that memory remains painful.",
+      "C": "The speaker describes a landscape and then questions whether the landscape is real.",
+      "D": "The speaker describes what seems to be a failed struggle and then reinterprets it as a slow but successful process."
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer because the first three lines describe the river as if it were arguing with stones that won’t move, which suggests a struggle the river is failing to win. The final lines then reinterpret this: “the river was not losing,” since each stone it touched had been worn “a little rounder.” Choice A is incorrect because the poem moves from morning to noon, not to night. Choice B is incorrect because the poem doesn’t present a childhood memory or describe pain. Choice C is incorrect because the speaker never questions whether the landscape is real."
+    },
+    {
+     "id": "rw2-07",
+     "number": 7,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Cross-Text Connections",
+     "difficulty": "hard",
+     "passage": "Text 1\nIn a 2022 trial in the United Kingdom, dozens of companies reduced employees’ working week to four days without cutting pay. Most of the companies reported that revenue held steady or rose during the trial, and a large majority chose to keep the shorter schedule after the trial ended. Advocates argue that these results show that a four-day week can work for businesses in general.\n\nText 2\nTrials of the four-day week are encouraging, but the companies taking part were not selected at random: they volunteered, which suggests that they already had reasons to expect the schedule would suit them. Businesses in which work must be done in person on a fixed schedule, such as hospitals and factories, were underrepresented. Before drawing broad conclusions, researchers need data from businesses that would not have signed up on their own.",
+     "prompt": "Based on the texts, how would the author of Text 2 most likely respond to the advocates’ argument in Text 1?",
+     "choices": {
+      "A": "By arguing that the companies in the trial likely misreported their revenue",
+      "B": "By claiming that a four-day week reduces employees’ job satisfaction",
+      "C": "By cautioning that the trial results may not apply to businesses in general because the participating companies may not be representative",
+      "D": "By agreeing that the trial results apply to most businesses but not to hospitals"
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer because the author of Text 2 points out that the companies in the trial volunteered and that some kinds of businesses were underrepresented, and concludes that more data are needed “before drawing broad conclusions.” This author would therefore caution that the results may not apply to businesses in general. Choice A is incorrect because Text 2 doesn’t question the accuracy of the companies’ revenue reports. Choice B is incorrect because Text 2 doesn’t discuss job satisfaction. Choice D is incorrect because Text 2 doesn’t agree that the results apply to most businesses; it argues that broad conclusions are premature."
+    },
+    {
+     "id": "rw2-08",
+     "number": 8,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Central Ideas and Details",
+     "difficulty": "easy",
+     "passage": "Although few land animals produce their own light, bioluminescence is remarkably common in the ocean. Analyzing years of video recorded by remotely operated vehicles off the coast of California, researchers found that roughly three-quarters of the animals observed were capable of producing light, from tiny crustaceans to fish and jellies. In the deep sea, where sunlight doesn’t reach, light production may help animals attract mates, lure prey, or startle predators.",
+     "prompt": "Which choice best states the main idea of the text?",
+     "choices": {
+      "A": "Bioluminescence is widespread among ocean animals and may serve a variety of purposes.",
+      "B": "Remotely operated vehicles are the most effective tool for studying deep-sea animals.",
+      "C": "Deep-sea animals produce light mainly to attract mates in the absence of sunlight.",
+      "D": "Most land animals that produce light live near the coast of California."
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer because the text explains that bioluminescence is “remarkably common” in the ocean, with roughly three-quarters of observed animals able to produce light, and it lists several possible functions of that light. Choice B is incorrect because the text mentions remotely operated vehicles as the source of the data but doesn’t claim they are the most effective tool. Choice C is incorrect because attracting mates is only one of several possible functions the text mentions, and the text says light “may” serve these functions rather than identifying a main one. Choice D is incorrect because the text says few land animals produce light and doesn’t discuss where they live."
+    },
+    {
+     "id": "rw2-09",
+     "number": 9,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Central Ideas and Details",
+     "difficulty": "medium",
+     "passage": "The following text is from a short story written for this test. Priya has just started working at a bakery owned by Mr. Okafor.\n\nOn her first morning, Priya measured every ingredient twice, terrified of ruining an entire batch. Mr. Okafor watched her for a while without comment. Then he took the scoop from her hand, dipped it into the flour, and leveled it with a single sweep of his thumb. “The recipe is a map,” he said, handing the scoop back. “But you still have to look at the road.” Priya glanced at the dough, which was sticky and shapeless, and for the first time that morning she added flour not because the recipe card told her to but because the dough itself seemed to ask for it.",
+     "prompt": "Which choice best states the main idea of the text?",
+     "choices": {
+      "A": "Priya is frustrated that Mr. Okafor criticizes the way she measures ingredients.",
+      "B": "Mr. Okafor shows Priya a faster way to measure flour so that she can work more efficiently.",
+      "C": "Priya worries that she has ruined a batch of dough on her first morning at work.",
+      "D": "After Mr. Okafor’s guidance, Priya begins to rely on her own observations rather than only on written instructions."
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer because the text shows Priya first following measurements exactly out of fear, then, after Mr. Okafor suggests that she must “look at the road” as well as follow the “map,” adding flour because of what she observes in the dough rather than because the card told her to. Choice A is incorrect because Mr. Okafor doesn’t criticize Priya, and she doesn’t appear frustrated. Choice B is incorrect because, although Mr. Okafor does level the flour quickly, the point of his lesson is that Priya should pay attention to the dough, not simply that she should work faster. Choice C is incorrect because, although Priya is afraid of ruining a batch, the text doesn’t suggest that she has done so, and this fear isn’t the text’s main focus."
+    },
+    {
+     "id": "rw2-10",
+     "number": 10,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Command of Evidence: Textual",
+     "difficulty": "medium",
+     "passage": "During marine heat waves, many corals expel the symbiotic algae that live in their tissues and supply them with food, a process known as bleaching. Some corals survive these events far better than others. Marine biologists hypothesize that corals hosting a particular heat-tolerant type of algae are more likely than other corals to survive a heat wave.",
+     "prompt": "Which finding, if true, would most directly support the biologists’ hypothesis?",
+     "choices": {
+      "A": "Corals living in deeper water were more likely to survive a heat wave than corals living in shallow water.",
+      "B": "During a heat wave, corals that hosted the heat-tolerant algae beforehand were more likely to survive than corals of the same species that hosted other types of algae.",
+      "C": "In laboratory tests at normal ocean temperatures, the heat-tolerant algae grew more slowly than other types of algae.",
+      "D": "Some corals that bleached during a heat wave later regained algae from the surrounding water."
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer because it directly compares the survival of corals hosting the heat-tolerant algae with that of similar corals hosting other algae during a heat wave. If the corals with heat-tolerant algae survived at higher rates, that would support the hypothesis. Comparing corals of the same species also rules out species differences as an explanation. Choice A is incorrect because it concerns water depth, not the type of algae corals host. Choice C is incorrect because it describes algae growth at normal temperatures, not coral survival during a heat wave. Choice D is incorrect because it describes recovery after bleaching, not whether the type of algae affects survival."
+    },
+    {
+     "id": "rw2-11",
+     "number": 11,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Command of Evidence: Textual",
+     "difficulty": "hard",
+     "passage": "“‘Hope’ is the thing with feathers” is a poem by Emily Dickinson, written around 1861. In the poem, the speaker suggests that hope sustains people even in the harshest circumstances while asking nothing of them in return: ______",
+     "prompt": "Which quotation from the poem most effectively illustrates the claim?",
+     "choices": {
+      "A": "“‘Hope’ is the thing with feathers— / That perches in the soul—”",
+      "B": "“And sings the tune without the words— / And never stops—at all—”",
+      "C": "“I’ve heard it in the chillest land— / And on the strangest Sea—”",
+      "D": "“Yet—never—in Extremity, / It asked a crumb—of me.”"
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer because these lines illustrate both parts of the claim. “In Extremity” refers to the harshest circumstances, and “never…It asked a crumb—of me” shows that hope asks nothing in return. Choice A is incorrect because these lines introduce the image of hope as a bird in the soul but don’t address harsh circumstances or hope asking nothing in return. Choice B is incorrect because these lines show that hope is constant but don’t address harsh circumstances or hope asking for nothing. Choice C is incorrect because, although these lines suggest that hope is present in difficult places, they don’t indicate that hope asks nothing in return."
+    },
+    {
+     "id": "rw2-12",
+     "number": 12,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Command of Evidence: Quantitative",
+     "difficulty": "easy",
+     "table": {
+      "title": "Share of Travelers Between Two Cities by Mode of Transportation (hypothetical data)",
+      "headers": [
+       "Mode",
+       "Before high-speed rail line opened",
+       "After high-speed rail line opened"
+      ],
+      "rows": [
+       [
+        "Air",
+        "62%",
+        "24%"
+       ],
+       [
+        "Car",
+        "30%",
+        "22%"
+       ],
+       [
+        "Rail",
+        "8%",
+        "54%"
+       ]
+      ]
+     },
+     "passage": "Researchers studied how travelers chose to make the trip between two cities before and after a high-speed rail line opened. After the line opened, rail became the most popular way to make the trip, ______",
+     "prompt": "Which choice most effectively uses data from the table to complete the statement?",
+     "choices": {
+      "A": "though car travel remained more popular than air travel.",
+      "B": "while the share of travelers going by air increased slightly.",
+      "C": "rising from 8% of travelers to 54%, while the share traveling by air fell from 62% to 24%.",
+      "D": "with the shares of travelers going by air and by car each falling by the same amount."
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer because it accurately uses data from the table to show how rail became the most popular mode: its share rose from 8% to 54%, while air travel’s share fell from 62% to 24%. Choice A is incorrect because before the line opened, air (62%) was more popular than car (30%), and after it opened, air (24%) was still more popular than car (22%). Choice B is incorrect because air travel’s share decreased sharply rather than increasing. Choice D is incorrect because air travel’s share fell by 38 percentage points while car travel’s fell by 8."
+    },
+    {
+     "id": "rw2-13",
+     "number": 13,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Command of Evidence: Quantitative",
+     "difficulty": "hard",
+     "table": {
+      "title": "Water Clarity in Four Lakes, Measured as Visibility Depth in Meters (hypothetical data)",
+      "headers": [
+       "Lake",
+       "Native mussels introduced?",
+       "2018",
+       "2023"
+      ],
+      "rows": [
+       [
+        "Alder Lake",
+        "yes",
+        "1.2",
+        "2.6"
+       ],
+       [
+        "Birch Lake",
+        "yes",
+        "0.9",
+        "2.1"
+       ],
+       [
+        "Cedar Lake",
+        "no",
+        "1.1",
+        "1.2"
+       ],
+       [
+        "Dunmore Lake",
+        "no",
+        "1.4",
+        "1.3"
+       ]
+      ]
+     },
+     "passage": "Native freshwater mussels filter particles from water as they feed. In 2019, ecologists introduced mussels into two of four lakes in the same region and measured water clarity in all four lakes before and after. The ecologists concluded that the mussels likely contributed to improved water clarity, rather than some regional change, such as a shift in weather, that affected all of the lakes.",
+     "prompt": "Which choice best describes data from the table that support the ecologists’ conclusion?",
+     "choices": {
+      "A": "Water clarity increased substantially in both lakes where mussels were introduced but changed little in the two lakes where they were not.",
+      "B": "Alder Lake had greater water clarity in 2023 than any of the other three lakes did.",
+      "C": "Water clarity in Birch Lake more than doubled between 2018 and 2023.",
+      "D": "Dunmore Lake had greater water clarity in 2018 than any of the other three lakes did."
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer because the conclusion depends on a comparison: clarity rose in both lakes with mussels (from 1.2 to 2.6 meters and from 0.9 to 2.1 meters) but barely changed in the two lakes without mussels (from 1.1 to 1.2 meters and from 1.4 to 1.3 meters). If a regional change were responsible, clarity would likely have improved in all four lakes. Choice B is incorrect because, although accurate, it describes only one lake and doesn’t compare lakes with and without mussels. Choice C is incorrect because, although accurate, it describes only one lake with mussels and doesn’t rule out a regional change. Choice D is incorrect because it describes clarity before the mussels were introduced and doesn’t address any change."
+    },
+    {
+     "id": "rw2-14",
+     "number": 14,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Inferences",
+     "difficulty": "hard",
+     "passage": "When a city adds a toll to one of two bridges connecting the same neighborhoods, traffic on the tolled bridge usually falls. Transportation economists note, however, that many of the drivers who stop using the tolled bridge don’t stop driving; they simply switch to the nearby bridge that remains free. A study that measured traffic only on the tolled bridge would therefore likely ______",
+     "prompt": "Which choice most logically completes the text?",
+     "choices": {
+      "A": "understate how much the toll reduced the number of trips made on the tolled bridge.",
+      "B": "overstate how much the toll reduced the total amount of driving between the neighborhoods.",
+      "C": "show that traffic on the tolled bridge increased after the toll was added.",
+      "D": "accurately measure the toll’s effect on total driving between the neighborhoods."
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer because the text explains that many drivers who leave the tolled bridge switch to the free bridge rather than stop driving. A study that counted only the tolled bridge would record their switch as a drop in traffic, even though those drivers are still making the trip. Such a study would therefore make the toll appear to reduce total driving more than it really did. Choice A is incorrect because measuring the tolled bridge would capture the drop in trips on that bridge directly, not understate it. Choice C is incorrect because the text says traffic on the tolled bridge usually falls. Choice D is incorrect because the text suggests that ignoring the free bridge would miss drivers who switched, so the study wouldn’t accurately measure total driving."
+    },
+    {
+     "id": "rw2-15",
+     "number": 15,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Form, Structure, and Sense",
+     "difficulty": "easy",
+     "passage": "Male humpback whales sing complex, repeating songs during the breeding season. A single song can last ten to twenty minutes, and researchers have found that the ______ songs gradually change from year to year, with new phrases spreading through entire populations.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "whales",
+      "B": "whale’s",
+      "C": "whales’",
+      "D": "whales’s"
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer because the plural possessive “whales’” correctly indicates that the songs belong to many whales. Choice A is incorrect because the plural noun “whales” lacks the apostrophe needed to show possession. Choice B is incorrect because the singular possessive “whale’s” indicates the songs of only one whale, but the text describes songs spreading through entire populations. Choice D is incorrect because a plural noun that ends in s forms its possessive with an apostrophe alone, not with ’s."
+    },
+    {
+     "id": "rw2-16",
+     "number": 16,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Form, Structure, and Sense",
+     "difficulty": "medium",
+     "passage": "Having spent two decades studying the migration of gray whales along the Pacific coast, ______",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "the biologist mapped the whales’ routes in remarkable detail.",
+      "B": "the whales’ routes were mapped by the biologist in remarkable detail.",
+      "C": "remarkable detail characterized the biologist’s maps of the whales’ routes.",
+      "D": "the biologist’s maps showed the whales’ routes in remarkable detail."
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer because the introductory phrase “having spent two decades studying the migration of gray whales” must be followed immediately by the person who did the studying. In choice A, “the biologist” follows the phrase. Choice B is incorrect because it places “the whales’ routes” after the phrase, illogically suggesting that the routes spent two decades studying whales. Choice C is incorrect because it illogically suggests that “remarkable detail” did the studying. Choice D is incorrect because it illogically suggests that “the biologist’s maps” did the studying."
+    },
+    {
+     "id": "rw2-17",
+     "number": 17,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Form, Structure, and Sense",
+     "difficulty": "hard",
+     "passage": "The discovery that some dinosaur fossils contain microscopic structures resembling blood vessels, along with the traces of original proteins detected in several specimens, ______ challenged the long-standing assumption that soft tissues could not survive for tens of millions of years.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "have",
+      "B": "has",
+      "C": "are having",
+      "D": "were"
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer because the singular verb “has” agrees in number with the singular subject “the discovery.” The phrases “that some dinosaur fossils contain microscopic structures…” and “along with the traces of original proteins…” describe or add to the subject, but they don’t change it from singular to plural. Choices A, C, and D are incorrect because the plural verbs “have,” “are having,” and “were” don’t agree with the singular subject."
+    },
+    {
+     "id": "rw2-18",
+     "number": 18,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Boundaries",
+     "difficulty": "easy",
+     "passage": "When the Panama Canal opened in ______ ships traveling between New York and San Francisco no longer had to make the long voyage around the southern tip of South America.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "1914;",
+      "B": "1914:",
+      "C": "1914",
+      "D": "1914,"
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer because a comma is used correctly to separate the introductory dependent clause “When the Panama Canal opened in 1914” from the main clause that follows. Choice A is incorrect because a semicolon can’t be used to join a dependent clause to a main clause. Choice B is incorrect because a colon must follow an independent clause, and “When the Panama Canal opened in 1914” isn’t independent. Choice C is incorrect because without a comma, the introductory clause runs into the main clause, making the sentence hard to read."
+    },
+    {
+     "id": "rw2-19",
+     "number": 19,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Boundaries",
+     "difficulty": "medium",
+     "passage": "Jazz pianist Mary Lou Williams composed and arranged music for some of the best-known bands of the swing ______ she also mentored younger musicians, including Thelonious Monk and Bud Powell.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "era,",
+      "B": "era, and",
+      "C": "era and,",
+      "D": "era"
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer because it correctly joins two independent clauses with a comma and the coordinating conjunction “and.” Choice A is incorrect because joining two independent clauses with only a comma creates a comma splice. Choice C is incorrect because the comma should come before “and,” not after it. Choice D is incorrect because joining two independent clauses with no punctuation or conjunction creates a run-on sentence."
+    },
+    {
+     "id": "rw2-20",
+     "number": 20,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Boundaries",
+     "difficulty": "medium",
+     "passage": "The expedition’s supply list included three instruments of particular importance: a sextant, for determining ______ a chronometer, for calculating longitude; and a set of nautical charts, for plotting a course.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "latitude,",
+      "B": "latitude",
+      "C": "latitude;",
+      "D": "latitude:"
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer because a semicolon is used correctly to separate items in a list when the items themselves contain commas. Each item here contains a comma (“a sextant, for determining latitude”), and the other items are already separated by semicolons. Choice A is incorrect because using a comma here would make it unclear where one item ends and the next begins, and it would be inconsistent with the semicolon used between the other items. Choice B is incorrect because omitting punctuation runs two list items together. Choice D is incorrect because a colon isn’t used to separate items in a list."
+    },
+    {
+     "id": "rw2-21",
+     "number": 21,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Boundaries",
+     "difficulty": "hard",
+     "passage": "Completed in 1854, the Semmering Railway carried trains across a pass in the Austrian Alps on a route of steep grades and tight ______ considered too difficult for locomotives to manage, the route became a model for the mountain railways built in the decades that followed.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "curves. Once",
+      "B": "curves, once",
+      "C": "curves once",
+      "D": "curves, and once"
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer because it uses a period to correctly separate two independent clauses. The first ends with “steep grades and tight curves,” and the second, “Once considered too difficult for locomotives to manage, the route became a model…,” begins with a phrase that describes “the route.” Choice B is incorrect because it results in a comma splice: the comma would join two independent clauses. Choice C is incorrect because it results in a run-on sentence. Choice D is incorrect because placing “and” before the introductory phrase creates a confusing sentence; the phrase “once considered too difficult…” would no longer clearly introduce “the route.”"
+    },
+    {
+     "id": "rw2-22",
+     "number": 22,
+     "type": "mc",
+     "domain": "Expression of Ideas",
+     "skill": "Transitions",
+     "difficulty": "easy",
+     "passage": "Bamboo is technically a type of grass, not a tree. ______ some species of bamboo can grow taller than 30 meters, rivaling the height of many trees.",
+     "prompt": "Which choice completes the text with the most logical transition?",
+     "choices": {
+      "A": "For instance,",
+      "B": "Thus,",
+      "C": "Nevertheless,",
+      "D": "Likewise,"
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer because “nevertheless” logically signals that the information in this sentence, that some bamboo grows as tall as trees, is surprising given the previous sentence’s point that bamboo is a grass, not a tree. Choice A is incorrect because the bamboo’s height isn’t an example of its being a grass. Choice B is incorrect because the bamboo’s height isn’t a result of its being a grass. Choice D is incorrect because “likewise” signals a similarity, but the sentence presents a contrast."
+    },
+    {
+     "id": "rw2-23",
+     "number": 23,
+     "type": "mc",
+     "domain": "Expression of Ideas",
+     "skill": "Transitions",
+     "difficulty": "medium",
+     "passage": "Ancient Roman engineers made marine concrete by mixing lime with volcanic ash. When seawater seeps into this material, it triggers the slow growth of new minerals that help bind the concrete together, which may explain why some Roman harbor structures have survived for about two thousand years. Modern concrete, ______ often begins to deteriorate within decades when it is exposed to seawater.",
+     "prompt": "Which choice completes the text with the most logical transition?",
+     "choices": {
+      "A": "by contrast,",
+      "B": "for example,",
+      "C": "as a result,",
+      "D": "in addition,"
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer because “by contrast” logically signals that the information in this sentence, that modern concrete deteriorates in seawater within decades, contrasts with the previous information that Roman marine concrete has survived for two thousand years. Choice B is incorrect because modern concrete isn’t an example of Roman concrete. Choice C is incorrect because the deterioration of modern concrete isn’t a result of Roman concrete’s durability. Choice D is incorrect because the sentence doesn’t add a similar point; it presents a contrasting one."
+    },
+    {
+     "id": "rw2-24",
+     "number": 24,
+     "type": "mc",
+     "domain": "Expression of Ideas",
+     "skill": "Transitions",
+     "difficulty": "hard",
+     "passage": "Early accounts of the expedition credited its success almost entirely to its leader. More recent histories, drawing on the journals of other members, have complicated this picture. ______ these histories don’t dismiss the leader’s contributions; they simply place them alongside those of the guides and interpreters on whom the expedition depended.",
+     "prompt": "Which choice completes the text with the most logical transition?",
+     "choices": {
+      "A": "As a result,",
+      "B": "Instead,",
+      "C": "For example,",
+      "D": "To be clear,"
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer because “to be clear” logically introduces a clarification that heads off a possible misunderstanding: having said that recent histories “complicated” the picture of the leader, the writer clarifies that these histories don’t dismiss the leader’s contributions. Choice A is incorrect because the sentence isn’t a result of the histories’ complicating the picture; it clarifies what that complication means. Choice B is incorrect because “instead” would signal that the histories do something in place of what was just described, but the sentence clarifies the histories’ approach rather than replacing it. Choice C is incorrect because the sentence isn’t an example of the histories’ complicating the picture."
+    },
+    {
+     "id": "rw2-25",
+     "number": 25,
+     "type": "mc",
+     "domain": "Expression of Ideas",
+     "skill": "Rhetorical Synthesis",
+     "difficulty": "easy",
+     "passage": "While researching a topic, a student has taken the following notes:\n• Wangari Maathai (1940–2011) was a Kenyan environmental and political activist.\n• In 1977, she founded the Green Belt Movement.\n• The movement organized women to plant trees across Kenya.\n• Members of the movement have planted tens of millions of trees.\n• In 2004, Maathai became the first African woman to receive the Nobel Peace Prize.",
+     "prompt": "The student wants to emphasize an honor that Maathai received. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+     "choices": {
+      "A": "In 1977, Wangari Maathai founded the Green Belt Movement, which organized women to plant trees.",
+      "B": "In 2004, Wangari Maathai became the first African woman to receive the Nobel Peace Prize.",
+      "C": "Members of the Green Belt Movement have planted tens of millions of trees across Kenya.",
+      "D": "Wangari Maathai (1940–2011) was a Kenyan environmental and political activist."
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer because it emphasizes an honor Maathai received: in 2004, she became the first African woman to receive the Nobel Peace Prize. Choice A is incorrect because it describes an organization Maathai founded, not an honor she received. Choice C is incorrect because it describes the movement’s accomplishments, not an honor Maathai received. Choice D is incorrect because it introduces Maathai but doesn’t mention an honor."
+    },
+    {
+     "id": "rw2-26",
+     "number": 26,
+     "type": "mc",
+     "domain": "Expression of Ideas",
+     "skill": "Rhetorical Synthesis",
+     "difficulty": "medium",
+     "passage": "While researching a topic, a student has taken the following notes:\n• Venus is the second planet from the Sun; Earth is the third.\n• Venus’s diameter is about 95 percent of Earth’s.\n• Venus’s mass is about 82 percent of Earth’s.\n• Venus has a thick atmosphere made mostly of carbon dioxide.\n• The average surface temperature on Venus is about 465°C, compared with about 15°C on Earth.",
+     "prompt": "The student wants to emphasize a similarity between Venus and Earth. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+     "choices": {
+      "A": "The average surface temperature on Venus is about 465°C, far higher than Earth’s average of about 15°C.",
+      "B": "Venus, which has a thick atmosphere made mostly of carbon dioxide, is the second planet from the Sun.",
+      "C": "Venus is similar to Earth in size, with a diameter about 95 percent of Earth’s.",
+      "D": "Like Earth, Venus has an atmosphere, but Venus’s atmosphere is thick and made mostly of carbon dioxide."
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer because it emphasizes a similarity between Venus and Earth: the two planets are close in size, with Venus’s diameter about 95 percent of Earth’s. Choice A is incorrect because it emphasizes a difference in surface temperature. Choice B is incorrect because it describes features of Venus without comparing Venus to Earth. Choice D is incorrect because, although it begins with a point of comparison, it emphasizes how Venus’s atmosphere differs from Earth’s, and the notes don’t describe Earth’s atmosphere."
+    },
+    {
+     "id": "rw2-27",
+     "number": 27,
+     "type": "mc",
+     "domain": "Expression of Ideas",
+     "skill": "Rhetorical Synthesis",
+     "difficulty": "hard",
+     "passage": "While researching a topic, a student has taken the following notes:\n• Tu Youyou is a Chinese pharmaceutical chemist.\n• In the late 1960s and 1970s, she led a team searching for a new treatment for malaria.\n• Her team reviewed hundreds of remedies described in historical Chinese medical texts.\n• A text written by Ge Hong in the fourth century CE described using sweet wormwood to treat fevers.\n• Inspired by the text, Tu developed a low-temperature method to extract a compound, later named artemisinin, from the plant.\n• Artemisinin-based drugs became a leading treatment for malaria.\n• Tu shared the 2015 Nobel Prize in Physiology or Medicine.",
+     "prompt": "The student wants to explain how a historical text contributed to Tu’s discovery. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+     "choices": {
+      "A": "Tu Youyou, who shared the 2015 Nobel Prize in Physiology or Medicine, discovered artemisinin, which became a leading treatment for malaria.",
+      "B": "In the late 1960s and 1970s, Tu Youyou led a team that reviewed hundreds of remedies described in historical Chinese medical texts.",
+      "C": "Tu Youyou’s team reviewed hundreds of remedies described in historical Chinese medical texts, including a fourth-century text by Ge Hong.",
+      "D": "Inspired by a fourth-century text by Ge Hong that described using sweet wormwood to treat fevers, Tu Youyou developed a method to extract artemisinin from the plant."
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer because it explains how a specific historical text contributed to Tu’s discovery: Ge Hong’s description of sweet wormwood as a fever remedy inspired her to develop a method of extracting artemisinin from that plant. Choice A is incorrect because it states Tu’s discovery and honor without mentioning any historical text. Choice B is incorrect because, although it mentions historical texts, it doesn’t identify any text or explain how it contributed to the discovery. Choice C is incorrect because, although it mentions Ge Hong’s text, it doesn’t explain what the text described or how it led to Tu’s discovery."
+    }
+   ]
+  },
+  {
+   "section": "math",
+   "module": 1,
+   "minutes": 35,
+   "questions": [
+    {
+     "id": "math1-01",
+     "number": 1,
+     "type": "mc",
+     "domain": "Algebra",
+     "skill": "Linear equations in one variable",
+     "difficulty": "easy",
+     "prompt": "4<i>x</i> − 9 = 3<i>x</i> + 5<br><br>What value of <i>x</i> is the solution to the given equation?",
+     "choices": {
+      "A": "−4",
+      "B": "4",
+      "C": "14",
+      "D": "18"
+     },
+     "answer": "C",
+     "explanation": "Choice C is correct. Subtracting 3<i>x</i> from both sides gives <i>x</i> − 9 = 5. Adding 9 to both sides gives <i>x</i> = 14. Choice A is the result of subtracting 9 from 5 instead of adding. Choice B is the result of subtracting 5 from 9. Choice D is the result of adding 9 to 9."
+    },
+    {
+     "id": "math1-02",
+     "number": 2,
+     "type": "mc",
+     "domain": "Problem-Solving and Data Analysis",
+     "skill": "Two-variable data: scatterplots",
+     "difficulty": "easy",
+     "figure": "<svg viewBox=\"0 0 360 260\" role=\"img\" aria-label=\"Scatterplot of daily high temperature and iced drinks sold, with a line of best fit\" style=\"max-width:420px;width:100%;color:inherit;font-family:inherit\"><line x1=\"48.0\" y1=\"14\" x2=\"48.0\" y2=\"220\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"48.0\" y=\"236\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">50</text><line x1=\"107.2\" y1=\"14\" x2=\"107.2\" y2=\"220\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"107.2\" y=\"236\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">60</text><line x1=\"166.4\" y1=\"14\" x2=\"166.4\" y2=\"220\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"166.4\" y=\"236\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">70</text><line x1=\"225.6\" y1=\"14\" x2=\"225.6\" y2=\"220\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"225.6\" y=\"236\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">80</text><line x1=\"284.8\" y1=\"14\" x2=\"284.8\" y2=\"220\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"284.8\" y=\"236\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">90</text><line x1=\"344.0\" y1=\"14\" x2=\"344.0\" y2=\"220\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"344.0\" y=\"236\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">100</text><line x1=\"48\" y1=\"220.0\" x2=\"344\" y2=\"220.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"42\" y=\"224.0\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\">0</text><line x1=\"48\" y1=\"185.7\" x2=\"344\" y2=\"185.7\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"42\" y=\"189.7\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\">40</text><line x1=\"48\" y1=\"151.3\" x2=\"344\" y2=\"151.3\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"42\" y=\"155.3\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\">80</text><line x1=\"48\" y1=\"117.0\" x2=\"344\" y2=\"117.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"42\" y=\"121.0\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\">120</text><line x1=\"48\" y1=\"82.7\" x2=\"344\" y2=\"82.7\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"42\" y=\"86.7\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\">160</text><line x1=\"48\" y1=\"48.3\" x2=\"344\" y2=\"48.3\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"42\" y=\"52.3\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\">200</text><line x1=\"48\" y1=\"14.0\" x2=\"344\" y2=\"14.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"42\" y=\"18.0\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\">240</text><line x1=\"48\" y1=\"220\" x2=\"344\" y2=\"220\" stroke=\"currentColor\"/><line x1=\"48\" y1=\"14\" x2=\"48\" y2=\"220\" stroke=\"currentColor\"/><line x1=\"77.6\" y1=\"185.7\" x2=\"329.2\" y2=\"39.8\" stroke=\"currentColor\" stroke-width=\"1.6\"/><circle cx=\"83.5\" cy=\"175.4\" r=\"3.6\" fill=\"currentColor\"/><circle cx=\"113.1\" cy=\"178.8\" r=\"3.6\" fill=\"currentColor\"/><circle cx=\"130.9\" cy=\"151.3\" r=\"3.6\" fill=\"currentColor\"/><circle cx=\"154.6\" cy=\"147.9\" r=\"3.6\" fill=\"currentColor\"/><circle cx=\"178.2\" cy=\"137.6\" r=\"3.6\" fill=\"currentColor\"/><circle cx=\"196.0\" cy=\"110.1\" r=\"3.6\" fill=\"currentColor\"/><circle cx=\"219.7\" cy=\"113.6\" r=\"3.6\" fill=\"currentColor\"/><circle cx=\"243.4\" cy=\"82.7\" r=\"3.6\" fill=\"currentColor\"/><circle cx=\"273.0\" cy=\"79.2\" r=\"3.6\" fill=\"currentColor\"/><circle cx=\"296.6\" cy=\"56.9\" r=\"3.6\" fill=\"currentColor\"/><circle cx=\"314.4\" cy=\"51.8\" r=\"3.6\" fill=\"currentColor\"/><text x=\"196.0\" y=\"254\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Daily high temperature (°F)</text><text transform=\"translate(13 117.0) rotate(-90)\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Iced drinks sold</text></svg>",
+     "prompt": "The scatterplot shows the daily high temperature, in degrees Fahrenheit (°F), and the number of iced drinks sold at a café on each of 11 days. A line of best fit is also shown. Based on the line of best fit, which of the following is closest to the predicted number of iced drinks sold on a day with a high temperature of 80°F?",
+     "choices": {
+      "A": "100",
+      "B": "120",
+      "C": "140",
+      "D": "160"
+     },
+     "answer": "C",
+     "explanation": "Choice C is correct. The line of best fit passes through about (55, 40) and (95, 200), so it rises about 4 drinks for each increase of 1°F. At 80°F, which is 25°F above 55°F, the line’s value is about 40 + 4(25) = 140. Reading the graph directly also shows the line crossing <i>x</i> = 80 near <i>y</i> = 140. Choice B is close to the value of a single data point near 80°F rather than the line. Choices A and D are too far below and above the line at 80°F."
+    },
+    {
+     "id": "math1-03",
+     "number": 3,
+     "type": "mc",
+     "domain": "Algebra",
+     "skill": "Linear functions",
+     "difficulty": "easy",
+     "prompt": "The graph of <i>y</i> = 5<i>x</i> − 3 in the <i>xy</i>-plane passes through the point (2, <i>k</i>). What is the value of <i>k</i>?",
+     "choices": {
+      "A": "2",
+      "B": "7",
+      "C": "10",
+      "D": "13"
+     },
+     "answer": "B",
+     "explanation": "Choice B is correct. Substituting <i>x</i> = 2 gives <i>k</i> = 5(2) − 3 = 10 − 3 = 7. Choice A is the <i>x</i>-coordinate of the point. Choice C is 5(2) without subtracting 3. Choice D is the result of adding 3 instead of subtracting it."
+    },
+    {
+     "id": "math1-04",
+     "number": 4,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Equivalent expressions",
+     "difficulty": "easy",
+     "prompt": "Which expression is equivalent to (<i>x</i> + 4)(<i>x</i> − 4)?",
+     "choices": {
+      "A": "<i>x</i>² + 16",
+      "B": "<i>x</i>² − 8<i>x</i> − 16",
+      "C": "<i>x</i>² + 8<i>x</i> − 16",
+      "D": "<i>x</i>² − 16"
+     },
+     "answer": "D",
+     "explanation": "Choice D is correct. Multiplying gives <i>x</i>² − 4<i>x</i> + 4<i>x</i> − 16 = <i>x</i>² − 16. This is a difference of squares. Choice A has the wrong sign on the constant. Choices B and C include an <i>x</i>-term, but the <i>x</i>-terms cancel."
+    },
+    {
+     "id": "math1-05",
+     "number": 5,
+     "type": "mc",
+     "domain": "Geometry and Trigonometry",
+     "skill": "Area and perimeter",
+     "difficulty": "easy",
+     "prompt": "A rectangle has a length of 12 centimeters and a perimeter of 40 centimeters. What is the width, in centimeters, of the rectangle?",
+     "choices": {
+      "A": "4",
+      "B": "8",
+      "C": "14",
+      "D": "28"
+     },
+     "answer": "B",
+     "explanation": "Choice B is correct. The perimeter of a rectangle is 2(length) + 2(width), so 40 = 2(12) + 2<i>w</i>. This gives 40 = 24 + 2<i>w</i>, so 2<i>w</i> = 16 and <i>w</i> = 8. Choice C is half of 28. Choice D is 40 − 12, which doesn’t account for both lengths and both widths."
+    },
+    {
+     "id": "math1-06",
+     "number": 6,
+     "type": "mc",
+     "domain": "Algebra",
+     "skill": "Linear equations in two variables",
+     "difficulty": "easy",
+     "prompt": "A plumber charges a fixed fee of $65 plus $48 for each hour of work. Which equation gives the total charge <i>C</i>, in dollars, for a job that takes <i>h</i> hours?",
+     "choices": {
+      "A": "<i>C</i> = 48<i>h</i> + 65",
+      "B": "<i>C</i> = 65<i>h</i> + 48",
+      "C": "<i>C</i> = 113<i>h</i>",
+      "D": "<i>C</i> = 48(<i>h</i> + 65)"
+     },
+     "answer": "A",
+     "explanation": "Choice A is correct. The plumber charges $48 for each of <i>h</i> hours, which is 48<i>h</i> dollars, plus a one-time fee of $65. The total is <i>C</i> = 48<i>h</i> + 65. Choice B switches the hourly rate and the fixed fee. Choice C treats the fixed fee as if it were charged every hour. Choice D multiplies the fixed fee by 48."
+    },
+    {
+     "id": "math1-07",
+     "number": 7,
+     "type": "spr",
+     "domain": "Problem-Solving and Data Analysis",
+     "skill": "One-variable data: mean",
+     "difficulty": "easy",
+     "prompt": "The mean of five numbers is 18. Four of the numbers are 12, 15, 20, and 25. What is the fifth number?",
+     "answer": [
+      "18"
+     ],
+     "explanation": "The correct answer is 18. If the mean of five numbers is 18, their sum is 5(18) = 90. The four given numbers have a sum of 12 + 15 + 20 + 25 = 72. The fifth number is 90 − 72 = 18."
+    },
+    {
+     "id": "math1-08",
+     "number": 8,
+     "type": "mc",
+     "domain": "Algebra",
+     "skill": "Systems of linear equations",
+     "difficulty": "medium",
+     "prompt": "2<i>x</i> + <i>y</i> = 11<br><i>x</i> − <i>y</i> = 1<br><br>The solution to the given system of equations is (<i>x</i>, <i>y</i>). What is the value of <i>x</i> + <i>y</i>?",
+     "choices": {
+      "A": "1",
+      "B": "3",
+      "C": "4",
+      "D": "7"
+     },
+     "answer": "D",
+     "explanation": "Choice D is correct. Adding the two equations eliminates <i>y</i>: 3<i>x</i> = 12, so <i>x</i> = 4. Substituting into <i>x</i> − <i>y</i> = 1 gives <i>y</i> = 3. Therefore <i>x</i> + <i>y</i> = 7. Choice A is the value of <i>x</i> − <i>y</i>. Choice B is the value of <i>y</i>. Choice C is the value of <i>x</i>."
+    },
+    {
+     "id": "math1-09",
+     "number": 9,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear functions",
+     "difficulty": "medium",
+     "prompt": "The function <i>f</i> is defined by <i>f</i>(<i>x</i>) = 2<i>x</i>² − 3<i>x</i> + 1. What is the value of <i>f</i>(−2)?",
+     "choices": {
+      "A": "−1",
+      "B": "3",
+      "C": "11",
+      "D": "15"
+     },
+     "answer": "D",
+     "explanation": "Choice D is correct. <i>f</i>(−2) = 2(−2)² − 3(−2) + 1 = 2(4) + 6 + 1 = 15. Choice A results from evaluating (−2)² as −4 instead of 4. Choice B results from evaluating −3(−2) as −6 instead of 6. Choice C results from not multiplying (−2)² by 2."
+    },
+    {
+     "id": "math1-10",
+     "number": 10,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Exponential functions",
+     "difficulty": "medium",
+     "prompt": "The number of bacteria in a sample <i>t</i> hours after an experiment begins is modeled by the function <i>P</i>(<i>t</i>) = 500(1.08)<sup><i>t</i></sup>. Which statement is the best interpretation of 1.08 in this context?",
+     "choices": {
+      "A": "The number of bacteria increases by 8% each hour.",
+      "B": "The number of bacteria increases by 1.08 each hour.",
+      "C": "The number of bacteria at the start of the experiment is 108.",
+      "D": "The number of bacteria increases by 108% each hour."
+     },
+     "answer": "A",
+     "explanation": "Choice A is correct. In an exponential function of the form <i>P</i>(<i>t</i>) = <i>a</i>(<i>b</i>)<sup><i>t</i></sup>, each increase of 1 in <i>t</i> multiplies the value by <i>b</i>. Multiplying by 1.08 means increasing by 0.08, or 8%, each hour. Choice B describes a linear increase. Choice C is incorrect because the starting number is <i>P</i>(0) = 500. Choice D would require a growth factor of 2.08."
+    },
+    {
+     "id": "math1-11",
+     "number": 11,
+     "type": "spr",
+     "domain": "Geometry and Trigonometry",
+     "skill": "Right triangles and trigonometry",
+     "difficulty": "medium",
+     "prompt": "In right triangle <i>ABC</i>, angle <i>C</i> is a right angle, <i>AB</i> = 26, and <i>BC</i> = 10. What is the value of cos <i>A</i>?",
+     "answer": [
+      "12/13",
+      ".9230",
+      ".9231",
+      "0.923",
+      "0.9230",
+      "0.9231"
+     ],
+     "explanation": "The correct answer is 12/13. Because angle <i>C</i> is the right angle, <i>AB</i> is the hypotenuse. By the Pythagorean theorem, <i>AC</i>² + 10² = 26², so <i>AC</i>² = 676 − 100 = 576 and <i>AC</i> = 24. The cosine of angle <i>A</i> is the length of the side adjacent to <i>A</i> divided by the hypotenuse: cos <i>A</i> = 24/26 = 12/13. Answers of .9230 and .9231 are also accepted."
+    },
+    {
+     "id": "math1-12",
+     "number": 12,
+     "type": "mc",
+     "domain": "Algebra",
+     "skill": "Linear inequalities",
+     "difficulty": "medium",
+     "prompt": "A delivery van can carry a maximum load of 1,200 kilograms, including the driver. The driver weighs 80 kilograms, and each box the van carries weighs 35 kilograms. Which inequality represents the possible numbers of boxes, <i>b</i>, that the van can carry with the driver?",
+     "choices": {
+      "A": "35<i>b</i> + 80 ≤ 1,200",
+      "B": "35<i>b</i> + 80 ≥ 1,200",
+      "C": "80<i>b</i> + 35 ≤ 1,200",
+      "D": "35<i>b</i> ≤ 1,280"
+     },
+     "answer": "A",
+     "explanation": "Choice A is correct. The total load is the weight of the boxes, 35<i>b</i>, plus the driver’s weight, 80. This total can be at most 1,200 kilograms, so 35<i>b</i> + 80 ≤ 1,200. Choice B reverses the inequality, describing loads of at least 1,200 kilograms. Choice C switches the weights of the driver and a box. Choice D adds the driver’s weight to the maximum instead of subtracting it."
+    },
+    {
+     "id": "math1-13",
+     "number": 13,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear equations in one variable",
+     "difficulty": "medium",
+     "prompt": "<i>x</i>² − 2<i>x</i> − 15 = 0<br><br>What are the solutions to the given equation?",
+     "choices": {
+      "A": "−5 and 3",
+      "B": "−3 and 5",
+      "C": "−15 and 1",
+      "D": "−1 and 15"
+     },
+     "answer": "B",
+     "explanation": "Choice B is correct. The expression factors as (<i>x</i> − 5)(<i>x</i> + 3) = 0, so <i>x</i> = 5 or <i>x</i> = −3. Choice A has the signs reversed; it gives the solutions to <i>x</i>² + 2<i>x</i> − 15 = 0. Choices C and D use factors of −15 that don’t add to −2."
+    },
+    {
+     "id": "math1-14",
+     "number": 14,
+     "type": "mc",
+     "domain": "Problem-Solving and Data Analysis",
+     "skill": "Two-way tables and probability",
+     "difficulty": "medium",
+     "table": {
+      "title": "Club Preference by Grade",
+      "headers": [
+       "",
+       "Science club",
+       "Debate club",
+       "Total"
+      ],
+      "rows": [
+       [
+        "Grade 10",
+        "48",
+        "32",
+        "80"
+       ],
+       [
+        "Grade 11",
+        "54",
+        "66",
+        "120"
+       ],
+       [
+        "Total",
+        "102",
+        "98",
+        "200"
+       ]
+      ]
+     },
+     "prompt": "The table shows the results of a survey in which 200 students each chose which of two clubs they would prefer to join. If one of the students who chose debate club is selected at random, what is the probability that the student is in grade 11?",
+     "choices": {
+      "A": "33/100",
+      "B": "49/100",
+      "C": "11/20",
+      "D": "33/49"
+     },
+     "answer": "D",
+     "explanation": "Choice D is correct. A total of 98 students chose debate club, and 66 of them are in grade 11. The probability is 66/98 = 33/49. Choice A is 66/200, the probability that a randomly selected student from all 200 is a grade 11 student who chose debate. Choice B is 98/200, the probability that a randomly selected student chose debate. Choice C is 66/120, the probability that a randomly selected grade 11 student chose debate."
+    },
+    {
+     "id": "math1-15",
+     "number": 15,
+     "type": "spr",
+     "domain": "Algebra",
+     "skill": "Linear equations in two variables",
+     "difficulty": "medium",
+     "prompt": "Line ℓ in the <i>xy</i>-plane passes through the points (−2, 7) and (4, −5). What is the <i>y</i>-coordinate of the <i>y</i>-intercept of line ℓ?",
+     "answer": [
+      "3"
+     ],
+     "explanation": "The correct answer is 3. The slope of line ℓ is (−5 − 7)/(4 − (−2)) = −12/6 = −2. An equation of the line is <i>y</i> = −2<i>x</i> + <i>b</i>. Substituting the point (−2, 7) gives 7 = −2(−2) + <i>b</i>, so 7 = 4 + <i>b</i> and <i>b</i> = 3."
+    },
+    {
+     "id": "math1-16",
+     "number": 16,
+     "type": "mc",
+     "domain": "Geometry and Trigonometry",
+     "skill": "Circles",
+     "difficulty": "medium",
+     "prompt": "<i>x</i>² + <i>y</i>² − 6<i>x</i> + 8<i>y</i> = 11<br><br>The graph of the given equation in the <i>xy</i>-plane is a circle. What is the radius of the circle?",
+     "choices": {
+      "A": "√11",
+      "B": "6",
+      "C": "11",
+      "D": "36"
+     },
+     "answer": "B",
+     "explanation": "Choice B is correct. Completing the square for each variable: <i>x</i>² − 6<i>x</i> + 9 + <i>y</i>² + 8<i>y</i> + 16 = 11 + 9 + 16, which gives (<i>x</i> − 3)² + (<i>y</i> + 4)² = 36. A circle with equation (<i>x</i> − <i>h</i>)² + (<i>y</i> − <i>k</i>)² = <i>r</i>² has radius <i>r</i>, so <i>r</i> = √36 = 6. Choice A doesn’t complete the square. Choice C is the constant in the original equation. Choice D is the square of the radius."
+    },
+    {
+     "id": "math1-17",
+     "number": 17,
+     "type": "mc",
+     "domain": "Algebra",
+     "skill": "Systems of linear equations",
+     "difficulty": "hard",
+     "prompt": "3<i>x</i> − 5<i>y</i> = 8<br><i>kx</i> − 10<i>y</i> = 3<br><br>In the given system of equations, <i>k</i> is a constant. If the system has no solution, what is the value of <i>k</i>?",
+     "choices": {
+      "A": "−6",
+      "B": "3",
+      "C": "6",
+      "D": "16"
+     },
+     "answer": "C",
+     "explanation": "Choice C is correct. A system of two linear equations has no solution when the lines are parallel but distinct, meaning the coefficients of <i>x</i> and <i>y</i> are proportional but the constants are not. The <i>y</i>-coefficient in the second equation, −10, is 2 times the <i>y</i>-coefficient in the first, −5. So <i>k</i> must be 2(3) = 6. Then the second equation would be 6<i>x</i> − 10<i>y</i> = 3, while 2 times the first equation is 6<i>x</i> − 10<i>y</i> = 16, so the lines are parallel and distinct. Choice A has the wrong sign. Choice B would make the lines intersect. Choice D is 2 times the constant 8, not the coefficient 3."
+    },
+    {
+     "id": "math1-18",
+     "number": 18,
+     "type": "spr",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear functions",
+     "difficulty": "medium",
+     "prompt": "The function <i>g</i> is defined by <i>g</i>(<i>x</i>) = (<i>x</i> − 3)(<i>x</i> + 5). The graph of <i>y</i> = <i>g</i>(<i>x</i>) in the <i>xy</i>-plane is a parabola with vertex (<i>h</i>, <i>k</i>). What is the value of <i>k</i>?",
+     "answer": [
+      "-16"
+     ],
+     "explanation": "The correct answer is −16. The graph of <i>g</i> crosses the <i>x</i>-axis at <i>x</i> = 3 and <i>x</i> = −5. A parabola’s vertex lies halfway between its <i>x</i>-intercepts, so <i>h</i> = (3 + (−5))/2 = −1. Then <i>k</i> = <i>g</i>(−1) = (−1 − 3)(−1 + 5) = (−4)(4) = −16."
+    },
+    {
+     "id": "math1-19",
+     "number": 19,
+     "type": "mc",
+     "domain": "Problem-Solving and Data Analysis",
+     "skill": "One-variable data: spread",
+     "difficulty": "hard",
+     "prompt": "Data set X: 10, 12, 14, 16, 18, 20, 22<br>Data set Y: 4, 12, 14, 16, 18, 20, 28<br><br>Which statement correctly compares the means and standard deviations of the two data sets?",
+     "choices": {
+      "A": "The means are equal, and the standard deviation of data set Y is greater.",
+      "B": "The means are equal, and the standard deviation of data set X is greater.",
+      "C": "The mean of data set Y is greater, and the standard deviations are equal.",
+      "D": "The mean of data set X is greater, and the standard deviation of data set Y is greater."
+     },
+     "answer": "A",
+     "explanation": "Choice A is correct. The two data sets are identical except that data set Y has 4 and 28 where data set X has 10 and 22. Both pairs sum to 32, so both data sets have a sum of 112 and a mean of 16. The values 4 and 28 are farther from the mean of 16 than 10 and 22 are, so the values in data set Y are more spread out and data set Y has the greater standard deviation. Choice B reverses the comparison of standard deviations. Choices C and D are incorrect because the means are equal."
+    },
+    {
+     "id": "math1-20",
+     "number": 20,
+     "type": "spr",
+     "domain": "Algebra",
+     "skill": "Linear equations in one variable",
+     "difficulty": "hard",
+     "prompt": "4(<i>x</i> − <i>c</i>) = 2(2<i>x</i> + 9)<br><br>In the given equation, <i>c</i> is a constant. If the equation has infinitely many solutions, what is the value of <i>c</i>?",
+     "answer": [
+      "-9/2",
+      "-4.5"
+     ],
+     "explanation": "The correct answer is −9/2. Expanding both sides gives 4<i>x</i> − 4<i>c</i> = 4<i>x</i> + 18. An equation of this form has infinitely many solutions when both sides are identical, so −4<i>c</i> = 18 and <i>c</i> = −18/4 = −9/2. An answer of −4.5 is also accepted."
+    },
+    {
+     "id": "math1-21",
+     "number": 21,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Quadratic functions",
+     "difficulty": "hard",
+     "prompt": "The quadratic function <i>f</i> has a minimum value of 5 at <i>x</i> = 2, and <i>f</i>(4) = 13. What is the value of <i>f</i>(−1)?",
+     "choices": {
+      "A": "13",
+      "B": "18",
+      "C": "23",
+      "D": "41"
+     },
+     "answer": "C",
+     "explanation": "Choice C is correct. Because <i>f</i> has its minimum value of 5 at <i>x</i> = 2, the vertex is (2, 5), and <i>f</i>(<i>x</i>) = <i>a</i>(<i>x</i> − 2)² + 5 for some positive constant <i>a</i>. Since <i>f</i>(4) = 13, 13 = <i>a</i>(2)² + 5, so 4<i>a</i> = 8 and <i>a</i> = 2. Then <i>f</i>(−1) = 2(−1 − 2)² + 5 = 2(9) + 5 = 23. Choice A is <i>f</i>(0), the value at the point symmetric to (4, 13). Choice B is 2(9), which leaves out the + 5. Choice D results from using <i>a</i> = 4."
+    },
+    {
+     "id": "math1-22",
+     "number": 22,
+     "type": "spr",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear equations in one variable",
+     "difficulty": "hard",
+     "prompt": "<i>x</i>² − <i>kx</i> + 2<i>k</i> = 0<br><br>In the given equation, <i>k</i> is a positive constant. If the equation has exactly one real solution, what is the value of <i>k</i>?",
+     "answer": [
+      "8"
+     ],
+     "explanation": "The correct answer is 8. A quadratic equation <i>ax</i>² + <i>bx</i> + <i>c</i> = 0 has exactly one real solution when its discriminant, <i>b</i>² − 4<i>ac</i>, equals 0. Here, (−<i>k</i>)² − 4(1)(2<i>k</i>) = 0, so <i>k</i>² − 8<i>k</i> = 0 and <i>k</i>(<i>k</i> − 8) = 0. Since <i>k</i> is positive, <i>k</i> = 8."
+    }
+   ]
+  },
+  {
+   "section": "math",
+   "module": 2,
+   "minutes": 35,
+   "questions": [
+    {
+     "id": "math2-01",
+     "number": 1,
+     "type": "mc",
+     "domain": "Algebra",
+     "skill": "Linear equations in one variable",
+     "difficulty": "easy",
+     "prompt": "If <i>x</i>/4 = 7, what is the value of 2<i>x</i>?",
+     "choices": {
+      "A": "14",
+      "B": "28",
+      "C": "56",
+      "D": "112"
+     },
+     "answer": "C",
+     "explanation": "Choice C is correct. Multiplying both sides of <i>x</i>/4 = 7 by 4 gives <i>x</i> = 28, so 2<i>x</i> = 56. Choice A is 2(7). Choice B is the value of <i>x</i>, not 2<i>x</i>. Choice D is 4(28)."
+    },
+    {
+     "id": "math2-02",
+     "number": 2,
+     "type": "mc",
+     "domain": "Problem-Solving and Data Analysis",
+     "skill": "Ratios, rates, and proportions",
+     "difficulty": "easy",
+     "prompt": "A car travels 168 miles using 6 gallons of gasoline. At this rate, how many miles can the car travel using 10 gallons of gasoline?",
+     "choices": {
+      "A": "240",
+      "B": "280",
+      "C": "300",
+      "D": "1,680"
+     },
+     "answer": "B",
+     "explanation": "Choice B is correct. The car travels 168/6 = 28 miles per gallon. Using 10 gallons, it can travel 28(10) = 280 miles. Choice A uses 24 miles per gallon. Choice C uses 30 miles per gallon. Choice D is 168(10), which treats 168 miles as the distance per gallon."
+    },
+    {
+     "id": "math2-03",
+     "number": 3,
+     "type": "spr",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear functions",
+     "difficulty": "easy",
+     "prompt": "The function <i>f</i> is defined by <i>f</i>(<i>x</i>) = <i>x</i>² + 3. What is the value of <i>f</i>(4)?",
+     "answer": [
+      "19"
+     ],
+     "explanation": "The correct answer is 19. Substituting 4 for <i>x</i> gives <i>f</i>(4) = 4² + 3 = 16 + 3 = 19."
+    },
+    {
+     "id": "math2-04",
+     "number": 4,
+     "type": "mc",
+     "domain": "Geometry and Trigonometry",
+     "skill": "Volume",
+     "difficulty": "easy",
+     "prompt": "A right circular cylinder has a radius of 3 inches and a volume of 72π cubic inches. What is the height, in inches, of the cylinder?",
+     "choices": {
+      "A": "4",
+      "B": "8",
+      "C": "12",
+      "D": "24"
+     },
+     "answer": "B",
+     "explanation": "Choice B is correct. The volume of a right circular cylinder is <i>V</i> = π<i>r</i>²<i>h</i>. Substituting gives 72π = π(3)²<i>h</i> = 9π<i>h</i>, so <i>h</i> = 8. Choice A results from using 2π<i>r</i>²<i>h</i> as the volume formula. Choice C results from using 2<i>r</i> = 6 instead of <i>r</i>² = 9. Choice D results from using <i>r</i> = 3 instead of <i>r</i>² = 9."
+    },
+    {
+     "id": "math2-05",
+     "number": 5,
+     "type": "mc",
+     "domain": "Algebra",
+     "skill": "Linear equations in two variables",
+     "difficulty": "easy",
+     "prompt": "Which point lies on the graph of <i>y</i> = −2<i>x</i> + 6 in the <i>xy</i>-plane?",
+     "choices": {
+      "A": "(3, 0)",
+      "B": "(0, −2)",
+      "C": "(1, 8)",
+      "D": "(6, 0)"
+     },
+     "answer": "A",
+     "explanation": "Choice A is correct. Substituting <i>x</i> = 3 gives <i>y</i> = −2(3) + 6 = 0, so (3, 0) lies on the graph. Choice B is incorrect because when <i>x</i> = 0, <i>y</i> = 6. Choice C is incorrect because when <i>x</i> = 1, <i>y</i> = 4. Choice D is incorrect because when <i>x</i> = 6, <i>y</i> = −6."
+    },
+    {
+     "id": "math2-06",
+     "number": 6,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Equivalent expressions",
+     "difficulty": "easy",
+     "prompt": "Which expression is equivalent to 3<i>x</i>(2<i>x</i> − 5) + 4<i>x</i>?",
+     "choices": {
+      "A": "6<i>x</i>² − 15<i>x</i>",
+      "B": "6<i>x</i>² − <i>x</i>",
+      "C": "5<i>x</i>² − 11<i>x</i>",
+      "D": "6<i>x</i>² − 11<i>x</i>"
+     },
+     "answer": "D",
+     "explanation": "Choice D is correct. Distributing gives 6<i>x</i>² − 15<i>x</i> + 4<i>x</i>, and combining like terms gives 6<i>x</i>² − 11<i>x</i>. Choice A leaves out the + 4<i>x</i>. Choice B results from computing 3<i>x</i>(−5) as −5<i>x</i>. Choice C results from adding 3<i>x</i> and 2<i>x</i> instead of multiplying them."
+    },
+    {
+     "id": "math2-07",
+     "number": 7,
+     "type": "spr",
+     "domain": "Algebra",
+     "skill": "Linear equations in one variable",
+     "difficulty": "medium",
+     "prompt": "A gym charges a one-time fee of $35 to join, plus $22 per month. Maya has paid the gym a total of $255 so far, including the joining fee. For how many months has Maya been a member?",
+     "answer": [
+      "10"
+     ],
+     "explanation": "The correct answer is 10. If <i>m</i> is the number of months, then 35 + 22<i>m</i> = 255. Subtracting 35 from both sides gives 22<i>m</i> = 220, so <i>m</i> = 10."
+    },
+    {
+     "id": "math2-08",
+     "number": 8,
+     "type": "mc",
+     "domain": "Problem-Solving and Data Analysis",
+     "skill": "Percentages",
+     "difficulty": "medium",
+     "prompt": "The price of a share of stock increased by 20% on Monday and then decreased by 20% on Tuesday. The price at the end of Tuesday was what percent of the price at the start of Monday?",
+     "choices": {
+      "A": "80%",
+      "B": "96%",
+      "C": "100%",
+      "D": "104%"
+     },
+     "answer": "B",
+     "explanation": "Choice B is correct. If the starting price is <i>p</i>, the price after Monday is 1.2<i>p</i>, and the price after Tuesday is 0.8(1.2<i>p</i>) = 0.96<i>p</i>, which is 96% of the starting price. Choice C assumes the 20% increase and 20% decrease cancel out, but the decrease is applied to a larger amount. Choices A and D don’t correctly combine the two changes."
+    },
+    {
+     "id": "math2-09",
+     "number": 9,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Equivalent expressions",
+     "difficulty": "medium",
+     "prompt": "Which expression is equivalent to (8<i>x</i><sup>6</sup><i>y</i><sup>3</sup>)<sup>1/3</sup>, where <i>x</i> > 0 and <i>y</i> > 0?",
+     "choices": {
+      "A": "2<i>x</i>²<i>y</i>",
+      "B": "2<i>x</i>³<i>y</i>",
+      "C": "8<i>x</i>²<i>y</i>",
+      "D": "(8/3)<i>x</i>²<i>y</i>"
+     },
+     "answer": "A",
+     "explanation": "Choice A is correct. Raising a product to the 1/3 power means taking the cube root of each factor: 8<sup>1/3</sup> = 2, (<i>x</i><sup>6</sup>)<sup>1/3</sup> = <i>x</i><sup>2</sup>, and (<i>y</i><sup>3</sup>)<sup>1/3</sup> = <i>y</i>. The result is 2<i>x</i>²<i>y</i>. Choice B results from subtracting 3 from the exponent 6 instead of dividing by 3. Choice C doesn’t take the cube root of 8. Choice D divides 8 by 3 instead of taking its cube root."
+    },
+    {
+     "id": "math2-10",
+     "number": 10,
+     "type": "mc",
+     "domain": "Geometry and Trigonometry",
+     "skill": "Similar triangles",
+     "difficulty": "medium",
+     "figure": "<svg viewBox=\"0 0 400 190\" role=\"img\" aria-label=\"Triangle PQR with PQ = 6 and QR = 10, and a larger similar triangle STU with ST = 9\" style=\"max-width:440px;width:100%;color:inherit;font-family:inherit\">\n<polygon points=\"20,150 60,50 160,150\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/>\n<text x=\"10\" y=\"166\" font-size=\"13\" fill=\"currentColor\" font-style=\"italic\">P</text><text x=\"54\" y=\"42\" font-size=\"13\" fill=\"currentColor\" font-style=\"italic\">Q</text><text x=\"162\" y=\"166\" font-size=\"13\" fill=\"currentColor\" font-style=\"italic\">R</text>\n<text x=\"26\" y=\"98\" font-size=\"13\" fill=\"currentColor\">6</text><text x=\"114\" y=\"94\" font-size=\"13\" fill=\"currentColor\">10</text>\n<polygon points=\"200,170 260,20 390,170\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/>\n<text x=\"190\" y=\"186\" font-size=\"13\" fill=\"currentColor\" font-style=\"italic\">S</text><text x=\"254\" y=\"14\" font-size=\"13\" fill=\"currentColor\" font-style=\"italic\">T</text><text x=\"390\" y=\"186\" font-size=\"13\" fill=\"currentColor\" font-style=\"italic\">U</text>\n<text x=\"214\" y=\"96\" font-size=\"13\" fill=\"currentColor\">9</text>\n</svg><p style=\"font-size:.85em;margin:.3em 0 0\">Note: Figures not drawn to scale.</p>",
+     "prompt": "Triangle <i>PQR</i> is similar to triangle <i>STU</i>, where <i>P</i>, <i>Q</i>, and <i>R</i> correspond to <i>S</i>, <i>T</i>, and <i>U</i>, respectively. If <i>PQ</i> = 6, <i>QR</i> = 10, and <i>ST</i> = 9, what is the length of <i>TU</i>?",
+     "choices": {
+      "A": "12",
+      "B": "13",
+      "C": "14",
+      "D": "15"
+     },
+     "answer": "D",
+     "explanation": "Choice D is correct. Since the triangles are similar, corresponding sides are proportional. Side <i>ST</i> corresponds to side <i>PQ</i>, so the scale factor is 9/6 = 3/2. Side <i>TU</i> corresponds to side <i>QR</i>, so <i>TU</i> = (3/2)(10) = 15. Choice B results from adding 3 to 10 instead of multiplying by the scale factor. Choices A and C don’t correctly apply the scale factor."
+    },
+    {
+     "id": "math2-11",
+     "number": 11,
+     "type": "mc",
+     "domain": "Algebra",
+     "skill": "Linear functions",
+     "difficulty": "medium",
+     "prompt": "The equation <i>B</i> = 1,850 − 45<i>w</i> gives the remaining balance <i>B</i>, in dollars, on a loan <i>w</i> weeks after a borrower begins making weekly payments. What is the best interpretation of 45 in this context?",
+     "choices": {
+      "A": "The original amount of the loan was $45.",
+      "B": "The loan will be fully repaid after 45 weeks.",
+      "C": "The balance on the loan after 45 weeks will be $1,850.",
+      "D": "The balance on the loan decreases by $45 each week."
+     },
+     "answer": "D",
+     "explanation": "Choice D is correct. In the linear equation <i>B</i> = 1,850 − 45<i>w</i>, the coefficient of <i>w</i> is −45, which means that each increase of 1 week decreases the balance by $45. Choice A is incorrect because the original amount, when <i>w</i> = 0, is $1,850. Choice B is incorrect because 45 is the amount paid each week, not a number of weeks; at $45 per week, the balance reaches $0 after about 41 weeks. Choice C is incorrect because $1,850 is the balance at the start, not after 45 weeks."
+    },
+    {
+     "id": "math2-12",
+     "number": 12,
+     "type": "spr",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear equations in one variable",
+     "difficulty": "medium",
+     "prompt": "<i>x</i>² + 10<i>x</i> = 24<br><br>What is the positive solution to the given equation?",
+     "answer": [
+      "2"
+     ],
+     "explanation": "The correct answer is 2. Subtracting 24 from both sides gives <i>x</i>² + 10<i>x</i> − 24 = 0, which factors as (<i>x</i> + 12)(<i>x</i> − 2) = 0. The solutions are <i>x</i> = −12 and <i>x</i> = 2, and the positive solution is 2."
+    },
+    {
+     "id": "math2-13",
+     "number": 13,
+     "type": "spr",
+     "domain": "Algebra",
+     "skill": "Linear functions",
+     "difficulty": "medium",
+     "prompt": "For the linear function <i>f</i>, <i>f</i>(2) = 11 and <i>f</i>(6) = 23. What is the value of <i>f</i>(10)?",
+     "answer": [
+      "35"
+     ],
+     "explanation": "The correct answer is 35. The slope of <i>f</i> is (23 − 11)/(6 − 2) = 12/4 = 3. From <i>x</i> = 6 to <i>x</i> = 10, the input increases by 4, so the output increases by 3(4) = 12. Therefore, <i>f</i>(10) = 23 + 12 = 35."
+    },
+    {
+     "id": "math2-14",
+     "number": 14,
+     "type": "mc",
+     "domain": "Algebra",
+     "skill": "Systems of linear equations",
+     "difficulty": "medium",
+     "prompt": "A theater sold 300 tickets for a performance. Adult tickets cost $12 each, and student tickets cost $7 each. The theater collected a total of $3,050 from ticket sales. How many adult tickets did the theater sell?",
+     "choices": {
+      "A": "110",
+      "B": "150",
+      "C": "190",
+      "D": "254"
+     },
+     "answer": "C",
+     "explanation": "Choice C is correct. Let <i>a</i> be the number of adult tickets and <i>s</i> the number of student tickets. Then <i>a</i> + <i>s</i> = 300 and 12<i>a</i> + 7<i>s</i> = 3,050. Substituting <i>s</i> = 300 − <i>a</i> gives 12<i>a</i> + 2,100 − 7<i>a</i> = 3,050, so 5<i>a</i> = 950 and <i>a</i> = 190. Choice A is the number of student tickets. Choice B assumes half the tickets were adult tickets. Choice D is 3,050 divided by 12, rounded down, which assumes every ticket sold was an adult ticket."
+    },
+    {
+     "id": "math2-15",
+     "number": 15,
+     "type": "mc",
+     "domain": "Problem-Solving and Data Analysis",
+     "skill": "Inference from sample statistics and margin of error",
+     "difficulty": "medium",
+     "prompt": "A town has 12,000 adult residents. In a survey of 400 adult residents selected at random, 33% said they would use a proposed new bus route. The margin of error for this estimate, at a 95% confidence level, is 4.6 percentage points. Which of the following is the most appropriate conclusion based on the survey?",
+     "choices": {
+      "A": "It is plausible that between 28.4% and 37.6% of all adult residents of the town would use the new bus route.",
+      "B": "Exactly 33% of all adult residents of the town would use the new bus route.",
+      "C": "Between 28.4% and 37.6% of the 400 residents surveyed said they would use the new bus route.",
+      "D": "Surveying a larger random sample of residents would most likely increase the margin of error."
+     },
+     "answer": "A",
+     "explanation": "Choice A is correct. A margin of error describes how far an estimate from a random sample is likely to be from the true value for the whole population. Since 33% − 4.6% = 28.4% and 33% + 4.6% = 37.6%, it is plausible that the true percentage of all adult residents who would use the route is between 28.4% and 37.6%. Choice B is incorrect because a sample estimate is unlikely to match the population value exactly. Choice C is incorrect because the percentage for the 400 people surveyed is known exactly: 33%. Choice D is incorrect because larger random samples tend to produce smaller margins of error, not larger ones."
+    },
+    {
+     "id": "math2-16",
+     "number": 16,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Exponential functions",
+     "difficulty": "hard",
+     "prompt": "The function <i>h</i> is defined by <i>h</i>(<i>x</i>) = <i>a</i>(<i>b</i>)<sup><i>x</i></sup>, where <i>a</i> and <i>b</i> are positive constants. If <i>h</i>(0) = 5 and <i>h</i>(2) = 45, what is the value of <i>h</i>(3)?",
+     "choices": {
+      "A": "65",
+      "B": "90",
+      "C": "135",
+      "D": "225"
+     },
+     "answer": "C",
+     "explanation": "Choice C is correct. Since <i>h</i>(0) = <i>a</i>(<i>b</i>)<sup>0</sup> = <i>a</i>, it follows that <i>a</i> = 5. Then <i>h</i>(2) = 5<i>b</i>² = 45, so <i>b</i>² = 9, and because <i>b</i> is positive, <i>b</i> = 3. Therefore, <i>h</i>(3) = 5(3)³ = 135. Choice A results from treating <i>h</i> as linear, increasing by 20 for each increase of 1 in <i>x</i>. Choice B results from multiplying <i>h</i>(2) by 2 instead of by <i>b</i> = 3. Choice D is 5(45)."
+    },
+    {
+     "id": "math2-17",
+     "number": 17,
+     "type": "mc",
+     "domain": "Geometry and Trigonometry",
+     "skill": "Right triangles and trigonometry",
+     "difficulty": "hard",
+     "prompt": "In triangle <i>XYZ</i>, angle <i>Y</i> is a right angle, and sin <i>X</i> = 3/5. What is the value of tan <i>Z</i>?",
+     "choices": {
+      "A": "3/5",
+      "B": "3/4",
+      "C": "4/5",
+      "D": "4/3"
+     },
+     "answer": "D",
+     "explanation": "Choice D is correct. Since sin <i>X</i> = 3/5, the side opposite angle <i>X</i>, which is <i>YZ</i>, and the hypotenuse <i>XZ</i> are in the ratio 3 : 5. So the sides can be taken as <i>YZ</i> = 3, <i>XZ</i> = 5, and, by the Pythagorean theorem, <i>XY</i> = 4. For angle <i>Z</i>, the opposite side is <i>XY</i> = 4 and the adjacent side is <i>YZ</i> = 3, so tan <i>Z</i> = 4/3. Choice A is sin <i>X</i>. Choice B is tan <i>X</i>. Choice C is sin <i>Z</i>."
+    },
+    {
+     "id": "math2-18",
+     "number": 18,
+     "type": "spr",
+     "domain": "Algebra",
+     "skill": "Linear equations in two variables",
+     "difficulty": "hard",
+     "prompt": "In the <i>xy</i>-plane, line <i>k</i> is perpendicular to the graph of 5<i>x</i> − 2<i>y</i> = 12 and passes through the point (10, 1). What is the <i>y</i>-coordinate of the <i>y</i>-intercept of line <i>k</i>?",
+     "answer": [
+      "5"
+     ],
+     "explanation": "The correct answer is 5. Rewriting 5<i>x</i> − 2<i>y</i> = 12 as <i>y</i> = (5/2)<i>x</i> − 6 shows that its slope is 5/2. Perpendicular lines have slopes that are negative reciprocals, so line <i>k</i> has slope −2/5. Using the point (10, 1): <i>y</i> − 1 = (−2/5)(<i>x</i> − 10), so <i>y</i> = (−2/5)<i>x</i> + 4 + 1 = (−2/5)<i>x</i> + 5. The <i>y</i>-intercept is (0, 5)."
+    },
+    {
+     "id": "math2-19",
+     "number": 19,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Exponential functions",
+     "difficulty": "hard",
+     "prompt": "The population of a town <i>t</i> years after 2020 is modeled by the function <i>P</i>(<i>t</i>) = 1,200(1.5)<sup><i>t</i>/4</sup>. According to the model, by approximately what percent does the population increase each year?",
+     "choices": {
+      "A": "10.7%",
+      "B": "12.5%",
+      "C": "50%",
+      "D": "150%"
+     },
+     "answer": "A",
+     "explanation": "Choice A is correct. The function can be rewritten as <i>P</i>(<i>t</i>) = 1,200(1.5<sup>1/4</sup>)<sup><i>t</i></sup>. Since 1.5<sup>1/4</sup> ≈ 1.107, the population is multiplied by about 1.107 each year, an increase of about 10.7%. Choice B is 50% divided by 4, which treats the growth as if it were linear. Choice C is the percent increase every 4 years, not every year. Choice D mistakes the growth factor 1.5 for a 150% increase."
+    },
+    {
+     "id": "math2-20",
+     "number": 20,
+     "type": "spr",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear equations in one variable",
+     "difficulty": "hard",
+     "prompt": "√(2<i>x</i> + 7) = <i>x</i> − 4<br><br>What is the solution to the given equation?",
+     "answer": [
+      "9"
+     ],
+     "explanation": "The correct answer is 9. Squaring both sides gives 2<i>x</i> + 7 = <i>x</i>² − 8<i>x</i> + 16, so <i>x</i>² − 10<i>x</i> + 9 = 0, which factors as (<i>x</i> − 9)(<i>x</i> − 1) = 0. Checking both values in the original equation: when <i>x</i> = 9, √25 = 5 and 9 − 4 = 5, so 9 is a solution. When <i>x</i> = 1, √9 = 3 but 1 − 4 = −3, so 1 is not a solution. The only solution is 9."
+    },
+    {
+     "id": "math2-21",
+     "number": 21,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Equivalent expressions",
+     "difficulty": "hard",
+     "prompt": "The expression 2<i>x</i>² + <i>kx</i> − 15, where <i>k</i> is a constant, can be rewritten as (2<i>x</i> + 5)(<i>x</i> + <i>m</i>), where <i>m</i> is a constant. What is the value of <i>k</i>?",
+     "choices": {
+      "A": "−11",
+      "B": "−1",
+      "C": "1",
+      "D": "7"
+     },
+     "answer": "B",
+     "explanation": "Choice B is correct. Expanding gives (2<i>x</i> + 5)(<i>x</i> + <i>m</i>) = 2<i>x</i>² + (2<i>m</i> + 5)<i>x</i> + 5<i>m</i>. Matching constant terms, 5<i>m</i> = −15, so <i>m</i> = −3. Then <i>k</i> = 2(−3) + 5 = −1. Choice A results from computing 2<i>m</i> − 5. Choice C has the wrong sign. Choice D results from using <i>m</i> = 1."
+    },
+    {
+     "id": "math2-22",
+     "number": 22,
+     "type": "mc",
+     "domain": "Geometry and Trigonometry",
+     "skill": "Circles",
+     "difficulty": "hard",
+     "prompt": "A circle has center <i>O</i> and a radius of 12. Points <i>A</i> and <i>B</i> lie on the circle, and the length of minor arc <i>AB</i> is 4π. What is the area of the sector formed by radii <i>OA</i> and <i>OB</i> and minor arc <i>AB</i>?",
+     "choices": {
+      "A": "4π",
+      "B": "12π",
+      "C": "24π",
+      "D": "48π"
+     },
+     "answer": "C",
+     "explanation": "Choice C is correct. The circumference of the circle is 2π(12) = 24π, so arc <i>AB</i> is 4π/24π = 1/6 of the circle. The sector’s area is therefore 1/6 of the circle’s area: (1/6)π(12)² = (1/6)(144π) = 24π. Choice A is the arc length. Choice B results from using 1/12 of the circle’s area. Choice D results from using 1/3 of the circle’s area."
+    }
+   ]
+  }
+ ]
+}
