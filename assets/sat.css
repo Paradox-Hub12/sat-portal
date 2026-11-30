@@ -783,3 +783,12 @@ details.guide > summary{border-bottom-color:color-mix(in srgb,var(--h) 18%,var(-
 .facts > div div{background:none;padding:0;border:0;box-shadow:none}
 .side.panel h3{align-self:flex-start;padding:0 2px;background:linear-gradient(transparent 62%,color-mix(in srgb,var(--h) 22%,transparent) 62%)}
 .ttags{display:flex;flex-wrap:wrap;gap:6px;align-items:center;max-width:calc(100% - 30px)}
+.mrp-badge--retake{background:var(--course-tint);color:var(--course-accent-text)}
+/* Best score on a test card, marked with a highlighter */
+.tcard .tscore{display:flex;align-items:baseline;gap:8px;margin:2px 0 0;font-size:.8rem;color:var(--muted)}
+.tcard .tscore b{font:800 1.35rem/1.1 var(--f-display);color:var(--ink);padding:0 5px;font-variant-numeric:tabular-nums;
+  background:linear-gradient(100deg,transparent 2%,color-mix(in srgb,var(--h) 34%,transparent) 4% 94%,transparent 97%) 0 62%/100% 58% no-repeat;transform:rotate(-1.5deg)}
+@media (prefers-reduced-motion:no-preference){
+  .tcard.in .tscore b{animation:nb-mark .7s ease .5s both}
+  @keyframes nb-mark{from{background-size:0% 58%}to{background-size:100% 58%}}
+}

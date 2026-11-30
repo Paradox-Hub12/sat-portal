@@ -365,7 +365,18 @@ const BADGE={
   building:'<span class="mrp-badge mrp-badge--building"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M10.5 2.5l3 3L6 13H3v-3z"/></svg>Being built</span>',
   soon:'<span class="mrp-badge mrp-badge--soon"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="8" cy="8" r="6.5"/><path d="M8 4.5V8l2.5 1.5"/></svg>Coming soon</span>'
 };
-const testTags=(adaptive,first)=>`<span class="ttags">${first||BADGE.avail}<span class="tag">${adaptive?"Adaptive":"Non-adaptive"}</span></span>`;
+BADGE.retake='<span class="mrp-badge mrp-badge--retake"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 8a5 5 0 1 1-1.5-3.5M13 2.5v3h-3"/></svg>Retake</span>';
+BADGE.progress='<span class="mrp-badge mrp-badge--building">In progress</span>';
+// Where a test stands for this browser: in progress, finished before (best score), or not taken yet.
+function testStatus(id){
+  const a=(typeof T!=="undefined"&&T)||store.get("attempt",null);
+  if(a&&a.tid===id&&a.phase!=="done") return {k:"progress"};
+  const best=store.get("hist",[]).filter(h=>h.tid===id).reduce((m,h)=>Math.max(m,h.total||0),0);
+  return best?{k:"retake",best}:{k:"avail"};
+}
+const testTags=(adaptive,id)=>{ const st=id?testStatus(id):{k:"avail"};
+  return `<span class="ttags">${BADGE[st.k]}<span class="tag">${adaptive?"Adaptive":"Non-adaptive"}</span></span>`; };
+const scoreStamp=b=>`<p class="tscore"><span>Best score</span><b>${b}</b></p>`;
 
 /* ---- the 30 skills, by area, in test order. Slugs match lesson files: lessons/<slug>.html ---- */
 const SECTION_NAME={rw:"Reading and Writing",math:"Math"};
@@ -444,12 +455,12 @@ function viewHome(){
 }
 function testCards(){
   return `<div class="tlist">
-      <a class="tcard c1 rise" style="--i:0" href="${PATH.test}"><span class="num" aria-hidden="true">1</span>${testTags(false)}<h3>Full-Length Test 1</h3><p>98 questions · 2 h 14 min</p></a>
-      <a class="tcard c1 rise" style="--i:1" href="${PATH.test}"><span class="num" aria-hidden="true">2</span>${testTags(false)}<h3>Full-Length Test 2</h3><p>98 questions · 2 h 14 min</p></a>
-      <a class="tcard c1 rise" style="--i:2" href="${PATH.test}"><span class="num" aria-hidden="true">3</span>${testTags(false)}<h3>Full-Length Test 3</h3><p>98 questions · 2 h 14 min</p></a>
-      <a class="tcard c4 rise" style="--i:3" href="${PATH.test}"><span class="num" aria-hidden="true">1</span>${testTags(true)}<h3>Adaptive Test 1</h3><p>The second module of each section changes with your answers</p></a>
-      <a class="tcard c4 rise" style="--i:4" href="${PATH.test}"><span class="num" aria-hidden="true">2</span>${testTags(true)}<h3>Adaptive Test 2</h3><p>The second module of each section changes with your answers</p></a>
-      <a class="tcard c4 rise" style="--i:5" href="${PATH.test}"><span class="num" aria-hidden="true">3</span>${testTags(true)}<h3>Adaptive Test 3</h3><p>The second module of each section changes with your answers</p></a>
+      <a class="tcard c1 rise" style="--i:0" href="${PATH.test}"><span class="num" aria-hidden="true">1</span>${testTags(false,"free-test-1")}<h3>Full-Length Test 1</h3><p>98 questions · 2 h 14 min</p>${testStatus("free-test-1").best?scoreStamp(testStatus("free-test-1").best):""}</a>
+      <a class="tcard c1 rise" style="--i:1" href="${PATH.test}"><span class="num" aria-hidden="true">2</span>${testTags(false,"free-test-2")}<h3>Full-Length Test 2</h3><p>98 questions · 2 h 14 min</p>${testStatus("free-test-2").best?scoreStamp(testStatus("free-test-2").best):""}</a>
+      <a class="tcard c1 rise" style="--i:2" href="${PATH.test}"><span class="num" aria-hidden="true">3</span>${testTags(false,"free-test-3")}<h3>Full-Length Test 3</h3><p>98 questions · 2 h 14 min</p>${testStatus("free-test-3").best?scoreStamp(testStatus("free-test-3").best):""}</a>
+      <a class="tcard c4 rise" style="--i:3" href="${PATH.test}"><span class="num" aria-hidden="true">1</span>${testTags(true,"adaptive-test-1")}<h3>Adaptive Test 1</h3><p>The second module of each section changes with your answers</p>${testStatus("adaptive-test-1").best?scoreStamp(testStatus("adaptive-test-1").best):""}</a>
+      <a class="tcard c4 rise" style="--i:4" href="${PATH.test}"><span class="num" aria-hidden="true">2</span>${testTags(true,"adaptive-test-2")}<h3>Adaptive Test 2</h3><p>The second module of each section changes with your answers</p>${testStatus("adaptive-test-2").best?scoreStamp(testStatus("adaptive-test-2").best):""}</a>
+      <a class="tcard c4 rise" style="--i:5" href="${PATH.test}"><span class="num" aria-hidden="true">3</span>${testTags(true,"adaptive-test-3")}<h3>Adaptive Test 3</h3><p>The second module of each section changes with your answers</p>${testStatus("adaptive-test-3").best?scoreStamp(testStatus("adaptive-test-3").best):""}</a>
     </div>`;
 }
 
@@ -754,13 +765,13 @@ function viewTestIntro(){
     return `<article class="tcard tmini ${t.adaptive?"c4":"c1"} rise" style="--i:${i}" id="t-${t.id}">
       <svg class="scribble" aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">${DOODLE[(+n-1)%DOODLE.length]}</svg>
       <span class="num" aria-hidden="true">${n}</span>
-      ${testTags(!!t.adaptive, mine?`<span class="mrp-badge mrp-badge--building">In progress</span>`:"")}
+      ${testTags(!!t.adaptive, t.id)}
       <h3><span class="hl">${t.name}</span></h3>
       <p>98 questions · 2 h 14 min${t.note?`<br>${t.note}`:""}</p>
-      ${mine?`<p class="tprog">${tmodName(T.mi)}, question ${T.qi+1}</p>`:b?`<p class="tprog">Your best: <b>${b}</b></p>`:""}
+      ${mine?`<p class="tprog">${tmodName(T.mi)}, question ${T.qi+1}</p>`:b?scoreStamp(b):""}
       <div class="tgo">${mine
         ? `<button class="btn pencil sm" data-resume="${t.id}">Resume</button><button class="btn ghost sm" data-restart="${t.id}">Start over</button>`
-        : `<button class="btn pencil sm" data-start="${t.id}" aria-label="Start ${t.name}">Start</button>`}</div>
+        : `<button class="btn pencil sm" data-start="${t.id}" aria-label="${b?"Retake":"Start"} ${t.name}">${b?"Retake":"Start"}</button>`}</div>
       <div class="confirm" data-ask="${t.id}" hidden><p>${mine?"Start over? Your answers in the test you started will be cleared.":inProgress?`You have ${tname(T.tid)} in progress. Starting this test will clear it.`:""}</p><div class="row"><button class="btn sm" data-yes="${t.id}">${mine?"Yes, start over":"Yes, start"}</button><button class="btn ghost sm" data-no="${t.id}">${mine?"Keep my progress":"Cancel"}</button></div></div>
     </article>`; };
   const group=(adaptive,id,title,intro)=>{ const ts=FULL_TESTS.filter(t=>!!t.adaptive===adaptive);
