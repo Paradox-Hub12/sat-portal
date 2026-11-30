@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kalam:wght@700&family=Lexend:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=JetBrains+Mono:wght@500;700&display=swap">
-<link rel="stylesheet" href="/assets/sat.css?v=23d7b42800">
+<link rel="stylesheet" href="/assets/sat.css?v=c3bb2afa08">
 <script>(function(){try{var r=document.documentElement,m=localStorage.getItem("sat-mode"),a=localStorage.getItem("sat-accent");if(m==="dark"||m==="light")r.setAttribute("data-theme",m);var A={blue:["#1d4ed8","#e7eefd","#8fb0ff","#1b2742"],teal:["#0f766e","#dcf3f0","#5eead4","#13302f"],violet:["#6d28d9","#efe8fd","#b9a4fb","#272044"],green:["#15803d","#e2f4e7","#6ee79a","#15301f"],rose:["#be123c","#fde7ec","#fb8aa0","#391a24"],orange:["#c2410c","#fdeadf","#fda36b","#3a2416"]},c=A[a];if(!c)return;var d=m==="dark"||(m!=="light"&&matchMedia("(prefers-color-scheme: dark)").matches),s=r.style;s.setProperty("--course-accent",d?c[2]:c[0]);s.setProperty("--course-accent-text",d?c[2]:c[0]);s.setProperty("--course-tint",d?c[3]:c[1]);s.setProperty("--course-on-accent",d?"#0b1020":"#ffffff")}catch(e){}})();</script>
 <noscript><style>.rise{opacity:1!important;transform:none!important}</style></noscript>
 </head>
@@ -61,55 +61,76 @@
 <main class="wrap" id="app" tabindex="-1"><div class="stack">
     <span class="eyebrow">Practice tests</span><h1>Full-length practice tests</h1>
     <p class="lead">Each test follows the format of the digital SAT: two sections, two timed modules in each, and a 10-minute break in the middle. You get an estimated score and an explanation for every question when you finish.</p>
-    <div class="panel stack" style="gap:14px" id="t-free-test-1">
-      <div class="row" style="justify-content:space-between;align-items:flex-start">
-        <div class="stack" style="gap:6px"><span class="row" style="gap:6px"><span class="mrp-badge mrp-badge--open"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="8" cy="8" r="6.5"></circle><path d="M5 8.2l2 2 4-4.2" stroke-linecap="round"></path></svg>Open now</span></span><h2>Free Full-Length Test 1</h2><p class="note" style="color:var(--ink);max-width:60ch">98 original questions in the digital SAT format, with an explanation for every question. Both modules in each section mix easy, medium and hard questions.</p></div>
-        <div class="row"><button class="btn pencil" data-start="free-test-1">Start the test</button></div>
-      </div>
-      <div class="confirm" data-ask="free-test-1" hidden=""><p></p><div class="row"><button class="btn sm" data-yes="free-test-1">Yes, start this test</button><button class="btn ghost sm" data-no="free-test-1">Cancel</button></div></div>
+    <section class="stack tgroup" style="gap:12px" aria-labelledby="sec-linear">
+      <div class="tg-head"><h2 id="sec-linear">Non-adaptive tests</h2><span class="tg-count">3 tests</span></div>
+      <p class="note" style="max-width:68ch">Every module mixes easy, medium and hard questions, so everyone gets the same test. A good place to get your first score.</p>
+      <div class="tgrid"><article class="tcard tmini c1 rise" style="--i:0" id="t-free-test-1">
+      <svg class="scribble" aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22c6-10 12-10 16 0s10 10 16 0"></path></svg>
+      <span class="num" aria-hidden="true">1</span>
+      <span class="mrp-badge mrp-badge--open"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="8" cy="8" r="6.5"></circle><path d="M5 8.2l2 2 4-4.2" stroke-linecap="round"></path></svg>Open now</span>
+      <h3><span class="hl">Free Full-Length Test 1</span></h3>
+      <p>98 questions · 2 h 14 min</p>
       
-    </div><div class="panel stack" style="gap:14px" id="t-free-test-2">
-      <div class="row" style="justify-content:space-between;align-items:flex-start">
-        <div class="stack" style="gap:6px"><span class="row" style="gap:6px"><span class="mrp-badge mrp-badge--open"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="8" cy="8" r="6.5"></circle><path d="M5 8.2l2 2 4-4.2" stroke-linecap="round"></path></svg>Open now</span></span><h2>Free Full-Length Test 2</h2><p class="note" style="color:var(--ink);max-width:60ch">98 new original questions in the digital SAT format, with an explanation for every question. Both modules in each section mix easy, medium and hard questions.</p></div>
-        <div class="row"><button class="btn pencil" data-start="free-test-2">Start the test</button></div>
-      </div>
-      <div class="confirm" data-ask="free-test-2" hidden=""><p></p><div class="row"><button class="btn sm" data-yes="free-test-2">Yes, start this test</button><button class="btn ghost sm" data-no="free-test-2">Cancel</button></div></div>
+      <div class="tgo"><button class="btn pencil sm" data-start="free-test-1" aria-label="Start Free Full-Length Test 1">Start</button></div>
+      <div class="confirm" data-ask="free-test-1" hidden=""><p></p><div class="row"><button class="btn sm" data-yes="free-test-1">Yes, start</button><button class="btn ghost sm" data-no="free-test-1">Cancel</button></div></div>
+    </article><article class="tcard tmini c1 rise" style="--i:1" id="t-free-test-2">
+      <svg class="scribble" aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 20l6 6 14-16"></path></svg>
+      <span class="num" aria-hidden="true">2</span>
+      <span class="mrp-badge mrp-badge--open"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="8" cy="8" r="6.5"></circle><path d="M5 8.2l2 2 4-4.2" stroke-linecap="round"></path></svg>Open now</span>
+      <h3><span class="hl">Free Full-Length Test 2</span></h3>
+      <p>98 questions · 2 h 14 min</p>
       
-    </div><div class="panel stack" style="gap:14px" id="t-free-test-3">
-      <div class="row" style="justify-content:space-between;align-items:flex-start">
-        <div class="stack" style="gap:6px"><span class="row" style="gap:6px"><span class="mrp-badge mrp-badge--open"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="8" cy="8" r="6.5"></circle><path d="M5 8.2l2 2 4-4.2" stroke-linecap="round"></path></svg>Open now</span></span><h2>Free Full-Length Test 3</h2><p class="note" style="color:var(--ink);max-width:60ch">98 more original questions in the digital SAT format, with an explanation for every question. A little tougher than Tests 1 and 2.</p></div>
-        <div class="row"><button class="btn pencil" data-start="free-test-3">Start the test</button></div>
-      </div>
-      <div class="confirm" data-ask="free-test-3" hidden=""><p></p><div class="row"><button class="btn sm" data-yes="free-test-3">Yes, start this test</button><button class="btn ghost sm" data-no="free-test-3">Cancel</button></div></div>
+      <div class="tgo"><button class="btn pencil sm" data-start="free-test-2" aria-label="Start Free Full-Length Test 2">Start</button></div>
+      <div class="confirm" data-ask="free-test-2" hidden=""><p></p><div class="row"><button class="btn sm" data-yes="free-test-2">Yes, start</button><button class="btn ghost sm" data-no="free-test-2">Cancel</button></div></div>
+    </article><article class="tcard tmini c1 rise" style="--i:2" id="t-free-test-3">
+      <svg class="scribble" aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8h22M6 16h16M6 24h20"></path></svg>
+      <span class="num" aria-hidden="true">3</span>
+      <span class="mrp-badge mrp-badge--open"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="8" cy="8" r="6.5"></circle><path d="M5 8.2l2 2 4-4.2" stroke-linecap="round"></path></svg>Open now</span>
+      <h3><span class="hl">Free Full-Length Test 3</span></h3>
+      <p>98 questions · 2 h 14 min<br>A little tougher</p>
       
-    </div><div class="panel stack" style="gap:14px" id="t-adaptive-test-1">
-      <div class="row" style="justify-content:space-between;align-items:flex-start">
-        <div class="stack" style="gap:6px"><span class="row" style="gap:6px"><span class="mrp-badge mrp-badge--open"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="8" cy="8" r="6.5"></circle><path d="M5 8.2l2 2 4-4.2" stroke-linecap="round"></path></svg>Open now</span><span class="tag">Adaptive</span></span><h2>Adaptive Full-Length Test 1</h2><p class="note" style="color:var(--ink);max-width:60ch">Adapts like the real SAT. How you do in Module 1 of each section decides whether Module 2 is easier or harder, and the harder path is the only way to the top scores.</p></div>
-        <div class="row"><button class="btn pencil" data-start="adaptive-test-1">Start the test</button></div>
-      </div>
-      <div class="confirm" data-ask="adaptive-test-1" hidden=""><p></p><div class="row"><button class="btn sm" data-yes="adaptive-test-1">Yes, start this test</button><button class="btn ghost sm" data-no="adaptive-test-1">Cancel</button></div></div>
+      <div class="tgo"><button class="btn pencil sm" data-start="free-test-3" aria-label="Start Free Full-Length Test 3">Start</button></div>
+      <div class="confirm" data-ask="free-test-3" hidden=""><p></p><div class="row"><button class="btn sm" data-yes="free-test-3">Yes, start</button><button class="btn ghost sm" data-no="free-test-3">Cancel</button></div></div>
+    </article><div class="tcard tmore" aria-hidden="true"><span>More tests on the way</span></div></div>
+    </section>
+    <section class="stack tgroup" style="gap:12px" aria-labelledby="sec-adaptive">
+      <div class="tg-head"><h2 id="sec-adaptive">Adaptive tests</h2><span class="tg-count">3 tests</span></div>
+      <p class="note" style="max-width:68ch">These adapt like the real SAT. How you do in Module 1 of each section decides whether Module 2 is easier or harder, and the harder path is the only way to the top scores.</p>
+      <div class="tgrid"><article class="tcard tmini c4 rise" style="--i:0" id="t-adaptive-test-1">
+      <svg class="scribble" aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22c6-10 12-10 16 0s10 10 16 0"></path></svg>
+      <span class="num" aria-hidden="true">1</span>
+      <span class="mrp-badge mrp-badge--open"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="8" cy="8" r="6.5"></circle><path d="M5 8.2l2 2 4-4.2" stroke-linecap="round"></path></svg>Open now</span>
+      <h3><span class="hl">Adaptive Full-Length Test 1</span></h3>
+      <p>98 questions · 2 h 14 min</p>
       
-    </div><div class="panel stack" style="gap:14px" id="t-adaptive-test-2">
-      <div class="row" style="justify-content:space-between;align-items:flex-start">
-        <div class="stack" style="gap:6px"><span class="row" style="gap:6px"><span class="mrp-badge mrp-badge--open"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="8" cy="8" r="6.5"></circle><path d="M5 8.2l2 2 4-4.2" stroke-linecap="round"></path></svg>Open now</span><span class="tag">Adaptive</span></span><h2>Adaptive Full-Length Test 2</h2><p class="note" style="color:var(--ink);max-width:60ch">A second adaptive test with all new questions. Module 1 of each section decides whether Module 2 is easier or harder, just like the real SAT.</p></div>
-        <div class="row"><button class="btn pencil" data-start="adaptive-test-2">Start the test</button></div>
-      </div>
-      <div class="confirm" data-ask="adaptive-test-2" hidden=""><p></p><div class="row"><button class="btn sm" data-yes="adaptive-test-2">Yes, start this test</button><button class="btn ghost sm" data-no="adaptive-test-2">Cancel</button></div></div>
+      <div class="tgo"><button class="btn pencil sm" data-start="adaptive-test-1" aria-label="Start Adaptive Full-Length Test 1">Start</button></div>
+      <div class="confirm" data-ask="adaptive-test-1" hidden=""><p></p><div class="row"><button class="btn sm" data-yes="adaptive-test-1">Yes, start</button><button class="btn ghost sm" data-no="adaptive-test-1">Cancel</button></div></div>
+    </article><article class="tcard tmini c4 rise" style="--i:1" id="t-adaptive-test-2">
+      <svg class="scribble" aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 20l6 6 14-16"></path></svg>
+      <span class="num" aria-hidden="true">2</span>
+      <span class="mrp-badge mrp-badge--open"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="8" cy="8" r="6.5"></circle><path d="M5 8.2l2 2 4-4.2" stroke-linecap="round"></path></svg>Open now</span>
+      <h3><span class="hl">Adaptive Full-Length Test 2</span></h3>
+      <p>98 questions · 2 h 14 min</p>
       
-    </div><div class="panel stack" style="gap:14px" id="t-adaptive-test-3">
-      <div class="row" style="justify-content:space-between;align-items:flex-start">
-        <div class="stack" style="gap:6px"><span class="row" style="gap:6px"><span class="mrp-badge mrp-badge--open"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="8" cy="8" r="6.5"></circle><path d="M5 8.2l2 2 4-4.2" stroke-linecap="round"></path></svg>Open now</span><span class="tag">Adaptive</span></span><h2>Adaptive Full-Length Test 3</h2><p class="note" style="color:var(--ink);max-width:60ch">A third adaptive test with all new questions and a tougher harder Module 2. Module 1 of each section decides which Module 2 you get.</p></div>
-        <div class="row"><button class="btn pencil" data-start="adaptive-test-3">Start the test</button></div>
-      </div>
-      <div class="confirm" data-ask="adaptive-test-3" hidden=""><p></p><div class="row"><button class="btn sm" data-yes="adaptive-test-3">Yes, start this test</button><button class="btn ghost sm" data-no="adaptive-test-3">Cancel</button></div></div>
+      <div class="tgo"><button class="btn pencil sm" data-start="adaptive-test-2" aria-label="Start Adaptive Full-Length Test 2">Start</button></div>
+      <div class="confirm" data-ask="adaptive-test-2" hidden=""><p></p><div class="row"><button class="btn sm" data-yes="adaptive-test-2">Yes, start</button><button class="btn ghost sm" data-no="adaptive-test-2">Cancel</button></div></div>
+    </article><article class="tcard tmini c4 rise" style="--i:2" id="t-adaptive-test-3">
+      <svg class="scribble" aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8h22M6 16h16M6 24h20"></path></svg>
+      <span class="num" aria-hidden="true">3</span>
+      <span class="mrp-badge mrp-badge--open"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="8" cy="8" r="6.5"></circle><path d="M5 8.2l2 2 4-4.2" stroke-linecap="round"></path></svg>Open now</span>
+      <h3><span class="hl">Adaptive Full-Length Test 3</span></h3>
+      <p>98 questions · 2 h 14 min<br>Tougher harder module</p>
       
-    </div>
-    <div class="panel stack" style="gap:10px">
+      <div class="tgo"><button class="btn pencil sm" data-start="adaptive-test-3" aria-label="Start Adaptive Full-Length Test 3">Start</button></div>
+      <div class="confirm" data-ask="adaptive-test-3" hidden=""><p></p><div class="row"><button class="btn sm" data-yes="adaptive-test-3">Yes, start</button><button class="btn ghost sm" data-no="adaptive-test-3">Cancel</button></div></div>
+    </article><div class="tcard tmore" aria-hidden="true"><span>More tests on the way</span></div></div>
+    </section>
+    <div class="panel nb stack" style="gap:10px">
       <h3>Every test has the same plan</h3>
       <div class="plan"><div class=""><b>Reading and Writing</b><span>Module 1</span><span>27 questions</span><span class="tm">32 min</span></div><div class=""><b>Reading and Writing</b><span>Module 2</span><span>27 questions</span><span class="tm">32 min</span></div><div class="brk"><b>Break</b><span></span><span>Optional</span><span class="tm">10 min</span></div><div class=""><b>Math</b><span>Module 1</span><span>22 questions</span><span class="tm">35 min</span></div><div class=""><b>Math</b><span>Module 2</span><span>22 questions</span><span class="tm">35 min</span></div></div>
       <p class="note">About 2 hours 14 minutes of testing time, plus the break.</p>
     </div>
-    <div class="panel stack" style="gap:10px">
+    <div class="panel nb stack" style="gap:10px">
       <h3>How the tests work</h3>
       <ul style="margin:0;padding-left:1.2em;display:flex;flex-direction:column;gap:6px">
         <li>Each module has its own timer. When time runs out, the module ends and your answers are saved. You'll get a warning when 5 minutes are left.</li>
@@ -147,6 +168,6 @@
   </div>
 </footer>
 
-<script src="/assets/sat.js?v=09ed3a0825" defer></script>
+<script src="/assets/sat.js?v=8e820dff94" defer></script>
 </body>
 </html>
