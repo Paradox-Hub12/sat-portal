@@ -629,6 +629,14 @@ div.choice{cursor:default}
 .move[disabled]{cursor:default}
 .stage2{display:flex;flex-direction:column;gap:10px}
 @media (max-width:520px){.tip{flex-direction:column;gap:4px}}
+
+/* Notebook style (matches the site's cards) */
+.card{--h:var(--course-accent-text);position:relative;isolation:isolate;border:1.5px solid color-mix(in srgb,var(--h) 26%,var(--line));border-radius:16px;
+  background:color-mix(in srgb,var(--course-surface-raised) 94%,#fff1bf);
+  background-image:linear-gradient(to right,transparent 30px,color-mix(in srgb,#e0607e 34%,transparent) 30px 31.5px,transparent 31.5px);
+  box-shadow:4px 4px 0 color-mix(in srgb,var(--h) 16%,transparent);padding-left:clamp(44px,6vw,52px)}
+.card .choice{background:var(--course-surface-raised)}
+.head h1{align-self:flex-start;padding:0 4px;background:linear-gradient(transparent 66%,color-mix(in srgb,var(--h,var(--course-accent-text)) 18%,transparent) 66%)}
 </style>
 </head>
 <body>

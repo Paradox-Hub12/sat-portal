@@ -678,3 +678,108 @@ details.guide .prose{padding:16px 0 20px}
 }
 
 .stack > .tag{align-self:flex-start}
+
+/* ===== Notebook style for the rest of the site =====
+   Same paper, highlighter and offset shadow as the home cards (above).
+   Content cards get the full look; anything inside a timed test stays plain and calm. */
+.area,.skills,.qcard,.side.panel,details.guide,.worked,.pcalc,.facts,.panel.nb{
+  --h:var(--course-accent-text);
+  --nb-paper:color-mix(in srgb,var(--course-surface-raised) 93%,#fff1bf);
+  --nb-rule:color-mix(in srgb,var(--course-ink) 6%,transparent);
+  --nb-margin:color-mix(in srgb,#e0607e 38%,transparent)}
+@supports (color:oklch(from red l c h)){
+  .area.c2,.qcard.c2{--h:oklch(from var(--course-accent-text) l c calc(h + 55))}
+}
+.area,.skills,.qcard,.side.panel,details.guide,.worked,.pcalc,.tcard.review,.panel.nb{
+  position:relative;isolation:isolate;background:var(--nb-paper);
+  border:1.5px solid color-mix(in srgb,var(--h) 26%,var(--line));
+  box-shadow:4px 4px 0 color-mix(in srgb,var(--h) 18%,transparent)}
+/* ruled lines: cards made for reading short text, not for passages */
+.area,.skills,.side.panel,.pcalc,.tcard.review{background-image:repeating-linear-gradient(to bottom,transparent 0 27px,var(--nb-rule) 27px 28px);background-position:0 14px}
+/* red margin line, like a school notebook */
+.skills,.qcard,.side.panel{background-image:linear-gradient(to right,transparent 30px,var(--nb-margin) 30px 31.5px,transparent 31.5px),repeating-linear-gradient(to bottom,transparent 0 27px,var(--nb-rule) 27px 28px)}
+.qcard{background-image:linear-gradient(to right,transparent 30px,var(--nb-margin) 30px 31.5px,transparent 31.5px)}
+
+/* Study: area cards */
+.area{border-radius:16px;overflow:hidden;padding-right:84px}
+.area h3{align-self:flex-start;padding:0 2px;background:linear-gradient(transparent 62%,color-mix(in srgb,var(--h) 22%,transparent) 62%)}
+.area .pct{position:absolute;right:14px;bottom:14px;font:700 .74rem var(--f-display);color:var(--h);border:1.5px solid color-mix(in srgb,var(--h) 45%,transparent);border-radius:99px;padding:2px 9px;transform:rotate(-4deg);background:var(--nb-paper)}
+.area .meta{color:var(--h)}
+.area .meta i{display:inline-block;font-style:normal}
+.area .scribble{position:absolute;right:16px;top:16px;width:48px;color:color-mix(in srgb,var(--h) 50%,transparent);pointer-events:none}
+.area:hover{border-color:color-mix(in srgb,var(--h) 55%,var(--line))}
+.area:focus-visible{outline:3px solid var(--h);outline-offset:3px}
+
+/* Area page: skills list is one notebook page, numbered in the margin */
+.skills{border-radius:14px;counter-reset:sk}
+.sk{counter-increment:sk;padding-left:48px;position:relative;border-top-color:color-mix(in srgb,var(--h) 14%,var(--line))}
+.sk::before{content:counter(sk);position:absolute;left:0;width:30px;top:16px;text-align:center;font:700 .85rem var(--f-display);color:var(--h);opacity:.7}
+.sk .nm{align-self:start}
+.tcard.review{border-radius:14px}
+.tcard.review h3{width:fit-content;padding:0 2px;background:linear-gradient(transparent 62%,color-mix(in srgb,var(--h) 22%,transparent) 62%)}
+details.guide{border-radius:14px}
+details.guide > summary{border-bottom-color:color-mix(in srgb,var(--h) 18%,var(--line))}
+.worked{border-radius:12px;box-shadow:3px 3px 0 color-mix(in srgb,var(--h) 14%,transparent)}
+
+/* Practice question cards (study pages): paper with a margin, number in the margin */
+#pq{counter-reset:pq}
+.qcard{counter-increment:pq;border-radius:14px;padding-left:48px}
+.qcard::before{content:counter(pq);position:absolute;left:0;top:20px;width:30px;text-align:center;font:800 .95rem var(--f-display);color:var(--h)}
+.qcard .tag{background:none;padding:0 2px;border-radius:0;color:var(--h);background:linear-gradient(transparent 58%,color-mix(in srgb,var(--h) 20%,transparent) 58%)}
+.qcard .choice .opt{background:var(--course-surface-raised)}
+.verdict.ok::before{content:"";display:inline-block;width:18px;height:12px;margin-right:6px;border:solid currentColor;border-width:0 0 3px 3px;transform:rotate(-45deg) translate(2px,-2px)}
+
+/* SAT guide */
+.facts{gap:12px;background:none;border:0;overflow:visible}
+.facts > div{position:relative;background:var(--nb-paper);border:1.5px solid color-mix(in srgb,var(--h) 26%,var(--line));border-radius:12px!important;box-shadow:3px 3px 0 color-mix(in srgb,var(--h) 16%,transparent)}
+.facts .n{display:inline-block;padding:0 2px;background:linear-gradient(transparent 60%,color-mix(in srgb,var(--h) 24%,transparent) 60%)}
+.side.panel{padding-left:46px;border-radius:14px}
+.skill h3{align-self:flex-start}
+
+/* Calculator: a card taped onto the page */
+.pcalc{border-radius:14px;margin-top:10px}
+.pcalc::before{content:"";position:absolute;top:-11px;left:50%;width:84px;height:22px;transform:translateX(-50%) rotate(-3deg);background:color-mix(in srgb,var(--h) 22%,transparent);border-radius:3px}
+
+/* Practice tests: two groups of small cards that fit 10 each */
+.tg-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.tg-head h2{padding:0 3px;background:linear-gradient(transparent 62%,color-mix(in srgb,var(--course-accent-text) 20%,transparent) 62%)}
+#sec-adaptive{--hx:1}
+.tg-count{font-size:.82rem;color:var(--muted);font-weight:600}
+.tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(205px,1fr));gap:16px}
+.tmini{padding:16px 16px 14px;gap:6px;min-height:190px}
+.tmini h3{font-size:1rem;max-width:calc(100% - 34px);background:none!important;padding:0}
+.tmini h3 .hl{padding:0 2px;-webkit-box-decoration-break:clone;box-decoration-break:clone;background:linear-gradient(transparent 62%,color-mix(in srgb,var(--h) 22%,transparent) 62%)}
+.panel.nb{border-radius:16px}
+.panel.nb h3{align-self:flex-start;padding:0 2px;background:linear-gradient(transparent 62%,color-mix(in srgb,var(--h) 22%,transparent) 62%)}
+.panel.nb .plan{background:var(--course-surface-raised)}
+.tmini p{font-size:.82rem}
+.tmini .num{font-size:1.6rem;opacity:.35;right:12px;top:6px}
+.tmini .scribble{position:absolute;right:10px;bottom:10px;width:26px;color:color-mix(in srgb,var(--h) 35%,transparent);pointer-events:none}
+.tmini .tprog{color:var(--ink);font-weight:500}
+.tmini .tgo{margin-top:auto;padding-top:6px;display:flex;gap:6px;flex-wrap:wrap}
+.tmini .confirm{font-size:.82rem;padding:10px}
+.tmini .confirm:not([hidden]) ~ *{display:none}
+.tmore{display:flex;align-items:center;justify-content:center;min-height:190px;border:2px dashed color-mix(in srgb,var(--course-ink) 16%,transparent);border-radius:14px;color:var(--muted);font-size:.85rem;text-align:center;padding:16px}
+@media (max-width:520px){ .tgrid{grid-template-columns:1fr 1fr;gap:12px} .tmini{min-height:0} .tmore{min-height:120px} }
+
+/* Inside a timed test: only a touch of the notebook, so nothing distracts */
+.exam-body .right{background:color-mix(in srgb,var(--course-surface-raised) 96%,#fff1bf)}
+.qnum .n{background:none;color:var(--ink);padding:0 6px;border-radius:0;font-family:var(--f-display);font-size:1.05rem;background:linear-gradient(transparent 55%,color-mix(in srgb,var(--course-accent-text) 26%,transparent) 55%)}
+
+@media (prefers-reduced-motion:no-preference){
+  .area,.qcard,.tgroup .tcard{transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s,border-color .25s}
+  .area:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 color-mix(in srgb,var(--h) 28%,transparent)}
+  .tgroup .tcard:hover{transform:translate(-2px,-2px);box-shadow:5px 5px 0 color-mix(in srgb,var(--h) 26%,transparent)}
+  .area .meta i{transition:transform .25s}
+  .area:hover .meta i{transform:translateX(5px)}
+  .area .scribble path,.area .scribble circle,.tmini .scribble *{stroke-dasharray:120;stroke-dashoffset:120}
+  .area.in .scribble *,.tmini.in .scribble *{stroke-dashoffset:0;transition:stroke-dashoffset 1.1s ease .35s}
+  .area:hover .scribble *,.tmini:hover .scribble *{animation:nb-redraw2 1s ease}
+  @keyframes nb-redraw2{from{stroke-dashoffset:120}to{stroke-dashoffset:0}}
+  .verdict.ok::before{animation:nb-tick .45s ease}
+  @keyframes nb-tick{from{transform:rotate(-45deg) translate(2px,-2px) scale(.2);opacity:0}}
+}
+.prose .skill h3{align-self:flex-start;padding:0 2px;background:linear-gradient(transparent 62%,color-mix(in srgb,var(--course-accent-text) 18%,transparent) 62%)}
+.facts > div div{background:none;padding:0;border:0;box-shadow:none}
+.side.panel h3{align-self:flex-start;padding:0 2px;background:linear-gradient(transparent 62%,color-mix(in srgb,var(--h) 22%,transparent) 62%)}
+.ttags{display:flex;flex-wrap:wrap;gap:6px;align-items:center;max-width:calc(100% - 30px)}
