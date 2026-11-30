@@ -649,7 +649,42 @@ details.guide .prose{padding:16px 0 20px}
   .tlist{grid-template-columns:1fr 1fr}
 }
 @media (max-width:520px){ .tlist{grid-template-columns:1fr} .sk{grid-template-columns:1fr} .sk .act{grid-row:auto;grid-column:1;justify-content:flex-start} }
-@media (prefers-reduced-motion:no-preference){ .pcard,.area{transition:border-color .2s} }
+@media (prefers-reduced-motion:no-preference){ .area{transition:border-color .2s} }
+/* ===== Notebook cards (home) ===== */
+.pcard,.tcard{--h:var(--course-accent-text);--nb-paper:color-mix(in srgb,var(--course-surface-raised) 93%,#fff1bf);--nb-rule:color-mix(in srgb,var(--course-ink) 6%,transparent);position:relative;isolation:isolate;overflow:hidden;
+  background:var(--nb-paper);background-image:repeating-linear-gradient(to bottom,transparent 0 27px,var(--nb-rule) 27px 28px);background-position:0 14px;
+  border:1.5px solid color-mix(in srgb,var(--h) 30%,var(--line))}
+@supports (color:oklch(from red l c h)){
+.pcard.c2{--h:oklch(from var(--course-accent-text) l c calc(h + 55))}
+.pcard.c3{--h:oklch(from var(--course-accent-text) l c calc(h - 70))}
+.tcard.c4{--h:oklch(from var(--course-accent-text) l c calc(h + 180))}
+}
+.pcard{border-radius:18px;box-shadow:4px 4px 0 color-mix(in srgb,var(--h) 22%,transparent)}
+.tcard{border-radius:14px;box-shadow:3px 3px 0 color-mix(in srgb,var(--h) 18%,transparent)}
+.pcard:hover,a.tcard:hover{border-color:color-mix(in srgb,var(--h) 55%,var(--line))}
+.pcard .ico{background:none;border:2px dashed color-mix(in srgb,var(--h) 55%,transparent);color:var(--h);border-radius:50%}
+.pcard h3,.tcard h3{align-self:flex-start;padding:0 2px;background:linear-gradient(transparent 62%,color-mix(in srgb,var(--h) 22%,transparent) 62%)}
+.pcard .go{color:var(--h);gap:6px}
+.pcard .go i{display:inline-block;font-style:normal}
+.pcard .scribble{position:absolute;right:18px;top:20px;width:64px;color:color-mix(in srgb,var(--h) 45%,transparent);pointer-events:none}
+.tcard .num{position:absolute;right:14px;top:12px;font:700 .85rem var(--f-display);color:var(--h);opacity:.6;pointer-events:none}
+.pcard:focus-visible,.tcard:focus-visible{outline:3px solid var(--h);outline-offset:3px}
+@media (prefers-reduced-motion:no-preference){
+  .rise{opacity:0;transform:translateY(14px)}
+  .rise.in{opacity:1;transform:none;transition:opacity .5s ease,transform .6s cubic-bezier(.2,.8,.2,1),box-shadow .25s,border-color .25s;transition-delay:calc(var(--i,0) * 80ms),calc(var(--i,0) * 80ms),0s,0s}
+  .rise.in.done{transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s,border-color .25s}
+  .pcard:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 color-mix(in srgb,var(--h) 30%,transparent)}
+  a.tcard:hover{transform:translate(-2px,-2px);box-shadow:5px 5px 0 color-mix(in srgb,var(--h) 26%,transparent)}
+  .pcard .go i{transition:transform .25s}
+  .pcard:hover .go i{transform:translateX(5px)}
+  .pcard:hover .ico svg{animation:nb-nudge .6s ease}
+  @keyframes nb-nudge{0%,100%{transform:none}30%{transform:rotate(-10deg) scale(1.08)}60%{transform:rotate(6deg)}}
+  .pcard .scribble path{stroke-dasharray:160;stroke-dashoffset:160}
+  .pcard.in .scribble path{stroke-dashoffset:0;transition:stroke-dashoffset 1.1s ease .35s}
+  .pcard:hover .scribble path{animation:nb-redraw 1s ease}
+  @keyframes nb-redraw{from{stroke-dashoffset:160}to{stroke-dashoffset:0}}
+}
+
 .stack > .tag{align-self:flex-start}
 </style>
 
@@ -1139,9 +1174,9 @@ function viewHome(){
   <section class="h-sec" aria-labelledby="paths">
     <h2 id="paths">Everything for the SAT in one place</h2>
     <div class="pcards">
-      <a class="pcard" href="#intro"><span class="ico">${ICON.info}</span><span class="meta">5 minute read</span><h3>Learn about the SAT</h3><p>What the test is, how it's scored, how long it takes, and how to register.</p><span class="go">Read the guide →</span></a>
-      <a class="pcard" href="#study"><span class="ico">${ICON.book}</span><span class="meta">8 areas · 30 skills</span><h3>Study</h3><p>Every skill on the test, area by area, with practice questions and explanations.</p><span class="go">Start studying →</span></a>
-      <a class="pcard" href="#test"><span class="ico">${ICON.clock}</span><span class="meta">Full length · timed</span><h3>Practice tests</h3><p>Full-length tests timed like the SAT, with a built-in calculator and a score report.</p><span class="go">See all tests →</span></a>
+      <a class="pcard c1 rise" style="--i:0" href="#intro"><svg class="scribble" aria-hidden="true" viewBox="0 0 64 32" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M2 20c8-14 14-14 18 0s10 14 16 0 12-14 26-4"/></svg><span class="ico">${ICON.info}</span><span class="meta">5 minute read</span><h3>Learn about the SAT</h3><p>What the test is, how it's scored, how long it takes, and how to register.</p><span class="go">Read the guide <i aria-hidden="true">→</i></span></a>
+      <a class="pcard c2 rise" style="--i:1" href="#study"><svg class="scribble" aria-hidden="true" viewBox="0 0 64 32" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M4 26l10-18 10 18M8 19h12M34 8v18M34 8h10a5 5 0 010 9H34h12a5 5 0 010 9H34"/></svg><span class="ico">${ICON.book}</span><span class="meta">8 areas · 30 skills</span><h3>Study</h3><p>Every skill on the test, area by area, with practice questions and explanations.</p><span class="go">Start studying <i aria-hidden="true">→</i></span></a>
+      <a class="pcard c3 rise" style="--i:2" href="#test"><svg class="scribble" aria-hidden="true" viewBox="0 0 64 32" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M6 16l8 8L30 6M40 22h20M40 12h14"/></svg><span class="ico">${ICON.clock}</span><span class="meta">Full length · timed</span><h3>Practice tests</h3><p>Full-length tests timed like the SAT, with a built-in calculator and a score report.</p><span class="go">See all tests <i aria-hidden="true">→</i></span></a>
     </div>
   </section>
   <section class="h-sec" aria-labelledby="tests">
@@ -1151,10 +1186,10 @@ function viewHome(){
 }
 function testCards(){
   return `<div class="tlist">
-      <a class="tcard" href="#test">${BADGE.open}<h3>Full-Length Test 1</h3><p>98 questions · 2 h 14 min</p></a>
-      <a class="tcard" href="#test">${BADGE.open}<h3>Full-Length Test 2</h3><p>98 questions · 2 h 14 min</p></a>
-      <a class="tcard" href="#test">${BADGE.open}<h3>Adaptive Test 1</h3><p>The second module of each section changes with your answers</p></a>
-      <a class="tcard" href="#test">${BADGE.open}<h3>Adaptive Test 2</h3><p>The second module of each section changes with your answers</p></a>
+      <a class="tcard c1 rise" style="--i:0" href="#test"><span class="num" aria-hidden="true">1</span>${BADGE.open}<h3>Full-Length Test 1</h3><p>98 questions · 2 h 14 min</p></a>
+      <a class="tcard c1 rise" style="--i:1" href="#test"><span class="num" aria-hidden="true">2</span>${BADGE.open}<h3>Full-Length Test 2</h3><p>98 questions · 2 h 14 min</p></a>
+      <a class="tcard c4 rise" style="--i:2" href="#test"><span class="num" aria-hidden="true">1</span>${BADGE.open}<h3>Adaptive Test 1</h3><p>The second module of each section changes with your answers</p></a>
+      <a class="tcard c4 rise" style="--i:3" href="#test"><span class="num" aria-hidden="true">2</span>${BADGE.open}<h3>Adaptive Test 2</h3><p>The second module of each section changes with your answers</p></a>
     </div>`;
 }
 
@@ -1701,6 +1736,13 @@ function viewResults(){
 }
 
 /* ---------------- ROUTER ---------------- */
+function riseIn(){
+  const els=[...document.querySelectorAll(".rise:not(.in)")]; if(!els.length) return;
+  const show=el=>{ el.classList.add("in"); setTimeout(()=>el.classList.add("done"),900); };
+  if(!("IntersectionObserver" in window)) return els.forEach(show);
+  const io=new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ show(e.target); io.unobserve(e.target); } }),{threshold:.15});
+  els.forEach(el=>io.observe(el));
+}
 function route(){
   const h=(location.hash||"#home").slice(1);
   if(h!=="test"){ clearInterval(tick); if(T&&T.phase!=="done") saveT(); }
@@ -1712,6 +1754,7 @@ function route(){
   else if(h==="intro") viewIntro();
   else viewHome();
   if(!h.startsWith("topic-")) window.scrollTo(0,0);
+  riseIn();
 }
 addEventListener("hashchange",route);
 route();
