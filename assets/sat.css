@@ -782,3 +782,4 @@ details.guide > summary{border-bottom-color:color-mix(in srgb,var(--h) 18%,var(-
 .prose .skill h3{align-self:flex-start;padding:0 2px;background:linear-gradient(transparent 62%,color-mix(in srgb,var(--course-accent-text) 18%,transparent) 62%)}
 .facts > div div{background:none;padding:0;border:0;box-shadow:none}
 .side.panel h3{align-self:flex-start;padding:0 2px;background:linear-gradient(transparent 62%,color-mix(in srgb,var(--h) 22%,transparent) 62%)}
+.ttags{display:flex;flex-wrap:wrap;gap:6px;align-items:center;max-width:calc(100% - 30px)}

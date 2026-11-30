@@ -360,10 +360,12 @@ const ICON={
   clock:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2h6"/></svg>'
 };
 const BADGE={
+  avail:'<span class="mrp-badge mrp-badge--open"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="8" cy="8" r="6.5"/><path d="M5 8.2l2 2 4-4.2" stroke-linecap="round"/></svg>Available</span>',
   open:'<span class="mrp-badge mrp-badge--open"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="8" cy="8" r="6.5"/><path d="M5 8.2l2 2 4-4.2" stroke-linecap="round"/></svg>Open now</span>',
   building:'<span class="mrp-badge mrp-badge--building"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M10.5 2.5l3 3L6 13H3v-3z"/></svg>Being built</span>',
   soon:'<span class="mrp-badge mrp-badge--soon"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="8" cy="8" r="6.5"/><path d="M8 4.5V8l2.5 1.5"/></svg>Coming soon</span>'
 };
+const testTags=(adaptive,first)=>`<span class="ttags">${first||BADGE.avail}<span class="tag">${adaptive?"Adaptive":"Non-adaptive"}</span></span>`;
 
 /* ---- the 30 skills, by area, in test order. Slugs match lesson files: lessons/<slug>.html ---- */
 const SECTION_NAME={rw:"Reading and Writing",math:"Math"};
@@ -442,12 +444,12 @@ function viewHome(){
 }
 function testCards(){
   return `<div class="tlist">
-      <a class="tcard c1 rise" style="--i:0" href="${PATH.test}"><span class="num" aria-hidden="true">1</span>${BADGE.open}<h3>Full-Length Test 1</h3><p>98 questions · 2 h 14 min</p></a>
-      <a class="tcard c1 rise" style="--i:1" href="${PATH.test}"><span class="num" aria-hidden="true">2</span>${BADGE.open}<h3>Full-Length Test 2</h3><p>98 questions · 2 h 14 min</p></a>
-      <a class="tcard c1 rise" style="--i:2" href="${PATH.test}"><span class="num" aria-hidden="true">3</span>${BADGE.open}<h3>Full-Length Test 3</h3><p>98 questions · 2 h 14 min</p></a>
-      <a class="tcard c4 rise" style="--i:3" href="${PATH.test}"><span class="num" aria-hidden="true">1</span>${BADGE.open}<h3>Adaptive Test 1</h3><p>The second module of each section changes with your answers</p></a>
-      <a class="tcard c4 rise" style="--i:4" href="${PATH.test}"><span class="num" aria-hidden="true">2</span>${BADGE.open}<h3>Adaptive Test 2</h3><p>The second module of each section changes with your answers</p></a>
-      <a class="tcard c4 rise" style="--i:5" href="${PATH.test}"><span class="num" aria-hidden="true">3</span>${BADGE.open}<h3>Adaptive Test 3</h3><p>The second module of each section changes with your answers</p></a>
+      <a class="tcard c1 rise" style="--i:0" href="${PATH.test}"><span class="num" aria-hidden="true">1</span>${testTags(false)}<h3>Full-Length Test 1</h3><p>98 questions · 2 h 14 min</p></a>
+      <a class="tcard c1 rise" style="--i:1" href="${PATH.test}"><span class="num" aria-hidden="true">2</span>${testTags(false)}<h3>Full-Length Test 2</h3><p>98 questions · 2 h 14 min</p></a>
+      <a class="tcard c1 rise" style="--i:2" href="${PATH.test}"><span class="num" aria-hidden="true">3</span>${testTags(false)}<h3>Full-Length Test 3</h3><p>98 questions · 2 h 14 min</p></a>
+      <a class="tcard c4 rise" style="--i:3" href="${PATH.test}"><span class="num" aria-hidden="true">1</span>${testTags(true)}<h3>Adaptive Test 1</h3><p>The second module of each section changes with your answers</p></a>
+      <a class="tcard c4 rise" style="--i:4" href="${PATH.test}"><span class="num" aria-hidden="true">2</span>${testTags(true)}<h3>Adaptive Test 2</h3><p>The second module of each section changes with your answers</p></a>
+      <a class="tcard c4 rise" style="--i:5" href="${PATH.test}"><span class="num" aria-hidden="true">3</span>${testTags(true)}<h3>Adaptive Test 3</h3><p>The second module of each section changes with your answers</p></a>
     </div>`;
 }
 
@@ -752,7 +754,7 @@ function viewTestIntro(){
     return `<article class="tcard tmini ${t.adaptive?"c4":"c1"} rise" style="--i:${i}" id="t-${t.id}">
       <svg class="scribble" aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">${DOODLE[(+n-1)%DOODLE.length]}</svg>
       <span class="num" aria-hidden="true">${n}</span>
-      ${mine?`<span class="mrp-badge mrp-badge--building">In progress</span>`:BADGE.open}
+      ${testTags(!!t.adaptive, mine?`<span class="mrp-badge mrp-badge--building">In progress</span>`:"")}
       <h3><span class="hl">${t.name}</span></h3>
       <p>98 questions · 2 h 14 min${t.note?`<br>${t.note}`:""}</p>
       ${mine?`<p class="tprog">${tmodName(T.mi)}, question ${T.qi+1}</p>`:b?`<p class="tprog">Your best: <b>${b}</b></p>`:""}
