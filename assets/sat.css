@@ -792,3 +792,9 @@ details.guide > summary{border-bottom-color:color-mix(in srgb,var(--h) 18%,var(-
   .tcard.in .tscore b{animation:nb-mark .7s ease .5s both}
   @keyframes nb-mark{from{background-size:0% 58%}to{background-size:100% 58%}}
 }
+/* Home page test cards: same look as the Practice tests page, with an action line */
+.tlist .tcard h3{background:none;padding:0}
+.tlist .tcard h3 .hl{padding:0 2px;-webkit-box-decoration-break:clone;box-decoration-break:clone;background:linear-gradient(transparent 62%,color-mix(in srgb,var(--h) 22%,transparent) 62%)}
+.tlist .tgo-link{margin-top:auto;padding-top:4px;font-weight:600;font-size:.92rem;color:var(--h)}
+.tlist .tgo-link i{display:inline-block;font-style:normal}
+@media (prefers-reduced-motion:no-preference){ .tlist .tgo-link i{transition:transform .25s} a.tcard:hover .tgo-link i{transform:translateX(5px)} }

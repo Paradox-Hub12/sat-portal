@@ -454,13 +454,11 @@ function viewHome(){
   </section></div>`;
 }
 function testCards(){
-  return `<div class="tlist">
-      <a class="tcard c1 rise" style="--i:0" href="${PATH.test}"><span class="num" aria-hidden="true">1</span>${testTags(false,"free-test-1")}<h3>Full-Length Test 1</h3><p>98 questions · 2 h 14 min</p>${testStatus("free-test-1").best?scoreStamp(testStatus("free-test-1").best):""}</a>
-      <a class="tcard c1 rise" style="--i:1" href="${PATH.test}"><span class="num" aria-hidden="true">2</span>${testTags(false,"free-test-2")}<h3>Full-Length Test 2</h3><p>98 questions · 2 h 14 min</p>${testStatus("free-test-2").best?scoreStamp(testStatus("free-test-2").best):""}</a>
-      <a class="tcard c1 rise" style="--i:2" href="${PATH.test}"><span class="num" aria-hidden="true">3</span>${testTags(false,"free-test-3")}<h3>Full-Length Test 3</h3><p>98 questions · 2 h 14 min</p>${testStatus("free-test-3").best?scoreStamp(testStatus("free-test-3").best):""}</a>
-      <a class="tcard c4 rise" style="--i:3" href="${PATH.test}"><span class="num" aria-hidden="true">1</span>${testTags(true,"adaptive-test-1")}<h3>Adaptive Test 1</h3><p>The second module of each section changes with your answers</p>${testStatus("adaptive-test-1").best?scoreStamp(testStatus("adaptive-test-1").best):""}</a>
-      <a class="tcard c4 rise" style="--i:4" href="${PATH.test}"><span class="num" aria-hidden="true">2</span>${testTags(true,"adaptive-test-2")}<h3>Adaptive Test 2</h3><p>The second module of each section changes with your answers</p>${testStatus("adaptive-test-2").best?scoreStamp(testStatus("adaptive-test-2").best):""}</a>
-      <a class="tcard c4 rise" style="--i:5" href="${PATH.test}"><span class="num" aria-hidden="true">3</span>${testTags(true,"adaptive-test-3")}<h3>Adaptive Test 3</h3><p>The second module of each section changes with your answers</p>${testStatus("adaptive-test-3").best?scoreStamp(testStatus("adaptive-test-3").best):""}</a>
+  // Same names, labels and scores as the Practice tests page. Each card opens its test directly.
+  const ord=[...FULL_TESTS.filter(t=>!t.adaptive),...FULL_TESTS.filter(t=>t.adaptive)];
+  return `<div class="tlist">${ord.map((t,i)=>{ const st=testStatus(t.id), n=t.name.match(/\d+$/)[0];
+    const go=st.k==="progress"?"Resume":st.k==="retake"?"Retake":"Start";
+    return `<a class="tcard ${t.adaptive?"c4":"c1"} rise" style="--i:${i}" href="${PATH.test}?start=${t.id}"><span class="num" aria-hidden="true">${n}</span>${testTags(!!t.adaptive,t.id)}<h3><span class="hl">${t.name}</span></h3><p>98 questions · 2 h 14 min${t.note?` · ${t.note}`:""}</p>${st.best?scoreStamp(st.best):""}<span class="tgo-link">${go} <i aria-hidden="true">→</i></span></a>`; }).join("")}
     </div>`;
 }
 
@@ -817,6 +815,14 @@ function viewTestIntro(){
     else if(d.yes){ clearInterval(tick); const po=T&&T.tid===d.yes?T.ord:null; T=null; clearT(); begin(d.yes,po); }
     else if(d.no){ document.querySelector(`[data-ask="${d.no}"]`).hidden=true; }
   };
+  // Links from the home page cards: /practice-tests/?start=<test id> opens that test.
+  const want=new URLSearchParams(location.search).get("start");
+  if(want&&FULL_TESTS.some(t=>t.id===want)){
+    history.replaceState(null,"",location.pathname);
+    if(inProgress&&T.tid===want) loadTest(T.tid).then(()=>{ startTimer(); renderExam(); }).catch(loadFail);
+    else if(inProgress){ const c=document.getElementById("t-"+want); if(c){ c.scrollIntoView({block:"center"}); ask(want); } }
+    else begin(want);
+  }
 }
 function loadFail(err){ if(err) console.error(err); app.insertAdjacentHTML("afterbegin",`<p class="panel" style="border-color:var(--wrong)">The test questions didn't load. Check your connection and try again.</p>`); }
 function tmodName(mi){ const m=FT[T.tid]?tmods()[mi]:null; return m?`${m.name}, Module ${m.module}`:["Reading and Writing, Module 1","Reading and Writing, Module 2","Math, Module 1","Math, Module 2"][mi]; }
