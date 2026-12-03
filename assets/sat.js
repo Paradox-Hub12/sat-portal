@@ -640,6 +640,8 @@ const FULL_TESTS = [
   note:"Our hardest yet", blurb:"98 new questions built to be harder: denser passages, including short excerpts from classic literature, multi-step math, and a second module in each section at the level of the real SAT's harder module."},
  {id:"free-test-5", name:"Free Full-Length Test 5", file:"/tests/free-test-5.json", free:true,
   note:"As hard as Test 4", blurb:"98 new questions at the same harder level as Test 4: dense passages, including short excerpts from classic literature, multi-step math, and a second module in each section at the level of the real SAT's harder module."},
+ {id:"free-test-6", name:"Free Full-Length Test 6", file:"/tests/free-test-6.json", free:true,
+  note:"As hard as Test 4", blurb:"98 new questions at the same tough level as Tests 4 and 5: dense passages, including short excerpts from classic literature, multi-step math, and a second module in each section at the level of the real SAT's harder module."},
  {id:"adaptive-test-1", name:"Adaptive Full-Length Test 1", file:"/tests/adaptive-test-1.json", adaptive:true,
   blurb:"Adapts like the real SAT. How you do in Module 1 of each section decides whether Module 2 is easier or harder, and the harder path is the only way to the top scores."},
  {id:"adaptive-test-2", name:"Adaptive Full-Length Test 2", file:"/tests/adaptive-test-2.json", adaptive:true,
@@ -649,7 +651,9 @@ const FULL_TESTS = [
  {id:"adaptive-test-4", name:"Adaptive Full-Length Test 4", file:"/tests/adaptive-test-4.json", adaptive:true,
   note:"Our hardest harder module", blurb:"A fourth adaptive test with all new questions. Its harder Module 2 is our toughest yet, with dense passages and multi-step math close to the hardest questions on the real SAT."},
  {id:"adaptive-test-5", name:"Adaptive Full-Length Test 5", file:"/tests/adaptive-test-5.json", adaptive:true,
-  note:"As hard as Test 4", blurb:"A fifth adaptive test with all new questions. Like Test 4, its harder Module 2 is built from dense passages and multi-step math close to the hardest questions on the real SAT."}
+  note:"As hard as Test 4", blurb:"A fifth adaptive test with all new questions. Like Test 4, its harder Module 2 is built from dense passages and multi-step math close to the hardest questions on the real SAT."},
+ {id:"adaptive-test-6", name:"Adaptive Full-Length Test 6", file:"/tests/adaptive-test-6.json", adaptive:true,
+  note:"As hard as Test 4", blurb:"A sixth adaptive test with all new questions, at the same tough level as Tests 4 and 5. Its harder Module 2 uses dense passages and multi-step math close to the hardest questions on the real SAT."}
 ];
 const ROUTE_AT = 0.6;   // share of Module 1 answered correctly that moves a student to the harder Module 2
 const DOMAIN_ID = {"Information and Ideas":"info","Craft and Structure":"craft","Standard English Conventions":"conv","Expression of Ideas":"expr",
