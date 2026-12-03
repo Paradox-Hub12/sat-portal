@@ -636,12 +636,16 @@ const FULL_TESTS = [
   blurb:"98 new original questions in the digital SAT format, with an explanation for every question. Both modules in each section mix easy, medium and hard questions."},
  {id:"free-test-3", name:"Free Full-Length Test 3", file:"/tests/free-test-3.json", free:true,
   note:"A little tougher", blurb:"98 more original questions in the digital SAT format, with an explanation for every question. A little tougher than Tests 1 and 2."},
+ {id:"free-test-4", name:"Free Full-Length Test 4", file:"/tests/free-test-4.json", free:true,
+  note:"Our hardest yet", blurb:"98 new questions built to be harder: denser passages, including short excerpts from classic literature, multi-step math, and a second module in each section at the level of the real SAT's harder module."},
  {id:"adaptive-test-1", name:"Adaptive Full-Length Test 1", file:"/tests/adaptive-test-1.json", adaptive:true,
   blurb:"Adapts like the real SAT. How you do in Module 1 of each section decides whether Module 2 is easier or harder, and the harder path is the only way to the top scores."},
  {id:"adaptive-test-2", name:"Adaptive Full-Length Test 2", file:"/tests/adaptive-test-2.json", adaptive:true,
   blurb:"A second adaptive test with all new questions. Module 1 of each section decides whether Module 2 is easier or harder, just like the real SAT."},
  {id:"adaptive-test-3", name:"Adaptive Full-Length Test 3", file:"/tests/adaptive-test-3.json", adaptive:true,
-  note:"Tougher harder module", blurb:"A third adaptive test with all new questions and a tougher harder Module 2. Module 1 of each section decides which Module 2 you get."}
+  note:"Tougher harder module", blurb:"A third adaptive test with all new questions and a tougher harder Module 2. Module 1 of each section decides which Module 2 you get."},
+ {id:"adaptive-test-4", name:"Adaptive Full-Length Test 4", file:"/tests/adaptive-test-4.json", adaptive:true,
+  note:"Our hardest harder module", blurb:"A fourth adaptive test with all new questions. Its harder Module 2 is our toughest yet, with dense passages and multi-step math close to the hardest questions on the real SAT."}
 ];
 const ROUTE_AT = 0.6;   // share of Module 1 answered correctly that moves a student to the harder Module 2
 const DOMAIN_ID = {"Information and Ideas":"info","Craft and Structure":"craft","Standard English Conventions":"conv","Expression of Ideas":"expr",
