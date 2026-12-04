@@ -5,14 +5,26 @@ Every page is a real HTML file so search engines can find and rank it.
 - `src/shell.html`: the shared page frame (head, header, footer).
 - `assets/sat.css`, `assets/sat.js`: shared styles and script for every page (cached by the browser).
 - `tools/pages.js`: the list of pages with each page's address, title, description and breadcrumbs.
-- `tools/build-pages.js`: builds every page with its content already in the HTML, adds head tags to the lessons, and writes `sitemap.xml`.
+- `tools/build-pages.js`: builds every page with its content already in the HTML, builds the 30 lesson pages from `src/lessons/`, and writes `sitemap.xml`.
 
 After changing any of these, run from the repo root:
 
     node tools/build-pages.js
 
 Adding a page: add it to `tools/pages.js` (and a view in `assets/sat.js` if it is a new kind of page), then rebuild.
-Adding a lesson: put it in `lessons/`, add it to `LESSONS` in `tools/pages.js` and in `assets/sat.js`, then rebuild.
+Lessons: there is one lesson per skill (30 in all). Each lesson's content is a data file in
+`src/lessons/<slug>.js`. The build turns it into `lessons/<slug>.html`, and `assets/lesson.js` plus
+`assets/lesson.css` draw the steps (warm-up, basics, practice, worked example, your turn, check,
+10-question drill, takeaway). Answer positions are reshuffled on every visit so no letter is above 35%
+of a set and no letter appears 3 times in a row.
+
+Editing a lesson: change its file in `src/lessons/`, then run
+
+    node tools/check-lessons.js
+    node tools/build-pages.js
+
+`check-lessons.js` checks every lesson for missing parts, broken answer keys, drill mix and wording rules.
+The lesson's title and description live in `LESSONS` in `tools/pages.js`.
 
 SEO checklist for every new page: real address, unique title, a useful description, breadcrumbs,
 links to and from related pages, and a sitemap entry (automatic). No thin or keyword-stuffed pages.
