@@ -1,7 +1,7 @@
 /* SAT lesson pages (lessons/<slug>.html). Loaded after sat.css. Every class starts with ls- so it never clashes with the site styles. */
-:root{--ls-ink:var(--course-ink);--ls-line:var(--course-accent);--ls-gold:#b45309;--ls-target:#be185d;--ls-grid:color-mix(in srgb,var(--course-ink) 9%,transparent);--ls-axis:color-mix(in srgb,var(--course-ink) 55%,transparent)}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--ls-gold:#fbbf24;--ls-target:#f472b6}}
-[data-theme="dark"]{--ls-gold:#fbbf24;--ls-target:#f472b6}
+:root{--ls-ink:var(--course-ink);--ls-line:var(--course-accent);--ls-gold:#b45309;--ls-target:#be185d;--ls-ref:#6b7280;--ls-mark:var(--course-ink);--ls-grid:color-mix(in srgb,var(--course-ink) 9%,transparent);--ls-axis:color-mix(in srgb,var(--course-ink) 55%,transparent)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--ls-gold:#fbbf24;--ls-target:#f472b6;--ls-ref:#9ca3af}}
+[data-theme="dark"]{--ls-gold:#fbbf24;--ls-target:#f472b6;--ls-ref:#9ca3af}
 
 .ls{display:flex;flex-direction:column;gap:18px;max-width:860px;margin:0 auto}
 .ls-bar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}

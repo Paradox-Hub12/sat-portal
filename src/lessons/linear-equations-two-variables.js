@@ -25,7 +25,7 @@ module.exports = {
     { title: "Slope: how steep the line is",
       html: "<p><b>Slope</b> tells you how much y changes when x goes up by 1. Find it from any two points:</p><p class=\"ls-big\">slope = (y₂ − y₁) ÷ (x₂ − x₁)</p><p>People often say \"rise over run\": how far up, divided by how far across. A positive slope climbs to the right, a negative slope falls, and a slope of 0 is flat.</p>",
       visual: { scene: "line", alt: "A line with its slope triangle", start: { m: 3, b: -1 } },
-      after: "<p class=\"ls-muted ls-small\">Move the sliders to see how the slope changes the line. The orange triangle shows one step right (run 1) and the change in y (the rise).</p>",
+      after: "<p class=\"ls-muted ls-small\">Move the sliders to see how the slope changes the line. The gray triangle shows one step right (run 1) and the change in y (the rise).</p>",
       check: { stem: `What is the slope of the line through ${M("(1, 2)")} and ${M("(3, 8)")}?`, choices: ["3", "6", "1/3", "−3"], answer: 0,
         why: ["Change in y: 8 − 2 = 6. Change in x: 3 − 1 = 2. 6 ÷ 2 = 3.", "6 is only the rise. Slope divides it by the run: 6 ÷ 2 = 3.", "This is run over rise, upside down. Change in y goes on top.", "y goes up from 2 to 8, so the slope is positive."] } },
     { title: "Intercepts: where the line crosses the axes",

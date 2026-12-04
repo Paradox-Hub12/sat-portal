@@ -11,7 +11,7 @@ module.exports = {
     why: ["The mean goes from 90 to 81.7 (a drop of about 8). The median goes from 90 to 89 (a drop of 1). One extreme value pulls the mean a lot and the median only a little.", "The median only moves to the next middle value, 89. The mean feels every point's full size.", "The mean uses every value's size; the median only uses the order. They react very differently.", "Any new value changes the mean, and this one also shifts the middle."] },
   basics: [
     { title: "Mean: the balance point",
-      html: "<p>The <b>mean</b> (average) is the sum of the values divided by how many there are.</p><p class=\"ls-big\">mean = sum ÷ count</p><p>Turn it around when a value is missing: <b>sum = mean × count</b>. If 5 numbers have a mean of 12, they add up to 60.</p><p class=\"ls-muted ls-small\">Move the slider to shift the pink dot. The orange line (mean) moves every time; the dashed median line moves only when the order changes.</p>",
+      html: "<p>The <b>mean</b> (average) is the sum of the values divided by how many there are.</p><p class=\"ls-big\">mean = sum ÷ count</p><p>Turn it around when a value is missing: <b>sum = mean × count</b>. If 5 numbers have a mean of 12, they add up to 60.</p><p class=\"ls-muted ls-small\">Move the slider to move the larger dot. The solid gray line (mean) moves every time; the dashed median line moves only when the order changes.</p>",
       visual: { scene: "dots", data: [4, 6, 7, 7, 9, 12], alt: "Dot plot with a movable value", start: { x: 10 } },
       check: { stem: "The mean of five numbers is 12. Four of them are 10, 14, 9 and 15. What is the fifth number?", choices: ["12", "60", "48", "9.6"], answer: 0,
         why: ["The five numbers add to 5 × 12 = 60. The four known ones add to 48, so the fifth is 12.", "60 is the total of all five.", "48 is the total of the four known numbers.", "This divides the four-number total, 48, by 5. Use sum = mean × count instead."] } },
@@ -41,7 +41,7 @@ module.exports = {
     ["Dot plot / histogram", "Graphs that show how often each value (or range of values) occurs."]
   ],
   practice: { type: "explore", label: "Move it", title: "Practice: move the data", scene: "dots", data: [4, 6, 7, 7, 9, 12], alt: "Dot plot with a movable value", start: { x: 15 },
-    intro: "<p>The data set is <b>4, 6, 7, 7, 9, 12</b> plus one value you control (the pink dot). Use the slider to meet each challenge.</p>",
+    intro: "<p>The data set is <b>4, 6, 7, 7, 9, 12</b> plus one value you control (the larger dot). Use the slider to meet each challenge.</p>",
     targets: [{ want: { mean: 8 }, tol: 1e-6, txt: "Make the mean exactly 8." },
       { want: { range: 20 }, txt: "Make the range 20." },
       { want: { mean: 7, med: 7 }, tol: 1e-6, txt: "Make the mean and the median both equal 7." }],

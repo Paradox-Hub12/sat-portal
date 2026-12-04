@@ -18,7 +18,7 @@ module.exports = {
     { title: "Line of best fit and predictions",
       html: "<p>A <b>line of best fit</b> runs through the middle of the dots, with about as many above as below. Its equation gives <b>predicted</b> values: plug in x, get the predicted y.</p><p>A <b>residual</b> is how far a real point is from the line:</p><p class=\"ls-big\">residual = actual y − predicted y</p><p>Positive residual: the point is above the line. Negative: below it.</p>",
       visual: { scene: "scatter", pts: PTS, alt: "Scatterplot with an adjustable line", start: { m: 0.5, b: 2 } },
-      after: "<p class=\"ls-muted ls-small\">The pink segments are the residuals. Move the sliders and watch the average distance shrink as the line fits better.</p>",
+      after: "<p class=\"ls-muted ls-small\">The short vertical segments are the residuals. Move the sliders and watch the average distance shrink as the line fits better.</p>",
       check: { stem: `A line of best fit is ${M("ŷ = 1.2x + 3")}. One data point is ${M("(10, 17)")}. What is its residual?`, choices: ["2", "−2", "15", "17"], answer: 0,
         why: ["Predicted: 1.2(10) + 3 = 15. Residual = 17 − 15 = 2. The point is 2 above the line.", "This subtracts in the wrong order. Residual = actual − predicted.", "15 is the predicted value.", "17 is the actual value."] } },
     { title: "Slope and intercept in context",
@@ -41,7 +41,7 @@ module.exports = {
     ["Extrapolation", "Predicting outside the range of the data; often unreliable."], ["Causation", "One variable directly causing changes in the other. An association alone doesn't show it."]
   ],
   practice: { type: "explore", label: "Fit it", title: "Practice: fit the line", scene: "scatter", pts: PTS, alt: "Scatterplot with an adjustable line", start: { m: 0, b: 6 },
-    intro: "<p>Adjust the slope and intercept until the line runs through the middle of the dots. The pink segments are the residuals.</p>",
+    intro: "<p>Adjust the slope and intercept until the line runs through the middle of the dots. The short vertical segments are the residuals.</p>",
     targets: [{ want: { err: 0 }, tol: 0.4, txt: "Get the average distance from the dots to the line below 0.4." }],
     done: "A good fit has small residuals, with points on both sides of the line." },
   worked: { stem: `A scientist models the length, in centimeters, of a fish species against its age, in years, with ${M("ŷ = 4.2x + 11")}. One 5-year-old fish is 29 centimeters long. Which is true?`,

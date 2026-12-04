@@ -11,7 +11,7 @@ module.exports = {
     why: ["c + s = 50 and 3c + 5s = 190. Replace c with 50 − s: 150 − 3s + 5s = 190, so 2s = 40 and s = 20.", "30 is the number of coffees. Read the question again: it asks for smoothies.", "190 ÷ 5 = 38 would be true only if every drink were a smoothie.", "25 would split the drinks evenly, but then the total would be 25(3) + 25(5) = $200, not $190."] },
   basics: [
     { title: "A solution satisfies both equations",
-      html: "<p>A <b>system of equations</b> is two (or more) equations about the same unknowns. A <b>solution</b> is a pair (x, y) that makes <b>both</b> equations true.</p><p>On a graph, each equation is a line. The solution is the point where the lines <b>cross</b>, because that point is on both lines.</p><p class=\"ls-muted ls-small\">The orange line is y = x + 1. Move the sliders to change your line and watch where they cross.</p>",
+      html: "<p>A <b>system of equations</b> is two (or more) equations about the same unknowns. A <b>solution</b> is a pair (x, y) that makes <b>both</b> equations true.</p><p>On a graph, each equation is a line. The solution is the point where the lines <b>cross</b>, because that point is on both lines.</p><p class=\"ls-muted ls-small\">The gray line is y = x + 1. Move the sliders to change your line and watch where they cross.</p>",
       visual: { scene: "system", m1: 1, b1: 1, alt: "Two lines and their crossing point" },
       check: { stem: `Is ${M("(1, 2)")} a solution to the system ${M("x + y = 3")} and ${M("2x − y = 0")}?`, choices: ["Yes, it makes both equations true", "No, it only fits the first equation", "No, it only fits the second equation", "No, it fits neither"], answer: 0,
         why: ["1 + 2 = 3 ✓ and 2(1) − 2 = 0 ✓. Both are true.", "Check the second too: 2(1) − 2 = 0, which is true.", "Check the first too: 1 + 2 = 3, which is true.", "Substitute: both equations come out true."] } },
@@ -41,7 +41,7 @@ module.exports = {
     ["No solution", "The lines are parallel, so no point is on both."], ["Infinitely many solutions", "Both equations describe the same line."]
   ],
   practice: { type: "explore", label: "Lines", title: "Practice: make the lines meet", scene: "system", m1: 1, b1: 1, alt: "Graph of two lines",
-    intro: "<p>The orange line is <b>y = x + 1</b>. Move the sliders to change your line and complete each challenge.</p>",
+    intro: "<p>The gray line is <b>y = x + 1</b>. Move the sliders to change your line and complete each challenge.</p>",
     targets: [{ want: { x: 2, y: 3 }, tol: 1e-6, txt: "Make the lines cross at (2, 3). More than one line can do it." },
       { want: { count: 0 }, txt: "Make the system have no solution." },
       { want: { count: 99 }, txt: "Now make it have infinitely many solutions." }],
@@ -80,7 +80,7 @@ module.exports = {
     { skill: "Substitution", lvl: "Medium", stem: `If ${M("2x + 3y = 12")} and ${M("x − y = 1")}, what is the value of ${M("x")}?`, answer: 3, exp: "x = y + 1, so 2(y + 1) + 3y = 12, giving 5y = 10, y = 2 and x = 3." },
     { skill: "Word problem", lvl: "Medium", stem: "A concert sold 120 tickets. Floor tickets cost $25 and balcony tickets cost $15. Ticket sales totaled $2,300. How many balcony tickets were sold?", choices: ["70", "50", "92", "60"], answer: 0, exp: "f + b = 120 and 25f + 15b = 2,300. Then 25(120 − b) + 15b = 2,300 gives 10b = 700, so b = 70. (50 is the floor count.)" },
     { skill: "Number of solutions", lvl: "Medium", stem: `In the system ${M("3x − 5y = 7")} and ${M("6x − 10y = c")}, ${M("c")} is a constant. For what value of ${M("c")} does the system have infinitely many solutions?`, choices: ["14", "7", "−14", "3.5"], answer: 0, exp: "The second left side is 2 times the first, so the right side must be 2 × 7 = 14 for the equations to be the same line." },
-    { skill: "Elimination", lvl: "Medium", stem: `If ${M("4x − 3y = 5")} and ${M("2x + 3y = 13")}, what is the value of ${M("y")}?`, answer: ["7/3", 2.333, 2.334], exp: "Add: 6x = 18, so x = 3. Then 2(3) + 3y = 13 gives 3y = 7, so y = 7/3 (about 2.333)." },
+    { skill: "Elimination", lvl: "Medium", stem: `If ${M("4x − 3y = 5")} and ${M("2x + 3y = 13")}, what is the value of ${M("y")}?`, answer: ["7/3", 2.333], exp: "Add: 6x = 18, so x = 3. Then 2(3) + 3y = 13 gives 3y = 7, so y = 7/3 (about 2.333)." },
     { skill: "Number of solutions", lvl: "Hard", stem: `In the system ${M("ax + 2y = 8")} and ${M("3x + y = 5")}, ${M("a")} is a constant. For what value of ${M("a")} does the system have no solution?`, choices: ["6", "3", "1.5", "−6"], answer: 0, exp: "Double the second equation: 6x + 2y = 10. The left sides match when a = 6, and 8 ≠ 10, so the lines are parallel." },
     { skill: "Combine", lvl: "Hard", stem: `If ${M("3x + 4y = 23")} and ${M("2x − y = 5")}, what is the value of ${M("5x + 3y")}?`, answer: 28, exp: "Add the two equations: (3x + 2x) + (4y − y) = 23 + 5, so 5x + 3y = 28. No need to find x and y." },
     { skill: "Word problem", lvl: "Hard", stem: "At a market, 3 hats and 2 scarves cost $54, and 2 hats and 3 scarves cost $56. What is the total cost of 1 hat and 1 scarf?", choices: ["$22", "$10", "$12", "$110"], answer: 0, exp: "Add the equations: 5 hats + 5 scarves = $110, so 1 hat + 1 scarf = $22. (A hat is $10 and a scarf is $12.)" }
