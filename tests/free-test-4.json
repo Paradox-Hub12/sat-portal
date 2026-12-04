@@ -323,7 +323,7 @@
      "domain": "Standard English Conventions",
      "skill": "Form, Structure, and Sense",
      "difficulty": "easy",
-     "passage": "Built in the twelfth century, the Angkor Wat temple complex in Cambodia ______ originally dedicated to the Hindu god Vishnu; by the end of the following century, it had become a Buddhist site.",
+     "passage": "Designed by the engineer John Smeaton, the third lighthouse on England’s Eddystone Rocks ______ completed in 1759; its interlocking granite blocks helped it withstand Atlantic storms for more than a century.",
      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
      "choices": {
       "A": "are",
@@ -332,7 +332,7 @@
       "D": "have been"
      },
      "answer": "C",
-     "explanation": "Choice C is the best answer because the singular subject “complex” requires a singular verb, and the past tense “was” fits the description of the twelfth century. Choices B and A are incorrect because they are plural verbs, and choice A is also in the present tense. Choice D is incorrect because it is a plural verb and doesn’t fit the completed past action."
+     "explanation": "Choice C is the best answer because the subject of the sentence is the singular noun “lighthouse,” not “Rocks,” so it needs a singular verb, and the past tense “was” fits an event from 1759. Choice A is incorrect because “are” is plural and in the present tense. Choice B is incorrect because “were” is plural and would agree with “Rocks,” which is not the subject. Choice D is incorrect because “have been” is plural and doesn’t fit a single completed event in the past."
     },
     {
      "id": "rw1-16",
@@ -377,16 +377,16 @@
      "domain": "Standard English Conventions",
      "skill": "Boundaries",
      "difficulty": "easy",
-     "passage": "Sea otters are among the few mammals that use tools. Floating on their backs, they balance a flat stone on their ______ crack open clams and sea urchins against it.",
+     "passage": "The larvae of many caddisflies live underwater in streams. To protect their soft bodies, they gather tiny pebbles from the stream ______ glue them together with silk into a tube-shaped case that they carry with them as they crawl.",
      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
      "choices": {
-      "A": "chests; and",
-      "B": "chests, and",
-      "C": "chests. And",
-      "D": "chests and"
+      "A": "bed; and",
+      "B": "bed, and",
+      "C": "bed. And",
+      "D": "bed and"
      },
      "answer": "D",
-     "explanation": "Choice D is the best answer because “balance” and “crack” are two verbs that share the subject “they,” and no punctuation is needed between them when they are joined by “and.” Choice B is incorrect because a comma shouldn’t separate two verbs that share a subject. Choices C and A are incorrect because a period or a semicolon would leave “And crack open clams…” as a fragment without a subject."
+     "explanation": "Choice D is the best answer because “gather tiny pebbles from the stream bed” and “glue them together” are two verbs that share the same subject, “they,” and no punctuation should separate the parts of a compound verb joined by “and.” Choice A is incorrect because a semicolon should join two independent clauses, and “glue them together . . .” has no subject. Choice B is incorrect because a comma before “and” isn’t used to join just two verbs that share a subject. Choice C is incorrect because the period leaves “And glue them together . . .” as a fragment with no subject."
     },
     {
      "id": "rw1-19",
@@ -503,16 +503,16 @@
      "domain": "Expression of Ideas",
      "skill": "Rhetorical Synthesis",
      "difficulty": "easy",
-     "passage": "While researching a topic, a student has taken the following notes:\n• The Atacama Desert in Chile is one of the driest places on Earth.\n• Some weather stations there have recorded almost no rain for decades.\n• Because its soil is so dry and lifeless, NASA has used the Atacama to test equipment for missions to Mars.\n• Scientists reason that a tool that can detect life in Atacama soil may be able to detect life on Mars.",
-     "prompt": "The student wants to explain why NASA tests equipment in the Atacama Desert. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+     "passage": "While researching a topic, a student has taken the following notes:\n• Lake Natron in Tanzania is extremely salty and alkaline.\n• Its water can burn the skin and eyes of most animals.\n• Few predators will cross the lake’s water.\n• Lesser flamingos build their nests on small islands of salt in the lake.\n• Because predators can’t reach these islands, flamingo eggs and chicks there are safe from attack.",
+     "prompt": "The student wants to explain why lesser flamingos nest at Lake Natron. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
      "choices": {
-      "A": "The Atacama Desert in Chile is one of the driest places on Earth, and some weather stations there have recorded almost no rain for decades.",
-      "B": "Because the Atacama’s soil is so dry and lifeless, NASA uses the desert to test whether its tools can detect life in conditions like those on Mars.",
-      "C": "NASA has sent several missions to Mars, a planet that is dry and lifeless.",
-      "D": "Some weather stations in the Atacama Desert have recorded almost no rain for decades, leaving its soil extremely dry."
+      "A": "Lake Natron in Tanzania is extremely salty and alkaline, and its water can burn the skin and eyes of most animals.",
+      "B": "Lesser flamingos nest on islands in Lake Natron because predators won’t cross the lake’s caustic water, so the birds’ eggs and chicks are safe there.",
+      "C": "Lesser flamingos build their nests on small islands of salt.",
+      "D": "Few predators will cross the water of Lake Natron, a lake in Tanzania."
      },
      "answer": "B",
-     "explanation": "Choice B is the best answer because it explains NASA’s reason for testing there: the Atacama’s dry, lifeless soil resembles conditions on Mars, so it is a good place to test life-detecting tools. Choice A is incorrect because it describes the desert’s dryness without mentioning NASA or why it tests equipment there. Choice C is incorrect because it doesn’t mention the Atacama Desert at all. Choice D is incorrect because it describes the desert’s dryness without mentioning NASA or explaining how those conditions relate to its testing."
+     "explanation": "Choice B is the best answer because it explains the flamingos’ reason for nesting at the lake: predators won’t cross its water, so eggs and chicks on the islands are safe. Choice A is incorrect because it describes the lake without mentioning flamingos or their nests. Choice C is incorrect because it says where the flamingos nest but not why. Choice D is incorrect because it mentions the lake’s effect on predators without connecting it to flamingos."
     },
     {
      "id": "rw1-26",
@@ -1051,16 +1051,16 @@
      "domain": "Expression of Ideas",
      "skill": "Rhetorical Synthesis",
      "difficulty": "easy",
-     "passage": "While researching a topic, a student has taken the following notes:\n• The Hubble Space Telescope was launched in 1990.\n• It orbits about 540 kilometers above Earth’s surface.\n• Because it is above the atmosphere, its images are not blurred by air movement.\n• Hubble has taken more than 1.5 million observations.",
-     "prompt": "The student wants to explain why Hubble’s images are sharper than those from many telescopes on the ground. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+     "passage": "While researching a topic, a student has taken the following notes:\n• Poison dart frogs live in rainforests in Central and South America.\n• Their bright colors warn predators that they are dangerous to eat.\n• In the wild, their skin contains powerful toxins.\n• The frogs get these toxins from the ants and mites they eat.\n• Frogs raised in captivity are usually fed other insects, such as fruit flies.\n• Poison dart frogs raised in captivity are not toxic.",
+     "prompt": "The student wants to explain why poison dart frogs raised in captivity are not toxic. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
      "choices": {
-      "A": "Hubble’s images are not blurred by air movement because the telescope orbits above Earth’s atmosphere.",
-      "B": "Hubble orbits about 540 kilometers above Earth’s surface.",
-      "C": "The Hubble Space Telescope, launched in 1990, has taken more than 1.5 million observations.",
-      "D": "Launched in 1990, the Hubble Space Telescope orbits Earth."
+      "A": "Because poison dart frogs get their toxins from the ants and mites they eat, frogs raised in captivity on other insects, such as fruit flies, do not become toxic.",
+      "B": "Poison dart frogs live in rainforests in Central and South America.",
+      "C": "The bright colors of poison dart frogs warn predators that the frogs’ skin contains powerful toxins.",
+      "D": "Poison dart frogs raised in captivity are usually fed insects such as fruit flies."
      },
      "answer": "A",
-     "explanation": "Choice A is the best answer because it explains why Hubble’s images are sharp: the telescope orbits above the atmosphere, so air movement doesn’t blur them. Choice C is incorrect because it gives the launch date and number of observations, which don’t explain image quality. Choice B is incorrect because it gives Hubble’s altitude without connecting it to sharper images. Choice D is incorrect because it doesn’t mention the atmosphere or image quality."
+     "explanation": "Choice A is the best answer because it explains the cause: the frogs’ toxins come from their wild diet, so frogs fed other insects don’t become toxic. Choice B is incorrect because it says where the frogs live without addressing toxicity. Choice C is incorrect because it describes the frogs’ warning colors, not why captive frogs lack toxins. Choice D is incorrect because it states what captive frogs eat but doesn’t connect that diet to the source of the toxins."
     },
     {
      "id": "rw2-26",
@@ -1069,16 +1069,16 @@
      "domain": "Expression of Ideas",
      "skill": "Rhetorical Synthesis",
      "difficulty": "hard",
-     "passage": "While researching a topic, a student has taken the following notes:\n• Ibn al-Haytham (c. 965–1040) was a scholar who worked in Cairo.\n• Many earlier thinkers, including the Greek mathematician Euclid, held that vision works by rays sent out from the eye.\n• Ibn al-Haytham argued instead that we see because light from objects enters the eye.\n• He supported his ideas with careful experiments, including ones using a darkened room with a small hole in one wall.\n• His <i>Book of Optics</i> was translated into Latin and influenced European scientists for centuries.",
-     "prompt": "The student wants to emphasize how Ibn al-Haytham’s approach differed from that of earlier thinkers. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+     "passage": "While researching a topic, a student has taken the following notes:\n• Eratosthenes (c. 276–194 BCE) was head of the great library at Alexandria, in Egypt.\n• Earlier Greek thinkers had offered figures for Earth’s size, but these were largely unsupported guesses.\n• Eratosthenes learned that at noon on the summer solstice, the Sun shone straight down a well in the city of Syene.\n• At the same moment in Alexandria, an upright stick cast a shadow at an angle of about 7 degrees.\n• Using this angle and the distance between the two cities, he calculated Earth’s circumference.\n• His result was remarkably close to the modern value.",
+     "prompt": "The student wants to emphasize how Eratosthenes’s approach differed from that of earlier thinkers. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
      "choices": {
-      "A": "Ibn al-Haytham conducted experiments using a darkened room with a small hole in one wall.",
-      "B": "Ibn al-Haytham, a scholar who worked in Cairo, wrote the <i>Book of Optics</i>, which was translated into Latin and influenced European scientists for centuries.",
-      "C": "Like Euclid, Ibn al-Haytham studied vision, and his ideas influenced European scientists for centuries.",
-      "D": "Whereas Euclid and others held that vision works through rays sent out from the eye, Ibn al-Haytham argued, on the basis of careful experiments, that we see because light from objects enters the eye."
+      "A": "Eratosthenes learned that at noon on the summer solstice, the Sun shone straight down a well in the city of Syene.",
+      "B": "Eratosthenes, head of the library at Alexandria, calculated Earth’s circumference, and his result was remarkably close to the modern value.",
+      "C": "Like earlier Greek thinkers, Eratosthenes offered a figure for Earth’s size, and his result was close to the modern value.",
+      "D": "Whereas earlier Greek thinkers had offered largely unsupported guesses about Earth’s size, Eratosthenes calculated its circumference from a measured shadow angle and the distance between two cities."
      },
      "answer": "D",
-     "explanation": "Choice D is the best answer because it contrasts Ibn al-Haytham’s view with the earlier theory and highlights his experimental method, the two ways his approach differed. Choice B is incorrect because it describes his book’s influence without comparing him to earlier thinkers. Choice A is incorrect because it describes one experiment without contrasting his approach with anyone else’s. Choice C is incorrect because it emphasizes a similarity to Euclid rather than a difference."
+     "explanation": "Choice D is the best answer because it contrasts the earlier thinkers’ unsupported guesses with Eratosthenes’s method of calculating from measurements, which is the difference in approach. Choice A is incorrect because it gives one observation Eratosthenes used without comparing his approach to anyone else’s. Choice B is incorrect because it describes his result but not how his method differed from earlier ones. Choice C is incorrect because it stresses a similarity to earlier thinkers rather than a difference."
     },
     {
      "id": "rw2-27",

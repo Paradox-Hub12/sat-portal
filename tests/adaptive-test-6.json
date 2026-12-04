@@ -989,7 +989,7 @@
      "domain": "Expression of Ideas",
      "skill": "Transitions",
      "difficulty": "easy",
-     "passage": "To make paper by hand, workers first soak plant fibers in water until they form a soft pulp. ______ they spread the pulp in a thin layer on a screen and let it dry.",
+     "passage": "To make adobe bricks, builders first mix clay-rich soil with water and straw until it forms a thick mud. ______ they press the mud into wooden molds and leave the bricks to dry in the sun for several weeks.",
      "prompt": "Which choice completes the text with the most logical transition?",
      "choices": {
       "A": "Next,",
@@ -998,7 +998,7 @@
       "D": "Nevertheless,"
      },
      "answer": "A",
-     "explanation": "Choice A is the best answer because spreading the pulp on a screen is the step that follows soaking the fibers. Choice B is incorrect because the step doesn’t contrast with the first one. Choice C is incorrect because the step isn’t an example of soaking. Choice D is incorrect because nothing in the first step is being overcome."
+     "explanation": "Choice A is the best answer because the text describes the steps of a process in order, and pressing the mud into molds is the step that follows mixing it. “Next” signals the following step. Choice B is incorrect because the second step doesn’t contrast with the first. Choice C is incorrect because molding the bricks isn’t an example of mixing the mud. Choice D is incorrect because nothing in the first step would make the second one unexpected."
     },
     {
      "id": "rw2e-24",
