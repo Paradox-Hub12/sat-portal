@@ -24,6 +24,11 @@ Editing a lesson: change its file in `src/lessons/`, then run
     node tools/build-pages.js
 
 `check-lessons.js` checks every lesson for missing parts, broken answer keys, drill mix and wording rules.
+
+Skills in tests: questions in `tests/*.json` name their skill in many ways. `SKILL_RULES` in `assets/sat.js` maps each
+label to its lesson, so the score report and study plan can link to it. After adding or changing a test, run
+
+    node tools/check-skills.js
 The lesson's title and description live in `LESSONS` in `tools/pages.js`.
 
 SEO checklist for every new page: real address, unique title, a useful description, breadcrumbs,
