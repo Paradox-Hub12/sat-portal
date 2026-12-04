@@ -482,6 +482,18 @@ table.data th{background:var(--surface-2)}
 .secscores .n{font-family:var(--f-display);font-weight:800;font-size:2rem;font-variant-numeric:tabular-nums}
 .domrow{display:grid;grid-template-columns:minmax(0,1fr) 120px 60px;gap:12px;align-items:center;padding:10px 0;border-top:1px solid var(--line);font-size:.94rem}
 .domrow .v{font-family:var(--f-mono);font-size:.85rem;text-align:right}
+.skrow a{display:flex;flex-direction:column;gap:2px;min-width:0}
+.skrow a .note{font-weight:400}
+.studynext{border:1px dashed var(--course-accent);border-radius:var(--r);background:var(--course-tint);padding:14px 16px;margin:12px 0 6px}
+.studynext ol{margin:8px 0 6px;padding-left:22px;display:flex;flex-direction:column;gap:4px}
+.studynext a{font-weight:600;color:var(--course-accent-text)}
+.skillgroup{margin-top:12px}
+.skillgroup summary{cursor:pointer;font-weight:600;padding:8px 0}
+.learn{display:flex;align-items:center;gap:10px;padding:10px 14px;border:1px solid var(--line);border-radius:var(--r);color:inherit;text-decoration:none;font-size:.94rem;align-self:flex-start}
+.learn svg{width:18px;height:18px;flex:none;color:var(--course-accent-text)}
+.learn i{font-style:normal;color:var(--course-accent-text)}
+.learn.on{border-color:var(--course-accent);background:var(--course-tint)}
+.learn:hover{border-color:var(--course-accent)}
 .review-item{border-top:1px solid var(--line);padding:18px 0;display:flex;flex-direction:column;gap:12px}
 .review-item summary{cursor:pointer;display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-weight:600;list-style:none}
 .review-item summary::-webkit-details-marker{display:none}

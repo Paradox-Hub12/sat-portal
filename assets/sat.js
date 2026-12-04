@@ -393,6 +393,30 @@ const SKILLS={
 };
 // Every skill has a lesson at lessons/<slug>.html (built from lessons/src/<slug>.js).
 const LESSONS=Object.values(SKILLS).flat().map(s=>s[0]);
+// Test questions name their skill in many ways (for example "Quadratic functions" or
+// "One-variable data: mean"). This turns any of those labels into the lesson slug for that skill.
+const SKILL_NAME=Object.fromEntries(Object.values(SKILLS).flat().map(s=>[s[0],s[1]]));
+const SKILL_AREA=Object.fromEntries(Object.entries(SKILLS).flatMap(([a,l])=>l.map(s=>[s[0],a])));
+const SKILL_RULES=[
+ [/^words in context/,"words-in-context"],[/^text structure/,"text-structure-and-purpose"],[/^cross-text/,"cross-text-connections"],
+ [/^central ideas/,"central-ideas-and-details"],[/^command of evidence: ?quant/,"command-of-evidence-quantitative"],
+ [/^command of evidence: ?text/,"command-of-evidence-textual"],[/^inferences?$/,"inferences"],[/^boundaries/,"boundaries"],
+ [/^form, structure/,"form-structure-and-sense"],[/^transitions/,"transitions"],[/^rhetorical synthesis/,"rhetorical-synthesis"],
+ [/^linear equations in one/,"linear-equations-one-variable"],[/^linear equations in two/,"linear-equations-two-variables"],
+ [/^linear functions/,"linear-functions"],[/^systems of (two )?linear/,"systems-of-linear-equations"],[/^linear inequalities/,"linear-inequalities"],
+ [/^equivalent expressions/,"equivalent-expressions"],[/^nonlinear equations|^systems of equations: linear and quadratic/,"nonlinear-equations-and-systems"],
+ [/^nonlinear functions|^quadratic functions|^exponential functions/,"nonlinear-functions"],[/^ratios/,"ratios-rates-and-units"],
+ [/^percentages/,"percentages"],[/^one-variable data/,"one-variable-data"],[/^two-variable data/,"two-variable-data"],
+ [/probability/,"probability"],[/sample statistics|margin of error/,"sample-statistics-and-margin-of-error"],
+ [/observational studies|studies and experiments/,"studies-and-experiments"],[/^area|^volume/,"area-and-volume"],
+ [/^lines, angles|^similar triangles/,"lines-angles-and-triangles"],[/^right triangles/,"right-triangles-and-trigonometry"],[/^circles/,"circles"]
+];
+function skillSlug(raw){
+  const s=String(raw.skill||"").toLowerCase().trim();
+  if(s==="command of evidence") return (raw.table||raw.figure)?"command-of-evidence-quantitative":"command-of-evidence-textual";
+  const hit=SKILL_RULES.find(r=>r[0].test(s)); return hit?hit[1]:null;
+}
+const lessonHref=slug=>"/lessons/"+slug+".html";
 function lessonState(slug){
   let best=null, open=null;
   try{ best=JSON.parse(localStorage.getItem("satp-"+slug+"-best")||"null"); open=localStorage.getItem("satp-"+slug+"-open"); }catch(e){}
@@ -680,7 +704,7 @@ function passageHTML(s){
 }
 // Turn a test question into the shape the site's question renderer uses.
 function adaptQ(raw, sec){
-  const q={id:raw.id, d:DOMAIN_ID[raw.domain], sk:raw.skill, diff:raw.difficulty, e:raw.explanation};
+  const q={id:raw.id, d:DOMAIN_ID[raw.domain], sk:raw.skill, ls:skillSlug(raw), diff:raw.difficulty, e:raw.explanation};
   const extras=(raw.figure?`<div class="fig">${raw.figure}</div>`:"")+(raw.table?tableHTML(raw.table):"");
   if(sec==="rw"){ q.p=extras+(raw.passage?passageHTML(raw.passage):""); q.q=raw.prompt; }
   else { q.q=raw.prompt; q.pre=extras; }
@@ -956,9 +980,16 @@ function renderBreak(){
   $("#resumeT").onclick=endBreak;
 }
 function endBreak(){ T.phase="module"; T.note=""; saveT(); renderExam(); }
+// Right and total for each lesson skill in the modules this attempt took: {slug:[right,total]}.
+function skillTally(t){
+  const ft=FT[t.tid], out={};
+  pathMods(t).flatMap(m=>m.ids).forEach(id=>{ const q=qv(ft.qby[id],t); if(!q.ls) return;
+    const r=out[q.ls]=out[q.ls]||[0,0]; r[1]++; if(isCorrect(q,t.ans[id])) r[0]++; });
+  return out;
+}
 function finishTest(){
   T.phase="done"; clearInterval(tick);
-  const r=tally(T); const hist=store.get("hist",[]); hist.push({tid:T.tid,at:Date.now(),rw:r.rw.score,m:r.math.score,total:r.total}); store.set("hist",hist.slice(-20));
+  const r=tally(T); const hist=store.get("hist",[]); hist.push({tid:T.tid,at:Date.now(),rw:r.rw.score,m:r.math.score,total:r.total,sk:skillTally(T)}); store.set("hist",hist.slice(-20));
   store.set("last",{total:r.total}); store.set("lastAttempt",T); clearT();
   location.href=PATH.results;
 }
@@ -1009,6 +1040,18 @@ function calcEval(src, deg){
 }
 
 /* ---- score report ---- */
+// Every skill the test covered, weakest first within each section, each linked to its lesson.
+function skillPanel(A){
+  const sk=skillTally(A), col=p=>p>=.75?"var(--right)":p>=.5?"var(--pencil)":"var(--wrong)";
+  const rows=Object.entries(sk).map(([slug,[c,t]])=>({slug,c,t,p:c/t,area:SKILL_AREA[slug]}));
+  const weak=rows.filter(x=>x.c<x.t).sort((a,b)=>(b.t-b.c)-(a.t-a.c)||a.p-b.p).slice(0,3);
+  const sec=k=>rows.filter(x=>DBY[x.area].sec===k).sort((a,b)=>a.p-b.p||b.t-a.t);
+  const row=x=>`<div class="domrow skrow"><a href="${lessonHref(x.slug)}">${SKILL_NAME[x.slug]}<span class="note">${DBY[x.area].name}</span></a><span class="bar"><i style="width:${x.p*100}%;background:${col(x.p)}"></i></span><span class="v">${x.c}/${x.t}</span></div>`;
+  return `<div class="panel"><h3>By skill</h3>
+    ${weak.length?`<div class="studynext"><b>Study next</b><ol>${weak.map(x=>`<li><a href="${lessonHref(x.slug)}">${SKILL_NAME[x.slug]}</a> <span class="note">${x.c} of ${x.t} correct</span></li>`).join("")}</ol><p class="note">The skills where you lost the most questions on this test. Each link opens its lesson.</p></div>`:""}
+    ${["rw","math"].map(k=>`<details class="skillgroup"${weak.length?"":" open"}><summary>${SECTION_NAME[k]}: every skill, weakest first</summary>${sec(k).map(row).join("")}</details>`).join("")}
+  </div>`;
+}
 function viewResults(){
   setNav("test");
   const A=store.get("lastAttempt",null);
@@ -1035,8 +1078,9 @@ function viewResults(){
     <p class="note">This is an estimate. Harder questions count a little more, then your result is placed on the 200–800 scale for each section. Official SAT scores come from the College Board and can differ.</p>
     <div class="panel"><h3>By skill area</h3>
       ${dom.map(x=>`<div class="domrow"><a href="${areaHref(x.d.id)}">${x.d.name}</a><span class="bar"><i style="width:${x.t?x.c/x.t*100:0}%;background:${col(x.c/x.t)}"></i></span><span class="v">${x.c}/${x.t}</span></div>`).join("")}
-      ${order[0]&&order[0].c<order[0].t?`<p style="margin-top:14px">Study next: <a href="${areaHref(order[0].d.id)}">${order[0].d.name}</a>${order[1]&&order[1].c<order[1].t?` and <a href="#topic-${order[1].d.id}">${order[1].d.name}</a>`:""}. These were your lowest areas on this test.</p>`:`<p style="margin-top:14px">Every question correct. Excellent work.</p>`}
+      ${order[0]&&order[0].c<order[0].t?`<p style="margin-top:14px">Lowest areas on this test: ${order.filter(x=>x.c<x.t).slice(0,2).map(x=>`<a href="${areaHref(x.d.id)}">${x.d.name}</a>`).join(" and ")}.</p>`:`<p style="margin-top:14px">Every question correct. Excellent work.</p>`}
     </div>
+    ${skillPanel(A)}
     <div class="panel"><h3>By difficulty</h3>
       ${byDiff.map(x=>`<div class="domrow"><span style="text-transform:capitalize">${x.k}</span><span class="bar"><i style="width:${x.c/x.t*100}%;background:${col(x.c/x.t)}"></i></span><span class="v">${x.c}/${x.t}</span></div>`).join("")}
       <p class="note" style="margin-top:10px">Time used: ${ft.mods.map((m,i)=>`${m.name.split(" ")[0]==="Reading"?"R&amp;W":"Math"} ${m.module}: ${fmtTime(A.used[i]||0)} of ${m.secs/60}:00`).join(" · ")}</p>
@@ -1046,7 +1090,7 @@ function viewResults(){
       <div class="row" style="margin-top:12px" id="rf"><button class="flag on" data-f="all">All questions</button><button class="flag" data-f="miss">Incorrect or skipped only</button></div>
       <div id="rv">${taken.map(m=>`<h3 style="margin-top:20px">${m.name}: Module ${m.module}${m.tier&&m.tier!=="routing"?` (${m.tier})`:""}</h3>${m.ids.map((id,i)=>{ const q=qv(ft.qby[id],A), v=A.ans[id], skip=v==null||v==="", ok=isCorrect(q,v);
         return `<details class="review-item" data-ok="${ok?1:0}"><summary><span class="dot ${ok?"ok":skip?"skip":"no"}"></span>Question ${i+1} <span class="tag">${q.sk}</span><span class="note">${ok?"Correct":skip?"Not answered":"Incorrect"} · ${q.diff}</span></summary>
-        ${q.p?`<div class="passage">${q.p}</div>`:""}${q.pre||""}<div class="qstem">${q.q}</div>${q.spr?`<p>Your answer: <b>${skip?"none":esc(v)}</b></p>`:choicesHTML(q,v,"review")}${explainHTML(q,v)}</details>`; }).join("")}`).join("")}</div>
+        ${q.p?`<div class="passage">${q.p}</div>`:""}${q.pre||""}<div class="qstem">${q.q}</div>${q.spr?`<p>Your answer: <b>${skip?"none":esc(v)}</b></p>`:choicesHTML(q,v,"review")}${explainHTML(q,v)}${q.ls?`<a class="learn ${ok?"":"on"}" href="${lessonHref(q.ls)}">${ICON.book}<span>Learn this skill: <b>${SKILL_NAME[q.ls]}</b> lesson</span><i aria-hidden="true">→</i></a>`:""}</details>`; }).join("")}`).join("")}</div>
     </div>${footer()}</div>`;
   window.scrollTo(0,0);
   $("#rf").onclick=e=>{ const b=e.target.closest("[data-f]"); if(!b) return; document.querySelectorAll("#rf .flag").forEach(x=>x.classList.toggle("on",x===b));
