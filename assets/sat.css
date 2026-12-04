@@ -601,7 +601,7 @@ footer.site{border-top:1px solid var(--line);margin-top:24px;padding-top:20px;fo
 .pcard h3{font-size:1.25rem}
 .pcard p{color:var(--muted);font-size:.96rem}
 .pcard .go{margin-top:auto;padding-top:6px;font-weight:600;color:var(--course-accent-text);min-height:44px;display:flex;align-items:center}
-.tlist{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.tlist{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
 @media (max-width:1080px){ .tlist{grid-template-columns:repeat(2,1fr)} }
 .tcard{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px;display:flex;flex-direction:column;gap:8px;align-items:flex-start;color:var(--ink);text-decoration:none}
 a.tcard:hover{border-color:var(--course-accent)}
