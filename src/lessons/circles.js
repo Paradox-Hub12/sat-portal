@@ -1,0 +1,90 @@
+// Lesson: Circles (Geometry and Trigonometry). Drawn by assets/lesson.js; built by tools/build-pages.js.
+// `answer` is the index of the right choice as written; the page moves it to a random, balanced position on every visit.
+const M = (s) => `<span class="ls-math">${s}</span>`;
+
+module.exports = {
+  h1: "Circles: arcs, sectors, radians and equations",
+  intro: "Find arc lengths and sector areas as a fraction of the whole circle, switch between degrees and radians, use the angle and tangent facts, and read the center and radius from a circle's equation.",
+  hook: { stem: "A pizza with a radius of 6 inches is cut into 8 equal slices. What is the area of one slice?",
+    choices: [M("4.5π square inches"), M("36π square inches"), M("1.5π square inches"), M("6π square inches")], answer: 0,
+    why: ["The whole pizza is π(6²) = 36π. One slice is 1/8 of it: 36π ÷ 8 = 4.5π.", "36π is the whole pizza.", "1.5π is 1/8 of the circumference (12π), which measures the crust, not the area.", "This divides by the radius, 6, instead of by the number of slices, 8."] },
+  basics: [
+    { title: "Circumference and area",
+      html: "<ul><li><b>Circumference</b> (the distance around): " + M("C = 2πr") + " or " + M("πd") + ".</li><li><b>Area</b>: " + M("A = πr²") + ".</li></ul><p>The <b>radius</b> goes from the center to the edge. The <b>diameter</b> goes all the way across, so it's twice the radius. Most mistakes come from using one when you need the other.</p>",
+      visual: '<div class="ls-vis"><div class="ls-flow"><span class="g">r = 5</span><span class="ls-arr">→</span><span class="a">C = 2π(5) = 10π</span><span class="a">A = π(5²) = 25π</span></div></div>',
+      check: { stem: "A circle has a diameter of 18. What is its area?", choices: [M("81π"), M("324π"), M("18π"), M("36π")], answer: 0,
+        why: ["The radius is 9, so the area is π(9²) = 81π.", "This squares the diameter. Halve it first.", "18π is the circumference.", "36π is 2π(18): the circumference formula, with the diameter in place of the radius."] } },
+    { title: "Arcs and sectors: a fraction of the circle",
+      html: "<p>A <b>central angle</b> (vertex at the center) cuts off a piece of the circle. That piece is the fraction " + M("angle / 360°") + " of the whole.</p><ul><li><b>Arc length</b> = fraction × " + M("2πr") + "</li><li><b>Sector area</b> = fraction × " + M("πr²") + "</li></ul><p class=\"ls-muted ls-small\">Move the sliders and watch the fraction, arc and sector change together.</p>",
+      visual: { scene: "sector", alt: "A circle with a shaded sector and its arc", start: { r: 6, d: 90 } },
+      check: { stem: "A circle has a radius of 10. What is the length of an arc cut off by a central angle of 72°?", choices: [M("4π"), M("20π"), M("8π"), M("10π")], answer: 0,
+        why: ["72/360 = 1/5, and 1/5 × 2π(10) = 4π.", "20π is the whole circumference.", "This uses 20 as the radius, but 20 would be the diameter. The radius is 10.", "10π is half the circumference, which would need a 180° angle."] } },
+    { title: "Radians: measuring angles with π",
+      html: "<p>A full turn is " + M("360° = 2π") + " radians, so " + M("180° = π") + " radians.</p><ul><li>Degrees to radians: multiply by " + M("π/180") + ". So 90° = π/2 and 60° = π/3.</li><li>Radians to degrees: multiply by " + M("180/π") + ".</li></ul><p>In radians, arc length is simply " + M("s = rθ") + ".</p>",
+      visual: '<div class="ls-vis"><div class="ls-flow"><span class="g">30° = π/6</span><span class="g">45° = π/4</span><span class="g">60° = π/3</span><span class="g">90° = π/2</span><span class="a">180° = π</span><span class="a">360° = 2π</span></div></div>',
+      check: { stem: `What is ${M("5π/6")} radians in degrees?`, choices: ["150°", "300°", "30°", "216°"], answer: 0,
+        why: ["5π/6 × 180/π = 5 × 30 = 150.", "300° uses 360 in place of 180. π radians is 180°.", "30° is π/6, without the 5.", "216 multiplies 180 by 6/5 instead of 5/6."] } },
+    { title: "Angle and tangent facts",
+      html: "<ul><li>An <b>inscribed angle</b> (vertex on the circle) is <b>half</b> the central angle that cuts off the same arc.</li><li>An angle inscribed in a semicircle (its sides end at a diameter) is <b>90°</b>.</li><li>A <b>tangent</b> line touches the circle at one point and is <b>perpendicular</b> to the radius there.</li></ul>",
+      visual: '<div class="ls-vis"><div class="ls-box"><b>Central angle 100°</b><br>Inscribed angle on the same arc: 50°</div><div class="ls-box"><b>Tangent</b><br>Radius ⟂ tangent, so they make a right angle: use a² + b² = c²</div></div>',
+      check: { stem: "A tangent line touches a circle with center O at point P. Point Q is on the tangent line, OP = 5 and PQ = 12. What is OQ?", choices: ["13", "17", "√119", "7"], answer: 0,
+        why: ["The radius OP is perpendicular to the tangent, so OPQ is a right triangle: √(25 + 144) = 13.", "17 adds the sides.", "√119 subtracts the squares. OQ is across from the right angle, so it's the hypotenuse.", "7 subtracts the sides."] } },
+    { title: "The equation of a circle",
+      html: "<p class=\"ls-big\">" + M("(x − h)² + (y − k)² = r²") + "</p><ul><li>The center is " + M("(h, k)") + ". Watch the signs: " + M("(x + 2)²") + " means h = −2.</li><li>The right side is " + M("r²") + ", so take the square root to get the radius.</li><li>If the equation is expanded, like " + M("x² + 6x + y² − 4y = 12") + ", <b>complete the square</b> for x and for y to get back to this form.</li></ul>",
+      check: { stem: `What are the center and radius of ${M("(x + 3)² + (y − 1)² = 49")}?`, choices: ["Center (−3, 1), radius 7", "Center (3, −1), radius 7", "Center (−3, 1), radius 49", "Center (3, 1), radius 7"], answer: 0,
+        why: ["x + 3 means h = −3, y − 1 means k = 1, and r = √49 = 7.", "The signs are flipped. (x + 3) = (x − (−3)).", "49 is r². The radius is 7.", "(x + 3) gives h = −3, not 3."] } }
+  ],
+  glossary: [
+    ["Radius", "The distance from the center to the circle."], ["Diameter", "A segment across the circle through the center; twice the radius."],
+    ["Circumference", "The distance around: 2πr."], ["Central angle", "An angle with its vertex at the center."],
+    ["Arc", "A piece of the circle between two points."], ["Sector", "A pie-slice region bounded by two radii and an arc."],
+    ["Radian", "An angle unit where 180° = π radians."], ["Inscribed angle", "An angle with its vertex on the circle; half the central angle on the same arc."],
+    ["Tangent", "A line that touches a circle at one point, perpendicular to the radius there."]
+  ],
+  practice: { type: "explore", label: "Slice it", title: "Practice: cut the slice", scene: "sector", alt: "A circle with a sector you can resize", start: { r: 4, d: 30 },
+    intro: "<p>Set the radius and central angle to meet each goal. Think in fractions of the circle first.</p>",
+    targets: [{ want: { arc: 9.42 }, tol: 0.01, txt: "Make an arc length of 3π (about 9.42)." },
+      { want: { area: 37.70 }, tol: 0.01, txt: "Make a sector area of 12π (about 37.70)." },
+      { want: { d: 270, r: 2 }, txt: "Make a sector of 3π/2 radians in a circle of radius 2." }],
+    done: "Arc and sector are both the same fraction, angle/360, of the whole circle." },
+  worked: { stem: `What is the radius of the circle ${M("x² + y² − 8x + 2y = 8")}?`,
+    choices: ["5", "√8", "25", "2√6"], answer: 0,
+    steps: [["Group x terms and y terms.", M("(x² − 8x) + (y² + 2y) = 8") + "."],
+      ["Complete the square for each.", "Half of −8 is −4; add 16. Half of 2 is 1; add 1. Add both to the right side too: " + M("(x² − 8x + 16) + (y² + 2y + 1) = 8 + 16 + 1") + "."],
+      ["Rewrite as squares.", M("(x − 4)² + (y + 1)² = 25") + ". The center is (4, −1)."],
+      ["The radius is 5.", "r² = 25, so r = 5.", "reveal"],
+      ["Why the others fail.", "√8 treats the 8 on the right as r² before completing the square. 25 is r², not r. 2√6 (which is √24) adds 16 to the right side but forgets the 1.", "eliminate"]] },
+  yourTurnIntro: "Your turn: find an arc as a fraction of the circle, then use an inscribed angle.",
+  yourTurn: [
+    { type: "fill", stem: "A circle has a radius of 9. A central angle measures 40°.",
+      rows: [{ pre: "Fraction of the circle: 40/360 = 1/n, where n =", label: "Denominator", answer: 9, hint: "Simplify 40/360 by dividing top and bottom by 40.", ok: "1/9 of the circle." },
+        { pre: "Circumference: 2π(9) = kπ, where k =", label: "k", answer: 18, hint: "2 × 9 = ?", ok: "18π." },
+        { pre: "Arc length: (1/9) × 18π = mπ, where m =", label: "m", answer: 2, hint: "18 ÷ 9 = ?", ok: "The arc is 2π long." }],
+      done: "Arc = fraction × circumference = 2π." },
+    { type: "mc", stem: "Now use an inscribed angle.", q: { stem: "Points A, B and C lie on a circle with center O. The central angle AOB measures 124°. Inscribed angle ACB cuts off the same arc AB. What is the measure of angle ACB?",
+      choices: ["62°", "124°", "248°", "56°"], answer: 0,
+      why: ["An inscribed angle is half the central angle on the same arc: 124 ÷ 2 = 62.", "That's the central angle. The inscribed angle is half as big.", "This doubles instead of halving.", "56 is 180 − 124, which treats the angles as supplementary."] } }
+  ],
+  checks: [
+    { stem: "A sector of a circle with radius 4 has an area of 4π. What is the central angle of the sector, in degrees?", choices: ["90°", "45°", "180°", "360°"], answer: 0,
+      why: ["The whole circle is 16π. 4π is 1/4 of that, and 1/4 of 360° is 90°.", "45° would give 1/8 of the area, 2π.", "180° would give half the circle, 8π.", "360° is the whole circle, 16π."] },
+    { stem: `A circle in the xy-plane has center ${M("(2, −5)")} and passes through ${M("(5, −1)")}. Which is an equation of the circle?`, choices: [M("(x − 2)² + (y + 5)² = 25"), M("(x + 2)² + (y − 5)² = 25"), M("(x − 2)² + (y + 5)² = 5"), M("(x − 5)² + (y + 1)² = 25")], answer: 0,
+      why: ["The radius is the distance from the center to the point: √(3² + 4²) = 5. So r² = 25, and center (2, −5) gives (x − 2)² + (y + 5)².", "The signs are flipped for the center.", "The right side must be r² = 25, not r.", "(5, −1) is a point on the circle, not the center."] },
+    { stem: "An arc of a circle with radius 6 has length 4π. What is the central angle in radians?", choices: [M("2π/3"), M("4π"), M("3π/2"), M("π/6")], answer: 0,
+      why: ["In radians, s = rθ: 4π = 6θ, so θ = 4π/6 = 2π/3 (which is 120°).", "4π is the arc length, not the angle.", "This divides 6 by 4 instead of 4 by 6.", "π/6 leaves out the 4 in 4π."] }
+  ],
+  drill: [
+    { skill: "Circumference", lvl: "Easy", stem: "A circle has a circumference of 20π. What is its radius?", answer: 10, exp: "2πr = 20π, so r = 10." },
+    { skill: "Area", lvl: "Easy", stem: "What is the area of a circle with radius 3?", choices: [M("9π"), M("6π"), M("3π"), M("18π")], answer: 0, exp: "π(3²) = 9π. (6π is the circumference.)" },
+    { skill: "Radians", lvl: "Easy", stem: "How many degrees are in π/4 radians?", answer: 45, exp: "π radians = 180°, so π/4 = 180 ÷ 4 = 45°." },
+    { skill: "Arc length", lvl: "Medium", stem: "In a circle with radius 12, what is the length of the arc cut off by a central angle of 60°?", choices: [M("4π"), M("2π"), M("24π"), M("12π")], answer: 0, exp: "60/360 = 1/6, and 1/6 × 24π = 4π." },
+    { skill: "Sector area", lvl: "Medium", stem: "A circle has radius 10. What is the area of a sector with a central angle of 36°?", choices: [M("10π"), M("2π"), M("36π"), M("100π")], answer: 0, exp: "36/360 = 1/10, and 1/10 × 100π = 10π. (2π is the arc length.)" },
+    { skill: "Inscribed angle", lvl: "Medium", stem: "An inscribed angle measures 35°. What is the measure, in degrees, of the central angle that cuts off the same arc?", answer: 70, exp: "The central angle is twice the inscribed angle: 2 × 35 = 70." },
+    { skill: "Circle equation", lvl: "Medium", stem: `What is the radius of the circle ${M("(x − 7)² + y² = 36")}?`, answer: 6, exp: "r² = 36, so r = 6. The center is (7, 0)." },
+    { skill: "Circle equation", lvl: "Hard", stem: `The equation ${M("x² + 10x + y² − 6y = 2")} defines a circle. What are its center and radius?`, choices: ["Center (−5, 3), radius 6", "Center (5, −3), radius 6", "Center (−5, 3), radius 36", "Center (−5, 3), radius √2"], answer: 0, exp: "Add 25 and 9 to both sides: (x + 5)² + (y − 3)² = 36. Center (−5, 3), radius 6." },
+    { skill: "Tangent", lvl: "Hard", stem: "A line is tangent to a circle at point T. The center is O and the radius is 8. Point P is on the tangent line, and OP = 17. What is the length of PT?", answer: 15, exp: "OT ⟂ PT, so 8² + PT² = 17²: PT² = 289 − 64 = 225, PT = 15." },
+    { skill: "Arcs and radians", lvl: "Hard", stem: "Two circles share a center. The small one has radius 3 and the large one has radius 9. A central angle of θ radians cuts off an arc of length 2π on the small circle. What is the length of the arc it cuts off on the large circle?", choices: [M("6π"), M("2π"), M("18π"), M("4π")], answer: 0, exp: "s = rθ: 2π = 3θ, so θ = 2π/3. On the large circle, 9 × 2π/3 = 6π. (The arc grows with the radius, here 3 times.)" }
+  ],
+  takeaway: "C = 2πr and A = πr². An arc or sector is the fraction angle/360 of the whole. 180° = π radians, and s = rθ. An inscribed angle is half the central angle, a tangent is perpendicular to the radius, and (x − h)² + (y − k)² = r² gives the center and radius.",
+  sheet: "<b>Circles:</b> C = 2πr, A = πr². Arc = (θ/360) × 2πr; sector = (θ/360) × πr². 180° = π rad; s = rθ (radians). Inscribed angle = ½ central. Tangent ⟂ radius. (x − h)² + (y − k)² = r²; complete the square if expanded."
+};

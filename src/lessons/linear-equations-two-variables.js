@@ -1,0 +1,92 @@
+// Lesson: Linear equations in two variables (Algebra). Drawn by assets/lesson.js; built by tools/build-pages.js.
+// `answer` is the index of the right choice as written; the page moves it to a random, balanced position on every visit.
+const M = (s) => `<span class="ls-math">${s}</span>`;
+
+module.exports = {
+  h1: "Linear equations in two variables",
+  intro: "Equations like y = 2x + 3 or 3x + 2y = 12 link two quantities and graph as straight lines. Learn to read slope and intercepts, write an equation from a situation or two points, and switch between forms.",
+  hook: { stem: `A line in the xy-plane passes through ${M("(0, 4)")} and ${M("(2, 10)")}. Which equation defines the line?`,
+    choices: [M("y = 3x + 4"), M("y = 4x + 3"), M("y = 2x + 4"), M("y = 6x + 4")], answer: 0,
+    why: ["The line starts at (0, 4), so b = 4. Going from x = 0 to x = 2, y rises from 4 to 10, which is 6 over 2 steps, so the slope is 3.",
+      "This swaps the slope and the starting value. The point (0, 4) is on the y-axis, so 4 is the starting value b.",
+      "The run from x = 0 to x = 2 is 2, but the slope is the change in y per 1 step. y rises 6 over 2 steps, so the slope is 3.",
+      "y rises 6 in total, but over 2 steps of x. Slope is rise per 1 step: 6 ÷ 2 = 3."] },
+  basics: [
+    { title: "The xy-plane",
+      html: "<p>The SAT draws lines on a grid called the <b>xy-plane</b>. The <b>x-axis</b> runs left to right. The <b>y-axis</b> runs up and down. They cross at the <b>origin</b>, (0, 0).</p><p>Every point has an address written " + M("(x, y)") + ": first how far <b>across</b>, then how far <b>up</b>. Negative means left or down.</p><p class=\"ls-muted ls-small\">Tap anywhere on the grid to see that point's address.</p>",
+      visual: { scene: "plane", alt: "Coordinate grid. Tap to place a point." },
+      check: { stem: `Where is the point ${M("(3, −2)")}?`, choices: ["3 right, 2 down", "3 up, 2 left", "2 right, 3 down", "3 left, 2 up"], answer: 0,
+        why: ["x = 3 means 3 to the right. y = −2 means 2 down.", "The first number is always across (x), not up.", "The order matters: x comes first, so 3 is the across part.", "Positive x means right, and negative y means down."] } },
+    { title: "An equation is a rule linking x and y",
+      html: "<p>An equation like " + M("y = 2x + 1") + " is a rule: pick any x, and it tells you the y that goes with it. Each (x, y) pair it makes is one point.</p><p>Add a few rows to the table. The points line up, which is why it's called a <b>linear</b> equation.</p>",
+      visual: { scene: "tablebuild", xs: [-2, -1, 0, 1, 2], m: 2, b: 1, rule: "2x + 1", show: "2(X) + 1", alt: "Points of y = 2x + 1" },
+      check: { stem: `Is the point ${M("(3, 7)")} on the line ${M("y = 2x + 1")}?`, choices: ["Yes", "No"], answer: 0,
+        why: ["Put x = 3 into the rule: 2(3) + 1 = 7. It matches y = 7, so the point is on the line.", "Check it: 2(3) + 1 = 6 + 1 = 7. That is the y-value of the point, so it is on the line."] } },
+    { title: "Slope: how steep the line is",
+      html: "<p><b>Slope</b> tells you how much y changes when x goes up by 1. Find it from any two points:</p><p class=\"ls-big\">slope = (y₂ − y₁) ÷ (x₂ − x₁)</p><p>People often say \"rise over run\": how far up, divided by how far across. A positive slope climbs to the right, a negative slope falls, and a slope of 0 is flat.</p>",
+      visual: { scene: "line", alt: "A line with its slope triangle", start: { m: 3, b: -1 } },
+      after: "<p class=\"ls-muted ls-small\">Move the sliders to see how the slope changes the line. The orange triangle shows one step right (run 1) and the change in y (the rise).</p>",
+      check: { stem: `What is the slope of the line through ${M("(1, 2)")} and ${M("(3, 8)")}?`, choices: ["3", "6", "1/3", "−3"], answer: 0,
+        why: ["Change in y: 8 − 2 = 6. Change in x: 3 − 1 = 2. 6 ÷ 2 = 3.", "6 is only the rise. Slope divides it by the run: 6 ÷ 2 = 3.", "This is run over rise, upside down. Change in y goes on top.", "y goes up from 2 to 8, so the slope is positive."] } },
+    { title: "Intercepts: where the line crosses the axes",
+      html: "<p>The <b>y-intercept</b> is where the line crosses the y-axis. Every point on the y-axis has <b>x = 0</b>, so put 0 in for x.</p><p>The <b>x-intercept</b> is where it crosses the x-axis. There <b>y = 0</b>, so put 0 in for y.</p><p>For " + M("y = −x + 4") + ": x = 0 gives y = 4, so the y-intercept is (0, 4). y = 0 gives x = 4, so the x-intercept is (4, 0).</p>",
+      check: { stem: `Where does the line ${M("y = −3x + 5")} cross the y-axis?`, choices: [M("(0, 5)"), M("(5, 0)"), M("(0, −3)"), M("(−3, 0)")], answer: 0,
+        why: ["Set x = 0: y = −3(0) + 5 = 5.", "On the y-axis, x is 0, so the point must start with 0.", "−3 is the slope, not where the line crosses.", "This uses the slope and puts it in the wrong place."] } },
+    { title: "The two ways the SAT writes a line",
+      html: "<p><b>Slope-intercept form:</b> " + M("y = mx + b") + ". The slope m and y-intercept b can be read straight off.</p><p><b>Standard form:</b> " + M("Ax + By = C") + ". Same line, written differently. Solve for y to see the slope and intercept.</p><p>Example: " + M("2x + y = 7") + ". Subtract 2x from both sides and you get " + M("y = −2x + 7") + ". Slope −2, y-intercept 7.</p>",
+      check: { stem: `Which equation describes the same line as ${M("y = 3x − 2")}?`, choices: [M("3x − y = 2"), M("3x + y = 2"), M("x − 3y = 2"), M("y − 3x = 2")], answer: 0,
+        why: ["Solve for y: −y = −3x + 2, so y = 3x − 2. Same line.", "Solving gives y = −3x + 2. The slope has the wrong sign.", "Solving gives y = (1/3)x − 2/3. Different slope.", "Solving gives y = 3x + 2. The intercept has the wrong sign."] } }
+  ],
+  glossary: [
+    ["xy-plane", "The grid made by a horizontal x-axis and a vertical y-axis."], ["Origin", "The point (0, 0), where the axes cross."],
+    ["Coordinates", "A point's address (x, y): across first, then up."], ["Variable", "A letter, like x or y, that stands for a number that can change."],
+    ["Constant", "A number that stays fixed, like the 5 in y = 2x + 5. Sometimes a letter such as k stands for a constant."],
+    ["Linear equation", "An equation whose graph is a straight line."], ["Slope (m)", "How much y changes for each 1-unit increase in x: change in y ÷ change in x."],
+    ["Rise and run", "Rise is the change in y (up or down). Run is the change in x (across)."], ["y-intercept (b)", "Where the line crosses the y-axis. Found by setting x = 0."],
+    ["x-intercept", "Where the line crosses the x-axis. Found by setting y = 0."], ["Slope-intercept form", "y = mx + b. Shows the slope and y-intercept directly."],
+    ["Standard form", "Ax + By = C. Solve for y to find the slope."]
+  ],
+  practice: { type: "explore", label: "Shape it", title: "Practice: shape the line", scene: "line", alt: "Graph of your line and the target line",
+    intro: "<p class=\"ls-big\">y = mx + b</p><p><b>b</b> is where the line <b>starts</b> on the y-axis. <b>m</b> is the <b>slope</b>: how far y moves every time x goes 1 step right. In real life, b is a starting amount (a sign-up fee, a starting height) and m is a rate (dollars per month, centimeters per hour).</p>",
+    targets: [{ set: { m: -2, b: 3 }, txt: "Make the line y = −2x + 3. Drag the sliders until your line covers the dashed one." }, { set: { m: 0.5, b: -4 }, txt: "Now make y = 0.5x − 4." }],
+    done: "You can now read slope and starting value straight off an equation." },
+  worked: { stem: `A line passes through ${M("(1, 5)")} and ${M("(4, 11)")}. What is its equation?`,
+    steps: [["Find the slope: change in y over change in x.", M("m = (11 − 5) ÷ (4 − 1) = 6 ÷ 3 = 2")],
+      ["Plug in either point to find b. Use (1, 5).", M("5 = 2(1) + b → 5 = 2 + b → b = 3")],
+      ["Write the equation.", M("y = 2x + 3")],
+      ["Check with the other point, (4, 11).", M("2(4) + 3 = 11 ✓")],
+      ["Test-day tip", "On the digital SAT you can type both points into the built-in graphing calculator to check that the line passes through them."]] },
+  yourTurnIntro: "Same method, now you fill in the steps.",
+  yourTurn: [
+    { type: "fill", stem: `A line passes through ${M("(2, 1)")} and ${M("(6, 9)")}. Find its equation.`,
+      rows: [{ pre: "Slope = (9 − 1) ÷ (6 − 2) =", label: "Slope", answer: 2, hint: "Top: 9 − 1 = 8. Bottom: 6 − 2 = 4. Now divide.", ok: "Slope is 2." },
+        { pre: "Use (2, 1): 1 = 2(2) + b, so b =", label: "b", answer: -3, hint: "2(2) = 4, so 1 = 4 + b. Subtract 4 from both sides.", ok: "b = −3." }],
+      done: "The line is y = 2x − 3. Check: x = 6 gives 2(6) − 3 = 9, which matches (6, 9)." },
+    { type: "balance", stem: `The SAT often writes lines as ${M("Ax + By = C")}. Rewrite ${M("6x + 3y = 9")} as ${M("y = mx + b")}. Whatever you do to one side, you do to the other.`,
+      stages: [{ L: "6x + 3y", R: "9", moves: [["Subtract 6x from both sides", 1, "3y", "−6x + 9", "Good. The y-term is now alone on the left."], ["Divide both sides by 6", 0, 0, 0, "That's allowed, but you'd get x + 0.5y = 1.5, and y still isn't alone. Move the x-term away from y first."], ["Subtract 9 from both sides", 0, 0, 0, "That moves the number, but we want y alone, so the x-term is the one to move."]] },
+        { L: "3y", R: "−6x + 9", moves: [["Multiply both sides by 3", 0, 0, 0, "That gives 9y. We want 1y, so undo the 3 instead."], ["Divide both sides by 3", 1, "y", "−2x + 3", "y is alone: slope −2, starting value 3."], ["Subtract 3 from both sides", 0, 0, 0, "3y means 3 times y, so subtracting 3 doesn't undo it. Use division."]] }],
+      done: " Shortcut for next time: in Ax + By = C, the slope is −A ÷ B, so −6 ÷ 3 = −2." }
+  ],
+  checks: [
+    { stem: `Which statement describes the line ${M("y = −4x + 6")}?`, choices: ["It crosses the y-axis at 6 and falls 4 for each 1 step right.", "It crosses the y-axis at −4 and rises 6 for each 1 step right.", "It crosses the y-axis at 6 and rises 4 for each 1 step right.", "It crosses the y-axis at 4 and falls 6 for each 1 step right."], answer: 0,
+      why: ["b = 6 is the start, and m = −4 means y drops 4 per step.", "This mixes up which number is which. The number next to x is the slope; the number on its own is where the line starts.", "The minus sign matters. A slope of −4 means the line falls.", "This swaps the two numbers. The lone 6 is the starting value."] },
+    { stem: `A plumber charges an $85 visit fee plus $60 per hour. Which equation gives the total cost ${M("C")}, in dollars, for ${M("h")} hours of work?`, choices: [M("C = 60h + 85"), M("C = 85h + 60"), M("C = 145h"), M("C = 60h − 85")], answer: 0,
+      why: ["The $60 rate is the slope and the one-time $85 fee is the starting value.", "The rate goes next to h. $85 is charged once, so it's the starting value, not the hourly rate.", "Adding them would charge $145 every hour. The $85 fee is charged only once.", "The fee is added to the bill, not subtracted."] },
+    { stem: `What is the slope of the line through ${M("(0, 3)")} and ${M("(4, 1)")}?`, choices: [M("−1/2"), M("−2"), M("1/2"), M("2")], answer: 0,
+      why: ["Change in y is 1 − 3 = −2, change in x is 4 − 0 = 4, so −2 ÷ 4 = −1/2.", "This flips the fraction: it puts change in x over change in y. Slope is always change in y on top.", "y goes down from 3 to 1, so the slope must be negative.", "This is both flipped and missing the minus sign."] }
+  ],
+  drill: [
+    { skill: "Slope", lvl: "Easy", stem: `What is the slope of the line ${M("y = 5 − 3x")}?`, choices: ["−3", "5", "3", "−5/3"], answer: 0, exp: "Rewrite as y = −3x + 5. The number multiplying x is the slope: −3." },
+    { skill: "Intercept", lvl: "Easy", stem: `The graph of ${M("y = 4x − 7")} crosses the y-axis at the point ${M("(0, b)")}. What is the value of ${M("b")}?`, answer: -7, exp: "Set x = 0: y = 4(0) − 7 = −7." },
+    { skill: "Context", lvl: "Easy", stem: `A gym charges a one-time sign-up fee of $40 plus $25 per month. Which equation gives the total cost ${M("y")}, in dollars, after ${M("x")} months?`, choices: [M("y = 25x + 40"), M("y = 40x + 25"), M("y = 65x"), M("y = 25x − 40")], answer: 0, exp: "The monthly rate (25) is the slope. The one-time fee (40) is the starting value." },
+    { skill: "Slope", lvl: "Medium", stem: `A line passes through ${M("(−1, 2)")} and ${M("(3, 14)")}. What is the slope of the line?`, answer: 3, exp: "(14 − 2) ÷ (3 − (−1)) = 12 ÷ 4 = 3. Watch the double negative in the bottom." },
+    { skill: "Standard form", lvl: "Medium", stem: `What is the slope of the line ${M("2x + 5y = 20")}?`, choices: ["−2/5", "2", "2/5", "4"], answer: 0, exp: "Solve for y: 5y = −2x + 20, so y = −(2/5)x + 4. Shortcut: −A ÷ B = −2 ÷ 5. (4 is the y-intercept, not the slope.)" },
+    { skill: "Intercept", lvl: "Medium", stem: `The graph of ${M("3x − 4y = 24")} crosses the x-axis at the point ${M("(a, 0)")}. What is the value of ${M("a")}?`, answer: 8, exp: "On the x-axis, y = 0. So 3x = 24 and x = 8." },
+    { skill: "Context", lvl: "Medium", stem: `The height ${M("h")}, in centimeters, of a candle ${M("t")} hours after it is lit is given by ${M("h = 30 − 1.5t")}. What is the best interpretation of 1.5 in this context?`, choices: ["The candle gets 1.5 centimeters shorter each hour.", "The height of the candle before it is lit", "The candle burns out after 1.5 hours.", "The height of the candle after 1 hour"], answer: 0, exp: "1.5 is the rate (the slope, with a minus sign since the candle shrinks). The starting height is 30." },
+    { skill: "Points", lvl: "Medium", stem: `Which point lies on the graph of ${M("y = −2x + 9")}?`, choices: [M("(3, 3)"), M("(2, 4)"), M("(−1, 7)"), M("(4, 2)")], answer: 0, exp: "Plug in x = 3: −2(3) + 9 = 3. That matches. The others give y = 5, 11 and 1." },
+    { skill: "Two points", lvl: "Hard", stem: `A line in the xy-plane passes through ${M("(2, 7)")} and ${M("(6, −1)")}. Which equation defines the line?`, choices: [M("y = −2x + 11"), M("y = 2x + 3"), M("y = −2x + 3"), M("y = −(1/2)x + 8")], answer: 0, exp: "Slope = (−1 − 7) ÷ (6 − 2) = −8 ÷ 4 = −2. Then 7 = −2(2) + b, so b = 11." },
+    { skill: "Standard form", lvl: "Hard", stem: `In the xy-plane, line ℓ has equation ${M("kx + 3y = 12")}, where ${M("k")} is a constant. If the slope of line ℓ is 2, what is the value of ${M("k")}?`, answer: -6, exp: "Solve for y: y = −(k/3)x + 4. So −k/3 = 2, which gives k = −6." }
+  ],
+  takeaway: "Slope is how much y changes for each 1 step in x. The intercept is where the line starts. Get the line into y = mx + b and read both off.",
+  sheet: "<b>Linear equations in two variables:</b> slope = change in y ÷ change in x. Put the line in y = mx + b; m is the rate, b is the start. In Ax + By = C, slope = −A ÷ B."
+};

@@ -391,8 +391,8 @@ const SKILLS={
  psda:[["ratios-rates-and-units","Ratios, rates and units","Proportions, unit rates and unit conversion."],["percentages","Percentages","Percent of, percent change and discounts."],["one-variable-data","One-variable data","Mean, median, range, spread and shape of a data set."],["two-variable-data","Two-variable data","Scatterplots, lines of best fit and models."],["probability","Probability","Probability and conditional probability from counts and tables."],["sample-statistics-and-margin-of-error","Sample statistics and margin of error","What a sample can tell you about a population."],["studies-and-experiments","Studies and experiments","Which conclusions a study's design supports."]],
  geo:[["area-and-volume","Area and volume","Area, surface area and volume of common shapes."],["lines-angles-and-triangles","Lines, angles and triangles","Angle rules, parallel lines and similar triangles."],["right-triangles-and-trigonometry","Right triangles and trigonometry","The Pythagorean theorem, sine, cosine and tangent."],["circles","Circles","Arcs, sectors, radians and circle equations."]]
 };
-// Skills whose lesson is published at lessons/<slug>.html. Add a slug here when its lesson goes live.
-const LESSONS=["linear-equations-two-variables","transitions"];
+// Every skill has a lesson at lessons/<slug>.html (built from lessons/src/<slug>.js).
+const LESSONS=Object.values(SKILLS).flat().map(s=>s[0]);
 function lessonState(slug){
   let best=null, open=null;
   try{ best=JSON.parse(localStorage.getItem("satp-"+slug+"-best")||"null"); open=localStorage.getItem("satp-"+slug+"-open"); }catch(e){}
@@ -1094,6 +1094,7 @@ function route(){
   else if(pg==="calculator") viewCalculator();
   else if(pg==="intro") viewIntro();
   else if(pg==="404") view404();
+  else if(pg==="lesson") setNav("study"); /* lesson pages are drawn by assets/lesson.js */
   else viewHome();
   riseIn();
 }

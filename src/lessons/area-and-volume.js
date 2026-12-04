@@ -1,0 +1,90 @@
+// Lesson: Area and volume (Geometry and Trigonometry). Drawn by assets/lesson.js; built by tools/build-pages.js.
+// `answer` is the index of the right choice as written; the page moves it to a random, balanced position on every visit.
+const M = (s) => `<span class="ls-math">${s}</span>`;
+
+module.exports = {
+  h1: "Area and volume: measure flat shapes and solids",
+  intro: "Find the area of flat shapes and the volume and surface area of solids, use the formulas the SAT gives you, and see what happens to area and volume when a shape is scaled up.",
+  hook: { stem: "A cube has edges 2 cm long. A second cube has edges 3 times as long. The volume of the second cube is how many times the volume of the first?",
+    choices: ["27", "3", "9", "6"], answer: 0,
+    why: ["Every edge is 3 times as long, and volume multiplies three edges: 3 × 3 × 3 = 27. Check: 2³ = 8 and 6³ = 216, and 216 ÷ 8 = 27.", "That's how much longer each edge is. Volume uses three edges, so the 3 is multiplied three times.", "That's how much the area of each face grows (3 × 3). Volume grows by one more factor of 3.", "6 is the new edge length, not the ratio of the volumes."] },
+  basics: [
+    { title: "Area: how many unit squares fit",
+      html: "<p><b>Area</b> counts square units that cover a flat shape.</p><ul><li>Rectangle: " + M("A = lw") + "</li><li>Triangle: " + M("A = ½bh") + ", where h is the height <b>straight up</b> from the base, not a slanted side.</li><li>Circle: " + M("A = πr²") + "</li></ul><p>For an odd shape, split it into rectangles and triangles, or take a big rectangle and subtract the missing piece.</p>",
+      visual: '<div class="ls-vis"><div class="ls-box"><b>Rectangle 6 by 4</b><br>6 × 4 = 24 square units</div><div class="ls-box"><b>Triangle, base 6, height 4</b><br>Half of that rectangle: ½ × 6 × 4 = 12</div></div>',
+      check: { stem: "A triangle has a base of 10 inches and a height of 7 inches. What is its area?", choices: ["35 square inches", "70 square inches", "17 square inches", "24.5 square inches"], answer: 0,
+        why: ["½ × 10 × 7 = 35.", "70 is the base times the height. A triangle is half of that rectangle.", "17 adds the two numbers instead of multiplying.", "This uses the height twice, ½ × 7 × 7, instead of base times height."] } },
+    { title: "Volume: how many unit cubes fit",
+      html: "<p><b>Volume</b> counts cubes that fill a solid.</p><ul><li>Box (rectangular prism): " + M("V = lwh") + "</li><li>Any prism or cylinder: <b>area of the base × height</b>. For a cylinder, " + M("V = πr²h") + ".</li><li>Cones and pyramids are <b>one third</b> of the matching prism: " + M("V = ⅓πr²h") + " and " + M("V = ⅓lwh") + ".</li><li>Sphere: " + M("V = (4/3)πr³") + "</li></ul><p class=\"ls-muted ls-small\">Move the sliders and watch volume and surface area change.</p>",
+      visual: { scene: "prism", alt: "A box with adjustable length, width and height", start: { l: 4, w: 3, h: 2 } },
+      check: { stem: "A cylinder has radius 3 and height 5. What is its volume?", choices: [M("45π"), M("15π"), M("30π"), M("75π")], answer: 0,
+        why: ["Base area π(3²) = 9π, times height 5 = 45π.", "This uses r instead of r²: π × 3 × 5.", "This uses 2r instead of r²: π × 6 × 5.", "This squares the height instead of the radius: π × 3 × 25."] } },
+    { title: "Surface area: wrap the outside",
+      html: "<p><b>Surface area</b> is the total area of every face, like the paper needed to wrap a box.</p><ul><li>A box has 3 pairs of matching faces: " + M("SA = 2(lw + lh + wh)") + ".</li><li>A cube with edge s has 6 equal faces: " + M("SA = 6s²") + ".</li></ul><p>Volume is in <b>cubic</b> units (cm³). Area and surface area are in <b>square</b> units (cm²).</p>",
+      visual: '<div class="ls-vis"><div class="ls-flow"><span class="a">top + bottom: 2 × (4 × 3)</span><span class="a">front + back: 2 × (4 × 2)</span><span class="a">sides: 2 × (3 × 2)</span></div><div class="ls-flow"><span class="g">24 + 16 + 12 = 52</span></div></div>',
+      check: { stem: "A cube has a volume of 64 cubic centimeters. What is its surface area?", choices: ["96 square centimeters", "64 square centimeters", "16 square centimeters", "384 square centimeters"], answer: 0,
+        why: ["Edge = ∛64 = 4. Each face is 4 × 4 = 16, and 6 faces make 96.", "64 is the volume. Surface area is a different measurement.", "16 is the area of one face. A cube has 6.", "This uses 64 as the area of one face. First find the edge, 4."] } },
+    { title: "Scaling: length k, area k², volume k³",
+      html: "<p>If every length of a shape is multiplied by <b>k</b>:</p><ul><li>Perimeter and edge lengths multiply by <b>k</b>.</li><li>Areas multiply by <b>k²</b>.</li><li>Volumes multiply by <b>k³</b>.</li></ul><p>Doubling the radius of a circle makes the area 4 times as large, not 2 times.</p>",
+      visual: '<div class="ls-vis"><div class="ls-flow"><span class="g">length × 2</span><span class="ls-arr">→</span><span class="a">area × 4</span><span class="ls-arr">→</span><span class="a">volume × 8</span></div><div class="ls-flow"><span class="g">length × 3</span><span class="ls-arr">→</span><span class="a">area × 9</span><span class="ls-arr">→</span><span class="a">volume × 27</span></div></div>',
+      check: { stem: "The radius of a circle is doubled. What happens to its area?", choices: ["It is multiplied by 4.", "It is multiplied by 2.", "It is multiplied by 8.", "It increases by 2 square units."], answer: 0,
+        why: ["Area uses r², so (2r)² = 4r².", "Only lengths like the radius and circumference double.", "8 is the factor for volume, which uses three lengths.", "Scaling multiplies the area; it doesn't add a fixed amount."] } },
+    { title: "The SAT gives you the formulas",
+      html: "<p>Every SAT Math section has a <b>reference sheet</b> with the area, volume and special triangle formulas. You don't have to memorize them, but you do have to:</p><ul><li>Pick the right one for the shape.</li><li>Use the <b>radius</b>, not the diameter. If you're given the diameter, halve it first.</li><li>Keep π in the answer when the choices have π.</li></ul>",
+      check: { stem: "A sphere has a diameter of 6. What is its volume?", choices: [M("36π"), M("288π"), M("12π"), M("72π")], answer: 0,
+        why: ["r = 3, so (4/3)π(27) = 36π.", "This uses 6 as the radius: (4/3)π(216) = 288π. Halve the diameter first.", "This uses r² instead of r³: (4/3)π(9) = 12π.", "This uses 4πr² × 2, mixing up the formulas."] } }
+  ],
+  glossary: [
+    ["Area", "The number of square units that cover a flat shape."], ["Volume", "The number of cubic units that fill a solid."],
+    ["Surface area", "The total area of every face of a solid."], ["Prism", "A solid with two matching ends, like a box; V = area of base × height."],
+    ["Cylinder", "A prism with circular ends; V = πr²h."], ["Cone / pyramid", "One third of the matching cylinder or prism: V = ⅓ × base area × height."],
+    ["Sphere", "A ball; V = (4/3)πr³."], ["Scale factor", "The number k every length is multiplied by. Area scales by k², volume by k³."],
+    ["Height", "The distance straight up from the base, at a right angle to it."]
+  ],
+  practice: { type: "explore", label: "Build it", title: "Practice: build the box", scene: "prism", alt: "A box you can resize", start: { l: 1, w: 1, h: 1 },
+    intro: "<p>Use the sliders to build each box. Several boxes can have the same volume, but their surface areas can differ.</p>",
+    targets: [{ want: { V: 30 }, txt: "Build any box with a volume of 30 cubic units." },
+      { want: { V: 24, SA: 52 }, txt: "Build a box with volume 24 and surface area 52." },
+      { want: { V: 36, SA: 66 }, txt: "Build a box with volume 36 that uses the least wrapping paper: surface area 66." }],
+    done: "The same volume can have different surface areas. The closer a box is to a cube, the less wrapping it needs." },
+  worked: { stem: "A cone has a radius of 4 centimeters and a volume of 32π cubic centimeters. What is the height of the cone, in centimeters?",
+    choices: ["6", "2", "24", "1.5"], answer: 0,
+    steps: [["Write the formula.", "The reference sheet gives " + M("V = ⅓πr²h") + "."],
+      ["Plug in what you know.", M("32π = ⅓π(4²)h = (16/3)πh") + "."],
+      ["Solve for h.", "Divide both sides by π: " + M("32 = (16/3)h") + ". Multiply by 3/16: " + M("h = 6") + "."],
+      ["The height is 6 cm.", "Check: ⅓ × π × 16 × 6 = 32π ✓", "reveal"],
+      ["Why the others fail.", "2 forgets the ⅓, which is the cylinder formula. 24 uses r instead of r²: ⅓ × 4 × h = 32. 1.5 uses the diameter 8 instead of the radius 4.", "eliminate"]] },
+  yourTurnIntro: "Your turn: split a shape into pieces, then scale a solid.",
+  yourTurn: [
+    { type: "fill", stem: "An L-shaped floor is a 10 m by 8 m rectangle with a 4 m by 3 m rectangle cut out of one corner. Find its area.",
+      rows: [{ pre: "Area of the full rectangle: 10 × 8 =", label: "Full area", answer: 80, hint: "Multiply length by width.", ok: "80 square meters." },
+        { pre: "Area of the cut-out corner: 4 × 3 =", label: "Corner area", answer: 12, hint: "Multiply the two sides of the missing piece.", ok: "12 square meters." },
+        { pre: "Area of the L-shaped floor: 80 − 12 =", label: "Floor area", answer: 68, hint: "Subtract the missing piece from the whole.", ok: "68 square meters." }],
+      done: "Whole minus missing piece: 68 m²." },
+    { type: "mc", stem: "Now scale a solid.", q: { stem: "A company makes two similar cylindrical cans. Every length of the large can is 2 times the matching length of the small can. The small can holds 150 milliliters. How much does the large can hold?",
+      choices: ["1,200 milliliters", "300 milliliters", "600 milliliters", "450 milliliters"], answer: 0,
+      why: ["Volume scales by 2³ = 8, and 150 × 8 = 1,200.", "This doubles the volume. Volume uses three lengths, so it grows by 2 × 2 × 2.", "This uses 2² = 4, the factor for area.", "This multiplies by 3, perhaps from \"three dimensions.\" The factor is 2³, not 2 × 3."] } }
+  ],
+  checks: [
+    { stem: "A rectangular fish tank is 50 cm long, 30 cm wide and 40 cm tall. It is filled with water to a depth of 20 cm. What is the volume of the water?", choices: ["30,000 cubic centimeters", "60,000 cubic centimeters", "1,500 cubic centimeters", "20,000 cubic centimeters"], answer: 0,
+      why: ["The water is a box 50 by 30 by 20: 50 × 30 × 20 = 30,000.", "That's the volume of the whole tank (height 40), not the water.", "1,500 is only the area of the bottom, 50 × 30.", "This uses 50 × 20 × 20, swapping the width for the depth."] },
+    { stem: "A circle has a circumference of 10π. What is its area?", choices: [M("25π"), M("100π"), M("10π"), M("5π")], answer: 0,
+      why: ["C = 2πr = 10π gives r = 5, so A = π(5²) = 25π.", "This uses 10 as the radius. 10 is the diameter.", "Circumference and area are different measures, and they aren't equal here.", "5 is the radius; the area needs r², 25."] },
+    { stem: "Cube A has a surface area of 54 square inches. Cube B has edges twice as long as cube A. What is the volume of cube B?", choices: ["216 cubic inches", "27 cubic inches", "54 cubic inches", "108 cubic inches"], answer: 0,
+      why: ["Each face of A is 54 ÷ 6 = 9, so A's edge is 3. B's edge is 6, and 6³ = 216.", "27 is the volume of cube A. B's edges are twice as long.", "This doubles cube A's volume. Doubling the edges multiplies the volume by 8.", "This multiplies A's surface area by 2, mixing up area and volume."] }
+  ],
+  drill: [
+    { skill: "Area", lvl: "Easy", stem: "A rectangle has an area of 84 square feet and a width of 7 feet. What is its length, in feet?", answer: 12, exp: "84 ÷ 7 = 12." },
+    { skill: "Volume", lvl: "Easy", stem: "A box is 5 inches long, 4 inches wide and 3 inches tall. What is its volume?", choices: ["60 cubic inches", "12 cubic inches", "94 cubic inches", "20 cubic inches"], answer: 0, exp: "5 × 4 × 3 = 60. (94 is the surface area.)" },
+    { skill: "Circles", lvl: "Easy", stem: "A circle has a radius of 7. What is its area?", choices: [M("49π"), M("14π"), M("7π"), M("196π")], answer: 0, exp: "πr² = π(49) = 49π. (14π is the circumference.)" },
+    { skill: "Composite area", lvl: "Medium", stem: "A rectangular garden is 12 meters by 9 meters. A square patio 3 meters on each side is built inside it. What is the area of the garden not covered by the patio, in square meters?", answer: 99, exp: "12 × 9 = 108, minus 3 × 3 = 9, gives 99." },
+    { skill: "Cylinder", lvl: "Medium", stem: "A cylinder has a volume of 72π cubic units and a height of 8 units. What is its radius?", choices: ["3", "9", "6", "4.5"], answer: 0, exp: "πr²(8) = 72π, so r² = 9 and r = 3. (9 is r², not r.)" },
+    { skill: "Surface area", lvl: "Medium", stem: "What is the surface area of a box that is 6 cm long, 2 cm wide and 5 cm tall?", answer: 104, exp: "2(6·2 + 6·5 + 2·5) = 2(12 + 30 + 10) = 2(52) = 104." },
+    { skill: "Scaling", lvl: "Medium", stem: "Two triangles are similar. The sides of the larger triangle are 3 times as long as the sides of the smaller one. The smaller triangle has an area of 8 square units. What is the area of the larger triangle?", choices: ["72 square units", "24 square units", "216 square units", "64 square units"], answer: 0, exp: "Area scales by 3² = 9: 8 × 9 = 72." },
+    { skill: "Cone", lvl: "Hard", stem: "A cone and a cylinder have the same radius and the same volume. The cylinder is 5 inches tall. How tall is the cone, in inches?", answer: 15, exp: "⅓πr²h = πr²(5), so ⅓h = 5 and h = 15. A cone needs 3 times the height to match a cylinder." },
+    { skill: "Sphere", lvl: "Hard", stem: "A sphere has a volume of 36π cubic meters. What is its radius, in meters?", choices: ["3", "9", "27", "6"], answer: 0, exp: "(4/3)πr³ = 36π gives r³ = 27, so r = 3. (27 is r³; 6 is the diameter.)" },
+    { skill: "Scaling", lvl: "Hard", stem: "A rectangular box has volume V. A second box has a length 2 times as long, a width 3 times as long and the same height. What is the volume of the second box in terms of V?", choices: [M("6V"), M("5V"), M("36V"), M("216V")], answer: 0, exp: "Only two dimensions change: V × 2 × 3 = 6V. The k³ rule only applies when every length is scaled by the same k." }
+  ],
+  takeaway: "Area counts squares; volume counts cubes. Prisms and cylinders are base × height, cones and pyramids are one third of that. When every length is multiplied by k, area is multiplied by k² and volume by k³.",
+  sheet: "<b>Area and volume:</b> rectangle lw, triangle ½bh, circle πr². Box lwh, cylinder πr²h, cone/pyramid ⅓ × base × h, sphere (4/3)πr³. Box SA = 2(lw + lh + wh), cube 6s². Scale by k: lengths ×k, areas ×k², volumes ×k³. Use the radius, not the diameter."
+};

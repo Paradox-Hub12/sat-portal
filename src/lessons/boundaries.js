@@ -1,0 +1,100 @@
+// Lesson: Boundaries (Standard English Conventions). Drawn by assets/lesson.js; built by tools/build-pages.js.
+// In every question, `answer` is the index of the right choice as written here. The page moves it to a
+// random, balanced position on every visit.
+const CQ = "Which choice completes the text so that it conforms to the conventions of Standard English?";
+const C = (passage) => ({ passage, stem: CQ });
+
+module.exports = {
+  h1: "Boundaries: where sentences start, stop and pause",
+  intro: "Boundary questions test the punctuation that joins or separates parts of a sentence: periods, semicolons, colons, commas and dashes. Learn one test, \"can each side stand alone as a sentence?\", and the few rules that follow from it.",
+  hook: { ...C("The first public library in the town opened in 1891 ___ it held fewer than five hundred books."),
+    choices: ["1891; ", "1891, ", "1891 ", "1891, and, "], answer: 0,
+    why: ["Both sides are complete sentences, and a semicolon can join two complete sentences.", "A comma alone can't join two complete sentences. That's a comma splice.", "With no punctuation, two sentences run together. That's a run-on.", "\"And\" can join them, but not with a comma after it: \"1891, and it held\" would be correct."] },
+  basics: [
+    { title: "The one test: can it stand alone?",
+      html: "<p>An <b>independent clause</b> has a subject and a verb and makes sense on its own: <i>The storm passed.</i></p><p>A <b>dependent</b> part can't stand alone: <i>after the storm passed</i>, <i>a map and a flashlight</i>.</p><p>For almost every boundary question, cover the punctuation and ask: <b>is the part before it a complete sentence? Is the part after it?</b> Your two answers decide the punctuation.</p>",
+      visual: '<div class="ls-vis"><div class="ls-flow"><span class="a">The storm passed</span><span class="ls-arr">?</span><span class="a">the sky cleared</span></div><p class="ls-muted ls-small">Both sides stand alone → they need a period, a semicolon, a comma + and/but/so, or a colon if the second explains the first.</p></div>',
+      check: { stem: "Which of these can stand alone as a sentence?", choices: ["The bus was late.", "Because the bus was late.", "After the late bus.", "Which was late."], answer: 0,
+        why: ["Subject (bus) + verb (was), and it makes sense on its own.", "\"Because\" makes it depend on another idea.", "There's no verb.", "\"Which\" makes it depend on something before it."] } },
+    { title: "Joining two complete sentences",
+      html: "<p>When both sides stand alone, these are correct:</p><ul><li>A <b>period</b>: The storm passed. The sky cleared.</li><li>A <b>semicolon</b>: The storm passed; the sky cleared.</li><li>A <b>comma + and/but/or/so/for/nor/yet</b>: The storm passed, and the sky cleared.</li><li>A <b>colon</b>, when the second sentence explains the first: The game was canceled: the field had flooded.</li></ul><p><b>Wrong:</b> a comma alone (<i>comma splice</i>) or nothing at all (<i>run-on</i>).</p><p>Words like <i>however</i> and <i>therefore</i> aren't joining words. \"The storm passed, however the sky stayed gray\" is still a splice; use a semicolon before <i>however</i>.</p>",
+      visual: '<div class="ls-vis"><div class="ls-box">✓ <b>. </b> &nbsp; ✓ <b>; </b> &nbsp; ✓ <b>, and</b><br>✗ <b>, </b> alone &nbsp; ✗ nothing</div></div>',
+      check: { stem: "Which is punctuated correctly?", choices: ["The tide rose quickly; however, no one was hurt.", "The tide rose quickly, however, no one was hurt.", "The tide rose quickly however no one was hurt.", "The tide rose quickly, however no one was hurt."], answer: 0,
+        why: ["Two complete sentences joined by a semicolon, with \"however\" starting the second one.", "A comma before \"however\" still leaves two sentences joined by a comma: a splice.", "No punctuation makes a run-on.", "Still a comma splice."] } },
+    { title: "Colons and semicolons are different",
+      html: "<ul><li>A <b>semicolon</b> joins two complete sentences. Both sides must stand alone.</li><li>A <b>colon</b> needs a complete sentence <b>before</b> it. After it can come a list, an example, an explanation or another sentence.</li></ul><p>\"She packed three things<b>:</b> a map, a flashlight and water\" ✓<br>\"She packed three things<b>;</b> a map, a flashlight and water\" ✗ (the list can't stand alone)<br>\"She packed<b>:</b> a map and water\" ✗ (\"She packed\" isn't complete here)</p>",
+      check: { stem: "Which is punctuated correctly?", choices: ["The recipe needs only two ingredients: flour and water.", "The recipe needs only two ingredients; flour and water.", "The recipe needs: flour and water.", "The recipe needs only two ingredients, flour; and water."], answer: 0,
+        why: ["A complete sentence before the colon, and a list after it.", "\"Flour and water\" can't stand alone, so a semicolon is wrong.", "\"The recipe needs\" isn't complete; a colon can't split a verb from its object.", "A semicolon can't split a two-item list."] } },
+    { title: "Pairs, and no punctuation at all",
+      html: "<p>Extra information that could be lifted out of a sentence is set off by a <b>matching pair</b>: two commas, two dashes or two parentheses. Don't mix them.</p><p>\"The painter<b>,</b> who was born in Peru<b>,</b> moved to Paris.\" ✓<br>\"The painter<b>,</b> who was born in Peru<b> —</b> moved to Paris.\" ✗</p><p>And sometimes the right answer is <b>no punctuation</b>. Never put a single comma between a subject and its verb, or between a verb and its object: \"The results of the study<b>,</b> surprised everyone\" ✗.</p>",
+      check: { stem: "Which is punctuated correctly?", choices: ["The bridge, which opened in 1937, spans the bay.", "The bridge, which opened in 1937 — spans the bay.", "The bridge which opened in 1937, spans the bay.", "The bridge, which opened in 1937 spans the bay."], answer: 0,
+        why: ["The extra information is set off by a matching pair of commas.", "A comma and a dash don't match.", "There's a closing comma but no opening one.", "There's an opening comma but no closing one."] } }
+  ],
+  glossary: [
+    ["Independent clause", "A group of words with a subject and verb that can stand alone as a sentence."], ["Dependent clause", "A clause that can't stand alone, often starting with because, although, which or when."],
+    ["Comma splice", "Two complete sentences joined with only a comma. Always wrong."], ["Run-on", "Two complete sentences joined with no punctuation. Always wrong."],
+    ["Semicolon (;)", "Joins two complete sentences."], ["Colon (:)", "Follows a complete sentence and introduces a list, example or explanation."],
+    ["FANBOYS", "The joining words for, and, nor, but, or, yet, so; with a comma, they can join two sentences."], ["Nonessential element", "Extra information set off by a matching pair of commas, dashes or parentheses."]
+  ],
+  practice: { type: "sort", label: "Sort", title: "Practice: right or wrong boundary?",
+    intro: "Tap a sentence, then tap what it is. Sort all 9 to continue.",
+    buckets: [{ k: "c", name: "Correct", sym: "✓", hint: "no error" }, { k: "s", name: "Comma splice", sym: ",", hint: "two sentences, just a comma" }, { k: "m", name: "Misused ; or :", sym: ";", hint: "wrong side can't stand alone" }],
+    items: [["The storm passed; the sky cleared.", "c", "Both sides stand alone, so a semicolon works."],
+      ["The storm passed, the sky cleared.", "s", "Two complete sentences with only a comma between them."],
+      ["The storm passed, and the sky cleared.", "c", "Comma + \"and\" joins two sentences."],
+      ["The museum has one rule, visitors can't touch the art.", "s", "Both sides are complete sentences. Use a colon or a period."],
+      ["She packed three things; a map, a flashlight and water.", "m", "The list after the semicolon can't stand alone. Use a colon."],
+      ["She packed three things: a map, a flashlight and water.", "c", "A complete sentence, then a colon and a list."],
+      ["Although it rained; the game continued.", "m", "\"Although it rained\" can't stand alone. Use a comma."],
+      ["Although it rained, the game continued.", "c", "A dependent part, a comma, then the main sentence."],
+      ["The team trained hard, therefore they won.", "s", "\"Therefore\" isn't a joining word, so this is still a splice. Use a semicolon before it."]],
+    done: "Check each side: can it stand alone? That decides the punctuation." },
+  worked: { ...C("In 1977, NASA launched the Voyager 1 space probe to study Jupiter and Saturn ___ about thirty-five years later, the probe became the first human-made object to reach interstellar space."),
+    choices: ["Saturn. About", "Saturn, about", "Saturn about", "Saturn: and about"], answer: 0,
+    steps: [["Cover the punctuation and test the left side.", "\"In 1977, NASA launched the Voyager 1 space probe to study Jupiter and Saturn\": a complete sentence."],
+      ["Test the right side.", "\"About thirty-five years later, the probe became the first human-made object to reach interstellar space\": also complete."],
+      ["Two complete sentences.", "They need a period, a semicolon or a comma + joining word. A period is offered.", "reveal"],
+      ["Check the others.", "A comma alone is a splice. Nothing is a run-on. \"Saturn: and about\" puts a colon before \"and,\" which isn't a standard way to join two sentences.", "eliminate"]] },
+  yourTurnIntro: "Test each side first. The choices stay hidden until you do.",
+  yourTurn: [
+    { type: "twostep", passage: "The chef's menu changes every season ___ in spring, it features peas, asparagus and fresh herbs.",
+      prompt: "Cover the blank. Can each side stand alone as a sentence?", options: ["Yes, both sides can", "Only the left side can", "Only the right side can", "Neither side can"], answer: 0,
+      okWhy: "\"The chef's menu changes every season\" and \"in spring, it features peas, asparagus and fresh herbs\" are both complete.",
+      wrongWhy: [null, "Read the right side alone: \"In spring, it features peas, asparagus and fresh herbs.\" Is that complete?", "Read the left side alone: \"The chef's menu changes every season.\" Is that complete?", "Both have a subject and a verb and make sense alone."],
+      prompt2: "Now choose the punctuation.",
+      q: { stem: CQ, choices: ["season; ", "season, ", "season ", "season, which "], answer: 0,
+        why: ["A semicolon joins two complete sentences.", "A comma alone would be a splice.", "No punctuation makes a run-on.", "\"Which\" would make the second part depend on the first, but then \"in spring, it features\" doesn't fit: \"which in spring it features\" isn't grammatical."] } },
+    { type: "twostep", passage: "The festival offers activities for every age ___ face painting, a climbing wall and a jazz concert.",
+      prompt: "Cover the blank. Can each side stand alone as a sentence?", options: ["Only the left side can", "Yes, both sides can", "Only the right side can", "Neither side can"], answer: 0,
+      okWhy: "The left side is complete, but \"face painting, a climbing wall and a jazz concert\" is just a list.",
+      wrongWhy: [null, "Read the right side alone. Does it have a verb?", "The right side is a list with no verb, so it can't stand alone.", "The left side has a subject (festival) and a verb (offers)."],
+      prompt2: "Now choose the punctuation.",
+      q: { stem: CQ, choices: ["age: ", "age; ", "age. ", "age, and "], answer: 0,
+        why: ["A complete sentence before, a list after: that's what a colon is for.", "A semicolon needs a complete sentence on both sides.", "A period would leave the list as a fragment.", "\"And\" would need a second complete sentence after it."] } }
+  ],
+  checks: [
+    { ...C("Many desert plants store water in thick leaves or stems ___ the saguaro cactus can hold hundreds of liters after a heavy rain."),
+      choices: ["stems. The", "stems, the", "stems the", "stems; and the"], answer: 0,
+      why: ["Two complete sentences, separated by a period.", "A comma alone makes a splice.", "No punctuation makes a run-on.", "\"And\" after a semicolon isn't standard; use the semicolon alone or a comma + and."] },
+    { ...C("The results of the long-term study ___ that the new crop variety needs far less water than older types."),
+      choices: ["show", "show,", ", show", "show:"], answer: 0,
+      why: ["No punctuation belongs between the subject (results), the verb (show) and its object.", "A comma can't separate a verb from what follows it here.", "A comma can't separate a subject from its verb.", "A colon must follow a complete sentence, and \"the results of the study show\" isn't complete without its object."] },
+    { ...C("Ada Lovelace ___ often called the first computer programmer, wrote notes in 1843 describing how a machine could follow a sequence of instructions."),
+      choices: ["Lovelace,", "Lovelace", "Lovelace —", "Lovelace;"], answer: 0,
+      why: ["\"Often called the first computer programmer\" is extra information. A comma here matches the comma after \"programmer.\"", "Without a comma, the closing comma has nothing to match.", "A dash doesn't match the comma after \"programmer.\"", "\"Ada Lovelace\" can't stand alone, so a semicolon is wrong."] }
+  ],
+  drill: [
+    { skill: "Two sentences", lvl: "Easy", ...C("The library closes at 6 p.m. on weekdays ___ on weekends, it stays open until 9 p.m."), choices: ["weekdays; ", "weekdays, ", "weekdays ", "weekdays, but, "], answer: 0, exp: "Both sides are complete, so a semicolon works. A comma alone is a splice." },
+    { skill: "Colon", lvl: "Easy", ...C("The kit includes everything a new gardener needs ___ seeds, gloves, a trowel and a watering can."), choices: ["needs: ", "needs; ", "needs. ", "needs and "], answer: 0, exp: "A complete sentence before a list calls for a colon." },
+    { skill: "Introductory part", lvl: "Easy", ...C("After the concert ended ___ the musicians signed autographs for fans."), choices: ["ended, ", "ended; ", "ended. ", "ended: "], answer: 0, exp: "\"After the concert ended\" can't stand alone, so it's followed by a comma, not a semicolon, period or colon." },
+    { skill: "No punctuation", lvl: "Medium", ...C("The engineers who designed the new subway cars ___ wider doors to help passengers board faster."), choices: ["chose", "chose,", ", chose", "chose:"], answer: 0, exp: "\"The engineers who designed the new subway cars\" is the subject, and \"chose\" is the verb. No punctuation goes between them or before the object." },
+    { skill: "Pairs", lvl: "Medium", ...C("The Amazon River — which carries more water than any other river on Earth ___ flows through several countries in South America."), choices: ["Earth —", "Earth,", "Earth", "Earth;"], answer: 0, exp: "The extra information opens with a dash, so it must close with a dash." },
+    { skill: "However", lvl: "Medium", ...C("The bakery's sourdough sold out every morning ___ the owners decided to bake a second batch each afternoon."), choices: ["morning; therefore, ", "morning, therefore ", "morning therefore, ", "morning, therefore, "], answer: 0, exp: "\"Therefore\" isn't a joining word, so a semicolon must come before it." },
+    { skill: "Two sentences", lvl: "Medium", ...C("Some bird species can recognize individual human faces ___ crows have been observed scolding people who once threatened them, even years later."), choices: ["faces: ", "faces, ", "faces ", "faces, and, "], answer: 0, exp: "The second sentence explains the first, and a colon can introduce an explanation after a complete sentence. A comma alone is a splice." },
+    { skill: "Pairs", lvl: "Hard", ...C("Chemist Rosalind Franklin's x-ray images of DNA, including the famous image known as Photo 51 ___ helped reveal the molecule's double-helix shape."), choices: ["51,", "51", "51 —", "51;"], answer: 0, exp: "\"Including the famous image known as Photo 51\" is extra information. It opens with a comma, so it must close with a comma." },
+    { skill: "Essential element", lvl: "Hard", ...C("The poet ___ won the Pulitzer Prize for Poetry in 1950, becoming the first Black author to receive a Pulitzer."), choices: ["Gwendolyn Brooks", "Gwendolyn Brooks,", "Gwendolyn Brooks:", "Gwendolyn Brooks;"], answer: 0, exp: "The name tells you which poet, so it's essential and takes no punctuation. A single comma would split the subject from its verb." },
+    { skill: "Colon vs. semicolon", lvl: "Hard", ...C("The team's research pointed to a single cause of the crop failures ___ a fungus that spread quickly in the unusually wet spring."), choices: ["failures: ", "failures; ", "failures, it was ", "failures. "], answer: 0, exp: "The part after the blank names the cause but can't stand alone (no main verb), so a colon is right. A semicolon or period would leave a fragment, and \"it was\" would make a comma splice." }
+  ],
+  takeaway: "Cover the punctuation and test each side. Two complete sentences need a period, a semicolon, a comma + and/but/so, or a colon when the second explains the first. A colon needs a complete sentence before it. Extra information takes a matching pair. Never split a subject from its verb.",
+  sheet: "<b>Boundaries:</b> can each side stand alone? Both → . or ; or , + FANBOYS, or : if the second explains the first (never a lone comma). Left only → colon before a list or explanation. Pairs must match (, , or — —). No comma between subject and verb. However/therefore need ; before them."
+};

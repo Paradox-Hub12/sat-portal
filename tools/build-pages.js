@@ -2,7 +2,8 @@
 // Builds every page of the site from src/shell.html + assets/sat.js, with the page's
 // content already in the HTML (so search engines and slow phones see it without waiting
 // for the script), its own title, description, share preview and structured data.
-// Also adds head tags to the lesson pages and writes sitemap.xml.
+// Lesson pages (lessons/<slug>.html) are built the same way from their data in src/lessons/<slug>.js,
+// drawn by assets/lesson.js. Also writes sitemap.xml.
 //
 // Run from the repo root:  node tools/build-pages.js
 // Needs Playwright (Chromium) to pre-render the pages.
@@ -81,6 +82,43 @@ function faqLd(faq) {
   };
 }
 
+// The 30 skills by area, read from assets/sat.js so there is one list.
+function readSkills() {
+  const m = read("assets/sat.js").match(/const SKILLS=(\{[\s\S]*?\n\});/);
+  if (!m) throw new Error("SKILLS not found in assets/sat.js");
+  return Function(`return ${m[1]}`)();
+}
+
+// One page per lesson, added to PAGES. The lesson's words live in src/lessons/<slug>.js,
+// its title and description in LESSONS (tools/pages.js).
+function lessonPages() {
+  const SKILLS = readSkills(), order = ["craft", "info", "conv", "expr", "alg", "adv", "psda", "geo"];
+  const all = order.flatMap((id) => SKILLS[id].map((s) => ({ id, slug: s[0], name: s[1] })));
+  // LESSONS_PARTIAL=1 builds only the lessons that have a data file (for drafts; never for a release).
+  const have = (l) => fs.existsSync(path.join(ROOT, "src/lessons", l.slug + ".js"));
+  return LESSONS.filter((l) => have(l) || !process.env.LESSONS_PARTIAL).map((l) => {
+    const i = all.findIndex((s) => s.slug === l.slug);
+    if (i < 0) throw new Error(`${l.slug} is not a skill in assets/sat.js`);
+    const sk = all[i], areaPage = PAGES.find((p) => p.page === "topic-" + sk.id);
+    const data = require(path.join(ROOT, "src/lessons", l.slug + ".js"));
+    const nx = all[i + 1] && ["craft", "info", "conv", "expr"].includes(all[i + 1].id) === ["craft", "info", "conv", "expr"].includes(sk.id) ? all[i + 1] : null;
+    const lesson = { ...data, slug: l.slug, name: sk.name,
+      area: { name: areaPage.area, path: areaPage.path, skills: SKILLS[sk.id].map((s) => [s[0], s[1]]) },
+      next: data.next === null ? null : nx ? [nx.slug, nx.name] : null };
+    const url = `/lessons/${l.slug}.html`;
+    return { path: url, file: url.slice(1), page: "lesson", nav: "study", title: l.title, description: l.description,
+      crumbs: [["Study", "/study/"], [areaPage.area, areaPage.path], [sk.name, url]], lesson };
+  });
+}
+
+function lessonLd(p) {
+  return { "@context": "https://schema.org", "@type": "LearningResource", name: p.lesson.h1, description: p.description,
+    url: SITE + p.path, inLanguage: "en-US", isAccessibleForFree: true, learningResourceType: "Interactive lesson",
+    educationalLevel: "High school", teaches: p.lesson.name,
+    about: { "@type": "Thing", name: "SAT " + p.lesson.area.name },
+    provider: { "@type": "Organization", name: BRAND, url: "https://myroughpage.com/" } };
+}
+
 function renderPage(shell, p, main, extraLd) {
   let html = shell
     .replace("{{HEAD}}", () => headTags(p, extraLd))
@@ -90,6 +128,11 @@ function renderPage(shell, p, main, extraLd) {
     .replace("{{PAGE}}", p.page)
     .replace("{{MAIN}}", () => main);
   if (p.nav) html = html.replace(`data-r="${p.nav}">`, `data-r="${p.nav}" class="on" aria-current="page">`);
+  if (p.lesson) {
+    const data = JSON.stringify(p.lesson).replace(/</g, "\\u003c").replace(/\u2028|\u2029/g, (c) => (c === "\u2028" ? "\\u2028" : "\\u2029"));
+    html = html.replace("</head>", () => `<link rel="stylesheet" href="/assets/lesson.css?v=${hash("assets/lesson.css")}">\n</head>`)
+      .replace('<script src="/assets/sat.js', () => `<script>window.LESSON=${data};</script>\n<script src="/assets/lesson.js?v=${hash("assets/lesson.js")}" defer></script>\n<script src="/assets/sat.js`);
+  }
   return html;
 }
 
@@ -106,37 +149,19 @@ function serve() {
   return new Promise((ok) => server.listen(0, "127.0.0.1", () => ok(server)));
 }
 
-// Fixes old links in lesson pages (../index.html#study) to the real addresses.
-const LEGACY = { home: "/", intro: "/sat-guide/", study: "/study/", test: "/practice-tests/", results: "/practice-tests/results/", calculator: "/calculator/", formulas: "/calculator/" };
-function fixLessonLinks(html, topicPaths) {
-  return html.replace(/(?:\.\.\/)?index\.html#([a-z-]+)/g, (m, h) => {
-    if (LEGACY[h]) return LEGACY[h];
-    if (h.startsWith("topic-") && topicPaths[h]) return topicPaths[h];
-    return m;
-  });
-}
-
-function buildLesson(l, topicPaths) {
-  let html = read(l.file);
-  const p = { ...l, path: "/" + l.file };
-  const block = `<!-- seo:start (added by tools/build-pages.js) -->\n${headTags(p)}\n<!-- seo:end -->`;
-  if (html.includes("<!-- seo:start")) html = html.replace(/<!-- seo:start[\s\S]*?<!-- seo:end -->/, () => block);
-  else html = html.replace(/<title>[^<]*<\/title>/, () => block);
-  html = fixLessonLinks(html, topicPaths);
-  write(l.file, html);
-}
-
 function sitemap() {
   const today = new Date().toISOString().slice(0, 10);
-  const urls = [...PAGES.filter((p) => !p.noindex).map((p) => p.path), ...LESSONS.map((l) => "/" + l.file)];
+  const urls = PAGES.filter((p) => !p.noindex).map((p) => p.path);
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls
     .map((u) => `  <url><loc>${SITE}${u}</loc><lastmod>${today}</lastmod></url>`).join("\n")}\n</urlset>\n`;
 }
 
 (async () => {
   const shell = read("src/shell.html");
+  PAGES.push(...lessonPages());
+  const extraFor = (p) => (p.path === "/" ? siteLd() : p.lesson ? [lessonLd(p)] : []);
   // 1. Write every page with an empty main, so the script can render it.
-  for (const p of PAGES) write(fileFor(p), renderPage(shell, p, "", p.path === "/" ? siteLd() : []));
+  for (const p of PAGES) write(fileFor(p), renderPage(shell, p, "", extraFor(p)));
 
   // 2. Render each page in a browser and keep what the script put in <main>.
   const server = await serve();
@@ -145,7 +170,7 @@ function sitemap() {
   const ctx = await browser.newContext({ viewport: { width: 1280, height: 900 }, reducedMotion: "reduce" });
   const errors = [];
   for (const p of PAGES) {
-    let main = "", extra = p.path === "/" ? siteLd() : [];
+    let main = "", extra = extraFor(p);
     if (p.prerender !== false) {
       const page = await ctx.newPage();
       page.on("pageerror", (e) => errors.push(`${p.path}: ${e.message}`));
@@ -164,9 +189,7 @@ function sitemap() {
   await browser.close();
   server.close();
 
-  // 3. Lessons and sitemap.
-  const topicPaths = Object.fromEntries(PAGES.filter((p) => p.page.startsWith("topic-")).map((p) => [p.page, p.path]));
-  for (const l of LESSONS) { buildLesson(l, topicPaths); console.log(`updated ${l.file}`); }
+  // 3. Sitemap.
   write("sitemap.xml", sitemap());
   console.log("wrote sitemap.xml");
   if (errors.length) { console.error("Script errors while rendering:\n" + errors.join("\n")); process.exit(1); }
