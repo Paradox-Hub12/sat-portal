@@ -1460,16 +1460,16 @@
      "domain": "Standard English Conventions",
      "skill": "Form, Structure, and Sense",
      "difficulty": "medium",
-     "passage": "The Erie Canal, which linked the Hudson River with Lake Erie, opened in 1825; over the preceding eight years, workers ______ more than 580 kilometers of waterway across New York State.",
+     "passage": "The field diaries kept by the expedition’s mapmaker and her two assistants, along with a sketch map that turned up decades later in a government archive, ______ that the party crossed the mountain range by a pass that later travelers believed was impassable.",
      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
      "choices": {
-      "A": "will have dug",
-      "B": "have dug",
-      "C": "had dug",
-      "D": "dig"
+      "A": "shows",
+      "B": "has shown",
+      "C": "show",
+      "D": "showing"
      },
      "answer": "C",
-     "explanation": "Choice C is the best answer because the digging took place during the eight years before another past event, the canal’s opening in 1825. The past perfect “had dug” expresses an action completed before a specific past time. Choice D is incorrect because the present tense doesn’t fit a past event. Choice B is incorrect because the present perfect connects an action to the present, not to a past moment. Choice A is incorrect because the future perfect refers to an action that will be completed in the future."
+     "explanation": "Choice C is the best answer because the subject of the sentence is the plural noun “diaries.” The phrase “along with a sketch map . . .” doesn’t make the subject compound, and the noun “assistants” is part of a prepositional phrase, so the plural verb “show” is needed. Choice A is incorrect because the singular verb “shows” doesn’t agree with “diaries.” Choice B is incorrect because “has shown” is singular. Choice D is incorrect because “showing” is not a finite verb and leaves the sentence without a main verb."
     },
     {
      "id": "rw2h-18",
@@ -2382,7 +2382,7 @@
      "type": "mc",
      "domain": "Algebra",
      "skill": "Linear equations in one variable",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "A printer starts a 500-page job printing 24 pages per minute. After <i>t</i> minutes, it switches to a faster mode and prints 30 pages per minute for the rest of the job. The entire job takes 18 minutes. What is the value of <i>t</i>?",
      "choices": {
       "A": "5",
@@ -2399,7 +2399,7 @@
      "type": "mc",
      "domain": "Algebra",
      "skill": "Linear equations in two variables",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "In the <i>xy</i>-plane, line <i>p</i> passes through the point (−2, 5). The <i>x</i>-intercept of line <i>p</i> is twice its <i>y</i>-intercept, and both intercepts are nonzero. What is the <i>y</i>-coordinate of the <i>y</i>-intercept of line <i>p</i>?",
      "choices": {
       "A": "−4",
@@ -2416,7 +2416,7 @@
      "type": "mc",
      "domain": "Advanced Math",
      "skill": "Nonlinear equations in one variable and systems of equations in two variables",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "<i>x</i>² + <i>y</i>² = 10<br><i>y</i> = 2<i>x</i> − 5<br><br>The graphs of the given equations in the <i>xy</i>-plane intersect at two points. What is the greatest <i>y</i>-coordinate of these points?",
      "choices": {
       "A": "1",
@@ -2433,7 +2433,7 @@
      "type": "spr",
      "domain": "Geometry and Trigonometry",
      "skill": "Circles",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "A square is inscribed in a circle, so that all four vertices of the square lie on the circle. The area of the circle is 50π square centimeters. What is the area, in square centimeters, of the square?",
      "answer": [
       "100"
@@ -2446,7 +2446,7 @@
      "type": "mc",
      "domain": "Algebra",
      "skill": "Linear equations in one variable",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "(<i>k</i> − 2)<i>x</i> + 3 = 5<i>x</i> + <i>k</i><br><br>In the given equation, <i>k</i> is a constant. For what value of <i>k</i> does the equation have no solution?",
      "choices": {
       "A": "3",
@@ -2463,7 +2463,7 @@
      "type": "mc",
      "domain": "Problem-Solving and Data Analysis",
      "skill": "Percentages",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "The number of members of an online club <i>x</i> years after it was founded is modeled by <i>y</i> = 3,200(1.05)<sup><i>x</i></sup>. According to the model, by what percent does the number of members increase every 2 years?",
      "choices": {
       "A": "5%",
@@ -2480,7 +2480,7 @@
      "type": "spr",
      "domain": "Advanced Math",
      "skill": "Exponential functions",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "The function <i>f</i> is defined by <i>f</i>(<i>x</i>) = <i>a</i>(1/2)<sup><i>x</i></sup> + <i>b</i>, where <i>a</i> and <i>b</i> are constants. In the <i>xy</i>-plane, the graph of <i>y</i> = <i>f</i>(<i>x</i>) passes through the point (0, 11) and has a horizontal asymptote at <i>y</i> = 3. What is the value of <i>f</i>(3)?",
      "answer": [
       "4"
@@ -2493,7 +2493,7 @@
      "type": "mc",
      "domain": "Algebra",
      "skill": "Linear functions",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "For the linear function <i>h</i>, <i>h</i>(<i>x</i> + 2) − <i>h</i>(<i>x</i>) = 7 for all values of <i>x</i>, and <i>h</i>(0) = −3. What is the value of <i>h</i>(10)?",
      "choices": {
       "A": "32",
@@ -2510,7 +2510,7 @@
      "type": "mc",
      "domain": "Geometry and Trigonometry",
      "skill": "Right triangles and trigonometry",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "In right triangle <i>ABC</i>, angle <i>C</i> is a right angle, sin <i>A</i> = 5/13, and <i>BC</i> = 15. What is the area of triangle <i>ABC</i>?",
      "choices": {
       "A": "135",
@@ -2527,7 +2527,7 @@
      "type": "mc",
      "domain": "Advanced Math",
      "skill": "Equivalent expressions",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "The expression 6<i>x</i>² + <i>bx</i> − 28, where <i>b</i> is a constant, has a factor of 3<i>x</i> + 4. What is the value of <i>b</i>?",
      "choices": {
       "A": "−13",
@@ -2544,7 +2544,7 @@
      "type": "mc",
      "domain": "Problem-Solving and Data Analysis",
      "skill": "One-variable data: center and spread",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "A data set of 10 values has a mean of 30 and a standard deviation of 6. Two new values, each equal to 30, are added to the data set. Which statement correctly compares the new data set of 12 values with the original data set?",
      "choices": {
       "A": "The mean is greater, and the standard deviation is the same.",
@@ -2561,7 +2561,7 @@
      "type": "mc",
      "domain": "Algebra",
      "skill": "Linear equations in two variables",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "In the <i>xy</i>-plane, a line with a slope of 3 passes through the points (<i>k</i>, 4) and (2, <i>k</i>). What is the value of <i>k</i>?",
      "choices": {
       "A": "1",
@@ -2579,15 +2579,15 @@
      "domain": "Advanced Math",
      "skill": "Equivalent expressions",
      "difficulty": "hard",
-     "prompt": "Which expression is equivalent to 9<sup><i>x</i>/2</sup> · 27<sup>−<i>x</i>/3</sup>?",
+     "prompt": "For how many positive integers <i>n</i> is the value of (<i>n</i>² + 24)/<i>n</i> an integer?",
      "choices": {
-      "A": "3<sup>−<i>x</i></sup>",
-      "B": "3<sup><i>x</i></sup>",
-      "C": "3<sup>2<i>x</i></sup>",
-      "D": "1"
+      "A": "24",
+      "B": "16",
+      "C": "6",
+      "D": "8"
      },
      "answer": "D",
-     "explanation": "Choice D is correct. Since 9 = 3² and 27 = 3³, the expression equals 3<sup>2(<i>x</i>/2)</sup> · 3<sup>3(−<i>x</i>/3)</sup> = 3<sup><i>x</i></sup> · 3<sup>−<i>x</i></sup> = 3<sup>0</sup> = 1. Choice B ignores the second factor. Choice A ignores the first factor. Choice C results from adding the exponents incorrectly."
+     "explanation": "Choice D is correct. The expression is equivalent to <i>n</i> + 24/<i>n</i>. Since <i>n</i> is an integer, this is an integer exactly when 24/<i>n</i> is an integer, that is, when <i>n</i> is a positive factor of 24. The positive factors of 24 are 1, 2, 3, 4, 6, 8, 12, and 24, so there are 8 such integers. Choice A is the number 24 itself, not the number of its factors. Choice B also counts the negative factors of 24, but <i>n</i> must be positive. Choice C leaves out the factors 1 and 24."
     },
     {
      "id": "math2h-14",
@@ -2596,15 +2596,15 @@
      "domain": "Algebra",
      "skill": "Systems of linear equations",
      "difficulty": "hard",
-     "prompt": "6<i>x</i> − 9<i>y</i> = 4<br><i>kx</i> − 3<i>y</i> = <i>c</i><br><br>In the given system of equations, <i>k</i> and <i>c</i> are constants. The system has no solution. Which of the following could be the values of <i>k</i> and <i>c</i>?",
+     "prompt": "<i>x</i> + 2<i>y</i> = 10<br>3<i>x</i> − <i>k</i><i>y</i> = 6<br><br>In the given system of equations, <i>k</i> is an integer. For how many values of <i>k</i> does the system have a solution (<i>x</i>, <i>y</i>) in which <i>x</i> and <i>y</i> are both positive integers?",
      "choices": {
-      "A": "<i>k</i> = 2 and <i>c</i> = 1",
-      "B": "<i>k</i> = 2 and <i>c</i> = 4/3",
-      "C": "<i>k</i> = 6 and <i>c</i> = 4",
-      "D": "<i>k</i> = −2 and <i>c</i> = 1"
+      "A": "4",
+      "B": "5",
+      "C": "3",
+      "D": "2"
      },
      "answer": "A",
-     "explanation": "Choice A is correct. Dividing the first equation by 3 gives 2<i>x</i> − 3<i>y</i> = 4/3. The system has no solution when the second equation has the same coefficients but a different constant, so <i>k</i> = 2 and <i>c</i> ≠ 4/3. Choice A satisfies these conditions. Choice B makes the equations equivalent, so the system has infinitely many solutions. Choices C and D give lines with different slopes, so each of those systems has exactly one solution."
+     "explanation": "Choice A is correct. The positive integer solutions of <i>x</i> + 2<i>y</i> = 10 are (8, 1), (6, 2), (4, 3), and (2, 4). For each, the second equation gives <i>k</i><i>y</i> = 3<i>x</i> − 6, so <i>k</i> = (3<i>x</i> − 6)/<i>y</i>. This gives <i>k</i> = 18/1 = 18, <i>k</i> = 12/2 = 6, <i>k</i> = 6/3 = 2, and <i>k</i> = 0/4 = 0. All four are integers and all are different, so there are 4 values of <i>k</i>. Choice B also counts (10, 0), but 0 is not a positive integer. Choice C leaves out <i>k</i> = 0, which is an integer even though the second equation becomes 3<i>x</i> = 6. Choice D counts only the solutions in which <i>x</i> is a multiple of 4."
     },
     {
      "id": "math2h-15",
@@ -2625,16 +2625,16 @@
      "type": "mc",
      "domain": "Problem-Solving and Data Analysis",
      "skill": "Probability and conditional probability",
-     "difficulty": "hard",
-     "prompt": "At a high school, 40% of the students in the junior and senior classes are juniors, and the rest are seniors. Of the juniors, 25% drive to school, and of the seniors, 50% drive to school. If a junior or senior who drives to school is chosen at random, what is the probability that the student is a senior?",
+     "difficulty": "medium",
+     "prompt": "Five cards are numbered 1, 2, 3, 4, and 5. Two of the cards are chosen at random without replacement. What is the probability that the greater of the two numbers chosen is 4?",
      "choices": {
-      "A": "1/4",
-      "B": "3/10",
-      "C": "1/2",
-      "D": "3/4"
+      "A": "1/5",
+      "B": "2/5",
+      "C": "3/20",
+      "D": "3/10"
      },
      "answer": "D",
-     "explanation": "Choice D is correct. Juniors who drive make up 0.40(0.25) = 0.10 of the students, and seniors who drive make up 0.60(0.50) = 0.30. Of the 0.40 who drive, 0.30 are seniors, so the probability is 0.30/0.40 = 3/4. Choice A is the probability that a driver is a junior. Choice B is the fraction of all students who are seniors who drive. Choice C is the percent of seniors who drive, which doesn’t account for the restriction to drivers."
+     "explanation": "Choice D is correct. There are 10 equally likely pairs of cards: (5 × 4)/2 = 10. The pairs whose greater number is 4 are {1, 4}, {2, 4}, and {3, 4}, so the probability is 3/10. Choice A is the probability that a particular card, such as 4, is the first card chosen. Choice B is the probability that the card numbered 4 is one of the two chosen, which includes the pair {4, 5}. Choice C results from counting ordered pairs (20 of them) but counting only one order of each favorable pair."
     },
     {
      "id": "math2h-17",
@@ -2643,15 +2643,15 @@
      "domain": "Advanced Math",
      "skill": "Nonlinear functions",
      "difficulty": "hard",
-     "prompt": "<i>p</i>(<i>x</i>) = <i>x</i>³ − 2<i>x</i>² + <i>kx</i> + 6<br><br>In the given polynomial, <i>k</i> is a constant. If <i>x</i> − 3 is a factor of <i>p</i>(<i>x</i>), what is the value of <i>k</i>?",
+     "prompt": "<i>p</i>(<i>x</i>) = (<i>x</i> − 2)(<i>x</i>² + <i>b</i><i>x</i> + 9)<br><br>In the given polynomial, <i>b</i> is an integer. For how many values of <i>b</i> does <i>p</i> have exactly one real zero?",
      "choices": {
-      "A": "−7",
-      "B": "−5",
-      "C": "5",
-      "D": "7"
+      "A": "13",
+      "B": "11",
+      "C": "12",
+      "D": "10"
      },
      "answer": "B",
-     "explanation": "Choice B is correct. If <i>x</i> − 3 is a factor, then <i>p</i>(3) = 0: 27 − 18 + 3<i>k</i> + 6 = 0, so 3<i>k</i> = −15 and <i>k</i> = −5. Choice C results from a sign error. Choice A results from using <i>p</i>(−3) = 0 with a calculation error. Choice D may result from a calculation error."
+     "explanation": "Choice B is correct. The factor <i>x</i> − 2 gives the real zero 2. For <i>p</i> to have no other real zeros, the quadratic <i>x</i>² + <i>b</i><i>x</i> + 9 must have no real zeros, or its only real zero must be 2. It has no real zeros when its discriminant is negative: <i>b</i>² − 36 &lt; 0, so −6 &lt; <i>b</i> &lt; 6. If 2 were a zero of the quadratic, then 4 + 2<i>b</i> + 9 = 0 and <i>b</i> = −6.5, which is not an integer. So <i>b</i> can be any integer from −5 through 5, which is 11 values. Choice A includes <i>b</i> = 6 and <i>b</i> = −6, for which the quadratic has a real zero (−3 or 3) other than 2. Choice C includes one of those two values. Choice D leaves out <i>b</i> = 0."
     },
     {
      "id": "math2h-18",
@@ -2660,15 +2660,15 @@
      "domain": "Geometry and Trigonometry",
      "skill": "Circles",
      "difficulty": "hard",
-     "prompt": "A circle has center <i>O</i> and radius 12. Points <i>A</i> and <i>B</i> lie on the circle, and the length of chord <i>AB</i> is 12. What is the length of minor arc <i>AB</i>?",
+     "prompt": "In the <i>x</i><i>y</i>-plane, a circle is tangent to both the <i>x</i>-axis and the <i>y</i>-axis, and it passes through the point (2, 1). What is the sum of all possible values of the radius of the circle?",
      "choices": {
-      "A": "2π",
-      "B": "4π",
-      "C": "6π",
-      "D": "12π"
+      "A": "5",
+      "B": "6",
+      "C": "4",
+      "D": "3"
      },
      "answer": "B",
-     "explanation": "Choice B is correct. Since <i>OA</i> = <i>OB</i> = <i>AB</i> = 12, triangle <i>OAB</i> is equilateral, so the central angle <i>AOB</i> measures 60°, or π/3 radians. The arc length is 12(π/3) = 4π. Choice A results from using a 30° angle. Choice C results from using a 90° angle. Choice D results from using a central angle of π radians."
+     "explanation": "Choice B is correct. Since the circle passes through (2, 1), which is in the first quadrant, and is tangent to both axes, its center is (<i>r</i>, <i>r</i>), where <i>r</i> is the radius. The point (2, 1) is on the circle, so (2 − <i>r</i>)² + (1 − <i>r</i>)² = <i>r</i>². Expanding gives 4 − 4<i>r</i> + <i>r</i>² + 1 − 2<i>r</i> + <i>r</i>² = <i>r</i>², or <i>r</i>² − 6<i>r</i> + 5 = 0. So (<i>r</i> − 1)(<i>r</i> − 5) = 0, and <i>r</i> = 1 or <i>r</i> = 5. Both circles work: the circle with center (1, 1) and radius 1, and the circle with center (5, 5) and radius 5. The sum is 6. Choice A is only the larger radius. Choice C is the difference of the two radii. Choice D is the sum of the coordinates of (2, 1)."
     },
     {
      "id": "math2h-19",
@@ -2676,7 +2676,7 @@
      "type": "mc",
      "domain": "Algebra",
      "skill": "Linear equations in two variables",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "<i>y</i> = |<i>x</i> − 4|<br><i>y</i> = 2<i>x</i> + 1<br><br>Which of the following gives all values of <i>y</i> that are solutions to the given system of equations?",
      "choices": {
       "A": "3 and 9",
@@ -2694,11 +2694,11 @@
      "domain": "Advanced Math",
      "skill": "Quadratic functions",
      "difficulty": "hard",
-     "prompt": "The function <i>f</i> is defined by <i>f</i>(<i>x</i>) = (<i>x</i> − 3)² + <i>k</i>, where <i>k</i> is a constant. In the <i>xy</i>-plane, the graph of <i>y</i> = <i>f</i>(<i>x</i>) has two <i>x</i>-intercepts that are 10 units apart. What is the value of <i>k</i>?",
+     "prompt": "<i>y</i> = <i>x</i>² + <i>b</i><i>x</i> + 6<br><br>In the given equation, <i>b</i> is a negative constant. In the <i>x</i><i>y</i>-plane, the vertex of the graph of the equation lies on the line <i>y</i> = <i>x</i>. What is the value of <i>b</i>?",
      "answer": [
-      "-25"
+      "-4"
      ],
-     "explanation": "The correct answer is −25. The graph is symmetric about the line <i>x</i> = 3, so the two <i>x</i>-intercepts are 5 units on either side of it, at <i>x</i> = −2 and <i>x</i> = 8. Since <i>f</i>(8) = (8 − 3)² + <i>k</i> = 0, 25 + <i>k</i> = 0, and <i>k</i> = −25."
+     "explanation": "The correct answer is −4. The vertex has <i>x</i>-coordinate −<i>b</i>/2 and <i>y</i>-coordinate 6 − <i>b</i>²/4. Since the vertex lies on <i>y</i> = <i>x</i>, 6 − <i>b</i>²/4 = −<i>b</i>/2. Multiplying by 4 gives 24 − <i>b</i>² = −2<i>b</i>, or <i>b</i>² − 2<i>b</i> − 24 = 0, so (<i>b</i> − 6)(<i>b</i> + 4) = 0. Since <i>b</i> is negative, <i>b</i> = −4. Check: <i>y</i> = <i>x</i>² − 4<i>x</i> + 6 has its vertex at (2, 2), which is on <i>y</i> = <i>x</i>."
     },
     {
      "id": "math2h-21",
@@ -2706,13 +2706,12 @@
      "type": "spr",
      "domain": "Advanced Math",
      "skill": "Quadratic functions",
-     "difficulty": "hard",
-     "prompt": "For the quadratic function <i>q</i>, <i>q</i>(1) = −3 and <i>q</i>(9) = −3. The minimum value of <i>q</i>(<i>x</i>) is −11. What is the value of <i>q</i>(0)?",
+     "difficulty": "medium",
+     "prompt": "<i>f</i>(<i>x</i>) = −<i>x</i>² + 10<i>x</i> − 9<br><br>For how many integer values of <i>x</i> is <i>f</i>(<i>x</i>) ≥ 7?",
      "answer": [
-      "3/2",
-      "1.5"
+      "7"
      ],
-     "explanation": "The correct answer is 3/2. Since <i>q</i>(1) = <i>q</i>(9), the axis of symmetry is halfway between, at <i>x</i> = 5, so the vertex is (5, −11) and <i>q</i>(<i>x</i>) = <i>a</i>(<i>x</i> − 5)² − 11. Using <i>q</i>(1) = −3 gives 16<i>a</i> − 11 = −3, so <i>a</i> = 1/2. Then <i>q</i>(0) = (1/2)(25) − 11 = 3/2. Either 3/2 or 1.5 is accepted."
+     "explanation": "The correct answer is 7. The inequality −<i>x</i>² + 10<i>x</i> − 9 ≥ 7 is equivalent to <i>x</i>² − 10<i>x</i> + 16 ≤ 0, or (<i>x</i> − 2)(<i>x</i> − 8) ≤ 0. This holds when 2 ≤ <i>x</i> ≤ 8. The integers from 2 through 8 are 7 values."
     },
     {
      "id": "math2h-22",

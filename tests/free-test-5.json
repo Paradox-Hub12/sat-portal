@@ -539,16 +539,16 @@
      "domain": "Craft and Structure",
      "skill": "Words in Context",
      "difficulty": "medium",
-     "passage": "Although the mapmaker drew her coastlines with great care from sailors’ measurements, the interiors of her maps were largely ______: rivers and mountain ranges appear where travelers’ rumors placed them rather than where anyone had actually observed them.",
+     "passage": "The naturalist’s accounts of the island’s birds are notably ______. She recorded only what she had seen herself, noted the date and weather for every sighting, and repeatedly warned readers not to draw conclusions from a single season of observations.",
      "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
      "choices": {
-      "A": "precise",
-      "B": "colorful",
-      "C": "conjectural",
-      "D": "uninhabited"
+      "A": "speculative",
+      "B": "effusive",
+      "C": "scrupulous",
+      "D": "cursory"
      },
      "answer": "C",
-     "explanation": "Choice C is the best answer because the interior features were placed according to “rumors” rather than observation, so they were based on guesswork. Something based on guesswork is conjectural. Choice A is incorrect because “Although” sets up a contrast with the careful coastlines, so the interiors were not precise. Choice D is incorrect because the text concerns how the interiors were drawn, not whether people lived there. Choice B is incorrect because the text says nothing about the maps’ colors."
+     "explanation": "Choice C is the best answer because the naturalist recorded only what she saw, documented each sighting carefully, and warned against hasty conclusions. Accounts marked by such careful attention to accuracy are “scrupulous.” Choice A is incorrect because she avoided guesses rather than making them. Choice B is incorrect because nothing in the text suggests that her accounts were full of enthusiastic emotion. Choice D is incorrect because noting the date and weather for every sighting is thorough, not hasty or superficial."
     },
     {
      "id": "rw2-02",
@@ -767,46 +767,36 @@
      "domain": "Information and Ideas",
      "skill": "Command of Evidence",
      "difficulty": "medium",
-     "passage": "A city surveyed residents in 2015 and again in 2023 about where they regularly get news. Residents could choose more than one source. A local journalist claims that between the two surveys, websites and apps grew as a source of news while printed newspapers declined.",
+     "passage": "A public library system stopped charging fines for overdue books in some of its branches and compared those branches with branches that kept the fines. The system’s director concluded that ending fines greatly increased the return of long-overdue books on children’s cards but had little effect on adult cards.",
      "table": {
-      "title": "Residents’ Regular News Sources (hypothetical data)",
+      "title": "Long-Overdue Books Returned Within Six Months (% of long-overdue books, hypothetical data)",
       "headers": [
-       "Source",
-       "2015 (% of residents)",
-       "2023 (% of residents)"
+       "Card type",
+       "Branches with fines",
+       "Branches without fines"
       ],
       "rows": [
        [
-        "Printed newspapers",
-        "38",
-        "17"
+        "Children’s cards",
+        "22%",
+        "51%"
        ],
        [
-        "Television",
-        "55",
-        "41"
-       ],
-       [
-        "Websites and apps",
-        "47",
-        "68"
-       ],
-       [
-        "Radio",
-        "24",
-        "22"
+        "Adult cards",
+        "38%",
+        "41%"
        ]
       ]
      },
-     "prompt": "Which choice most effectively uses data from the table to support the journalist’s claim?",
+     "prompt": "Which choice best describes data from the table that support the director’s conclusion?",
      "choices": {
-      "A": "In 2023, 68% of residents got news from websites and apps, more than from any other source.",
-      "B": "The share of residents who got news from television fell from 55% in 2015 to 41% in 2023.",
-      "C": "The share of residents who got news from websites and apps rose from 47% to 68%, while the share who read printed newspapers fell from 38% to 17%.",
-      "D": "The share of residents who got news from radio changed by only 2 percentage points between 2015 and 2023."
+      "A": "In branches with fines, 22% of long-overdue books on children’s cards were returned, compared with 38% of those on adult cards.",
+      "B": "In branches without fines, 51% of long-overdue books on children’s cards were returned, a higher share than the 41% for adult cards.",
+      "C": "For children’s cards, the share of long-overdue books returned was 51% without fines compared with 22% with fines, while for adult cards the shares were 41% and 38%.",
+      "D": "For both card types, a greater share of long-overdue books was returned in branches without fines than in branches with fines."
      },
      "answer": "C",
-     "explanation": "Choice C is the best answer because it shows both parts of the claim: growth for websites and apps (47% to 68%) and decline for printed newspapers (38% to 17%). Choice A is incorrect because it gives only 2023 data, so it doesn’t show growth, and it says nothing about newspapers. Choice B is incorrect because it concerns television, which the claim doesn’t mention. Choice D is incorrect because it concerns radio."
+     "explanation": "Choice C is the best answer because the conclusion compares the effect of ending fines on two kinds of cards, and choice C gives both effects: a large increase for children’s cards (22% to 51%) and only a small one for adult cards (38% to 41%). Choice A is incorrect because it compares the card types only in branches with fines, so it says nothing about the effect of ending fines. Choice B is incorrect because it compares the card types only in branches without fines; this doesn’t show how much ending fines changed each rate. Choice D is incorrect because it says ending fines helped for both card types without showing that the effect was much larger for children’s cards."
     },
     {
      "id": "rw2-13",
@@ -905,16 +895,16 @@
      "domain": "Standard English Conventions",
      "skill": "Boundaries",
      "difficulty": "medium",
-     "passage": "In 1610, Galileo Galilei observed four moons circling ______ discovery provided strong evidence that not every object in the heavens revolves around Earth.",
+     "passage": "The Kailasa temple at Ellora, carved downward into a basalt cliff in what is now ______ was made by cutting away the surrounding rock rather than by assembling blocks of stone. Its builders removed an estimated 200,000 tons of rock to free a single structure larger than many temples built from cut stone.",
      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
      "choices": {
-      "A": "Jupiter, this",
-      "B": "Jupiter: and this",
-      "C": "Jupiter; this",
-      "D": "Jupiter this"
+      "A": "India",
+      "B": "India;",
+      "C": "India,",
+      "D": "India:"
      },
      "answer": "C",
-     "explanation": "Choice C is the best answer because a semicolon correctly joins two closely related independent clauses: “Galileo Galilei observed four moons circling Jupiter” and “this discovery provided strong evidence.” Choice A is incorrect because it joins two independent clauses with only a comma, creating a comma splice. Choice D is incorrect because it joins two independent clauses with no punctuation, creating a run-on sentence. Choice B is incorrect because a colon isn’t used before a coordinating conjunction such as “and” in this way."
+     "explanation": "Choice C is the best answer because the phrase “carved downward into a basalt cliff in what is now India” interrupts the main clause “The Kailasa temple at Ellora . . . was made by cutting away the surrounding rock.” A comma after “Ellora” begins this nonessential phrase, so a matching comma is needed after “India” to end it. Choice A is incorrect because without the second comma, the phrase isn’t properly set off from the rest of the sentence. Choice B is incorrect because a semicolon can’t separate a subject from its verb. Choice D is incorrect because a colon can’t separate a subject from its verb."
     },
     {
      "id": "rw2-19",
@@ -923,16 +913,16 @@
      "domain": "Standard English Conventions",
      "skill": "Boundaries",
      "difficulty": "medium",
-     "passage": "Yellowstone National ______ was established in 1872 as the first national park in the United States, contains roughly half of the world’s active geysers.",
+     "passage": "In 1896, French physicist Henri ______ who was studying whether uranium salts give off X-rays after being exposed to sunlight, found that the salts darkened a wrapped photographic plate even when they had been kept in a dark drawer. He had discovered radioactivity.",
      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
      "choices": {
-      "A": "Park, which",
-      "B": "Park—which",
-      "C": "Park which",
-      "D": "Park; which"
+      "A": "Becquerel,",
+      "B": "Becquerel",
+      "C": "Becquerel;",
+      "D": "Becquerel—"
      },
      "answer": "A",
-     "explanation": "Choice A is the best answer because the clause beginning with “which” adds nonessential information about the park, and the comma before “which” pairs with the comma after “United States” to set the clause off from the main clause, “Yellowstone National Park . . . contains roughly half of the world’s active geysers.” Choice C is incorrect because the nonessential clause needs an opening comma to match the closing one. Choice D is incorrect because a semicolon can’t introduce a relative clause. Choice B is incorrect because a dash can’t be paired with the comma that closes the clause."
+     "explanation": "Choice A is the best answer because the clause “who was studying whether uranium salts give off X-rays after being exposed to sunlight” adds information about Becquerel and is set off by a comma after “sunlight.” A matching comma is needed after “Becquerel” to begin it. Choice B is incorrect because without a comma the nonessential clause isn’t properly set off. Choice C is incorrect because a semicolon can’t separate a subject from the clause that describes it. Choice D is incorrect because a dash at the start of the clause must be matched by a dash, not a comma, at its end."
     },
     {
      "id": "rw2-20",
@@ -959,16 +949,16 @@
      "domain": "Standard English Conventions",
      "skill": "Boundaries",
      "difficulty": "medium",
-     "passage": "The chemistry teacher began every class with the same ______ “What do you notice?”",
+     "passage": "After a two-year investigation, the engineers’ report named a single cause for the collapse of the old highway ______ water seeping through cracks in the concrete deck had slowly corroded the steel cables inside it.",
      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
      "choices": {
-      "A": "question, that",
-      "B": "question;",
-      "C": "question that",
-      "D": "question:"
+      "A": "bridge,",
+      "B": "bridge",
+      "C": "bridge, which",
+      "D": "bridge:"
      },
      "answer": "D",
-     "explanation": "Choice D is the best answer because a colon correctly introduces the quotation that states what the question was. Choice B is incorrect because a semicolon must separate two independent clauses, and the quotation doesn’t form one with the rest of the sentence. Choices A and C are incorrect because adding “that” before the quotation creates an incomplete, ungrammatical clause."
+     "explanation": "Choice D is the best answer because a colon is used after an independent clause to introduce an explanation of it. Here the second clause explains what the “single cause” was. Choice A is incorrect because a comma alone can’t join two independent clauses; doing so creates a comma splice. Choice B is incorrect because without punctuation the two independent clauses run together. Choice C is incorrect because “which” makes the rest of the sentence an ungrammatical relative clause (“which water seeping through cracks . . . had slowly corroded the steel cables inside it”)."
     },
     {
      "id": "rw2-22",
@@ -1031,16 +1021,16 @@
      "domain": "Expression of Ideas",
      "skill": "Rhetorical Synthesis",
      "difficulty": "easy",
-     "passage": "While researching a topic, a student has taken the following notes:\n• Kente is a woven cloth made in Ghana.\n• It is traditionally associated with the Asante and Ewe peoples.\n• Weavers make kente on narrow looms that produce long, thin strips of cloth.\n• The strips are then sewn together edge to edge to form a larger cloth.\n• Many kente patterns have names that refer to proverbs or historical events.",
-     "prompt": "The student wants to explain how kente cloth is made. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+     "passage": "While researching a topic, a student has taken the following notes:\n• The abacus is a frame of rods strung with beads that slide back and forth.\n• Versions of it were used in the ancient world, from Rome to China.\n• It was used mainly for addition and subtraction.\n• Napier’s bones are a set of rods printed with multiplication tables.\n• They were invented by Scottish mathematician John Napier and described in 1617.\n• They were used mainly for multiplication and division.",
+     "prompt": "The student wants to contrast the main kinds of calculation that the two devices were used for. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
      "choices": {
-      "A": "Kente is made by weaving long, thin strips of cloth on narrow looms and then sewing the strips together edge to edge.",
-      "B": "Many kente patterns have names that refer to proverbs or historical events.",
-      "C": "Kente, a woven cloth made in Ghana, is traditionally associated with the Asante and Ewe peoples.",
-      "D": "Kente cloth, which comes from Ghana, often has patterns named after proverbs."
+      "A": "Whereas the abacus was used mainly for addition and subtraction, Napier’s bones were used mainly for multiplication and division.",
+      "B": "The abacus, a frame of rods with sliding beads, was used in the ancient world, from Rome to China.",
+      "C": "Both the abacus and Napier’s bones are calculating devices made with rods.",
+      "D": "Napier’s bones, described in 1617, appeared many centuries after the abacus had come into use."
      },
      "answer": "A",
-     "explanation": "Choice A is the best answer because it describes the steps of making kente: weaving thin strips on narrow looms and sewing them together. Choice C is incorrect because it explains where kente comes from and whom it is associated with, not how it is made. Choice B is incorrect because it describes the names of patterns. Choice D is incorrect because it gives kente’s origin and pattern names but not how the cloth is made."
+     "explanation": "Choice A is the best answer because it contrasts the calculations each device was mainly used for: addition and subtraction for the abacus, and multiplication and division for Napier’s bones. Choice B is incorrect because it describes only the abacus. Choice C is incorrect because it gives a similarity between the devices rather than a contrast. Choice D is incorrect because it contrasts when the devices were developed, not what kinds of calculation they were used for."
     },
     {
      "id": "rw2-26",
@@ -1531,7 +1521,7 @@
      "type": "mc",
      "domain": "Advanced Math",
      "skill": "Quadratic functions",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "In the <i>xy</i>-plane, the graph of <i>y</i> = <i>a</i>(<i>x</i> − 2)(<i>x</i> − 8), where <i>a</i> is a constant, passes through the point (4, 16). What is the maximum value of <i>y</i>?",
      "choices": {
       "A": "9",
@@ -1548,7 +1538,7 @@
      "type": "spr",
      "domain": "Algebra",
      "skill": "Systems of linear equations",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "<i>kx</i> + 2<i>y</i> = 6<br>3<i>x</i> + (<i>k</i> − 1)<i>y</i> = 6<br><br>In the given system of equations, <i>k</i> is a constant. The system has infinitely many solutions. What is the value of <i>k</i>?",
      "answer": [
       "3"
@@ -1561,7 +1551,7 @@
      "type": "mc",
      "domain": "Advanced Math",
      "skill": "Exponential functions",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "The number of fish in a lake is modeled by <i>P</i>(<i>t</i>) = 1,500(0.9)<sup><i>t</i>/3</sup>, where <i>t</i> is the number of years after the start of a study. Which of the following best describes how the number of fish changes according to the model?",
      "choices": {
       "A": "It decreases by 10% every 3 years.",
@@ -1578,7 +1568,7 @@
      "type": "mc",
      "domain": "Geometry and Trigonometry",
      "skill": "Circles",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "A circle has a radius of 9 centimeters. A sector of the circle has a central angle of 2π/3 radians. What is the area, in square centimeters, of the sector?",
      "choices": {
       "A": "6π",
@@ -1595,7 +1585,7 @@
      "type": "mc",
      "domain": "Problem-Solving and Data Analysis",
      "skill": "One-variable data: distributions and measures of center and spread",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "Class <i>A</i> has 20 students, and the mean of their test scores is 78. Class <i>B</i> has a mean test score of 85. When the scores of the two classes are combined, the mean of all the scores is 81. How many students are in class <i>B</i>?",
      "choices": {
       "A": "8",
@@ -1612,7 +1602,7 @@
      "type": "mc",
      "domain": "Algebra",
      "skill": "Linear inequalities in one or two variables",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "<i>y</i> > 2<i>x</i> − 3<br><i>y</i> ≥ −<i>x</i> + 2<br><br>For which values of the constant <i>a</i> is the point (<i>a</i>, <i>a</i>) a solution to the given system of inequalities?",
      "choices": {
       "A": "<i>a</i> < 3",
@@ -1629,7 +1619,7 @@
      "type": "spr",
      "domain": "Advanced Math",
      "skill": "Quadratic functions",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "The function <i>f</i> is defined by <i>f</i>(<i>x</i>) = <i>x</i>² + <i>bx</i> + 12, where <i>b</i> is a negative constant. In the <i>xy</i>-plane, the graph of <i>y</i> = <i>f</i>(<i>x</i>) has two <i>x</i>-intercepts that are 1 unit apart. What is the value of <i>b</i>?",
      "answer": [
       "-7"
@@ -1642,7 +1632,7 @@
      "type": "mc",
      "domain": "Algebra",
      "skill": "Linear equations in one variable",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "3(<i>x</i> − 2<i>k</i>) = 12 − 2(<i>k</i> − <i>x</i>)<br><br>In the given equation, <i>k</i> is a constant. Which expression gives the solution for <i>x</i> in terms of <i>k</i>?",
      "choices": {
       "A": "12 + 4<i>k</i>",
@@ -1660,11 +1650,11 @@
      "domain": "Algebra",
      "skill": "Linear inequalities in one or two variables",
      "difficulty": "hard",
-     "prompt": "A store sells notebooks for $3.00 each and pens for $1.50 each. A teacher wants to spend at most $45.00 and wants to buy at least 2 pens for every notebook. What is the greatest number of notebooks the teacher can buy?",
+     "prompt": "3<i>x</i> + 2<i>y</i> &lt; 20<br><i>x</i> &gt; <i>y</i><br><br>How many ordered pairs (<i>x</i>, <i>y</i>) of positive integers satisfy the given system of inequalities?",
      "answer": [
-      "7"
+      "8"
      ],
-     "explanation": "The correct answer is 7. Let <i>n</i> be the number of notebooks and <i>p</i> the number of pens. The conditions are 3<i>n</i> + 1.5<i>p</i> ≤ 45 and <i>p</i> ≥ 2<i>n</i>. To buy as many notebooks as possible, the teacher should buy the fewest pens allowed, <i>p</i> = 2<i>n</i>. Then 3<i>n</i> + 1.5(2<i>n</i>) ≤ 45, so 6<i>n</i> ≤ 45 and <i>n</i> ≤ 7.5. The greatest whole number of notebooks is 7 (with 14 pens, costing $42)."
+     "explanation": "The correct answer is 8. Since <i>x</i> &gt; <i>y</i> ≥ 1, <i>x</i> is at least 2. If <i>y</i> = 1, then 3<i>x</i> &lt; 18, so <i>x</i> &lt; 6, and with <i>x</i> &gt; 1, <i>x</i> can be 2, 3, 4, or 5 (4 pairs). If <i>y</i> = 2, then 3<i>x</i> &lt; 16, so <i>x</i> ≤ 5, and with <i>x</i> &gt; 2, <i>x</i> can be 3, 4, or 5 (3 pairs). If <i>y</i> = 3, then 3<i>x</i> &lt; 14, so <i>x</i> ≤ 4, and with <i>x</i> &gt; 3, <i>x</i> = 4 (1 pair). If <i>y</i> = 4, then 3<i>x</i> &lt; 12, so <i>x</i> &lt; 4, which is less than <i>y</i>. The total is 4 + 3 + 1 = 8."
     },
     {
      "id": "math2-15",
@@ -1672,7 +1662,7 @@
      "type": "mc",
      "domain": "Advanced Math",
      "skill": "Equivalent expressions",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "Which expression is equivalent to (<i>x</i><sup>5/2</sup> · <i>x</i><sup>−1/2</sup>)<sup>1/2</sup> ÷ <i>x</i><sup>1/2</sup>, for <i>x</i> > 0?",
      "choices": {
       "A": "<i>x</i>",
@@ -1690,15 +1680,15 @@
      "domain": "Advanced Math",
      "skill": "Nonlinear equations in one variable and systems of equations in two variables",
      "difficulty": "hard",
-     "prompt": "<i>x</i>/(<i>x</i> − 2) + 3/(<i>x</i> + 2) = 8/(<i>x</i>² − 4)<br><br>Which of the following gives all solutions to the given equation?",
+     "prompt": "<i>x</i>² − 4|<i>x</i>| − 5 = 0<br><br>How many real solutions does the given equation have?",
      "choices": {
-      "A": "2 only",
-      "B": "−7 and 2",
-      "C": "There are no solutions.",
-      "D": "−7 only"
+      "A": "4",
+      "B": "1",
+      "C": "3",
+      "D": "2"
      },
      "answer": "D",
-     "explanation": "Choice D is correct. Multiplying both sides by <i>x</i>² − 4 = (<i>x</i> − 2)(<i>x</i> + 2) gives <i>x</i>(<i>x</i> + 2) + 3(<i>x</i> − 2) = 8, or <i>x</i>² + 5<i>x</i> − 14 = 0, which factors as (<i>x</i> + 7)(<i>x</i> − 2) = 0. The value 2 makes the denominators <i>x</i> − 2 and <i>x</i>² − 4 equal 0, so it isn’t a solution. Checking −7 in the original equation: −7/(−9) + 3/(−5) = 7/9 − 3/5 = 8/45, and 8/(49 − 4) = 8/45, so −7 is the only solution. Choices A and B are incorrect because 2 makes the equation undefined. Choice C is incorrect because −7 is a solution."
+     "explanation": "Choice D is correct. Since <i>x</i>² = |<i>x</i>|², the equation can be written as |<i>x</i>|² − 4|<i>x</i>| − 5 = 0, or (|<i>x</i>| − 5)(|<i>x</i>| + 1) = 0. So |<i>x</i>| = 5 or |<i>x</i>| = −1. An absolute value can’t be negative, so |<i>x</i>| = 5, which gives <i>x</i> = 5 or <i>x</i> = −5. There are 2 real solutions. Choice A counts |<i>x</i>| = −1 as giving two more solutions. Choice B counts only <i>x</i> = 5. Choice C counts <i>x</i> = 5, <i>x</i> = −5, and <i>x</i> = −1, a solution of <i>x</i>² − 4<i>x</i> − 5 = 0 that does not satisfy the given equation."
     },
     {
      "id": "math2-17",
@@ -1706,45 +1696,16 @@
      "type": "mc",
      "domain": "Problem-Solving and Data Analysis",
      "skill": "Probability and conditional probability",
-     "difficulty": "hard",
-     "prompt": "The table summarizes the results of a survey of 250 people about where they live and whether they own a bicycle.<br><br>Some of the entries are missing. If a person who doesn’t own a bicycle is selected at random from those surveyed, what is the probability that the person lives downtown?",
-     "table": {
-      "title": "",
-      "headers": [
-       "",
-       "Owns a bicycle",
-       "Doesn’t own a bicycle",
-       "Total"
-      ],
-      "rows": [
-       [
-        "Downtown",
-        "45",
-        "",
-        "100"
-       ],
-       [
-        "Suburbs",
-        "",
-        "60",
-        ""
-       ],
-       [
-        "Total",
-        "135",
-        "",
-        "250"
-       ]
-      ]
-     },
+     "difficulty": "medium",
+     "prompt": "An integer from 1 through 60, inclusive, will be chosen at random. What is the probability that the integer is a multiple of 4 or a multiple of 6, or both?",
      "choices": {
-      "A": "11/23",
-      "B": "11/20",
-      "C": "23/50",
-      "D": "12/23"
+      "A": "1/3",
+      "B": "5/12",
+      "C": "1/4",
+      "D": "1/12"
      },
      "answer": "A",
-     "explanation": "Choice A is correct. The number of downtown residents who don’t own a bicycle is 100 − 45 = 55, and the total number of people who don’t own a bicycle is 250 − 135 = 115. So the probability is 55/115 = 11/23. Choice B is the probability that a downtown resident doesn’t own a bicycle, 55/100. Choice C is the probability that a person selected from everyone surveyed doesn’t own a bicycle, 115/250. Choice D is the probability that a person who doesn’t own a bicycle lives in the suburbs, 60/115."
+     "explanation": "Choice A is correct. From 1 through 60, there are 60/4 = 15 multiples of 4 and 60/6 = 10 multiples of 6. The integers that are multiples of both are the multiples of 12, and there are 60/12 = 5 of them. These were counted twice, so the number of integers that are multiples of 4 or 6 is 15 + 10 − 5 = 20. The probability is 20/60 = 1/3. Choice B results from adding 15 and 10 without subtracting the 5 integers counted twice. Choice C counts only the multiples of 4. Choice D counts only the multiples of both 4 and 6."
     },
     {
      "id": "math2-18",
@@ -1753,29 +1714,28 @@
      "domain": "Algebra",
      "skill": "Linear equations in two variables",
      "difficulty": "hard",
-     "prompt": "In the <i>xy</i>-plane, a line with a slope of 2/3 passes through the points (−3, <i>k</i>) and (<i>k</i>, 9), where <i>k</i> is a constant. What is the value of <i>k</i>?",
+     "prompt": "In the <i>x</i><i>y</i>-plane, a line segment has endpoints (0, 12) and (18, 0). How many points with integer coordinates lie on the segment, including its endpoints?",
      "answer": [
-      "21/5",
-      "4.2"
+      "7"
      ],
-     "explanation": "The correct answer is 21/5. The slope of the line is (9 − <i>k</i>)/(<i>k</i> − (−3)) = (9 − <i>k</i>)/(<i>k</i> + 3). Setting this equal to 2/3 gives 3(9 − <i>k</i>) = 2(<i>k</i> + 3), or 27 − 3<i>k</i> = 2<i>k</i> + 6. Then 5<i>k</i> = 21, so <i>k</i> = 21/5. Note that 21/5 and 4.2 are examples of ways to enter a correct answer."
+     "explanation": "The correct answer is 7. The slope of the segment is (0 − 12)/(18 − 0) = −2/3, so the segment is the graph of <i>y</i> = 12 − (2/3)<i>x</i> for 0 ≤ <i>x</i> ≤ 18. Since <i>x</i> is an integer, <i>y</i> is an integer exactly when (2/3)<i>x</i> is an integer, that is, when <i>x</i> is a multiple of 3. The multiples of 3 from 0 through 18 are 0, 3, 6, 9, 12, 15, and 18, so there are 7 such points."
     },
     {
      "id": "math2-19",
      "number": 19,
      "type": "mc",
      "domain": "Geometry and Trigonometry",
-     "skill": "Circles",
+     "skill": "Area and volume",
      "difficulty": "hard",
-     "prompt": "Points <i>A</i> and <i>B</i> lie on a circle with center <i>O</i> and radius 6. The measure of angle <i>AOB</i> is 120°. What is the length of chord <i>AB</i>?",
+     "prompt": "A rectangle has side lengths that are whole numbers of units, and the number of square units in its area is equal to the number of units in its perimeter. How many such rectangles are possible, if rectangles with the same pair of side lengths are counted only once?",
      "choices": {
-      "A": "3√3",
-      "B": "6",
-      "C": "6√3",
-      "D": "12"
+      "A": "1",
+      "B": "3",
+      "C": "2",
+      "D": "0"
      },
      "answer": "C",
-     "explanation": "Choice C is correct. Triangle <i>AOB</i> is isosceles with <i>OA</i> = <i>OB</i> = 6. The segment from <i>O</i> to the midpoint <i>M</i> of <i>AB</i> is perpendicular to <i>AB</i> and splits angle <i>AOB</i> into two 60° angles. In right triangle <i>AOM</i>, <i>AM</i> = 6 sin 60° = 6(√3/2) = 3√3, so <i>AB</i> = 2(3√3) = 6√3. Choice A is the length of <i>AM</i>, half the chord. Choice B would be the length of the chord if angle <i>AOB</i> measured 60°. Choice D is the length of a diameter."
+     "explanation": "Choice C is correct. If the side lengths are <i>a</i> and <i>b</i>, then <i>a</i><i>b</i> = 2<i>a</i> + 2<i>b</i>. Rearranging gives <i>a</i><i>b</i> − 2<i>a</i> − 2<i>b</i> + 4 = 4, or (<i>a</i> − 2)(<i>b</i> − 2) = 4. Since <i>a</i><i>b</i> = 2(<i>a</i> + <i>b</i>) requires both sides to be greater than 2, both factors are positive integers, and the factor pairs of 4 are 1 × 4, 2 × 2, and 4 × 1. These give side lengths 3 and 6, 4 and 4, and 6 and 3. The first and last are the same rectangle, so there are 2 rectangles: 3 by 6 and 4 by 4. Choice A counts only the square. Choice B counts the 3-by-6 and 6-by-3 rectangles separately. Choice D assumes no such rectangle exists."
     },
     {
      "id": "math2-20",
@@ -1784,11 +1744,11 @@
      "domain": "Advanced Math",
      "skill": "Nonlinear equations in one variable and systems of equations in two variables",
      "difficulty": "hard",
-     "prompt": "2<i>x</i>² − <i>kx</i> + 8 = 0<br><br>In the given equation, <i>k</i> is a positive constant. The equation has exactly one real solution. What is that solution?",
+     "prompt": "(<i>x</i>² − 9)(<i>x</i>² − 25) ≤ 0<br><br>How many integers <i>x</i> satisfy the given inequality?",
      "answer": [
-      "2"
+      "6"
      ],
-     "explanation": "The correct answer is 2. A quadratic equation has exactly one real solution when its discriminant is 0: (−<i>k</i>)² − 4(2)(8) = 0, so <i>k</i>² = 64. Since <i>k</i> is positive, <i>k</i> = 8. The equation becomes 2<i>x</i>² − 8<i>x</i> + 8 = 0, or 2(<i>x</i> − 2)² = 0, so the solution is <i>x</i> = 2."
+     "explanation": "The correct answer is 6. The product of <i>x</i>² − 9 and <i>x</i>² − 25 is less than or equal to 0 when the two factors have opposite signs or one of them is 0. Since <i>x</i>² − 9 &gt; <i>x</i>² − 25 for every <i>x</i>, this happens exactly when <i>x</i>² − 9 ≥ 0 and <i>x</i>² − 25 ≤ 0, that is, when 9 ≤ <i>x</i>² ≤ 25. The integers that satisfy this are −5, −4, −3, 3, 4, and 5, which is 6 integers."
     },
     {
      "id": "math2-21",
@@ -1797,15 +1757,15 @@
      "domain": "Algebra",
      "skill": "Linear functions",
      "difficulty": "hard",
-     "prompt": "For the linear function <i>g</i>, <i>g</i>(3) = 5 and <i>g</i>(<i>g</i>(3)) = 11. What is the value of <i>g</i>(7)?",
+     "prompt": "For the linear function <i>f</i>, <i>f</i>(2<i>x</i> + 1) = 6<i>x</i> + <i>k</i> for all values of <i>x</i>, where <i>k</i> is a constant. If <i>f</i>(<i>f</i>(0)) = 20, what is the value of <i>k</i>?",
      "choices": {
-      "A": "13",
-      "B": "17",
-      "C": "19",
-      "D": "21"
+      "A": "5",
+      "B": "8",
+      "C": "20",
+      "D": "11"
      },
      "answer": "B",
-     "explanation": "Choice B is correct. Since <i>g</i>(3) = 5, <i>g</i>(<i>g</i>(3)) = <i>g</i>(5) = 11. The slope of <i>g</i> is (11 − 5)/(5 − 3) = 3, so <i>g</i>(7) = <i>g</i>(5) + 3(2) = 17. Choice A results from using a slope of 1. Choice C results from adding 8 to <i>g</i>(5). Choice D is the value of 3(7), which ignores that <i>g</i> has a nonzero <i>y</i>-intercept."
+     "explanation": "Choice B is correct. Let <i>f</i>(<i>t</i>) = <i>a</i><i>t</i> + <i>b</i>. Then <i>f</i>(2<i>x</i> + 1) = <i>a</i>(2<i>x</i> + 1) + <i>b</i> = 2<i>a</i><i>x</i> + <i>a</i> + <i>b</i>. Matching this with 6<i>x</i> + <i>k</i> gives 2<i>a</i> = 6, so <i>a</i> = 3, and <i>a</i> + <i>b</i> = <i>k</i>, so <i>b</i> = <i>k</i> − 3. Then <i>f</i>(0) = <i>k</i> − 3 and <i>f</i>(<i>f</i>(0)) = 3(<i>k</i> − 3) + (<i>k</i> − 3) = 4<i>k</i> − 12. Setting 4<i>k</i> − 12 = 20 gives <i>k</i> = 8. Check: <i>f</i>(<i>t</i>) = 3<i>t</i> + 5, <i>f</i>(0) = 5, and <i>f</i>(5) = 20. Choice A is <i>f</i>(0), not <i>k</i>. Choice C is the value of <i>f</i>(<i>f</i>(0)). Choice D results from treating <i>f</i>(<i>f</i>(0)) as 3<i>k</i> − 4, using only the slope once."
     },
     {
      "id": "math2-22",
