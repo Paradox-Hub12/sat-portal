@@ -632,17 +632,17 @@
      "type": "mc",
      "domain": "Craft and Structure",
      "skill": "Words in Context",
-     "difficulty": "hard",
-     "passage": "Far from being a ______ figure in the movement, as some early histories implied, the organizer shaped its strategy at nearly every turn, drafting its most important documents and negotiating its key alliances with other groups.",
+     "difficulty": "medium",
+     "passage": "Scholars hoping to learn how the novelist regarded her early work have generally come away from her later letters disappointed. She was, by all accounts, a lively and opinionated correspondent, yet on the subject of her first three novels she was notably ______: she mentions them only in passing, never quotes reviews of them, and politely sidesteps every request from friends to explain what she had intended.",
      "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
      "choices": {
-      "A": "peripheral",
-      "B": "controversial",
-      "C": "charismatic",
-      "D": "pioneering"
+      "A": "reticent",
+      "B": "scathing",
+      "C": "nostalgic",
+      "D": "effusive"
      },
      "answer": "A",
-     "explanation": "Choice A is the best answer because the phrase “far from being” signals a contrast with the rest of the sentence, which describes the organizer as central to the movement’s strategy. In this context, “peripheral” means minor or on the edges, the opposite of central. Choice B is incorrect because the text doesn’t address whether the organizer was “controversial,” and being controversial isn’t the opposite of shaping strategy. Choice C is incorrect because being “charismatic” wouldn’t contrast with the organizer’s central role. Choice D is incorrect because “pioneering” would fit the organizer’s importance rather than contrast with it, so it doesn’t make sense after “far from being.”"
+     "explanation": "Choice A is the best answer because the novelist says very little about her early novels, mentioning them only in passing and avoiding questions about them; she is unwilling to discuss them, or “reticent.” Choice B is incorrect because nothing suggests she harshly criticized the novels; she barely discusses them at all. Choice C is incorrect because a nostalgic writer would dwell fondly on the past, not avoid it. Choice D is incorrect because “effusive” means expressing feelings at great length, the opposite of mentioning the novels only in passing."
     },
     {
      "id": "rw2-05",
@@ -686,17 +686,17 @@
      "type": "mc",
      "domain": "Craft and Structure",
      "skill": "Cross-Text Connections",
-     "difficulty": "hard",
-     "passage": "Text 1\nIn a 2022 trial in the United Kingdom, dozens of companies reduced employees’ working week to four days without cutting pay. Most of the companies reported that revenue held steady or rose during the trial, and a large majority chose to keep the shorter schedule after the trial ended. Advocates argue that these results show that a four-day week can work for businesses in general.\n\nText 2\nTrials of the four-day week are encouraging, but the companies taking part were not selected at random: they volunteered, which suggests that they already had reasons to expect the schedule would suit them. Businesses in which work must be done in person on a fixed schedule, such as hospitals and factories, were underrepresented. Before drawing broad conclusions, researchers need data from businesses that would not have signed up on their own.",
-     "prompt": "Based on the texts, how would the author of Text 2 most likely respond to the advocates’ argument in Text 1?",
+     "difficulty": "medium",
+     "passage": "Text 1\nIn an influential 2008 study, adults who practiced a demanding memory game for several weeks scored higher afterward on tests of reasoning than did a comparison group that received no training. Companies soon began selling “brain-training” games, and their supporters argue that such studies show that practicing these games makes people better at thinking in general, not just at the games themselves.\n\nText 2\nLarger studies conducted since 2008 have found a consistent pattern: people who practice a memory game get much better at that game and at tasks closely resembling it, but they rarely improve on tasks that differ from it. Moreover, in several early studies the comparison group did nothing at all, so participants who were trained knew they were receiving something meant to help them—an expectation that may itself have raised their scores.",
+     "prompt": "Based on the texts, how would the author of Text 2 most likely characterize the evidence that supporters in Text 1 cite?",
      "choices": {
-      "A": "By arguing that the companies in the trial likely misreported their revenue",
-      "B": "By claiming that a four-day week reduces employees’ job satisfaction",
-      "C": "By cautioning that the trial results may not apply to businesses in general because the participating companies may not be representative",
-      "D": "By agreeing that the trial results apply to most businesses but not to hospitals"
+      "A": "As showing that practicing a memory game improves performance on that game but on no other task at all",
+      "B": "As more reliable than the evidence from the larger studies conducted since 2008",
+      "C": "As insufficient to establish general improvement, both because gains seldom extend beyond tasks similar to the game and because a comparison group that did nothing may have exaggerated the benefits",
+      "D": "As convincing enough to justify the claims companies make, though in need of confirmation from larger studies"
      },
      "answer": "C",
-     "explanation": "Choice C is the best answer because the author of Text 2 points out that the companies in the trial volunteered and that some kinds of businesses were underrepresented, and concludes that more data are needed “before drawing broad conclusions.” This author would therefore caution that the results may not apply to businesses in general. Choice A is incorrect because Text 2 doesn’t question the accuracy of the companies’ revenue reports. Choice B is incorrect because Text 2 doesn’t discuss job satisfaction. Choice D is incorrect because Text 2 doesn’t agree that the results apply to most businesses; it argues that broad conclusions are premature."
+     "explanation": "Choice C is the best answer because Text 2 makes two points that undercut the supporters’ claim of general improvement: trained people “rarely improve on tasks that differ from” the game, and early studies used comparison groups that did nothing, so participants’ expectations may have raised their scores. Choice A is incorrect because Text 2 says people improve on the game “and at tasks closely resembling it,” so it doesn’t claim there is no improvement on any other task. Choice B is incorrect because Text 2 presents the larger studies as the stronger evidence. Choice D is incorrect because Text 2 doesn’t regard the evidence as convincing support for the supporters’ claim."
     },
     {
      "id": "rw2-08",
@@ -758,17 +758,17 @@
      "type": "mc",
      "domain": "Information and Ideas",
      "skill": "Command of Evidence: Textual",
-     "difficulty": "hard",
-     "passage": "“‘Hope’ is the thing with feathers” is a poem by Emily Dickinson, written around 1861. In the poem, the speaker suggests that hope sustains people even in the harshest circumstances while asking nothing of them in return: ______",
-     "prompt": "Which quotation from the poem most effectively illustrates the claim?",
+     "difficulty": "medium",
+     "passage": "“Up-Hill” is an 1862 poem by Christina Rossetti. The poem is a dialogue in which one voice asks questions about a long journey and another voice answers. In the poem, the questioner worries that the traveler will have to plead or wait to be let in at the journey’s end, a worry the answering voice firmly dismisses: ______",
+     "prompt": "Which quotation from “Up-Hill” most effectively illustrates the claim?",
      "choices": {
-      "A": "“‘Hope’ is the thing with feathers— / That perches in the soul—”",
-      "B": "“And sings the tune without the words— / And never stops—at all—”",
-      "C": "“I’ve heard it in the chillest land— / And on the strangest Sea—”",
-      "D": "“Yet—never—in Extremity, / It asked a crumb—of me.”"
+      "A": "“Does the road wind up-hill all the way? / Yes, to the very end.”",
+      "B": "“But is there for the night a resting-place? / A roof for when the slow dark hours begin.”",
+      "C": "“May not the darkness hide it from my face? / You cannot miss that inn.”",
+      "D": "“Then must I knock, or call when just in sight? / They will not keep you standing at that door.”"
      },
      "answer": "D",
-     "explanation": "Choice D is the best answer because these lines illustrate both parts of the claim. “In Extremity” refers to the harshest circumstances, and “never…It asked a crumb—of me” shows that hope asks nothing in return. Choice A is incorrect because these lines introduce the image of hope as a bird in the soul but don’t address harsh circumstances or hope asking nothing in return. Choice B is incorrect because these lines show that hope is constant but don’t address harsh circumstances or hope asking for nothing. Choice C is incorrect because, although these lines suggest that hope is present in difficult places, they don’t indicate that hope asks nothing in return."
+     "explanation": "Choice D is the best answer because the questioner asks whether the traveler must “knock, or call” to be let in, a worry about having to plead for entry, and the answering voice replies that “they will not keep you standing at that door,” dismissing the worry about waiting. Choice A is incorrect because it concerns the difficulty of the road, not being let in at the end. Choice B is incorrect because it asks whether a place to rest exists, not whether the traveler will be admitted. Choice C is incorrect because it expresses a worry about failing to find the inn, not about waiting to be let in."
     },
     {
      "id": "rw2-12",
@@ -819,52 +819,47 @@
      "type": "mc",
      "domain": "Information and Ideas",
      "skill": "Command of Evidence: Quantitative",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "table": {
-      "title": "Water Clarity in Four Lakes, Measured as Visibility Depth in Meters (hypothetical data)",
+      "title": "Average Number of Ground Beetles Caught per Trap (hypothetical data)",
       "headers": [
-       "Lake",
-       "Native mussels introduced?",
-       "2018",
-       "2023"
+       "Field size",
+       "Bordered by hedgerow?",
+       "Beetles per trap"
       ],
       "rows": [
        [
-        "Alder Lake",
+        "Small",
         "yes",
-        "1.2",
-        "2.6"
+        "34"
        ],
        [
-        "Birch Lake",
+        "Small",
+        "no",
+        "30"
+       ],
+       [
+        "Large",
         "yes",
-        "0.9",
-        "2.1"
+        "29"
        ],
        [
-        "Cedar Lake",
+        "Large",
         "no",
-        "1.1",
-        "1.2"
-       ],
-       [
-        "Dunmore Lake",
-        "no",
-        "1.4",
-        "1.3"
+        "11"
        ]
       ]
      },
-     "passage": "Native freshwater mussels filter particles from water as they feed. In 2019, ecologists introduced mussels into two of four lakes in the same region and measured water clarity in all four lakes before and after. The ecologists concluded that the mussels likely contributed to improved water clarity, rather than some regional change, such as a shift in weather, that affected all of the lakes.",
-     "prompt": "Which choice best describes data from the table that support the ecologists’ conclusion?",
+     "passage": "Hedgerows, strips of shrubs and small trees planted between fields, can provide shelter for ground beetles that eat crop pests. An agricultural ecologist counted ground beetles in small and large fields, some bordered by hedgerows and some not. The ecologist concluded that hedgerows increase beetle numbers mainly in large fields, where the beetles have little other habitat nearby, and much less in small fields, where field edges already offer some shelter.",
+     "prompt": "Which choice best describes data from the table that support the ecologist’s conclusion?",
      "choices": {
-      "A": "Water clarity increased substantially in both lakes where mussels were introduced but changed little in the two lakes where they were not.",
-      "B": "Alder Lake had greater water clarity in 2023 than any of the other three lakes did.",
-      "C": "Water clarity in Birch Lake more than doubled between 2018 and 2023.",
-      "D": "Dunmore Lake had greater water clarity in 2018 than any of the other three lakes did."
+      "A": "In large fields, traps caught more than twice as many beetles where hedgerows were present as where they were absent, whereas in small fields the difference was only 4 beetles per trap.",
+      "B": "Small fields bordered by hedgerows had more beetles per trap than any other type of field did.",
+      "C": "Large fields without hedgerows had fewer beetles per trap than any other type of field did.",
+      "D": "Small fields had more beetles per trap than large fields did, whether or not hedgerows were present."
      },
      "answer": "A",
-     "explanation": "Choice A is the best answer because the conclusion depends on a comparison: clarity rose in both lakes with mussels (from 1.2 to 2.6 meters and from 0.9 to 2.1 meters) but barely changed in the two lakes without mussels (from 1.1 to 1.2 meters and from 1.4 to 1.3 meters). If a regional change were responsible, clarity would likely have improved in all four lakes. Choice B is incorrect because, although accurate, it describes only one lake and doesn’t compare lakes with and without mussels. Choice C is incorrect because, although accurate, it describes only one lake with mussels and doesn’t rule out a regional change. Choice D is incorrect because it describes clarity before the mussels were introduced and doesn’t address any change."
+     "explanation": "Choice A is the best answer because it compares fields with and without hedgerows within each field size, showing a large difference in large fields (29 versus 11) and a small one in small fields (34 versus 30), which is exactly the pattern the conclusion describes. Choice B is incorrect because it identifies the highest count without comparing fields with and without hedgerows of the same size. Choice C is incorrect because the low count in large fields without hedgerows doesn’t, on its own, show how much hedgerows matter in large fields compared with small ones. Choice D is incorrect because it compares field sizes, not the effect of hedgerows."
     },
     {
      "id": "rw2-14",
@@ -926,17 +921,17 @@
      "type": "mc",
      "domain": "Standard English Conventions",
      "skill": "Form, Structure, and Sense",
-     "difficulty": "hard",
-     "passage": "The discovery that some dinosaur fossils contain microscopic structures resembling blood vessels, along with the traces of original proteins detected in several specimens, ______ challenged the long-standing assumption that soft tissues could not survive for tens of millions of years.",
+     "difficulty": "medium",
+     "passage": "Few records of the region’s past climate survive from before official weather stations were built. The archive of diaries kept by generations of local farmers, along with the harvest dates recorded in the parish registers housed in the same library, ______ climate historians to estimate when spring arrived in each year of the eighteenth century.",
      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
      "choices": {
-      "A": "have",
-      "B": "has",
-      "C": "are having",
-      "D": "were"
+      "A": "allow",
+      "B": "allows",
+      "C": "are allowing",
+      "D": "have allowed"
      },
      "answer": "B",
-     "explanation": "Choice B is the best answer because the singular verb “has” agrees in number with the singular subject “the discovery.” The phrases “that some dinosaur fossils contain microscopic structures…” and “along with the traces of original proteins…” describe or add to the subject, but they don’t change it from singular to plural. Choices A, C, and D are incorrect because the plural verbs “have,” “are having,” and “were” don’t agree with the singular subject."
+     "explanation": "Choice B is the best answer because the subject of the sentence is the singular noun “archive,” and the phrase beginning “along with” doesn’t make the subject plural, so the singular verb “allows” is needed. Choice A is incorrect because “allow” is plural and would agree with “diaries” or “dates,” which are not the subject. Choice C is incorrect because “are allowing” is plural. Choice D is incorrect because “have allowed” is plural."
     },
     {
      "id": "rw2-18",
@@ -998,17 +993,17 @@
      "type": "mc",
      "domain": "Standard English Conventions",
      "skill": "Boundaries",
-     "difficulty": "hard",
-     "passage": "Completed in 1854, the Semmering Railway carried trains across a pass in the Austrian Alps on a route of steep grades and tight ______ considered too difficult for locomotives to manage, the route became a model for the mountain railways built in the decades that followed.",
+     "difficulty": "medium",
+     "passage": "Opened to traffic in 1883, the Brooklyn Bridge held the title of the world’s longest suspension bridge for twenty ______ doubted by many New Yorkers who questioned whether so long a span of steel wire could be trusted, the bridge has now carried traffic across the East River for well over a century.",
      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
      "choices": {
-      "A": "curves. Once",
-      "B": "curves, once",
-      "C": "curves once",
-      "D": "curves, and once"
+      "A": "years. Once",
+      "B": "years, once",
+      "C": "years once",
+      "D": "years; and once"
      },
      "answer": "A",
-     "explanation": "Choice A is the best answer because it uses a period to correctly separate two independent clauses. The first ends with “steep grades and tight curves,” and the second, “Once considered too difficult for locomotives to manage, the route became a model…,” begins with a phrase that describes “the route.” Choice B is incorrect because it results in a comma splice: the comma would join two independent clauses. Choice C is incorrect because it results in a run-on sentence. Choice D is incorrect because placing “and” before the introductory phrase creates a confusing sentence; the phrase “once considered too difficult…” would no longer clearly introduce “the route.”"
+     "explanation": "Choice A is the best answer because the text contains two independent clauses, and the period correctly separates them. “Once doubted by many New Yorkers . . .” is an introductory phrase that describes “the bridge,” the subject of the second sentence. Choice B is incorrect because it joins two independent clauses with only a comma, creating a comma splice. Choice C is incorrect because it runs the two independent clauses together with no punctuation. Choice D is incorrect because a semicolon shouldn’t be followed by a coordinating conjunction such as “and” when it joins two independent clauses."
     },
     {
      "id": "rw2-22",
@@ -1106,17 +1101,17 @@
      "type": "mc",
      "domain": "Expression of Ideas",
      "skill": "Rhetorical Synthesis",
-     "difficulty": "hard",
-     "passage": "While researching a topic, a student has taken the following notes:\n• Tu Youyou is a Chinese pharmaceutical chemist.\n• In the late 1960s and 1970s, she led a team searching for a new treatment for malaria.\n• Her team reviewed hundreds of remedies described in historical Chinese medical texts.\n• A text written by Ge Hong in the fourth century CE described using sweet wormwood to treat fevers.\n• Inspired by the text, Tu developed a low-temperature method to extract a compound, later named artemisinin, from the plant.\n• Artemisinin-based drugs became a leading treatment for malaria.\n• Tu shared the 2015 Nobel Prize in Physiology or Medicine.",
-     "prompt": "The student wants to explain how a historical text contributed to Tu’s discovery. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+     "difficulty": "medium",
+     "passage": "While researching a topic, a student has taken the following notes:\n• In 1912, German scientist Alfred Wegener proposed that the continents had once been joined and had slowly drifted apart.\n• Fossils of <i>Mesosaurus</i>, a small reptile that lived about 280 million years ago, have been found in southern Africa and in South America.\n• <i>Mesosaurus</i> lived in fresh water and could not have swum across an ocean.\n• Wegener argued that the reptile’s presence on both continents showed that they had once been connected.\n• Most geologists rejected Wegener’s idea during his lifetime.\n• In the 1960s, new evidence from the ocean floor led scientists to accept that continents move.",
+     "prompt": "The student wants to explain how <i>Mesosaurus</i> fossils supported Wegener’s idea. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
      "choices": {
-      "A": "Tu Youyou, who shared the 2015 Nobel Prize in Physiology or Medicine, discovered artemisinin, which became a leading treatment for malaria.",
-      "B": "In the late 1960s and 1970s, Tu Youyou led a team that reviewed hundreds of remedies described in historical Chinese medical texts.",
-      "C": "Tu Youyou’s team reviewed hundreds of remedies described in historical Chinese medical texts, including a fourth-century text by Ge Hong.",
-      "D": "Inspired by a fourth-century text by Ge Hong that described using sweet wormwood to treat fevers, Tu Youyou developed a method to extract artemisinin from the plant."
+      "A": "Alfred Wegener’s 1912 proposal that the continents had once been joined was rejected by most geologists until new evidence emerged in the 1960s.",
+      "B": "Fossils of <i>Mesosaurus</i>, a reptile that lived about 280 million years ago, have been found in southern Africa and in South America.",
+      "C": "Wegener argued that the continents had once been joined, citing <i>Mesosaurus</i>, a small reptile that lived about 280 million years ago.",
+      "D": "Because <i>Mesosaurus</i> lived in fresh water and could not have crossed an ocean, its fossils in both southern Africa and South America suggested to Wegener that the two continents had once been connected."
      },
      "answer": "D",
-     "explanation": "Choice D is the best answer because it explains how a specific historical text contributed to Tu’s discovery: Ge Hong’s description of sweet wormwood as a fever remedy inspired her to develop a method of extracting artemisinin from that plant. Choice A is incorrect because it states Tu’s discovery and honor without mentioning any historical text. Choice B is incorrect because, although it mentions historical texts, it doesn’t identify any text or explain how it contributed to the discovery. Choice C is incorrect because, although it mentions Ge Hong’s text, it doesn’t explain what the text described or how it led to Tu’s discovery."
+     "explanation": "Choice D is the best answer because it explains the reasoning: a freshwater reptile couldn’t have crossed an ocean, so finding its fossils on two continents suggested the continents were once joined. Choice A is incorrect because it describes how Wegener’s idea was received, not how the fossils supported it. Choice B is incorrect because it gives the evidence but not why that evidence supported Wegener’s idea. Choice C is incorrect because it mentions <i>Mesosaurus</i> without explaining why the reptile’s fossils pointed to joined continents."
     }
    ]
   },
@@ -1622,7 +1617,7 @@
      "type": "spr",
      "domain": "Algebra",
      "skill": "Linear equations in one variable",
-     "difficulty": "medium",
+     "difficulty": "easy",
      "prompt": "A gym charges a one-time fee of $35 to join, plus $22 per month. Maya has paid the gym a total of $255 so far, including the joining fee. For how many months has Maya been a member?",
      "answer": [
       "10"
@@ -1669,7 +1664,7 @@
      "type": "mc",
      "domain": "Geometry and Trigonometry",
      "skill": "Similar triangles",
-     "difficulty": "medium",
+     "difficulty": "easy",
      "figure": "<svg viewBox=\"0 0 400 190\" role=\"img\" aria-label=\"Triangle PQR with PQ = 6 and QR = 10, and a larger similar triangle STU with ST = 9\" style=\"max-width:440px;width:100%;color:inherit;font-family:inherit\">\n<polygon points=\"20,150 60,50 160,150\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/>\n<text x=\"10\" y=\"166\" font-size=\"13\" fill=\"currentColor\" font-style=\"italic\">P</text><text x=\"54\" y=\"42\" font-size=\"13\" fill=\"currentColor\" font-style=\"italic\">Q</text><text x=\"162\" y=\"166\" font-size=\"13\" fill=\"currentColor\" font-style=\"italic\">R</text>\n<text x=\"26\" y=\"98\" font-size=\"13\" fill=\"currentColor\">6</text><text x=\"114\" y=\"94\" font-size=\"13\" fill=\"currentColor\">10</text>\n<polygon points=\"200,170 260,20 390,170\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/>\n<text x=\"190\" y=\"186\" font-size=\"13\" fill=\"currentColor\" font-style=\"italic\">S</text><text x=\"254\" y=\"14\" font-size=\"13\" fill=\"currentColor\" font-style=\"italic\">T</text><text x=\"390\" y=\"186\" font-size=\"13\" fill=\"currentColor\" font-style=\"italic\">U</text>\n<text x=\"214\" y=\"96\" font-size=\"13\" fill=\"currentColor\">9</text>\n</svg><p style=\"font-size:.85em;margin:.3em 0 0\">Note: Figures not drawn to scale.</p>",
      "prompt": "Triangle <i>PQR</i> is similar to triangle <i>STU</i>, where <i>P</i>, <i>Q</i>, and <i>R</i> correspond to <i>S</i>, <i>T</i>, and <i>U</i>, respectively. If <i>PQ</i> = 6, <i>QR</i> = 10, and <i>ST</i> = 9, what is the length of <i>TU</i>?",
      "choices": {
@@ -1687,7 +1682,7 @@
      "type": "mc",
      "domain": "Algebra",
      "skill": "Linear functions",
-     "difficulty": "medium",
+     "difficulty": "easy",
      "prompt": "The equation <i>B</i> = 1,850 − 45<i>w</i> gives the remaining balance <i>B</i>, in dollars, on a loan <i>w</i> weeks after a borrower begins making weekly payments. What is the best interpretation of 45 in this context?",
      "choices": {
       "A": "The original amount of the loan was $45.",
@@ -1704,7 +1699,7 @@
      "type": "spr",
      "domain": "Advanced Math",
      "skill": "Nonlinear equations in one variable",
-     "difficulty": "medium",
+     "difficulty": "easy",
      "prompt": "<i>x</i>² + 10<i>x</i> = 24<br><br>What is the positive solution to the given equation?",
      "answer": [
       "2"
@@ -1730,16 +1725,16 @@
      "type": "mc",
      "domain": "Algebra",
      "skill": "Systems of linear equations",
-     "difficulty": "medium",
-     "prompt": "A theater sold 300 tickets for a performance. Adult tickets cost $12 each, and student tickets cost $7 each. The theater collected a total of $3,050 from ticket sales. How many adult tickets did the theater sell?",
+     "difficulty": "hard",
+     "prompt": "<i>k</i><i>x</i> + 3<i>y</i> = 6<br>4<i>x</i> + (<i>k</i> + 4)<i>y</i> = 10<br><br>In the given system of equations, <i>k</i> is a constant. What is the sum of all values of <i>k</i> for which the system has no solution?",
      "choices": {
-      "A": "110",
-      "B": "150",
-      "C": "190",
-      "D": "254"
+      "A": "−6",
+      "B": "2",
+      "C": "−4",
+      "D": "4"
      },
      "answer": "C",
-     "explanation": "Choice C is correct. Let <i>a</i> be the number of adult tickets and <i>s</i> the number of student tickets. Then <i>a</i> + <i>s</i> = 300 and 12<i>a</i> + 7<i>s</i> = 3,050. Substituting <i>s</i> = 300 − <i>a</i> gives 12<i>a</i> + 2,100 − 7<i>a</i> = 3,050, so 5<i>a</i> = 950 and <i>a</i> = 190. Choice A is the number of student tickets. Choice B assumes half the tickets were adult tickets. Choice D is 3,050 divided by 12, rounded down, which assumes every ticket sold was an adult ticket."
+     "explanation": "Choice C is correct. A system of two linear equations has no solution when the lines are parallel but distinct: the coefficients of <i>x</i> and <i>y</i> are proportional, but the constants are not. Proportional coefficients require <i>k</i>/4 = 3/(<i>k</i> + 4), so <i>k</i>(<i>k</i> + 4) = 12, or <i>k</i>² + 4<i>k</i> − 12 = 0, which gives (<i>k</i> + 6)(<i>k</i> − 2) = 0. If <i>k</i> = 2, the equations are 2<i>x</i> + 3<i>y</i> = 6 and 4<i>x</i> + 6<i>y</i> = 10; the second is not a multiple of the first (2 × 6 = 12, not 10), so the lines are parallel and distinct. If <i>k</i> = −6, the equations are −6<i>x</i> + 3<i>y</i> = 6, or 2<i>x</i> − <i>y</i> = −2, and 4<i>x</i> − 2<i>y</i> = 10, or 2<i>x</i> − <i>y</i> = 5, which are also parallel and distinct. Both values work, so their sum is 2 + (−6) = −4. Choices A and B are each only one of the two values. Choice D is the sum of the two values with their signs reversed, which may result from solving (<i>k</i> − 6)(<i>k</i> + 2) = 0 by mistake."
     },
     {
      "id": "math2-15",
@@ -1748,15 +1743,15 @@
      "domain": "Problem-Solving and Data Analysis",
      "skill": "Inference from sample statistics and margin of error",
      "difficulty": "medium",
-     "prompt": "A town has 12,000 adult residents. In a survey of 400 adult residents selected at random, 33% said they would use a proposed new bus route. The margin of error for this estimate, at a 95% confidence level, is 4.6 percentage points. Which of the following is the most appropriate conclusion based on the survey?",
+     "prompt": "A city has 18,000 households. A random sample of 500 of these households found that 42% own a dog, with an associated margin of error of 4%. One year later, a second random sample of 500 households from the same city found that 47% own a dog, with the same margin of error. Which of the following conclusions is most appropriate?",
      "choices": {
-      "A": "It is plausible that between 28.4% and 37.6% of all adult residents of the town would use the new bus route.",
-      "B": "Exactly 33% of all adult residents of the town would use the new bus route.",
-      "C": "Between 28.4% and 37.6% of the 400 residents surveyed said they would use the new bus route.",
-      "D": "Surveying a larger random sample of residents would most likely increase the margin of error."
+      "A": "It is plausible that the percent of all households in the city that own a dog did not change between the two surveys.",
+      "B": "The number of households in the city that own a dog increased by exactly 900 between the two surveys.",
+      "C": "The percent of all households in the city that own a dog increased by at least 5 percentage points between the two surveys.",
+      "D": "At the time of the second survey, fewer than 7,000 households in the city owned a dog."
      },
      "answer": "A",
-     "explanation": "Choice A is correct. A margin of error describes how far an estimate from a random sample is likely to be from the true value for the whole population. Since 33% − 4.6% = 28.4% and 33% + 4.6% = 37.6%, it is plausible that the true percentage of all adult residents who would use the route is between 28.4% and 37.6%. Choice B is incorrect because a sample estimate is unlikely to match the population value exactly. Choice C is incorrect because the percentage for the 400 people surveyed is known exactly: 33%. Choice D is incorrect because larger random samples tend to produce smaller margins of error, not larger ones."
+     "explanation": "Choice A is correct. The first survey gives a plausible range of 42% ± 4%, or 38% to 46%, for the percent of all households that owned a dog, and the second gives 47% ± 4%, or 43% to 51%. The ranges overlap (from 43% to 46%), so a single unchanged percent, such as 45%, is plausible for both years. Choice B is incorrect because 900 is 5% of 18,000, which treats the sample percents as exact values for the whole city. Choice C is incorrect for the same reason; the samples don’t establish any increase, let alone one of at least 5 percentage points. Choice D is incorrect because the second survey’s plausible range is 43% to 51% of 18,000, or 7,740 to 9,180 households, which is entirely above 7,000."
     },
     {
      "id": "math2-16",
@@ -1765,15 +1760,15 @@
      "domain": "Advanced Math",
      "skill": "Exponential functions",
      "difficulty": "hard",
-     "prompt": "The function <i>h</i> is defined by <i>h</i>(<i>x</i>) = <i>a</i>(<i>b</i>)<sup><i>x</i></sup>, where <i>a</i> and <i>b</i> are positive constants. If <i>h</i>(0) = 5 and <i>h</i>(2) = 45, what is the value of <i>h</i>(3)?",
+     "prompt": "The function <i>f</i> is defined by <i>f</i>(<i>x</i>) = <i>a</i>(<i>b</i>)<sup><i>x</i></sup>, where <i>a</i> and <i>b</i> are positive constants. For all values of <i>x</i>, <i>f</i>(<i>x</i> + 2) = 0.64<i>f</i>(<i>x</i>). If <i>f</i>(1) − <i>f</i>(3) = 72, what is the value of <i>f</i>(0)?",
      "choices": {
-      "A": "65",
-      "B": "90",
-      "C": "135",
-      "D": "225"
+      "A": "160",
+      "B": "200",
+      "C": "250",
+      "D": "312.5"
      },
      "answer": "C",
-     "explanation": "Choice C is correct. Since <i>h</i>(0) = <i>a</i>(<i>b</i>)<sup>0</sup> = <i>a</i>, it follows that <i>a</i> = 5. Then <i>h</i>(2) = 5<i>b</i>² = 45, so <i>b</i>² = 9, and because <i>b</i> is positive, <i>b</i> = 3. Therefore, <i>h</i>(3) = 5(3)³ = 135. Choice A results from treating <i>h</i> as linear, increasing by 20 for each increase of 1 in <i>x</i>. Choice B results from multiplying <i>h</i>(2) by 2 instead of by <i>b</i> = 3. Choice D is 5(45)."
+     "explanation": "Choice C is correct. Since <i>f</i>(<i>x</i> + 2) = <i>a</i>(<i>b</i>)<sup><i>x</i></sup>(<i>b</i>)² = <i>b</i>²<i>f</i>(<i>x</i>), it follows that <i>b</i>² = 0.64, so <i>b</i> = 0.8 because <i>b</i> is positive. Then <i>f</i>(3) = 0.64<i>f</i>(1), so <i>f</i>(1) − <i>f</i>(3) = 0.36<i>f</i>(1) = 72, which gives <i>f</i>(1) = 200. Finally, <i>f</i>(0) = <i>f</i>(1)/<i>b</i> = 200/0.8 = 250. Choice A is 200 × 0.8, which is <i>f</i>(2), not <i>f</i>(0). Choice B is <i>f</i>(1). Choice D results from dividing by 0.64 instead of 0.8."
     },
     {
      "id": "math2-17",
@@ -1782,15 +1777,15 @@
      "domain": "Geometry and Trigonometry",
      "skill": "Right triangles and trigonometry",
      "difficulty": "hard",
-     "prompt": "In triangle <i>XYZ</i>, angle <i>Y</i> is a right angle, and sin <i>X</i> = 3/5. What is the value of tan <i>Z</i>?",
+     "prompt": "In triangle <i>ABC</i>, angle <i>ABC</i> is a right angle. Point <i>D</i> lies on side <i>AC</i> so that segment <i>BD</i> is perpendicular to <i>AC</i>. If <i>AD</i> = 9 and <i>DC</i> = 16, what is the value of cos <i>A</i>?",
      "choices": {
-      "A": "3/5",
-      "B": "3/4",
-      "C": "4/5",
-      "D": "4/3"
+      "A": "9/16",
+      "B": "4/5",
+      "C": "9/25",
+      "D": "3/5"
      },
      "answer": "D",
-     "explanation": "Choice D is correct. Since sin <i>X</i> = 3/5, the side opposite angle <i>X</i>, which is <i>YZ</i>, and the hypotenuse <i>XZ</i> are in the ratio 3 : 5. So the sides can be taken as <i>YZ</i> = 3, <i>XZ</i> = 5, and, by the Pythagorean theorem, <i>XY</i> = 4. For angle <i>Z</i>, the opposite side is <i>XY</i> = 4 and the adjacent side is <i>YZ</i> = 3, so tan <i>Z</i> = 4/3. Choice A is sin <i>X</i>. Choice B is tan <i>X</i>. Choice C is sin <i>Z</i>."
+     "explanation": "Choice D is correct. Triangles <i>ADB</i> and <i>ABC</i> are similar, since each has a right angle and they share angle <i>A</i>. So <i>AD</i>/<i>AB</i> = <i>AB</i>/<i>AC</i>, which gives <i>AB</i>² = <i>AD</i> · <i>AC</i> = 9 · 25 = 225, so <i>AB</i> = 15. In right triangle <i>ABC</i>, cos <i>A</i> = <i>AB</i>/<i>AC</i> = 15/25 = 3/5. Choice A is the ratio of the two segments of <i>AC</i>, which isn’t a trigonometric ratio of angle <i>A</i>. Choice B is sin <i>A</i> (and cos <i>C</i>), which is <i>BC</i>/<i>AC</i> = 20/25. Choice C is <i>AD</i>/<i>AC</i>, which equals cos² <i>A</i>, not cos <i>A</i>."
     },
     {
      "id": "math2-18",
@@ -1799,11 +1794,11 @@
      "domain": "Algebra",
      "skill": "Linear equations in two variables",
      "difficulty": "hard",
-     "prompt": "In the <i>xy</i>-plane, line <i>k</i> is perpendicular to the graph of 5<i>x</i> − 2<i>y</i> = 12 and passes through the point (10, 1). What is the <i>y</i>-coordinate of the <i>y</i>-intercept of line <i>k</i>?",
+     "prompt": "In the <i>x</i><i>y</i>-plane, line ℓ passes through the point (1, 9). The <i>x</i>-intercept and the <i>y</i>-intercept of line ℓ are both positive integers. How many different lines ℓ are possible?",
      "answer": [
-      "5"
+      "3"
      ],
-     "explanation": "The correct answer is 5. Rewriting 5<i>x</i> − 2<i>y</i> = 12 as <i>y</i> = (5/2)<i>x</i> − 6 shows that its slope is 5/2. Perpendicular lines have slopes that are negative reciprocals, so line <i>k</i> has slope −2/5. Using the point (10, 1): <i>y</i> − 1 = (−2/5)(<i>x</i> − 10), so <i>y</i> = (−2/5)<i>x</i> + 4 + 1 = (−2/5)<i>x</i> + 5. The <i>y</i>-intercept is (0, 5)."
+     "explanation": "The correct answer is 3. If line ℓ has <i>x</i>-intercept (<i>a</i>, 0) and <i>y</i>-intercept (0, <i>b</i>), its equation can be written as <i>x</i>/<i>a</i> + <i>y</i>/<i>b</i> = 1. Since (1, 9) is on the line, 1/<i>a</i> + 9/<i>b</i> = 1. Because <i>b</i> is positive, 1/<i>a</i> &lt; 1, so <i>a</i> ≥ 2, and solving for <i>b</i> gives <i>b</i> = 9<i>a</i>/(<i>a</i> − 1). Since <i>a</i> and <i>a</i> − 1 have no common factor, <i>b</i> is an integer only when <i>a</i> − 1 divides 9, so <i>a</i> − 1 is 1, 3, or 9. This gives the intercept pairs (2, 18), (4, 12), and (10, 10), so there are 3 possible lines."
     },
     {
      "id": "math2-19",
@@ -1829,28 +1824,28 @@
      "domain": "Advanced Math",
      "skill": "Nonlinear equations in one variable",
      "difficulty": "hard",
-     "prompt": "√(2<i>x</i> + 7) = <i>x</i> − 4<br><br>What is the solution to the given equation?",
+     "prompt": "<i>x</i>² + <i>c</i> = 6|<i>x</i>|<br><br>In the given equation, <i>c</i> is a positive constant. The equation has exactly two real solutions. What is the value of <i>c</i>?",
      "answer": [
       "9"
      ],
-     "explanation": "The correct answer is 9. Squaring both sides gives 2<i>x</i> + 7 = <i>x</i>² − 8<i>x</i> + 16, so <i>x</i>² − 10<i>x</i> + 9 = 0, which factors as (<i>x</i> − 9)(<i>x</i> − 1) = 0. Checking both values in the original equation: when <i>x</i> = 9, √25 = 5 and 9 − 4 = 5, so 9 is a solution. When <i>x</i> = 1, √9 = 3 but 1 − 4 = −3, so 1 is not a solution. The only solution is 9."
+     "explanation": "The correct answer is 9. Because both sides of the equation are unchanged when <i>x</i> is replaced by −<i>x</i>, the solutions come in pairs <i>x</i> and −<i>x</i> (and <i>x</i> = 0 is not a solution, since <i>c</i> is positive). For <i>x</i> &gt; 0, the equation is <i>x</i>² − 6<i>x</i> + <i>c</i> = 0. If this quadratic had two positive solutions, the original equation would have four solutions; if it had none, the original would have none. So it must have exactly one positive solution. Since the product of its solutions is <i>c</i> &gt; 0 and their sum is 6, it can’t have one positive and one negative solution, so it must have a repeated solution: its discriminant 36 − 4<i>c</i> must equal 0, which gives <i>c</i> = 9. Then <i>x</i>² − 6<i>x</i> + 9 = 0 gives <i>x</i> = 3, so the original equation has exactly the two solutions 3 and −3."
     },
     {
      "id": "math2-21",
      "number": 21,
      "type": "mc",
      "domain": "Advanced Math",
-     "skill": "Equivalent expressions",
-     "difficulty": "hard",
-     "prompt": "The expression 2<i>x</i>² + <i>kx</i> − 15, where <i>k</i> is a constant, can be rewritten as (2<i>x</i> + 5)(<i>x</i> + <i>m</i>), where <i>m</i> is a constant. What is the value of <i>k</i>?",
+     "skill": "Nonlinear functions",
+     "difficulty": "medium",
+     "prompt": "<i>p</i>(<i>x</i>) = <i>x</i>² − 10<i>x</i> + <i>c</i><br><br>In the given function, <i>c</i> is a constant. Both zeros of <i>p</i> are positive integers. How many different values of <i>c</i> are possible?",
      "choices": {
-      "A": "−11",
-      "B": "−1",
-      "C": "1",
-      "D": "7"
+      "A": "4",
+      "B": "5",
+      "C": "9",
+      "D": "10"
      },
      "answer": "B",
-     "explanation": "Choice B is correct. Expanding gives (2<i>x</i> + 5)(<i>x</i> + <i>m</i>) = 2<i>x</i>² + (2<i>m</i> + 5)<i>x</i> + 5<i>m</i>. Matching constant terms, 5<i>m</i> = −15, so <i>m</i> = −3. Then <i>k</i> = 2(−3) + 5 = −1. Choice A results from computing 2<i>m</i> − 5. Choice C has the wrong sign. Choice D results from using <i>m</i> = 1."
+     "explanation": "Choice B is correct. If the zeros are <i>r</i> and <i>s</i>, then <i>p</i>(<i>x</i>) = (<i>x</i> − <i>r</i>)(<i>x</i> − <i>s</i>) = <i>x</i>² − (<i>r</i> + <i>s</i>)<i>x</i> + <i>r</i><i>s</i>, so <i>r</i> + <i>s</i> = 10 and <i>c</i> = <i>r</i><i>s</i>. The pairs of positive integers with a sum of 10 are 1 and 9, 2 and 8, 3 and 7, 4 and 6, and 5 and 5, which give <i>c</i> = 9, 16, 21, 24, and 25. That is 5 different values. Choice A leaves out the pair 5 and 5, but a repeated zero still makes both zeros positive integers. Choice C counts ordered pairs such as (1, 9) and (9, 1) as different, though they give the same value of <i>c</i>. Choice D may result from counting the pairs from 0 and 10 through 10 and 0, which include a zero of 0, which isn’t positive."
     },
     {
      "id": "math2-22",
@@ -1859,15 +1854,15 @@
      "domain": "Geometry and Trigonometry",
      "skill": "Circles",
      "difficulty": "hard",
-     "prompt": "A circle has center <i>O</i> and a radius of 12. Points <i>A</i> and <i>B</i> lie on the circle, and the length of minor arc <i>AB</i> is 4π. What is the area of the sector formed by radii <i>OA</i> and <i>OB</i> and minor arc <i>AB</i>?",
+     "prompt": "In the <i>x</i><i>y</i>-plane, a circle is tangent to the <i>x</i>-axis and passes through the points (2, 1) and (6, 1). The center of the circle is above the <i>x</i>-axis. What is the area of the circle?",
      "choices": {
-      "A": "4π",
-      "B": "12π",
-      "C": "24π",
-      "D": "48π"
+      "A": "2.5π",
+      "B": "4π",
+      "C": "6.25π",
+      "D": "5π"
      },
      "answer": "C",
-     "explanation": "Choice C is correct. The circumference of the circle is 2π(12) = 24π, so arc <i>AB</i> is 4π/24π = 1/6 of the circle. The sector’s area is therefore 1/6 of the circle’s area: (1/6)π(12)² = (1/6)(144π) = 24π. Choice A is the arc length. Choice B results from using 1/12 of the circle’s area. Choice D results from using 1/3 of the circle’s area."
+     "explanation": "Choice C is correct. The center is equally far from (2, 1) and (6, 1), so it lies on the line <i>x</i> = 4; call it (4, <i>k</i>), with <i>k</i> &gt; 0. Because the circle is tangent to the <i>x</i>-axis, its radius equals <i>k</i>. The distance from (4, <i>k</i>) to (2, 1) is also the radius, so 2² + (<i>k</i> − 1)² = <i>k</i>². This gives 4 + <i>k</i>² − 2<i>k</i> + 1 = <i>k</i>², so <i>k</i> = 2.5. The area is π(2.5)² = 6.25π. Choice A is the radius multiplied by π. Choice B results from taking the radius to be 2, half the distance between the two given points. Choice D is the circumference, 2π(2.5)."
     }
    ]
   }

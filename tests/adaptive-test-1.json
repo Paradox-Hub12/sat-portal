@@ -1172,17 +1172,17 @@
      "type": "mc",
      "domain": "Craft and Structure",
      "skill": "Words in Context",
-     "difficulty": "hard",
-     "passage": "Readers who know the poet only from her early, ornate sonnets may find her final collection surprisingly ______. Its poems are short, plainly worded, and almost bare of the metaphors that once crowded her lines.",
+     "difficulty": "medium",
+     "passage": "Accounts of the 1912 textile strike differ sharply: newspapers, union records, and the mill owners’ letters disagree about how the strike began, how many workers joined it, and who called it off. Rather than ______ these accounts into a single seamless narrative, historian Mireille Okafor sets them side by side, showing the reader exactly where they diverge and leaving several questions explicitly open.",
      "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
      "choices": {
-      "A": "impenetrable",
-      "B": "lavish",
-      "C": "derivative",
-      "D": "austere"
+      "A": "documenting",
+      "B": "exaggerating",
+      "C": "acknowledging",
+      "D": "harmonizing"
      },
      "answer": "D",
-     "explanation": "Choice D is the best answer because the final collection is described as short, plainly worded, and “almost bare” of metaphor, in contrast to the earlier “ornate” sonnets. In this context, the collection is “austere,” or plain and without decoration. Choice B is incorrect because “lavish” means richly decorated, which describes the early sonnets, not the final collection. Choice C is incorrect because nothing suggests the final poems copy the work of others, so “derivative” doesn’t fit. Choice A is incorrect because plain wording would make poems easier, not harder, to understand, so “impenetrable” doesn’t fit."
+     "explanation": "Choice D is the best answer because Okafor refuses to combine conflicting accounts into a “single seamless narrative,” which means she avoids making them agree, or “harmonizing” them. Choice A is incorrect because Okafor does document the accounts; the sentence contrasts her method with something she avoids. Choice B is incorrect because exaggerating accounts wouldn’t produce a single seamless narrative. Choice C is incorrect because Okafor does acknowledge the accounts by setting them side by side."
     },
     {
      "id": "rw2h-05",
@@ -1208,17 +1208,17 @@
      "type": "mc",
      "domain": "Craft and Structure",
      "skill": "Text Structure and Purpose",
-     "difficulty": "hard",
-     "passage": "The following text is from a short story written for this test. Teresa, a chef, is tasting a sauce that her apprentice, Ben, has made.\n\nTeresa tasted the sauce, set down the spoon, and was quiet for a long moment. Ben had braced himself for criticism; she was rarely quiet about anything. “Who taught you to add the orange peel at the end?” she asked. He admitted that no one had, that he had guessed. <u>She nodded slowly, took a second spoonful, and then, without a word, wrote something in the small notebook where she kept her own recipes.</u>",
+     "difficulty": "medium",
+     "passage": "The following text is from a short story written for this test. Odile, a retired piano tuner, has just been given an electronic tuning device by her son.\n\nOdile turned the device over in her hands and pronounced it very clever, the sort of thing that would have saved her a great deal of time once. She thanked her son twice. When he had gone, she set it on the shelf beside the worn leather case that held her old steel tuning fork. <u>For a long while she stood there; then she reached past the new device, took down the case, and slipped it into her coat pocket before going out to visit the neighbor whose piano she still looked after.</u>",
      "prompt": "Which choice best describes the function of the underlined sentence in the text as a whole?",
      "choices": {
-      "A": "It shows that Teresa is recording a mistake so she can explain it to Ben later.",
-      "B": "It indicates that Teresa disapproves of Ben’s decision to guess rather than ask for help.",
-      "C": "It suggests that Teresa is impressed enough with Ben’s idea to consider using it herself.",
-      "D": "It reveals that Teresa has forgotten how to make the sauce and needs to check her notes."
+      "A": "It shows that Odile doesn’t understand how the new device is meant to be used.",
+      "B": "It suggests that Odile plans to return the device to her son.",
+      "C": "It suggests that, despite her polite praise, Odile still prefers the tool she relied on throughout her career.",
+      "D": "It reveals that Odile regrets having retired from tuning pianos."
      },
      "answer": "C",
-     "explanation": "Choice C is the best answer because Teresa takes a second taste and writes in the notebook “where she kept her own recipes,” after learning that the orange peel was Ben’s own idea. Her unusual silence and this action suggest she is impressed enough to record his idea for her own use. Choice A is incorrect because the notebook holds her recipes, not notes about mistakes, and nothing in the text indicates that she found a mistake. Choice D is incorrect because Teresa is tasting Ben’s sauce, not trying to remember her own. Choice B is incorrect because Teresa’s quiet attention and second spoonful suggest approval, not disapproval."
+     "explanation": "Choice C is the best answer because, after praising the device and thanking her son, Odile chooses the old tuning fork over the new device for a real tuning visit, which suggests that her praise was polite and that she still prefers the familiar tool. Choice A is incorrect because nothing suggests confusion about the device; Odile even explains what it would have saved her. Choice B is incorrect because Odile leaves the device on her shelf, and nothing suggests she means to give it back. Choice D is incorrect because Odile still tunes a neighbor’s piano, and the sentence focuses on her choice of tool, not on regret about retiring."
     },
     {
      "id": "rw2h-07",
@@ -1262,17 +1262,17 @@
      "type": "mc",
      "domain": "Information and Ideas",
      "skill": "Central Ideas and Details",
-     "difficulty": "hard",
-     "passage": "The following text is from a short story written for this test. Lucía has returned to the village where she grew up.\n\nThe plaza had been repaved, and the fountain where she used to sail paper boats had been replaced by a modern sculpture of polished steel. Lucía stood before it for some time, trying to feel the disappointment she had expected. Instead she found herself watching a boy who was trying, with great seriousness, to balance a leaf on the sculpture’s narrow ledge so that the wind would carry it off like a sail.",
-     "prompt": "Which choice best describes the main idea of the text?",
+     "difficulty": "medium",
+     "passage": "The following text is from a short story written for this test.\n\nFor eleven years Mr. Adeyemi had grumbled that the Kowalskis’ old walnut tree stole his afternoon sun, and for eleven years he had planted his tomatoes in its shade anyway, out of stubbornness, and watched them come up pale and slow. This spring, when a storm finally brought the tree down, he found himself standing in the sudden brightness of his yard with a packet of seeds in his hand, oddly unwilling to open it. The light was everything he had asked for. It was also, he realized, the first spring in eleven years that he would have nothing to complain about to Mrs. Kowalski over the fence.",
+     "prompt": "Which choice best states the main idea of the text?",
      "choices": {
-      "A": "Lucía realizes that a sense of play she remembers from her childhood has survived even though the place has changed.",
-      "B": "Lucía is angry that the village has destroyed the fountain she loved.",
-      "C": "Lucía regrets that she never told anyone in the village how much the fountain meant to her.",
-      "D": "Lucía decides to stay in the village and teach children how to make paper boats."
+      "A": "Mr. Adeyemi realizes that his long-running complaint had also given him a way to connect with his neighbor, and he is unsettled to lose it.",
+      "B": "Mr. Adeyemi is relieved that the loss of the tree will finally allow his tomatoes to thrive.",
+      "C": "Mr. Adeyemi regrets having planted his tomatoes in the shade for so many years instead of moving them.",
+      "D": "Mr. Adeyemi blames the Kowalskis for not having cut down the tree before the storm."
      },
      "answer": "A",
-     "explanation": "Choice A is the best answer because Lucía expects to be disappointed by the changes, but instead she watches a boy using the new sculpture to “sail” a leaf, much as she once sailed paper boats in the fountain. The text suggests she sees that the playful spirit she remembers continues despite the physical changes. Choice B is incorrect because Lucía cannot even feel the disappointment she expected, much less anger. Choice C is incorrect because the text says nothing about her telling anyone about the fountain. Choice D is incorrect because the text doesn’t suggest any decision to stay or teach."
+     "explanation": "Choice A is the best answer because Mr. Adeyemi hesitates even though he has the sunlight he wanted, and he realizes he will have nothing to complain about to Mrs. Kowalski; the text suggests the complaint was a familiar link with his neighbor whose loss leaves him unsettled. Choice B is incorrect because Mr. Adeyemi is “oddly unwilling” to plant, not relieved. Choice C is incorrect because although the text says he planted in the shade out of stubbornness, it doesn’t present him as regretting that choice. Choice D is incorrect because nothing suggests he blames the Kowalskis; his thoughts turn to the conversations he will miss."
     },
     {
      "id": "rw2h-10",
@@ -1298,17 +1298,17 @@
      "type": "mc",
      "domain": "Information and Ideas",
      "skill": "Command of Evidence: Textual",
-     "difficulty": "hard",
-     "passage": "Sociolinguist Dana Whitfield studies the spread of new slang words. She argues that new words spread mainly through weak social ties, acquaintances who belong to different social groups, rather than through close friends, because close friends tend to share the same vocabulary already, whereas acquaintances can carry a word from one group into another.",
-     "prompt": "Which finding, if true, would most directly support Whitfield’s argument?",
+     "difficulty": "medium",
+     "passage": "Desert ants of the genus <i>Cataglyphis</i> forage far from their nests across featureless sand, yet after finding food they return in a nearly straight line and stop close to the nest entrance. A team of biologists hypothesized that the ants judge how far they have traveled by keeping track of the number of steps they take, rather than by watching the ground move past beneath them.",
+     "prompt": "Which finding, if true, would most directly support the biologists’ hypothesis?",
      "choices": {
-      "A": "In a study of online messages, the first use of a new word in a social group was usually preceded by its use by someone with only weak ties to the group’s members.",
-      "B": "Close friends report using new slang words more frequently with one another than with acquaintances.",
-      "C": "Most new slang words fall out of use within a few years.",
-      "D": "New slang words are more common among teenagers than among adults."
+      "A": "Ants whose legs were lengthened with tiny stilts after they reached a food source walked past their nest on the way back, while ants whose legs were shortened stopped before reaching it.",
+      "B": "Ants returning from a food source walked in a nearly straight line toward the nest even when their outward route had been winding.",
+      "C": "Ants that were carried from the nest to a food source in a closed container were unable to find their way back to the nest.",
+      "D": "Ants that traveled a long distance to reach a food source took more steps than ants that traveled a short distance did."
      },
      "answer": "A",
-     "explanation": "Choice A is the best answer because it shows that a new word usually enters a group after it is used by someone with weak ties to that group, which is the mechanism Whitfield describes: acquaintances carrying words from one group to another. Choice B is incorrect because how often close friends use slang with one another doesn’t show how words travel between groups, and it would, if anything, emphasize close ties. Choice D is incorrect because differences between age groups don’t address the role of weak ties. Choice C is incorrect because how long slang lasts doesn’t address how it spreads."
+     "explanation": "Choice A is the best answer because longer legs cover more ground per step and shorter legs cover less, so if ants count steps, ants on stilts would overshoot the nest and ants with shortened legs would stop short. That is exactly what the finding describes, while the ants’ view of the moving ground was not changed. Choice B is incorrect because a straight return path shows that ants keep track of direction but doesn’t show how they measure distance. Choice C is incorrect because carried ants could neither take steps nor watch the ground move, so the finding doesn’t distinguish between the two explanations. Choice D is incorrect because any walking animal takes more steps over a longer distance; this doesn’t show that the ants use step counts to judge distance."
     },
     {
      "id": "rw2h-12",
@@ -1469,17 +1469,17 @@
      "type": "mc",
      "domain": "Standard English Conventions",
      "skill": "Form, Structure, and Sense",
-     "difficulty": "hard",
-     "passage": "The committee reviewed applications from dozens of artists before choosing the design for the new memorial. The winning proposal, a ring of granite benches surrounding a reflecting pool, was praised for ______ visitors a quiet place to sit and remember.",
+     "difficulty": "medium",
+     "passage": "Neither of the two wooden bridges that once linked the islands survives today. The older of the pair, built in the 1880s, lost ______ central span in a hurricane in 1938, and the newer one was taken down in the 1960s after a causeway made it unnecessary.",
      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
      "choices": {
-      "A": "it’s offering",
-      "B": "its offering",
-      "C": "they’re offering",
-      "D": "their offering"
+      "A": "their",
+      "B": "its",
+      "C": "it’s",
+      "D": "they’re"
      },
      "answer": "B",
-     "explanation": "Choice B is the best answer because the pronoun refers to the singular noun “proposal,” so the singular possessive pronoun “its” is needed before the gerund “offering.” Choice C is incorrect because “they’re” is a contraction of “they are” and is also plural. Choice D is incorrect because “their” is plural and doesn’t agree with “proposal.” Choice A is incorrect because “it’s” is a contraction of “it is,” not a possessive pronoun."
+     "explanation": "Choice B is the best answer because the pronoun refers to “the older of the pair,” a single bridge, so the singular possessive pronoun “its” is needed. Choice A is incorrect because “their” is plural and would refer to both bridges. Choice C is incorrect because “it’s” is a contraction of “it is” or “it has,” not a possessive. Choice D is incorrect because “they’re” is a contraction of “they are.”"
     },
     {
      "id": "rw2h-18",
@@ -1541,17 +1541,17 @@
      "type": "mc",
      "domain": "Standard English Conventions",
      "skill": "Boundaries",
-     "difficulty": "hard",
-     "passage": "Long before Spanish colonizers brought alphabetic writing to South ______ in the Andes recorded information using khipu, cords of cotton or wool with knots whose type and position may have represented numbers and possibly words.",
+     "difficulty": "medium",
+     "passage": "Because the ink that medieval scribes most often used, a mixture of crushed oak galls, iron salts, and gum, slowly turns acidic as it ______ the letters on many manuscripts have begun to eat through the pages on which they were written.",
      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
      "choices": {
-      "A": "America; people",
-      "B": "America. People",
-      "C": "America, people",
-      "D": "America people"
+      "A": "ages; the",
+      "B": "ages. The",
+      "C": "ages, the",
+      "D": "ages the"
      },
      "answer": "C",
-     "explanation": "Choice C is the best answer because the introductory dependent clause “Long before Spanish colonizers brought alphabetic writing to South America” must be separated from the main clause (“people in the Andes recorded information . . .”) with a comma. Choice A is incorrect because a semicolon can’t separate an introductory dependent clause from the main clause. Choice B is incorrect because a period would leave “Long before Spanish colonizers brought alphabetic writing to South America” as a sentence fragment. Choice D is incorrect because without a comma, the introductory clause runs into the main clause, making the sentence confusing."
+     "explanation": "Choice C is the best answer because the sentence begins with a long dependent clause (“Because the ink . . . slowly turns acidic as it ages”), and a comma correctly separates that introductory clause from the main clause, “the letters on many manuscripts have begun . . . .” Choice A is incorrect because a semicolon must join two independent clauses, and the clause beginning with “Because” is dependent. Choice B is incorrect because the period leaves the “Because” clause as a fragment. Choice D is incorrect because without punctuation “as it ages the letters” reads as though the ink ages the letters, making the sentence confusing."
     },
     {
      "id": "rw2h-22",
@@ -1595,17 +1595,17 @@
      "type": "mc",
      "domain": "Expression of Ideas",
      "skill": "Transitions",
-     "difficulty": "hard",
-     "passage": "The economist’s model predicted that raising the minimum wage in the region would lead employers to cut jobs. Its assumptions, though, were drawn from industries in which workers could easily be replaced by machines. In the region’s largest employers, restaurants and home health agencies, few tasks could be automated. ______ the model’s prediction may not apply to the region at all.",
+     "difficulty": "medium",
+     "passage": "Jakarta, Indonesia, is one of the fastest-sinking large cities in the world, largely because residents and businesses pump water from layers of sand and clay deep underground, causing those layers to compact. In recent years the city has extended its piped water system and restricted new wells, and in several districts where pumping has declined, the rate of sinking has slowed measurably. ______ because compacted clay does not spring back once the water is restored, the meters of elevation that northern neighborhoods have already lost are unlikely ever to be regained.",
      "prompt": "Which choice completes the text with the most logical transition?",
      "choices": {
-      "A": "Similarly,",
-      "B": "Nonetheless,",
-      "C": "For instance,",
-      "D": "Consequently,"
+      "A": "Accordingly,",
+      "B": "In fact,",
+      "C": "For this reason,",
+      "D": "Even so,"
      },
      "answer": "D",
-     "explanation": "Choice D is the best answer because the final sentence draws a conclusion from the information before it: since the model’s assumptions came from industries unlike the region’s largest employers, its prediction may not apply. “Consequently” signals this logical consequence. Choice C is incorrect because the final sentence isn’t an example. Choice B is incorrect because “Nonetheless” would suggest a conclusion reached despite the previous points, but the conclusion follows from them. Choice A is incorrect because the final sentence doesn’t describe something similar to the previous sentence."
+     "explanation": "Choice D is the best answer because the final sentence qualifies the encouraging news in the previous sentence: although sinking has slowed, the land already lost won’t come back. “Even so” signals a point that holds despite what was just said. Choice A is incorrect because the permanence of past sinking is not a consequence of the slowing described in the previous sentence. Choice B is incorrect because “in fact” introduces a statement that strengthens or sharpens the previous one, whereas the final sentence limits it. Choice C is incorrect because the slowing of the sinking isn’t the reason the lost elevation can’t be regained; the reason is given in the final sentence itself."
     },
     {
      "id": "rw2h-25",
@@ -1613,17 +1613,17 @@
      "type": "mc",
      "domain": "Expression of Ideas",
      "skill": "Rhetorical Synthesis",
-     "difficulty": "hard",
-     "passage": "While researching a topic, a student has taken the following notes:\n• The Challenger Deep, in the Pacific Ocean’s Mariana Trench, is the deepest known point on Earth.\n• In 1960, Jacques Piccard and Don Walsh reached the bottom in the submersible <i>Trieste</i>.\n• They stayed at the bottom for about 20 minutes, and silt stirred up by their landing clouded their view.\n• In 2012, filmmaker James Cameron made the first solo dive to the bottom in the <i>Deepsea Challenger</i>.\n• Cameron spent about three hours at the bottom and collected samples of sediment.",
-     "prompt": "The student wants to emphasize how Cameron’s visit to the bottom of the Challenger Deep differed from the first visit. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+     "difficulty": "easy",
+     "passage": "While researching a topic, a student has taken the following notes:\n• On November 14, 1889, journalist Nellie Bly left New York to travel around the world faster than the hero of Jules Verne’s novel <i>Around the World in Eighty Days</i>.\n• On the same day, journalist Elizabeth Bisland set out from New York to make the same trip in the opposite direction.\n• Bly traveled east, by way of Europe; Bisland traveled west, by way of the Pacific.\n• Near the end of her trip, in England, Bisland was told that the fast ship she had planned to take across the Atlantic had already sailed.\n• She crossed instead on a slower ship.\n• Bly completed her trip in 72 days; Bisland completed hers in about 76 days.",
+     "prompt": "The student wants to explain why Bisland may have finished behind Bly even though the two set out on the same day. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
      "choices": {
-      "A": "Both the <i>Trieste</i> in 1960 and the <i>Deepsea Challenger</i> in 2012 reached the bottom of the Challenger Deep, the deepest known point on Earth.",
-      "B": "Piccard and Walsh’s 1960 dive in the <i>Trieste</i> was followed more than fifty years later by James Cameron’s dive in the <i>Deepsea Challenger</i>.",
-      "C": "Whereas Piccard and Walsh stayed at the bottom for only about 20 minutes in 1960, their view clouded by silt, Cameron spent about three hours there alone in 2012 and collected sediment samples.",
-      "D": "In 2012, James Cameron made the first solo dive to the bottom of the Challenger Deep, spending about three hours there in the <i>Deepsea Challenger</i>."
+      "A": "Nellie Bly and Elizabeth Bisland both left New York on November 14, 1889, with Bly traveling east by way of Europe and Bisland traveling west by way of the Pacific.",
+      "B": "Elizabeth Bisland completed her trip around the world in about 76 days, roughly four days after Nellie Bly, who had left New York on the same day.",
+      "C": "Although she left New York on the same day as Bly, Bisland finished about four days behind her, perhaps partly because, told that her planned fast ship had sailed, she crossed the Atlantic on a slower one.",
+      "D": "Nellie Bly completed her trip in 72 days, finishing ahead of Elizabeth Bisland as well as the hero of Jules Verne’s novel."
      },
      "answer": "C",
-     "explanation": "Choice C is the best answer because it contrasts the two visits on specific points: the length of time at the bottom (about 20 minutes versus about three hours), the conditions and results (a view clouded by silt versus collecting samples), and the crew (a pair versus one person alone). Choice A is incorrect because it emphasizes what the visits had in common, not how they differed. Choice D is incorrect because it describes only Cameron’s dive, so it doesn’t show a difference from the first visit. Choice B is incorrect because it notes the order and timing of the dives but not how Cameron’s visit differed."
+     "explanation": "Choice C is the best answer because it notes that the two started on the same day and offers a likely reason for Bisland’s later finish: she crossed the Atlantic on a slower ship than planned. Choice A is incorrect because it describes the journalists’ routes without explaining why Bisland finished later. Choice B is incorrect because it states the result, that Bisland finished about four days later, but gives no reason. Choice D is incorrect because it emphasizes Bly’s achievement rather than explaining Bisland’s slower time."
     },
     {
      "id": "rw2h-26",
@@ -2421,7 +2421,7 @@
      "type": "mc",
      "domain": "Algebra",
      "skill": "Linear equations in one variable",
-     "difficulty": "medium",
+     "difficulty": "easy",
      "prompt": "<i>x</i>/3 + <i>x</i>/4 = 14<br><br>What value of <i>x</i> is the solution to the given equation?",
      "choices": {
       "A": "98",
@@ -2451,7 +2451,7 @@
      "type": "mc",
      "domain": "Advanced Math",
      "skill": "Exponential functions",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "2<sup><i>x</i> + 3</sup> − 2<sup><i>x</i></sup> = 56<br><br>What value of <i>x</i> is the solution to the given equation?",
      "choices": {
       "A": "8",
@@ -2468,7 +2468,7 @@
      "type": "mc",
      "domain": "Algebra",
      "skill": "Linear functions",
-     "difficulty": "medium",
+     "difficulty": "easy",
      "prompt": "A plumber uses the equation <i>C</i> = 85<i>h</i> + 40 to estimate the total cost <i>C</i>, in dollars, of a job that takes <i>h</i> hours. Which statement best describes the meaning of 85 in this equation?",
      "choices": {
       "A": "A typical job takes 85 hours.",
@@ -2511,7 +2511,7 @@
      "type": "mc",
      "domain": "Advanced Math",
      "skill": "Equivalent expressions",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "Which expression is equivalent to 1/(<i>x</i> − 2) − 1/(<i>x</i> + 2), for <i>x</i> ≠ 2 and <i>x</i> ≠ −2?",
      "choices": {
       "A": "4/(<i>x</i>² − 4)",
@@ -2562,7 +2562,7 @@
      "type": "mc",
      "domain": "Geometry and Trigonometry",
      "skill": "Right triangles and trigonometry",
-     "difficulty": "medium",
+     "difficulty": "easy",
      "prompt": "In right triangle <i>ABC</i>, angle <i>C</i> is a right angle and cos <i>A</i> = 5/13. What is the value of sin <i>A</i>?",
      "choices": {
       "A": "5/12",
@@ -2579,7 +2579,7 @@
      "type": "spr",
      "domain": "Algebra",
      "skill": "Linear equations in one variable",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "3(2<i>x</i> − <i>k</i>) = 6<i>x</i> + 12<br><br>In the given equation, <i>k</i> is a constant. If the equation has infinitely many solutions, what is the value of <i>k</i>?",
      "answer": [
       "-4"
@@ -2592,7 +2592,7 @@
      "type": "spr",
      "domain": "Advanced Math",
      "skill": "Nonlinear equations in one variable",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "The function <i>f</i> is defined by <i>f</i>(<i>x</i>) = <i>x</i>² + <i>bx</i> + 10, where <i>b</i> is a constant. If <i>f</i>(2) = 0, what is the other value of <i>x</i> for which <i>f</i>(<i>x</i>) = 0?",
      "answer": [
       "5"
@@ -2604,17 +2604,17 @@
      "number": 13,
      "type": "mc",
      "domain": "Problem-Solving and Data Analysis",
-     "skill": "Percentages",
-     "difficulty": "hard",
-     "prompt": "The price of a jacket was increased by 25%. Later, the new price was decreased by <i>p</i>%, which returned the jacket to its original price. What is the value of <i>p</i>?",
+     "skill": "Probability and conditional probability",
+     "difficulty": "medium",
+     "prompt": "A bag contains only red marbles and blue marbles. If 2 red marbles were added to the bag, the probability of drawing a red marble at random would be 1/2. If, instead, 2 blue marbles were added to the bag, the probability of drawing a red marble at random would be 1/3. How many marbles are in the bag?",
      "choices": {
-      "A": "80",
-      "B": "75",
-      "C": "20",
-      "D": "25"
+      "A": "8",
+      "B": "12",
+      "C": "10",
+      "D": "14"
      },
      "answer": "C",
-     "explanation": "Choice C is correct. If the original price is <i>P</i>, the increased price is 1.25<i>P</i>. To return to <i>P</i>, the increased price must be multiplied by 1/1.25 = 0.8, which is a decrease of 20%. Choice D is incorrect because a 25% decrease of 1.25<i>P</i> gives 0.9375<i>P</i>, which is less than the original price. Choice B would leave only 25% of the increased price. Choice A is the percent of the increased price that remains, not the percent decrease."
+     "explanation": "Choice C is correct. Let <i>r</i> be the number of red marbles and <i>n</i> the total number of marbles. Adding 2 red marbles gives (<i>r</i> + 2)/(<i>n</i> + 2) = 1/2, so <i>n</i> = 2<i>r</i> + 2. Adding 2 blue marbles instead gives <i>r</i>/(<i>n</i> + 2) = 1/3, so <i>n</i> + 2 = 3<i>r</i>. Substituting, 2<i>r</i> + 4 = 3<i>r</i>, so <i>r</i> = 4 and <i>n</i> = 10. Check: 6/12 = 1/2 and 4/12 = 1/3. Choice A is the total after removing 2 marbles rather than adding them. Choice B is the total after 2 marbles are added. Choice D may result from setting up the second condition as (<i>r</i> + 2)/(<i>n</i> + 2) = 1/3."
     },
     {
      "id": "math2h-14",
@@ -2622,16 +2622,16 @@
      "type": "mc",
      "domain": "Geometry and Trigonometry",
      "skill": "Circles",
-     "difficulty": "hard",
-     "prompt": "A circle has a radius of 9 centimeters. What is the length, in centimeters, of an arc of the circle that is intercepted by a central angle of 2π/3 radians?",
+     "difficulty": "medium",
+     "prompt": "Points <i>A</i> and <i>B</i> lie on a circle with center <i>O</i>. The measure of angle <i>AOB</i> is 120°, and the area of triangle <i>AOB</i> is 9√3. What is the length of minor arc <i>AB</i>?",
      "choices": {
-      "A": "3π",
-      "B": "27π",
-      "C": "18π",
-      "D": "6π"
+      "A": "2π",
+      "B": "6π",
+      "C": "12π",
+      "D": "4π"
      },
      "answer": "D",
-     "explanation": "Choice D is correct. The length of an arc intercepted by a central angle of θ radians is <i>r</i>θ, so the length is 9 × 2π/3 = 6π centimeters. Choice A results from using π/3 instead of 2π/3. Choice C is the circumference of the whole circle, 2π(9). Choice B is the area of the sector, (1/2)<i>r</i>²θ = (1/2)(81)(2π/3), not the arc length."
+     "explanation": "Choice D is correct. Let <i>r</i> be the radius. Triangle <i>AOB</i> has two sides of length <i>r</i> with a 120° angle between them, so its area is (1/2)<i>r</i>² sin 120° = (√3/4)<i>r</i>². Setting (√3/4)<i>r</i>² = 9√3 gives <i>r</i>² = 36, so <i>r</i> = 6. The minor arc is 120/360 = 1/3 of the circumference, so its length is (1/3)(2π)(6) = 4π. Choice A uses an arc of 60°, or 1/6 of the circumference. Choice B results from using a radius of 9. Choice C is the whole circumference."
     },
     {
      "id": "math2h-15",
@@ -2640,15 +2640,15 @@
      "domain": "Advanced Math",
      "skill": "Exponential functions",
      "difficulty": "hard",
-     "prompt": "The mass <i>M</i>, in grams, of a radioactive substance remaining <i>t</i> years after it was measured is given by <i>M</i>(<i>t</i>) = 800(1/2)<sup><i>t</i>/5</sup>. Which statement is the best interpretation of the number 5 in this context?",
+     "prompt": "The function <i>f</i> is defined by <i>f</i>(<i>x</i>) = <i>a</i>(<i>b</i>)<sup><i>x</i></sup>, where <i>a</i> and <i>b</i> are constants, <i>a</i> &gt; 0, and <i>b</i> &gt; 1. If <i>f</i>(2) − <i>f</i>(0) = 24 and <i>f</i>(4) − <i>f</i>(2) = 216, what is the value of <i>f</i>(1)?",
      "choices": {
-      "A": "The mass will be 5 grams after 800 years.",
-      "B": "The mass decreases by 5% each year.",
-      "C": "The mass is half of its previous value every 5 years.",
-      "D": "The mass decreases by 5 grams each year."
+      "A": "3",
+      "B": "6",
+      "C": "9",
+      "D": "27"
      },
      "answer": "C",
-     "explanation": "Choice C is correct. When <i>t</i> increases by 5, the exponent <i>t</i>/5 increases by 1, so the mass is multiplied by 1/2 one more time. Therefore, the mass halves every 5 years. Choice D is incorrect because the model is exponential, so the mass doesn’t decrease by a fixed amount each year. Choice B is incorrect because a 5% decrease each year would be modeled by 800(0.95)<sup><i>t</i></sup>. Choice A is incorrect because nothing in the model indicates a mass of 5 grams after 800 years."
+     "explanation": "Choice C is correct. <i>f</i>(2) − <i>f</i>(0) = <i>a</i>(<i>b</i>² − 1) and <i>f</i>(4) − <i>f</i>(2) = <i>a</i><i>b</i>²(<i>b</i>² − 1). Dividing the second difference by the first gives <i>b</i>² = 216/24 = 9, so <i>b</i> = 3. Then <i>a</i>(9 − 1) = 24, so <i>a</i> = 3, and <i>f</i>(1) = 3(3) = 9. Choice A is the value of <i>a</i>, which is <i>f</i>(0). Choice B results from adding <i>a</i> and <i>b</i>. Choice D is <i>f</i>(2)."
     },
     {
      "id": "math2h-16",
@@ -2657,15 +2657,15 @@
      "domain": "Algebra",
      "skill": "Linear functions",
      "difficulty": "hard",
-     "prompt": "For the linear function <i>f</i>, <i>f</i>(−1) = 8 and <i>f</i>(3) = −4. If <i>f</i>(<i>x</i>) = <i>ax</i> + <i>b</i>, where <i>a</i> and <i>b</i> are constants, what is the value of <i>a</i> + <i>b</i>?",
+     "prompt": "The functions <i>f</i> and <i>g</i> are defined by <i>f</i>(<i>x</i>) = 3<i>x</i> + <i>k</i> and <i>g</i>(<i>x</i>) = <i>k</i><i>x</i> + 3, where <i>k</i> is a constant. If <i>f</i>(<i>g</i>(<i>x</i>)) = <i>g</i>(<i>f</i>(<i>x</i>)) for all values of <i>x</i>, what is the product of all possible values of <i>k</i>?",
      "choices": {
-      "A": "5",
-      "B": "8",
-      "C": "2",
-      "D": "−3"
+      "A": "−2",
+      "B": "3",
+      "C": "−6",
+      "D": "1"
      },
      "answer": "C",
-     "explanation": "Choice C is correct. The slope is <i>a</i> = (−4 − 8)/(3 − (−1)) = −12/4 = −3. Substituting into <i>f</i>(−1) = 8 gives −3(−1) + <i>b</i> = 8, so <i>b</i> = 5. Then <i>a</i> + <i>b</i> = −3 + 5 = 2, which is also the value of <i>f</i>(1). Choice D is the value of <i>a</i>. Choice A is the value of <i>b</i>. Choice B is the value of <i>f</i>(−1)."
+     "explanation": "Choice C is correct. <i>f</i>(<i>g</i>(<i>x</i>)) = 3(<i>k</i><i>x</i> + 3) + <i>k</i> = 3<i>k</i><i>x</i> + 9 + <i>k</i>, and <i>g</i>(<i>f</i>(<i>x</i>)) = <i>k</i>(3<i>x</i> + <i>k</i>) + 3 = 3<i>k</i><i>x</i> + <i>k</i>² + 3. The <i>x</i>-terms already match, so the constants must be equal: 9 + <i>k</i> = <i>k</i>² + 3, or <i>k</i>² − <i>k</i> − 6 = 0, which gives (<i>k</i> − 3)(<i>k</i> + 2) = 0. The possible values are 3 and −2, and their product is −6. Choice A is only one value, −2. Choice B is only one value, 3, which makes <i>f</i> and <i>g</i> the same function. Choice D is the sum of the two values, not their product."
     },
     {
      "id": "math2h-17",
@@ -2674,15 +2674,15 @@
      "domain": "Advanced Math",
      "skill": "Systems of equations: linear and quadratic",
      "difficulty": "hard",
-     "prompt": "<i>y</i> = <i>x</i>² − 4<i>x</i> + 1<br><i>y</i> = 2<i>x</i> − 8<br><br>The graphs of the given equations in the <i>xy</i>-plane intersect at exactly one point, (<i>x</i>, <i>y</i>). What is the value of <i>x</i> + <i>y</i>?",
+     "prompt": "<i>y</i> = −<i>x</i>² + 6<i>x</i><br><i>y</i> = <i>k</i><br><br>In the given system of equations, <i>k</i> is an integer constant. For how many values of <i>k</i> does the system have exactly two solutions (<i>x</i>, <i>y</i>) in which both <i>x</i> and <i>y</i> are positive?",
      "choices": {
-      "A": "−2",
-      "B": "1",
-      "C": "5",
-      "D": "3"
+      "A": "7",
+      "B": "8",
+      "C": "9",
+      "D": "Infinitely many"
      },
      "answer": "B",
-     "explanation": "Choice B is correct. Setting the expressions equal gives <i>x</i>² − 4<i>x</i> + 1 = 2<i>x</i> − 8, or <i>x</i>² − 6<i>x</i> + 9 = 0. This factors as (<i>x</i> − 3)² = 0, so <i>x</i> = 3, and <i>y</i> = 2(3) − 8 = −2. Then <i>x</i> + <i>y</i> = 3 + (−2) = 1. Choice A is the value of <i>y</i>. Choice D is the value of <i>x</i>. Choice C is <i>x</i> − <i>y</i>."
+     "explanation": "Choice B is correct. Each solution has <i>y</i> = <i>k</i>, so <i>y</i> is positive exactly when <i>k</i> &gt; 0. The <i>x</i>-values are the solutions of −<i>x</i>² + 6<i>x</i> = <i>k</i>, or <i>x</i>² − 6<i>x</i> + <i>k</i> = 0. This has two distinct solutions when the discriminant 36 − 4<i>k</i> is positive, so <i>k</i> &lt; 9. When <i>k</i> &gt; 0, the solutions have a positive product (<i>k</i>) and a positive sum (6), so both are positive. The integers with 0 &lt; <i>k</i> &lt; 9 are 1 through 8, which is 8 values. Choice A leaves out one endpoint value, such as 8. Choice C includes <i>k</i> = 9, but then the parabola’s vertex (3, 9) is the only solution. Choice D is incorrect because <i>k</i> must be an integer with 0 &lt; <i>k</i> &lt; 9, so there are only finitely many values."
     },
     {
      "id": "math2h-18",
@@ -2690,16 +2690,16 @@
      "type": "mc",
      "domain": "Problem-Solving and Data Analysis",
      "skill": "One-variable data: spread",
-     "difficulty": "hard",
-     "prompt": "Data set B is formed by adding 5 to each value in data set A. Which statement correctly compares the mean and the standard deviation of data set B with those of data set A?",
+     "difficulty": "medium",
+     "prompt": "A data set consists of 10 numbers with a mean of 50 and a standard deviation of 15. Two numbers in the data set, 30 and 70, are removed. Which of the following correctly compares the data set of the remaining 8 numbers with the original data set?",
      "choices": {
-      "A": "The mean of data set B is 5 greater than that of data set A, and the standard deviations of the two data sets are equal.",
-      "B": "The means and the standard deviations of the two data sets are equal.",
-      "C": "The means of the two data sets are equal, and the standard deviation of data set B is 5 greater than that of data set A.",
-      "D": "The mean and the standard deviation of data set B are both 5 greater than those of data set A."
+      "A": "The mean is the same, and the standard deviation is smaller.",
+      "B": "The mean is the same, and the standard deviation is larger.",
+      "C": "The mean is the same, and the standard deviation is the same.",
+      "D": "The mean is smaller, and the standard deviation is smaller."
      },
      "answer": "A",
-     "explanation": "Choice A is correct. Adding 5 to every value shifts the whole data set up by 5, so the mean increases by 5. However, the distances between the values and the mean don’t change, so the spread, measured by the standard deviation, stays the same. Choice D is incorrect because shifting every value by the same amount doesn’t change the spread. Choice C reverses the effects on the mean and the standard deviation. Choice B is incorrect because the mean does change."
+     "explanation": "Choice A is correct. The two removed numbers have a sum of 100 and a mean of 50, so the remaining 8 numbers have a sum of 500 − 100 = 400 and a mean of 50, the same as before. Each removed number is 20 away from the mean, so each contributes a squared deviation of 400, which is greater than the original average squared deviation of 15² = 225. Removing values whose squared deviations are above the average lowers the average squared deviation, so the standard deviation becomes smaller. (Before: 10 × 225 = 2,250 in total; after: (2,250 − 800)/8 ≈ 181, so the standard deviation is about 13.5.) Choice B would be true only if the removed values were closer to the mean than a typical value is. Choice C is incorrect because the removed values are farther from the mean than the standard deviation. Choice D is incorrect because removing two values that average 50 doesn’t change the mean."
     },
     {
      "id": "math2h-19",
@@ -2708,11 +2708,11 @@
      "domain": "Geometry and Trigonometry",
      "skill": "Area and volume",
      "difficulty": "hard",
-     "prompt": "A sphere has a volume of 288π cubic centimeters. What is the radius, in centimeters, of the sphere? (The volume of a sphere with radius <i>r</i> is (4/3)π<i>r</i>³.)",
+     "prompt": "A sphere is inside a right circular cylinder so that the sphere touches the top, the bottom, and the curved side of the cylinder. The volume of the space inside the cylinder but outside the sphere is 144π cubic inches. What is the radius, in inches, of the sphere? (The volume of a sphere with radius <i>r</i> is (4/3)π<i>r</i>³.)",
      "answer": [
       "6"
      ],
-     "explanation": "The correct answer is 6. Setting (4/3)π<i>r</i>³ = 288π and dividing both sides by π gives (4/3)<i>r</i>³ = 288. Multiplying both sides by 3/4 gives <i>r</i>³ = 216, so <i>r</i> = 6."
+     "explanation": "The correct answer is 6. Because the sphere touches the top, bottom, and side, the cylinder has the same radius <i>r</i> as the sphere and a height of 2<i>r</i>. Its volume is π<i>r</i>²(2<i>r</i>) = 2π<i>r</i>³. The space outside the sphere has volume 2π<i>r</i>³ − (4/3)π<i>r</i>³ = (2/3)π<i>r</i>³. Setting (2/3)π<i>r</i>³ = 144π gives <i>r</i>³ = 216, so <i>r</i> = 6."
     },
     {
      "id": "math2h-20",
@@ -2721,15 +2721,15 @@
      "domain": "Advanced Math",
      "skill": "Nonlinear equations in one variable",
      "difficulty": "hard",
-     "prompt": "√(<i>x</i> + 7) + 5 = <i>x</i><br><br>What are all the solutions to the given equation?",
+     "prompt": "√(2<i>x</i> + <i>k</i>) = <i>x</i><br><br>In the given equation, <i>k</i> is a positive integer less than 50. For how many values of <i>k</i> is the solution to the equation an integer?",
      "choices": {
-      "A": "2 and 9",
-      "B": "2 only",
-      "C": "9 only",
-      "D": "There are no solutions."
+      "A": "5",
+      "B": "7",
+      "C": "6",
+      "D": "12"
      },
      "answer": "C",
-     "explanation": "Choice C is correct. Subtracting 5 gives √(<i>x</i> + 7) = <i>x</i> − 5. Squaring both sides gives <i>x</i> + 7 = <i>x</i>² − 10<i>x</i> + 25, or <i>x</i>² − 11<i>x</i> + 18 = 0, which factors as (<i>x</i> − 2)(<i>x</i> − 9) = 0. Checking each value in the original equation: for <i>x</i> = 9, √16 + 5 = 9, which is true; for <i>x</i> = 2, √9 + 5 = 8, which is not equal to 2. So 9 is the only solution. Choice B keeps only the extraneous value. Choice A includes the extraneous value 2. Choice D is incorrect because 9 satisfies the equation."
+     "explanation": "Choice C is correct. Squaring both sides gives 2<i>x</i> + <i>k</i> = <i>x</i>², or <i>x</i>² − 2<i>x</i> − <i>k</i> = 0, so <i>x</i> = 1 ± √(1 + <i>k</i>). A solution of the original equation must make the right side, <i>x</i>, nonnegative. Since <i>k</i> is positive, √(1 + <i>k</i>) &gt; 1, so 1 − √(1 + <i>k</i>) is negative and is extraneous; the only solution is <i>x</i> = 1 + √(1 + <i>k</i>). This is an integer exactly when 1 + <i>k</i> is a perfect square. With 1 ≤ <i>k</i> ≤ 49, 1 + <i>k</i> ranges from 2 to 50, and the perfect squares in that range are 4, 9, 16, 25, 36, and 49. So there are 6 values of <i>k</i>: 3, 8, 15, 24, 35, and 48. Choice A leaves out <i>k</i> = 48, perhaps by requiring 1 + <i>k</i> to be less than 49. Choice B includes 1 + <i>k</i> = 1, which would require <i>k</i> = 0, which isn’t positive. Choice D counts both roots of the quadratic for each value of <i>k</i>, though the negative root is extraneous."
     },
     {
      "id": "math2h-21",
@@ -2738,15 +2738,15 @@
      "domain": "Algebra",
      "skill": "Linear equations in two variables",
      "difficulty": "hard",
-     "prompt": "In the <i>xy</i>-plane, line <i>p</i> is parallel to the graph of 4<i>x</i> − 6<i>y</i> = 9 and passes through the point (−3, 2). What is the <i>y</i>-coordinate of the <i>y</i>-intercept of line <i>p</i>?",
+     "prompt": "In the <i>x</i><i>y</i>-plane, line ℓ passes through the point (2, 4) and has a negative slope. Line ℓ and the <i>x</i>- and <i>y</i>-axes form a triangle with an area of 16. What is the slope of line ℓ?",
      "choices": {
-      "A": "4",
-      "B": "2/3",
-      "C": "3/2",
-      "D": "−4"
+      "A": "−2",
+      "B": "−1/2",
+      "C": "−4",
+      "D": "−1"
      },
      "answer": "A",
-     "explanation": "Choice A is correct. Solving 4<i>x</i> − 6<i>y</i> = 9 for <i>y</i> gives <i>y</i> = (2/3)<i>x</i> − 3/2, so the slope is 2/3. Parallel lines have equal slopes, so line <i>p</i> is <i>y</i> = (2/3)<i>x</i> + <i>b</i>. Substituting (−3, 2) gives 2 = −2 + <i>b</i>, so <i>b</i> = 4. Choice D has the wrong sign. Choice B is the slope. Choice C is the opposite of the <i>y</i>-intercept of the given line, not of line <i>p</i>."
+     "explanation": "Choice A is correct. Let the slope be <i>m</i>, with <i>m</i> &lt; 0. The line is <i>y</i> − 4 = <i>m</i>(<i>x</i> − 2), so its <i>y</i>-intercept is 4 − 2<i>m</i> and its <i>x</i>-intercept is 2 − 4/<i>m</i>. Both are positive when <i>m</i> &lt; 0, so the area of the triangle is (1/2)(4 − 2<i>m</i>)(2 − 4/<i>m</i>) = 16. Multiplying out, (1/2)(8 − 16/<i>m</i> − 4<i>m</i> + 8) = 16, so 16 − 16/<i>m</i> − 4<i>m</i> = 32, or 4<i>m</i>² + 16<i>m</i> + 16 = 0, which gives (<i>m</i> + 2)² = 0 and <i>m</i> = −2. Then the intercepts are 8 and 4, and (1/2)(8)(4) = 16. Choice B gives intercepts 5 and 10, an area of 25. Choice C gives intercepts 12 and 3, an area of 18. Choice D gives intercepts 6 and 6, an area of 18."
     },
     {
      "id": "math2h-22",
@@ -2755,15 +2755,15 @@
      "domain": "Advanced Math",
      "skill": "Nonlinear equations in one variable",
      "difficulty": "hard",
-     "prompt": "<i>x</i>² + <i>kx</i> + 36 = 0<br><br>In the given equation, <i>k</i> is a constant. The equation has two distinct positive real solutions. Which of the following could be the value of <i>k</i>?",
+     "prompt": "<i>x</i>² + <i>b</i><i>x</i> − 24 = 0<br><br>In the given equation, <i>b</i> is a constant. If both solutions of the equation are integers, how many different values of <i>b</i> are possible?",
      "choices": {
-      "A": "13",
-      "B": "−12",
-      "C": "12",
-      "D": "−13"
+      "A": "4",
+      "B": "6",
+      "C": "16",
+      "D": "8"
      },
      "answer": "D",
-     "explanation": "Choice D is correct. For two distinct real solutions, the discriminant must be positive: <i>k</i>² − 4(36) > 0, so <i>k</i>² > 144, which means <i>k</i> > 12 or <i>k</i> < −12. The sum of the solutions is −<i>k</i> and their product is 36. Since the product is positive, the solutions have the same sign, and for both to be positive, their sum −<i>k</i> must be positive, so <i>k</i> < 0. Therefore <i>k</i> < −12, and of the choices only −13 works. (Check: <i>x</i>² − 13<i>x</i> + 36 = (<i>x</i> − 4)(<i>x</i> − 9), with solutions 4 and 9.) Choice B gives exactly one solution, <i>x</i> = 6. Choice C gives exactly one solution, <i>x</i> = −6. Choice A gives two negative solutions, −4 and −9."
+     "explanation": "Choice D is correct. If the solutions are integers <i>r</i> and <i>s</i>, then <i>x</i>² + <i>b</i><i>x</i> − 24 = (<i>x</i> − <i>r</i>)(<i>x</i> − <i>s</i>), so <i>r</i><i>s</i> = −24 and <i>b</i> = −(<i>r</i> + <i>s</i>). The unordered pairs of integers with a product of −24 are 1 and −24, −1 and 24, 2 and −12, −2 and 12, 3 and −8, −3 and 8, 4 and −6, and −4 and 6. Their sums are −23, 23, −10, 10, −5, 5, −2, and 2, all different, so there are 8 possible values of <i>b</i>. Choice A counts only the pairs in which the positive number is larger, or only positive values of <i>b</i>. Choice B may result from leaving out the pairs with 1 or −1. Choice C counts ordered pairs, such as (1, −24) and (−24, 1), as different, though they give the same value of <i>b</i>."
     }
    ]
   }
