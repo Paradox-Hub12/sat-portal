@@ -68,7 +68,7 @@ module.exports = {
     { stem: `Which is equivalent to ${M("4x² − 25")}?`, choices: [M("(2x − 5)(2x + 5)"), M("(2x − 5)²"), M("(4x − 5)(x + 5)"), M("4(x − 5)(x + 5)")], answer: 0,
       why: ["4x² = (2x)² and 25 = 5², so it's a difference of squares.", "(2x − 5)² has a middle term, −20x.", "That expands to 4x² + 15x − 25.", "That's 4x² − 100."] },
     { stem: `Which is equivalent to ${M("x⁻³ · x⁵")}, for ${M("x ≠ 0")}?`, choices: [M("x²"), M("x⁸"), M("x⁻¹⁵"), M("1/x²")], answer: 0,
-      why: ["Add the exponents: −3 + 5 = 2.", "This ignores the minus sign on −3.", "Multiply the bases means add the exponents, not multiply them.", "−3 + 5 is +2, not −2."] }
+      why: ["Add the exponents: −3 + 5 = 2.", "This ignores the minus sign on −3.", "Multiplying powers with the same base means adding the exponents, not multiplying them.", "−3 + 5 is +2, not −2."] }
   ],
   drill: [
     { skill: "Distribute", lvl: "Easy", stem: `Which is equivalent to ${M("3(2x − 4) − (x − 5)")}?`, choices: [M("5x − 7"), M("5x − 17"), M("5x − 9"), M("7x − 7")], answer: 0, exp: "6x − 12 − x + 5 = 5x − 7. The minus in front of (x − 5) changes −5 to +5." },

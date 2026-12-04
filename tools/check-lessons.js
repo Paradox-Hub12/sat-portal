@@ -1,7 +1,8 @@
 #!/usr/bin/env node
 // Checks every lesson in src/lessons/ before a build: required parts, answers in range,
 // one explanation per choice, no repeated choices, typed answers that parse, 10-question drills,
-// and wording rules (US English, no quality claims). Run from the repo root:
+// wording rules (US English, no quality claims), and explanations that never name a choice by its
+// position, since the page moves every choice on each visit. Run from the repo root:
 //   node tools/check-lessons.js
 const fs = require("fs");
 const path = require("path");
@@ -12,6 +13,16 @@ const bad = (slug, msg) => { problems++; console.log(`✗ ${slug}: ${msg}`); };
 
 const num = (s) => { s = String(s).trim().replace(/[−–]/g, "-").replace(/,/g, ""); if (/^-?\d*\.?\d+\/-?\d*\.?\d+$/.test(s)) { const [a, b] = s.split("/"); return Number(a) / Number(b); } return /^-?\d*\.?\d+$/.test(s) ? Number(s) : NaN; };
 const strip = (h) => String(h).replace(/<\/?[a-z][^>]*>/gi, "").trim();
+// Choices move on every visit, so an explanation must name a choice by what it says, never where it sits.
+const POSITION = /\b(first|second|third|fourth|last|final|top|bottom) (choice|option|answer)s?\b/i;
+const explanations = (o, out = []) => {
+  if (Array.isArray(o)) o.forEach((x) => explanations(x, out));
+  else if (o && typeof o === "object") for (const [k, v] of Object.entries(o)) {
+    if (["why", "exp", "okWhy", "wrongWhy"].includes(k)) [].concat(v).forEach((t) => t && out.push(strip(t)));
+    else explanations(v, out);
+  }
+  return out;
+};
 const BANNED = /\b(expert|verified|best-in-class|official|realistic|guaranteed?|maths|colour|favourite|centre|practise|analyse|organise|behaviour|metre|litre)\b/i;
 
 function mc(slug, where, q, needWhy) {
@@ -63,6 +74,7 @@ for (const l of LESSONS) {
     else if ([].concat(q.answer).some((a) => isNaN(num(a)))) bad(s, `${w}: typed answer ${q.answer} is not a number`);
   });
   if (!lv.Easy || !lv.Medium || lv.Hard < 2) bad(s, `drill levels ${JSON.stringify(lv)}`);
+  explanations(d).forEach((t) => { const p = t.match(POSITION); if (p) bad(s, `explanation names a choice by position ("${p[0]}"): ${t.slice(0, 60)}`); });
   const all = JSON.stringify(d), m = all.match(BANNED); if (m) bad(s, `wording: "${m[0]}"`);
   if (/<[a-z]+[^>]*$/i.test(all.replace(/\\"/g, ""))) bad(s, "unclosed tag");
 }

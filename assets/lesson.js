@@ -14,8 +14,9 @@ const fx=(n,d)=>{const s=Number(n).toFixed(d);return s.startsWith("-")?"−"+s.s
 const STEPS=["Warm-up","Basics",(L.practice&&L.practice.label)||"Practice","Watch","Your turn","Check","Drill","Takeaway"];
 const TITLES=["Warm-up: try before you learn","Learn the basics",(L.practice&&L.practice.title)||"Practice","Watch one solved","Your turn","Quick checks","Prove it: 10-question drill","Your takeaway"];
 
-/* ---------- answer positions: random each visit, balanced, never the same letter as last time ---------- */
-function placeKey(q,t){const order=[...Array(q.choices.length).keys()].filter(i=>i!==q.answer);order.splice(t,0,q.answer);
+/* ---------- answer positions: random each visit, balanced, never the same letter as last time; wrong choices reshuffled too ---------- */
+const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+function placeKey(q,t){const order=shuffle([...Array(q.choices.length).keys()].filter(i=>i!==q.answer));order.splice(t,0,q.answer);
   q.choices=order.map(i=>q.choices[i]);if(q.why)q.why=order.map(i=>q.why[i]);q.answer=t;return q}
 function planKeys(sizes,prev,sub){const n=sizes.length,cap=Math.max(1,Math.floor(n*.35));
   for(let t=0;t<60000;t++){const k=sizes.map(s=>Math.floor(Math.random()*s));const c=[0,0,0,0];k.forEach(x=>c[x]++);if(Math.max(...c)>cap)continue;
@@ -26,7 +27,6 @@ function planKeys(sizes,prev,sub){const n=sizes.length,cap=Math.max(1,Math.floor
     if(prev&&prev.length===n&&k.some((x,i)=>sizes[i]>2&&x===prev[i]))continue;return k}
   return sizes.map((s,i)=>prev&&prev.length===n?(prev[i]+1)%s:i%s)}
 const clone=o=>JSON.parse(JSON.stringify(o));
-const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const hook=clone(L.hook), cards=clone(L.basics), yt=clone(L.yourTurn||[]), checks=clone(L.checks), drill=clone(L.drill);
 const worked=L.worked&&L.worked.choices?clone(L.worked):L.worked;
 const MCQ=[hook,...cards.filter(c=>c.check).map(c=>c.check),...(worked&&worked.choices?[worked]:[]),...yt.filter(y=>y.q).map(y=>y.q),...checks];
@@ -40,12 +40,13 @@ function parseNum(s){s=String(s).trim().replace(/[−–]/g,"-").replace(/\s+/g,
 function sprRight(ans,v){const x=parseNum(v);if(isNaN(x))return false;return [].concat(ans).some(a=>Math.abs(parseNum(a)-x)<1e-6)}
 
 /* ---------- page frame ---------- */
+const HASP=JSON.stringify(L).includes('"passage"');
 const area=L.area;
 app.innerHTML=`<div class="ls">
  <div class="ls-bar"><a class="ls-back" href="${area.path}">← Back to ${area.name}</a><button class="btn ghost sm" id="lsGloss" type="button">Glossary</button></div>
  <nav class="ls-rail" id="lsRail" aria-label="Lesson steps"></nav>
  <header class="ls-head"><p class="ls-crumb"><a href="/study/">Study</a> › <a href="${area.path}">${area.name}</a> › ${L.name}</p>
-  <h1>${L.h1}</h1><p class="ls-intro">${L.intro}</p><h2 id="lsStepTitle">${TITLES[0]}</h2></header>
+  <h1>${L.h1}</h1><p class="ls-intro">${L.intro}</p>${HASP?'<p class="ls-muted ls-small ls-made">People, places and studies in the practice texts are invented for practice, except well-known historical figures and facts.</p>':""}<h2 id="lsStepTitle">${TITLES[0]}</h2></header>
  <div id="lsSteps"></div>
  <div class="ls-nav"><button class="btn ghost" id="lsBackBtn" type="button">Back</button><button class="btn" id="lsNextBtn" type="button">Next</button></div>
 </div>
@@ -158,33 +159,33 @@ const svgWrap=(inner,label)=>`<svg class="ls-plot" viewBox="0 0 300 300" role="i
 const fline=(G,f,lo,hi,c,w,dash)=>{let d="";for(let i=0;i<=120;i++){const x=lo+(hi-lo)*i/120,y=f(x);if(!isFinite(y))continue;d+=(d?"L":"M")+G.X(x).toFixed(1)+" "+G.Y(y).toFixed(1)}return `<path d="${d}" fill="none" stroke="${c}" stroke-width="${w||3}" ${dash?'stroke-dasharray="7 6"':""} clip-path="url(#lsclip)" stroke-linecap="round"/>`};
 const SCENES={
  line:{sl:[["m","Slope m",-4,4,.5,1],["b","Starting value b",-5,5,1,2]],
-  draw:(v,t,p)=>{const G=grid(-6,6,{xl:p.xl||"x",yl:p.yl||"y"});let g=G.g;if(t)g+=fline(G,x=>t.m*x+t.b,-6,6,"var(--ls-target)",2.5,1);g+=fline(G,x=>v.m*x+v.b,-6,6,"var(--ls-line)",3.5);
-   if(v.m){g+=`<path d="M${G.X(0)} ${G.Y(v.b)} H${G.X(1)} V${G.Y(v.b+v.m)}" fill="none" stroke="var(--ls-gold)" stroke-width="2.5"/><text x="${G.X(.5)}" y="${G.Y(v.b)+(v.m>0?16:-8)}" class="ls-lab" fill="var(--ls-gold)" text-anchor="middle">run 1</text><text x="${G.X(1)+6}" y="${G.Y(v.b+v.m/2)+4}" class="ls-lab" fill="var(--ls-line)">rise ${fmt(v.m)}</text>`}
-   return g+dot(G.X(0),G.Y(v.b),"var(--ls-gold)")},
+  draw:(v,t,p)=>{const G=grid(-6,6,{xl:p.xl||"x",yl:p.yl||"y"});let g=G.g;if(t)g+=fline(G,x=>t.m*x+t.b,-6,6,"var(--ls-mark)",2.5,1);g+=fline(G,x=>v.m*x+v.b,-6,6,"var(--ls-line)",3.5);
+   if(v.m){g+=`<path d="M${G.X(0)} ${G.Y(v.b)} H${G.X(1)} V${G.Y(v.b+v.m)}" fill="none" stroke="var(--ls-ref)" stroke-width="2.5"/><text x="${G.X(.5)}" y="${G.Y(v.b)+(v.m>0?16:-8)}" class="ls-lab" fill="var(--ls-ref)" text-anchor="middle">run 1</text><text x="${G.X(1)+6}" y="${G.Y(v.b+v.m/2)+4}" class="ls-lab" fill="var(--ls-line)">rise ${fmt(v.m)}</text>`}
+   return g+dot(G.X(0),G.Y(v.b),"var(--ls-ref)")},
   read:v=>({nums:{m:v.m,b:v.b},html:`<span class="ls-big">${eq(v.m,v.b)}</span>`})},
  system:{sl:[["m","Slope of line 2",-3,3,.5,-1],["b","Intercept of line 2",-5,5,1,4]],
-  draw:(v,t,p)=>{const G=grid(-6,6);let g=G.g;const m1=p.m1,b1=p.b1;g+=fline(G,x=>m1*x+b1,-6,6,"var(--ls-gold)",3);g+=fline(G,x=>v.m*x+v.b,-6,6,"var(--ls-line)",3);
-   if(v.m!==m1){const x=(b1-v.b)/(v.m-m1),y=m1*x+b1;if(Math.abs(x)<=6&&Math.abs(y)<=6)g+=dot(G.X(x),G.Y(y),"var(--ls-target)",7)}return g},
+  draw:(v,t,p)=>{const G=grid(-6,6);let g=G.g;const m1=p.m1,b1=p.b1;g+=fline(G,x=>m1*x+b1,-6,6,"var(--ls-ref)",3);g+=fline(G,x=>v.m*x+v.b,-6,6,"var(--ls-line)",3);
+   if(v.m!==m1){const x=(b1-v.b)/(v.m-m1),y=m1*x+b1;if(Math.abs(x)<=6&&Math.abs(y)<=6)g+=dot(G.X(x),G.Y(y),"var(--ls-mark)",7)}return g},
   read:(v,p)=>{const m1=p.m1,b1=p.b1;let s,n;let px=NaN,py=NaN;if(v.m===m1){n=v.b===b1?99:0;s=v.b===b1?"Same line: <b>infinitely many solutions</b>":"Parallel lines: <b>no solution</b>"}else{const x=(b1-v.b)/(v.m-m1),y=m1*x+b1;px=x;py=y;n=1;s=`One solution: <b>(${fmt(x)}, ${fmt(y)})</b>`}
-   return {nums:{count:n,x:px,y:py},html:`<span class="ls-key"><i style="background:var(--ls-gold)"></i>${eq(m1,b1)}</span><span class="ls-key"><i style="background:var(--ls-line)"></i>${eq(v.m,v.b)}</span><span>${s}</span>`}}},
+   return {nums:{count:n,x:px,y:py},html:`<span class="ls-key"><i style="background:var(--ls-ref)"></i>${eq(m1,b1)}</span><span class="ls-key"><i style="background:var(--ls-line)"></i>${eq(v.m,v.b)}</span><span>${s}</span>`}}},
  parabola:{sl:[["a","a (stretch and direction)",-2,2,.5,1],["h","h (left / right)",-4,4,1,0],["k","k (up / down)",-5,5,1,-2]],
-  draw:(v,t)=>{const G=grid(-6,6);let g=G.g;if(t)g+=fline(G,x=>t.a*(x-t.h)**2+t.k,-6,6,"var(--ls-target)",2.5,1);g+=`<line x1="${G.X(v.h)}" y1="0" x2="${G.X(v.h)}" y2="300" stroke="var(--ls-gold)" stroke-dasharray="4 4"/>`;
-   if(v.a)g+=fline(G,x=>v.a*(x-v.h)**2+v.k,-6,6,"var(--ls-line)",3.5);else g+=fline(G,x=>v.k,-6,6,"var(--ls-line)",3.5);return g+dot(G.X(v.h),G.Y(v.k),"var(--ls-gold)")},
+  draw:(v,t)=>{const G=grid(-6,6);let g=G.g;if(t)g+=fline(G,x=>t.a*(x-t.h)**2+t.k,-6,6,"var(--ls-mark)",2.5,1);g+=`<line x1="${G.X(v.h)}" y1="0" x2="${G.X(v.h)}" y2="300" stroke="var(--ls-ref)" stroke-dasharray="4 4"/>`;
+   if(v.a)g+=fline(G,x=>v.a*(x-v.h)**2+v.k,-6,6,"var(--ls-line)",3.5);else g+=fline(G,x=>v.k,-6,6,"var(--ls-line)",3.5);return g+dot(G.X(v.h),G.Y(v.k),"var(--ls-ref)")},
   read:v=>{let z="";if(v.a){const d=-v.k/v.a;z=d<0?"none (it never crosses the x-axis)":d===0?`x = ${fmt(v.h)} (touches once)`:`x = ${fx(v.h-Math.sqrt(d),2).replace(/\.00$/,"")} and x = ${fx(v.h+Math.sqrt(d),2).replace(/\.00$/,"")}`}
    const nz=v.a?(-v.k/v.a<0?0:v.k===0?1:2):NaN;return {nums:{a:v.a,h:v.h,k:v.k,n:nz},html:`<span class="ls-big">y = ${v.a===1?"":v.a===-1?"−":fmt(v.a)}(x ${v.h<0?"+ "+fmt(-v.h):"− "+fmt(v.h)})² ${v.k<0?"− "+fmt(-v.k):"+ "+fmt(v.k)}</span><span>Vertex <b>(${fmt(v.h)}, ${fmt(v.k)})</b> · opens <b>${v.a>0?"up":v.a<0?"down":"(flat line)"}</b> · ${v.a>0?"minimum":v.a<0?"maximum":""} y = ${fmt(v.k)}</span><span>x-intercepts: ${z||"—"}</span>`}}},
  exponential:{sl:[["a","Starting value a",1,8,1,2],["r","Percent change per step",-50,50,10,20]],
-  draw:(v,t)=>{const G=grid(0,10,{ylo:0,step:2,xl:"x",yl:"y"});let g=G.g;const f=x=>v.a*Math.pow(1+v.r/100,x);g+=fline(G,f,0,10,"var(--ls-line)",3.5);for(let x=0;x<=6;x++)g+=dot(G.X(x),G.Y(f(x)),"var(--ls-line)",4);return g+dot(G.X(0),G.Y(v.a),"var(--ls-gold)")},
+  draw:(v,t)=>{const G=grid(0,10,{ylo:0,step:2,xl:"x",yl:"y"});let g=G.g;const f=x=>v.a*Math.pow(1+v.r/100,x);g+=fline(G,f,0,10,"var(--ls-line)",3.5);for(let x=0;x<=6;x++)g+=dot(G.X(x),G.Y(f(x)),"var(--ls-line)",4);return g+dot(G.X(0),G.Y(v.a),"var(--ls-ref)")},
   read:v=>{const b=1+v.r/100;return {nums:{a:v.a,r:v.r},html:`<span class="ls-big">y = ${v.a}(${fx(b,1).replace(/\.0$/,"")})<sup>x</sup></span><span>${v.r>0?`<b>Growth</b>: ×${fx(b,1)} each step (+${v.r}%)`:v.r<0?`<b>Decay</b>: ×${fx(b,1)} each step (${fmt(v.r)}%)`:"No change"} · after 3 steps: <b>${fx(v.a*b**3,2)}</b></span>`}}},
  percent:{sl:[["base","Original amount",20,200,10,80],["p","Percent change",-60,60,5,25]],
-  draw:(v)=>{const mx=320,w=x=>Math.max(2,x/mx*260),n=v.base*(1+v.p/100);return `<text x="20" y="70" class="ls-lab">Original: ${fmt(v.base)}</text><rect x="20" y="80" width="${w(v.base)}" height="44" rx="6" fill="var(--ls-gold)"/><text x="20" y="170" class="ls-lab">New: ${fx(n,2).replace(/\.00$/,"")}</text><rect x="20" y="180" width="${w(n)}" height="44" rx="6" fill="var(--ls-line)"/><line x1="${20+w(v.base)}" y1="70" x2="${20+w(v.base)}" y2="240" stroke="var(--ls-axis)" stroke-dasharray="4 4"/>`},
+  draw:(v)=>{const mx=320,w=x=>Math.max(2,x/mx*260),n=v.base*(1+v.p/100);return `<text x="20" y="70" class="ls-lab">Original: ${fmt(v.base)}</text><rect x="20" y="80" width="${w(v.base)}" height="44" rx="6" fill="var(--ls-ref)"/><text x="20" y="170" class="ls-lab">New: ${fx(n,2).replace(/\.00$/,"")}</text><rect x="20" y="180" width="${w(n)}" height="44" rx="6" fill="var(--ls-line)"/><line x1="${20+w(v.base)}" y1="70" x2="${20+w(v.base)}" y2="240" stroke="var(--ls-axis)" stroke-dasharray="4 4"/>`},
   read:v=>{const m=1+v.p/100,n=v.base*m;return {nums:{base:v.base,p:v.p,next:Math.round(n*100)/100},html:`<span class="ls-big">${fmt(v.base)} × ${fx(m,2).replace(/0$/,"")} = ${fx(n,2).replace(/\.00$/,"")}</span><span>A ${v.p>=0?"increase":"decrease"} of ${Math.abs(v.p)}% means multiply by <b>1 ${v.p>=0?"+":"−"} ${fx(Math.abs(v.p)/100,2)} = ${fx(m,2)}</b>. The change is ${fx(Math.abs(n-v.base),2).replace(/\.00$/,"")}.</span>`}}},
  dots:{sl:[["x","The movable value",0,30,1,9]],
   draw:(v,t,p)=>{const data=[...p.data,v.x],lo=0,hi=30,X=x=>15+(x-lo)/(hi-lo)*270;let g=`<line x1="15" y1="230" x2="285" y2="230" stroke="var(--ls-axis)" stroke-width="1.5"/>`;for(let i=0;i<=30;i+=5)g+=`<line x1="${X(i)}" y1="226" x2="${X(i)}" y2="234" stroke="var(--ls-axis)"/><text x="${X(i)}" y="250" class="ls-tk" text-anchor="middle">${i}</text>`;
-   const cnt={};p.data.forEach(d=>{cnt[d]=(cnt[d]||0)+1;g+=dot(X(d),230-cnt[d]*16,"var(--ls-line)",6)});cnt[v.x]=(cnt[v.x]||0)+1;g+=dot(X(v.x),230-cnt[v.x]*16,"var(--ls-target)",7);
-   const s=stats(data);g+=`<line x1="${X(s.mean)}" y1="40" x2="${X(s.mean)}" y2="232" stroke="var(--ls-gold)" stroke-width="2.5"/><text x="${X(s.mean)}" y="32" class="ls-lab" fill="var(--ls-gold)" text-anchor="middle">mean</text><line x1="${X(s.med)}" y1="62" x2="${X(s.med)}" y2="232" stroke="var(--ls-line)" stroke-width="2.5" stroke-dasharray="5 4"/><text x="${X(s.med)}" y="56" class="ls-lab" fill="var(--ls-line)" text-anchor="middle">median</text>`;return g},
+   const cnt={};p.data.forEach(d=>{cnt[d]=(cnt[d]||0)+1;g+=dot(X(d),230-cnt[d]*16,"var(--ls-line)",6)});cnt[v.x]=(cnt[v.x]||0)+1;g+=dot(X(v.x),230-cnt[v.x]*16,"var(--ls-mark)",8);
+   const s=stats(data);g+=`<line x1="${X(s.mean)}" y1="40" x2="${X(s.mean)}" y2="232" stroke="var(--ls-ref)" stroke-width="2.5"/><text x="${X(s.mean)}" y="32" class="ls-lab" fill="var(--ls-ref)" text-anchor="middle">mean</text><line x1="${X(s.med)}" y1="62" x2="${X(s.med)}" y2="232" stroke="var(--ls-line)" stroke-width="2.5" stroke-dasharray="5 4"/><text x="${X(s.med)}" y="56" class="ls-lab" fill="var(--ls-line)" text-anchor="middle">median</text>`;return g},
   read:(v,p)=>{const s=stats([...p.data,v.x]);return {nums:{mean:Math.round(s.mean*100)/100,med:s.med,range:s.range,x:v.x},html:`<span>Data: ${[...p.data,v.x].sort((a,b)=>a-b).join(", ")}</span><span>Mean <b>${fx(s.mean,2).replace(/\.?0+$/,"")}</b> · Median <b>${fmt(s.med)}</b> · Range <b>${s.range}</b></span>`}}},
  scatter:{sl:[["m","Slope",-1,3,.1,.5],["b","y-intercept",0,10,.5,2]],
-  draw:(v,t,p)=>{const G=grid(0,12,{ylo:0,xl:p.xl||"x",yl:p.yl||"y"});let g=G.g;p.pts.forEach(([x,y])=>{g+=`<line x1="${G.X(x)}" y1="${G.Y(y)}" x2="${G.X(x)}" y2="${G.Y(v.m*x+v.b)}" stroke="var(--ls-target)" stroke-width="1.2" opacity=".7"/>`});p.pts.forEach(([x,y])=>g+=dot(G.X(x),G.Y(y),"var(--ls-gold)",5));return g+fline(G,x=>v.m*x+v.b,0,12,"var(--ls-line)",3)},
+  draw:(v,t,p)=>{const G=grid(0,12,{ylo:0,xl:p.xl||"x",yl:p.yl||"y"});let g=G.g;p.pts.forEach(([x,y])=>{g+=`<line x1="${G.X(x)}" y1="${G.Y(y)}" x2="${G.X(x)}" y2="${G.Y(v.m*x+v.b)}" stroke="var(--ls-mark)" stroke-width="1.2" opacity=".7"/>`});p.pts.forEach(([x,y])=>g+=dot(G.X(x),G.Y(y),"var(--ls-ref)",5));return g+fline(G,x=>v.m*x+v.b,0,12,"var(--ls-line)",3)},
   read:(v,p)=>{const e=p.pts.reduce((s,[x,y])=>s+Math.abs(y-(v.m*x+v.b)),0)/p.pts.length;return {nums:{m:Math.round(v.m*10)/10,b:v.b,err:Math.round(e*100)/100},html:`<span class="ls-big">ŷ = ${fx(v.m,1)}x + ${fx(v.b,1)}</span><span>Average distance from the points to the line: <b>${fx(e,2)}</b>. Smaller is a better fit.</span>`}}},
  margin:{sl:[["i","Sample size",0,7,1,1]],
   draw:(v,t,p)=>{const n=p.ns[v.i],me=100/Math.sqrt(n),X=x=>20+x/100*260,c=p.est;let g=`<line x1="20" y1="170" x2="280" y2="170" stroke="var(--ls-axis)" stroke-width="1.5"/>`;for(let i=0;i<=100;i+=20)g+=`<line x1="${X(i)}" y1="165" x2="${X(i)}" y2="175" stroke="var(--ls-axis)"/><text x="${X(i)}" y="192" class="ls-tk" text-anchor="middle">${i}%</text>`;
@@ -202,22 +203,22 @@ const SCENES={
    let g=`<line x1="10" y1="${y1}" x2="290" y2="${y1}" stroke="var(--ls-ink)" stroke-width="2.5"/><line x1="10" y1="${y2}" x2="290" y2="${y2}" stroke="var(--ls-ink)" stroke-width="2.5"/><text x="12" y="${y1-8}" class="ls-tk">line p</text><text x="12" y="${y2-8}" class="ls-tk">line q</text>`;
    g+=`<line x1="${P2[0]-dx*80}" y1="${P2[1]-dy*80}" x2="${P1[0]+dx*80}" y2="${P1[1]+dy*80}" stroke="var(--ls-line)" stroke-width="2.5"/>`;
    const bis=[v.a/2,(v.a+180)/2,180+v.a/2,(v.a+180)/2+180];
-   [P1,P2].forEach((P,k)=>bis.forEach((b,i)=>{const t=b*Math.PI/180,x=P[0]+Math.cos(t)*24,y=P[1]-Math.sin(t)*24+4;g+=`<text x="${x.toFixed(1)}" y="${y.toFixed(1)}" class="ls-lab" text-anchor="middle" fill="${i%2?"var(--ls-line)":"var(--ls-gold)"}">${k*4+i+1}</text>`}));
+   [P1,P2].forEach((P,k)=>bis.forEach((b,i)=>{const t=b*Math.PI/180,x=P[0]+Math.cos(t)*24,y=P[1]-Math.sin(t)*24+4;g+=`<text x="${x.toFixed(1)}" y="${y.toFixed(1)}" class="ls-lab" text-anchor="middle" fill="${i%2?"var(--ls-line)":"var(--ls-ref)"}">${k*4+i+1}</text>`}));
    return g+dot(P1[0],P1[1],"var(--ls-ink)",3)+dot(P2[0],P2[1],"var(--ls-ink)",3)},
-  read:v=>({nums:{a:v.a,b:180-v.a},html:`<span><b style="color:var(--ls-gold)">∠1 = ∠3 = ∠5 = ∠7 = ${v.a}°</b></span><span><b style="color:var(--ls-line)">∠2 = ∠4 = ∠6 = ∠8 = ${180-v.a}°</b></span><span>Any angle from the first group plus any angle from the second group = 180°.</span>`})},
+  read:v=>({nums:{a:v.a,b:180-v.a},html:`<span><b style="color:var(--ls-ref)">∠1 = ∠3 = ∠5 = ∠7 = ${v.a}°</b></span><span><b style="color:var(--ls-line)">∠2 = ∠4 = ∠6 = ∠8 = ${180-v.a}°</b></span><span>Any angle from the first group plus any angle from the second group = 180°.</span>`})},
  trig:{sl:[["A","Angle A",10,80,5,30],["c","Hypotenuse",4,12,1,10]],
   draw:(v)=>{const r=v.A*Math.PI/180,sc=200/12,a=v.c*Math.sin(r),b=v.c*Math.cos(r),Ax=40,Ay=260,Cx=Ax+b*sc,By=Ay-a*sc;
    return `<polygon points="${Ax},${Ay} ${Cx},${Ay} ${Cx},${By}" fill="var(--ls-line)" fill-opacity=".14" stroke="var(--ls-line)" stroke-width="2.5"/><rect x="${Cx-12}" y="${Ay-12}" width="12" height="12" fill="none" stroke="var(--ls-ink)"/>
    <text x="${Ax-6}" y="${Ay+16}" class="ls-lab">A</text><text x="${Cx+4}" y="${Ay+16}" class="ls-lab">C</text><text x="${Cx+6}" y="${By}" class="ls-lab">B</text>
-   <text x="${Math.max(Ax+30,(Ax+Cx)/2)}" y="${Ay+34}" class="ls-lab" text-anchor="middle" fill="var(--ls-gold)">adj ${fx(b,2)}</text><text x="${Cx+8}" y="${(Ay+By)/2}" class="ls-lab" fill="var(--ls-target)">opp ${fx(a,2)}</text><text x="${(Ax+Cx)/2-14}" y="${(Ay+By)/2-8}" class="ls-lab" text-anchor="end" fill="var(--ls-line)">hyp ${v.c}</text>`},
+   <text x="${Math.max(Ax+30,(Ax+Cx)/2)}" y="${Ay+34}" class="ls-lab" text-anchor="middle" fill="var(--ls-ref)">adj ${fx(b,2)}</text><text x="${Cx+8}" y="${(Ay+By)/2}" class="ls-lab" fill="var(--ls-mark)">opp ${fx(a,2)}</text><text x="${(Ax+Cx)/2-14}" y="${(Ay+By)/2-8}" class="ls-lab" text-anchor="end" fill="var(--ls-line)">hyp ${v.c}</text>`},
   read:v=>{const r=v.A*Math.PI/180,R3=x=>Math.round(x*1000)/1000;return {nums:{A:v.A,c:v.c,sin:R3(Math.sin(r)),cos:R3(Math.cos(r)),tan:R3(Math.tan(r)),opp:Math.round(v.c*Math.sin(r)*100)/100,adj:Math.round(v.c*Math.cos(r)*100)/100},html:`<span>sin A = opp/hyp = <b>${fx(Math.sin(r),3)}</b> · cos A = adj/hyp = <b>${fx(Math.cos(r),3)}</b> · tan A = opp/adj = <b>${fx(Math.tan(r),3)}</b></span><span>Angle B = ${90-v.A}°, and sin A = cos B. Change the hypotenuse: the ratios stay the same.</span>`}}},
  sector:{sl:[["r","Radius",1,10,1,6],["d","Central angle (degrees)",30,360,30,90]],
   draw:(v)=>{const R=110,cx=150,cy=150,a=v.d*Math.PI/180,x=cx+R*Math.cos(-a),y=cy+R*Math.sin(-a);const big=v.d>180?1:0;
    return `<circle cx="${cx}" cy="${cy}" r="${R}" fill="none" stroke="var(--ls-axis)" stroke-width="2"/>${v.d>=360?`<circle cx="${cx}" cy="${cy}" r="${R}" fill="var(--ls-line)" fill-opacity=".25"/>`:`<path d="M${cx} ${cy} L${cx+R} ${cy} A${R} ${R} 0 ${big} 0 ${x} ${y} Z" fill="var(--ls-line)" fill-opacity=".25" stroke="var(--ls-line)" stroke-width="2"/>`}
-   <path d="M${cx+R} ${cy} A${R} ${R} 0 ${big} 0 ${x} ${y}" fill="none" stroke="var(--ls-gold)" stroke-width="5"/>${dot(cx,cy,"var(--ls-ink)",4)}<text x="${cx+R/2}" y="${cy+18}" class="ls-lab" text-anchor="middle">r = ${v.r}</text>`},
+   <path d="M${cx+R} ${cy} A${R} ${R} 0 ${big} 0 ${x} ${y}" fill="none" stroke="var(--ls-ref)" stroke-width="5"/>${dot(cx,cy,"var(--ls-ink)",4)}<text x="${cx+R/2}" y="${cy+18}" class="ls-lab" text-anchor="middle">r = ${v.r}</text>`},
   read:v=>{const f=v.d/360,arc=2*Math.PI*v.r*f,ar=Math.PI*v.r*v.r*f;const g=gcd(v.d,180);return {nums:{arc:Math.round(arc*100)/100,area:Math.round(ar*100)/100,d:v.d,r:v.r},html:`<span>Fraction of the circle: ${v.d}/360 = <b>${fx(f,3).replace(/0+$/,"").replace(/\.$/,"")}</b> · in radians: <b>${v.d/g===1?"":v.d/g}π${180/g===1?"":"/"+180/g}</b></span><span>Arc length = ${fx(f,3).replace(/0+$/,"").replace(/\.$/,"")} × 2π(${v.r}) ≈ <b>${fx(arc,2)}</b> · Sector area ≈ <b>${fx(ar,2)}</b></span>`}}},
  plane:{sl:[],static:1,
-  draw:(v,t,p,st)=>{const G=grid(-6,6);let g=G.g;if(st.pt){const[x,y]=st.pt;g+=`<path d="M${G.X(0)} ${G.Y(0)} H${G.X(x)} V${G.Y(y)}" fill="none" stroke="var(--ls-gold)" stroke-width="2.5" stroke-dasharray="5 4"/>`+dot(G.X(x),G.Y(y))}return g},
+  draw:(v,t,p,st)=>{const G=grid(-6,6);let g=G.g;if(st.pt){const[x,y]=st.pt;g+=`<path d="M${G.X(0)} ${G.Y(0)} H${G.X(x)} V${G.Y(y)}" fill="none" stroke="var(--ls-ref)" stroke-width="2.5" stroke-dasharray="5 4"/>`+dot(G.X(x),G.Y(y))}return g},
   read:(v,p,st)=>({nums:{},html:st.pt?`<span class="ls-big">(${fmt(st.pt[0])}, ${fmt(st.pt[1])})</span><span>${Math.abs(st.pt[0])} ${st.pt[0]<0?"left":"right"}, then ${Math.abs(st.pt[1])} ${st.pt[1]<0?"down":"up"}</span>`:"<span>Tap anywhere on the grid.</span>"}),
   click:(x,y,st)=>{st.pt=[Math.round(x/25-6),Math.round(6-y/25)]}},
  tablebuild:{sl:[],static:1,
