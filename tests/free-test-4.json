@@ -654,16 +654,16 @@
      "domain": "Craft and Structure",
      "skill": "Text Structure and Purpose",
      "difficulty": "medium",
-     "passage": "In 1928, Alexander Fleming noticed that a mold contaminating one of his bacterial cultures had killed the bacteria around it. The observation is often told as a story of lucky accident, and luck certainly played a part. But other researchers had seen molds kill bacteria before and thought little of it. Fleming’s contribution lay in recognizing that the observation was worth pursuing: he isolated the mold, identified it as a species of <i>Penicillium</i>, and showed that the substance it released could kill several kinds of harmful bacteria.",
-     "prompt": "Which choice best describes the function of the third sentence in the overall structure of the text?",
+     "passage": "On June 30, 1908, an explosion flattened about 2,000 square kilometers of forest near the Tunguska River in Siberia. For decades, the event puzzled scientists because no impact crater was ever found, and some writers took the missing crater as evidence for exotic explanations. Most researchers now think that a stony asteroid or a fragment of a comet exploded several kilometers above the ground. The blast wave flattened the trees, but the object itself never struck the surface, which is why there is no crater.",
+     "prompt": "Which choice best describes the overall structure of the text?",
      "choices": {
-      "A": "It describes an experiment that Fleming conducted to confirm his initial observation.",
-      "B": "It suggests that other researchers deserve credit for discovering penicillin.",
-      "C": "It introduces a point that helps the text explain what made Fleming’s response to the observation significant.",
-      "D": "It provides evidence that Fleming’s discovery was mainly the result of luck."
+      "A": "It presents a widely accepted theory about an event, then describes evidence that has caused researchers to abandon that theory.",
+      "B": "It describes the damage caused by an event, then argues that a comet fragment, rather than an asteroid, was responsible for it.",
+      "C": "It identifies a puzzling feature of an event, notes that the feature was used to support unusual explanations, and then presents an account that explains the feature.",
+      "D": "It describes an event that scientists once found puzzling, then explains why the cause of the event is likely to remain unknown."
      },
      "answer": "C",
-     "explanation": "Choice C is the best answer because the third sentence notes that others had seen the same effect and “thought little of it.” This sets up the next sentence’s claim that Fleming’s real contribution was recognizing that the observation was worth pursuing. Choice D is incorrect because the sentence shows that luck alone wasn’t enough, since others had the same luck. Choice B is incorrect because the sentence says other researchers ignored what they saw, which doesn’t suggest they deserve credit. Choice A is incorrect because the sentence describes other researchers, not an experiment by Fleming."
+     "explanation": "Choice C is the best answer because the text first presents a puzzle (no crater was found after the Tunguska explosion), then notes that some writers used the missing crater to support “exotic explanations,” and finally gives the explanation most researchers now accept: the object exploded in the air, so it never made a crater. Choice A is incorrect because the accepted theory comes last and isn’t abandoned. Choice B is incorrect because the text treats an asteroid and a comet fragment as equally possible and doesn’t argue for one over the other. Choice D is incorrect because the text presents an explanation that most researchers accept rather than claiming the cause will remain unknown."
     },
     {
      "id": "rw2-07",
@@ -762,51 +762,36 @@
      "domain": "Information and Ideas",
      "skill": "Command of Evidence: Quantitative",
      "difficulty": "medium",
-     "passage": "A researcher surveyed residents of four towns about whether they had used a new regional bike-share system in the past month. The researcher claimed that use of the system was not simply highest in the most populous town.",
+     "passage": "A health clinic tested whether sending text-message reminders the day before an appointment would reduce the number of missed appointments. The clinic compared patients who received reminders with patients who did not. The clinic’s director concluded that the reminders reduced missed appointments substantially among younger patients but had little effect among older patients.",
      "table": {
-      "title": "Bike-Share Use by Town (hypothetical data)",
+      "title": "Percentage of Appointments Missed, by Patient Age (hypothetical data)",
       "headers": [
-       "Town",
-       "Population",
-       "Residents surveyed",
-       "Percent who used bike share"
+       "Patient age",
+       "No reminder",
+       "Text reminder"
       ],
       "rows": [
        [
-        "Alder",
-        "48,000",
-        "600",
-        "9%"
+        "Under 40",
+        "18%",
+        "7%"
        ],
        [
-        "Birchfield",
-        "21,000",
-        "600",
-        "17%"
-       ],
-       [
-        "Cedar Bay",
-        "35,000",
-        "600",
-        "12%"
-       ],
-       [
-        "Dunmore",
-        "12,000",
-        "600",
-        "6%"
+        "65 and older",
+        "9%",
+        "8%"
        ]
       ]
      },
-     "prompt": "Which choice best describes data from the table that support the researcher’s claim?",
+     "prompt": "Which choice best describes data from the table that support the director’s conclusion?",
      "choices": {
-      "A": "Cedar Bay had a larger population than Birchfield and a smaller percentage of residents who used bike share.",
-      "B": "Dunmore had both the smallest population and the lowest percentage of residents who used bike share.",
-      "C": "Alder had the largest population, but a greater percentage of residents used bike share in Birchfield and in Cedar Bay than in Alder.",
-      "D": "The same number of residents were surveyed in each town."
+      "A": "Without reminders, patients under 40 missed 18% of their appointments, twice the rate of patients 65 and older.",
+      "B": "With text reminders, patients under 40 missed 7% of their appointments, and patients 65 and older missed 8%.",
+      "C": "For patients under 40, the share of missed appointments fell from 18% without reminders to 7% with them, while for patients 65 and older it fell only from 9% to 8%.",
+      "D": "Patients in both age groups missed a smaller share of their appointments when they received text reminders than when they did not."
      },
      "answer": "C",
-     "explanation": "Choice C is the best answer because it shows that the most populous town, Alder (48,000), did not have the highest rate of use; both Birchfield (17%) and Cedar Bay (12%) had higher rates. Choice B is incorrect because it fits the idea that use rises with population rather than challenging it. Choice D is incorrect because it describes the survey design, not the pattern of use. Choice A is incorrect because it compares two towns other than the most populous one, so it doesn’t address whether use was highest in the largest town."
+     "explanation": "Choice C is the best answer because the conclusion compares the effect of reminders on two age groups, and choice C gives both effects: a large drop for younger patients (18% to 7%) and almost no change for older patients (9% to 8%). Choice A is incorrect because it compares the age groups only without reminders, so it says nothing about the reminders’ effect. Choice B is incorrect because it compares the groups only with reminders; similar rates with reminders don’t show how much the reminders changed each group’s rate. Choice D is incorrect because it says the reminders helped both groups without showing that the effect was much larger for younger patients."
     },
     {
      "id": "rw2-13",
@@ -871,16 +856,16 @@
      "domain": "Standard English Conventions",
      "skill": "Form, Structure, and Sense",
      "difficulty": "medium",
-     "passage": "In the early 1800s, Sequoyah, a Cherokee silversmith, created a syllabary—a set of written symbols, each of which ______ a syllable of the Cherokee language. Within a few years, thousands of Cherokee people had learned to read and write.",
+     "passage": "Each of the twelve stained-glass panels, which were removed from the cathedral at the start of the war and stored for safety in a disused salt mine, ______ been returned to its original window, where visitors can again see the colored light the panels cast across the stone floor.",
      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
      "choices": {
-      "A": "represent",
-      "B": "represents",
-      "C": "are representing",
-      "D": "have represented"
+      "A": "have",
+      "B": "has",
+      "C": "having",
+      "D": "are"
      },
      "answer": "B",
-     "explanation": "Choice B is the best answer because the subject of the verb is “each,” which is singular, so it requires the singular verb “represents.” Choices A, D, and C are incorrect because they are plural verbs that don’t agree with “each.”"
+     "explanation": "Choice B is the best answer because the subject of the main clause is the singular pronoun “Each,” not the plural noun “panels,” which is part of the prepositional phrase “of the twelve stained-glass panels.” The singular verb “has” agrees with “Each,” and the singular pronoun “its” later in the sentence confirms the singular subject. Choice A is incorrect because the plural verb “have” agrees with “panels” rather than with the subject. Choice C is incorrect because “having” is not a finite verb and leaves the sentence without a main verb. Choice D is incorrect because “are been” is not a grammatical verb form, and “are” is plural."
     },
     {
      "id": "rw2-16",
@@ -925,16 +910,16 @@
      "domain": "Standard English Conventions",
      "skill": "Boundaries",
      "difficulty": "medium",
-     "passage": "The Danish physicist Ole Rømer made the first quantitative estimate of the speed of light in 1676. He noticed that the eclipses of one of Jupiter’s moons came later than predicted when Earth was farther from ______ correctly concluded that light needed extra time to cross the greater distance.",
+     "passage": "In January 1960, Jacques Piccard and Don Walsh piloted the bathyscaphe <i>Trieste</i> to the bottom of the Challenger Deep, the deepest known point in the ______ the descent took nearly five hours, but the two men were able to stay on the bottom for only about twenty minutes.",
      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
      "choices": {
-      "A": "Jupiter, he",
-      "B": "Jupiter, and he",
-      "C": "Jupiter he",
-      "D": "Jupiter and he"
+      "A": "ocean,",
+      "B": "ocean;",
+      "C": "ocean",
+      "D": "ocean, which"
      },
      "answer": "B",
-     "explanation": "Choice B is the best answer because the text joins two independent clauses with “and,” which requires a comma before the conjunction. Choice A is incorrect because a comma alone between two independent clauses creates a comma splice. Choice D is incorrect because a comma is needed before “and” when it joins two long independent clauses like these. Choice C is incorrect because it fuses two independent clauses with no punctuation."
+     "explanation": "Choice B is the best answer because a semicolon is used to join two independent clauses: “In January 1960 . . . the deepest known point in the ocean” and “the descent took nearly five hours, but . . . twenty minutes.” Choice A is incorrect because a comma alone can’t join two independent clauses; doing so creates a comma splice. Choice C is incorrect because with no punctuation the two independent clauses run together. Choice D is incorrect because “which” makes the second part of the sentence an ungrammatical relative clause (“which the descent took nearly five hours”)."
     },
     {
      "id": "rw2-19",
@@ -997,16 +982,16 @@
      "domain": "Expression of Ideas",
      "skill": "Transitions",
      "difficulty": "medium",
-     "passage": "The first public museums in Europe were often organized like the private “cabinets of curiosities” from which they grew, with fossils, coins, and carvings displayed side by side. By the nineteenth century, many museums had adopted a different approach. ______ they began grouping objects by type, period, or place of origin to help visitors see patterns and connections.",
+     "passage": "The 1883 eruption of Krakatau, a volcanic island in what is now Indonesia, affected the weather far beyond the region. ______ sulfur gases from the eruption formed a fine haze high in the atmosphere that reflected part of the incoming sunlight, and average temperatures in the Northern Hemisphere fell by several tenths of a degree Celsius over the following year.",
      "prompt": "Which choice completes the text with the most logical transition?",
      "choices": {
       "A": "Specifically,",
-      "B": "Meanwhile,",
-      "C": "Nonetheless,",
-      "D": "Similarly,"
+      "B": "Nonetheless,",
+      "C": "Likewise,",
+      "D": "Conversely,"
      },
      "answer": "A",
-     "explanation": "Choice A is the best answer because the sentence spells out the “different approach” mentioned in the previous sentence: grouping objects by type, period, or origin. “Specifically” introduces this detail. Choice D is incorrect because the new approach is different from the old one, not similar to it. Choice C is incorrect because the sentence doesn’t contrast with the previous one; it explains it. Choice B is incorrect because the sentence doesn’t describe something happening at the same time as another event."
+     "explanation": "Choice A is the best answer because the second sentence explains in detail how the eruption “affected the weather far beyond the region”: a haze reflected sunlight and temperatures fell across a hemisphere. “Specifically” introduces this kind of precise elaboration of a general claim. Choice B is incorrect because the second sentence supports, rather than goes against, the first. Choice C is incorrect because the second sentence doesn’t describe a separate, similar case. Choice D is incorrect because the second sentence doesn’t present an opposite situation."
     },
     {
      "id": "rw2-23",
@@ -1549,7 +1534,7 @@
      "type": "mc",
      "domain": "Advanced Math",
      "skill": "Quadratic functions",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "In the <i>xy</i>-plane, a parabola has its vertex at (3, −8) and passes through the point (5, 4). What is the <i>y</i>-coordinate of the parabola’s <i>y</i>-intercept?",
      "choices": {
       "A": "1",
@@ -1566,7 +1551,7 @@
      "type": "spr",
      "domain": "Algebra",
      "skill": "Systems of linear equations",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "A theater sold 420 tickets for one performance. Adult tickets cost $15 each and student tickets cost $9 each, and ticket sales totaled $5,328. How many more adult tickets than student tickets were sold?",
      "answer": [
       "96"
@@ -1579,7 +1564,7 @@
      "type": "mc",
      "domain": "Advanced Math",
      "skill": "Exponential functions",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "For the exponential function <i>f</i>, <i>f</i>(<i>x</i>) = <i>a</i>(<i>b</i>)<sup><i>x</i></sup>, where <i>a</i> and <i>b</i> are positive constants. If <i>f</i>(1) = 12 and <i>f</i>(4) = 96, what is the value of <i>f</i>(−1)?",
      "choices": {
       "A": "3",
@@ -1596,7 +1581,7 @@
      "type": "mc",
      "domain": "Geometry and Trigonometry",
      "skill": "Circles",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "<i>x</i>² + <i>y</i>² + 8<i>x</i> − 3<i>y</i> = 3/4<br><br>The graph of the given equation in the <i>xy</i>-plane is a circle. What is the radius of the circle?",
      "choices": {
       "A": "√13",
@@ -1613,7 +1598,7 @@
      "type": "mc",
      "domain": "Problem-Solving and Data Analysis",
      "skill": "One-variable data: center and spread",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "A data set has 20 values, with a mean of 14 and a standard deviation of 3. Each value in the data set is increased by 5, and then each result is multiplied by 2. What are the mean and standard deviation of the new data set?",
      "choices": {
       "A": "Mean 38, standard deviation 6",
@@ -1655,34 +1640,34 @@
      "number": 13,
      "type": "mc",
      "domain": "Algebra",
-     "skill": "Linear equations in one variable",
+     "skill": "Linear equations in two variables",
      "difficulty": "hard",
-     "prompt": "A chemist has 30 liters of a solution that is 20% salt. How many liters of a solution that is 50% salt must be added to produce a mixture that is 30% salt?",
+     "prompt": "4<i>x</i> + 7<i>y</i> = 100<br><br>How many ordered pairs (<i>x</i>, <i>y</i>), where <i>x</i> and <i>y</i> are both nonnegative integers, satisfy the given equation?",
      "choices": {
-      "A": "10",
-      "B": "15",
-      "C": "20",
-      "D": "45"
+      "A": "3",
+      "B": "4",
+      "C": "5",
+      "D": "14"
      },
      "answer": "B",
-     "explanation": "Choice B is correct. If <i>v</i> liters are added, the amount of salt is 0.20(30) + 0.50<i>v</i> = 0.30(30 + <i>v</i>). So 6 + 0.5<i>v</i> = 9 + 0.3<i>v</i>, and 0.2<i>v</i> = 3, which gives <i>v</i> = 15. Choice A may result from a calculation error. Choice C results from setting the salt in the added solution equal to 10 liters. Choice D is the total volume of the final mixture."
+     "explanation": "Choice B is correct. Since 4<i>x</i> = 100 − 7<i>y</i>, the value of 100 − 7<i>y</i> must be a nonnegative multiple of 4. Because 100 is a multiple of 4 and 7 has no factor in common with 4, 7<i>y</i> is a multiple of 4 exactly when <i>y</i> is a multiple of 4. Also 7<i>y</i> ≤ 100, so <i>y</i> ≤ 14. The possible values of <i>y</i> are 0, 4, 8, and 12, which give <i>x</i> = 25, 18, 11, and 4. So there are 4 ordered pairs. Choice A leaves out the pair with <i>y</i> = 0, counting only positive values. Choice C counts one value of <i>y</i>, such as 16, that makes <i>x</i> negative. Choice D is the number of positive values of <i>y</i> with 7<i>y</i> ≤ 100, ignoring the requirement that <i>x</i> be an integer."
     },
     {
      "id": "math2-14",
      "number": 14,
      "type": "mc",
      "domain": "Algebra",
-     "skill": "Linear inequalities",
+     "skill": "Systems of linear equations",
      "difficulty": "hard",
-     "prompt": "How many integer values of <i>x</i> satisfy the inequality |2<i>x</i> − 7| ≤ 5?",
+     "prompt": "<i>k</i><i>x</i> + 2<i>y</i> = 6<br>3<i>x</i> + (<i>k</i> + 1)<i>y</i> = 9<br><br>In the given system of equations, <i>k</i> is a constant. For what value of <i>k</i> does the system have infinitely many solutions?",
      "choices": {
-      "A": "5",
-      "B": "6",
-      "C": "10",
-      "D": "11"
+      "A": "−3",
+      "B": "2",
+      "C": "3",
+      "D": "−2"
      },
      "answer": "B",
-     "explanation": "Choice B is correct. The inequality is equivalent to −5 ≤ 2<i>x</i> − 7 ≤ 5, so 2 ≤ 2<i>x</i> ≤ 12 and 1 ≤ <i>x</i> ≤ 6. The integers 1, 2, 3, 4, 5, and 6 satisfy it, so there are 6 values. Choice A omits one of the endpoints. Choice C is the length of the interval for 2<i>x</i> − 7. Choice D counts the integers from −5 to 5."
+     "explanation": "Choice B is correct. The system has infinitely many solutions when the second equation is a multiple of the first, so the ratios of corresponding coefficients and constants must all be equal: <i>k</i>/3 = 2/(<i>k</i> + 1) = 6/9. The ratio of the constants is 6/9 = 2/3. From <i>k</i>/3 = 2/3, <i>k</i> = 2, and then 2/(<i>k</i> + 1) = 2/3 as well. So <i>k</i> = 2. Choice A also makes the coefficient ratios equal, since <i>k</i>(<i>k</i> + 1) = 6 when <i>k</i> = −3, but then the ratio is −1, not 2/3, so the lines are parallel and the system has no solution. Choice C makes <i>k</i>/3 = 1, which doesn’t match the other ratios. Choice D results from a sign error when solving <i>k</i>(<i>k</i> + 1) = 6."
     },
     {
      "id": "math2-15",
@@ -1690,7 +1675,7 @@
      "type": "mc",
      "domain": "Advanced Math",
      "skill": "Equivalent expressions",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "Which expression is equivalent to (8<i>x</i><sup>6</sup><i>y</i><sup>−3</sup>)<sup>−2/3</sup>, where <i>x</i> &gt; 0 and <i>y</i> &gt; 0?",
      "choices": {
       "A": "4<i>y</i>²/<i>x</i><sup>4</sup>",
@@ -1707,7 +1692,7 @@
      "type": "spr",
      "domain": "Advanced Math",
      "skill": "Nonlinear equations in one variable and systems of equations in two variables",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "The solutions to the equation 3<i>x</i>² − 12<i>x</i> + <i>c</i> = 0, where <i>c</i> is a constant, are <i>r</i> and <i>s</i>. If <i>r</i> = 3<i>s</i>, what is the value of <i>c</i>?",
      "answer": [
       "9"
@@ -1720,45 +1705,16 @@
      "type": "mc",
      "domain": "Problem-Solving and Data Analysis",
      "skill": "Probability and conditional probability",
-     "difficulty": "hard",
-     "prompt": "The table shows the results of a survey of 250 people who were asked their age group and whether they own a pet. If one of the people who own a pet is selected at random, what is the probability that the person is under 30 years old?",
-     "table": {
-      "title": "",
-      "headers": [
-       "",
-       "Under 30",
-       "30 and older",
-       "Total"
-      ],
-      "rows": [
-       [
-        "Owns a pet",
-        "48",
-        "77",
-        "125"
-       ],
-       [
-        "Does not own a pet",
-        "72",
-        "53",
-        "125"
-       ],
-       [
-        "Total",
-        "120",
-        "130",
-        "250"
-       ]
-      ]
-     },
+     "difficulty": "medium",
+     "prompt": "Two fair six-sided dice, each with faces numbered 1 through 6, are rolled. Given that the sum of the two numbers rolled is 8, what is the probability that at least one of the dice shows a 6?",
      "choices": {
-      "A": "48/250",
-      "B": "48/120",
-      "C": "48/125",
-      "D": "77/125"
+      "A": "1/3",
+      "B": "1/18",
+      "C": "2/5",
+      "D": "1/6"
      },
      "answer": "C",
-     "explanation": "Choice C is correct. The selection is restricted to the 125 people who own a pet, and 48 of them are under 30, so the probability is 48/125. Choice A uses all 250 people surveyed. Choice B is the probability that a person under 30 owns a pet. Choice D is the probability that a pet owner is 30 or older."
+     "explanation": "Choice C is correct. The outcomes with a sum of 8 are (2, 6), (3, 5), (4, 4), (5, 3), and (6, 2), so there are 5 equally likely outcomes. Two of them, (2, 6) and (6, 2), include a 6. So the probability is 2/5. Choice A results from counting (2, 6) and (6, 2) as one outcome and dividing 1 by the 3 unordered pairs {2, 6}, {3, 5}, {4, 4}. Choice B is 2/36, the probability that the sum is 8 and at least one die shows a 6 out of all 36 outcomes, rather than out of the 5 outcomes with a sum of 8. Choice D is the probability that a single die shows a 6, which ignores the given condition."
     },
     {
      "id": "math2-18",
@@ -1767,15 +1723,15 @@
      "domain": "Algebra",
      "skill": "Linear equations in two variables",
      "difficulty": "hard",
-     "prompt": "In the <i>xy</i>-plane, the graph of 3<i>x</i> − 4<i>y</i> = 24 is translated 2 units up. What is the <i>x</i>-coordinate of the <i>x</i>-intercept of the translated graph?",
+     "prompt": "A jar contains only nickels (worth $0.05 each) and dimes (worth $0.10 each), with a total value of $3.00. The jar contains at least 10 dimes, and the number of dimes is at most twice the number of nickels. How many different combinations of numbers of nickels and dimes are possible?",
      "choices": {
-      "A": "16/3",
-      "B": "8",
-      "C": "32/3",
-      "D": "10"
+      "A": "15",
+      "B": "14",
+      "C": "16",
+      "D": "21"
      },
      "answer": "A",
-     "explanation": "Choice A is correct. Translating the graph 2 units up replaces <i>y</i> with <i>y</i> − 2, giving 3<i>x</i> − 4(<i>y</i> − 2) = 24. At the <i>x</i>-intercept, <i>y</i> = 0, so 3<i>x</i> + 8 = 24 and <i>x</i> = 16/3. Choice B is the <i>x</i>-intercept of the original graph. Choice C results from replacing <i>y</i> with <i>y</i> + 2, which translates the graph down. Choice D may result from a calculation error."
+     "explanation": "Choice A is correct. If there are <i>n</i> nickels and <i>d</i> dimes, then 0.05<i>n</i> + 0.10<i>d</i> = 3.00, or <i>n</i> + 2<i>d</i> = 60, so <i>n</i> = 60 − 2<i>d</i>. The condition <i>d</i> ≤ 2<i>n</i> becomes <i>d</i> ≤ 2(60 − 2<i>d</i>), or 5<i>d</i> ≤ 120, so <i>d</i> ≤ 24. With <i>d</i> ≥ 10, <i>d</i> can be any integer from 10 through 24, and each gives a whole number of nickels. That is 24 − 10 + 1 = 15 combinations. Choice B leaves out one endpoint, such as <i>d</i> = 24 (12 nickels). Choice C includes <i>d</i> = 25, which gives 10 nickels and more than twice as many dimes as nickels. Choice D ignores the condition that the number of dimes is at most twice the number of nickels, counting <i>d</i> = 10 through 30."
     },
     {
      "id": "math2-19",
@@ -1784,15 +1740,15 @@
      "domain": "Geometry and Trigonometry",
      "skill": "Circles",
      "difficulty": "hard",
-     "prompt": "Points <i>A</i> and <i>B</i> lie on a circle with center <i>O</i> and radius 10. The length of minor arc <i>AB</i> is 4π. What is the area of sector <i>AOB</i>?",
+     "prompt": "In the <i>x</i><i>y</i>-plane, the graph of <i>x</i>² + <i>y</i>² = <i>r</i>², where <i>r</i> &gt; 0, and the graph of <i>y</i> = <i>x</i> + 4 intersect at exactly one point. What is the value of <i>r</i>²?",
      "choices": {
-      "A": "4π",
-      "B": "20π",
-      "C": "40π",
-      "D": "72π"
+      "A": "16",
+      "B": "8",
+      "C": "4",
+      "D": "2√2"
      },
      "answer": "B",
-     "explanation": "Choice B is correct. The arc is 4π/(20π) = 1/5 of the circle’s circumference, so the sector is 1/5 of the circle’s area: (1/5)(100π) = 20π. Choice A is the arc length. Choice C results from using the full arc fraction 2/5. Choice D may result from a calculation error."
+     "explanation": "Choice B is correct. The graphs intersect at exactly one point when the line is tangent to the circle, which happens when the distance from the center (0, 0) to the line equals the radius. The line <i>y</i> = <i>x</i> + 4 meets the axes at (0, 4) and (−4, 0), and the segment between those points has length 4√2. The distance from the origin to the line is the height of the right triangle with legs 4 and 4 drawn to its hypotenuse: (4 × 4)/(4√2) = 2√2. So <i>r</i> = 2√2 and <i>r</i>² = 8. (Substituting <i>y</i> = <i>x</i> + 4 gives 2<i>x</i>² + 8<i>x</i> + 16 − <i>r</i>² = 0, whose discriminant 64 − 8(16 − <i>r</i>²) is 0 when <i>r</i>² = 8.) Choice A uses the <i>y</i>-intercept, 4, as the radius. Choice C is half of the correct value. Choice D is the radius, not its square."
     },
     {
      "id": "math2-20",
@@ -1801,15 +1757,15 @@
      "domain": "Advanced Math",
      "skill": "Nonlinear equations in one variable and systems of equations in two variables",
      "difficulty": "hard",
-     "prompt": "√(2<i>x</i> + 7) = <i>x</i> + 2<br><br>What is the solution set of the given equation?",
+     "prompt": "<i>f</i>(<i>x</i>) = |<i>x</i> − 2|<br><br>For the given function <i>f</i>, how many values of <i>x</i> satisfy <i>f</i>(<i>f</i>(<i>x</i>)) = 1?",
      "choices": {
-      "A": "{−3}",
-      "B": "{−3, 1}",
-      "C": "There is no solution.",
-      "D": "{1}"
+      "A": "2",
+      "B": "3",
+      "C": "1",
+      "D": "4"
      },
      "answer": "D",
-     "explanation": "Choice D is correct. Squaring both sides gives 2<i>x</i> + 7 = <i>x</i>² + 4<i>x</i> + 4, or <i>x</i>² + 2<i>x</i> − 3 = 0, so (<i>x</i> + 3)(<i>x</i> − 1) = 0. Checking <i>x</i> = 1: √9 = 3 = 1 + 2, which works. Checking <i>x</i> = −3: √1 = 1, but −3 + 2 = −1, so −3 is extraneous. Choice A keeps only the extraneous solution. Choice B includes the extraneous solution −3. Choice C is incorrect because <i>x</i> = 1 satisfies the original equation."
+     "explanation": "Choice D is correct. <i>f</i>(<i>f</i>(<i>x</i>)) = ||<i>x</i> − 2| − 2|. This equals 1 when |<i>x</i> − 2| − 2 = 1 or |<i>x</i> − 2| − 2 = −1, that is, when |<i>x</i> − 2| = 3 or |<i>x</i> − 2| = 1. The first gives <i>x</i> = 5 or <i>x</i> = −1, and the second gives <i>x</i> = 3 or <i>x</i> = 1. These 4 values are all different. Choice A counts only the solutions of <i>f</i>(<i>x</i>) = 1 or only one of the two cases. Choice B misses one solution, such as <i>x</i> = −1. Choice C counts only one solution."
     },
     {
      "id": "math2-21",
@@ -1817,7 +1773,7 @@
      "type": "spr",
      "domain": "Algebra",
      "skill": "Linear functions",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "For the linear function <i>g</i>, <i>g</i>(2) = 11 and <i>g</i>(6) = −1. If <i>g</i>(<i>a</i>) = <i>a</i>, what is the value of <i>a</i>?",
      "answer": [
       "17/4",
@@ -1832,15 +1788,15 @@
      "domain": "Advanced Math",
      "skill": "Nonlinear equations in one variable and systems of equations in two variables",
      "difficulty": "hard",
-     "prompt": "<i>x</i>² + (<i>k</i> − 2)<i>x</i> + 9 = 0<br><br>In the given equation, <i>k</i> is a constant. The equation has no real solutions. Which of the following describes all possible values of <i>k</i>?",
+     "prompt": "<i>p</i>(<i>x</i>) = <i>x</i>³ − 4<i>x</i>² + <i>k</i><i>x</i> − 6<br><br>In the given polynomial, <i>k</i> is a constant, and <i>x</i> − 3 is a factor of <i>p</i>(<i>x</i>). How many real zeros does <i>p</i> have?",
      "choices": {
-      "A": "−8 &lt; <i>k</i> &lt; 4",
-      "B": "−6 &lt; <i>k</i> &lt; 6",
-      "C": "−4 &lt; <i>k</i> &lt; 8",
-      "D": "<i>k</i> &lt; −4 or <i>k</i> &gt; 8"
+      "A": "3",
+      "B": "2",
+      "C": "1",
+      "D": "0"
      },
      "answer": "C",
-     "explanation": "Choice C is correct. The equation has no real solutions when its discriminant is negative: (<i>k</i> − 2)² − 4(1)(9) &lt; 0, so (<i>k</i> − 2)² &lt; 36. This means −6 &lt; <i>k</i> − 2 &lt; 6, or −4 &lt; <i>k</i> &lt; 8. Choice A results from a sign error, solving −6 &lt; <i>k</i> + 2 &lt; 6. Choice B gives the bounds for <i>k</i> − 2 rather than for <i>k</i>. Choice D describes the values of <i>k</i> for which the equation has two real solutions."
+     "explanation": "Choice C is correct. Since <i>x</i> − 3 is a factor, <i>p</i>(3) = 0: 27 − 36 + 3<i>k</i> − 6 = 0, so <i>k</i> = 5. Then <i>p</i>(<i>x</i>) = <i>x</i>³ − 4<i>x</i>² + 5<i>x</i> − 6 = (<i>x</i> − 3)(<i>x</i>² − <i>x</i> + 2). The quadratic <i>x</i>² − <i>x</i> + 2 has discriminant (−1)² − 4(1)(2) = −7, which is negative, so it has no real zeros. So <i>p</i> has exactly 1 real zero, <i>x</i> = 3. Choice A assumes that a cubic polynomial always has 3 real zeros. Choice B results from treating the quadratic factor as having one real zero. Choice D overlooks the zero at <i>x</i> = 3."
     }
    ]
   }

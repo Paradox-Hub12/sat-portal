@@ -1122,16 +1122,16 @@
      "domain": "Craft and Structure",
      "skill": "Words in Context",
      "difficulty": "medium",
-     "passage": "The critic’s praise for the debut novel was ______: she admired the book’s ambition and its vivid portrait of a fishing town, but she argued that the final third collapses under the weight of too many subplots.",
+     "passage": "Swedish chemist Svante Arrhenius’s 1896 calculation that burning coal could eventually warm Earth’s climate now seems ______. Although he worked by hand with limited data and overestimated the size of the effect, his central conclusion, that adding carbon dioxide to the atmosphere would raise global temperatures, has been confirmed by more than a century of later research.",
      "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
      "choices": {
-      "A": "qualified",
-      "B": "insincere",
-      "C": "perfunctory",
-      "D": "effusive"
+      "A": "prescient",
+      "B": "naive",
+      "C": "derivative",
+      "D": "contentious"
      },
      "answer": "A",
-     "explanation": "Choice A is the best answer because the critic admires parts of the novel but also points out a serious weakness. Praise limited by reservations is “qualified.” Choice D is incorrect because “effusive” praise is unrestrained, but the critic includes a significant criticism. Choice C is incorrect because “perfunctory” means done quickly and without real interest, yet the critic engages closely with the novel’s strengths and weaknesses. Choice B is incorrect because nothing suggests the critic doesn’t mean what she says; her reservations make her praise limited, not false."
+     "explanation": "Choice A is the best answer because the text says that Arrhenius’s central conclusion, reached in 1896, has been confirmed by later research. A judgment that correctly anticipated what would later be shown is “prescient.” Choice B is incorrect because, although his methods were limited, the text stresses that his conclusion proved correct, not that it was simplistic or mistaken. Choice C is incorrect because nothing in the text suggests that his calculation imitated someone else’s work. Choice D is incorrect because the text says his conclusion has been confirmed, not that it remains disputed."
     },
     {
      "id": "rw2h-02",
@@ -1482,17 +1482,17 @@
      "type": "mc",
      "domain": "Standard English Conventions",
      "skill": "Boundaries",
-     "difficulty": "hard",
-     "passage": "The festival’s lineup includes three groups from West Africa: Kora Collective, a quartet from Dakar, ______ Bamako Brass, an eight-piece band from Mali; and Les Étoiles, a vocal trio from Abidjan, Côte d’Ivoire.",
+     "difficulty": "medium",
+     "passage": "The walking tour visits three historic bridges: the Rialto Bridge in Venice, completed in ______ the Charles Bridge in Prague, begun in 1357 and lined with thirty statues; and the Pont Neuf in Paris, which, despite its name (“New Bridge”), is now the oldest standing bridge across the Seine in the city.",
      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
      "choices": {
-      "A": "Senegal",
-      "B": "Senegal;",
-      "C": "Senegal,",
-      "D": "Senegal:"
+      "A": "1591,",
+      "B": "1591;",
+      "C": "1591",
+      "D": "1591:"
      },
      "answer": "B",
-     "explanation": "Choice B is the best answer because the items in this list contain internal commas (for example, “Kora Collective, a quartet from Dakar, Senegal”), so semicolons are needed to separate the items. A semicolon after “Senegal” matches the semicolon used between the second and third items. Choice C is incorrect because a comma would make it unclear where the first item ends. Choice D is incorrect because a colon has already introduced the list. Choice A is incorrect because without punctuation, the first two items run together."
+     "explanation": "Choice B is the best answer because the items in this list contain internal commas (for example, “the Charles Bridge in Prague, begun in 1357 and lined with thirty statues”), so semicolons are needed to separate the items, as the semicolon before “and the Pont Neuf” shows. A semicolon after “1591” ends the first item. Choice A is incorrect because a comma doesn’t clearly separate the first item from the second when the items contain commas, and it is inconsistent with the semicolon used later in the list. Choice C is incorrect because with no punctuation the first item runs into the second. Choice D is incorrect because a colon would wrongly introduce the rest of the list as an explanation of the first item."
     },
     {
      "id": "rw2h-19",
@@ -1591,16 +1591,16 @@
      "domain": "Expression of Ideas",
      "skill": "Transitions",
      "difficulty": "medium",
-     "passage": "In the nineteenth century, the first free public libraries in the United States made books available to people who could never have afforded to buy them. ______ for many working people, a library card offered the only regular access to new books and newspapers.",
+     "passage": "The Thames Barrier, a row of ten steel gates across the River Thames, has protected central London from tidal surges since 1982, and it has been closed more than two hundred times. ______ engineers expect that as sea levels rise, the barrier will need to close so often that it will have to be upgraded or replaced, probably within the second half of this century.",
      "prompt": "Which choice completes the text with the most logical transition?",
      "choices": {
-      "A": "Previously,",
-      "B": "Alternatively,",
-      "C": "Nonetheless,",
-      "D": "Indeed,"
+      "A": "Therefore,",
+      "B": "For example,",
+      "C": "Similarly,",
+      "D": "Nevertheless,"
      },
      "answer": "D",
-     "explanation": "Choice D is the best answer because the second sentence reinforces and intensifies the first: for many working people, the library was the only regular source of new reading material. “Indeed” signals this emphasis and support. Choice C is incorrect because the second sentence supports, rather than contrasts with, the first. Choice B is incorrect because the second sentence isn’t an alternative to the first. Choice A is incorrect because the second sentence describes what the libraries offered once they existed, not what came before them."
+     "explanation": "Choice D is the best answer because the second sentence presents a limitation that holds despite the barrier’s success described in the first: although it has protected London for decades, it will eventually need to be upgraded or replaced. “Nevertheless” signals this kind of contrast. Choice A is incorrect because the need to replace the barrier results from rising sea levels, not from its record of protecting London. Choice B is incorrect because the second sentence isn’t an example of the barrier’s past success. Choice C is incorrect because the second sentence doesn’t describe a similar situation; it contrasts with the first."
     },
     {
      "id": "rw2h-25",
@@ -2415,7 +2415,7 @@
      "type": "spr",
      "domain": "Algebra",
      "skill": "Linear equations in two variables",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "In the <i>xy</i>-plane, line ℓ passes through the point (−3, 5) and is perpendicular to the graph of 2<i>x</i> − 5<i>y</i> = 7. If line ℓ also passes through the point (<i>a</i>, −5), what is the value of <i>a</i>?",
      "answer": [
       "1"
@@ -2428,7 +2428,7 @@
      "type": "mc",
      "domain": "Problem-Solving and Data Analysis",
      "skill": "Percentages",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "In a survey of a town’s residents, 40% of the respondents were students. Of the students, 35% said they ride a bicycle at least once a week, and of the respondents who were not students, 20% said they ride a bicycle at least once a week. What percent of all respondents said they ride a bicycle at least once a week?",
      "choices": {
       "A": "55%",
@@ -2445,7 +2445,7 @@
      "type": "mc",
      "domain": "Algebra",
      "skill": "Systems of linear equations",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "A chemist mixes a 10% salt solution with a 35% salt solution to make 50 liters of a 20% salt solution. How many liters of the 10% solution does the chemist use?",
      "choices": {
       "A": "30",
@@ -2462,7 +2462,7 @@
      "type": "mc",
      "domain": "Geometry and Trigonometry",
      "skill": "Circles",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "Points <i>A</i>, <i>B</i>, and <i>C</i> lie on a circle with a radius of 9 centimeters. The measure of inscribed angle <i>ABC</i> is 40°, and point <i>B</i> does not lie on minor arc <i>AC</i>. What is the length, in centimeters, of minor arc <i>AC</i>?",
      "choices": {
       "A": "18π",
@@ -2479,7 +2479,7 @@
      "type": "spr",
      "domain": "Advanced Math",
      "skill": "Equivalent expressions",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "If <i>x</i> − 1/<i>x</i> = 3, what is the value of <i>x</i>² + 1/<i>x</i>²?",
      "answer": [
       "11"
@@ -2492,7 +2492,7 @@
      "type": "mc",
      "domain": "Advanced Math",
      "skill": "Exponential functions",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "If 3<sup><i>a</i></sup> = 5, what is the value of 9<sup><i>a</i> + 1</sup>?",
      "choices": {
       "A": "75",
@@ -2509,7 +2509,7 @@
      "type": "spr",
      "domain": "Problem-Solving and Data Analysis",
      "skill": "One-variable data: mean and median",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "4, 9, 11, <i>x</i>, 15, 18, 22<br><br>The list shows 7 values in order from least to greatest. If the mean of the values is equal to their median, what is the value of <i>x</i>?",
      "answer": [
       "79/6",
@@ -2541,7 +2541,7 @@
      "type": "spr",
      "domain": "Algebra",
      "skill": "Systems of linear equations",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "<i>ax</i> + 3<i>y</i> = 12<br>2<i>x</i> + <i>by</i> = 8<br><br>In the given system of equations, <i>a</i> and <i>b</i> are constants. If the system has infinitely many solutions, what is the value of <i>a</i> + <i>b</i>?",
      "answer": [
       "5"
@@ -2554,7 +2554,7 @@
      "type": "mc",
      "domain": "Advanced Math",
      "skill": "Nonlinear equations in one variable",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "<i>x</i>² − 6<i>x</i> + <i>k</i> = 0<br><br>In the given equation, <i>k</i> is a constant. The equation has two distinct real solutions, and both solutions are positive. Which of the following could be the value of <i>k</i>?",
      "choices": {
       "A": "−2",
@@ -2571,7 +2571,7 @@
      "type": "mc",
      "domain": "Problem-Solving and Data Analysis",
      "skill": "One-variable data: mean and median",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "Class A has 20 students, and the mean score of these students on a test was 78. Class B took the same test, and the mean score of its students was 86. The mean score of all the students in both classes combined was 81. How many students are in class B?",
      "choices": {
       "A": "12",
@@ -2606,15 +2606,15 @@
      "domain": "Advanced Math",
      "skill": "Quadratic functions",
      "difficulty": "hard",
-     "prompt": "The graph of the quadratic function <i>f</i> in the <i>xy</i>-plane passes through the points (0, −7) and (4, −7), and the maximum value of <i>f</i>(<i>x</i>) is 9. If <i>f</i>(<i>x</i>) = <i>a</i>(<i>x</i> − <i>h</i>)² + <i>k</i>, where <i>a</i>, <i>h</i>, and <i>k</i> are constants, what is the value of <i>a</i>?",
+     "prompt": "<i>f</i>(<i>x</i>) = <i>x</i>² − 8<i>x</i> + <i>c</i><br><br>In the given function, <i>c</i> is a positive constant. The graph of <i>y</i> = <i>f</i>(<i>x</i>) crosses the <i>x</i>-axis at two different points, and both <i>x</i>-intercepts are integers. How many values of <i>c</i> are possible?",
      "choices": {
-      "A": "−1",
-      "B": "−4",
-      "C": "−16",
-      "D": "4"
+      "A": "4",
+      "B": "3",
+      "C": "7",
+      "D": "16"
      },
      "answer": "B",
-     "explanation": "Choice B is correct. The points (0, −7) and (4, −7) have the same <i>y</i>-value, so the axis of symmetry is halfway between them, at <i>x</i> = 2. The maximum value 9 occurs at the vertex, so <i>h</i> = 2, <i>k</i> = 9, and <i>f</i>(<i>x</i>) = <i>a</i>(<i>x</i> − 2)² + 9. Substituting (0, −7) gives −7 = 4<i>a</i> + 9, so <i>a</i> = −4. Choice C is the value of 4<i>a</i>, not <i>a</i>. Choice A results from placing the vertex at <i>x</i> = 4 instead of <i>x</i> = 2, which gives 16<i>a</i> + 9 = −7. Choice D has the wrong sign; a graph with a maximum value must open downward, so <i>a</i> < 0."
+     "explanation": "Choice B is correct. If the <i>x</i>-intercepts are the integers <i>r</i> and <i>s</i>, then <i>f</i>(<i>x</i>) = (<i>x</i> − <i>r</i>)(<i>x</i> − <i>s</i>), so <i>r</i> + <i>s</i> = 8 and <i>r</i><i>s</i> = <i>c</i>. Since <i>c</i> &gt; 0, <i>r</i> and <i>s</i> have the same sign, and since their sum is positive, both are positive. The pairs of different positive integers with a sum of 8 are 1 and 7, 2 and 6, and 3 and 5, giving <i>c</i> = 7, 12, and 15. So there are 3 possible values. Choice A also counts 4 and 4, which gives <i>c</i> = 16 but only one <i>x</i>-intercept. Choice C counts ordered pairs such as (1, 7) and (7, 1) separately. Choice D is the greatest value of <i>c</i> for which the graph touches the <i>x</i>-axis."
     },
     {
      "id": "math2h-14",
@@ -2623,15 +2623,15 @@
      "domain": "Algebra",
      "skill": "Linear inequalities",
      "difficulty": "hard",
-     "prompt": "<i>y</i> ≤ 3<i>x</i> + <i>c</i><br><i>y</i> ≥ 3<i>x</i> + 7<br><br>In the given system of inequalities, <i>c</i> is a constant. If the system has no solution, which of the following could be the value of <i>c</i>?",
+     "prompt": "<i>x</i> + 2<i>y</i> ≤ 10<br><i>y</i> ≤ <i>x</i><br><br>How many ordered pairs (<i>x</i>, <i>y</i>) of positive integers satisfy the given system of inequalities?",
      "choices": {
-      "A": "6",
-      "B": "8",
-      "C": "7",
-      "D": "10"
+      "A": "15",
+      "B": "20",
+      "C": "13",
+      "D": "12"
      },
      "answer": "A",
-     "explanation": "Choice A is correct. The boundary lines <i>y</i> = 3<i>x</i> + <i>c</i> and <i>y</i> = 3<i>x</i> + 7 are parallel. The system requires 3<i>x</i> + 7 ≤ <i>y</i> ≤ 3<i>x</i> + <i>c</i>, which is possible only if 7 ≤ <i>c</i>. So the system has no solution only when <i>c</i> < 7. Of the choices, only 6 is less than 7. Choice C is incorrect because when <i>c</i> = 7, every point on the line <i>y</i> = 3<i>x</i> + 7 satisfies both inequalities. Choices B and D are incorrect because when <i>c</i> > 7, the points between the two lines satisfy both inequalities."
+     "explanation": "Choice A is correct. Since <i>y</i> ≤ <i>x</i>, the first inequality gives 3<i>y</i> ≤ <i>x</i> + 2<i>y</i> ≤ 10, so <i>y</i> ≤ 3. If <i>y</i> = 1, then <i>x</i> ≤ 8 and <i>x</i> ≥ 1: 8 pairs. If <i>y</i> = 2, then <i>x</i> ≤ 6 and <i>x</i> ≥ 2: 5 pairs. If <i>y</i> = 3, then <i>x</i> ≤ 4 and <i>x</i> ≥ 3: 2 pairs. The total is 8 + 5 + 2 = 15. Choice B ignores the inequality <i>y</i> ≤ <i>x</i>. Choice C leaves out the pairs with <i>y</i> = 3. Choice D uses strict inequalities, which leave out the pairs on the boundary lines."
     },
     {
      "id": "math2h-15",
@@ -2639,16 +2639,16 @@
      "type": "mc",
      "domain": "Advanced Math",
      "skill": "Equivalent expressions",
-     "difficulty": "hard",
-     "prompt": "(<i>x</i> + 3)/(<i>x</i> − 1) = 1 + <i>k</i>/(<i>x</i> − 1)<br><br>The given equation is true for all values of <i>x</i> other than 1, where <i>k</i> is a constant. What is the value of <i>k</i>?",
+     "difficulty": "medium",
+     "prompt": "(<i>x</i>² + <i>k</i><i>x</i> − 12)/(<i>x</i> − 2)<br><br>In the given expression, <i>k</i> is a constant. For <i>x</i> ≠ 2, the expression is equivalent to <i>x</i> + <i>m</i>, where <i>m</i> is a constant. What is the value of <i>m</i>?",
      "choices": {
-      "A": "−4",
-      "B": "2",
-      "C": "4",
-      "D": "3"
+      "A": "4",
+      "B": "−6",
+      "C": "6",
+      "D": "2"
      },
      "answer": "C",
-     "explanation": "Choice C is correct. Writing the right side over a common denominator gives 1 + <i>k</i>/(<i>x</i> − 1) = (<i>x</i> − 1 + <i>k</i>)/(<i>x</i> − 1). For this to equal (<i>x</i> + 3)/(<i>x</i> − 1), the numerators must be equal: <i>x</i> − 1 + <i>k</i> = <i>x</i> + 3, so <i>k</i> = 4. Choice A results from subtracting in the wrong order, −1 − 3. Choice B results from computing 3 − 1 instead of 3 − (−1). Choice D is the constant in the numerator on the left side."
+     "explanation": "Choice C is correct. For the expression to be equivalent to a linear expression, <i>x</i> − 2 must be a factor of <i>x</i>² + <i>k</i><i>x</i> − 12, so 2² + 2<i>k</i> − 12 = 0 and <i>k</i> = 4. Then <i>x</i>² + 4<i>x</i> − 12 = (<i>x</i> − 2)(<i>x</i> + 6), and the expression is equivalent to <i>x</i> + 6. So <i>m</i> = 6. Choice A is the value of <i>k</i>, not <i>m</i>. Choice B results from factoring <i>x</i>² + 4<i>x</i> − 12 as (<i>x</i> + 2)(<i>x</i> − 6). Choice D is the excluded value of <i>x</i>."
     },
     {
      "id": "math2h-16",
@@ -2669,16 +2669,16 @@
      "type": "mc",
      "domain": "Problem-Solving and Data Analysis",
      "skill": "Percentages",
-     "difficulty": "hard",
-     "prompt": "The value of a machine decreases by 20% each year. After how many full years will the machine’s value first be less than half of its original value?",
+     "difficulty": "medium",
+     "prompt": "The price of an item was increased by <i>p</i>%, and then the new price was decreased by <i>p</i>%. The final price was 96% of the original price. What is the value of <i>p</i>?",
      "choices": {
-      "A": "3",
-      "B": "4",
+      "A": "4",
+      "B": "20",
       "C": "2",
-      "D": "5"
+      "D": "16"
      },
      "answer": "B",
-     "explanation": "Choice B is correct. Each year, the value is multiplied by 0.80. After 3 years, the value is (0.80)³ = 0.512 of the original, which is still more than half. After 4 years, it is (0.80)⁴ = 0.4096 of the original, which is less than half. Choice C is incorrect because after 2 years the value is (0.80)² = 0.64 of the original, which is more than half. Choice A results from treating each decrease as 20% of the original value, which would leave 40% after 3 years; because each decrease is 20% of the current value, 0.512 of the original remains after 3 years. Choice D is one year later than the first time the value is below half."
+     "explanation": "Choice B is correct. After the two changes, the price is multiplied by (1 + <i>p</i>/100)(1 − <i>p</i>/100) = 1 − (<i>p</i>/100)². Setting this equal to 0.96 gives (<i>p</i>/100)² = 0.04, so <i>p</i>/100 = 0.2 and <i>p</i> = 20. Check: 1.2 × 0.8 = 0.96. Choice A assumes the percent lost is <i>p</i>% itself. Choice C results from halving the 4% loss. Choice D results from using <i>p</i>/100 = 0.16 instead of its square root."
     },
     {
      "id": "math2h-18",
@@ -2704,15 +2704,15 @@
      "domain": "Algebra",
      "skill": "Linear equations in two variables",
      "difficulty": "hard",
-     "prompt": "In the <i>xy</i>-plane, a line with a slope of −2 passes through the points (<i>k</i>, 3) and (5, <i>k</i>). What is the value of <i>k</i>?",
+     "prompt": "In the <i>x</i><i>y</i>-plane, a line passes through the point (0, 6) and has a negative slope that is an integer. The <i>x</i>-intercept of the line is a positive integer. How many such lines are there?",
      "choices": {
-      "A": "13/3",
-      "B": "7",
-      "C": "4",
-      "D": "−7"
+      "A": "6",
+      "B": "4",
+      "C": "3",
+      "D": "2"
      },
      "answer": "B",
-     "explanation": "Choice B is correct. The slope between the points is (<i>k</i> − 3)/(5 − <i>k</i>). Setting this equal to −2 gives <i>k</i> − 3 = −2(5 − <i>k</i>) = −10 + 2<i>k</i>, so <i>k</i> = 7. Check: the points (7, 3) and (5, 7) have slope (7 − 3)/(5 − 7) = 4/(−2) = −2. Choice D has the wrong sign. Choice A results from using a slope of 2 instead of −2, since <i>k</i> − 3 = 2(5 − <i>k</i>) gives 3<i>k</i> = 13. Choice C is the average of 3 and 5."
+     "explanation": "Choice B is correct. If the <i>x</i>-intercept is <i>a</i>, the line passes through (0, 6) and (<i>a</i>, 0), so its slope is −6/<i>a</i>. This slope is an integer when <i>a</i> is a positive factor of 6: 1, 2, 3, or 6, giving slopes −6, −3, −2, and −1. So there are 4 lines. Choice A counts the integers from 1 to 6 without requiring the slope to be an integer. Choice C leaves out <i>a</i> = 6, with slope −1. Choice D counts only the prime factors of 6."
     },
     {
      "id": "math2h-20",
@@ -2721,15 +2721,15 @@
      "domain": "Advanced Math",
      "skill": "Nonlinear equations in one variable",
      "difficulty": "hard",
-     "prompt": "√(2<i>x</i> + 9) − <i>x</i> = 3<br><br>What are all the solutions to the given equation?",
+     "prompt": "<i>x</i>/(<i>x</i> − 2) + 4/(<i>x</i> + 2) = 8/(<i>x</i>² − 4)<br><br>What is the solution set of the given equation?",
      "choices": {
-      "A": "0 and −4",
-      "B": "−4",
-      "C": "There are no solutions.",
-      "D": "0"
+      "A": "{2}",
+      "B": "{−8, 2}",
+      "C": "{ }",
+      "D": "{−8}"
      },
      "answer": "D",
-     "explanation": "Choice D is correct. Adding <i>x</i> to both sides gives √(2<i>x</i> + 9) = <i>x</i> + 3. Squaring both sides gives 2<i>x</i> + 9 = <i>x</i>² + 6<i>x</i> + 9, so <i>x</i>² + 4<i>x</i> = 0, or <i>x</i>(<i>x</i> + 4) = 0. The possible solutions are 0 and −4. Checking 0: √9 − 0 = 3, which is true. Checking −4: √1 − (−4) = 5, which is not 3, so −4 is extraneous. Choice B is the extraneous value. Choice A includes the extraneous value. Choice C is incorrect because 0 satisfies the equation."
+     "explanation": "Choice D is correct. Since <i>x</i>² − 4 = (<i>x</i> − 2)(<i>x</i> + 2), multiplying both sides by <i>x</i>² − 4 gives <i>x</i>(<i>x</i> + 2) + 4(<i>x</i> − 2) = 8, or <i>x</i>² + 6<i>x</i> − 16 = 0. Factoring gives (<i>x</i> + 8)(<i>x</i> − 2) = 0, so <i>x</i> = −8 or <i>x</i> = 2. But <i>x</i> = 2 makes the denominators <i>x</i> − 2 and <i>x</i>² − 4 equal to 0, so it is not a solution. Check <i>x</i> = −8: −8/−10 + 4/−6 = 4/5 − 2/3 = 2/15, and 8/60 = 2/15. So the solution set is {−8}. Choice A keeps only the excluded value. Choice B includes the extraneous solution 2. Choice C wrongly rejects −8 as well."
     },
     {
      "id": "math2h-21",
@@ -2753,13 +2753,13 @@
      "number": 22,
      "type": "spr",
      "domain": "Advanced Math",
-     "skill": "Quadratic functions",
+     "skill": "Nonlinear equations in one variable",
      "difficulty": "hard",
-     "prompt": "The function <i>f</i> is defined by <i>f</i>(<i>x</i>) = <i>ax</i>² + 4<i>x</i> + <i>c</i>, where <i>a</i> and <i>c</i> are constants. The graph of <i>y</i> = <i>f</i>(<i>x</i>) in the <i>xy</i>-plane has its vertex at (−1, −5). What is the value of <i>c</i>?",
+     "prompt": "<i>x</i>² + <i>b</i><i>x</i> + 16 = 0<br><br>In the given equation, <i>b</i> is an integer. For how many values of <i>b</i> does the equation have no real solutions?",
      "answer": [
-      "-3"
+      "15"
      ],
-     "explanation": "The correct answer is −3. The <i>x</i>-coordinate of the vertex of the graph of <i>y</i> = <i>ax</i>² + <i>bx</i> + <i>c</i> is −<i>b</i>/(2<i>a</i>). Here, −4/(2<i>a</i>) = −1, so 2<i>a</i> = 4 and <i>a</i> = 2. Since the vertex (−1, −5) lies on the graph, <i>f</i>(−1) = 2(−1)² + 4(−1) + <i>c</i> = −5, which gives 2 − 4 + <i>c</i> = −5, so <i>c</i> = −3."
+     "explanation": "The correct answer is 15. The equation has no real solutions when its discriminant is negative: <i>b</i>² − 4(1)(16) &lt; 0, so <i>b</i>² &lt; 64, or −8 &lt; <i>b</i> &lt; 8. The integers in this range are −7 through 7, which is 15 values."
     }
    ],
    "tier": "harder"
