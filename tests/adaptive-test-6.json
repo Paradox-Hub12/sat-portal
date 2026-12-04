@@ -1430,16 +1430,16 @@
      "domain": "Standard English Conventions",
      "skill": "Form, Structure, and Sense",
      "difficulty": "medium",
-     "passage": "The documentary follows three apprentice blacksmiths over a year. By the end of the film, each of the apprentices ______ to forge a set of tools good enough to sell.",
+     "passage": "The restoration of the palace’s painted ceilings, which had been darkened by two centuries of candle smoke, began in 2019. By the time the work is finished next spring, the conservators ______ more than four thousand hours removing soot from the paintings, often with cotton swabs no wider than a pencil.",
      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
      "choices": {
-      "A": "are learning",
-      "B": "learn",
-      "C": "have learned",
-      "D": "has learned"
+      "A": "spent",
+      "B": "have spent",
+      "C": "are spending",
+      "D": "will have spent"
      },
      "answer": "D",
-     "explanation": "Choice D is the best answer because the subject “each” is singular and requires the singular verb “has learned.” Choice C is incorrect because “have learned” is plural. Choice A is incorrect because “are learning” is plural. Choice B is incorrect because “learn” is plural."
+     "explanation": "Choice D is the best answer because the sentence describes an action that will be completed by a point in the future, signaled by “By the time the work is finished next spring.” The future perfect “will have spent” expresses this. Choice A is incorrect because the simple past “spent” describes a completed past action, but the work won’t be finished until next spring. Choice B is incorrect because the present perfect “have spent” describes the hours spent up to now, not up to the future point named in the sentence. Choice C is incorrect because the present progressive “are spending” describes an action happening now, not one completed by a future time."
     },
     {
      "id": "rw2h-18",
@@ -2351,7 +2351,7 @@
      "type": "mc",
      "domain": "Algebra",
      "skill": "Linear equations in two variables",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "In the <i>x</i><i>y</i>-plane, the graph of <i>a</i><i>x</i> + <i>b</i><i>y</i> = 12, where <i>a</i> and <i>b</i> are constants, passes through the points (2, 0) and (0, −3). What is the value of <i>a</i> + <i>b</i>?",
      "choices": {
       "A": "−10",
@@ -2368,7 +2368,7 @@
      "type": "mc",
      "domain": "Algebra",
      "skill": "Linear equations in one variable",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "4(<i>x</i> − <i>c</i>) = 2(2<i>x</i> + 3)<br><br>In the given equation, <i>c</i> is a constant. For what value of <i>c</i> does the equation have infinitely many solutions?",
      "choices": {
       "A": "−3",
@@ -2385,7 +2385,7 @@
      "type": "spr",
      "domain": "Advanced Math",
      "skill": "Nonlinear equations in one variable and systems of equations in two variables",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "<i>y</i> = <i>x</i>² + 4<br><i>y</i> = <i>k</i><i>x</i><br><br>In the given system of equations, <i>k</i> is a positive constant. The graphs of the equations in the <i>x</i><i>y</i>-plane intersect at exactly one point. What is the value of <i>k</i>?",
      "answer": [
       "4"
@@ -2398,7 +2398,7 @@
      "type": "mc",
      "domain": "Geometry and Trigonometry",
      "skill": "Circles",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "<i>x</i>² + <i>y</i>² + 10<i>x</i> − 4<i>y</i> = <i>k</i><br><br>In the <i>x</i><i>y</i>-plane, the graph of the given equation is a circle with radius 7. What is the value of <i>k</i>?",
      "choices": {
       "A": "20",
@@ -2416,11 +2416,11 @@
      "domain": "Problem-Solving and Data Analysis",
      "skill": "Percentages",
      "difficulty": "hard",
-     "prompt": "The price of an item was increased by <i>p</i>%. Later, the new price was decreased by <i>p</i>%. The final price was 91% of the original price. What is the value of <i>p</i>?",
+     "prompt": "In a club, exactly 35% of the members are juniors and exactly 24% of the members are seniors. What is the least possible number of members in the club?",
      "answer": [
-      "30"
+      "100"
      ],
-     "explanation": "The correct answer is 30. If the original price is <i>P</i>, the final price is <i>P</i>(1 + <i>p</i>/100)(1 − <i>p</i>/100) = <i>P</i>(1 − <i>p</i>²/10,000). Setting 1 − <i>p</i>²/10,000 = 0.91 gives <i>p</i>²/10,000 = 0.09, so <i>p</i>² = 900 and <i>p</i> = 30."
+     "explanation": "The correct answer is 100. If the club has <i>n</i> members, then 0.35<i>n</i> = (7/20)<i>n</i> and 0.24<i>n</i> = (6/25)<i>n</i> must both be whole numbers. Since 7 and 20 have no common factor, (7/20)<i>n</i> is a whole number only when <i>n</i> is a multiple of 20. Since 6 and 25 have no common factor, (6/25)<i>n</i> is a whole number only when <i>n</i> is a multiple of 25. The least positive number that is a multiple of both 20 and 25 is 100. Check: 35 juniors and 24 seniors."
     },
     {
      "id": "math2h-06",
@@ -2428,7 +2428,7 @@
      "type": "mc",
      "domain": "Advanced Math",
      "skill": "Equivalent expressions",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "The function <i>f</i> is defined by <i>f</i>(<i>x</i>) = 2<sup>3<i>x</i> + 1</sup>. Which of the following is an equivalent form of <i>f</i>(<i>x</i>)?",
      "choices": {
       "A": "2(6)<sup>x</sup>",
@@ -2445,7 +2445,7 @@
      "type": "mc",
      "domain": "Algebra",
      "skill": "Linear functions",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "In the <i>x</i><i>y</i>-plane, a line with slope −2/3 passes through the points (6, <i>k</i>) and (<i>k</i>, 1), where <i>k</i> is a constant. What is the value of <i>k</i>?",
      "choices": {
       "A": "−9",
@@ -2462,7 +2462,7 @@
      "type": "mc",
      "domain": "Geometry and Trigonometry",
      "skill": "Right triangles and trigonometry",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "cos(<i>x</i>°) = sin((2<i>x</i> − 30)°)<br><br>In the given equation, 0 &lt; <i>x</i> &lt; 90. What is the value of <i>x</i>?",
      "choices": {
       "A": "20",
@@ -2479,7 +2479,7 @@
      "type": "spr",
      "domain": "Advanced Math",
      "skill": "Equivalent expressions",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "9<sup><i>x</i></sup> · 27<sup><i>y</i></sup> = 3<sup>15</sup><br><i>x</i> + <i>y</i> = 6<br><br>If (<i>x</i>, <i>y</i>) satisfies both equations, what is the value of <i>y</i>?",
      "answer": [
       "3"
@@ -2505,7 +2505,7 @@
      "type": "mc",
      "domain": "Algebra",
      "skill": "Linear equations in one variable",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "Machine A fills 120 bottles per minute, and machine B fills 80 bottles per minute. On one day, the two machines filled a total of 12,000 bottles, and machine B ran 30 minutes longer than machine A. For how many minutes did machine A run?",
      "choices": {
       "A": "42",
@@ -2522,7 +2522,7 @@
      "type": "spr",
      "domain": "Advanced Math",
      "skill": "Nonlinear functions",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "The function <i>f</i> is defined by <i>f</i>(<i>x</i>) = <i>a</i><i>x</i>² + <i>b</i><i>x</i> + <i>c</i>, where <i>a</i>, <i>b</i>, and <i>c</i> are constants. The graph of <i>y</i> = <i>f</i>(<i>x</i>) in the <i>x</i><i>y</i>-plane passes through the points (0, 5), (1, 4), and (−1, 10). What is the value of <i>f</i>(3)?",
      "answer": [
       "14"
@@ -2535,16 +2535,16 @@
      "type": "mc",
      "domain": "Advanced Math",
      "skill": "Equivalent expressions",
-     "difficulty": "hard",
-     "prompt": "Which expression is equivalent to 1/(<i>x</i> − 1) − 1/(<i>x</i> + 1), for <i>x</i> ≠ 1 and <i>x</i> ≠ −1?",
+     "difficulty": "medium",
+     "prompt": "<i>x</i>² − <i>y</i>² = 24<br><i>x</i> − <i>y</i> = 4<br><br>For the solution (<i>x</i>, <i>y</i>) to the given system of equations, what is the value of <i>x</i>² + <i>y</i>²?",
      "choices": {
-      "A": "2/(x² − 1)",
-      "B": "0",
-      "C": "−2/(x² − 1)",
-      "D": "2x/(x² − 1)"
+      "A": "26",
+      "B": "52",
+      "C": "24",
+      "D": "36"
      },
      "answer": "A",
-     "explanation": "Choice A is correct. Using the common denominator (<i>x</i> − 1)(<i>x</i> + 1) = <i>x</i>² − 1 gives ((<i>x</i> + 1) − (<i>x</i> − 1))/(<i>x</i>² − 1) = 2/(<i>x</i>² − 1). Choice B results from subtracting the numerators and denominators separately. Choice C subtracts in the wrong order. Choice D is the sum of the two fractions, not the difference."
+     "explanation": "Choice A is correct. Since <i>x</i>² − <i>y</i>² = (<i>x</i> + <i>y</i>)(<i>x</i> − <i>y</i>), it follows that (<i>x</i> + <i>y</i>)(4) = 24, so <i>x</i> + <i>y</i> = 6. With <i>x</i> − <i>y</i> = 4, adding gives 2<i>x</i> = 10, so <i>x</i> = 5 and <i>y</i> = 1. Then <i>x</i>² + <i>y</i>² = 25 + 1 = 26. Choice B is twice the correct value. Choice C is the value of <i>x</i>² − <i>y</i>². Choice D is (<i>x</i> + <i>y</i>)², not <i>x</i>² + <i>y</i>²."
     },
     {
      "id": "math2h-14",
@@ -2553,15 +2553,15 @@
      "domain": "Advanced Math",
      "skill": "Nonlinear equations in one variable and systems of equations in two variables",
      "difficulty": "hard",
-     "prompt": "<i>y</i> = −<i>x</i>² + 6<i>x</i><br><i>y</i> = <i>c</i><br><br>In the given system of equations, <i>c</i> is a constant. For which value of <i>c</i> does the system have exactly one real solution?",
+     "prompt": "<i>y</i> = <i>x</i>² − 4<i>x</i> + 7<br><i>y</i> = 2<i>x</i> + <i>c</i><br><br>In the given system of equations, <i>c</i> is a constant. The graphs of the equations in the <i>x</i><i>y</i>-plane intersect at exactly one point. What is the <i>x</i>-coordinate of that point?",
      "choices": {
-      "A": "3",
+      "A": "2",
       "B": "6",
-      "C": "8",
-      "D": "9"
+      "C": "−2",
+      "D": "3"
      },
      "answer": "D",
-     "explanation": "Choice D is correct. The graph of <i>y</i> = −<i>x</i>² + 6<i>x</i> is a parabola opening downward with vertex at <i>x</i> = 3, where <i>y</i> = −9 + 18 = 9. A horizontal line <i>y</i> = <i>c</i> meets the parabola at exactly one point only when it passes through the vertex, so <i>c</i> = 9. Choice A is the <i>x</i>-coordinate of the vertex. Choice B is the coefficient of <i>x</i>. Choice C gives a line that crosses the parabola at two points."
+     "explanation": "Choice D is correct. Setting the expressions equal gives <i>x</i>² − 4<i>x</i> + 7 = 2<i>x</i> + <i>c</i>, or <i>x</i>² − 6<i>x</i> + (7 − <i>c</i>) = 0. The graphs intersect at exactly one point when this equation has exactly one solution, a repeated root. A quadratic <i>x</i>² + <i>b</i><i>x</i> + <i>c</i> with a repeated root has that root at −<i>b</i>/2, so the root is −(−6)/2 = 3. (This happens when <i>c</i> = −2, since then the equation is (<i>x</i> − 3)² = 0.) Choice A is the <i>x</i>-coordinate of the vertex of the parabola, not of the point of tangency. Choice B is the coefficient 6 itself. Choice C is the value of <i>c</i>."
     },
     {
      "id": "math2h-15",
@@ -2569,16 +2569,16 @@
      "type": "mc",
      "domain": "Problem-Solving and Data Analysis",
      "skill": "Probability and conditional probability",
-     "difficulty": "hard",
-     "prompt": "A committee of 2 people will be chosen at random from a group of 5 teachers and 3 parents. What is the probability that both people chosen are teachers?",
+     "difficulty": "medium",
+     "prompt": "A three-digit code is formed by choosing each of its three digits at random from the digits 1, 2, 3, 4, and 5. Digits may be repeated. What is the probability that all three digits of the code are different?",
      "choices": {
-      "A": "5/16",
-      "B": "5/14",
-      "C": "25/64",
-      "D": "5/8"
+      "A": "1/25",
+      "B": "12/25",
+      "C": "13/25",
+      "D": "4/5"
      },
      "answer": "B",
-     "explanation": "Choice B is correct. The probability that the first person chosen is a teacher is 5/8. Given that, 4 of the remaining 7 people are teachers, so the probability that the second is also a teacher is 4/7. The probability that both are teachers is (5/8)(4/7) = 20/56 = 5/14. Choice A results from multiplying 5/8 by 1/2. Choice C treats the choices as independent, as if the same person could be chosen twice: (5/8)². Choice D is the probability that one particular person chosen is a teacher."
+     "explanation": "Choice B is correct. There are 5 × 5 × 5 = 125 equally likely codes. The number of codes with three different digits is 5 × 4 × 3 = 60, since the second digit must differ from the first and the third must differ from both. So the probability is 60/125 = 12/25. Choice A is the probability that all three digits are the same, 5/125. Choice C is the probability that at least two of the digits are the same, 65/125. Choice D is the probability that the second digit differs from the first, ignoring the third digit."
     },
     {
      "id": "math2h-16",
@@ -2587,15 +2587,15 @@
      "domain": "Advanced Math",
      "skill": "Nonlinear functions",
      "difficulty": "hard",
-     "prompt": "The function <i>f</i> is defined by <i>f</i>(<i>x</i>) = (<i>x</i> − <i>k</i>)(<i>x</i> + 3), where <i>k</i> is a constant. The minimum value of <i>f</i>(<i>x</i>) occurs at <i>x</i> = 2.5. What is the value of <i>f</i>(0)?",
+     "prompt": "<i>f</i>(<i>x</i>) = (<i>x</i> − <i>k</i>)(<i>x</i> − 5)<br><br>In the given function, <i>k</i> is a constant and <i>k</i> &lt; 5. In the <i>x</i><i>y</i>-plane, the vertex of the graph of <i>y</i> = <i>f</i>(<i>x</i>) has a <i>y</i>-coordinate of −4. What is the value of <i>k</i>?",
      "choices": {
-      "A": "−24",
-      "B": "−15",
-      "C": "15",
-      "D": "24"
+      "A": "1",
+      "B": "9",
+      "C": "3",
+      "D": "−3"
      },
      "answer": "A",
-     "explanation": "Choice A is correct. The minimum of the parabola occurs halfway between its zeros, <i>k</i> and −3, so (<i>k</i> + (−3))/2 = 2.5, which gives <i>k</i> = 8. Then <i>f</i>(0) = (0 − 8)(0 + 3) = −24. Choice B results from using <i>k</i> = 5. Choice C results from using <i>k</i> = 5 and the wrong sign. Choice D has the wrong sign."
+     "explanation": "Choice A is correct. The zeros of <i>f</i> are <i>k</i> and 5, so the vertex is halfway between them, at <i>x</i> = (<i>k</i> + 5)/2. At that point each factor is half the distance between the zeros, with opposite signs, so the <i>y</i>-coordinate is −((5 − <i>k</i>)/2)². Setting this equal to −4 gives ((5 − <i>k</i>)/2)² = 4, so (5 − <i>k</i>)/2 = 2 (since <i>k</i> &lt; 5) and <i>k</i> = 1. Check: <i>f</i>(<i>x</i>) = (<i>x</i> − 1)(<i>x</i> − 5) has its vertex at (3, −4). Choice B is the solution with <i>k</i> &gt; 5, which is excluded. Choice C is the <i>x</i>-coordinate of the vertex. Choice D results from setting (5 − <i>k</i>)/2 equal to 4, forgetting to square it."
     },
     {
      "id": "math2h-17",
@@ -2617,15 +2617,15 @@
      "domain": "Algebra",
      "skill": "Systems of two linear equations in two variables",
      "difficulty": "hard",
-     "prompt": "<i>k</i><i>x</i> − 3<i>y</i> = 4<br>4<i>x</i> − 5<i>y</i> = 7<br><br>In the given system of equations, <i>k</i> is a constant. For which value of <i>k</i> does the system have no solution?",
+     "prompt": "<i>x</i> + <i>y</i> = 20<br><i>x</i> − <i>y</i> = <i>k</i><br><br>In the given system of equations, <i>k</i> is an integer with 0 &lt; <i>k</i> &lt; 20. For how many values of <i>k</i> are both <i>x</i> and <i>y</i> integers?",
      "choices": {
-      "A": "3/5",
-      "B": "12/5",
-      "C": "20/3",
-      "D": "5"
+      "A": "19",
+      "B": "9",
+      "C": "10",
+      "D": "18"
      },
      "answer": "B",
-     "explanation": "Choice B is correct. The system has no solution when the lines are parallel and distinct. The second line has slope 4/5, and the first has slope <i>k</i>/3, so <i>k</i>/3 = 4/5 and <i>k</i> = 12/5. The lines are distinct because multiplying the second equation by 3/5 gives (12/5)<i>x</i> − 3<i>y</i> = 21/5, whose constant differs from 4. Choice A results from setting <i>k</i>/3 equal to 1/5. Choice C results from setting <i>k</i>/4 equal to 5/3, which compares the coefficients upside down. Choice D results from setting <i>k</i> equal to the coefficient of <i>y</i> in the second equation, ignoring sign."
+     "explanation": "Choice B is correct. Adding the equations gives 2<i>x</i> = 20 + <i>k</i>, so <i>x</i> = (20 + <i>k</i>)/2, and <i>y</i> = 20 − <i>x</i> = (20 − <i>k</i>)/2. Both are integers exactly when <i>k</i> is even. The even integers with 0 &lt; <i>k</i> &lt; 20 are 2, 4, 6, . . . , 18, which is 9 values. Choice A counts every integer from 1 through 19. Choice C counts the even integers from 0 through 18 or from 2 through 20, including an excluded endpoint. Choice D is the greatest even value of <i>k</i>, not the number of values."
     },
     {
      "id": "math2h-19",
@@ -2633,7 +2633,7 @@
      "type": "mc",
      "domain": "Problem-Solving and Data Analysis",
      "skill": "Percentages",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "The number <i>x</i> is 150% of the number <i>y</i>, and <i>y</i> is 40% of the positive number <i>z</i>. The number <i>x</i> is what percent of <i>z</i>?",
      "choices": {
       "A": "40",
@@ -2651,15 +2651,15 @@
      "domain": "Geometry and Trigonometry",
      "skill": "Lines, angles, and triangles",
      "difficulty": "hard",
-     "prompt": "Triangle <i>A</i><i>B</i><i>C</i> is similar to triangle <i>D</i><i>E</i><i>F</i>, where <i>A</i>, <i>B</i>, and <i>C</i> correspond to <i>D</i>, <i>E</i>, and <i>F</i>, respectively. The length of <i>A</i><i>B</i> is 6, the length of <i>D</i><i>E</i> is 15, and the area of triangle <i>A</i><i>B</i><i>C</i> is 24. What is the area of triangle <i>D</i><i>E</i><i>F</i>?",
+     "prompt": "In triangle <i>ABC</i>, point <i>D</i> lies on side <i>AB</i> and point <i>E</i> lies on side <i>AC</i>, and segment <i>DE</i> is parallel to side <i>BC</i>. If <i>AD</i> = 4, <i>DB</i> = 6, and the area of triangle <i>ADE</i> is 8, what is the area of quadrilateral <i>DBCE</i>?",
      "choices": {
-      "A": "60",
-      "B": "96",
-      "C": "150",
-      "D": "375"
+      "A": "50",
+      "B": "12",
+      "C": "42",
+      "D": "20"
      },
      "answer": "C",
-     "explanation": "Choice C is correct. The scale factor from triangle <i>A</i><i>B</i><i>C</i> to triangle <i>D</i><i>E</i><i>F</i> is 15/6 = 2.5. Areas of similar figures scale by the square of the scale factor, so the area of triangle <i>D</i><i>E</i><i>F</i> is 2.5²(24) = 6.25(24) = 150. Choice A multiplies the area by the scale factor instead of its square. Choice B multiplies the area by 4. Choice D multiplies the area by the cube of the scale factor instead of its square."
+     "explanation": "Choice C is correct. Since <i>DE</i> is parallel to <i>BC</i>, triangle <i>ADE</i> is similar to triangle <i>ABC</i>, with a scale factor of <i>AD</i>/<i>AB</i> = 4/10 = 2/5. The ratio of their areas is the square of the scale factor, (2/5)² = 4/25. So the area of triangle <i>ABC</i> is 8 × 25/4 = 50, and the area of quadrilateral <i>DBCE</i> is 50 − 8 = 42. Choice A is the area of triangle <i>ABC</i>, not of the quadrilateral. Choice B results from scaling the area by 6/4 instead of using the square of the ratio of similarity. Choice D results from using the ratio 2/5 instead of its square: 8 × 5/2 = 20."
     },
     {
      "id": "math2h-21",
@@ -2667,7 +2667,7 @@
      "type": "mc",
      "domain": "Advanced Math",
      "skill": "Nonlinear functions",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "The function <i>f</i> is defined by <i>f</i>(<i>x</i>) = 2<sup><i>x</i></sup>. The function <i>g</i> is defined by <i>g</i>(<i>x</i>) = <i>f</i>(<i>x</i> + 2) − 5. What is the <i>y</i>-coordinate of the <i>y</i>-intercept of the graph of <i>y</i> = <i>g</i>(<i>x</i>) in the <i>x</i><i>y</i>-plane?",
      "choices": {
       "A": "−5",
@@ -2683,13 +2683,13 @@
      "number": 22,
      "type": "spr",
      "domain": "Advanced Math",
-     "skill": "Nonlinear equations in one variable and systems of equations in two variables",
-     "difficulty": "hard",
-     "prompt": "The function <i>h</i> is defined by <i>h</i>(<i>x</i>) = |2<i>x</i> − 6| − 4. What is the sum of the <i>x</i>-coordinates of the <i>x</i>-intercepts of the graph of <i>y</i> = <i>h</i>(<i>x</i>) in the <i>x</i><i>y</i>-plane?",
+     "skill": "Equivalent expressions",
+     "difficulty": "medium",
+     "prompt": "If 4<sup><i>x</i></sup> = 9, what is the value of 8<sup><i>x</i></sup>?",
      "answer": [
-      "6"
+      "27"
      ],
-     "explanation": "The correct answer is 6. The <i>x</i>-intercepts occur where |2<i>x</i> − 6| = 4, so 2<i>x</i> − 6 = 4 or 2<i>x</i> − 6 = −4. These give <i>x</i> = 5 and <i>x</i> = 1, and their sum is 6."
+     "explanation": "The correct answer is 27. Since 4<sup><i>x</i></sup> = (2<sup><i>x</i></sup>)², the equation gives (2<sup><i>x</i></sup>)² = 9, so 2<sup><i>x</i></sup> = 3 (2<sup><i>x</i></sup> is positive). Then 8<sup><i>x</i></sup> = (2<sup><i>x</i></sup>)³ = 3³ = 27."
     }
    ],
    "tier": "harder"
