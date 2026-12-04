@@ -302,6 +302,7 @@ function isRight(q,a){if(a===null||a==="")return false;return q.choices?a===q.an
 function finishDrill(){clearInterval(dTick);const res=drill.map((q,i)=>isRight(q,dAns[i])),score=res.filter(Boolean).length,n=drill.length,secs=Math.floor((Date.now()-dStart)/1000);
   const tier=score===n?"gold":score>=n-2?"green":"notyet",tierName={gold:"Gold",green:"Mastered",notyet:"Not yet"}[tier];
   const best=store.get(KEY+"-best",null);if(!best||score>best.score)store.set(KEY+"-best",{score,tier});
+  store.set(KEY+"-last",{at:Date.now(),score,tier});{const d=new Date(),day=d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0"),days=store.get("days",[]);if(!days.includes(day)){days.push(day);store.set("days",days.slice(-400))}}
   const missed=[...new Set(drill.filter((_,i)=>!res[i]).map(q=>q.skill))];
   const msg={gold:"Perfect score. This skill turns gold on your mastery map.",green:`Skill mastered. Look over the ${n-score===1?"question":"questions"} you missed below.`,notyet:"Not yet, and that's fine. Read the explanations below, then retake the drill. The answer choices will be in a new order."}[tier];
   dc.innerHTML=`<div class="ls-result"><div class="ls-medal ${tier}"><span>${score}/${n}</span><small>${tierName}</small></div><div><h3>${tierName}</h3><p>${msg}</p><p class="ls-muted ls-small">Time: ${Math.floor(secs/60)} min ${secs%60} s${missed.length?" · Review: "+missed.join(", "):""}</p></div></div>
