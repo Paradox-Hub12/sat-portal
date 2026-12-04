@@ -460,10 +460,10 @@
       "A": "Similarly,",
       "B": "Instead,",
       "C": "In fact,",
-      "D": "For this reason,"
+      "D": "Nevertheless,"
      },
      "answer": "C",
-     "explanation": "Choice C is the best answer because the final sentence builds on the previous one with a more striking detail: not only can the lungfish breathe air, it can survive for months buried in mud. “In fact” signals this intensification. Choice B is incorrect because surviving in a cocoon is not an alternative to breathing air; it depends on it. Choice A is incorrect because the final sentence doesn’t describe something similar to the lungfish’s air breathing in another animal. Choice D is incorrect because the final sentence isn’t presented as a result of the previous one; it adds a further, more remarkable ability."
+     "explanation": "Choice C is the best answer because the final sentence builds on the previous one with a more striking detail: not only can the lungfish breathe air, it can survive for months buried in mud. “In fact” signals this intensification. Choice B is incorrect because surviving in a cocoon is not an alternative to breathing air; the final sentence adds to that detail rather than replacing it. Choice A is incorrect because the final sentence doesn’t describe something similar to the lungfish’s air breathing in another animal. Choice D is incorrect because “Nevertheless” signals that the final sentence goes against the previous one, but surviving in dried mud is consistent with being able to breathe air."
     },
     {
      "id": "rw1-23",
@@ -1165,7 +1165,7 @@
       "D": "2<i>x</i>² − 13<i>x</i> − 15"
      },
      "answer": "A",
-     "explanation": "Choice A is correct. Multiplying gives 2<i>x</i>(<i>x</i>) + 2<i>x</i>(−5) + 3(<i>x</i>) + 3(−5) = 2<i>x</i>² − 10<i>x</i> + 3<i>x</i> − 15 = 2<i>x</i>² − 7<i>x</i> − 15. Choice C leaves out the two middle terms. Choice D results from subtracting 3<i>x</i> instead of adding it. Choice B results from adding 10<i>x</i> instead of subtracting it."
+     "explanation": "Choice A is correct. Multiplying gives 2<i>x</i>(<i>x</i>) + 2<i>x</i>(−5) + 3(<i>x</i>) + 3(−5) = 2<i>x</i>² − 10<i>x</i> + 3<i>x</i> − 15 = 2<i>x</i>² − 7<i>x</i> − 15. Choice C leaves out the two middle terms. Choice D results from subtracting 3<i>x</i> instead of adding it. Choice B results from switching the signs of both middle terms, as in (2<i>x</i> − 3)(<i>x</i> + 5)."
     },
     {
      "id": "math1-04",

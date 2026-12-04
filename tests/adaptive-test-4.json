@@ -363,7 +363,7 @@
       "D": "were"
      },
      "answer": "C",
-     "explanation": "Choice C is the best answer because the subject is the singular noun “number,” which requires the singular verb “has,” and the present perfect tense fits the phrase “over the past two decades.” Choices B, A, and D are incorrect because they are plural verbs that don’t agree with “number”; choices C and D also don’t form a logical verb with “tripled.”"
+     "explanation": "Choice C is the best answer because the subject is the singular noun “number,” which requires the singular verb “has,” and the present perfect tense fits the phrase “over the past two decades.” Choices B, A, and D are incorrect because they are plural verbs that don’t agree with “number”; choices A and D also don’t form a logical verb with “tripled.”"
     },
     {
      "id": "rw1-17",
@@ -431,11 +431,11 @@
      "choices": {
       "A": "Europe, and",
       "B": "Europe. And,",
-      "C": "Europe:",
+      "C": "Europe and,",
       "D": "Europe,"
      },
      "answer": "A",
-     "explanation": "Choice A is the best answer because a comma followed by “and” correctly joins the two independent clauses. Choice D is incorrect because it creates a comma splice. Choice C is incorrect because what follows doesn’t explain or illustrate the claim that the Silk Road was a network; it adds a new point. Choice B is incorrect because “And” at the start of a sentence shouldn’t be followed by a comma here."
+     "explanation": "Choice A is the best answer because a comma followed by “and” correctly joins the two independent clauses. Choice D is incorrect because it creates a comma splice. Choice C is incorrect because the comma belongs before “and,” not after it; as written, the two independent clauses run together. Choice B is incorrect because “And” at the start of a sentence shouldn’t be followed by a comma here."
     },
     {
      "id": "rw1-21",
@@ -1084,7 +1084,7 @@
       "A": "Mary Anning lived in Lyme Regis, England, from 1799 to 1847.",
       "B": "Mary Anning was not allowed to join the Geological Society of London.",
       "C": "Mary Anning was a fossil collector in England in the early 1800s.",
-      "D": "Fossil collector Mary Anning found the first complete plesiosaur skeleton and, with her brother, the first ichthyosaur skeleton recognized by scientists."
+      "D": "Fossil collector Mary Anning found the first complete plesiosaur skeleton and, with her brother, the first complete ichthyosaur skeleton recognized by scientists."
      },
      "answer": "D",
      "explanation": "Choice D is the best answer because it highlights two of Anning’s important discoveries. Choice B is incorrect because it describes an obstacle she faced, not her achievements. Choices A and C are incorrect because they give background information without describing what she accomplished."
@@ -1266,7 +1266,7 @@
      "domain": "Information and Ideas",
      "skill": "Central Ideas and Details",
      "difficulty": "hard",
-     "passage": "The following text is from George Eliot’s 1861 novel <i>Silas Marner</i>. Silas, a weaver who lives alone, has been saving the gold coins he earns.\n\nHe began to think it was conscious of him, as his loom was, and he would on no account have exchanged those coins, which had become his familiars, for other coins with unknown faces. He handled them, he counted them, till their form and colour were like the satisfaction of a thirst to him; but it was only in the night, when his work was done, that he drew them out to enjoy their companionship.",
+     "passage": "The following text is from George Eliot’s 1861 novel <i>Silas Marner</i>. Silas, a weaver who lives alone, has been saving the gold coins he earns.\n\nHe began to think it [the gold] was conscious of him, as his loom was, and he would on no account have exchanged those coins, which had become his familiars, for other coins with unknown faces. He handled them, he counted them, till their form and colour were like the satisfaction of a thirst to him; but it was only in the night, when his work was done, that he drew them out to enjoy their companionship.",
      "prompt": "Based on the text, how does Silas regard his coins?",
      "choices": {
       "A": "He treats them almost as familiar companions rather than as interchangeable units of money.",
@@ -1424,7 +1424,7 @@
      "domain": "Standard English Conventions",
      "skill": "Form, Structure, and Sense",
      "difficulty": "hard",
-     "passage": "The series of essays that the naturalist published in a regional newspaper during the 1930s, together with the hand-drawn maps that accompanied ______ a detailed record of wetlands that have since been drained for farmland.",
+     "passage": "The series of essays that the naturalist published in a regional newspaper during the 1930s, together with the hand-drawn maps that accompanied each of ______ a detailed record of wetlands that have since been drained for farmland.",
      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
      "choices": {
       "A": "it, provide",
@@ -1433,7 +1433,7 @@
       "D": "them, provide"
      },
      "answer": "B",
-     "explanation": "Choice B is the best answer because the pronoun refers to the plural “essays” that the maps accompanied, so “them” is correct, and the verb’s subject is the singular “series.” A phrase beginning with “together with” doesn’t make a subject plural, so the singular verb “provides” is required. Choice D is incorrect because the plural verb “provide” doesn’t agree with “series.” Choice C is incorrect because the maps accompanied the essays, not a single essay, and “it” doesn’t clearly refer to the essays. Choice A is incorrect because it has the wrong pronoun and a plural verb."
+     "explanation": "Choice B is the best answer because the pronoun refers to the plural “essays” that the maps accompanied, so “them” is correct, and the verb’s subject is the singular “series.” A phrase beginning with “together with” doesn’t make a subject plural, so the singular verb “provides” is required. Choice D is incorrect because the plural verb “provide” doesn’t agree with “series.” Choice C is incorrect because “each of” must be followed by a plural pronoun; “each of it” isn’t standard. Choice A is incorrect because it has the same pronoun error and a plural verb."
     },
     {
      "id": "rw2h-16",
@@ -1523,7 +1523,7 @@
       "D": ", including"
      },
      "answer": "D",
-     "explanation": "Choice D is the best answer because the phrase “including an architect, a structural engineer, and a historian of public parks” interrupts the main clause, and it must be set off with commas on both sides. The comma after “parks” closes the phrase, so a comma is needed to open it. Choice C is incorrect because it creates a second main verb with no conjunction, leaving “disagreed” without a clear role. Choices A and B are incorrect because a phrase that opens with a dash must close with a dash, not a comma; choice B also inserts a full clause that doesn’t fit the sentence."
+     "explanation": "Choice D is the best answer because the phrase “including an architect, a structural engineer, and a historian of public parks” interrupts the main clause, and it must be set off with commas on both sides. The comma after “parks” closes the phrase, so a comma is needed to open it. Choice C is incorrect because it creates a second main verb with no conjunction, leaving “disagreed” without a clear role. Choices A and B are incorrect because a phrase that opens with a dash must close with a dash, not a comma; choice A also inserts a full clause that doesn’t fit the sentence."
     },
     {
      "id": "rw2h-21",
@@ -1704,7 +1704,7 @@
       "D": "3<i>x</i>² − 4<i>x</i>"
      },
      "answer": "A",
-     "explanation": "Choice A is correct. Distributing gives 3<i>x</i>² − 12<i>x</i>, and adding 2<i>x</i> gives 3<i>x</i>² − 10<i>x</i>. Choice B results from subtracting 2<i>x</i> instead of adding it. Choice C results from combining 2<i>x</i> with 3<i>x</i>². Choice D results from distributing 3<i>x</i> only to <i>x</i> and not to −4, then ignoring 2<i>x</i>."
+     "explanation": "Choice A is correct. Distributing gives 3<i>x</i>² − 12<i>x</i>, and adding 2<i>x</i> gives 3<i>x</i>² − 10<i>x</i>. Choice B results from subtracting 2<i>x</i> instead of adding it. Choice C results from combining 2<i>x</i> with 3<i>x</i>². Choice D results from multiplying −4 by <i>x</i> instead of by 3<i>x</i> and then ignoring 2<i>x</i>."
     },
     {
      "id": "math1-04",
@@ -1866,7 +1866,7 @@
       "D": "133"
      },
      "answer": "C",
-     "explanation": "Choice C is correct. The maximum occurs at <i>t</i> = −64/(2 × −16) = 2. Then <i>h</i>(2) = −64 + 128 + 5 = 69. Choice A is the initial height. Choice B is the coefficient of <i>t</i>. Choice D results from adding 64 instead of subtracting it."
+     "explanation": "Choice C is correct. The maximum occurs at <i>t</i> = −64/(2 × −16) = 2. Then <i>h</i>(2) = −64 + 128 + 5 = 69. Choice A is the initial height. Choice B is the coefficient of <i>t</i>. Choice D results from leaving out the −16<i>t</i>² term when finding <i>h</i>(2): 128 + 5 = 133."
     },
     {
      "id": "math1-14",
@@ -2391,7 +2391,7 @@
       "D": "10"
      },
      "answer": "B",
-     "explanation": "Choice B is correct. The printer prints 24<i>t</i> pages in the first <i>t</i> minutes and 30(18 − <i>t</i>) pages in the remaining time, so 24<i>t</i> + 30(18 − <i>t</i>) = 500. This gives 540 − 6<i>t</i> = 500, so 6<i>t</i> = 40 and <i>t</i> = 20/3. Choice D results from setting 30<i>t</i> + 24(18 − <i>t</i>) = 500 and making a calculation error. Choices A and C may result from calculation errors, such as using a total of 17 or 19 minutes."
+     "explanation": "Choice B is correct. The printer prints 24<i>t</i> pages in the first <i>t</i> minutes and 30(18 − <i>t</i>) pages in the remaining time, so 24<i>t</i> + 30(18 − <i>t</i>) = 500. This gives 540 − 6<i>t</i> = 500, so 6<i>t</i> = 40 and <i>t</i> = 20/3. Choice D results from setting 30<i>t</i> + 24(18 − <i>t</i>) = 500 and making a calculation error. Choices A and C may result from calculation errors."
     },
     {
      "id": "math2h-02",
@@ -2408,7 +2408,7 @@
       "D": "8"
      },
      "answer": "C",
-     "explanation": "Choice C is correct. If the <i>y</i>-intercept is (0, <i>b</i>), the <i>x</i>-intercept is (2<i>b</i>, 0), so the slope is (0 − <i>b</i>)/(2<i>b</i> − 0) = −1/2. The line is <i>y</i> = −(1/2)<i>x</i> + <i>b</i>. Substituting (−2, 5) gives 5 = 1 + <i>b</i>, so <i>b</i> = 4. Choice D is the <i>x</i>-coordinate of the <i>x</i>-intercept. Choice B may result from a calculation error. Choice A results from a sign error in the slope."
+     "explanation": "Choice C is correct. If the <i>y</i>-intercept is (0, <i>b</i>), the <i>x</i>-intercept is (2<i>b</i>, 0), so the slope is (0 − <i>b</i>)/(2<i>b</i> − 0) = −1/2. The line is <i>y</i> = −(1/2)<i>x</i> + <i>b</i>. Substituting (−2, 5) gives 5 = 1 + <i>b</i>, so <i>b</i> = 4. Choice D is the <i>x</i>-coordinate of the <i>x</i>-intercept. Choice B may result from a calculation error. Choice A has the correct size but the wrong sign."
     },
     {
      "id": "math2h-03",
@@ -2536,7 +2536,7 @@
       "D": "13"
      },
      "answer": "A",
-     "explanation": "Choice A is correct. Since 6<i>x</i>² = (3<i>x</i>)(2<i>x</i>) and −28 = (4)(−7), the other factor is 2<i>x</i> − 7. Expanding (3<i>x</i> + 4)(2<i>x</i> − 7) gives 6<i>x</i>² − 21<i>x</i> + 8<i>x</i> − 28 = 6<i>x</i>² − 13<i>x</i> − 28, so <i>b</i> = −13. Choice D has the wrong sign, which may result from using 2<i>x</i> + 7 as the other factor. Choices B and C may result from calculation errors in expanding."
+     "explanation": "Choice A is correct. Since 6<i>x</i>² = (3<i>x</i>)(2<i>x</i>) and −28 = (4)(−7), the other factor is 2<i>x</i> − 7. Expanding (3<i>x</i> + 4)(2<i>x</i> − 7) gives 6<i>x</i>² − 21<i>x</i> + 8<i>x</i> − 28 = 6<i>x</i>² − 13<i>x</i> − 28, so <i>b</i> = −13. Choice D has the wrong sign; it is the value of <i>b</i> if the factors were (3<i>x</i> − 4)(2<i>x</i> + 7). Choices B and C may result from calculation errors in expanding."
     },
     {
      "id": "math2h-11",

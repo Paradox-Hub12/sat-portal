@@ -115,7 +115,7 @@
       "D": "It explains why customers continue to ask for Ines’s grandfather."
      },
      "answer": "C",
-     "explanation": "Choice C is the best answer because the underlined sentence shows Ines continuing to use her grandfather’s loupe and being unable to use her own. Along with her copying his “careful style” on the tickets, this detail suggests that her attachment to him shapes her daily work. Choice B is incorrect because the sentence says she has her own loupe, so she isn’t missing tools. Choice D is incorrect because the sentence doesn’t explain the customers’ behavior; they ask for him because he ran the shop. Choice A is incorrect because nothing suggests Ines plans to sell the shop; the watches are always ready on time."
+     "explanation": "Choice C is the best answer because the underlined sentence shows that Ines has left her grandfather’s loupe where he left it and can’t yet bring herself to use her own. Along with her copying his “careful style” on the tickets, this detail suggests that her attachment to him shapes her daily work. Choice B is incorrect because the sentence says she has her own loupe, so she isn’t missing tools. Choice D is incorrect because the sentence doesn’t explain the customers’ behavior; they ask for him because he ran the shop. Choice A is incorrect because nothing suggests Ines plans to sell the shop; the watches are always ready on time."
     },
     {
      "id": "rw1-07",
@@ -1181,7 +1181,7 @@
       "D": "2<i>x</i>² − 3<i>x</i>"
      },
      "answer": "B",
-     "explanation": "Choice B is correct. Distributing 4<i>x</i> gives 4<i>x</i>² − 12<i>x</i>, and subtracting 2<i>x</i>² gives 4<i>x</i>² − 2<i>x</i>² − 12<i>x</i> = 2<i>x</i>² − 12<i>x</i>. Choice D results from multiplying only the first term of <i>x</i> − 3 by 4<i>x</i>. Choice A results from adding 2<i>x</i>² instead of subtracting it. Choice C results from multiplying −3 by 4 instead of by 4<i>x</i>."
+     "explanation": "Choice B is correct. Distributing 4<i>x</i> gives 4<i>x</i>² − 12<i>x</i>, and subtracting 2<i>x</i>² gives 4<i>x</i>² − 2<i>x</i>² − 12<i>x</i> = 2<i>x</i>² − 12<i>x</i>. Choice D results from multiplying −3 by <i>x</i> instead of by 4<i>x</i>. Choice A results from adding 2<i>x</i>² instead of subtracting it. Choice C results from multiplying −3 by 4 instead of by 4<i>x</i>."
     },
     {
      "id": "math1-05",
@@ -1390,7 +1390,7 @@
       "D": "14"
      },
      "answer": "C",
-     "explanation": "Choice C is correct. Taking the square root of both sides gives <i>x</i> − 3 = 7 or <i>x</i> − 3 = −7, so <i>x</i> = 10 or <i>x</i> = −4. The sum of the solutions is 10 + (−4) = 6. Choices B and A are each only one of the solutions. Choice D is the sum of 7 and 7, which results from treating ±7 as the solutions instead of adding 3 to each."
+     "explanation": "Choice C is correct. Taking the square root of both sides gives <i>x</i> − 3 = 7 or <i>x</i> − 3 = −7, so <i>x</i> = 10 or <i>x</i> = −4. The sum of the solutions is 10 + (−4) = 6. Choices B and A are each only one of the solutions. Choice D results from adding 7 and 7, the two square roots without their signs, instead of finding the solutions."
     },
     {
      "id": "math1-16",
@@ -1484,7 +1484,7 @@
       "D": "(<i>x</i> − 3)/(<i>x</i> + 2)"
      },
      "answer": "A",
-     "explanation": "Choice A is correct. The numerator factors as (<i>x</i> − 3)(<i>x</i> + 3), and the denominator factors as (<i>x</i> + 3)(<i>x</i> − 2). Canceling the common factor <i>x</i> + 3 gives (<i>x</i> − 3)/(<i>x</i> − 2). Choice C results from canceling the wrong factors. Choice B results from canceling <i>x</i>² and then dividing −9 by −6. Choice D has the wrong sign in the denominator, which results from factoring <i>x</i>² + <i>x</i> − 6 as (<i>x</i> − 3)(<i>x</i> + 2)."
+     "explanation": "Choice A is correct. The numerator factors as (<i>x</i> − 3)(<i>x</i> + 3), and the denominator factors as (<i>x</i> + 3)(<i>x</i> − 2). Canceling the common factor <i>x</i> + 3 gives (<i>x</i> − 3)/(<i>x</i> − 2). Choice C results from canceling the wrong factors. Choice B results from canceling <i>x</i>² and then dividing −9 by −6. Choice D results from factoring <i>x</i>² + <i>x</i> − 6 incorrectly as (<i>x</i> + 3)(<i>x</i> + 2) and then canceling <i>x</i> + 3."
     },
     {
      "id": "math1-22",

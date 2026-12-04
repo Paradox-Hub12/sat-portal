@@ -709,7 +709,7 @@ function qv(q,t){
   const o=t&&t.ord&&t.ord[q.id]; if(!o||!q.c) return q;
   const k=q.id+":"+o.join(""); if(_qv[k]) return _qv[k];
   const map=i=>L[o.indexOf(i)];
-  const e=q.e.replace(/\b(Choices? )([A-D](?:(?:, and |, | and | or )[A-D])*)\b/g,(m,w,list)=>w+list.replace(/[A-D]/g,x=>map(L.indexOf(x))));
+  const e=q.e.replace(/\b([Cc]hoices? )([A-D](?:(?:, and |, | and | or )[A-D])*)\b/g,(m,w,list)=>w+list.replace(/[A-D]/g,x=>map(L.indexOf(x))));
   return _qv[k]={...q, c:o.map(i=>q.c[i]), a:o.indexOf(q.a), e};
 }
 function makeOrder(ft, prev){

@@ -2160,7 +2160,7 @@
       "D": "5<i>x</i>² − 13<i>x</i>"
      },
      "answer": "C",
-     "explanation": "Choice C is correct. Distributing 5 gives 5<i>x</i>² − 10<i>x</i>, and adding 3<i>x</i> gives 5<i>x</i>² − 7<i>x</i>. Choice A results from multiplying only the first term by 5, giving 5<i>x</i>² − 2<i>x</i> + 3<i>x</i>. Choice B results from multiplying only the first term by 5 and then adding the <i>x</i>-terms incorrectly. Choice D results from subtracting 3<i>x</i> instead of adding it."
+     "explanation": "Choice C is correct. Distributing 5 gives 5<i>x</i>² − 10<i>x</i>, and adding 3<i>x</i> gives 5<i>x</i>² − 7<i>x</i>. Choice B results from multiplying only the first term by 5, giving 5<i>x</i>² − 2<i>x</i> + 3<i>x</i>. Choice A may result from a sign error. Choice D results from subtracting 3<i>x</i> instead of adding it."
     },
     {
      "id": "math2e-08",
@@ -2471,7 +2471,7 @@
       "D": "4π"
      },
      "answer": "D",
-     "explanation": "Choice D is correct. An inscribed angle has half the measure of the arc it intercepts, so minor arc <i>AC</i> measures 2(40°) = 80°. The circumference of the circle is 2π(9) = 18π centimeters, so the length of the arc is (80/360)(18π) = 4π centimeters. Choice B uses an arc of 40°, the measure of the inscribed angle, instead of 80°. Choice C uses the diameter, 18, instead of the circumference, 18π, in a way that doubles the answer: (80/360)(36π) = 8π. Choice A is the circumference of the whole circle."
+     "explanation": "Choice D is correct. An inscribed angle has half the measure of the arc it intercepts, so minor arc <i>AC</i> measures 2(40°) = 80°. The circumference of the circle is 2π(9) = 18π centimeters, so the length of the arc is (80/360)(18π) = 4π centimeters. Choice B uses an arc of 40°, the measure of the inscribed angle, instead of 80°. Choice C uses the diameter, 18, as the radius, which doubles the answer: (80/360)(2π · 18) = 8π. Choice A is the circumference of the whole circle."
     },
     {
      "id": "math2h-05",
@@ -2580,7 +2580,7 @@
       "D": "8"
      },
      "answer": "A",
-     "explanation": "Choice A is correct. If class B has <i>n</i> students, the total of all scores is 20(78) + 86<i>n</i> = 1,560 + 86<i>n</i>, and this total also equals 81(20 + <i>n</i>) = 1,620 + 81<i>n</i>. Setting these equal gives 5<i>n</i> = 60, so <i>n</i> = 12. Choice D results from dividing 60 by the difference 86 − 78 = 8, which leaves out the combined mean. Choice B results from dividing 60 by 4. Choice C assumes class B is the same size as class A, which would make the combined mean 82, not 81."
+     "explanation": "Choice A is correct. If class B has <i>n</i> students, the total of all scores is 20(78) + 86<i>n</i> = 1,560 + 86<i>n</i>, and this total also equals 81(20 + <i>n</i>) = 1,620 + 81<i>n</i>. Setting these equal gives 5<i>n</i> = 60, so <i>n</i> = 12. Choice D is the difference between the two class means, 86 − 78, not a number of students. Choice B results from dividing 60 by 4. Choice C assumes class B is the same size as class A, which would make the combined mean 82, not 81."
     },
     {
      "id": "math2h-12",

@@ -308,7 +308,7 @@
      "domain": "Information and Ideas",
      "skill": "Inferences",
      "difficulty": "hard",
-     "passage": "The fat-tailed dwarf lemur of Madagascar is the only primate known to hibernate for long periods; it can spend up to seven months curled inside a tree hole, living off fat stored in its tail. Most hibernating mammals live where winters are very cold, but winters in western Madagascar are mild, with daytime temperatures that can exceed 30°C. Those months, however, fall in the dry season, when the fruits and flowers the lemur eats become very scarce. These observations suggest that ______",
+     "passage": "The fat-tailed dwarf lemur of Madagascar was the first primate found to hibernate for long periods; it can spend up to seven months curled inside a tree hole, living off fat stored in its tail. Most hibernating mammals live where winters are very cold, but winters in western Madagascar are mild, with daytime temperatures that can exceed 30°C. Those months, however, fall in the dry season, when the fruits and flowers the lemur eats become very scarce. These observations suggest that ______",
      "prompt": "Which choice most logically completes the text?",
      "choices": {
       "A": "the lemur’s hibernation is mainly a response to a shortage of food rather than to cold.",
@@ -1463,16 +1463,16 @@
      "domain": "Standard English Conventions",
      "skill": "Boundaries",
      "difficulty": "hard",
-     "passage": "The pistol shrimp snaps its oversized claw shut so quickly that it creates a bubble—one that, for an instant, may reach temperatures of several thousand ______ collapses with a crack loud enough to stun small fish.",
+     "passage": "When the pistol shrimp snaps its oversized claw shut, the bubble it creates—a pocket of vapor that, for an instant, may reach temperatures of several thousand ______ collapses with a crack loud enough to stun small fish.",
      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
      "choices": {
-      "A": "degrees—that",
-      "B": "degrees that",
-      "C": "degrees; that",
-      "D": "degrees, that"
+      "A": "degrees—",
+      "B": "degrees",
+      "C": "degrees;",
+      "D": "degrees,"
      },
      "answer": "A",
-     "explanation": "Choice A is the best answer because the phrase “one that, for an instant, may reach temperatures of several thousand degrees” is a supplementary element that begins with a dash, so it must end with a matching dash before the sentence continues with “that collapses.” Choice D is incorrect because a supplementary element that begins with a dash can’t end with a comma. Choice C is incorrect because a semicolon can’t be used to close a supplementary element. Choice B is incorrect because leaving out punctuation fails to close the element, making it seem that the temperatures collapse."
+     "explanation": "Choice A is the best answer because the phrase “a pocket of vapor that, for an instant, may reach temperatures of several thousand degrees” is a supplementary element that begins with a dash, so it must end with a matching dash before the main clause continues: “the bubble it creates . . . collapses.” Choice D is incorrect because a supplementary element that begins with a dash can’t end with a comma. Choice C is incorrect because a semicolon can’t be used to close a supplementary element. Choice B is incorrect because leaving out punctuation fails to close the element, making it seem that the degrees collapse."
     },
     {
      "id": "rw2h-19",
@@ -1740,7 +1740,7 @@
       "D": "18"
      },
      "answer": "B",
-     "explanation": "Choice B is correct. Substituting 150 for <i>B</i> gives 150 = 500 − 35<i>w</i>, so 35<i>w</i> = 350 and <i>w</i> = 10. Choice A is approximately the number of weeks until the balance reaches $0. Choice D results from adding 150 to 500 instead of subtracting it and rounding. Choice C is the amount withdrawn each week."
+     "explanation": "Choice B is correct. Substituting 150 for <i>B</i> gives 150 = 500 − 35<i>w</i>, so 35<i>w</i> = 350 and <i>w</i> = 10. Choice A is approximately the number of weeks until the balance reaches $0. Choice D results from adding 150 to 500 instead of subtracting it and dropping the decimal part of 650/35 ≈ 18.6. Choice C is the amount withdrawn each week."
     },
     {
      "id": "math1-07",
@@ -2239,7 +2239,7 @@
       "D": "<i>x</i><sup>6</sup>"
      },
      "answer": "D",
-     "explanation": "Choice D is correct. Multiplying powers with the same base adds the exponents, so <i>x</i><sup>5</sup> · <i>x</i><sup>3</sup> = <i>x</i><sup>8</sup>, and dividing subtracts them, so <i>x</i><sup>8</sup>/<i>x</i><sup>2</sup> = <i>x</i><sup>6</sup>. Choice A results from subtracting 3 instead of adding it. Choice B results from adding all three exponents. Choice C results from multiplying 5 and 3 and then subtracting 2."
+     "explanation": "Choice D is correct. Multiplying powers with the same base adds the exponents, so <i>x</i><sup>5</sup> · <i>x</i><sup>3</sup> = <i>x</i><sup>8</sup>, and dividing subtracts them, so <i>x</i><sup>8</sup>/<i>x</i><sup>2</sup> = <i>x</i><sup>6</sup>. Choice A results from subtracting 3 instead of adding it and adding 2 instead of subtracting it. Choice B results from adding all three exponents. Choice C results from multiplying 5 and 3 and then subtracting 2."
     },
     {
      "id": "math2e-16",

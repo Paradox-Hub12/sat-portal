@@ -452,10 +452,10 @@
       "A": "still, historians",
       "B": "still. Historians",
       "C": "still historians",
-      "D": "still, and historians"
+      "D": "still and, historians"
      },
      "answer": "B",
-     "explanation": "Choice B is the best answer because it uses a period to correctly separate two independent clauses: “A common explanation is that…while keeping still” and “historians note, though, that…also played a role.” Choice A is incorrect because joining two independent clauses with only a comma creates a comma splice. Choice C is incorrect because joining the clauses with no punctuation creates a run-on sentence. Choice D is incorrect because “and” suggests the second clause simply adds to the first, when in fact it challenges it, and the resulting sentence would be extremely long and unclear."
+     "explanation": "Choice B is the best answer because it uses a period to correctly separate two independent clauses: “A common explanation is that…while keeping still” and “historians note, though, that…also played a role.” Choice A is incorrect because joining two independent clauses with only a comma creates a comma splice. Choice C is incorrect because joining the clauses with no punctuation creates a run-on sentence. Choice D is incorrect because the comma after “and” separates the conjunction from the clause it introduces, and the two independent clauses are left joined without the comma that should come before “and.”"
     },
     {
      "id": "rw1-22",

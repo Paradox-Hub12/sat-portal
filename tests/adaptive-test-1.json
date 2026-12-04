@@ -52,7 +52,7 @@
       "D": "anonymous"
      },
      "answer": "A",
-     "explanation": "Choice A is the best answer because the text lists inventions in very different areas (firefighting, traffic control, and sewing) that “had little in common except their creator.” This context shows that Morgan was “versatile,” or able to work successfully in many different fields. Choice C is incorrect because nothing suggests Morgan was “reluctant,” or unwilling; he produced several successful inventions. Choice D is incorrect because the text names Morgan and credits him with the inventions, so he was not “anonymous.” Choice B is incorrect because creating several useful inventions suggests skill, not that Morgan was “careless.”"
+     "explanation": "Choice A is the best answer because the text lists inventions in very different areas (firefighting, traffic control, and hair care) that “had little in common except their creator.” This context shows that Morgan was “versatile,” or able to work successfully in many different fields. Choice C is incorrect because nothing suggests Morgan was “reluctant,” or unwilling; he produced several successful inventions. Choice D is incorrect because the text names Morgan and credits him with the inventions, so he was not “anonymous.” Choice B is incorrect because creating several useful inventions suggests skill, not that Morgan was “careless.”"
     },
     {
      "id": "rw1-03",
@@ -2260,7 +2260,7 @@
       "D": "23"
      },
      "answer": "C",
-     "explanation": "Choice C is correct. If <i>b</i> is the number of boxes, then 70 + 40<i>b</i> ≤ 900, so 40<i>b</i> ≤ 830 and <i>b</i> ≤ 20.75. The number of boxes must be a whole number, so the greatest possible value is 20. Choice A rounds 20.75 up, which would put the total weight at 70 + 40(21) = 910 kilograms, over the limit. Choice B results from ignoring the operator’s weight: 900 ÷ 40 = 22.5. Choice D results from adding the operator’s weight instead of subtracting it."
+     "explanation": "Choice C is correct. If <i>b</i> is the number of boxes, then 70 + 40<i>b</i> ≤ 900, so 40<i>b</i> ≤ 830 and <i>b</i> ≤ 20.75. The number of boxes must be a whole number, so the greatest possible value is 20. Choice A rounds 20.75 up, which would put the total weight at 70 + 40(21) = 910 kilograms, over the limit. Choice B results from ignoring the operator’s weight: 900 ÷ 40 = 22.5. Choice D results from ignoring the operator’s weight and rounding 22.5 up."
     },
     {
      "id": "math2e-14",

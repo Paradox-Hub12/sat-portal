@@ -332,7 +332,7 @@
       "D": "have been"
      },
      "answer": "C",
-     "explanation": "Choice C is the best answer because the singular subject “complex” requires a singular verb, and the past tense “was” fits the description of the twelfth century. Choices B and A are incorrect because they are plural verbs, and choice C is also in the present tense. Choice D is incorrect because it is a plural verb and doesn’t fit the completed past action."
+     "explanation": "Choice C is the best answer because the singular subject “complex” requires a singular verb, and the past tense “was” fits the description of the twelfth century. Choices B and A are incorrect because they are plural verbs, and choice A is also in the present tense. Choice D is incorrect because it is a plural verb and doesn’t fit the completed past action."
     },
     {
      "id": "rw1-16",
@@ -1214,7 +1214,7 @@
       "D": "20"
      },
      "answer": "B",
-     "explanation": "Choice B is correct. The printer prints 18 pages per 45 seconds, or 0.4 page per second. Printing 300 pages takes 300/0.4 = 750 seconds, and 750/60 = 12.5 minutes. Choice A results from dividing 18 · 45 by 60 and using that as the number of minutes per 300 pages. Choice C results from rounding the rate to 20 pages per minute. Choice D results from using 15 pages per minute."
+     "explanation": "Choice B is correct. The printer prints 18 pages per 45 seconds, or 0.4 page per second. Printing 300 pages takes 300/0.4 = 750 seconds, and 750/60 = 12.5 minutes. Choice A may result from a calculation error with the units. Choice C results from rounding the rate to 20 pages per minute. Choice D results from using 15 pages per minute."
     },
     {
      "id": "math1-08",

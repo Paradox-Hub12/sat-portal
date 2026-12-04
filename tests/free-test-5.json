@@ -388,16 +388,16 @@
      "domain": "Standard English Conventions",
      "skill": "Boundaries",
      "difficulty": "hard",
-     "passage": "Surveys of the vaquita, a small porpoise found only in the shallow waters at the northern end of the Gulf of California, suggest that fewer than a dozen individuals ______ an estimate that makes it the world’s most endangered marine mammal.",
+     "passage": "Surveys of the vaquita, a small porpoise found only in the shallow waters at the northern end of the Gulf of California, suggest that fewer than a dozen individuals ______ estimate that makes it the world’s most endangered marine mammal.",
      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
      "choices": {
-      "A": "survive;",
-      "B": "survive,",
-      "C": "survive",
-      "D": "survive:"
+      "A": "survive; an",
+      "B": "survive, an",
+      "C": "survive an",
+      "D": "survive. An"
      },
      "answer": "B",
-     "explanation": "Choice B is the best answer because “an estimate that makes it the world’s most endangered marine mammal” is a phrase that renames the preceding clause’s claim, and a comma correctly separates such a supplementary phrase from the main clause. Choice A is incorrect because a semicolon must be followed by an independent clause, and “an estimate that makes it . . .” isn’t one. Choice C is incorrect because some punctuation is needed to separate the supplementary phrase from the clause it comments on. Choice D is incorrect because, although a colon can introduce an explanation, the phrase doesn’t explain or illustrate the survival estimate; it comments on what the estimate means, and the sentence reads as though the estimate were being defined."
+     "explanation": "Choice B is the best answer because “an estimate that makes it the world’s most endangered marine mammal” is a phrase that renames the preceding clause’s claim, and a comma correctly separates such a supplementary phrase from the main clause. Choice A is incorrect because a semicolon must be followed by an independent clause, and “an estimate that makes it . . .” isn’t one. Choice C is incorrect because without punctuation “survive an estimate” reads as though the porpoises survive the estimate. Choice D is incorrect because the period leaves “An estimate that makes it . . .” as a sentence fragment with no main verb."
     },
     {
      "id": "rw1-21",
@@ -1054,7 +1054,7 @@
      "choices": {
       "A": "Found in 1950 near the Semliki River, the Ishango bone is a baboon leg bone whose surface is marked with groups of carved notches arranged in columns.",
       "B": "The Ishango bone, which is roughly 20,000 years old, was found in what is now the Democratic Republic of the Congo.",
-      "C": "Roughly 20,000 years old, the notched Ishango bone may be one of the earliest known counting tools—or, as some researchers suggest, a record of the Moon’s phases.",
+      "C": "Roughly 20,000 years old, the notched Ishango bone may have served as a tally for counting—or, as other researchers suggest, a record of the Moon’s phases.",
       "D": "Some researchers think the notches on the Ishango bone were used for counting, while others think they record phases of the Moon."
      },
      "answer": "C",
@@ -1228,7 +1228,7 @@
       "D": "4<i>x</i><sup>4</sup>"
      },
      "answer": "D",
-     "explanation": "Choice D is correct. Raising each factor to the 2/3 power gives 8<sup>2/3</sup> · (<i>x</i><sup>6</sup>)<sup>2/3</sup>. Since 8<sup>1/3</sup> = 2, 8<sup>2/3</sup> = 4, and (<i>x</i><sup>6</sup>)<sup>2/3</sup> = <i>x</i><sup>6 · 2/3</sup> = <i>x</i><sup>4</sup>. Choice C results from dividing the exponent 6 by 2/3 instead of multiplying. Choice B results from squaring 8 and then taking the square root instead of the cube root. Choice A results from multiplying 8 by 2/3 and then by 3, instead of raising 8 to the 2/3 power."
+     "explanation": "Choice D is correct. Raising each factor to the 2/3 power gives 8<sup>2/3</sup> · (<i>x</i><sup>6</sup>)<sup>2/3</sup>. Since 8<sup>1/3</sup> = 2, 8<sup>2/3</sup> = 4, and (<i>x</i><sup>6</sup>)<sup>2/3</sup> = <i>x</i><sup>6 · 2/3</sup> = <i>x</i><sup>4</sup>. Choice C results from dividing the exponent 6 by 2/3 instead of multiplying. Choice B results from multiplying 8 by 2 instead of raising 8 to the 2/3 power. Choice A results from multiplying 8 by 2/3 instead of raising 8 to the 2/3 power."
     },
     {
      "id": "math1-10",
@@ -1651,7 +1651,7 @@
       "D": "4<i>k</i> − 12"
      },
      "answer": "A",
-     "explanation": "Choice A is correct. Distributing gives 3<i>x</i> − 6<i>k</i> = 12 − 2<i>k</i> + 2<i>x</i>. Subtracting 2<i>x</i> from both sides and adding 6<i>k</i> to both sides gives <i>x</i> = 12 + 4<i>k</i>. Choice B results from distributing −2(<i>k</i> − <i>x</i>) as +2<i>k</i> + 2<i>x</i>. Choice C results from subtracting 6<i>k</i> instead of adding it. Choice D results from a sign error with the constant 12."
+     "explanation": "Choice A is correct. Distributing gives 3<i>x</i> − 6<i>k</i> = 12 − 2<i>k</i> + 2<i>x</i>. Subtracting 2<i>x</i> from both sides and adding 6<i>k</i> to both sides gives <i>x</i> = 12 + 4<i>k</i>. Choice B results from distributing −2(<i>k</i> − <i>x</i>) as +2<i>k</i> + 2<i>x</i>. Choice C has the sign of the <i>k</i>-term reversed. Choice D results from a sign error with the constant 12."
     },
     {
      "id": "math2-14",
