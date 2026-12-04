@@ -640,17 +640,17 @@
      "type": "mc",
      "domain": "Craft and Structure",
      "skill": "Text Structure and Purpose",
-     "difficulty": "hard",
-     "passage": "In the early 1900s, Henrietta Leavitt was hired at the Harvard College Observatory to catalog stars on photographic plates, work considered routine and paid accordingly. While studying a type of star whose brightness rises and falls in a regular cycle, she noticed that brighter stars of this type had longer cycles. Because a star’s true brightness could now be worked out from its cycle, astronomers could compare it with how bright the star appears from Earth and calculate its distance. Within two decades, this method allowed Edwin Hubble to show that the universe extends far beyond our galaxy.",
+     "difficulty": "medium",
+     "passage": "Most eighteenth-century European scholars assumed that Earth was at most a few thousand years old. In 1788, the Scottish naturalist James Hutton examined a cliff at Siccar Point where nearly vertical layers of rock were capped by nearly horizontal ones. Such an arrangement, he reasoned, could form only if the lower layers had been deposited, buried, tilted, raised, and worn away before the upper layers were laid down on top of them—a sequence requiring an almost unimaginable span of time. Hutton’s argument attracted few followers in his lifetime, but in the 1830s the geologist Charles Lyell made it central to his widely read <i>Principles of Geology</i>, a book that the young Charles Darwin carried with him on his voyage aboard the <i>Beagle</i>.",
      "prompt": "Which choice best describes the overall structure of the text?",
      "choices": {
-      "A": "It describes a discovery made during work regarded as routine and then traces how that discovery made later advances possible.",
-      "B": "It presents a puzzle about why some stars change in brightness and then offers Leavitt’s explanation for it.",
-      "C": "It contrasts Leavitt’s approach to studying stars with Hubble’s and argues that Hubble deserves less credit than he received.",
-      "D": "It explains how Leavitt developed a method for measuring distances and then describes why other astronomers rejected it."
+      "A": "It presents a widely held assumption, describes how one observer’s reasoning about a particular site challenged it, and then traces how that challenge eventually gained influence.",
+      "B": "It describes two competing explanations of a rock formation and explains why one of them was rejected.",
+      "C": "It summarizes a scientific book and then explains how that book shaped the career of one of its readers.",
+      "D": "It presents a geological discovery and then describes evidence that later led scientists to revise it."
      },
      "answer": "A",
-     "explanation": "Choice A is the best answer because the text first describes Leavitt’s discovery while doing cataloging work “considered routine” and then explains how the discovery let astronomers calculate distances and, eventually, allowed Hubble’s finding. Choice D is incorrect because the text doesn’t say that other astronomers rejected the method; it says Hubble used it. Choice C is incorrect because the text doesn’t compare the two astronomers’ approaches or argue about credit. Choice B is incorrect because the text doesn’t explain why the stars change in brightness; it describes a relationship between their brightness and their cycles."
+     "explanation": "Choice A is the best answer because the text begins with the assumption that Earth was young, then describes Hutton’s reasoning about Siccar Point, which implied a vast age, and ends by explaining how Lyell spread the idea to readers such as Darwin. Choice B is incorrect because only Hutton’s explanation of the formation is presented. Choice C is incorrect because Lyell’s book appears only at the end, and the text doesn’t summarize it or describe Darwin’s career. Choice D is incorrect because the text describes Hutton’s idea gaining acceptance, not being revised."
     },
     {
      "id": "rw2-06",
@@ -766,47 +766,42 @@
      "type": "mc",
      "domain": "Information and Ideas",
      "skill": "Command of Evidence: Quantitative",
-     "difficulty": "hard",
-     "passage": "Ecologists planted oak seedlings on a hillside and protected each seedling with one of three types of shelter, leaving some unprotected for comparison. After two years, they recorded the percentage of seedlings that survived and their average height. One ecologist concluded that the mesh shelter offered the best balance of survival and growth, since ______",
+     "difficulty": "easy",
+     "passage": "An agronomist compared three varieties of barley over several seasons. She claims that variety Z is a poor choice for farmers in years of normal rainfall but the best choice of the three in drought years.",
      "table": {
-      "title": "Oak Seedlings After Two Years (hypothetical data)",
+      "title": "Average Barley Yield, in Metric Tons per Hectare (hypothetical data)",
       "headers": [
-       "Shelter type",
-       "Survival (%)",
-       "Average height (cm)"
+       "Variety",
+       "Normal-rainfall years",
+       "Drought years"
       ],
       "rows": [
        [
-        "None",
-        "38",
-        "41"
+        "X",
+        "5.1",
+        "1.9"
        ],
        [
-        "Mesh shelter",
-        "81",
-        "64"
+        "Y",
+        "4.8",
+        "2.3"
        ],
        [
-        "Solid plastic tube",
-        "86",
-        "52"
-       ],
-       [
-        "Wooden stakes only",
-        "47",
-        "45"
+        "Z",
+        "4.2",
+        "3.0"
        ]
       ]
      },
-     "prompt": "Which choice most effectively uses data from the table to complete the statement?",
+     "prompt": "Which choice most effectively uses data from the table to support the agronomist’s claim?",
      "choices": {
-      "A": "seedlings with mesh shelters had a survival rate of 81%, more than twice that of unprotected seedlings.",
-      "B": "seedlings with mesh shelters survived at nearly the same rate as those in solid plastic tubes but grew to an average of 64 cm, taller than seedlings with any other treatment.",
-      "C": "seedlings protected only by wooden stakes grew to an average height of 45 cm, slightly taller than unprotected seedlings.",
-      "D": "seedlings in solid plastic tubes had the highest survival rate, 86%."
+      "A": "In drought years, variety Z yielded 3.0 metric tons per hectare, compared with 2.3 for variety Y.",
+      "B": "Variety Z had the lowest average yield of the three in normal-rainfall years (4.2 metric tons per hectare) but the highest in drought years (3.0).",
+      "C": "Variety Y yielded more than variety X in drought years but less than variety X in normal-rainfall years.",
+      "D": "All three varieties yielded less in drought years than in normal-rainfall years."
      },
      "answer": "B",
-     "explanation": "Choice B is the best answer because it addresses both survival and growth: mesh-sheltered seedlings survived at 81%, close to the 86% for plastic tubes, and grew taller (64 cm) than seedlings with any other treatment. This supports the claim that the mesh shelter offered the best balance. Choice D is incorrect because it points to the plastic tube, not the mesh shelter, and it ignores growth. Choice A is incorrect because it compares the mesh shelter only with no shelter and only in terms of survival, so it doesn’t show a balance of survival and growth. Choice C is incorrect because it doesn’t mention the mesh shelter at all."
+     "explanation": "Choice B is the best answer because it addresses both parts of the claim: variety Z had the lowest yield in normal years and the highest yield in drought years. Choice A is incorrect because it supports only the drought-year part of the claim, and it compares variety Z with only one other variety. Choice C is incorrect because it compares varieties X and Y without mentioning variety Z. Choice D is incorrect because although it is true, it says nothing about how variety Z compares with the others."
     },
     {
      "id": "rw2-13",
@@ -814,52 +809,42 @@
      "type": "mc",
      "domain": "Information and Ideas",
      "skill": "Command of Evidence: Quantitative",
-     "difficulty": "hard",
-     "passage": "A linguist surveyed adults in a bilingual town about which language they mainly use in different settings. The linguist claims that the town’s residents tend to use Language X in more formal or official settings and Language Y in more personal ones.",
+     "difficulty": "medium",
+     "passage": "To encourage healthier choices, a café moved its bowl of fresh fruit from a back shelf to a spot beside the register on alternating weeks for two months and recorded fruit sales at different times of day. The café’s manager concluded that moving the fruit increased sales at every time of day but made by far the greatest difference in the morning.",
      "table": {
-      "title": "Main Language Used, by Setting (% of adults surveyed, hypothetical data)",
+      "title": "Average Pieces of Fruit Sold per Day (hypothetical data)",
       "headers": [
-       "Setting",
-       "Language X",
-       "Language Y",
-       "Both equally"
+       "Time of day",
+       "Fruit beside register",
+       "Fruit on back shelf"
       ],
       "rows": [
        [
-        "At home",
-        "22",
-        "68",
-        "10"
-       ],
-       [
-        "With friends",
-        "31",
-        "57",
-        "12"
-       ],
-       [
-        "At work",
+        "Morning",
         "64",
-        "24",
-        "12"
+        "30"
        ],
        [
-        "With government offices",
-        "79",
-        "9",
-        "12"
+        "Afternoon",
+        "41",
+        "33"
+       ],
+       [
+        "Evening",
+        "22",
+        "20"
        ]
       ]
      },
-     "prompt": "Which choice best describes data from the table that support the linguist’s claim?",
+     "prompt": "Which choice best describes data from the table that support the manager’s conclusion?",
      "choices": {
-      "A": "Most adults reported mainly using Language X at work and with government offices, but most reported mainly using Language Y at home and with friends.",
-      "B": "In every setting, 12% or fewer of adults reported using both languages equally.",
-      "C": "More adults reported mainly using Language Y with friends (57%) than mainly using Language X at work (64%).",
-      "D": "Language Y was used mainly by 68% of adults at home, the highest percentage for Language Y in any setting."
+      "A": "With the fruit beside the register, sales were higher at every time of day, and the morning increase (34 pieces) was more than four times as large as the afternoon increase (8 pieces) and far larger than the evening increase (2 pieces).",
+      "B": "More fruit was sold in the morning than in the afternoon or evening, whether the fruit was beside the register or on the back shelf.",
+      "C": "With the fruit beside the register, the café sold 64 pieces of fruit per day in the morning.",
+      "D": "With the fruit on the back shelf, the café sold 30 pieces of fruit per day in the morning and 20 in the evening."
      },
      "answer": "A",
-     "explanation": "Choice A is the best answer because it shows that Language X was the main language for most adults in the formal settings (64% at work and 79% with government offices), while Language Y was the main language for most adults in the personal settings (68% at home and 57% with friends). Choice B is incorrect because the share using both languages equally doesn’t show which language is used where. Choice C is incorrect because it misreads the table, since 57% is less than 64%, and it compares two different settings without addressing the pattern. Choice D is incorrect because it describes only one setting and so can’t show a contrast between formal and personal settings."
+     "explanation": "Choice A is the best answer because it shows both parts of the conclusion: sales rose at every time of day when the fruit was moved, and the rise was much larger in the morning (64 − 30 = 34) than in the afternoon (41 − 33 = 8) or evening (22 − 20 = 2). Choice B is incorrect because it compares times of day without comparing the two locations, so it doesn’t show the effect of moving the fruit. Choice C is incorrect because it gives a single value without the comparison needed to show an increase. Choice D is incorrect because it describes sales only when the fruit was on the back shelf."
     },
     {
      "id": "rw2-14",
@@ -867,17 +852,17 @@
      "type": "mc",
      "domain": "Information and Ideas",
      "skill": "Inferences",
-     "difficulty": "hard",
-     "passage": "When the 5,300-year-old body of a man, now called Ötzi, was found in a glacier in the Alps in 1991, many researchers assumed that he had died in autumn, when herders traditionally brought animals down from high pastures. Later, scientists examined pollen preserved in his intestines, which would have been swallowed with food or water shortly before his death. Much of it came from the hop-hornbeam, a tree that releases its pollen only in spring and early summer. Because pollen is broken down quickly in the digestive tract, the scientists concluded that ______",
+     "difficulty": "medium",
+     "passage": "The ridges of a human fingerprint grow farther apart as a person grows, until adulthood, so the average distance between ridges in a print can indicate roughly how old the person who left it was. Archaeologists examined fingerprints preserved on hundreds of small clay figurines from an ancient village. The prints had been pressed into the clay while it was still soft, on surfaces that could have been touched only while the figurines were being shaped, and most of them had ridges spaced much more closely than those of adults. The archaeologists concluded that ______",
      "prompt": "Which choice most logically completes the text?",
      "choices": {
-      "A": "the hop-hornbeam tree was more common in the Alps 5,300 years ago than it is today.",
-      "B": "herders in Ötzi’s time did not bring their animals down from high pastures.",
-      "C": "Ötzi probably ate hop-hornbeam seeds as a regular part of his diet.",
-      "D": "Ötzi most likely died in spring or early summer rather than in autumn."
+      "A": "adults made the figurines, which children later handled and played with.",
+      "B": "the figurines were made over a much shorter period than archaeologists had previously assumed.",
+      "C": "ridge spacing cannot reliably distinguish the prints of adolescents from those of adults.",
+      "D": "many of the figurines were probably made by children or adolescents rather than by adults."
      },
      "answer": "D",
-     "explanation": "Choice D is the best answer because the pollen came mostly from a tree that releases pollen only in spring and early summer, and because pollen breaks down quickly in the digestive tract, the pollen must have been swallowed recently. Together these facts suggest that Ötzi died in spring or early summer, not in autumn as some had assumed. Choice C is incorrect because the text discusses pollen, not seeds, and the pollen’s timing, not his diet. Choice B is incorrect because the evidence concerns when Ötzi died, not herding practices. Choice A is incorrect because the text gives no information comparing how common the tree was then and now."
+     "explanation": "Choice D is the best answer because closely spaced ridges indicate that the people who left the prints were not yet adults, and the prints were made while the clay was soft, on surfaces touched only during shaping, so those people were the ones shaping the figurines. Choice A is incorrect because the prints were left during shaping, not by later handling of the finished, hardened figurines. Choice B is incorrect because the text gives no information about how long the figurines took to make. Choice C is incorrect because the text says ridge spacing changes until adulthood, which is what allows the prints to be distinguished from adults’ prints."
     },
     {
      "id": "rw2-15",
@@ -921,17 +906,17 @@
      "type": "mc",
      "domain": "Standard English Conventions",
      "skill": "Form, Structure, and Sense",
-     "difficulty": "hard",
-     "passage": "Trained as a chemist at the College of Hawaii, ______ In the early twentieth century, the main treatment for the disease was an oil that was painful to inject and hard for the body to absorb; her method turned it into a form that could be injected effectively, and it was used for decades.",
+     "difficulty": "medium",
+     "passage": "Engineers still debate how the bridge’s builders managed to raise its central arch without modern cranes. Neither the original construction drawings nor the chief engineer’s surviving notebook ______ the method used, and the few contemporary newspaper accounts describe the finished bridge rather than the work.",
      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
      "choices": {
-      "A": "Alice Ball developed an injectable treatment for leprosy while she was still in her early twenties.",
-      "B": "an injectable treatment for leprosy was developed by Alice Ball while she was still in her early twenties.",
-      "C": "Alice Ball, still in her early twenties, whose injectable treatment for leprosy was developed in the 1910s.",
-      "D": "while still in her early twenties, Alice Ball’s injectable treatment for leprosy was developed."
+      "A": "explains",
+      "B": "explain",
+      "C": "have explained",
+      "D": "are explaining"
      },
      "answer": "A",
-     "explanation": "Choice A is the best answer because the introductory phrase “Trained as a chemist at the College of Hawaii” describes a person, and Choice A places that person, “Alice Ball,” immediately after the phrase as the subject of a complete sentence. Choice B is incorrect because it makes the phrase seem to describe “an injectable treatment,” which wasn’t trained as a chemist. Choice C is incorrect because it lacks a main verb, so it doesn’t form a complete sentence. Choice D is incorrect because it makes the phrase seem to describe “Alice Ball’s injectable treatment” rather than Ball herself."
+     "explanation": "Choice A is the best answer because when two subjects are joined by “neither . . . nor,” the verb agrees with the nearer subject. Here the nearer subject is the singular noun “notebook,” so the singular verb “explains” is needed. Choice B is incorrect because “explain” is plural and would agree with “drawings,” which is not the nearer subject. Choice C is incorrect because “have explained” is plural. Choice D is incorrect because “are explaining” is plural."
     },
     {
      "id": "rw2-18",
@@ -1029,17 +1014,17 @@
      "type": "mc",
      "domain": "Expression of Ideas",
      "skill": "Transitions",
-     "difficulty": "hard",
-     "passage": "When a science museum opened an interactive exhibit on climate, attendance in its first month was the highest the museum had ever recorded, and visitors rated the exhibit as highly enjoyable. ______ when researchers questioned visitors as they left, most could recall little of the science the exhibit had been designed to teach.",
+     "difficulty": "easy",
+     "passage": "After several summer storms overwhelmed its drains, the city set a goal of keeping more rainwater out of its sewer system without the expense of building larger pipes. ______ it began offering homeowners rebates for replacing paved driveways with permeable paving stones and for planting rain gardens, shallow beds of plants that soak up runoff from roofs.",
      "prompt": "Which choice completes the text with the most logical transition?",
      "choices": {
-      "A": "In other words,",
-      "B": "As a result,",
-      "C": "Indeed,",
-      "D": "Even so,"
+      "A": "By contrast,",
+      "B": "In other words,",
+      "C": "Nevertheless,",
+      "D": "To that end,"
      },
      "answer": "D",
-     "explanation": "Choice D is the best answer because the last sentence describes something unexpected given the first: although the exhibit was popular and enjoyable, visitors learned little from it. “Even so” signals this kind of contrast with what came before. Choice C is incorrect because “Indeed” introduces support for or emphasis of a previous point, but poor recall doesn’t support the exhibit’s success. Choice B is incorrect because the text doesn’t suggest that the high attendance or enjoyment caused visitors to remember little. Choice A is incorrect because the last sentence doesn’t restate the first; it adds a contrasting finding."
+     "explanation": "Choice D is the best answer because the rebates are a means the city adopted to reach the goal stated in the previous sentence. “To that end” signals that what follows is done in order to achieve what was just described. Choice A is incorrect because the rebates don’t contrast with the goal; they serve it. Choice B is incorrect because the final sentence doesn’t restate the goal; it describes an action taken to meet it. Choice C is incorrect because nothing in the first sentence would make offering the rebates unexpected."
     },
     {
      "id": "rw2-24",
@@ -1047,17 +1032,17 @@
      "type": "mc",
      "domain": "Expression of Ideas",
      "skill": "Transitions",
-     "difficulty": "hard",
-     "passage": "In her 1925 doctoral thesis, astronomer Cecilia Payne showed that stars are made mostly of hydrogen and helium, a conclusion that contradicted the accepted view that stars had roughly the same makeup as Earth. Henry Norris Russell, a leading astronomer who reviewed her work, persuaded her to describe the result as “almost certainly not real.” ______ four years later, Russell himself reached the same conclusion by other methods and published it.",
+     "difficulty": "medium",
+     "passage": "When the International Whaling Commission voted in 1982 to pause commercial whaling, it did not formally prohibit the practice. Instead, it set the number of whales of each species that its member nations could hunt commercially each year at zero. ______ commercial whaling became off-limits for those nations, even though no outright ban had been adopted.",
      "prompt": "Which choice completes the text with the most logical transition?",
      "choices": {
-      "A": "Specifically,",
-      "B": "Accordingly,",
-      "C": "Ironically,",
-      "D": "Moreover,"
+      "A": "Conversely,",
+      "B": "Similarly,",
+      "C": "In effect,",
+      "D": "For example,"
      },
      "answer": "C",
-     "explanation": "Choice C is the best answer because it is unexpected that the same astronomer who persuaded Payne to call her result “almost certainly not real” would later reach and publish that very conclusion. “Ironically” signals that an outcome is the opposite of what one would expect. Choice B is incorrect because Russell’s later conclusion doesn’t follow from his having doubted Payne. Choice D is incorrect because “Moreover” adds a point that supports the previous one, but Russell’s conclusion reverses his earlier position. Choice A is incorrect because the last sentence doesn’t give a specific detail about Russell’s earlier advice."
+     "explanation": "Choice C is the best answer because a quota of zero doesn’t formally ban whaling but has the same practical result as a ban. “In effect” signals that what follows describes the practical result of what came before. Choice A is incorrect because the final sentence doesn’t present an opposite situation. Choice B is incorrect because the final sentence doesn’t describe something similar to the quota; it describes the quota’s consequence. Choice D is incorrect because the final sentence isn’t an example of the zero quota."
     },
     {
      "id": "rw2-25",
@@ -1083,17 +1068,17 @@
      "type": "mc",
      "domain": "Expression of Ideas",
      "skill": "Rhetorical Synthesis",
-     "difficulty": "hard",
-     "passage": "While researching a topic, a student has taken the following notes:\n• Patsy Takemoto Mink (1927–2002) was a politician from Hawaii.\n• In 1964, she became the first woman of color elected to the US Congress.\n• She was a coauthor of Title IX, a 1972 law that bans discrimination based on sex in schools and colleges that receive federal funding.\n• Title IX greatly expanded opportunities for girls and women in school sports.\n• After Mink’s death in 2002, Congress renamed the law the Patsy T. Mink Equal Opportunity in Education Act.",
-     "prompt": "The student wants to explain how Congress honored Mink’s work on Title IX. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+     "difficulty": "medium",
+     "passage": "While researching a topic, a student has taken the following notes:\n• Gertrude Ederle was an American competitive swimmer.\n• On August 6, 1926, she swam across the English Channel from France to England.\n• She was the first woman to complete the swim.\n• Her time of 14 hours and 39 minutes beat the fastest time by any man up to that point by nearly two hours.\n• More than a million people attended a parade in her honor in New York City.",
+     "prompt": "The student wants to explain the significance of Ederle’s swim to an audience unfamiliar with her. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
      "choices": {
-      "A": "Patsy Mink, a politician from Hawaii, coauthored a law banning sex-based discrimination in schools that receive federal funding.",
-      "B": "In 1964, Patsy Mink became the first woman of color elected to Congress, and in 1972 she coauthored Title IX.",
-      "C": "Title IX, which Patsy Mink coauthored, was renamed the Patsy T. Mink Equal Opportunity in Education Act after her death in 2002.",
-      "D": "Title IX, a 1972 law coauthored by Patsy Mink, greatly expanded opportunities for girls and women in school sports."
+      "A": "Ederle’s swim across the English Channel took 14 hours and 39 minutes, nearly two hours faster than any man had done it.",
+      "B": "More than a million people attended a parade in New York City to honor Gertrude Ederle.",
+      "C": "In 1926, American swimmer Gertrude Ederle became the first woman to swim across the English Channel, finishing nearly two hours faster than any man had.",
+      "D": "On August 6, 1926, Gertrude Ederle swam across the English Channel from France to England."
      },
      "answer": "C",
-     "explanation": "Choice C is the best answer because it explains that after Mink’s death, Congress renamed Title IX, the law she coauthored, in her honor. Choice B is incorrect because it describes Mink’s achievements without explaining how Congress honored her. Choice D is incorrect because it describes the law’s effects rather than how Congress honored Mink. Choice A is incorrect because it describes the law Mink coauthored but not the honor Congress gave her."
+     "explanation": "Choice C is the best answer because it identifies Ederle for an unfamiliar audience (an American swimmer) and explains why her swim mattered: she was the first woman to complete it, and she beat every man’s time. Choice A is incorrect because it doesn’t say who Ederle was and leaves out that she was the first woman to make the swim. Choice B is incorrect because it describes how she was honored but doesn’t say what she did. Choice D is incorrect because it describes the swim without explaining its significance."
     },
     {
      "id": "rw2-27",
@@ -1502,7 +1487,7 @@
      "type": "mc",
      "domain": "Advanced Math",
      "skill": "Equivalent expressions",
-     "difficulty": "medium",
+     "difficulty": "easy",
      "prompt": "Which expression is equivalent to (2<i>x</i><sup>3</sup>)<sup>2</sup> · 3<i>x</i>?",
      "choices": {
       "A": "12<i>x</i><sup>6</sup>",
@@ -1519,7 +1504,7 @@
      "type": "spr",
      "domain": "Problem-Solving and Data Analysis",
      "skill": "Inference from sample statistics and margin of error",
-     "difficulty": "medium",
+     "difficulty": "easy",
      "prompt": "In a random sample of 400 registered voters in a city, 52% said they support a new library tax. Based on this sample, what is the best estimate of the number of the city’s 25,000 registered voters who support the tax?",
      "answer": [
       "13000"
@@ -1532,7 +1517,7 @@
      "type": "mc",
      "domain": "Algebra",
      "skill": "Linear functions",
-     "difficulty": "medium",
+     "difficulty": "easy",
      "prompt": "The total cost <i>C</i>, in dollars, to park in a garage for <i>h</i> hours is given by <i>C</i> = 2.5<i>h</i> + 6. What is the best interpretation of 2.5 in this context?",
      "choices": {
       "A": "The total cost to park for one hour",
@@ -1631,7 +1616,7 @@
      "type": "mc",
      "domain": "Geometry and Trigonometry",
      "skill": "Right triangles and trigonometry",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "In right triangle <i>ABC</i>, angle <i>C</i> is a right angle, tan <i>A</i> = 5/12, and <i>AB</i> = 39. What is the length of side <i>BC</i>?",
      "choices": {
       "A": "36",
@@ -1648,7 +1633,7 @@
      "type": "mc",
      "domain": "Algebra",
      "skill": "Linear equations in one variable",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "5(<i>x</i> + <i>c</i>) − 2<i>x</i> = 3<i>x</i> + 20<br><br>In the given equation, <i>c</i> is a constant. If the equation has infinitely many solutions, what is the value of <i>c</i>?",
      "choices": {
       "A": "4",
@@ -1665,7 +1650,7 @@
      "type": "mc",
      "domain": "Advanced Math",
      "skill": "Nonlinear equations in one variable",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "If <i>x</i> &gt; 0 and <i>x</i>² − 2<i>x</i> = 15, what is the value of <i>x</i>² + 2<i>x</i>?",
      "choices": {
       "A": "15",
@@ -1682,7 +1667,7 @@
      "type": "spr",
      "domain": "Advanced Math",
      "skill": "Quadratic functions",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "The function <i>f</i> is defined by <i>f</i>(<i>x</i>) = <i>ax</i>² + 12<i>x</i> + <i>c</i>, where <i>a</i> and <i>c</i> are constants. The graph of <i>y</i> = <i>f</i>(<i>x</i>) in the <i>xy</i>-plane has its vertex at (−2, −9). What is the value of <i>c</i>?",
      "answer": [
       "3"
@@ -1695,7 +1680,7 @@
      "type": "mc",
      "domain": "Algebra",
      "skill": "Linear equations in two variables",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "In the <i>xy</i>-plane, line ℓ passes through the point (1, 4) and is perpendicular to the line with equation 3<i>x</i> − 2<i>y</i> = 6. What is the <i>y</i>-coordinate of the <i>y</i>-intercept of line ℓ?",
      "choices": {
       "A": "11/2",
@@ -1713,11 +1698,11 @@
      "domain": "Problem-Solving and Data Analysis",
      "skill": "Percentages",
      "difficulty": "hard",
-     "prompt": "A store’s sales in March were 25% greater than its sales in February. Its sales in April were 20% less than its sales in March. If the store’s sales in April were $18,000, what were the store’s sales, in dollars, in February?",
+     "prompt": "The original price of an item is a whole number of dollars from $10 to $100, inclusive. After the price is decreased by 15%, the new price is also a whole number of dollars. How many different original prices are possible?",
      "answer": [
-      "18000"
+      "5"
      ],
-     "explanation": "The correct answer is 18,000. If February’s sales were <i>s</i> dollars, then March’s sales were 1.25<i>s</i> and April’s sales were 0.80(1.25<i>s</i>) = 1.00<i>s</i> = <i>s</i>. So February’s sales equal April’s sales, $18,000."
+     "explanation": "The correct answer is 5. If the original price is <i>p</i> dollars, the new price is 0.85<i>p</i> = (17/20)<i>p</i> dollars. Since 17 and 20 have no common factor, (17/20)<i>p</i> is a whole number exactly when <i>p</i> is a multiple of 20. The multiples of 20 from 10 to 100, inclusive, are 20, 40, 60, 80, and 100, so there are 5 possible original prices. For example, $60 decreased by 15% is $51."
     },
     {
      "id": "math2-16",
@@ -1726,15 +1711,15 @@
      "domain": "Advanced Math",
      "skill": "Nonlinear equations in one variable",
      "difficulty": "hard",
-     "prompt": "<i>y</i> = <i>x</i>² − 4<i>x</i> + 7<br><i>y</i> = 2<i>x</i> + <i>c</i><br><br>In the given system of equations, <i>c</i> is a constant. For what value of <i>c</i> does the system have exactly one real solution?",
+     "prompt": "(<i>x</i>² − 4)² = <i>x</i>² − 4<br><br>How many real solutions does the given equation have?",
      "choices": {
-      "A": "7",
-      "B": "−7",
-      "C": "−2",
-      "D": "2"
+      "A": "2",
+      "B": "3",
+      "C": "4",
+      "D": "1"
      },
      "answer": "C",
-     "explanation": "Choice C is correct. Setting the expressions for <i>y</i> equal gives <i>x</i>² − 4<i>x</i> + 7 = 2<i>x</i> + <i>c</i>, or <i>x</i>² − 6<i>x</i> + (7 − <i>c</i>) = 0. The system has exactly one solution when this equation has exactly one solution, which happens when its discriminant is 0: (−6)² − 4(1)(7 − <i>c</i>) = 0. This gives 36 − 28 + 4<i>c</i> = 0, so <i>c</i> = −2. Choice B is the opposite of the constant term of the quadratic. Choice D results from a sign error when solving 8 + 4<i>c</i> = 0. Choice A is the constant term of the quadratic, which would give 36 − 0 = 36 &gt; 0 and two solutions."
+     "explanation": "Choice C is correct. Let <i>u</i> = <i>x</i>² − 4. Then <i>u</i>² = <i>u</i>, or <i>u</i>(<i>u</i> − 1) = 0, so <i>u</i> = 0 or <i>u</i> = 1. If <i>x</i>² − 4 = 0, then <i>x</i> = 2 or −2. If <i>x</i>² − 4 = 1, then <i>x</i> = √5 or −√5. So there are 4 real solutions. Choice A results from dividing both sides by <i>x</i>² − 4, which loses the solutions 2 and −2. Choice B miscounts the solutions of one of the two cases. Choice D counts only one solution of one case."
     },
     {
      "id": "math2-17",
@@ -1743,11 +1728,11 @@
      "domain": "Geometry and Trigonometry",
      "skill": "Circles",
      "difficulty": "hard",
-     "prompt": "In a circle with center <i>O</i>, chord <i>AB</i> has length 16. The distance from <i>O</i> to chord <i>AB</i> is 6. The area of the circle is <i>k</i>π square units. What is the value of <i>k</i>?",
+     "prompt": "Points <i>A</i>, <i>B</i>, and <i>C</i> lie on a circle with center <i>O</i>, and point <i>C</i> lies on major arc <i>AB</i>. The measure of angle <i>ACB</i> is 35°. What is the measure, in degrees, of angle <i>OAB</i>?",
      "answer": [
-      "100"
+      "55"
      ],
-     "explanation": "The correct answer is 100. The perpendicular segment from the center of a circle to a chord bisects the chord, so it forms a right triangle with legs 6 and 16/2 = 8 and a hypotenuse equal to the radius. The radius is √(6² + 8²) = √100 = 10, so the area of the circle is π(10)² = 100π, and <i>k</i> = 100."
+     "explanation": "The correct answer is 55. Angle <i>ACB</i> is an inscribed angle that intercepts minor arc <i>AB</i>, so the central angle <i>AOB</i> that intercepts the same arc measures 2(35°) = 70°. Triangle <i>AOB</i> is isosceles because <i>OA</i> and <i>OB</i> are radii, so its base angles <i>OAB</i> and <i>OBA</i> are equal, and each measures (180° − 70°)/2 = 55°."
     },
     {
      "id": "math2-18",
@@ -1756,15 +1741,15 @@
      "domain": "Algebra",
      "skill": "Linear inequalities",
      "difficulty": "hard",
-     "prompt": "<i>y</i> &gt; 2<i>x</i> − 3<br><i>x</i> + <i>y</i> &lt; 4<br><br>Which point (<i>x</i>, <i>y</i>) is a solution to the given system of inequalities?",
+     "prompt": "<i>x</i> &gt; 0<br><i>y</i> &gt; 0<br>2<i>x</i> + 3<i>y</i> &lt; 12<br><br>How many points (<i>x</i>, <i>y</i>) with integer coordinates satisfy the given system of inequalities?",
      "choices": {
-      "A": "(3, 2)",
-      "B": "(2, 0)",
-      "C": "(−1, 6)",
-      "D": "(0, 3)"
+      "A": "6",
+      "B": "8",
+      "C": "9",
+      "D": "7"
      },
      "answer": "D",
-     "explanation": "Choice D is correct. For (0, 3), the first inequality gives 3 &gt; 2(0) − 3, or 3 &gt; −3, which is true, and the second gives 0 + 3 &lt; 4, which is true. Choice A is incorrect because 2 &gt; 2(3) − 3 = 3 is false. Choice C is incorrect because −1 + 6 = 5 is not less than 4. Choice B is incorrect because 0 &gt; 2(2) − 3 = 1 is false."
+     "explanation": "Choice D is correct. Both coordinates must be positive integers. If <i>y</i> = 1, then 2<i>x</i> &lt; 9, so <i>x</i> = 1, 2, 3, or 4 (4 points). If <i>y</i> = 2, then 2<i>x</i> &lt; 6, so <i>x</i> = 1 or 2 (2 points). If <i>y</i> = 3, then 2<i>x</i> &lt; 3, so <i>x</i> = 1 (1 point). If <i>y</i> ≥ 4, then 3<i>y</i> ≥ 12, so there are no points. The total is 4 + 2 + 1 = 7. Choice A leaves out one point, such as (4, 1). Choice B includes a point on the boundary line, such as (3, 2), where 2<i>x</i> + 3<i>y</i> = 12. Choice C includes points such as (6, 0) or (0, 4) on the boundary or axes."
     },
     {
      "id": "math2-19",
@@ -1772,33 +1757,33 @@
      "type": "mc",
      "domain": "Advanced Math",
      "skill": "Exponential functions",
-     "difficulty": "hard",
-     "prompt": "9<sup><i>x</i> + 1</sup> = 27<sup><i>x</i> − 1</sup><br><br>What value of <i>x</i> is the solution to the given equation?",
+     "difficulty": "medium",
+     "prompt": "The amount in account A, in dollars, <i>t</i> years after it was opened is 1,000(1.05)<sup><i>t</i></sup>. The amount in account B, in dollars, <i>t</i> years after it was opened is 800(1.08)<sup><i>t</i></sup>. The accounts were opened at the same time. After how many whole years will the amount in account B first be greater than the amount in account A?",
      "choices": {
-      "A": "5",
-      "B": "−5",
-      "C": "2",
-      "D": "4"
+      "A": "8",
+      "B": "7",
+      "C": "9",
+      "D": "10"
      },
      "answer": "A",
-     "explanation": "Choice A is correct. Writing both sides as powers of 3 gives 3<sup>2(<i>x</i> + 1)</sup> = 3<sup>3(<i>x</i> − 1)</sup>, so 2<i>x</i> + 2 = 3<i>x</i> − 3 and <i>x</i> = 5. Choice B results from a sign error when solving 2<i>x</i> + 2 = 3<i>x</i> − 3. Choice C results from multiplying only the <i>x</i> terms by the exponents: 2<i>x</i> + 1 = 3<i>x</i> − 1 gives <i>x</i> = 2. Choice D results from distributing incorrectly, as 2<i>x</i> + 1 = 3<i>x</i> − 3."
+     "explanation": "Choice A is correct. Account B exceeds account A when 800(1.08)<sup><i>t</i></sup> &gt; 1,000(1.05)<sup><i>t</i></sup>, or (1.08/1.05)<sup><i>t</i></sup> &gt; 1.25. Evaluating at whole numbers: after 7 years, B has about $1,371.06 and A has about $1,407.10; after 8 years, B has about $1,480.74 and A has about $1,477.46. So B first exceeds A after 8 years. Choice B is incorrect because after 7 years A still has more. Choice C is a later year at which B has more, but not the first. Choice D may result from comparing only the growth rates, 8% − 5% = 3%, and estimating."
     },
     {
      "id": "math2-20",
      "number": 20,
      "type": "mc",
      "domain": "Problem-Solving and Data Analysis",
-     "skill": "Inference from sample statistics and margin of error",
+     "skill": "One-variable data: distributions and measures of center and spread",
      "difficulty": "hard",
-     "prompt": "A researcher selected a random sample of 500 adults from a city and found that 38% of the sample said they would use a proposed bike-share program. The associated margin of error is 4 percentage points. Which of the following is the most appropriate conclusion?",
+     "prompt": "A list of 7 different positive integers has a median of 10 and a mean of 12. What is the least possible value of the greatest integer in the list?",
      "choices": {
-      "A": "Exactly 38% of adults in the city would use the program.",
-      "B": "Between 34% and 42% of adults in every neighborhood of the city would use the program.",
-      "C": "It is plausible that between 34% and 42% of adults in the entire country would use the program.",
-      "D": "It is plausible that between 34% and 42% of adults in the city would use the program."
+      "A": "16",
+      "B": "17",
+      "C": "19",
+      "D": "18"
      },
      "answer": "D",
-     "explanation": "Choice D is correct. The margin of error means that the true percentage of adults in the city who would use the program is plausibly within 4 percentage points of the sample estimate, between 38% − 4% = 34% and 38% + 4% = 42%. Choice A is incorrect because a sample estimate has uncertainty and isn’t exact. Choice B is incorrect because the estimate applies to the city as a whole, not to each neighborhood. Choice C is incorrect because the sample was drawn from one city, so it can’t be generalized to the whole country."
+     "explanation": "Choice D is correct. The sum of the integers is 7 × 12 = 84, and the middle (fourth) integer is 10. To make the greatest integer as small as possible, the three smallest integers should be as large as possible: 7, 8, and 9, with a sum of 24. The three largest integers are then different integers greater than 10 with a sum of 84 − 24 − 10 = 50. Three different integers with a sum of 50 must have a greatest value of at least 18, since 15 + 16 + 17 = 48 is too small; 15, 17, and 18 work. So the least possible greatest integer is 18. Choices A and B are too small: if the greatest integer were 16 or 17, the three largest integers would have a sum of at most 14 + 15 + 16 = 45 or 15 + 16 + 17 = 48, less than 50. Choice C is possible but not the least value."
     },
     {
      "id": "math2-21",
@@ -1807,11 +1792,11 @@
      "domain": "Advanced Math",
      "skill": "Nonlinear equations in one variable",
      "difficulty": "hard",
-     "prompt": "<i>x</i>/(<i>x</i> − 2) − 4/(<i>x</i> + 2) = 8/(<i>x</i>² − 4)<br><br>What is the solution to the given equation?",
+     "prompt": "The function <i>f</i> is defined by <i>f</i>(<i>x</i>) = <i>x</i>² − 4<i>x</i>. How many real values of <i>x</i> satisfy <i>f</i>(<i>f</i>(<i>x</i>)) = 0?",
      "answer": [
-      "0"
+      "4"
      ],
-     "explanation": "The correct answer is 0. Multiplying both sides by (<i>x</i> − 2)(<i>x</i> + 2) = <i>x</i>² − 4 gives <i>x</i>(<i>x</i> + 2) − 4(<i>x</i> − 2) = 8, so <i>x</i>² + 2<i>x</i> − 4<i>x</i> + 8 = 8, or <i>x</i>² − 2<i>x</i> = 0. Then <i>x</i>(<i>x</i> − 2) = 0, so <i>x</i> = 0 or <i>x</i> = 2. But <i>x</i> = 2 makes the denominators <i>x</i> − 2 and <i>x</i>² − 4 equal to 0, so it is not a solution. The only solution is 0."
+     "explanation": "The correct answer is 4. Since <i>f</i>(<i>u</i>) = <i>u</i>(<i>u</i> − 4), <i>f</i>(<i>f</i>(<i>x</i>)) = 0 exactly when <i>f</i>(<i>x</i>) = 0 or <i>f</i>(<i>x</i>) = 4. The equation <i>x</i>² − 4<i>x</i> = 0 has solutions 0 and 4. The equation <i>x</i>² − 4<i>x</i> = 4, or <i>x</i>² − 4<i>x</i> − 4 = 0, has solutions 2 ± 2√2. These four values are all different, so there are 4 real values of <i>x</i>."
     },
     {
      "id": "math2-22",
@@ -1820,15 +1805,15 @@
      "domain": "Geometry and Trigonometry",
      "skill": "Area and volume",
      "difficulty": "hard",
-     "prompt": "A right circular cone has a volume of 96π cubic centimeters and a height of 8 centimeters. A sphere has the same radius as the base of the cone. What is the volume, in cubic centimeters, of the sphere?",
+     "prompt": "A cube is inside a sphere so that all 8 vertices of the cube lie on the sphere. The radius of the sphere is 3√3 centimeters. What is the volume, in cubic centimeters, of the cube?",
      "choices": {
-      "A": "36π",
-      "B": "864π",
-      "C": "96π",
-      "D": "288π"
+      "A": "27",
+      "B": "81√3",
+      "C": "648√3",
+      "D": "216"
      },
      "answer": "D",
-     "explanation": "Choice D is correct. The volume of a cone is (1/3)π<i>r</i>²<i>h</i>, so (1/3)π<i>r</i>²(8) = 96π. This gives <i>r</i>² = 36 and <i>r</i> = 6. The volume of the sphere is (4/3)π(6)³ = (4/3)π(216) = 288π. Choice A is π<i>r</i>², the area of the cone’s base. Choice C is the volume of the cone, not the sphere. Choice B results from using 4π<i>r</i>³ instead of (4/3)π<i>r</i>³."
+     "explanation": "Choice D is correct. A diagonal of the cube that passes through its center connects two opposite vertices, and since all vertices are on the sphere, this diagonal is a diameter: 2(3√3) = 6√3. A cube with edge length <i>s</i> has a space diagonal of <i>s</i>√3, so <i>s</i>√3 = 6√3 and <i>s</i> = 6. The volume is 6³ = 216. Choice A uses an edge length of 3, which is the radius divided by √3, instead of the diameter divided by √3. Choice B uses the radius, 3√3, as the edge length. Choice C uses the diameter, 6√3, as the edge length."
     }
    ]
   }

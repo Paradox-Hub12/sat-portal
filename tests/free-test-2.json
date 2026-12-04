@@ -621,16 +621,16 @@
      "domain": "Craft and Structure",
      "skill": "Words in Context",
      "difficulty": "hard",
-     "passage": "The sculptor’s recent works ______ the line between art and furniture. Her benches of carved walnut are displayed in galleries alongside her abstract pieces, yet visitors are invited to sit on them, and several have been bought by libraries for everyday use.",
+     "passage": "The committee’s final report was couched in the ______ language of administrative procedure—“irregularities were noted,” “certain records could not be reconciled”—yet its conclusions were explosive: it found that two senior officials had knowingly altered the agency’s safety data for nearly a decade.",
      "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
      "choices": {
-      "A": "reinforce",
-      "B": "retrace",
-      "C": "blur",
-      "D": "overlook"
+      "A": "incendiary",
+      "B": "convoluted",
+      "C": "anodyne",
+      "D": "colloquial"
      },
      "answer": "C",
-     "explanation": "Choice C is the best answer because the benches are displayed as art but are also used as ordinary seating, so the works make the difference between art and furniture less clear. In this context, they “blur” that line. Choice A is incorrect because works that serve as both art and furniture weaken the distinction rather than strengthening, or “reinforcing,” it. Choice D is incorrect because the works deliberately engage with the line between art and furniture; they don’t ignore it. Choice B is incorrect because “retrace” means to go back over a path, which doesn’t describe works that make a boundary harder to see."
+     "explanation": "Choice C is the best answer because the report’s bland, inoffensive phrases (“irregularities were noted”) are contrasted, through “yet,” with its explosive conclusions. Language deliberately free of anything shocking is “anodyne.” Choice A is incorrect because “incendiary” language would be inflammatory, matching the conclusions rather than contrasting with them. Choice B is incorrect because the quoted phrases are short and simple, not tangled or complicated; the contrast the text draws is between mild wording and serious findings. Choice D is incorrect because the quoted phrases are formal bureaucratic language, not casual everyday speech."
     },
     {
      "id": "rw2-05",
@@ -656,17 +656,17 @@
      "type": "mc",
      "domain": "Craft and Structure",
      "skill": "Text Structure and Purpose",
-     "difficulty": "hard",
-     "passage": "The following text is from a short story written for this test. Teo has returned to his hometown after ten years away.\n\nThe bakery on the corner had become a phone shop, and the field where he had played soccer was now a parking lot with neat white lines. Teo walked faster, as if he could outpace the changes. <u>Then, two blocks on, he caught the smell of cardamom bread drifting from an open window, exactly as it had every Saturday of his childhood, and he stopped walking altogether.</u>",
+     "difficulty": "medium",
+     "passage": "For much of the twentieth century, scholars assumed that the inscriptions on Classic Maya monuments recorded mainly calendar calculations and religious themes rather than events in the lives of real people. In 1960, Tatiana Proskouriakoff overturned that assumption. <u>She had trained as an architect rather than as a linguist, and she began the project simply by charting the dates carved on a group of monuments at the site of Piedras Negras.</u> The dates, she noticed, clustered into spans no longer than a human lifetime, and particular signs appeared at the start of each span—evidence, she argued, that the monuments marked the births and accessions of successive rulers.",
      "prompt": "Which choice best describes the function of the underlined sentence in the text as a whole?",
      "choices": {
-      "A": "It reveals that the bakery Teo remembers has moved to a different street.",
-      "B": "It presents a familiar detail that halts Teo after a series of unsettling changes.",
-      "C": "It suggests that Teo is disappointed by how little the town has changed.",
-      "D": "It explains why Teo decided to return to his hometown after ten years."
+      "A": "It explains why other scholars were at first unwilling to accept Proskouriakoff’s conclusion.",
+      "B": "It emphasizes that Proskouriakoff’s major discovery emerged from a seemingly modest task undertaken by someone outside the field of linguistics.",
+      "C": "It provides the main evidence that the Maya inscriptions recorded the lives of rulers.",
+      "D": "It suggests that architectural training is more useful than linguistic training for interpreting ancient inscriptions."
      },
      "answer": "B",
-     "explanation": "Choice B is the best answer because the first two sentences describe changes that make Teo walk faster, “as if he could outpace” them, and the underlined sentence presents something unchanged (a smell “exactly as it had” been in his childhood) that makes him stop. Choice A is incorrect because the smell comes from an open window, and nothing indicates that it comes from the bakery. Choice D is incorrect because the sentence describes a moment during Teo’s walk, not his reason for coming back. Choice C is incorrect because the text emphasizes how much the town has changed, not how little."
+     "explanation": "Choice B is the best answer because the underlined sentence notes that Proskouriakoff was trained as an architect, not a linguist, and that she began by “simply” charting dates; this sets up the contrast with the major conclusion she reached. Choice A is incorrect because the text doesn’t discuss how other scholars responded to her work. Choice C is incorrect because the evidence comes in the next sentence (the clustering of dates and the repeated pair of signs), not in the underlined sentence. Choice D is incorrect because the text makes no general comparison between the two kinds of training; it mentions her background only to show how her discovery began."
     },
     {
      "id": "rw2-07",
@@ -865,17 +865,17 @@
      "type": "mc",
      "domain": "Information and Ideas",
      "skill": "Inferences",
-     "difficulty": "hard",
-     "passage": "Ancient potters often added crushed shell, sand, or plant fibers to their clay. These additives, called temper, kept pots from cracking as they dried and were fired. Because the best temper depended on the local clay and on what materials were nearby, potters in neighboring villages often used different tempers. Archaeologists excavating a hilltop site found pots tempered with crushed shell, even though the nearest coast was more than 100 kilometers away and no other pots from the region contained shell. The archaeologists therefore suspect that ______",
+     "difficulty": "medium",
+     "passage": "Until 2015, the seismometers on one volcano could detect only earthquakes of magnitude 2 or greater. That year they were replaced with instruments sensitive enough to detect earthquakes as small as magnitude 0.5, and the number of earthquakes recorded on the volcano each year rose sharply. The number recorded at magnitude 2 or greater, however, stayed about the same. Volcanologists caution that the overall rise should not be taken as evidence of increased volcanic activity, because ______",
      "prompt": "Which choice most logically completes the text?",
      "choices": {
-      "A": "the people at the hilltop site did not make pottery of any kind.",
-      "B": "crushed shell was the most common temper used throughout the region.",
-      "C": "the shell-tempered pots were made elsewhere and brought to the hilltop site.",
-      "D": "potters at the hilltop site preferred sand to crushed shell."
+      "A": "earthquakes of magnitude 2 or greater are less common at this volcano than at most others.",
+      "B": "the older seismometers may have recorded some earthquakes that never actually occurred.",
+      "C": "the rise may simply reflect the detection of small earthquakes that were occurring before 2015 but went unrecorded.",
+      "D": "earthquakes smaller than magnitude 2 are rarely felt by people living near the volcano."
      },
      "answer": "C",
-     "explanation": "Choice C is the best answer because the text explains that potters used tempers from nearby materials, that the coast was far from the site, and that no other pots in the region contained shell. These facts suggest that the shell-tempered pots weren’t made locally but were brought from a place near the coast. Choice D is incorrect because nothing in the text indicates which tempers the local potters preferred. Choice B is incorrect because the text says no other pots from the region contained shell. Choice A is incorrect because the discovery of a few unusual pots doesn’t suggest that the site’s people made no pottery at all."
+     "explanation": "Choice C is the best answer because the rise in recorded earthquakes coincided with a switch to instruments that can detect much smaller earthquakes, while the count of larger earthquakes, which both kinds of instrument could detect, didn’t change. This suggests the rise reflects better detection rather than more earthquakes. Choice A is incorrect because how this volcano compares with others doesn’t explain why the rise in recorded earthquakes is misleading. Choice B is incorrect because nothing suggests the old instruments recorded false earthquakes, and that wouldn’t explain an increase after they were replaced. Choice D is incorrect because whether people feel small earthquakes has no bearing on whether the instruments’ records show a real change in activity."
     },
     {
      "id": "rw2-15",
@@ -919,17 +919,17 @@
      "type": "mc",
      "domain": "Standard English Conventions",
      "skill": "Form, Structure, and Sense",
-     "difficulty": "hard",
-     "passage": "Walking through the reconstructed workshop, ______ the tools that eighteenth-century clockmakers used to cut tiny gears by hand.",
+     "difficulty": "medium",
+     "passage": "Divers working on the wreck of an eighteenth-century merchant ship have recovered thousands of objects from the seafloor. Among the most revealing of these finds ______ a brass navigational instrument still set to its last reading, a box of unused clay pipes, and a ledger whose pages had been sealed in wax.",
      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
      "choices": {
-      "A": "there are opportunities for visitors to examine",
-      "B": "visitors can examine",
-      "C": "examining is possible for visitors of",
-      "D": "the tools that visitors can examine include"
+      "A": "was",
+      "B": "were",
+      "C": "is",
+      "D": "has been"
      },
      "answer": "B",
-     "explanation": "Choice B is the best answer because the introductory phrase “Walking through the reconstructed workshop” must be followed by the people doing the walking. Placing “visitors” right after the comma makes it clear that the visitors are walking. Choice D is incorrect because it makes it seem that the tools are walking through the workshop. Choice A is incorrect because the subject after the comma is “there,” which can’t walk. Choice C is incorrect because the subject “examining” can’t walk, and the sentence is awkward and unclear."
+     "explanation": "Choice B is the best answer because the sentence is inverted: its subject comes after the verb and is the compound subject “a brass navigational instrument . . . , a box of unused clay pipes, and a ledger,” which is plural. The plural past-tense verb “were” agrees with it and fits the past-tense account of the recovery. Choice A is incorrect because “was” is singular. Choice C is incorrect because “is” is singular. Choice D is incorrect because “has been” is singular."
     },
     {
      "id": "rw2-18",
@@ -1045,17 +1045,17 @@
      "type": "mc",
      "domain": "Expression of Ideas",
      "skill": "Transitions",
-     "difficulty": "hard",
-     "passage": "Early telescopes produced blurry images, in part because their glass lenses bent different colors of light by slightly different amounts. Isaac Newton concluded that this problem could never be solved with lenses alone. ______ he designed a telescope that used a curved mirror instead, which reflects all colors of light the same way.",
+     "difficulty": "medium",
+     "passage": "Two years after the city painted dedicated bus lanes on its busiest streets, the average bus commute has shrunk by only about two minutes, well short of the ten minutes planners had promised. ______ on the handful of routes where buses had once spent most of each trip idling in traffic, riders now regularly arrive fifteen or more minutes sooner than before.",
      "prompt": "Which choice completes the text with the most logical transition?",
      "choices": {
-      "A": "Likewise,",
-      "B": "Accordingly,",
-      "C": "Even so,",
-      "D": "Meanwhile,"
+      "A": "Specifically,",
+      "B": "That said,",
+      "C": "Consequently,",
+      "D": "Moreover,"
      },
      "answer": "B",
-     "explanation": "Choice B is the best answer because Newton’s mirror telescope followed logically from his conclusion that lenses could never fix the problem. “Accordingly” signals that he acted in a way that fit that conclusion. Choice C is incorrect because “Even so” would suggest that Newton designed the telescope in spite of his conclusion, but the design was a response to it. Choice D is incorrect because “Meanwhile” suggests two separate things happening at the same time, but the design came from his conclusion. Choice A is incorrect because the mirror telescope isn’t presented as similar to anything else in the text."
+     "explanation": "Choice B is the best answer because the final sentence qualifies the disappointing overall result described in the previous sentence by pointing to routes where the savings have been large. “That said” signals such a qualification. Choice A is incorrect because the final sentence doesn’t give a detail of the small average savings; it describes an exception to them. Choice C is incorrect because large savings on certain routes aren’t a result of the small average savings. Choice D is incorrect because “moreover” would add a further point in the same direction, whereas the final sentence presents a more favorable point than the previous one."
     },
     {
      "id": "rw2-25",
@@ -1099,17 +1099,17 @@
      "type": "mc",
      "domain": "Expression of Ideas",
      "skill": "Rhetorical Synthesis",
-     "difficulty": "hard",
-     "passage": "While researching a topic, a student has taken the following notes:\n• The Great Mosque of Djenné, in Mali, is the largest mud-brick building in the world.\n• Its walls are made of sun-dried bricks covered with a plaster of mud.\n• Rain gradually wears away the plaster.\n• Each year, thousands of residents gather for a festival to apply a fresh coat of mud to the walls.\n• Wooden beams that stick out from the walls serve as built-in scaffolding for the work.",
-     "prompt": "The student wants to explain why the mosque’s annual festival is necessary. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+     "difficulty": "medium",
+     "passage": "While researching a topic, a student has taken the following notes:\n• The Library Company of Philadelphia was founded in 1731 by Benjamin Franklin and a group of his friends.\n• Books were expensive and scarce in the American colonies at the time.\n• Each member paid an initial fee and yearly dues into a shared fund.\n• The fund was used to buy books, mostly from London, that any member could borrow.\n• The Library Company still exists today as a research library.",
+     "prompt": "The student wants to introduce the Library Company to an audience unfamiliar with it and emphasize how its members obtained books. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
      "choices": {
-      "A": "Because rain gradually wears away the mud plaster on the Great Mosque of Djenné, thousands of residents gather each year to apply a fresh coat to its walls.",
-      "B": "Thousands of residents gather at the Great Mosque of Djenné each year for a festival, climbing on wooden beams that stick out from the walls.",
-      "C": "The Great Mosque of Djenné, in Mali, is the largest mud-brick building in the world.",
-      "D": "Wooden beams sticking out from the walls of the Great Mosque of Djenné serve as built-in scaffolding."
+      "A": "The Library Company of Philadelphia, founded by Benjamin Franklin and friends in 1731, got its books by pooling members’ fees and dues into a fund that bought books, mostly from London, for any member to borrow.",
+      "B": "Founded in 1731, the Library Company of Philadelphia still exists today as a research library.",
+      "C": "Members paid an initial fee and yearly dues into a shared fund, which bought books, mostly from London, that any member could borrow.",
+      "D": "When Benjamin Franklin and his friends founded the Library Company of Philadelphia in 1731, books were expensive and scarce in the American colonies."
      },
      "answer": "A",
-     "explanation": "Choice A is the best answer because it gives the reason for the festival: rain wears away the plaster, so residents must replaster the walls each year. Choice C is incorrect because it describes the mosque’s size without explaining the festival. Choice D is incorrect because it describes the scaffolding without explaining why the work is needed. Choice B is incorrect because it describes what happens at the festival but not why it is necessary."
+     "explanation": "Choice A is the best answer because it identifies the Library Company for an unfamiliar audience (its name, founders, and date) and explains how members obtained books (by pooling fees and dues to buy books they could all borrow). Choice B is incorrect because it introduces the Library Company but doesn’t explain how its members obtained books. Choice C is incorrect because it explains how books were obtained without saying what the Library Company was or naming it. Choice D is incorrect because it introduces the Library Company and explains why books were hard to get but not how its members obtained them."
     }
    ]
   },
@@ -1512,7 +1512,7 @@
      "type": "mc",
      "domain": "Algebra",
      "skill": "Linear equations in one variable",
-     "difficulty": "medium",
+     "difficulty": "easy",
      "prompt": "3<i>x</i> − 7 = 2(<i>x</i> + 4) − 5<br><br>What value of <i>x</i> is the solution to the given equation?",
      "choices": {
       "A": "15",
@@ -1546,7 +1546,7 @@
      "type": "mc",
      "domain": "Advanced Math",
      "skill": "Exponential functions",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "The function <i>f</i> is defined by <i>f</i>(<i>x</i>) = 2<sup><i>x</i></sup> + 1. If <i>f</i>(<i>a</i>) = 33, what is the value of <i>f</i>(<i>a</i> − 2)?",
      "choices": {
       "A": "9",
@@ -1563,7 +1563,7 @@
      "type": "spr",
      "domain": "Geometry and Trigonometry",
      "skill": "Right triangles and trigonometry",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "The length of a rectangle is 7 centimeters more than its width, and each diagonal of the rectangle is 13 centimeters long. What is the area, in square centimeters, of the rectangle?",
      "answer": [
       "60"
@@ -1706,15 +1706,15 @@
      "domain": "Advanced Math",
      "skill": "Nonlinear equations in one variable",
      "difficulty": "medium",
-     "prompt": "If <i>x</i><sup>3/2</sup> = 27 and <i>x</i> > 0, what is the value of <i>x</i>?",
+     "prompt": "If <i>x</i><sup>2/3</sup> = 16 and <i>x</i> &gt; 0, what is the value of <i>x</i>?",
      "choices": {
-      "A": "9",
-      "B": "27",
-      "C": "18",
-      "D": "3"
+      "A": "64",
+      "B": "8",
+      "C": "24",
+      "D": "4,096"
      },
      "answer": "A",
-     "explanation": "Choice A is correct. Raising both sides to the 2/3 power gives <i>x</i> = 27<sup>2/3</sup>. Since the cube root of 27 is 3, 27<sup>2/3</sup> = 3² = 9. Check: 9<sup>3/2</sup> = (√9)³ = 3³ = 27. Choice D is the cube root of 27. Choice C results from multiplying 27 by 2/3. Choice B is the value of <i>x</i><sup>3/2</sup>, not <i>x</i>."
+     "explanation": "Choice A is correct. Raising both sides to the 3/2 power gives <i>x</i> = 16<sup>3/2</sup> = (√16)³ = 4³ = 64. Check: 64<sup>2/3</sup> = (∛64)² = 4² = 16. Choice B is 16<sup>3/4</sup>, or (∜16)³. Choice C results from multiplying 16 by 3/2. Choice D is 16³, which ignores the square root in the exponent 3/2."
     },
     {
      "id": "math2-14",
@@ -1769,28 +1769,28 @@
      "domain": "Advanced Math",
      "skill": "Quadratic functions",
      "difficulty": "hard",
-     "prompt": "The function <i>f</i> is defined by <i>f</i>(<i>x</i>) = (<i>x</i> + 4)(<i>x</i> − 2) + <i>k</i>, where <i>k</i> is a constant. If the minimum value of <i>f</i>(<i>x</i>) is 3, what is the value of <i>k</i>?",
+     "prompt": "<i>f</i>(<i>x</i>) = −(<i>x</i> − <i>h</i>)² + 16<br><br>In the given function, <i>h</i> is a constant. For how many integer values of <i>h</i> do both <i>x</i>-intercepts of the graph of <i>y</i> = <i>f</i>(<i>x</i>) lie strictly between <i>x</i> = 0 and <i>x</i> = 20?",
      "choices": {
-      "A": "3",
-      "B": "12",
-      "C": "−9",
-      "D": "11"
+      "A": "10",
+      "B": "11",
+      "C": "12",
+      "D": "15"
      },
      "answer": "B",
-     "explanation": "Choice B is correct. The graph of <i>y</i> = (<i>x</i> + 4)(<i>x</i> − 2) is a parabola that opens upward with zeros at −4 and 2, so its minimum occurs halfway between them, at <i>x</i> = −1. Then <i>f</i>(−1) = (3)(−3) + <i>k</i> = −9 + <i>k</i>. Setting −9 + <i>k</i> = 3 gives <i>k</i> = 12. Choice C is the minimum value of (<i>x</i> + 4)(<i>x</i> − 2), not <i>k</i>. Choice A is the minimum value of <i>f</i>(<i>x</i>), not <i>k</i>. Choice D results from evaluating the product at <i>x</i> = 0 instead of at the vertex, which gives −8 + <i>k</i> = 3."
+     "explanation": "Choice B is correct. Setting <i>f</i>(<i>x</i>) = 0 gives (<i>x</i> − <i>h</i>)² = 16, so the <i>x</i>-intercepts are <i>x</i> = <i>h</i> − 4 and <i>x</i> = <i>h</i> + 4. Both lie strictly between 0 and 20 when <i>h</i> − 4 &gt; 0 and <i>h</i> + 4 &lt; 20, that is, when 4 &lt; <i>h</i> &lt; 16. The integers in this range are 5 through 15, which is 11 values. Choice A leaves out one endpoint value, such as 15. Choice C includes one of the values <i>h</i> = 4 or <i>h</i> = 16, which put an intercept at 0 or 20. Choice D counts the integers from 1 through 15 or uses the intercepts <i>h</i> ± 2."
     },
     {
      "id": "math2-16",
      "number": 16,
      "type": "spr",
      "domain": "Algebra",
-     "skill": "Systems of linear equations",
+     "skill": "Linear equations in two variables",
      "difficulty": "hard",
-     "prompt": "2<i>x</i> + 3<i>y</i> = 7<br>4<i>x</i> + <i>ky</i> = 14<br><br>In the given system of equations, <i>k</i> is a constant. If the system has infinitely many solutions, what is the value of <i>k</i>?",
+     "prompt": "A store sells pens for $3 each and notebooks for $5 each. Jada spent exactly $70 on pens and notebooks and bought at least one of each. How many different combinations of numbers of pens and notebooks could Jada have bought?",
      "answer": [
-      "6"
+      "4"
      ],
-     "explanation": "The correct answer is 6. A system of two linear equations has infinitely many solutions when one equation is a multiple of the other. Multiplying the first equation by 2 gives 4<i>x</i> + 6<i>y</i> = 14, which matches the second equation exactly when <i>k</i> = 6."
+     "explanation": "The correct answer is 4. If <i>p</i> is the number of pens and <i>n</i> is the number of notebooks, then 3<i>p</i> + 5<i>n</i> = 70, where <i>p</i> and <i>n</i> are positive integers. Then 3<i>p</i> = 70 − 5<i>n</i> must be a positive multiple of 3. Checking <i>n</i> = 1, 2, . . . , 13: 70 − 5<i>n</i> is a multiple of 3 when <i>n</i> = 2, 5, 8, 11, giving <i>p</i> = 20, 15, 10, 5 (<i>n</i> = 14 gives <i>p</i> = 0, which isn’t allowed). So there are 4 combinations."
     },
     {
      "id": "math2-17",
@@ -1799,11 +1799,12 @@
      "domain": "Geometry and Trigonometry",
      "skill": "Right triangles and trigonometry",
      "difficulty": "hard",
-     "prompt": "In right triangle <i>ABC</i>, angle <i>B</i> is a right angle, tan <i>A</i> = 7/24, and <i>AC</i> = 50. What is the length of <i>BC</i>?",
+     "prompt": "In triangle <i>ABC</i>, angle <i>C</i> is a right angle, <i>AC</i> = 8, and <i>BC</i> = 6. Point <i>D</i> lies on side <i>AB</i> so that segment <i>CD</i> is perpendicular to <i>AB</i>. What is the length of segment <i>AD</i>?",
      "answer": [
-      "14"
+      "32/5",
+      "6.4"
      ],
-     "explanation": "The correct answer is 14. Since tan <i>A</i> = <i>BC</i>/<i>AB</i> = 7/24, the legs can be written as <i>BC</i> = 7<i>n</i> and <i>AB</i> = 24<i>n</i> for some positive number <i>n</i>. Then the hypotenuse is <i>AC</i> = √((7<i>n</i>)² + (24<i>n</i>)²) = 25<i>n</i>. Since <i>AC</i> = 50, <i>n</i> = 2, and <i>BC</i> = 7(2) = 14."
+     "explanation": "The correct answer is 6.4. By the Pythagorean theorem, <i>AB</i> = √(8² + 6²) = 10. Triangles <i>ADC</i> and <i>ACB</i> are similar, since each has a right angle and they share angle <i>A</i>. So <i>AD</i>/<i>AC</i> = <i>AC</i>/<i>AB</i>, which gives <i>AD</i> = <i>AC</i>²/<i>AB</i> = 64/10 = 6.4. Equivalently, cos <i>A</i> = <i>AC</i>/<i>AB</i> = 8/10, and in right triangle <i>ADC</i>, <i>AD</i> = <i>AC</i> cos <i>A</i> = 8(0.8) = 6.4. Note that 6.4 and 32/5 are examples of ways to enter a correct answer."
     },
     {
      "id": "math2-18",
@@ -1812,15 +1813,15 @@
      "domain": "Advanced Math",
      "skill": "Quadratic functions",
      "difficulty": "hard",
-     "prompt": "The graph of <i>y</i> = <i>ax</i>² + <i>bx</i> + <i>c</i> in the <i>xy</i>-plane, where <i>a</i>, <i>b</i>, and <i>c</i> are constants, passes through the points (0, 5), (1, 4), and (2, 7). What is the value of <i>b</i>?",
+     "prompt": "<i>y</i> = <i>x</i>² − 8<i>x</i> + <i>c</i><br><br>In the given equation, <i>c</i> is an integer. In the <i>x</i><i>y</i>-plane, the graph of the equation has its vertex below the <i>x</i>-axis and its <i>y</i>-intercept above the <i>x</i>-axis. How many values of <i>c</i> are possible?",
      "choices": {
-      "A": "2",
-      "B": "−1",
-      "C": "5",
-      "D": "−3"
+      "A": "14",
+      "B": "16",
+      "C": "8",
+      "D": "15"
      },
      "answer": "D",
-     "explanation": "Choice D is correct. Substituting (0, 5) gives <i>c</i> = 5. Substituting (1, 4) gives <i>a</i> + <i>b</i> + 5 = 4, so <i>a</i> + <i>b</i> = −1. Substituting (2, 7) gives 4<i>a</i> + 2<i>b</i> + 5 = 7, so 2<i>a</i> + <i>b</i> = 1. Subtracting the first of these equations from the second gives <i>a</i> = 2, and then <i>b</i> = −1 − 2 = −3. Choice B is the value of <i>a</i> + <i>b</i>. Choice A is the value of <i>a</i>. Choice C is the value of <i>c</i>."
+     "explanation": "Choice D is correct. The vertex is at <i>x</i> = 8/2 = 4, where <i>y</i> = 16 − 32 + <i>c</i> = <i>c</i> − 16. The vertex is below the <i>x</i>-axis when <i>c</i> − 16 &lt; 0, or <i>c</i> &lt; 16. The <i>y</i>-intercept is (0, <i>c</i>), which is above the <i>x</i>-axis when <i>c</i> &gt; 0. The integers with 0 &lt; <i>c</i> &lt; 16 are 1 through 15, which is 15 values. Choice A leaves out one endpoint value. Choice B includes <i>c</i> = 16, which puts the vertex on the <i>x</i>-axis, or <i>c</i> = 0, which puts the <i>y</i>-intercept at the origin. Choice C uses the <i>x</i>-coordinate of the vertex instead of its <i>y</i>-coordinate."
     },
     {
      "id": "math2-19",
@@ -1829,15 +1830,15 @@
      "domain": "Problem-Solving and Data Analysis",
      "skill": "Percentages",
      "difficulty": "hard",
-     "prompt": "A store sells a jacket at a 30% discount from its original price. A sales tax of 8% is then applied to the discounted price, and the total cost is $45.36. What is the original price of the jacket?",
+     "prompt": "In a town, 60% of the adults own a car. Of the adults who own a car, 25% also own a bicycle. Of the adults who do not own a car, 30% own a bicycle. To the nearest percent, what percent of the adults who own a bicycle also own a car?",
      "choices": {
-      "A": "$56.70",
-      "B": "$60.00",
-      "C": "$41.73",
-      "D": "$64.80"
+      "A": "15%",
+      "B": "56%",
+      "C": "25%",
+      "D": "44%"
      },
      "answer": "B",
-     "explanation": "Choice B is correct. If <i>p</i> is the original price, the discounted price is 0.70<i>p</i>, and the total with tax is 1.08(0.70<i>p</i>) = 0.756<i>p</i>. Setting 0.756<i>p</i> = 45.36 gives <i>p</i> = 60. Choice C results from subtracting 8% of 45.36 from 45.36, which doesn’t undo the discount. Choice A results from treating the two changes as a single 22% discount: 45.36/0.80 = 56.70. Choice D results from dividing 45.36 by 0.70 and ignoring the tax."
+     "explanation": "Choice B is correct. Car owners who own a bicycle make up 0.60 × 0.25 = 0.15 of all adults, and adults without a car who own a bicycle make up 0.40 × 0.30 = 0.12 of all adults. So 0.15 + 0.12 = 0.27 of the adults own a bicycle, and the fraction of them who own a car is 0.15/0.27 ≈ 0.556, or about 56%. Choice A is the percent of all adults who own both, not the percent of bicycle owners. Choice C is the percent of car owners who own a bicycle, which reverses the condition. Choice D is the percent of bicycle owners who do not own a car."
     },
     {
      "id": "math2-20",
@@ -1846,15 +1847,15 @@
      "domain": "Advanced Math",
      "skill": "Nonlinear equations in one variable",
      "difficulty": "hard",
-     "prompt": "<i>x</i>/(<i>x</i> − 3) − 2/(<i>x</i> + 3) = 18/(<i>x</i>² − 9)<br><br>What are all the solutions to the given equation?",
+     "prompt": "|<i>x</i> − 3| + |<i>x</i> + 1| = <i>k</i><br><br>In the given equation, <i>k</i> is a constant. For what value of <i>k</i> does the equation have infinitely many solutions?",
      "choices": {
-      "A": "−4",
-      "B": "There are no solutions.",
-      "C": "−4 and 3",
+      "A": "4",
+      "B": "2",
+      "C": "0",
       "D": "3"
      },
      "answer": "A",
-     "explanation": "Choice A is correct. Since <i>x</i>² − 9 = (<i>x</i> − 3)(<i>x</i> + 3), multiplying both sides by (<i>x</i> − 3)(<i>x</i> + 3) gives <i>x</i>(<i>x</i> + 3) − 2(<i>x</i> − 3) = 18. This simplifies to <i>x</i>² + <i>x</i> + 6 = 18, or <i>x</i>² + <i>x</i> − 12 = 0, which factors as (<i>x</i> + 4)(<i>x</i> − 3) = 0. The value <i>x</i> = 3 makes the denominators <i>x</i> − 3 and <i>x</i>² − 9 equal 0, so it is not a solution. The only solution is <i>x</i> = −4. Choice D is the extraneous value. Choice C includes the extraneous value. Choice B is incorrect because <i>x</i> = −4 does satisfy the equation."
+     "explanation": "Choice A is correct. The expression |<i>x</i> − 3| + |<i>x</i> + 1| is the sum of the distances on the number line from <i>x</i> to 3 and from <i>x</i> to −1. For any <i>x</i> from −1 to 3, these distances add up to the distance between −1 and 3, which is 4; for <i>x</i> outside that interval, the sum is greater than 4. So when <i>k</i> = 4, every <i>x</i> with −1 ≤ <i>x</i> ≤ 3 is a solution, giving infinitely many solutions. For <i>k</i> &gt; 4 there are exactly two solutions, and for <i>k</i> &lt; 4 there are none. Choice B is half the distance between −1 and 3, the distance from the midpoint to either point. Choice C would require <i>x</i> to be both 3 and −1. Choice D is one of the points, 3, not a distance."
     },
     {
      "id": "math2-21",
@@ -1863,15 +1864,15 @@
      "domain": "Geometry and Trigonometry",
      "skill": "Circles",
      "difficulty": "hard",
-     "prompt": "A circle has a radius of 12 centimeters. A sector of the circle has an area of 24π square centimeters. What is the measure, in radians, of the central angle of the sector?",
+     "prompt": "<i>x</i>² + <i>y</i>² − 8<i>x</i> + 6<i>y</i> = 0<br><br>In the <i>x</i><i>y</i>-plane, the graph of the given equation is a circle. What is the greatest possible distance between the origin and a point on the circle?",
      "choices": {
-      "A": "π/6",
-      "B": "4π",
-      "C": "π/3",
-      "D": "π/12"
+      "A": "5",
+      "B": "20",
+      "C": "10",
+      "D": "7"
      },
      "answer": "C",
-     "explanation": "Choice C is correct. A sector with a central angle of θ radians in a circle of radius <i>r</i> has area (1/2)<i>r</i>²θ. So (1/2)(144)θ = 24π, which gives 72θ = 24π and θ = π/3. Choice A results from using <i>r</i>²θ instead of (1/2)<i>r</i>²θ for the area. Choice D results from using the diameter, 24, instead of the radius. Choice B results from using the radius instead of the radius squared, (1/2)(12)θ = 24π."
+     "explanation": "Choice C is correct. Completing the square gives (<i>x</i> − 4)² + (<i>y</i> + 3)² = 25, a circle with center (4, −3) and radius 5. The origin satisfies the original equation (0 + 0 − 0 + 0 = 0), so the origin lies on the circle. The farthest point on a circle from a point on the circle is the opposite end of the diameter through it, so the greatest distance is the diameter, 2(5) = 10. Choice A is the radius, which is the distance from the origin to the center. Choice B is twice the diameter. Choice D adds the distances 4 and 3 from the center to the axes instead of finding a distance in the plane."
     },
     {
      "id": "math2-22",
@@ -1880,11 +1881,11 @@
      "domain": "Advanced Math",
      "skill": "Exponential functions",
      "difficulty": "hard",
-     "prompt": "9<sup><i>x</i></sup> = 27<sup><i>x</i> − 2</sup><br><br>What value of <i>x</i> is the solution to the given equation?",
+     "prompt": "4<sup><i>x</i></sup> − 2<sup><i>x</i> + 1</sup> = 48<br><br>What value of <i>x</i> is the solution to the given equation?",
      "answer": [
-      "6"
+      "3"
      ],
-     "explanation": "The correct answer is 6. Writing both sides as powers of 3 gives (3²)<sup><i>x</i></sup> = (3³)<sup><i>x</i> − 2</sup>, or 3<sup>2<i>x</i></sup> = 3<sup>3<i>x</i> − 6</sup>. Since the bases are equal, the exponents must be equal: 2<i>x</i> = 3<i>x</i> − 6, so <i>x</i> = 6."
+     "explanation": "The correct answer is 3. Since 4<sup><i>x</i></sup> = (2<sup><i>x</i></sup>)² and 2<sup><i>x</i> + 1</sup> = 2 · 2<sup><i>x</i></sup>, letting <i>u</i> = 2<sup><i>x</i></sup> gives <i>u</i>² − 2<i>u</i> − 48 = 0, so (<i>u</i> − 8)(<i>u</i> + 6) = 0. Because 2<sup><i>x</i></sup> is always positive, <i>u</i> = 8, so 2<sup><i>x</i></sup> = 8 and <i>x</i> = 3."
     }
    ]
   }
