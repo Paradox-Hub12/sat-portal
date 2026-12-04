@@ -1868,7 +1868,7 @@
       "D": "6"
      },
      "answer": "A",
-     "explanation": "Choice A is correct. Subtracting 3<i>x</i> from both sides and adding 5 to both sides gives −<i>x</i> > 6. Multiplying by −1 and reversing the inequality gives <i>x</i> < −6. Of the choices, only −8 is less than −6. Choice B is incorrect because −6 isn’t less than −6. Choices C and D are incorrect because they are greater than −6; choice D results from not reversing the inequality sign."
+     "explanation": "Choice A is correct. Subtracting 3<i>x</i> from both sides and adding 5 to both sides gives −<i>x</i> > 6. Multiplying by −1 and reversing the inequality gives <i>x</i> < −6. Of the choices, only −8 is less than −6. Choice B is incorrect because −6 isn’t less than −6. Choices C and D are incorrect because they are greater than −6."
     },
     {
      "id": "math1-15",
@@ -2313,7 +2313,7 @@
      "domain": "Advanced Math",
      "skill": "Nonlinear equations in one variable and systems of equations in two variables",
      "difficulty": "medium",
-     "prompt": "√<i>x</i> + 3 = 8<br><br>What value of <i>x</i> is the solution to the given equation?",
+     "prompt": "3 + √<i>x</i> = 8<br><br>What value of <i>x</i> is the solution to the given equation?",
      "answer": [
       "25"
      ],

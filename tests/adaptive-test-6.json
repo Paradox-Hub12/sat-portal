@@ -395,7 +395,7 @@
       "D": "thumbs—"
      },
      "answer": "B",
-     "explanation": "Choice B is the best answer because a comma is needed to close the nonessential phrase “a Zimbabwean instrument . . . thumbs,” which opens with a comma after “The Mbira.” Choice D is incorrect because the phrase must be closed with the same punctuation that opened it, a comma, not a dash. Choice C is incorrect because a semicolon would separate the subject from its verb. Choice A is incorrect because without a comma the nonessential phrase isn’t closed."
+     "explanation": "Choice B is the best answer because a comma is needed to close the nonessential phrase “a Zimbabwean instrument . . . thumbs,” which opens with a comma after “The mbira.” Choice D is incorrect because the phrase must be closed with the same punctuation that opened it, a comma, not a dash. Choice C is incorrect because a semicolon would separate the subject from its verb. Choice A is incorrect because without a comma the nonessential phrase isn’t closed."
     },
     {
      "id": "rw1-21",
@@ -1936,8 +1936,8 @@
      "id": "math1-20",
      "number": 20,
      "type": "spr",
-     "domain": "Algebra",
-     "skill": "Systems of two linear equations in two variables",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear equations in one variable and systems of equations in two variables",
      "difficulty": "hard",
      "prompt": "<i>x</i> + <i>y</i> = 10<br><i>x</i>² − <i>y</i>² = 40<br><br>If (<i>x</i>, <i>y</i>) is the solution to the given system, what is the value of <i>x</i> − <i>y</i>?",
      "answer": [
@@ -2407,7 +2407,7 @@
       "D": "49"
      },
      "answer": "A",
-     "explanation": "Choice A is correct. Completing the square gives (<i>x</i>² + 10<i>x</i> + 25) + (<i>y</i>² − 4<i>y</i> + 4) = <i>k</i> + 25 + 4, or (<i>x</i> + 5)² + (<i>y</i> − 2)² = <i>k</i> + 29. The right side equals the square of the radius, so <i>k</i> + 29 = 49 and <i>k</i> = 20. Choice B is the sum of the constants added to complete the square. Choice C results from adding 25 and subtracting 4 incorrectly when completing the square. Choice D is the square of the radius."
+     "explanation": "Choice A is correct. Completing the square gives (<i>x</i>² + 10<i>x</i> + 25) + (<i>y</i>² − 4<i>y</i> + 4) = <i>k</i> + 25 + 4, or (<i>x</i> + 5)² + (<i>y</i> − 2)² = <i>k</i> + 29. The right side equals the square of the radius, so <i>k</i> + 29 = 49 and <i>k</i> = 20. Choice B is the sum of the constants added to complete the square. Choice C results from adding only 4 to <i>k</i> when completing the square: <i>k</i> + 4 = 49. Choice D is the square of the radius."
     },
     {
      "id": "math2h-05",
@@ -2514,7 +2514,7 @@
       "D": "60"
      },
      "answer": "B",
-     "explanation": "Choice B is correct. If machine A ran for <i>t</i> minutes, machine B ran for <i>t</i> + 30 minutes, and 120<i>t</i> + 80(<i>t</i> + 30) = 12,000. This gives 200<i>t</i> + 2,400 = 12,000, so 200<i>t</i> = 9,600 and <i>t</i> = 48. Choice A results from assuming machine A ran 30 minutes longer than machine B. Choice C is incorrect because it results from dividing 12,000 − 1,200 by 200. Choice D is the time if both machines ran for the same length of time."
+     "explanation": "Choice B is correct. If machine A ran for <i>t</i> minutes, machine B ran for <i>t</i> + 30 minutes, and 120<i>t</i> + 80(<i>t</i> + 30) = 12,000. This gives 200<i>t</i> + 2,400 = 12,000, so 200<i>t</i> = 9,600 and <i>t</i> = 48. Choice A is machine B’s time if machine A is wrongly assumed to run 30 minutes longer than machine B. Choice C is incorrect because it results from dividing 12,000 − 1,200 by 200. Choice D is the time if both machines ran for the same length of time."
     },
     {
      "id": "math2h-12",
@@ -2659,7 +2659,7 @@
       "D": "375"
      },
      "answer": "C",
-     "explanation": "Choice C is correct. The scale factor from triangle <i>A</i><i>B</i><i>C</i> to triangle <i>D</i><i>E</i><i>F</i> is 15/6 = 2.5. Areas of similar figures scale by the square of the scale factor, so the area of triangle <i>D</i><i>E</i><i>F</i> is 2.5²(24) = 6.25(24) = 150. Choice A multiplies the area by the scale factor instead of its square. Choice B multiplies the area by 4. Choice D multiplies the area by 15."
+     "explanation": "Choice C is correct. The scale factor from triangle <i>A</i><i>B</i><i>C</i> to triangle <i>D</i><i>E</i><i>F</i> is 15/6 = 2.5. Areas of similar figures scale by the square of the scale factor, so the area of triangle <i>D</i><i>E</i><i>F</i> is 2.5²(24) = 6.25(24) = 150. Choice A multiplies the area by the scale factor instead of its square. Choice B multiplies the area by 4. Choice D multiplies the area by the cube of the scale factor instead of its square."
     },
     {
      "id": "math2h-21",

@@ -394,10 +394,10 @@
       "A": "stars;",
       "B": "stars",
       "C": "stars:",
-      "D": "stars,"
+      "D": "stars that"
      },
      "answer": "B",
-     "explanation": "Choice B is the best answer because “arranged in hundreds of named groups . . .” is a participial phrase that identifies how the stars are recorded, and it should follow “stars” directly, with no punctuation. Choice C is incorrect because a colon must follow an independent clause and introduce an explanation or list; here it would separate a noun from the phrase that describes it. Choice D is incorrect because a comma would treat the essential description as nonessential and isn’t needed. Choice A is incorrect because a semicolon must join two independent clauses, and the phrase that follows isn’t an independent clause."
+     "explanation": "Choice B is the best answer because “arranged in hundreds of named groups . . .” is a participial phrase that describes how the stars are arranged, and it should follow “stars” directly, with no punctuation. Choice C is incorrect because a colon must follow an independent clause and introduce an explanation or list; here it would separate a noun from the phrase that describes it. Choice D is incorrect because “stars that arranged in hundreds of named groups” wrongly makes the stars the ones doing the arranging. Choice A is incorrect because a semicolon must join two independent clauses, and the phrase that follows isn’t an independent clause."
     },
     {
      "id": "rw1-21",
@@ -1130,7 +1130,7 @@
       "D": "36"
      },
      "answer": "B",
-     "explanation": "Choice B is correct. Substituting 3 for <i>x</i> gives <i>f</i>(3) = 2(3)² − 5 = 2(9) − 5 = 13. Choice A results from computing 2(3) + 1 instead of squaring 3. Choice C results from adding 5 instead of subtracting it. Choice D results from squaring 2(3) instead of squaring 3 alone."
+     "explanation": "Choice B is correct. Substituting 3 for <i>x</i> gives <i>f</i>(3) = 2(3)² − 5 = 2(9) − 5 = 13. Choice A results from computing 2(3) + 1 instead of squaring 3. Choice C results from squaring 2(3) instead of squaring 3 alone: 6² − 5 = 31. Choice D results from squaring 2(3) and leaving off the −5."
     },
     {
      "id": "math1-04",
@@ -1555,7 +1555,7 @@
       "D": "26"
      },
      "answer": "B",
-     "explanation": "Choice B is correct. The graph of <i>f</i> is a parabola that opens downward, so its maximum is at the vertex, where <i>x</i> = −12/(2(−2)) = 3. Then <i>f</i>(3) = −2(9) + 36 − 10 = 8. Choice A is the <i>x</i>-coordinate of the vertex, not the maximum value. Choice C is the absolute value of the constant term. Choice D results from adding 18 instead of subtracting it."
+     "explanation": "Choice B is correct. The graph of <i>f</i> is a parabola that opens downward, so its maximum is at the vertex, where <i>x</i> = −12/(2(−2)) = 3. Then <i>f</i>(3) = −2(9) + 36 − 10 = 8. Choice A is the <i>x</i>-coordinate of the vertex, not the maximum value. Choice C is the absolute value of the constant term. Choice D results from leaving out the −2(9) term: 36 − 10 = 26."
     },
     {
      "id": "math2-07",
