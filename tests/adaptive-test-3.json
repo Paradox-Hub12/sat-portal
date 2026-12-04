@@ -1314,37 +1314,37 @@
      "type": "mc",
      "domain": "Information and Ideas",
      "skill": "Command of Evidence: Quantitative",
-     "difficulty": "hard",
-     "passage": "Researchers asked students to watch a lecture while taking notes either by hand or on a laptop, then tested them on two kinds of questions: factual questions, which asked for specific details from the lecture, and conceptual questions, which asked students to apply its ideas. The researchers concluded that the advantage of handwritten notes depended on the kind of question being asked.",
+     "difficulty": "medium",
+     "passage": "Plant scientists compared two varieties of sorghum, a cereal crop, grown in test plots that were either watered normally or given half the usual water. They concluded that the advantage of the newer variety, which was bred to tolerate drought, appears only when water is scarce.",
      "table": {
-      "title": "Average Test Scores by Note-Taking Method (% correct, hypothetical data)",
+      "title": "Average Grain Yield by Sorghum Variety and Watering (tons per hectare, hypothetical data)",
       "headers": [
-       "Question type",
-       "Laptop notes",
-       "Handwritten notes"
+       "Watering",
+       "Older variety",
+       "Newer variety"
       ],
       "rows": [
        [
-        "Factual",
-        "62",
-        "61"
+        "Normal",
+        "4.1",
+        "4.0"
        ],
        [
-        "Conceptual",
-        "41",
-        "55"
+        "Half",
+        "2.2",
+        "3.3"
        ]
       ]
      },
-     "prompt": "Which choice best describes data from the table that support the researchers’ conclusion?",
+     "prompt": "Which choice best describes data from the table that support the scientists’ conclusion?",
      "choices": {
-      "A": "Students who took handwritten notes scored 55% on conceptual questions and 61% on factual questions.",
-      "B": "Students who took notes on laptops scored higher on factual questions than on conceptual questions.",
-      "C": "Students who took handwritten notes scored much higher on conceptual questions than those who used laptops did, but the two groups scored about the same on factual questions.",
-      "D": "Students in both groups scored lower on conceptual questions than on factual questions."
+      "A": "With half the usual water, the newer variety yielded 3.3 tons per hectare, compared with 4.0 tons per hectare with normal watering.",
+      "B": "Both varieties yielded less with half the usual water than with normal watering, but the older variety’s yield fell by more.",
+      "C": "With half the usual water, the newer variety yielded 3.3 tons per hectare and the older variety 2.2, but with normal watering the two yielded nearly the same, 4.0 and 4.1 tons per hectare.",
+      "D": "With normal watering, the older variety yielded slightly more than the newer variety did, 4.1 tons per hectare compared with 4.0."
      },
      "answer": "C",
-     "explanation": "Choice C is the best answer because it shows that handwriting made a large difference on conceptual questions (55% vs. 41%) but almost none on factual questions (61% vs. 62%), so its advantage depended on the kind of question. Choice A is incorrect because it describes only the handwriting group and doesn’t compare the two methods. Choice B is incorrect because it describes only the laptop group. Choice D is incorrect because it describes a pattern shared by both groups rather than a difference between note-taking methods."
+     "explanation": "Choice C is the best answer because the conclusion has two parts: the newer variety has an advantage when water is scarce, and it has no advantage otherwise. Choice C shows both, with the newer variety yielding much more with half the water (3.3 versus 2.2) but about the same with normal watering (4.0 versus 4.1). Choice A is incorrect because it compares the newer variety with itself under two conditions and says nothing about the older variety. Choice B is incorrect because, although it is accurate, it doesn’t show that the newer variety has no advantage with normal watering. Choice D is incorrect because it describes only normal watering and so doesn’t show the newer variety’s advantage when water is scarce."
     },
     {
      "id": "rw2h-13",
@@ -1408,17 +1408,17 @@
      "type": "mc",
      "domain": "Standard English Conventions",
      "skill": "Form, Structure, and Sense",
-     "difficulty": "hard",
-     "passage": "The old mill on the Ashford River closed in 1931, and most of its buildings were torn down soon afterward. Just downstream from where the mill once stood, half-hidden by willows, ______ the moss-covered remains of a stone bridge that once carried wagons loaded with flour.",
+     "difficulty": "medium",
+     "passage": "After three seasons of falling ticket sales, the orchestra’s board voted to shorten the concert season by six weeks. The next morning, the musicians’ union issued a statement saying that ______ would challenge the decision, arguing that the board had not consulted the players as their contract required.",
      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
      "choices": {
-      "A": "lie",
-      "B": "is lying",
-      "C": "lies",
-      "D": "has lain"
+      "A": "it",
+      "B": "they",
+      "C": "one",
+      "D": "those"
      },
      "answer": "A",
-     "explanation": "Choice A is the best answer because in this sentence the subject, “the moss-covered remains,” comes after the verb, and the plural verb “lie” agrees with the plural noun “remains.” Choice C is incorrect because “lies” is singular. Choice B is incorrect because “is lying” is singular. Choice D is incorrect because “has lain” is singular."
+     "explanation": "Choice A is the best answer because the pronoun refers to “the musicians’ union,” a singular noun naming one organization, so the singular pronoun “it” is needed. Choice B is incorrect because “they” is plural and doesn’t agree with the singular antecedent “union,” even though the union is made up of many musicians. Choice C is incorrect because “one” refers to an unspecified person or thing, not to the union. Choice D is incorrect because “those” is plural and has no plural antecedent in the sentence."
     },
     {
      "id": "rw2h-16",
@@ -1426,17 +1426,17 @@
      "type": "mc",
      "domain": "Standard English Conventions",
      "skill": "Form, Structure, and Sense",
-     "difficulty": "hard",
-     "passage": "When the after-school coding program began in 2015, it served just twelve students in a single classroom. Since then, more than two thousand students from across the district ______ in it, and several have gone on to study computer science in college.",
+     "difficulty": "medium",
+     "passage": "Grinding the giant glass mirror for the observatory’s new telescope took far longer than planned. By the time the mirror was finally finished in 1947, the astronomers who had designed the instrument ______ for nearly two decades to use it, and several of them had retired.",
      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
      "choices": {
-      "A": "enrolled",
-      "B": "had enrolled",
-      "C": "will enroll",
-      "D": "have enrolled"
+      "A": "waited",
+      "B": "have waited",
+      "C": "are waiting",
+      "D": "had been waiting"
      },
      "answer": "D",
-     "explanation": "Choice D is the best answer because “Since then” describes a period that began in the past and continues to the present, which calls for the present perfect tense, “have enrolled.” Choice A is incorrect because the simple past doesn’t convey an action continuing up to the present. Choice B is incorrect because the past perfect describes an action completed before another past event, but the enrollment continues to the present. Choice C is incorrect because the enrollment has already happened."
+     "explanation": "Choice D is the best answer because the waiting began before, and continued up to, another past event, the mirror’s completion in 1947, which is signaled by “By the time.” The past perfect progressive “had been waiting” expresses an action that continued up to a point in the past. Choice A is incorrect because the simple past “waited” doesn’t show that the waiting continued up to the earlier point set by “By the time.” Choice B is incorrect because the present perfect “have waited” connects an action to the present, but the passage describes events in 1947. Choice C is incorrect because the present tense “are waiting” doesn’t fit a past time frame."
     },
     {
      "id": "rw2h-17",
@@ -1534,17 +1534,17 @@
      "type": "mc",
      "domain": "Expression of Ideas",
      "skill": "Transitions",
-     "difficulty": "hard",
-     "passage": "Critics argue that turning Market Street into a car-free plaza has hurt the shops along it. ______ sales at several of the street’s shops did fall during the first year after the change. Across the surrounding district, however, sales rose by 8 percent over the same period as foot traffic increased, and most of the shops that struggled have since recovered.",
+     "difficulty": "medium",
+     "passage": "Critics argue that the city’s new toll on its downtown bridges has simply pushed traffic onto nearby residential streets. ______ traffic on a few side streets close to the bridges did rise during the toll’s first months. Across the city as a whole, however, the number of cars entering downtown fell by 15 percent, and traffic on most of the side streets that saw early increases has since returned to its previous level.",
      "prompt": "Which choice completes the text with the most logical transition?",
      "choices": {
-      "A": "Admittedly,",
-      "B": "Consequently,",
-      "C": "Instead,",
-      "D": "Likewise,"
+      "A": "To be sure,",
+      "B": "Therefore,",
+      "C": "Similarly,",
+      "D": "In contrast,"
      },
      "answer": "A",
-     "explanation": "Choice A is the best answer because the writer grants that the critics have a point, some shops’ sales did fall, before arguing in the next sentence that the overall picture is better. “Admittedly” signals this kind of concession. Choice B is incorrect because the drop in sales isn’t a result of the critics’ argument; the critics’ argument is based on it. Choice C is incorrect because “Instead” would suggest that the falling sales replace or contradict the critics’ claim, but they partly support it. Choice D is incorrect because the sentence doesn’t present a separate, similar point; it acknowledges evidence for the critics’ claim."
+     "explanation": "Choice A is the best answer because the sentence concedes a point that partly supports the critics, that traffic did rise on some side streets, before the passage turns, with “however,” to evidence against their broader claim. “To be sure” signals this kind of concession. Choice B is incorrect because the rise in side-street traffic isn’t presented as a conclusion drawn from the critics’ argument. Choice C is incorrect because the sentence doesn’t describe a second, similar situation. Choice D is incorrect because the sentence agrees with, rather than contrasts with, part of the critics’ claim."
     },
     {
      "id": "rw2h-23",
@@ -1570,17 +1570,17 @@
      "type": "mc",
      "domain": "Expression of Ideas",
      "skill": "Transitions",
-     "difficulty": "hard",
-     "passage": "In a clinical trial, a new medication helped some patients but not others. ______ it lowered blood pressure substantially in patients under age 60 but had no measurable effect in patients aged 60 or older.",
+     "difficulty": "medium",
+     "passage": "A chameleon’s change of color was long thought to work mainly by moving grains of pigment within its skin cells. Research on the panther chameleon suggests that this is not the main mechanism. ______ the animal changes the spacing of tiny crystals in a layer of its skin, and that spacing determines which wavelengths of light the skin reflects.",
      "prompt": "Which choice completes the text with the most logical transition?",
      "choices": {
-      "A": "Furthermore,",
-      "B": "Specifically,",
-      "C": "As a result,",
-      "D": "In other words,"
+      "A": "Moreover,",
+      "B": "Rather,",
+      "C": "Hence,",
+      "D": "Likewise,"
      },
      "answer": "B",
-     "explanation": "Choice B is the best answer because the second sentence gives precise details about the general statement in the first: it identifies which patients the medication helped and which it didn’t. “Specifically” signals that a sentence makes a previous claim more precise. Choice D is incorrect because the second sentence doesn’t simply restate the first in different words; it adds new information about age groups and effects. Choice A is incorrect because the second sentence elaborates on the first rather than adding a separate point. Choice C is incorrect because the effects by age group aren’t a result of the medication helping some patients; they describe which patients it helped."
+     "explanation": "Choice B is the best answer because the final sentence presents the mechanism that replaces the one just rejected: color change does not work mainly by moving pigment but instead by changing the spacing of crystals. “Rather” introduces this kind of correction. Choice A is incorrect because “moreover” adds a further point in support of what came before, but the final sentence replaces the old explanation. Choice C is incorrect because the crystal mechanism isn’t a consequence of the old explanation being rejected. Choice D is incorrect because the final sentence doesn’t describe something similar to the pigment mechanism."
     },
     {
      "id": "rw2h-25",
@@ -2366,7 +2366,7 @@
      "type": "mc",
      "domain": "Algebra",
      "skill": "Linear equations in two variables",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "In the <i>xy</i>-plane, the graph of 2<i>x</i> + <i>ay</i> = 12, where <i>a</i> is a positive constant, is a line. The <i>x</i>-coordinate of the line’s <i>x</i>-intercept is twice the <i>y</i>-coordinate of its <i>y</i>-intercept. What is the value of <i>a</i>?",
      "choices": {
       "A": "6",
@@ -2383,7 +2383,7 @@
      "type": "mc",
      "domain": "Advanced Math",
      "skill": "Equivalent expressions",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "(<i>ax</i> + 3)(2<i>x</i> + <i>b</i>) = 6<i>x</i>² − 9<i>x</i> − 15<br><br>In the given equation, <i>a</i> and <i>b</i> are constants. The equation is true for all values of <i>x</i>. What is the value of <i>a</i> − <i>b</i>?",
      "choices": {
       "A": "−2",
@@ -2400,7 +2400,7 @@
      "type": "spr",
      "domain": "Problem-Solving and Data Analysis",
      "skill": "Percentages",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "The population of a town increased by 8% each year for 2 years. At the end of the 2 years, the population was 5,832. What was the population at the beginning of the 2 years?",
      "answer": [
       "5000"
@@ -2413,7 +2413,7 @@
      "type": "mc",
      "domain": "Geometry and Trigonometry",
      "skill": "Circles",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "In a circle with a radius of 6 centimeters, an arc has a length of 4π centimeters. What is the measure, in radians, of the central angle that intercepts this arc?",
      "choices": {
       "A": "120",
@@ -2430,7 +2430,7 @@
      "type": "spr",
      "domain": "Algebra",
      "skill": "Systems of linear equations",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "<i>kx</i> + 2<i>y</i> = 5<br>3<i>x</i> − 4<i>y</i> = 1<br><br>In the given system of equations, <i>k</i> is a constant. For what value of <i>k</i> does the system have no solution?",
      "answer": [
       "-3/2",
@@ -2461,7 +2461,7 @@
      "type": "spr",
      "domain": "Advanced Math",
      "skill": "Exponential functions",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "The function <i>f</i> is defined by <i>f</i>(<i>x</i>) = 2<sup><i>x</i></sup>. The function <i>g</i> is defined by <i>g</i>(<i>x</i>) = <i>f</i>(<i>x</i> + 3) − <i>f</i>(<i>x</i>). For every value of <i>x</i>, <i>g</i>(<i>x</i>) = <i>k</i> · 2<sup><i>x</i></sup>, where <i>k</i> is a constant. What is the value of <i>k</i>?",
      "answer": [
       "7"
@@ -2474,7 +2474,7 @@
      "type": "mc",
      "domain": "Geometry and Trigonometry",
      "skill": "Circles",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "<i>x</i>² + <i>y</i>² + 6<i>x</i> − 10<i>y</i> + <i>c</i> = 0<br><br>In the <i>xy</i>-plane, the graph of the given equation, where <i>c</i> is a constant, is a circle with a radius of 5. What is the value of <i>c</i>?",
      "choices": {
       "A": "−9",
@@ -2491,7 +2491,7 @@
      "type": "mc",
      "domain": "Algebra",
      "skill": "Linear equations in one variable",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "Machine A makes 40 parts per hour, and machine B makes 25 parts per hour. Machine B starts working 2 hours before machine A starts, and then both machines work without stopping. After machine A has worked for <i>t</i> hours, the two machines have made the same number of parts. What is the value of <i>t</i>?",
      "choices": {
       "A": "5/3",
@@ -2508,7 +2508,7 @@
      "type": "mc",
      "domain": "Problem-Solving and Data Analysis",
      "skill": "One-variable data: mean and median",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "Class A has 20 students, and their mean score on a test was 78. The mean score for the students in class B on the same test was 84. The mean score for the two classes combined was 81.6. How many students are in class B?",
      "choices": {
       "A": "36",
@@ -2525,7 +2525,7 @@
      "type": "mc",
      "domain": "Advanced Math",
      "skill": "Nonlinear equations in one variable",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "<i>x</i>² + <i>bx</i> + 16 = 0<br><br>In the given equation, <i>b</i> is a constant. If the equation has no real solutions, which of the following could be the value of <i>b</i>?",
      "choices": {
       "A": "7",
@@ -2560,28 +2560,28 @@
      "domain": "Advanced Math",
      "skill": "Nonlinear equations in one variable",
      "difficulty": "hard",
-     "prompt": "<i>y</i> = <i>x</i>² − 2<i>x</i> − 3<br><i>y</i> = <i>x</i> + 1<br><br>The graphs of the given equations in the <i>xy</i>-plane intersect at two points. What is the sum of the <i>y</i>-coordinates of the two points?",
+     "prompt": "<i>x</i>² − 6<i>x</i> + <i>k</i> = 0<br><br>In the given equation, <i>k</i> is an integer. For how many values of <i>k</i> does the equation have two different real solutions that are both positive?",
      "answer": [
-      "5"
+      "8"
      ],
-     "explanation": "The correct answer is 5. Setting the expressions for <i>y</i> equal gives <i>x</i>² − 2<i>x</i> − 3 = <i>x</i> + 1, or <i>x</i>² − 3<i>x</i> − 4 = 0. Factoring gives (<i>x</i> − 4)(<i>x</i> + 1) = 0, so <i>x</i> = 4 or <i>x</i> = −1. The corresponding <i>y</i>-values are 4 + 1 = 5 and −1 + 1 = 0, and their sum is 5."
+     "explanation": "The correct answer is 8. The equation has two different real solutions when its discriminant is positive: 36 − 4<i>k</i> &gt; 0, so <i>k</i> &lt; 9. The sum of the solutions is 6, which is positive, and their product is <i>k</i>. Two real numbers with a positive sum are both positive exactly when their product is positive, so <i>k</i> &gt; 0. The integers with 0 &lt; <i>k</i> &lt; 9 are 1 through 8, which is 8 values."
     },
     {
      "id": "math2h-14",
      "number": 14,
      "type": "mc",
      "domain": "Geometry and Trigonometry",
-     "skill": "Circles",
-     "difficulty": "hard",
-     "prompt": "(<i>x</i> − 3)² + (<i>y</i> + 2)² = 25<br><br>In the <i>xy</i>-plane, the graph of the given equation is a circle. The line with equation <i>y</i> = <i>k</i>, where <i>k</i> is a constant, is tangent to the circle. Which of the following could be the value of <i>k</i>?",
+     "skill": "Right triangles and trigonometry",
+     "difficulty": "medium",
+     "prompt": "A right triangle has a hypotenuse of length 13 and an area of 30. What is the sum of the lengths of its two legs?",
      "choices": {
-      "A": "−3",
-      "B": "25",
-      "C": "5",
-      "D": "3"
+      "A": "30",
+      "B": "13",
+      "C": "7",
+      "D": "17"
      },
      "answer": "D",
-     "explanation": "Choice D is correct. The circle has center (3, −2) and radius 5. A horizontal line is tangent to the circle when it passes through the highest or lowest point of the circle, which have <i>y</i>-coordinates −2 + 5 = 3 and −2 − 5 = −7. So <i>k</i> could be 3 or −7, and only 3 is a choice. Choice A results from using the wrong sign of the center’s <i>y</i>-coordinate and subtracting 5 from −2 incorrectly. Choice C is the radius, which ignores the center’s <i>y</i>-coordinate. Choice B is the square of the radius."
+     "explanation": "Choice D is correct. Let <i>a</i> and <i>b</i> be the lengths of the legs. By the Pythagorean theorem, <i>a</i>² + <i>b</i>² = 169, and since the area is 30, (1/2)<i>a</i><i>b</i> = 30, so <i>a</i><i>b</i> = 60. Then (<i>a</i> + <i>b</i>)² = <i>a</i>² + 2<i>a</i><i>b</i> + <i>b</i>² = 169 + 120 = 289, so <i>a</i> + <i>b</i> = 17. (The legs are 5 and 12.) Choice A is the area, not the sum of the legs. Choice B is the length of the hypotenuse. Choice C is the difference between the lengths of the legs, 12 − 5, not their sum."
     },
     {
      "id": "math2h-15",
@@ -2589,16 +2589,16 @@
      "type": "mc",
      "domain": "Algebra",
      "skill": "Linear functions",
-     "difficulty": "hard",
-     "prompt": "For the linear function <i>f</i>, <i>f</i>(3) = 11 and <i>f</i>(7) = 23. For what value of <i>x</i> does <i>f</i>(<i>x</i>) = 0?",
+     "difficulty": "medium",
+     "prompt": "The linear function <i>f</i> satisfies <i>f</i>(3<i>x</i> + 1) = 6<i>x</i> + 5 for all values of <i>x</i>. What is the value of <i>f</i>(10)?",
      "choices": {
-      "A": "2",
-      "B": "2/3",
-      "C": "−2/3",
-      "D": "−3/2"
+      "A": "65",
+      "B": "35",
+      "C": "23",
+      "D": "20"
      },
      "answer": "C",
-     "explanation": "Choice C is correct. The slope of <i>f</i> is (23 − 11)/(7 − 3) = 3. Then <i>f</i>(<i>x</i>) = 3<i>x</i> + <i>b</i>, and <i>f</i>(3) = 9 + <i>b</i> = 11 gives <i>b</i> = 2, so <i>f</i>(<i>x</i>) = 3<i>x</i> + 2. Setting 3<i>x</i> + 2 = 0 gives <i>x</i> = −2/3. Choice D results from solving 2<i>x</i> + 3 = 0, switching the slope and intercept. Choice B results from a sign error. Choice A is the <i>y</i>-intercept of the graph of <i>f</i>, not the value of <i>x</i> for which <i>f</i>(<i>x</i>) = 0."
+     "explanation": "Choice C is correct. Choosing <i>x</i> = 3 makes 3<i>x</i> + 1 = 10, so <i>f</i>(10) = 6(3) + 5 = 23. (In general, if <i>u</i> = 3<i>x</i> + 1, then <i>x</i> = (<i>u</i> − 1)/3 and <i>f</i>(<i>u</i>) = 2(<i>u</i> − 1) + 5 = 2<i>u</i> + 3.) Choice A substitutes 10 for <i>x</i> in 6<i>x</i> + 5. Choice B substitutes 10 for <i>x</i> in 3<i>x</i> + 5. Choice D is 2 × 10, which leaves out the constant term."
     },
     {
      "id": "math2h-16",
@@ -2607,15 +2607,15 @@
      "domain": "Problem-Solving and Data Analysis",
      "skill": "One-variable data: mean and median",
      "difficulty": "hard",
-     "prompt": "The scores of 10 students on a quiz have a mean of 50 points and a standard deviation of 4 points. The teacher then gives every student 7 bonus points. After the bonus points are added, what are the mean and the standard deviation of the 10 scores?",
+     "prompt": "A list of 6 positive integers has a mean of 5 and a median of 4. The list has a unique mode of 3. What is the greatest possible value of the largest integer in the list?",
      "choices": {
-      "A": "Mean 57, standard deviation 4",
-      "B": "Mean 57, standard deviation 11",
-      "C": "Mean 50, standard deviation 4",
-      "D": "Mean 50, standard deviation 11"
+      "A": "12",
+      "B": "13",
+      "C": "15",
+      "D": "10"
      },
      "answer": "A",
-     "explanation": "Choice A is correct. Adding 7 points to every score shifts every score, and therefore the mean, up by 7, so the mean is 57. The spread of the scores doesn’t change, because each score is the same distance from the new mean as it was from the old one, so the standard deviation remains 4. Choice D is incorrect because the mean increases and the standard deviation doesn’t. Choice B is incorrect because adding a constant doesn’t change the standard deviation. Choice C is incorrect because the mean increases by 7."
+     "explanation": "Choice A is correct. The sum of the integers is 6 × 5 = 30, and the third and fourth integers in order have a sum of 2 × 4 = 8. Since 3 is the unique mode, it appears at least twice. The third and fourth integers can’t both be 4, because then 4 would appear twice and 3, which could only fill the first two places, would at most tie it. So the third integer is 3 and the fourth is 5. To make the largest integer as great as possible, the others should be as small as possible: the first is 1 and the second is 3. The fifth can’t be 5, because 5 would then tie 3 as a mode, so it is at least 6. The largest integer is then 30 − (1 + 3 + 3 + 5 + 6) = 12, from the list 1, 3, 3, 5, 6, 12. Choice B results from letting the fifth integer be 5, which makes 3 and 5 both modes. Choice C results from ignoring the mode condition, as in the list 1, 1, 3, 5, 5, 15. Choice D results from making the first three integers all 3, which is not necessary."
     },
     {
      "id": "math2h-17",
@@ -2624,15 +2624,15 @@
      "domain": "Advanced Math",
      "skill": "Equivalent expressions",
      "difficulty": "hard",
-     "prompt": "Which expression is equivalent to √(<i>x</i>³) · ∛<i>x</i>, for <i>x</i> &gt; 0?",
+     "prompt": "If <i>a</i> + <i>b</i> = 5 and <i>a</i>² + <i>b</i>² = 17, what is the value of <i>a</i>⁴ + <i>b</i>⁴?",
      "choices": {
-      "A": "<i>x</i><sup>11/6</sup>",
-      "B": "<i>x</i><sup>9/2</sup>",
-      "C": "<i>x</i><sup>1/2</sup>",
-      "D": "<i>x</i><sup>4/5</sup>"
+      "A": "257",
+      "B": "289",
+      "C": "273",
+      "D": "225"
      },
      "answer": "A",
-     "explanation": "Choice A is correct. √(<i>x</i>³) = <i>x</i><sup>3/2</sup> and ∛<i>x</i> = <i>x</i><sup>1/3</sup>. Multiplying powers with the same base adds the exponents: 3/2 + 1/3 = 9/6 + 2/6 = 11/6. Choice C results from multiplying the exponents and simplifying incorrectly: (3/2)(1/3) = 1/2. Choice D results from adding the numerators and adding the denominators. Choice B results from multiplying 3/2 by 3."
+     "explanation": "Choice A is correct. Since (<i>a</i> + <i>b</i>)² = <i>a</i>² + 2<i>a</i><i>b</i> + <i>b</i>², 25 = 17 + 2<i>a</i><i>b</i>, so <i>a</i><i>b</i> = 4. Then <i>a</i>⁴ + <i>b</i>⁴ = (<i>a</i>² + <i>b</i>²)² − 2<i>a</i>²<i>b</i>² = 17² − 2(4²) = 289 − 32 = 257. (The values are 1 and 4: 1 + 256 = 257.) Choice B is (<i>a</i>² + <i>b</i>²)², which includes the extra 2<i>a</i>²<i>b</i>². Choice C adds 2<i>a</i>²<i>b</i>² instead of subtracting it. Choice D results from using <i>a</i><i>b</i> = 8."
     },
     {
      "id": "math2h-18",
@@ -2641,15 +2641,15 @@
      "domain": "Geometry and Trigonometry",
      "skill": "Area and volume",
      "difficulty": "hard",
-     "prompt": "A right circular cylinder with a radius of 3 inches and a height of 10 inches is completely filled with water. All of the water is poured into an empty cube-shaped container with an edge length of 8 inches. What is the height, in inches, of the water in the cube?",
+     "prompt": "Two right circular cylinders are similar. The ratio of the volume of the smaller cylinder to the volume of the larger cylinder is 8 to 27. The lateral (curved) surface area of the smaller cylinder is 40π square centimeters. What is the lateral surface area, in square centimeters, of the larger cylinder?",
      "choices": {
-      "A": "45π/4",
-      "B": "45π/32",
-      "C": "45/32",
-      "D": "45π/256"
+      "A": "60π",
+      "B": "90π",
+      "C": "135π",
+      "D": "80π"
      },
      "answer": "B",
-     "explanation": "Choice B is correct. The volume of the water is π(3)²(10) = 90π cubic inches. The base of the cube has an area of 8² = 64 square inches, so the height of the water is 90π/64 = 45π/32 inches, or about 4.4 inches. Choice C leaves out π from the volume of the cylinder. Choice D results from dividing the volume of the water by the volume of the cube, 512 cubic inches, which gives the fraction of the cube that is filled, not the height. Choice A results from dividing the volume of the water by the edge length, 8, instead of by the area of the base."
+     "explanation": "Choice B is correct. For similar solids, the ratio of volumes is the cube of the ratio of corresponding lengths, so the length ratio is ∛(8/27) = 2/3. Areas scale by the square of the length ratio, (2/3)² = 4/9. So the larger lateral area is 40π × 9/4 = 90π. Choice A scales the area by the length ratio, 3/2. Choice C scales the area by the volume ratio, 27/8. Choice D doubles the area."
     },
     {
      "id": "math2h-19",
@@ -2657,7 +2657,7 @@
      "type": "spr",
      "domain": "Advanced Math",
      "skill": "Exponential functions",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "3<sup><i>x</i></sup> = 27 · 9<sup>2<i>x</i> − 5</sup><br><br>What value of <i>x</i> is the solution to the given equation?",
      "answer": [
       "7/3",
@@ -2670,30 +2670,30 @@
      "number": 20,
      "type": "mc",
      "domain": "Problem-Solving and Data Analysis",
-     "skill": "Inference from sample statistics and margin of error",
+     "skill": "Probability and conditional probability",
      "difficulty": "hard",
-     "prompt": "To estimate the average time that adults in a town spend commuting to work each day, a researcher surveyed 300 adults waiting on the platform of the town’s train station during the morning rush hour. Which of the following is the best reason the researcher’s estimate may be inaccurate?",
+     "prompt": "A three-digit positive integer whose digits have a sum of 5 will be chosen at random. What is the probability that the chosen integer is even?",
      "choices": {
-      "A": "Some of the adults surveyed may not live in the town.",
-      "B": "The sample size of 300 is too small to estimate any average.",
-      "C": "The survey asked about time rather than distance.",
-      "D": "The sample was not selected at random from all adults in the town, and people taking the train may commute differently from other adults."
+      "A": "1/2",
+      "B": "2/5",
+      "C": "1/3",
+      "D": "3/5"
      },
      "answer": "D",
-     "explanation": "Choice D is correct. The sample includes only people at the train station during rush hour, so it leaves out adults who drive, walk, work from home, or travel at other times. Because the sample wasn’t randomly selected from all adults in the town, it may not represent them, and the estimate may be inaccurate. Choice B is incorrect because a sample of 300 can give a useful estimate if it is selected at random. Choice A points to a possible problem but a less fundamental one than the nonrandom sample, which would bias the estimate even if every person surveyed lived in the town. Choice C is incorrect because the researcher wants to estimate commuting time, so asking about time is appropriate."
+     "explanation": "Choice D is correct. First count the three-digit integers whose digits have a sum of 5. The hundreds digit is 1 through 5. If it is 1, 2, 3, 4, or 5, the other two digits have a sum of 4, 3, 2, 1, or 0, which can happen in 5, 4, 3, 2, or 1 ways, respectively, for a total of 15 integers. The integer is even when its units digit is 0, 2, or 4. With units digit 0, the first two digits have a sum of 5 with the hundreds digit at least 1: 5 ways. With units digit 2, they have a sum of 3: 3 ways. With units digit 4, they have a sum of 1: 1 way, the integer 104. That gives 5 + 3 + 1 = 9 even integers, and the probability is 9/15 = 3/5. Choice A assumes that half of any set of integers is even. Choice B is the probability that the integer is odd. Choice C counts only the even integers with units digit 0 as a fraction of the total, 5/15."
     },
     {
      "id": "math2h-21",
      "number": 21,
      "type": "spr",
      "domain": "Algebra",
-     "skill": "Linear equations in one variable",
-     "difficulty": "hard",
-     "prompt": "(2/3)(6<i>x</i> − 9<i>k</i>) + 4 = 4<i>x</i> + 10<br><br>In the given equation, <i>k</i> is a constant. The equation has infinitely many solutions. What is the value of <i>k</i>?",
+     "skill": "Linear inequalities in one or two variables",
+     "difficulty": "medium",
+     "prompt": "How many positive integers <i>n</i> satisfy <i>n</i>/4 + 3 &lt; <i>n</i> − 6 &lt; 40?",
      "answer": [
-      "-1"
+      "33"
      ],
-     "explanation": "The correct answer is −1. Distributing gives 4<i>x</i> − 6<i>k</i> + 4 = 4<i>x</i> + 10. Both sides have the same <i>x</i> term, so the equation is true for every <i>x</i> exactly when −6<i>k</i> + 4 = 10. This gives −6<i>k</i> = 6, so <i>k</i> = −1."
+     "explanation": "The correct answer is 33. The left inequality, <i>n</i>/4 + 3 &lt; <i>n</i> − 6, gives 9 &lt; (3/4)<i>n</i>, so <i>n</i> &gt; 12. The right inequality, <i>n</i> − 6 &lt; 40, gives <i>n</i> &lt; 46. The integers with 12 &lt; <i>n</i> &lt; 46 are 13 through 45, which is 45 − 13 + 1 = 33 integers."
     },
     {
      "id": "math2h-22",
@@ -2701,7 +2701,7 @@
      "type": "mc",
      "domain": "Advanced Math",
      "skill": "Quadratic functions",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "The quadratic function <i>g</i> has zeros at <i>x</i> = −1 and <i>x</i> = 9, and the graph of <i>y</i> = <i>g</i>(<i>x</i>) in the <i>xy</i>-plane passes through the point (0, 18). What is the maximum value of <i>g</i>(<i>x</i>)?",
      "choices": {
       "A": "100",

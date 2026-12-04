@@ -557,16 +557,16 @@
      "domain": "Craft and Structure",
      "skill": "Words in Context",
      "difficulty": "hard",
-     "passage": "Chestnut blight reached North America around 1900 on imported nursery trees. Its spread was at first so ______ that for years foresters attributed the scattered dying trees to drought or old age, and by the time the fungus was identified, it had already established itself across several states.",
+     "passage": "The themes in the composer’s early sketchbooks are largely ______: melodic fragments break off after a few bars, harmonies are left unresolved, and margins are crowded with notes such as “develop later.” Several of these ideas would not take full shape until the symphonies she wrote decades afterward.",
      "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
      "choices": {
-      "A": "insidious",
-      "B": "conspicuous",
-      "C": "benign",
-      "D": "abrupt"
+      "A": "inchoate",
+      "B": "derivative",
+      "C": "meticulous",
+      "D": "superfluous"
      },
      "answer": "A",
-     "explanation": "Choice A is the best answer because the blight spread harmfully while going unrecognized: foresters blamed other causes until the fungus was well established. A danger that progresses gradually and without being noticed is insidious. Choice B is incorrect because a conspicuous spread would be easy to notice, but foresters failed to recognize it. Choice D is incorrect because the text describes scattered losses that went unexplained for years, not a sudden event. Choice C is incorrect because the blight was destructive, not harmless."
+     "explanation": "Choice A is the best answer because the sketchbook themes are described as fragments, unresolved and marked “develop later,” ideas that only later “take full shape.” Something just begun and not yet fully formed is “inchoate.” Choice B is incorrect because nothing in the text suggests that the themes imitate other composers’ work. Choice C is incorrect because broken-off fragments and unresolved harmonies are the opposite of careful, finished work. Choice D is incorrect because the text says the ideas were later developed into symphonies, so they weren’t unnecessary."
     },
     {
      "id": "rw2-03",
@@ -748,17 +748,17 @@
      "type": "mc",
      "domain": "Information and Ideas",
      "skill": "Command of Evidence",
-     "difficulty": "hard",
-     "passage": "In some coastal areas, oystercatchers, shorebirds that feed on mussels, open shells in one of two ways: some birds hammer through the shell, while others stab their bill between the two halves before the mussel can close. Ornithologist Pieter Visser hypothesizes that young oystercatchers learn their technique mainly from the parents that feed them rather than developing it on their own.",
-     "prompt": "Which finding, if true, would most directly support Visser’s hypothesis?",
+     "difficulty": "medium",
+     "passage": "Egyptian vultures in parts of East Africa break open ostrich eggs, which are too thick for their beaks, by picking up stones and throwing them at the shell. Not every population of the species does this. Ecologist Amara Osei hypothesizes that young vultures acquire stone throwing mainly by watching older birds rather than by discovering it through their own trial and error.",
+     "prompt": "Which finding, if true, would most directly support Osei’s hypothesis?",
      "choices": {
-      "A": "Adult oystercatchers rarely switch from one technique to the other.",
-      "B": "Chicks raised by foster parents tended to use the technique of their foster parents, even when it differed from the technique of their biological parents.",
-      "C": "Hammering shells takes longer, on average, than stabbing between the halves.",
-      "D": "Oystercatchers that hammer shells tend to have shorter, blunter bills than those that stab."
+      "A": "Vultures that throw stones at ostrich eggs open them in fewer attempts, on average, than vultures that peck at the shell.",
+      "B": "Captive young vultures housed beside an aviary of stone-throwing adults began throwing stones within weeks, while young vultures given the same stones and eggs but kept out of sight of any adults had not done so after a year.",
+      "C": "Adult vultures that throw stones at ostrich eggs rarely throw stones at the smaller eggs of other birds, which they can break with their beaks.",
+      "D": "Young vultures in the wild remain with older birds for several months after leaving the nest and feed alongside them at the same food sources."
      },
      "answer": "B",
-     "explanation": "Choice B is the best answer because chicks adopting the technique of the parents that raised and fed them, rather than that of their biological parents, indicates that the technique is learned from the feeding parents, as Visser hypothesizes. Choice D is incorrect because a link between bill shape and technique could suggest that technique depends on physical traits rather than on learning. Choice A is incorrect because adults’ consistency doesn’t show where the technique came from. Choice C is incorrect because the speed of each technique doesn’t show how young birds acquire one."
+     "explanation": "Choice B is the best answer because it compares young vultures that differ only in whether they could watch older birds: those that saw stone-throwing adults took up the behavior, while those that had the same stones and eggs but no one to watch did not discover it on their own. That is direct support for learning by observation over trial and error. Choice A is incorrect because it shows that stone throwing is efficient, not how young birds acquire it. Choice C is incorrect because it describes when adults use the behavior, not how they learned it. Choice D is incorrect because it shows only that young birds have the opportunity to watch older birds; it doesn’t show that watching, rather than their own trial and error, is how they acquire the behavior."
     },
     {
      "id": "rw2-12",
@@ -868,17 +868,17 @@
      "type": "mc",
      "domain": "Standard English Conventions",
      "skill": "Form, Structure, and Sense",
-     "difficulty": "hard",
-     "passage": "Examining a Roman shipwreck off the coast of Sicily, ______ the cargo consisted largely of amphorae of fish sauce, a condiment that was as popular in the ancient Mediterranean as ketchup is today.",
+     "difficulty": "medium",
+     "passage": "The collection of letters exchanged by the two astronomers, which together span nearly forty years and record their disagreements over the age of the universe, ______ been digitized by the university library and can now be searched online.",
      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
      "choices": {
-      "A": "divers found that",
-      "B": "it was found by divers that",
-      "C": "the cargo was found by divers to have",
-      "D": "the divers’ discovery was that"
+      "A": "has",
+      "B": "have",
+      "C": "having",
+      "D": "were to have"
      },
      "answer": "A",
-     "explanation": "Choice A is the best answer because the introductory phrase “Examining a Roman shipwreck off the coast of Sicily” must be followed by the people doing the examining, “divers.” Choice C is incorrect because it makes “the cargo” the subject, illogically suggesting that the cargo examined the shipwreck. Choice B is incorrect because it places “it” next to the modifier, illogically suggesting that “it” examined the shipwreck. Choice D is incorrect because it makes “discovery” the subject, suggesting that the discovery did the examining."
+     "explanation": "Choice A is the best answer because the subject of the main clause is the singular noun “collection,” not “letters,” “astronomers,” or “years,” which appear in a prepositional phrase and a relative clause between the subject and the verb. The singular verb “has” agrees with “collection,” and the clause needs a finite verb to pair with “can now be searched.” Choice B is incorrect because the plural verb “have” agrees with “letters” or “years” rather than the subject. Choice C is incorrect because “having” is not a finite verb and leaves the sentence without a main verb. Choice D is incorrect because “were to have” is plural and expresses a hypothetical future, which doesn’t fit a statement that the letters can now be searched."
     },
     {
      "id": "rw2-17",
@@ -994,17 +994,17 @@
      "type": "mc",
      "domain": "Expression of Ideas",
      "skill": "Transitions",
-     "difficulty": "hard",
-     "passage": "Architects once assumed that the coolest building design for a hot, dry climate would have large windows to catch every breeze. Traditional houses in such regions suggest otherwise: they often have thick walls and few small windows. ______ the thick walls absorb the day’s heat slowly and release it at night, when the air outside has cooled and windows can be opened.",
+     "difficulty": "medium",
+     "passage": "Many banksia shrubs in Australia hold their seeds for years inside woody pods that are sealed shut with resin. The pods open only after the heat of a fire has melted the resin, and the seeds then fall onto ground that the fire has cleared of competing plants and enriched with ash. ______ a fire that kills an adult banksia is also what allows the next generation to take its place.",
      "prompt": "Which choice completes the text with the most logical transition?",
      "choices": {
-      "A": "In addition,",
-      "B": "Specifically,",
-      "C": "Regardless,",
-      "D": "Instead,"
+      "A": "Still,",
+      "B": "Thus,",
+      "C": "Likewise,",
+      "D": "Meanwhile,"
      },
      "answer": "B",
-     "explanation": "Choice B is the best answer because the sentence explains in detail how the thick walls of traditional houses keep them cool, elaborating on the previous claim. Choice D is incorrect because the sentence doesn’t introduce an alternative to the thick-walled design; it explains how that design works. Choice A is incorrect because the sentence doesn’t add a separate point; it explains the one just made. Choice C is incorrect because the sentence doesn’t dismiss what came before; it builds on it."
+     "explanation": "Choice B is the best answer because the final sentence states a conclusion that follows from the previous two: since the seeds are released only by fire and land on ground the fire has cleared, the same fire that kills the parent plant enables its offspring. “Thus” signals this kind of conclusion. Choice A is incorrect because “still” signals a point that holds despite what came before, but the final sentence follows from, rather than goes against, the previous information. Choice C is incorrect because the final sentence doesn’t describe a second, similar case. Choice D is incorrect because the final sentence doesn’t describe something happening at the same time as the events before it; it draws a conclusion from them."
     },
     {
      "id": "rw2-24",
@@ -1066,17 +1066,17 @@
      "type": "mc",
      "domain": "Expression of Ideas",
      "skill": "Rhetorical Synthesis",
-     "difficulty": "hard",
-     "passage": "While researching a topic, a student has taken the following notes:\n• Matcha and sencha are both Japanese green teas made from the same plant, <i>Camellia sinensis</i>.\n• For matcha, the plants are shaded for several weeks before harvest.\n• Shading increases the leaves’ levels of chlorophyll and the amino acid L-theanine.\n• Sencha plants are grown in full sun.\n• Matcha leaves are ground into a fine powder; sencha leaves are steeped whole.",
-     "prompt": "The student wants to explain a difference in how the two teas are grown and its effect on the leaves. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+     "difficulty": "easy",
+     "passage": "While researching a topic, a student has taken the following notes:\n• Puquios are underground water channels in the Nazca region of southern Peru.\n• They carry groundwater to fields in a desert where rain almost never falls.\n• Along each channel are funnel-shaped openings, called <i>ojos</i>, that spiral down from the surface.\n• Researchers think wind entering the ojos creates pressure that helps push water through the channels.\n• The ojos also let workers climb down to clear the channels of silt.\n• Some puquios are still used by farmers today.",
+     "prompt": "The student wants to explain how the ojos help the puquios function. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
      "choices": {
-      "A": "Unlike sencha plants, which grow in full sun, matcha plants are shaded before harvest, which raises the leaves’ levels of chlorophyll and L-theanine.",
-      "B": "Both matcha and sencha are Japanese green teas made from <i>Camellia sinensis</i>.",
-      "C": "Matcha and sencha are made from the same plant, but matcha leaves are ground into powder while sencha leaves are steeped whole.",
-      "D": "Shading tea plants for several weeks increases levels of chlorophyll and L-theanine in their leaves."
+      "A": "The spiral openings along each puquio, called ojos, are thought to let wind push water through the channels, and they also give workers a way to reach the channels to clear them.",
+      "B": "Puquios, underground channels in southern Peru that carry water to fields in a nearly rainless desert, are still used by some farmers today.",
+      "C": "Funnel-shaped openings called ojos spiral down from the surface along the puquios of the Nazca region.",
+      "D": "Because rain almost never falls in the Nazca region, farmers there have depended on underground channels called puquios to bring groundwater to their fields."
      },
      "answer": "A",
-     "explanation": "Choice A is the best answer because it states how the teas are grown differently (shade versus full sun) and the effect of that difference on the leaves (more chlorophyll and L-theanine). Choice C is incorrect because it describes a difference in preparation, not growing. Choice B is incorrect because it states a similarity, not a difference. Choice D is incorrect because it describes the effect of shading without naming the two teas or contrasting them."
+     "explanation": "Choice A is the best answer because it explains two ways the ojos help the puquios work: wind entering them is thought to push water along, and they let workers reach the channels to clear silt. Choice B is incorrect because it describes the puquios and their continued use without mentioning the ojos. Choice C is incorrect because it describes what the ojos look like but not how they help the channels function. Choice D is incorrect because it explains why the puquios were needed, not how the ojos help them function."
     }
    ]
   },
@@ -1444,7 +1444,7 @@
      "type": "mc",
      "domain": "Algebra",
      "skill": "Linear equations in one variable",
-     "difficulty": "medium",
+     "difficulty": "easy",
      "prompt": "If 4<i>x</i> − 7 = 21, what is the value of 8<i>x</i> − 3?",
      "choices": {
       "A": "7",
@@ -1546,7 +1546,7 @@
      "type": "mc",
      "domain": "Advanced Math",
      "skill": "Nonlinear functions",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "The function <i>f</i> is defined by <i>f</i>(<i>x</i>) = −2<i>x</i>² + 12<i>x</i> − 10. What is the maximum value of <i>f</i>(<i>x</i>)?",
      "choices": {
       "A": "3",
@@ -1563,7 +1563,7 @@
      "type": "spr",
      "domain": "Algebra",
      "skill": "Systems of two linear equations in two variables",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "A museum sold 520 tickets on one day. Adult tickets cost $14 each, and student tickets cost $8 each. The total revenue from ticket sales was $5,840. How many adult tickets were sold?",
      "answer": [
       "280"
@@ -1576,7 +1576,7 @@
      "type": "mc",
      "domain": "Advanced Math",
      "skill": "Nonlinear functions",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "The value of an investment increases by 6% each year. By what percent does the value of the investment increase over a 2-year period?",
      "choices": {
       "A": "6",
@@ -1593,7 +1593,7 @@
      "type": "mc",
      "domain": "Geometry and Trigonometry",
      "skill": "Circles",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "A circle with center <i>O</i> has a radius of 10. Chord <i>A</i><i>B</i> of the circle has a length of 12. What is the distance from <i>O</i> to chord <i>A</i><i>B</i>?",
      "choices": {
       "A": "4",
@@ -1610,7 +1610,7 @@
      "type": "spr",
      "domain": "Problem-Solving and Data Analysis",
      "skill": "One-variable data: distributions and measures of center and spread",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "A data set of 9 values has a mean of 20. When a tenth value is added to the data set, the mean of the 10 values is 22. What is the tenth value?",
      "answer": [
       "40"
@@ -1623,7 +1623,7 @@
      "type": "mc",
      "domain": "Algebra",
      "skill": "Linear equations in two variables",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "How many points (<i>x</i>, <i>y</i>) on the graph of 3<i>x</i> + 4<i>y</i> = 24 in the <i>x</i><i>y</i>-plane have coordinates that are both positive integers?",
      "choices": {
       "A": "0",
@@ -1641,11 +1641,11 @@
      "domain": "Advanced Math",
      "skill": "Nonlinear equations in one variable and systems of equations in two variables",
      "difficulty": "hard",
-     "prompt": "<i>x</i>² − 8<i>x</i> + <i>k</i> = 0<br><br>In the given equation, <i>k</i> is a constant. The two solutions of the equation differ by 6. What is the value of <i>k</i>?",
+     "prompt": "<i>x</i>² + <i>k</i><i>x</i> + 12 = 0<br><br>In the given equation, <i>k</i> is a constant. For how many different values of <i>k</i> are both solutions of the equation integers?",
      "answer": [
-      "7"
+      "6"
      ],
-     "explanation": "The correct answer is 7. The sum of the solutions of <i>x</i>² − 8<i>x</i> + <i>k</i> = 0 is 8, and the product is <i>k</i>. If the solutions are <i>r</i> and <i>s</i>, with <i>r</i> + <i>s</i> = 8 and <i>r</i> − <i>s</i> = 6, then <i>r</i> = 7 and <i>s</i> = 1. So <i>k</i> = 7(1) = 7."
+     "explanation": "The correct answer is 6. If the solutions are the integers <i>r</i> and <i>s</i>, then <i>x</i>² + <i>k</i><i>x</i> + 12 = (<i>x</i> − <i>r</i>)(<i>x</i> − <i>s</i>), so <i>r</i><i>s</i> = 12 and <i>k</i> = −(<i>r</i> + <i>s</i>). The pairs of integers with a product of 12 are 1 and 12, 2 and 6, 3 and 4, and the same pairs with both numbers negative. Their sums are ±13, ±8, and ±7, so <i>k</i> can be −13, −8, −7, 7, 8, or 13. That is 6 values."
     },
     {
      "id": "math2-13",
@@ -1653,16 +1653,16 @@
      "type": "mc",
      "domain": "Algebra",
      "skill": "Linear inequalities in one or two variables",
-     "difficulty": "medium",
-     "prompt": "<i>y</i> &lt; −<i>x</i> + 8<br><i>y</i> &gt; 2<i>x</i> − 4<br><br>Which point (<i>x</i>, <i>y</i>) is a solution to the given system of inequalities in the <i>x</i><i>y</i>-plane?",
+     "difficulty": "hard",
+     "prompt": "A school is buying <i>x</i> tablets at $250 each and <i>y</i> laptops at $400 each. It will spend at most $2,000, it will buy at least one of each, and it will buy at least as many tablets as laptops. How many different combinations of numbers of tablets and laptops can the school buy?",
      "choices": {
-      "A": "(5, 4)",
-      "B": "(0, −5)",
-      "C": "(4, 5)",
-      "D": "(2, 3)"
+      "A": "9",
+      "B": "14",
+      "C": "6",
+      "D": "10"
      },
      "answer": "D",
-     "explanation": "Choice D is correct. For (2, 3), the first inequality gives 3 &lt; −2 + 8 = 6, which is true, and the second gives 3 &gt; 2(2) − 4 = 0, which is also true. Choice A is incorrect because 4 &lt; −5 + 8 = 3 is false. Choice B is incorrect because −5 &gt; 2(0) − 4 = −4 is false. Choice C is incorrect because 5 &lt; −4 + 8 = 4 is false."
+     "explanation": "Choice D is correct. The conditions are 250<i>x</i> + 400<i>y</i> ≤ 2,000, <i>x</i> ≥ <i>y</i> ≥ 1, with <i>x</i> and <i>y</i> integers. If <i>y</i> = 1, then 250<i>x</i> ≤ 1,600, so <i>x</i> ≤ 6.4 and <i>x</i> can be 1 through 6 (6 combinations). If <i>y</i> = 2, then 250<i>x</i> ≤ 1,200, so <i>x</i> ≤ 4.8, and with <i>x</i> ≥ 2, <i>x</i> can be 2, 3, or 4 (3 combinations). If <i>y</i> = 3, then 250<i>x</i> ≤ 800, so <i>x</i> ≤ 3.2, and with <i>x</i> ≥ 3, <i>x</i> = 3 (1 combination). If <i>y</i> = 4, then 250<i>x</i> ≤ 400, so <i>x</i> ≤ 1.6, which is less than <i>y</i>. The total is 6 + 3 + 1 = 10. Choice A leaves out one combination, such as 3 tablets and 3 laptops. Choice B ignores the condition that the school buys at least as many tablets as laptops. Choice C counts only the combinations with 1 laptop."
     },
     {
      "id": "math2-14",
@@ -1671,11 +1671,11 @@
      "domain": "Algebra",
      "skill": "Linear functions",
      "difficulty": "hard",
-     "prompt": "For the linear function <i>f</i>, <i>f</i>(−1) = 4 and <i>f</i>(3) = 16. If <i>f</i>(<i>k</i>) = 46, what is the value of <i>k</i>?",
+     "prompt": "For the linear function <i>f</i>, <i>f</i>(2) = <i>k</i> and <i>f</i>(<i>k</i>) = 2, where <i>k</i> is a constant greater than 2. If <i>f</i>(5) = 0, what is the value of <i>k</i>?",
      "answer": [
-      "13"
+      "3"
      ],
-     "explanation": "The correct answer is 13. The slope of <i>f</i> is (16 − 4)/(3 − (−1)) = 12/4 = 3. Since <i>f</i>(3) = 16, 16 = 3(3) + <i>b</i>, so <i>b</i> = 7 and <i>f</i>(<i>x</i>) = 3<i>x</i> + 7. Solving 3<i>k</i> + 7 = 46 gives <i>k</i> = 13."
+     "explanation": "The correct answer is 3. The graph of <i>f</i> passes through (2, <i>k</i>) and (<i>k</i>, 2), so its slope is (2 − <i>k</i>)/(<i>k</i> − 2) = −1, since <i>k</i> ≠ 2. Then <i>f</i>(<i>x</i>) = −(<i>x</i> − 2) + <i>k</i> = −<i>x</i> + <i>k</i> + 2. Since <i>f</i>(5) = 0, −5 + <i>k</i> + 2 = 0, so <i>k</i> = 3. Check: <i>f</i>(<i>x</i>) = −<i>x</i> + 5 gives <i>f</i>(2) = 3 and <i>f</i>(3) = 2."
     },
     {
      "id": "math2-15",
@@ -1684,15 +1684,15 @@
      "domain": "Advanced Math",
      "skill": "Equivalent expressions",
      "difficulty": "hard",
-     "prompt": "Which expression is equivalent to (<i>x</i>² − 16)/(<i>x</i>² − <i>x</i> − 12), for <i>x</i> ≠ 4 and <i>x</i> ≠ −3?",
+     "prompt": "If <i>x</i>² + <i>y</i>² = 29 and <i>x</i><i>y</i> = 10, where <i>x</i> &gt; 0 and <i>y</i> &gt; 0, what is the value of <i>x</i>³ + <i>y</i>³?",
      "choices": {
-      "A": "(x + 4)/(x + 3)",
-      "B": "(x − 4)/(x + 3)",
-      "C": "(x + 4)/(x − 3)",
-      "D": "4/3"
+      "A": "133",
+      "B": "189",
+      "C": "29",
+      "D": "343"
      },
      "answer": "A",
-     "explanation": "Choice A is correct. The numerator factors as (<i>x</i> − 4)(<i>x</i> + 4), and the denominator factors as (<i>x</i> − 4)(<i>x</i> + 3). Dividing out the common factor <i>x</i> − 4 gives (<i>x</i> + 4)/(<i>x</i> + 3). Choice B divides out the wrong factor. Choice C factors the denominator incorrectly as (<i>x</i> − 4)(<i>x</i> − 3). Choice D results from canceling the <i>x</i>² and <i>x</i> terms, which isn’t a valid step."
+     "explanation": "Choice A is correct. Since (<i>x</i> + <i>y</i>)² = <i>x</i>² + 2<i>x</i><i>y</i> + <i>y</i>² = 29 + 20 = 49 and <i>x</i> and <i>y</i> are positive, <i>x</i> + <i>y</i> = 7. Then <i>x</i>³ + <i>y</i>³ = (<i>x</i> + <i>y</i>)(<i>x</i>² − <i>x</i><i>y</i> + <i>y</i>²) = 7(29 − 10) = 133. (The values are 5 and 2: 125 + 8 = 133.) Choice B is 7 × 27, which uses <i>x</i>² + <i>x</i><i>y</i> + <i>y</i>² instead of <i>x</i>² − <i>x</i><i>y</i> + <i>y</i>². Choice C is <i>x</i>² + <i>y</i>². Choice D is (<i>x</i> + <i>y</i>)³, which isn’t equal to <i>x</i>³ + <i>y</i>³."
     },
     {
      "id": "math2-16",
@@ -1701,15 +1701,15 @@
      "domain": "Advanced Math",
      "skill": "Nonlinear functions",
      "difficulty": "hard",
-     "prompt": "The functions <i>f</i> and <i>g</i> are defined by <i>f</i>(<i>x</i>) = 2<i>x</i> + 1 and <i>g</i>(<i>x</i>) = <i>x</i>² − 3. If <i>g</i>(<i>f</i>(<i>k</i>)) = 46 and <i>k</i> &gt; 0, what is the value of <i>k</i>?",
+     "prompt": "The functions <i>f</i> and <i>g</i> are defined by <i>f</i>(<i>x</i>) = <i>x</i>² − 4<i>x</i> and <i>g</i>(<i>x</i>) = <i>f</i>(<i>x</i> − 2) + 3. What is the sum of the solutions to <i>g</i>(<i>x</i>) = 5?",
      "choices": {
-      "A": "2",
-      "B": "3",
-      "C": "4",
-      "D": "7"
+      "A": "4",
+      "B": "8",
+      "C": "5",
+      "D": "2"
      },
      "answer": "B",
-     "explanation": "Choice B is correct. Since <i>g</i>(<i>f</i>(<i>k</i>)) = (<i>f</i>(<i>k</i>))² − 3 = 46, (<i>f</i>(<i>k</i>))² = 49, so <i>f</i>(<i>k</i>) = 7 or <i>f</i>(<i>k</i>) = −7. Then 2<i>k</i> + 1 = 7 gives <i>k</i> = 3, and 2<i>k</i> + 1 = −7 gives <i>k</i> = −4, which isn’t positive. Choice A results from solving 2<i>k</i> + 1 = 5. Choice C is the absolute value of the negative solution. Choice D is the value of <i>f</i>(<i>k</i>), not <i>k</i>."
+     "explanation": "Choice B is correct. The graph of <i>f</i>(<i>x</i>) = <i>x</i>² − 4<i>x</i> is a parabola with axis of symmetry <i>x</i> = 2. The graph of <i>g</i> is the graph of <i>f</i> shifted 2 units right and 3 units up, so its axis of symmetry is <i>x</i> = 4. The two solutions of <i>g</i>(<i>x</i>) = 5 are symmetric about <i>x</i> = 4, so their sum is 2(4) = 8. (Directly: <i>g</i>(<i>x</i>) = (<i>x</i> − 2)² − 4(<i>x</i> − 2) + 3 = <i>x</i>² − 8<i>x</i> + 15, and <i>x</i>² − 8<i>x</i> + 15 = 5 gives <i>x</i>² − 8<i>x</i> + 10 = 0, whose solutions have a sum of 8.) Choice A is the sum of the solutions of <i>f</i>(<i>x</i>) = 0, the unshifted function. Choice C is the value of <i>g</i>(<i>x</i>) in the equation. Choice D is the axis of symmetry of <i>f</i>."
     },
     {
      "id": "math2-17",
@@ -1718,44 +1718,15 @@
      "domain": "Problem-Solving and Data Analysis",
      "skill": "Probability and conditional probability",
      "difficulty": "hard",
-     "prompt": "The partially completed table summarizes the responses of 200 students in grades 10 and 11 who were asked whether they play a musical instrument. Each student is in exactly one of the two grades. If one of the students who play an instrument is selected at random, what is the probability that the student is in grade 11?",
-     "table": {
-      "title": "",
-      "headers": [
-       "",
-       "Plays an instrument",
-       "Doesn’t play an instrument",
-       "Total"
-      ],
-      "rows": [
-       [
-        "Grade 10",
-        "36",
-        "",
-        "100"
-       ],
-       [
-        "Grade 11",
-        "",
-        "56",
-        ""
-       ],
-       [
-        "Total",
-        "80",
-        "",
-        "200"
-       ]
-      ]
-     },
+     "prompt": "Two different integers are chosen at random from the integers 1 through 10, inclusive. What is the probability that the product of the two integers is even?",
      "choices": {
-      "A": "11/50",
-      "B": "11/25",
-      "C": "11/20",
-      "D": "2/5"
+      "A": "1/2",
+      "B": "2/9",
+      "C": "7/9",
+      "D": "3/4"
      },
      "answer": "C",
-     "explanation": "Choice C is correct. Since 100 of the 200 students are in grade 10, 100 are in grade 11. In grade 11, 100 − 56 = 44 students play an instrument. Of the 80 students who play an instrument, 44 are in grade 11, so the probability is 44/80 = 11/20. Choice A is the probability that a randomly selected student from all 200 is a grade 11 student who plays an instrument. Choice B is the probability that a grade 11 student plays an instrument. Choice D is the fraction of all students who play an instrument."
+     "explanation": "Choice C is correct. There are (10 × 9)/2 = 45 equally likely pairs of different integers. The product is odd only when both integers are odd; there are 5 odd integers, so there are (5 × 4)/2 = 10 such pairs. The probability that the product is even is 1 − 10/45 = 35/45 = 7/9. Choice A is the probability that a single chosen integer is even. Choice B is the probability that the product is odd. Choice D results from treating the two choices as independent with replacement: 1 − (1/2)(1/2)."
     },
     {
      "id": "math2-18",
@@ -1763,12 +1734,12 @@
      "type": "spr",
      "domain": "Algebra",
      "skill": "Linear equations in two variables",
-     "difficulty": "hard",
-     "prompt": "In the <i>x</i><i>y</i>-plane, line ℓ passes through the point (4, 1) and is perpendicular to the line with equation 2<i>x</i> − 5<i>y</i> = 10. What is the <i>y</i>-coordinate of the <i>y</i>-intercept of line ℓ?",
+     "difficulty": "medium",
+     "prompt": "<i>y</i> = <i>m</i><i>x</i> − 8<br><i>y</i> = 2<i>x</i> − <i>m</i><br><br>In the given equations, <i>m</i> is a positive constant. In the <i>x</i><i>y</i>-plane, the graphs of the two equations intersect at a point on the <i>x</i>-axis. What is the value of <i>m</i>?",
      "answer": [
-      "11"
+      "4"
      ],
-     "explanation": "The correct answer is 11. Solving 2<i>x</i> − 5<i>y</i> = 10 for <i>y</i> gives <i>y</i> = (2/5)<i>x</i> − 2, so its slope is 2/5. A perpendicular line has slope −5/2. The line with slope −5/2 through (4, 1) is <i>y</i> − 1 = −(5/2)(<i>x</i> − 4), or <i>y</i> = −(5/2)<i>x</i> + 11. So the <i>y</i>-intercept is (0, 11)."
+     "explanation": "The correct answer is 4. If the graphs intersect on the <i>x</i>-axis, they have the same <i>x</i>-intercept. The <i>x</i>-intercept of <i>y</i> = <i>m</i><i>x</i> − 8 is 8/<i>m</i>, and the <i>x</i>-intercept of <i>y</i> = 2<i>x</i> − <i>m</i> is <i>m</i>/2. Setting 8/<i>m</i> = <i>m</i>/2 gives <i>m</i>² = 16, so <i>m</i> = 4 because <i>m</i> is positive. Check: both lines pass through (2, 0)."
     },
     {
      "id": "math2-19",
@@ -1776,7 +1747,7 @@
      "type": "mc",
      "domain": "Geometry and Trigonometry",
      "skill": "Circles",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "In a circle, a central angle of 72° intercepts an arc with length 4π. What is the area of the sector formed by this central angle?",
      "choices": {
       "A": "4π",
@@ -1794,11 +1765,11 @@
      "domain": "Advanced Math",
      "skill": "Nonlinear functions",
      "difficulty": "hard",
-     "prompt": "The function <i>h</i> is defined by <i>h</i>(<i>x</i>) = <i>x</i>² + 8<i>x</i> + <i>c</i>, where <i>c</i> is a constant. The minimum value of <i>h</i>(<i>x</i>) is −5. What is the value of <i>h</i>(1)?",
+     "prompt": "The function <i>f</i> is defined by <i>f</i>(<i>x</i>) = |<i>x</i>² − 6<i>x</i>|. How many values of <i>x</i> satisfy <i>f</i>(<i>x</i>) = 8?",
      "answer": [
-      "20"
+      "4"
      ],
-     "explanation": "The correct answer is 20. The minimum of <i>h</i> occurs at the vertex, where <i>x</i> = −8/2 = −4. So <i>h</i>(−4) = 16 − 32 + <i>c</i> = −5, which gives <i>c</i> = 11. Then <i>h</i>(1) = 1 + 8 + 11 = 20."
+     "explanation": "The correct answer is 4. The equation |<i>x</i>² − 6<i>x</i>| = 8 holds when <i>x</i>² − 6<i>x</i> = 8 or <i>x</i>² − 6<i>x</i> = −8. The first gives <i>x</i>² − 6<i>x</i> − 8 = 0, with the two solutions 3 ± √17. The second gives <i>x</i>² − 6<i>x</i> + 8 = 0, or (<i>x</i> − 2)(<i>x</i> − 4) = 0, with the solutions 2 and 4. All four values are different, so there are 4 values of <i>x</i>."
     },
     {
      "id": "math2-21",
@@ -1806,16 +1777,16 @@
      "type": "mc",
      "domain": "Algebra",
      "skill": "Linear equations in one variable",
-     "difficulty": "medium",
-     "prompt": "Tank A contains 240 liters of water and is being drained at a constant rate of 6 liters per minute. At the same time, tank B contains 60 liters of water and is being filled at a constant rate of 3 liters per minute. After how many minutes will the two tanks contain the same amount of water?",
+     "difficulty": "hard",
+     "prompt": "|2<i>x</i> − 7| = <i>x</i> − 2<br><br>What is the sum of all solutions to the given equation?",
      "choices": {
-      "A": "10",
-      "B": "20",
-      "C": "30",
-      "D": "60"
+      "A": "5",
+      "B": "8",
+      "C": "3",
+      "D": "6"
      },
      "answer": "B",
-     "explanation": "Choice B is correct. After <i>t</i> minutes, tank A contains 240 − 6<i>t</i> liters and tank B contains 60 + 3<i>t</i> liters. Setting these equal gives 240 − 6<i>t</i> = 60 + 3<i>t</i>, so 180 = 9<i>t</i> and <i>t</i> = 20. Choice A results from counting each tank’s rate twice, which gives 18<i>t</i> = 180. Choice C results from dividing 180 by tank A’s rate, 6, alone. Choice D results from dividing 180 by tank B’s rate, 3, alone."
+     "explanation": "Choice B is correct. If 2<i>x</i> − 7 = <i>x</i> − 2, then <i>x</i> = 5; check: |3| = 3 = 5 − 2. If 2<i>x</i> − 7 = −(<i>x</i> − 2), then 3<i>x</i> = 9 and <i>x</i> = 3; check: |−1| = 1 = 3 − 2. Both are solutions, so their sum is 8. Choice A is only one solution. Choice C is only the other solution. Choice D may result from an error in the second case, such as solving 2<i>x</i> − 7 = −<i>x</i> − 2."
     },
     {
      "id": "math2-22",
@@ -1823,7 +1794,7 @@
      "type": "mc",
      "domain": "Advanced Math",
      "skill": "Nonlinear equations in one variable and systems of equations in two variables",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "In the <i>x</i><i>y</i>-plane, the graph of <i>y</i> = <i>x</i>² + <i>k</i><i>x</i> + 9, where <i>k</i> is a positive constant, intersects the <i>x</i>-axis at exactly one point. The graph also intersects the line <i>y</i> = <i>x</i> + 9 at the point (0, 9) and at one other point. What is the <i>x</i>-coordinate of the other point?",
      "choices": {
       "A": "−6",
