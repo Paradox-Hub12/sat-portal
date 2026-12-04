@@ -811,3 +811,49 @@ details.guide > summary{border-bottom-color:color-mix(in srgb,var(--h) 18%,var(-
 .tlist .tgo-link{margin-top:auto;padding-top:4px;font-weight:600;font-size:.92rem;color:var(--h)}
 .tlist .tgo-link i{display:inline-block;font-style:normal}
 @media (prefers-reduced-motion:no-preference){ .tlist .tgo-link i{transition:transform .25s} a.tcard:hover .tgo-link i{transform:translateX(5px)} }
+
+/* ---- study plan and mastery map ---- */
+.psum{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.psum > div{background:var(--surface);border:1px solid var(--line);border-radius:var(--course-radius);padding:14px 16px;display:flex;flex-direction:column;gap:4px}
+.psum b{font-family:var(--f-display);font-weight:800;font-size:1.7rem;font-variant-numeric:tabular-nums}
+.psum small{font-size:.9rem;font-weight:600;color:var(--muted)}
+.pskills{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:var(--course-radius);overflow:hidden}
+.pskill{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) auto;gap:8px 16px;align-items:center;padding:14px 18px;border-top:1px solid var(--line)}
+.pskill:first-child{border-top:0}
+.pskill .pt{display:flex;flex-direction:column;gap:2px;min-width:0}
+.pskill .nm{font-weight:600;color:var(--ink);text-decoration:none}
+.pskill .nm:hover{color:var(--course-accent-text);text-decoration:underline}
+.pskill .pm{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center}
+.chip.due{background:var(--wrong-soft);color:var(--wrong)}
+.pstart{display:flex;flex-direction:column;gap:12px;border-style:dashed;border-color:var(--course-accent)}
+.pform{display:flex;flex-wrap:wrap;gap:16px}
+.pform label{display:flex;flex-direction:column;gap:6px;font-size:.88rem;font-weight:600}
+.pform input,.pform select{font:inherit;font-weight:400;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);min-height:42px}
+.pweeks{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.pweek{border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:var(--surface)}
+.pweek .wh{display:flex;justify-content:space-between;gap:8px;align-items:baseline;margin-bottom:6px}
+.pweek ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px;font-size:.92rem}
+.pwarn{border-left:3px solid var(--wrong);padding:4px 0 4px 12px;font-size:.92rem}
+.mmap{display:flex;flex-direction:column;gap:10px;scroll-margin-top:90px}
+.mmap .mh{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px;margin-bottom:4px}
+.mrow{display:grid;grid-template-columns:190px minmax(0,1fr);gap:10px;align-items:start;padding-top:10px;border-top:1px solid var(--line)}
+.mrow .ma{font-weight:600;font-size:.9rem;color:var(--ink)}
+.mt{display:flex;flex-wrap:wrap;gap:6px}
+.mtile{display:inline-flex;align-items:center;gap:6px;font-size:.82rem;padding:5px 10px;border-radius:99px;border:1px solid var(--line);color:var(--ink);text-decoration:none;background:var(--surface)}
+.mtile:hover{border-color:var(--course-accent)}
+.sq{width:10px;height:10px;border-radius:3px;background:var(--surface-2);border:1px solid var(--line);flex:none;display:inline-block}
+.mtile.prog .sq,.sq.prog{background:var(--course-tint);border-color:var(--course-accent)}
+.mtile.green .sq,.sq.green{background:var(--right);border-color:var(--right)}
+.mtile.gold .sq,.sq.gold{background:var(--brand-badge-building-ink);border-color:var(--brand-badge-building-ink)}
+.mtile.due{border-color:var(--wrong)}
+.sq.due{background:var(--surface);border:2px solid var(--wrong)}
+.mtile .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.mleg{display:flex;flex-wrap:wrap;gap:6px 16px;padding-top:10px;border-top:1px solid var(--line)}
+.mleg span{display:inline-flex;align-items:center;gap:6px}
+@media (max-width:720px){
+  .psum{grid-template-columns:1fr 1fr}
+  .pskill{grid-template-columns:minmax(0,1fr) auto}
+  .pskill .pm{grid-column:1;grid-row:2}
+  .pskill .btn{grid-column:2;grid-row:1/span 2}
+  .mrow{grid-template-columns:1fr}
+}

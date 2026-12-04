@@ -29,6 +29,12 @@ const PAGES = [
     crumbs: [["Study", "/study/"]],
   },
   {
+    path: "/study/plan/", page: "plan", nav: "study",
+    title: "Free SAT Study Plan Built From Your Results | My Rough Page",
+    description: "A free SAT study plan that ranks the skills to study next from your practice tests and lesson drills, then spreads them week by week up to your test date.",
+    crumbs: [["Study", "/study/"], ["Study plan", "/study/plan/"]],
+  },
+  {
     path: "/study/information-and-ideas/", page: "topic-info", nav: "study", area: "Information and Ideas",
     title: "SAT Information and Ideas: Guide and Practice | My Rough Page",
     description: "Central ideas, command of evidence and inferences on the SAT: what each question type asks, strategies, a worked example and free practice questions.",
