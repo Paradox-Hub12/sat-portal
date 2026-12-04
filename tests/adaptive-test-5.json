@@ -1445,16 +1445,16 @@
      "domain": "Standard English Conventions",
      "skill": "Form, Structure, and Sense",
      "difficulty": "medium",
-     "passage": "The orchestra announced last week that ______ next season will open with a program of works by living composers.",
+     "passage": "Collecting moths at lights set out on the mountain over three summers, the entomologists found that the population had a surprising range of color forms. Each of the moths they photographed had a pattern of bands on ______ forewings that differed at least slightly from the patterns of all the others.",
      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
      "choices": {
-      "A": "it’s",
-      "B": "their",
-      "C": "they’re",
+      "A": "their",
+      "B": "they’re",
+      "C": "it’s",
       "D": "its"
      },
      "answer": "D",
-     "explanation": "Choice D is the best answer because the possessive pronoun refers to the singular noun “orchestra,” so “its” is correct. Choice A is incorrect because “it’s” is a contraction of “it is” or “it has.” Choice B is incorrect because “their” is plural and doesn’t agree with “orchestra.” Choice C is incorrect because “they’re” is a contraction of “they are.”"
+     "explanation": "Choice D is the best answer because the pronoun refers to “Each,” the singular subject of the sentence (not the plural “moths,” which is part of the phrase “of the moths”), so the singular possessive pronoun “its” is needed. Choice A is incorrect because the plural pronoun “their” doesn’t agree with the singular “Each.” Choice B is incorrect because “they’re” is a contraction of “they are,” not a possessive. Choice C is incorrect because “it’s” is a contraction of “it is,” not a possessive."
     },
     {
      "id": "rw2h-18",
@@ -2367,7 +2367,7 @@
      "type": "mc",
      "domain": "Algebra",
      "skill": "Linear functions",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "A tank contains 240 liters of water when a valve is opened, and water drains from the tank at a constant rate. After 15 minutes, 165 liters of water remain in the tank. How many more minutes will it take for the tank to empty completely?",
      "choices": {
       "A": "15",
@@ -2384,7 +2384,7 @@
      "type": "mc",
      "domain": "Algebra",
      "skill": "Linear equations in one variable",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "<i>ax</i> + 3 = 2(<i>x</i> − <i>b</i>)<br><br>In the given equation, <i>a</i> and <i>b</i> are constants. The equation has infinitely many solutions. What is the value of <i>ab</i>?",
      "choices": {
       "A": "−3",
@@ -2401,7 +2401,7 @@
      "type": "spr",
      "domain": "Advanced Math",
      "skill": "Nonlinear equations in one variable and systems of equations in two variables",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "<i>y</i> = <i>x</i>² + 2<i>x</i> − 5<br><i>y</i> = 4<i>x</i> + 3<br><br>The graphs of the given equations in the <i>xy</i>-plane intersect at the points (<i>a</i>, <i>b</i>) and (<i>c</i>, <i>d</i>). What is the value of <i>b</i> + <i>d</i>?",
      "answer": [
       "14"
@@ -2414,7 +2414,7 @@
      "type": "mc",
      "domain": "Geometry and Trigonometry",
      "skill": "Circles",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "In the <i>xy</i>-plane, a circle passes through the points (0, 0), (8, 0), and (0, 6). What is the radius of the circle?",
      "choices": {
       "A": "3",
@@ -2431,7 +2431,7 @@
      "type": "spr",
      "domain": "Problem-Solving and Data Analysis",
      "skill": "Percentages",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "A store reduced the price of a shirt by 20%. A sales tax of 8% was then added to the reduced price, and the final cost of the shirt was $43.20. What was the original price, in dollars, of the shirt before the reduction?",
      "answer": [
       "50"
@@ -2444,7 +2444,7 @@
      "type": "mc",
      "domain": "Advanced Math",
      "skill": "Exponential functions",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "The function <i>f</i> is defined by <i>f</i>(<i>x</i>) = 3<sup>2<i>x</i> + 1</sup>. The function can also be written as <i>f</i>(<i>x</i>) = <i>k</i>(9)<sup><i>x</i></sup>, where <i>k</i> is a constant. What is the value of <i>k</i>?",
      "choices": {
       "A": "1",
@@ -2461,7 +2461,7 @@
      "type": "mc",
      "domain": "Algebra",
      "skill": "Linear functions",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "For the linear function <i>h</i>, <i>h</i>(4) − <i>h</i>(1) = 9 and <i>h</i>(0) = 2. What is the value of <i>h</i>(−3)?",
      "choices": {
       "A": "−25",
@@ -2478,7 +2478,7 @@
      "type": "mc",
      "domain": "Geometry and Trigonometry",
      "skill": "Right triangles and trigonometry",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "In triangle <i>XYZ</i>, angle <i>Y</i> is a right angle, and cos <i>X</i> = 0.28. What is the value of sin <i>Z</i>?",
      "choices": {
       "A": "0.28",
@@ -2496,11 +2496,11 @@
      "domain": "Advanced Math",
      "skill": "Equivalent expressions",
      "difficulty": "hard",
-     "prompt": "(<i>x</i>² + <i>kx</i> − 12)/(<i>x</i> − 2) = <i>x</i> + 6<br><br>In the given equation, <i>k</i> is a constant, and the equation is true for all <i>x</i> ≠ 2. What is the value of <i>k</i>?",
+     "prompt": "2<sup><i>a</i></sup> = 3<br>3<sup><i>b</i></sup> = 8<br><br>In the given equations, <i>a</i> and <i>b</i> are constants. What is the value of <i>a</i><i>b</i>?",
      "answer": [
-      "4"
+      "3"
      ],
-     "explanation": "The correct answer is 4. Multiplying both sides by <i>x</i> − 2 gives <i>x</i>² + <i>kx</i> − 12 = (<i>x</i> − 2)(<i>x</i> + 6) = <i>x</i>² + 4<i>x</i> − 12. Matching the coefficients of <i>x</i> gives <i>k</i> = 4."
+     "explanation": "The correct answer is 3. Since 2<sup><i>a</i></sup> = 3, raising both sides to the power <i>b</i> gives 2<sup><i>a</i><i>b</i></sup> = 3<sup><i>b</i></sup>. Since 3<sup><i>b</i></sup> = 8 = 2³, it follows that 2<sup><i>a</i><i>b</i></sup> = 2³, so <i>a</i><i>b</i> = 3."
     },
     {
      "id": "math2h-10",
@@ -2538,7 +2538,7 @@
      "type": "spr",
      "domain": "Advanced Math",
      "skill": "Quadratic functions",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "A rectangle has a perimeter of 40 centimeters and an area of 91 square centimeters. By how many centimeters does the rectangle’s length exceed its width?",
      "answer": [
       "6"
@@ -2568,7 +2568,7 @@
      "type": "mc",
      "domain": "Algebra",
      "skill": "Systems of linear equations",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "At a store, 3 shirts and 2 hats cost a total of $96, and 2 shirts and 3 hats cost a total of $84. Each shirt has the same price, and each hat has the same price. What is the combined price, in dollars, of 1 shirt and 1 hat?",
      "choices": {
       "A": "30",
@@ -2585,16 +2585,16 @@
      "type": "mc",
      "domain": "Problem-Solving and Data Analysis",
      "skill": "Probability and conditional probability",
-     "difficulty": "hard",
-     "prompt": "Two fair six-sided dice, each numbered 1 through 6, are rolled. Given that at least one of the dice shows a 5, what is the probability that the sum of the two numbers rolled is 8?",
+     "difficulty": "medium",
+     "prompt": "An integer from 1 through 30, inclusive, is chosen at random. Given that the integer chosen is a multiple of 3, what is the probability that it is also a multiple of 2 or a multiple of 5, or both?",
      "choices": {
-      "A": "1/18",
-      "B": "5/36",
-      "C": "1/6",
-      "D": "2/11"
+      "A": "1/2",
+      "B": "1/5",
+      "C": "7/10",
+      "D": "3/5"
      },
      "answer": "D",
-     "explanation": "Choice D is correct. Of the 36 equally likely outcomes, 11 have at least one 5: (5, 1) through (5, 6) and (1, 5) through (6, 5), with (5, 5) counted once. Among these, the outcomes with a sum of 8 are (5, 3) and (3, 5). So the probability is 2/11. Choice A is the probability of rolling (5, 3) or (3, 5) out of all 36 outcomes. Choice B is the probability of a sum of 8 out of all 36 outcomes. Choice C results from counting the outcome (5, 5) twice, which gives 12 outcomes with at least one 5 instead of 11."
+     "explanation": "Choice D is correct. The multiples of 3 from 1 through 30 are 3, 6, 9, 12, 15, 18, 21, 24, 27, and 30, which is 10 integers. Of these, the multiples of 2 are 6, 12, 18, 24, and 30, and the multiples of 5 are 15 and 30. Since 30 is in both groups, the number that are multiples of 2 or 5 is 5 + 2 − 1 = 6. The probability is 6/10 = 3/5. Choice A counts only the multiples of 2. Choice B divides the 6 favorable integers by all 30 integers, ignoring the given condition. Choice C adds 5 and 2 without subtracting the integer 30, which was counted twice."
     },
     {
      "id": "math2h-16",
@@ -2602,16 +2602,16 @@
      "type": "mc",
      "domain": "Advanced Math",
      "skill": "Nonlinear functions",
-     "difficulty": "hard",
-     "prompt": "The function <i>f</i> is defined by <i>f</i>(<i>x</i>) = (<i>x</i> − 1)(<i>x</i> − 5), and the function <i>g</i> is defined by <i>g</i>(<i>x</i>) = <i>f</i>(<i>x</i> − 2) + 3. What are the coordinates of the vertex of the graph of <i>y</i> = <i>g</i>(<i>x</i>) in the <i>xy</i>-plane?",
+     "difficulty": "medium",
+     "prompt": "<i>f</i>(<i>x</i>) = <i>x</i>³ + 2<i>x</i>² − 5<i>x</i> + 1<br><br>The function <i>g</i> is defined by <i>g</i>(<i>x</i>) = <i>f</i>(<i>x</i>) + <i>f</i>(−<i>x</i>). What is the value of <i>g</i>(2)?",
      "choices": {
-      "A": "(1, −1)",
-      "B": "(3, −1)",
-      "C": "(5, −7)",
-      "D": "(5, −1)"
+      "A": "9",
+      "B": "36",
+      "C": "2",
+      "D": "18"
      },
      "answer": "D",
-     "explanation": "Choice D is correct. The vertex of the graph of <i>f</i> is halfway between its zeros, 1 and 5, at <i>x</i> = 3, and <i>f</i>(3) = (2)(−2) = −4, so the vertex is (3, −4). The graph of <i>g</i> is the graph of <i>f</i> shifted 2 units right and 3 units up, so its vertex is (3 + 2, −4 + 3) = (5, −1). Choice A shifts the vertex 2 units left instead of right. Choice B doesn’t shift the vertex horizontally. Choice C shifts the vertex down instead of up."
+     "explanation": "Choice D is correct. In <i>f</i>(<i>x</i>) + <i>f</i>(−<i>x</i>), the terms with odd powers cancel: <i>x</i>³ + (−<i>x</i>)³ = 0 and −5<i>x</i> − 5(−<i>x</i>) = 0. The remaining terms give <i>g</i>(<i>x</i>) = 2(2<i>x</i>²) + 2(1) = 4<i>x</i>² + 2. So <i>g</i>(2) = 4(4) + 2 = 18. (Directly: <i>f</i>(2) = 11 and <i>f</i>(−2) = 7.) Choice A is half of the correct value. Choice B is twice the correct value. Choice C is the constant term of <i>g</i>, which is <i>g</i>(0)."
     },
     {
      "id": "math2h-17",
@@ -2620,11 +2620,11 @@
      "domain": "Geometry and Trigonometry",
      "skill": "Circles",
      "difficulty": "hard",
-     "prompt": "In a circle with a radius of 12 inches, an arc has a length of 5π inches. What is the measure, in degrees, of the central angle that intercepts this arc?",
+     "prompt": "Two circles have the same center. A chord of the larger circle has a length of 16 and is tangent to the smaller circle. The area of the region between the two circles is <i>k</i>π. What is the value of <i>k</i>?",
      "answer": [
-      "75"
+      "64"
      ],
-     "explanation": "The correct answer is 75. The circumference of the circle is 2π(12) = 24π inches, so the arc is 5π/24π = 5/24 of the circle. The central angle is (5/24)(360°) = 75°."
+     "explanation": "The correct answer is 64. Let <i>R</i> and <i>r</i> be the radii of the larger and smaller circles. The radius of the smaller circle drawn to the point of tangency is perpendicular to the chord and bisects it, so it forms a right triangle with half the chord, 8, and a radius of the larger circle. So <i>R</i>² = <i>r</i>² + 8², or <i>R</i>² − <i>r</i>² = 64. The area between the circles is π<i>R</i>² − π<i>r</i>² = π(<i>R</i>² − <i>r</i>²) = 64π, so <i>k</i> = 64."
     },
     {
      "id": "math2h-18",
@@ -2633,15 +2633,15 @@
      "domain": "Algebra",
      "skill": "Systems of linear equations",
      "difficulty": "hard",
-     "prompt": "A boat travels 36 kilometers downstream in 2 hours and returns the same 36 kilometers upstream in 3 hours. The boat’s speed in still water and the speed of the river’s current are both constant. What is the speed of the current, in kilometers per hour?",
+     "prompt": "<i>x</i> + <i>y</i> + <i>z</i> = 12<br><i>x</i> + 2<i>y</i> + 3<i>z</i> = 20<br><br>For the given system of equations, what is the value of <i>x</i> − <i>z</i>?",
      "choices": {
-      "A": "3",
-      "B": "6",
-      "C": "12",
-      "D": "15"
+      "A": "4",
+      "B": "8",
+      "C": "−4",
+      "D": "2"
      },
      "answer": "A",
-     "explanation": "Choice A is correct. The downstream speed is 36/2 = 18 km/h, which is the boat’s speed plus the current’s speed. The upstream speed is 36/3 = 12 km/h, which is the boat’s speed minus the current’s speed. Subtracting gives 2<i>c</i> = 6, so <i>c</i> = 3. Choice B is the difference between the two speeds, which is twice the current’s speed. Choice C is the upstream speed. Choice D is the boat’s speed in still water."
+     "explanation": "Choice A is correct. Multiplying the first equation by 2 gives 2<i>x</i> + 2<i>y</i> + 2<i>z</i> = 24. Subtracting the second equation from this gives (2<i>x</i> + 2<i>y</i> + 2<i>z</i>) − (<i>x</i> + 2<i>y</i> + 3<i>z</i>) = 24 − 20, or <i>x</i> − <i>z</i> = 4. The system doesn’t determine <i>x</i>, <i>y</i>, and <i>z</i> individually, but it does determine <i>x</i> − <i>z</i>. Choice B is the difference between the right sides, 20 − 12. Choice C is the value of <i>z</i> − <i>x</i>. Choice D is half the correct value."
     },
     {
      "id": "math2h-19",
@@ -2649,7 +2649,7 @@
      "type": "mc",
      "domain": "Problem-Solving and Data Analysis",
      "skill": "Percentages",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "A town’s population increases by 4% each year. After how many whole years will the population first be at least 50% greater than it is now?",
      "choices": {
       "A": "10",
@@ -2666,7 +2666,7 @@
      "type": "mc",
      "domain": "Geometry and Trigonometry",
      "skill": "Right triangles and trigonometry",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "If sin <i>x</i>° = 0.6 and 0 < <i>x</i> < 90, what is the value of tan <i>x</i>°?",
      "choices": {
       "A": "0.6",
@@ -2684,15 +2684,15 @@
      "domain": "Advanced Math",
      "skill": "Nonlinear equations in one variable and systems of equations in two variables",
      "difficulty": "hard",
-     "prompt": "<i>y</i> = 12/<i>x</i><br><i>y</i> = <i>x</i> + 1<br><br>The graphs of the given equations in the <i>xy</i>-plane intersect at two points. What is the product of the <i>x</i>-coordinates of these two points?",
+     "prompt": "(<i>x</i>² − 4<i>x</i>)² − 2(<i>x</i>² − 4<i>x</i>) − 15 = 0<br><br>What is the sum of all real solutions to the given equation?",
      "choices": {
-      "A": "−12",
-      "B": "−4",
-      "C": "3",
-      "D": "12"
+      "A": "8",
+      "B": "4",
+      "C": "2",
+      "D": "9"
      },
      "answer": "A",
-     "explanation": "Choice A is correct. Setting the expressions for <i>y</i> equal gives 12/<i>x</i> = <i>x</i> + 1. Multiplying both sides by <i>x</i> gives 12 = <i>x</i>² + <i>x</i>, or <i>x</i>² + <i>x</i> − 12 = 0, which factors as (<i>x</i> + 4)(<i>x</i> − 3) = 0. The <i>x</i>-coordinates are −4 and 3, and their product is −12. Choice B is one of the <i>x</i>-coordinates. Choice C is the other <i>x</i>-coordinate. Choice D has the wrong sign."
+     "explanation": "Choice A is correct. Let <i>u</i> = <i>x</i>² − 4<i>x</i>. Then <i>u</i>² − 2<i>u</i> − 15 = 0, or (<i>u</i> − 5)(<i>u</i> + 3) = 0, so <i>u</i> = 5 or <i>u</i> = −3. If <i>x</i>² − 4<i>x</i> = 5, then <i>x</i>² − 4<i>x</i> − 5 = 0, so <i>x</i> = 5 or <i>x</i> = −1. If <i>x</i>² − 4<i>x</i> = −3, then <i>x</i>² − 4<i>x</i> + 3 = 0, so <i>x</i> = 1 or <i>x</i> = 3. All four solutions are real and different, and their sum is 5 + (−1) + 1 + 3 = 8. (Each quadratic has a sum of solutions of 4.) Choice B is the sum of the solutions of only one of the two quadratics. Choice C is the sum of the values of <i>u</i>. Choice D is the sum of only the positive solutions, leaving out −1."
     },
     {
      "id": "math2h-22",
