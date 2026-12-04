@@ -1053,16 +1053,16 @@
      "domain": "Expression of Ideas",
      "skill": "Rhetorical Synthesis",
      "difficulty": "medium",
-     "passage": "While researching a topic, a student has taken the following notes:\n• Ellen Ochoa is an engineer who helped invent optical systems for analyzing images.\n• In 1993, she flew aboard the space shuttle <i>Discovery</i>.\n• She became the first Hispanic woman to go to space.\n• She flew on four space missions in all.\n• From 2013 to 2018, she served as director of NASA’s Johnson Space Center in Houston, Texas.",
-     "prompt": "The student wants to emphasize an accomplishment of Ochoa’s that came after her spaceflights. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+     "passage": "While researching a topic, a student has taken the following notes:\n• Franklin Chang-Díaz was born in Costa Rica in 1950.\n• He earned a doctorate in plasma physics from the Massachusetts Institute of Technology.\n• Between 1986 and 2002, he flew on seven space shuttle missions.\n• His seven spaceflights tied the record for the most by any astronaut.\n• In 2005, after leaving NASA, he founded the Ad Astra Rocket Company, which develops a plasma rocket engine.",
+     "prompt": "The student wants to emphasize an accomplishment of Chang-Díaz’s that came after his spaceflights. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
      "choices": {
-      "A": "Ellen Ochoa helped invent optical systems for analyzing images.",
-      "B": "Ellen Ochoa, the first Hispanic woman to go to space, flew on four space missions.",
-      "C": "In 1993, Ellen Ochoa flew aboard the space shuttle <i>Discovery</i>.",
-      "D": "After flying on four space missions, Ellen Ochoa served as director of NASA’s Johnson Space Center from 2013 to 2018."
+      "A": "Franklin Chang-Díaz earned a doctorate in plasma physics from the Massachusetts Institute of Technology.",
+      "B": "Franklin Chang-Díaz flew on seven space shuttle missions, tying the record for the most spaceflights by any astronaut.",
+      "C": "Born in Costa Rica in 1950, Franklin Chang-Díaz flew on his first space shuttle mission in 1986.",
+      "D": "After flying on seven space shuttle missions, Franklin Chang-Díaz founded the Ad Astra Rocket Company in 2005 to develop a plasma rocket engine."
      },
      "answer": "D",
-     "explanation": "Choice D is the best answer because it highlights Ochoa’s role as director of the Johnson Space Center, an accomplishment that came after her four missions. Choice C is incorrect because it describes one of her spaceflights. Choice B is incorrect because it describes her spaceflights. Choice A is incorrect because it describes her work as an engineer without placing it after her spaceflights."
+     "explanation": "Choice D is the best answer because it emphasizes something Chang-Díaz achieved after his spaceflights: founding a company to develop a plasma rocket engine. Choice A is incorrect because his doctorate came before his spaceflights. Choice B is incorrect because it emphasizes the spaceflights themselves. Choice C is incorrect because it mentions his birth and his first mission, both of which came before his later accomplishment."
     },
     {
      "id": "rw2e-27",

@@ -42,16 +42,16 @@
      "domain": "Craft and Structure",
      "skill": "Words in Context",
      "difficulty": "medium",
-     "passage": "Unlike most deserts, which receive at least occasional rain, parts of Chile’s Atacama Desert are so dry that some scientists study them as ______ for the surface of Mars: if a method can find traces of life in Atacama soil, it may be sensitive enough to use on the red planet.",
+     "passage": "Zebrafish embryos are transparent, and within a few days they develop many of the same organs that humans have, including a beating heart. For this reason, biologists often use the small fish as ______ for studying how the human heart forms: changes they can watch happening inside a zebrafish embryo may suggest what happens, out of sight, in a human one.",
      "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
      "choices": {
       "A": "an exception",
-      "B": "a destination",
+      "B": "a habitat",
       "C": "a rival",
-      "D": "a proxy"
+      "D": "a model"
      },
      "answer": "D",
-     "explanation": "Choice D is the best answer because scientists use the Atacama to stand in for Mars, testing methods there that they hope to use on Mars itself. Something that stands in for something else is “a proxy.” Choice B is incorrect because the Atacama is where the tests happen, not a place scientists are trying to reach on Mars. Choice A is incorrect because the Atacama is studied for its similarity to Mars, not as an exception to it. Choice C is incorrect because nothing suggests competition between the desert and Mars."
+     "explanation": "Choice D is the best answer because biologists study zebrafish to learn about something they can’t easily observe, the forming human heart, so the fish serve as a stand-in, or “a model.” Choice A is incorrect because the fish are useful for what they share with humans, not for being unlike them. Choice B is incorrect because the fish are what scientists study, not a place where something lives. Choice C is incorrect because nothing in the text suggests competition between zebrafish and humans."
     },
     {
      "id": "rw1-03",
@@ -150,16 +150,16 @@
      "domain": "Information and Ideas",
      "skill": "Central Ideas and Details",
      "difficulty": "easy",
-     "passage": "Many people assume that bats are blind, but all bat species can see. Some fruit bats rely mainly on their large eyes and keen sense of smell to find food. Many smaller insect-eating bats use echolocation as well: they make high-pitched calls and listen for the echoes, which tell them the location of prey even in complete darkness. Echolocation adds to their vision rather than replacing it.",
+     "passage": "Many people believe that lightning never strikes the same place twice, but this is far from true. Lightning tends to reach the ground through the tallest object in an area, so the same high points are struck storm after storm. The Empire State Building in New York City, for example, is hit roughly twenty to twenty-five times a year, and tall radio towers and mountain peaks are struck repeatedly as well.",
      "prompt": "Which choice best states the main idea of the text?",
      "choices": {
-      "A": "Insect-eating bats are more skilled hunters than fruit bats.",
-      "B": "Contrary to a common belief, bats can see, and some also use echolocation alongside their vision.",
-      "C": "Fruit bats have larger eyes than insect-eating bats.",
-      "D": "Bats use echolocation because they cannot see in complete darkness."
+      "A": "The Empire State Building is struck by lightning more often than any other building in the world.",
+      "B": "Contrary to a common belief, lightning often strikes the same place more than once, especially tall objects.",
+      "C": "Lightning storms are more common in New York City than in most other places.",
+      "D": "Tall objects such as radio towers are built to protect nearby buildings from lightning."
      },
      "answer": "B",
-     "explanation": "Choice B is the best answer because the text corrects the belief that bats are blind and explains that some bats use echolocation in addition to sight. Choice C is incorrect because the text doesn’t compare the eye sizes of the two groups. Choice D is incorrect because the text stresses that echolocation adds to vision rather than replacing it, and it doesn’t give inability to see in darkness as the reason. Choice A is incorrect because the text doesn’t compare hunting skill."
+     "explanation": "Choice B is the best answer because the text corrects a common belief, that lightning never strikes the same place twice, and explains that tall objects are struck again and again. Choice A is incorrect because the text gives the Empire State Building as one example but never compares it with every other building. Choice C is incorrect because the text doesn’t compare how often storms occur in different places. Choice D is incorrect because the text says tall objects are struck repeatedly but never says they are built to protect other buildings."
     },
     {
      "id": "rw1-09",
@@ -552,16 +552,16 @@
      "domain": "Expression of Ideas",
      "skill": "Rhetorical Synthesis",
      "difficulty": "hard",
-     "passage": "While researching a topic, a student has taken the following notes:\n• Kintsugi is a Japanese technique for repairing broken pottery.\n• Cracks are joined with lacquer mixed with powdered gold or silver.\n• The repair makes the break more visible, not less.\n• Many practitioners say the technique treats damage as part of an object’s history rather than something to hide.\n• Most Western restoration methods aim to make repairs as invisible as possible.",
-     "prompt": "The student wants to contrast kintsugi with a different approach to repair. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+     "passage": "While researching a topic, a student has taken the following notes:\n• For centuries, the Netherlands protected land from river floods mainly by building dikes higher.\n• Higher dikes keep rivers in narrow channels, so water levels rise during floods.\n• After near-disasters in 1993 and 1995, the Dutch government launched a program called Room for the River.\n• The program lowered floodplains, moved some dikes farther from rivers, and dug side channels.\n• These changes let rivers spread out safely during floods.",
+     "prompt": "The student wants to contrast Room for the River with a different approach to flood control. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
      "choices": {
-      "A": "Many practitioners say that kintsugi treats damage as part of an object’s history rather than something to hide.",
-      "B": "Kintsugi, a Japanese technique for repairing pottery, joins cracks with lacquer mixed with powdered gold or silver.",
-      "C": "Whereas most Western restoration methods aim to make repairs invisible, kintsugi highlights breaks with gold or silver, treating damage as part of an object’s history.",
-      "D": "Kintsugi practitioners join cracks with lacquer and powdered gold or silver, and many say the technique treats damage as part of an object’s history."
+      "A": "The Room for the River program lowered floodplains, moved some dikes farther from rivers, and dug side channels so that rivers could spread out safely.",
+      "B": "After near-disasters in 1993 and 1995, the Dutch government launched a flood-control program called Room for the River.",
+      "C": "Instead of simply raising dikes, as the Dutch had done for centuries, Room for the River lets rivers spread out safely by lowering floodplains, moving dikes back, and digging side channels.",
+      "D": "For centuries, the Netherlands protected land from floods by building dikes higher, which kept rivers in narrow channels."
      },
      "answer": "C",
-     "explanation": "Choice C is the best answer because it directly contrasts kintsugi with Western restoration: one makes repairs visible and meaningful, the other hides them. Choice B is incorrect because it describes kintsugi without comparing it to another approach. Choice A is incorrect because it explains kintsugi’s philosophy without naming a different approach. Choice D is incorrect because, although it describes kintsugi’s method and philosophy, it doesn’t mention a different approach to repair."
+     "explanation": "Choice C is the best answer because it sets the program against the older approach of raising dikes, using “Instead of” to make the contrast clear. Choice A is incorrect because it describes the program without comparing it to another approach. Choice B is incorrect because it explains when and why the program began but doesn’t describe a contrasting approach. Choice D is incorrect because it describes only the older approach and doesn’t mention Room for the River."
     }
    ],
    "tier": "routing"
@@ -632,16 +632,16 @@
      "domain": "Craft and Structure",
      "skill": "Words in Context",
      "difficulty": "medium",
-     "passage": "Painter Jacob Lawrence’s sixty-panel <i>Migration Series</i> (1940–1941) tells the story of the movement of Black Americans from the rural South to northern cities. Each small panel is simple on its own, but together the panels form a ______ narrative that follows families from their decisions to leave through their arrival in crowded new neighborhoods.",
+     "passage": "Composer Ilse Marven’s suite for string quartet has five movements, but the players never stop between them. Instead, the last chord of each movement becomes the first chord of the next, so the music flows ______ from beginning to end, and many listeners don’t notice when one movement has given way to another.",
      "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
      "choices": {
-      "A": "trivial",
-      "B": "fragmentary",
-      "C": "hesitant",
-      "D": "cohesive"
+      "A": "abruptly",
+      "B": "sparingly",
+      "C": "reluctantly",
+      "D": "seamlessly"
      },
      "answer": "D",
-     "explanation": "Choice D is the best answer because the panels “together” form a narrative that follows families from start to finish, so the story holds together as a whole, or is “cohesive.” Choice C is incorrect because nothing suggests the narrative is unsure. Choice B is incorrect because the panels join into a continuous story rather than leaving it in pieces. Choice A is incorrect because the series tells the story of a major historical movement, which isn’t trivial."
+     "explanation": "Choice D is the best answer because the movements join without a pause and listeners often can’t tell where one ends and the next begins, so the music flows without visible joins, or “seamlessly.” Choice A is incorrect because the text describes smooth connections, not sudden breaks. Choice B is incorrect because nothing suggests the music is limited or scarce. Choice C is incorrect because music can’t be unwilling, and nothing suggests hesitation."
     },
     {
      "id": "rw2e-05",
@@ -668,16 +668,16 @@
      "domain": "Craft and Structure",
      "skill": "Text Structure and Purpose",
      "difficulty": "medium",
-     "passage": "In 1914, the explorer Ernest Shackleton set out to cross Antarctica on foot. His ship, the <i>Endurance</i>, became trapped in sea ice and was eventually crushed. The expedition never came close to its goal. Yet Shackleton is remembered with admiration, because after the ship was lost he led all twenty-eight members of his crew through nearly two years of hardship to safety.",
+     "passage": "In 1545, the English warship <i>Mary Rose</i> sailed out to meet a French fleet near Portsmouth and, within sight of the shore, suddenly heeled over and sank, taking most of its crew with it. For King Henry VIII, the loss was a disaster. For historians, however, it proved a gift: soft silt on the seabed buried and preserved much of the hull along with thousands of everyday objects, from combs and dice to sailors’ shoes, offering a rare picture of life aboard a sixteenth-century ship.",
      "prompt": "Which choice best describes the overall structure of the text?",
      "choices": {
-      "A": "It describes the construction of a ship and explains why it was unsuited for polar travel.",
-      "B": "It presents a common belief about Shackleton and then shows it to be false.",
-      "C": "It describes an expedition’s goal and failure, then explains why its leader is admired anyway.",
-      "D": "It compares two expeditions to Antarctica and explains why one succeeded."
+      "A": "It describes how a warship was built and explains why it was unsuited for battle.",
+      "B": "It presents a common belief about why a warship sank and then shows that belief to be false.",
+      "C": "It describes a warship’s sudden loss, then explains why the wreck is valued anyway.",
+      "D": "It compares two warships and explains why one remained in service longer."
      },
      "answer": "C",
-     "explanation": "Choice C is the best answer because the text states Shackleton’s goal, describes how the expedition failed, and then, beginning with “Yet,” explains that he is admired for bringing his crew to safety. Choice D is incorrect because only one expedition is discussed. Choice A is incorrect because the text doesn’t describe how the ship was built. Choice B is incorrect because the text doesn’t present and reject a belief about Shackleton."
+     "explanation": "Choice C is the best answer because the text first describes the sinking of the <i>Mary Rose</i> as a disaster and then, with “however,” explains why the preserved wreck is valuable to historians. Choice A is incorrect because the text doesn’t describe how the ship was built. Choice B is incorrect because the text gives no belief about why the ship sank, let alone disproves one. Choice D is incorrect because only one ship is discussed."
     },
     {
      "id": "rw2e-07",
@@ -722,16 +722,16 @@
      "domain": "Information and Ideas",
      "skill": "Central Ideas and Details",
      "difficulty": "medium",
-     "passage": "Tu Youyou, a Chinese scientist, led a team searching for a new treatment for malaria in the 1960s and 1970s. She studied hundreds of traditional herbal remedies and found a fourth-century text describing the use of sweet wormwood to treat fevers. Following a detail in the text, she extracted the plant at a low temperature, which preserved its active compound, artemisinin. Drugs based on artemisinin have since saved millions of lives, and in 2015 Tu received a Nobel Prize for her work.",
-     "prompt": "According to the text, what helped Tu Youyou successfully extract artemisinin?",
+     "passage": "In the 1840s, physician Ignaz Semmelweis worked at a Vienna hospital with two maternity wards. Far more mothers died of fever in the ward run by doctors than in the ward run by midwives. Semmelweis noticed that the doctors often came to the ward directly from performing autopsies, while the midwives did not. Suspecting that the doctors carried something harmful on their hands, he required them to wash in a chlorine solution before examining patients, and deaths in their ward fell sharply. Many of his colleagues, however, rejected his conclusion.",
+     "prompt": "According to the text, what led Semmelweis to suspect that the doctors were spreading the fever?",
      "choices": {
-      "A": "A new laboratory machine developed by her team",
-      "B": "A detail from an ancient text that led her to use a low temperature",
-      "C": "A decision to study only modern medicines",
-      "D": "Advice from scientists who had won Nobel Prizes"
+      "A": "A new microscope that allowed him to see germs on the doctors’ hands",
+      "B": "His observation that the doctors often came to the ward directly from performing autopsies",
+      "C": "Complaints from the midwives about the doctors’ methods",
+      "D": "Reports from other hospitals that had begun using chlorine"
      },
      "answer": "B",
-     "explanation": "Choice B is the best answer because the text says that, “following a detail in the text,” Tu extracted the plant at a low temperature, which preserved artemisinin. Choice A is incorrect because no new machine is mentioned. Choice D is incorrect because the text doesn’t mention advice from other Nobel winners. Choice C is incorrect because Tu studied traditional remedies, not only modern medicines."
+     "explanation": "Choice B is the best answer because the text says Semmelweis noticed that doctors came straight from autopsies while midwives didn’t, and this led him to suspect the doctors’ hands. Choice A is incorrect because the text never mentions a microscope or seeing germs. Choice C is incorrect because the text doesn’t mention any complaints from midwives. Choice D is incorrect because the text describes Semmelweis introducing chlorine himself, not learning of it from other hospitals."
     },
     {
      "id": "rw2e-10",
@@ -1006,7 +1006,7 @@
      "domain": "Expression of Ideas",
      "skill": "Transitions",
      "difficulty": "easy",
-     "passage": "Penguins cannot fly. ______ they are excellent swimmers, using their flipper-like wings to move quickly through the water.",
+     "passage": "With their long, snakelike bodies, electric eels closely resemble the eels found in rivers and oceans around the world. ______ they are not true eels at all; they belong to a group called knifefish and are more closely related to catfish than to the eels they resemble.",
      "prompt": "Which choice completes the text with the most logical transition?",
      "choices": {
       "A": "Similarly,",
@@ -1015,7 +1015,7 @@
       "D": "However,"
      },
      "answer": "D",
-     "explanation": "Choice D is the best answer because the penguins’ swimming skill contrasts with their inability to fly. “However” signals this contrast. Choice C is incorrect because swimming well isn’t a result of being unable to fly. Choice B is incorrect because swimming isn’t an example of being unable to fly. Choice A is incorrect because the two facts aren’t similar."
+     "explanation": "Choice D is the best answer because the second sentence contradicts what the first might lead a reader to expect: although electric eels closely resemble eels, they aren’t true eels. “However” signals this contrast. Choice A is incorrect because the second sentence doesn’t describe something similar. Choice B is incorrect because the second sentence doesn’t give an example of the first. Choice C is incorrect because not being true eels isn’t a result of resembling them."
     },
     {
      "id": "rw2e-23",
@@ -1078,16 +1078,16 @@
      "domain": "Expression of Ideas",
      "skill": "Rhetorical Synthesis",
      "difficulty": "medium",
-     "passage": "While researching a topic, a student has taken the following notes:\n• Mary Anning (1799–1847) was a fossil collector in Lyme Regis, England.\n• In 1811, she and her brother found the first complete ichthyosaur skeleton to be recognized by scientists.\n• In 1823, she found the first complete plesiosaur skeleton.\n• Because she was a woman, she was not allowed to join the Geological Society of London.",
-     "prompt": "The student wants to emphasize Mary Anning’s achievements. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+     "passage": "While researching a topic, a student has taken the following notes:\n• Marie Maynard Daly (1921–2003) was an American biochemist.\n• She grew up in Queens, New York.\n• In 1947, she became the first Black American woman to earn a doctorate in chemistry in the United States.\n• She studied how cholesterol and high blood pressure affect the arteries that supply the heart.\n• Her research helped show a link between high cholesterol and clogged arteries.",
+     "prompt": "The student wants to emphasize Marie Maynard Daly’s achievements. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
      "choices": {
-      "A": "Mary Anning lived in Lyme Regis, England, from 1799 to 1847.",
-      "B": "Mary Anning was not allowed to join the Geological Society of London.",
-      "C": "Mary Anning was a fossil collector in England in the early 1800s.",
-      "D": "Fossil collector Mary Anning found the first complete plesiosaur skeleton and, with her brother, the first complete ichthyosaur skeleton recognized by scientists."
+      "A": "Marie Maynard Daly, who lived from 1921 to 2003, grew up in Queens, New York.",
+      "B": "Marie Maynard Daly studied the arteries that supply the heart.",
+      "C": "Marie Maynard Daly was an American biochemist who was born in 1921.",
+      "D": "Biochemist Marie Maynard Daly became the first Black American woman to earn a doctorate in chemistry in the United States and helped show a link between high cholesterol and clogged arteries."
      },
      "answer": "D",
-     "explanation": "Choice D is the best answer because it highlights two of Anning’s important discoveries. Choice B is incorrect because it describes an obstacle she faced, not her achievements. Choices A and C are incorrect because they give background information without describing what she accomplished."
+     "explanation": "Choice D is the best answer because it highlights two of Daly’s achievements: a historic doctorate and research that helped link high cholesterol to clogged arteries. Choice A is incorrect because it gives biographical details, not achievements. Choice B is incorrect because it names a research topic without saying what Daly accomplished. Choice C is incorrect because it identifies Daly’s field and birth year without mentioning any achievement."
     },
     {
      "id": "rw2e-27",
@@ -1496,16 +1496,16 @@
      "domain": "Standard English Conventions",
      "skill": "Boundaries",
      "difficulty": "hard",
-     "passage": "In 1960, primatologist Jane Goodall watched a chimpanzee she called David Greybeard strip the leaves from a twig, poke it into a termite mound, and pull out the termites clinging to ______ observation that challenged the widely held belief that only humans made tools.",
+     "passage": "In 1839, inventor Charles Goodyear dropped a mixture of rubber and sulfur onto a hot stove and found that, instead of melting into a sticky mass, it had charred into a firm but flexible ______ accident that led to the process later known as vulcanization, which made rubber durable enough for boots and tires.",
      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
      "choices": {
-      "A": "it; an",
-      "B": "it. An",
-      "C": "it, an",
-      "D": "it an"
+      "A": "material; an",
+      "B": "material. An",
+      "C": "material, an",
+      "D": "material an"
      },
      "answer": "C",
-     "explanation": "Choice C is the best answer because “an observation that challenged…” is an appositive phrase that renames the entire action just described, and a comma correctly separates it from the main clause. Choices A and B are incorrect because a semicolon or a period would leave “an observation that challenged…” as a fragment without a verb. Choice D is incorrect because a comma is needed to set off the phrase from the main clause."
+     "explanation": "Choice C is the best answer because “an accident that led to the process later known as vulcanization . . .” is a noun phrase that renames the whole event described in the main clause, and a comma correctly separates such a phrase from the clause it comments on. Choice A is incorrect because a semicolon must join two independent clauses, and the noun phrase that follows has no main verb. Choice B is incorrect because the period leaves “An accident that led . . .” as a fragment. Choice D is incorrect because without punctuation the sentence runs on as though “material” and “an accident” were one confused phrase."
     },
     {
      "id": "rw2h-20",
@@ -1604,16 +1604,16 @@
      "domain": "Expression of Ideas",
      "skill": "Rhetorical Synthesis",
      "difficulty": "hard",
-     "passage": "While researching a topic, a student has taken the following notes:\n• In the 1950s, many scientists believed that the continents had always been in their present positions.\n• Geologist Marie Tharp analyzed depth measurements of the Atlantic Ocean floor taken by ships.\n• In 1952, she identified a deep valley running along the center of the Mid-Atlantic Ridge.\n• She interpreted it as a rift where the seafloor was pulling apart.\n• Her colleague Bruce Heezen at first dismissed her interpretation as “girl talk.”\n• The rift valley became important evidence for the theory that continents move.",
-     "prompt": "The student wants to emphasize the significance of Tharp’s discovery. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+     "passage": "While researching a topic, a student has taken the following notes:\n• In the early 1900s, many scientists thought that Earth’s core was entirely liquid.\n• Danish seismologist Inge Lehmann studied records of the waves that earthquakes send through Earth.\n• In 1936, she noticed that some waves reached recording stations they were not expected to reach.\n• She proposed that Earth has a solid inner core inside its liquid outer core.\n• Other seismologists soon confirmed her proposal.\n• A solid inner core is now a basic part of scientists’ model of Earth’s structure.",
+     "prompt": "The student wants to emphasize the significance of Lehmann’s discovery. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
      "choices": {
-      "A": "In the 1950s, many scientists believed that the continents had always been in their present positions, but geologist Marie Tharp analyzed ocean depth measurements.",
-      "B": "Marie Tharp’s 1952 identification of a rift valley along the Mid-Atlantic Ridge provided important evidence for the theory that continents move, challenging the belief that they had always been fixed in place.",
-      "C": "When Marie Tharp identified a rift valley in the Mid-Atlantic Ridge in 1952, her colleague Bruce Heezen at first dismissed her interpretation.",
-      "D": "Marie Tharp analyzed depth measurements of the Atlantic Ocean floor taken by ships, and in 1952 she identified a valley along the center of the Mid-Atlantic Ridge."
+      "A": "In the early 1900s, many scientists thought that Earth’s core was entirely liquid, but Inge Lehmann studied records of earthquake waves.",
+      "B": "Inge Lehmann’s 1936 proposal of a solid inner core overturned the view that Earth’s core was entirely liquid and is now a basic part of scientists’ model of Earth’s structure.",
+      "C": "In 1936, Inge Lehmann noticed that some earthquake waves reached recording stations they were not expected to reach.",
+      "D": "Danish seismologist Inge Lehmann studied records of earthquake waves and, in 1936, proposed that Earth has a solid inner core inside its liquid outer core."
      },
      "answer": "B",
-     "explanation": "Choice B is the best answer because it explains why the discovery mattered: the rift valley provided evidence that continents move, overturning the belief that they were fixed. Choice D is incorrect because it describes the discovery without explaining its significance. Choice C is incorrect because it emphasizes the initial dismissal of Tharp’s work rather than the importance of the discovery. Choice A is incorrect because it mentions the earlier belief and Tharp’s research but not what she found or how it challenged that belief."
+     "explanation": "Choice B is the best answer because it shows why the discovery mattered: it overturned an earlier view of the core and became a basic part of how scientists understand Earth. Choice A is incorrect because it mentions the earlier belief and Lehmann’s research but not what she discovered. Choice C is incorrect because it describes the observation that led to the discovery, not its importance. Choice D is incorrect because it states what Lehmann proposed but not how it changed scientists’ understanding."
     },
     {
      "id": "rw2h-26",

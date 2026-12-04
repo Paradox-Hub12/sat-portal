@@ -611,16 +611,16 @@
      "domain": "Craft and Structure",
      "skill": "Text Structure and Purpose",
      "difficulty": "hard",
-     "passage": "The following text is from Willa Cather’s 1913 novel <i>O Pioneers!</i>\n\nOne January day, thirty years ago, the little town of Hanover, anchored on a windy Nebraska tableland, was trying not to be blown away. A mist of fine snowflakes was curling and eddying about the cluster of low drab buildings huddled on the gray prairie, under a gray sky. The dwelling-houses were set about haphazard on the tough prairie sod; some of them looked as if they had been moved in overnight, and others as if they were straying off by themselves, headed straight for the open plain.",
+     "passage": "The following text is from a short story. Marta has come back to her family’s farm after many years away.\n\nBy the time Marta came back, the orchard had nearly vanished into the field around it. Grass stood waist-high between the rows, and the wire that had once kept out the deer sagged from post to post or lay coiled in the weeds. No one had pruned the trees in a decade; their branches crossed and tangled, and several had split under their own weight. Yet every tree she passed was heavy with apples—small, spotted, and lopsided, but so many that the ground beneath was littered with them and the air smelled of their sweetness.",
      "prompt": "Which choice best states the main purpose of the text?",
      "choices": {
-      "A": "To explain why the founders of Hanover chose to build on an open tableland",
-      "B": "To portray Hanover as a small, impermanent-seeming settlement struggling against a harsh landscape",
-      "C": "To show that the residents of Hanover were planning to move to a more sheltered location",
-      "D": "To contrast the orderly arrangement of Hanover’s buildings with the wildness of the surrounding prairie"
+      "A": "To explain why Marta’s family stopped caring for the orchard",
+      "B": "To depict an orchard that has been neglected for years yet remains abundantly fruitful",
+      "C": "To suggest that Marta plans to restore the orchard to its earlier condition",
+      "D": "To contrast the poor quality of the orchard’s apples with the apples Marta remembers from childhood"
      },
      "answer": "B",
-     "explanation": "Choice B is the best answer because the text depicts the town as “trying not to be blown away,” its buildings “huddled” under a gray sky and set down so haphazardly that they seem to have arrived overnight or to be “straying off,” which makes the settlement seem small, fragile, and impermanent against the wind and prairie. Choice A is incorrect because the text doesn’t discuss the town’s founding. Choice C is incorrect because the houses only look “as if” they were wandering away; nothing indicates real plans to move. Choice D is incorrect because the buildings are described as set “haphazard,” not orderly."
+     "explanation": "Choice B is the best answer because the text first describes signs of long neglect (tall grass, sagging fence, unpruned and split trees) and then, with “Yet,” stresses how heavily the trees still bear fruit. Choice A is incorrect because the text shows the neglect but never explains its cause. Choice C is incorrect because the text describes what Marta sees, not anything she intends to do. Choice D is incorrect because although the apples are small and spotted, the text never mentions apples from Marta’s childhood."
     },
     {
      "id": "rw2-06",
@@ -815,16 +815,16 @@
      "domain": "Information and Ideas",
      "skill": "Command of Evidence",
      "difficulty": "hard",
-     "passage": "Many plants close their flowers at night. Botanist Lucía Ferrer hypothesizes that in one meadow flower, nighttime closing mainly protects the pollen from being washed away by dew rather than protecting the flower from cold.",
-     "prompt": "Which finding, if true, would most directly weaken Ferrer’s hypothesis?",
+     "passage": "Many frogs call less on some nights than on others. Biologist Tomás Reyes hypothesizes that males of one tree frog species call less on bright, moonlit nights mainly to avoid predators that hunt by sight, rather than because the cooler temperatures that often come with clear skies slow their bodies down.",
+     "prompt": "Which finding, if true, would most directly weaken Reyes’s hypothesis?",
      "choices": {
-      "A": "On warm nights with heavy dew, the flowers stay open, but on cold, dry nights they close.",
-      "B": "The meadow where the flower grows has dew on most nights of the growing season.",
-      "C": "The flowers also close during heavy daytime rain.",
-      "D": "Flowers that were propped open at night lost much more pollen than flowers that closed normally."
+      "A": "On warm nights with a bright moon, the frogs call as often as they do on dark nights, but on cool, cloudy nights they call less.",
+      "B": "Several of the frogs’ predators are most active on bright, moonlit nights.",
+      "C": "The frogs call less on moonlit nights in every season of the year.",
+      "D": "Frogs that called on moonlit nights were caught by predators more often than frogs that called on dark nights."
      },
      "answer": "A",
-     "explanation": "Choice A is the best answer because if the flowers stay open on warm nights with heavy dew and close on cold, dry nights, closing tracks temperature, not dew, which weakens the hypothesis that closing mainly protects pollen from dew. Choice C is incorrect because closing in rain is consistent with protecting pollen from water. Choice D is incorrect because greater pollen loss in flowers held open supports the idea that closing protects pollen. Choice B is incorrect because frequent dew is consistent with the hypothesis."
+     "explanation": "Choice A is the best answer because it separates the two explanations: when the moon is bright but the night is warm, the frogs call normally, and when the night is dark but cool, they call less. This suggests that temperature, not moonlight and visible predators, drives the change, which weakens Reyes’s hypothesis. Choice B is incorrect because predators being active on moonlit nights would, if anything, support the hypothesis. Choice C is incorrect because calling less on moonlit nights year-round is consistent with the hypothesis and doesn’t separate moonlight from temperature. Choice D is incorrect because higher risk from predators on moonlit nights supports the hypothesis."
     },
     {
      "id": "rw2-14",
@@ -1013,16 +1013,16 @@
      "domain": "Expression of Ideas",
      "skill": "Transitions",
      "difficulty": "hard",
-     "passage": "Early telescopes often showed stars surrounded by colored fringes, because glass lenses bend different colors of light by different amounts. Isaac Newton concluded that the problem could never be solved with lenses and built a telescope that used a curved mirror instead. ______ in the 1750s, optician John Dollond combined two kinds of glass in a single lens, largely canceling the colored fringes.",
+     "passage": "In the 1920s, geologist J Harlen Bretz argued that the deep channels of eastern Washington State, a region known as the Channeled Scablands, had been carved within days by an enormous flood. Most geologists of the time held that landscapes form only through slow, gradual change, and they dismissed his idea as unscientific. ______ Bretz kept gathering field evidence, and decades later, after the flood’s likely source, a vast lake held back by a glacier, had been identified, his explanation became widely accepted.",
      "prompt": "Which choice completes the text with the most logical transition?",
      "choices": {
       "A": "In other words,",
       "B": "Likewise,",
       "C": "Even so,",
-      "D": "As a result,"
+      "D": "Specifically,"
      },
      "answer": "C",
-     "explanation": "Choice C is the best answer because Dollond’s success with lenses runs counter to Newton’s conclusion that the problem “could never be solved with lenses.” “Even so” signals that something happened despite what was just stated. Choice D is incorrect because Dollond’s lens was not a result of Newton’s conclusion. Choice B is incorrect because Dollond’s achievement contrasts with Newton’s approach rather than resembling it. Choice A is incorrect because the sentence introduces a new development, not a restatement."
+     "explanation": "Choice C is the best answer because Bretz continued his work despite the rejection described in the previous sentence. “Even so” signals that what follows happened in spite of what came before. Choice A is incorrect because the final sentence doesn’t restate the geologists’ rejection. Choice B is incorrect because Bretz’s persistence isn’t similar to the other geologists’ dismissal. Choice D is incorrect because the final sentence doesn’t give a detail that makes the previous sentence more precise."
     },
     {
      "id": "rw2-25",

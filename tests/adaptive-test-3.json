@@ -1091,16 +1091,16 @@
      "domain": "Expression of Ideas",
      "skill": "Rhetorical Synthesis",
      "difficulty": "hard",
-     "passage": "While researching a topic, a student has taken the following notes:\n• CRISPR-Cas9 is a tool that lets scientists cut DNA at precise locations.\n• It is based on a system that bacteria use to defend themselves against viruses.\n• Scientists can use it to remove, add, or change specific genes.\n• Jennifer Doudna and Emmanuelle Charpentier described how to use it as a gene-editing tool in 2012.\n• They received the Nobel Prize in Chemistry in 2020.",
-     "prompt": "The student wants to explain where the idea for CRISPR-Cas9 came from. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+     "passage": "While researching a topic, a student has taken the following notes:\n• Velcro is a fastener made of two strips: one covered with tiny hooks, the other with tiny loops.\n• It was invented by Swiss engineer George de Mestral.\n• After a walk in 1941, de Mestral found burdock burrs stuck to his dog’s fur.\n• Under a microscope, he saw that the burrs were covered with tiny hooks that caught on loops in the fur.\n• He patented Velcro in 1955.\n• Today it is used on shoes, clothing, and spacesuits.",
+     "prompt": "The student wants to explain where the idea for Velcro came from. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
      "choices": {
-      "A": "CRISPR-Cas9, a gene-editing tool, lets scientists remove, add, or change specific genes.",
-      "B": "CRISPR-Cas9 is based on a system that bacteria use to defend themselves against viruses.",
-      "C": "Doudna and Charpentier described CRISPR-Cas9 as a gene-editing tool in 2012, and they later won the Nobel Prize.",
-      "D": "In 2020, Jennifer Doudna and Emmanuelle Charpentier received the Nobel Prize in Chemistry."
+      "A": "After a walk in 1941, George de Mestral found burdock burrs stuck to his dog’s fur.",
+      "B": "The idea for Velcro came from burdock burrs, whose tiny hooks George de Mestral saw catching on loops in his dog’s fur.",
+      "C": "George de Mestral patented Velcro in 1955, and it is now used on shoes, clothing, and spacesuits.",
+      "D": "Velcro is a fastener made of one strip covered with tiny hooks and another covered with tiny loops."
      },
      "answer": "B",
-     "explanation": "Choice B is the best answer because it explains the origin of the tool: a defense system found in bacteria. Choice A is incorrect because it explains what the tool does, not where the idea came from. Choice D is incorrect because it describes an award, not the tool’s origin. Choice C is incorrect because it explains who described the tool and when, but not the natural system it was based on."
+     "explanation": "Choice B is the best answer because it links Velcro to its source: the hooks on burdock burrs that de Mestral saw catching on loops of fur. Choice A is incorrect because it describes finding the burrs but doesn’t connect them to Velcro or explain what about them inspired it. Choice C is incorrect because it describes the patent and later uses, not the origin of the idea. Choice D is incorrect because it describes how Velcro is made without saying where the idea came from."
     }
    ],
    "tier": "easier"
