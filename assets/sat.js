@@ -351,6 +351,17 @@ function explainHTML(q,val){
 function setNav(r, title){
   document.querySelectorAll("nav.main a").forEach(a=>{ const on=a.dataset.r===r; a.classList.toggle("on",on); if(on) a.setAttribute("aria-current","page"); else a.removeAttribute("aria-current"); });
   document.body.classList.remove("exam-mode");
+  navFit();
+}
+// On phones the course menu is one sideways-scrolling row: keep the current page's link in view,
+// and fade the right edge while more links are hidden past it.
+function navFit(){
+  const nav=document.querySelector("nav.main"); if(!nav) return;
+  const fade=()=>nav.classList.toggle("more", nav.scrollLeft+nav.clientWidth < nav.scrollWidth-4);
+  const on=nav.querySelector("a.on");
+  if(on&&nav.scrollWidth>nav.clientWidth){ const d=on.getBoundingClientRect().right-nav.getBoundingClientRect().right+24; if(d>0) nav.scrollLeft+=d; }
+  if(!nav.dataset.fit){ nav.dataset.fit=1; nav.addEventListener("scroll",fade,{passive:true}); addEventListener("resize",fade); }
+  fade();
 }
 const ICON={
   tick:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>',
@@ -371,7 +382,7 @@ BADGE.progress='<span class="mrp-badge mrp-badge--building">In progress</span>';
 function testStatus(id){
   const a=(typeof T!=="undefined"&&T)||store.get("attempt",null);
   if(a&&a.tid===id&&a.phase!=="done") return {k:"progress"};
-  const best=store.get("hist",[]).filter(h=>h.tid===id).reduce((m,h)=>Math.max(m,h.total||0),0);
+  const best=histList().filter(h=>h.tid===id).reduce((m,h)=>Math.max(m,h.total||0),0);
   return best?{k:"retake",best}:{k:"avail"};
 }
 const testTags=(adaptive,id)=>{ const st=id?testStatus(id):{k:"avail"};
@@ -432,7 +443,7 @@ function areaHref(id){ return "/study/"+AREA_SLUG[id]+"/"; }
 
 function viewHome(){
   setNav("home");
-  const hist=store.get("hist",[]).filter(h=>h.tid), h=hist[hist.length-1];
+  const hist=histList(), h=hist[hist.length-1];
   const C=326.7;
   const dash = h ? `<div class="dash" aria-label="Your progress">
       <div class="hd"><span>Your progress</span><span class="tag">Latest test</span></div>
@@ -795,7 +806,7 @@ function tally(t){
 function viewTestIntro(){
   setNav("test"); clearInterval(tick); if(T&&T.phase!=="done") saveT();
   if(!T){ const saved=store.get("attempt",null); if(saved&&saved.phase!=="done") T=saved; }
-  const hist=store.get("hist",[]).filter(h=>h.tid);
+  const hist=histList();
   const inProgress = T && T.phase!=="done";
   const tname=id=>(FULL_TESTS.find(t=>t.id===id)||{name:"Practice test"}).name;
   const rows=[["Reading and Writing","Module 1","27 questions","32 min"],["Reading and Writing","Module 2","27 questions","32 min"],["Break","","Optional","10 min"],["Math","Module 1","22 questions","35 min"],["Math","Module 2","22 questions","35 min"]];
@@ -996,7 +1007,7 @@ function skillTally(t){
 }
 function finishTest(){
   T.phase="done"; clearInterval(tick);
-  const r=tally(T); const hist=store.get("hist",[]); hist.push({tid:T.tid,at:Date.now(),rw:r.rw.score,m:r.math.score,total:r.total,sk:skillTally(T)}); store.set("hist",hist.slice(-20));
+  const r=tally(T); const hist=histList(); hist.push({tid:T.tid,at:Date.now(),rw:r.rw.score,m:r.math.score,total:r.total,sk:skillTally(T)}); store.set("hist",hist.slice(-20));
   store.set("last",{total:r.total}); store.set("lastAttempt",T); clearT(); logDay();
   location.href=PATH.results;
 }
@@ -1090,7 +1101,7 @@ function viewResults(){
     ${skillPanel(A)}
     <div class="panel"><h3>By difficulty</h3>
       ${byDiff.map(x=>`<div class="domrow"><span style="text-transform:capitalize">${x.k}</span><span class="bar"><i style="width:${x.c/x.t*100}%;background:${col(x.c/x.t)}"></i></span><span class="v">${x.c}/${x.t}</span></div>`).join("")}
-      <p class="note" style="margin-top:10px">Time used: ${ft.mods.map((m,i)=>`${m.name.split(" ")[0]==="Reading"?"R&amp;W":"Math"} ${m.module}: ${fmtTime(A.used[i]||0)} of ${m.secs/60}:00`).join(" · ")}</p>
+      <p class="note" style="margin-top:10px">Time used: ${pathMods(A).map((m,i)=>`${m.name.split(" ")[0]==="Reading"?"R&amp;W":"Math"} ${m.module}: ${fmtTime(A.used[i]||0)} of ${m.secs/60}:00`).join(" · ")}</p>
     </div>
     <div class="row"><a class="btn pencil" href="${PATH.plan}">Open your study plan</a><a class="btn ghost" href="${PATH.test}">Back to practice tests</a><a class="btn ghost" href="${PATH.study}">Go to lessons</a></div>
     <div class="panel"><h2>Answer review</h2><p class="note" style="margin-top:6px">Open any question to see the correct answer and the explanation.</p>
@@ -1112,10 +1123,10 @@ const DAY=864e5;
 const lsGet=(k,d)=>{ try{ const v=localStorage.getItem(k); return v?JSON.parse(v):d; }catch(e){ return d; } };
 const lsSet=(k,v)=>{ try{ localStorage.setItem(k,JSON.stringify(v)); }catch(e){} };
 function dayKey(d){ d=d||new Date(); return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0"); }
-function logDay(){ const days=lsGet("satp-days",[]), k=dayKey(); if(!days.includes(k)){ days.push(k); lsSet("satp-days",days.slice(-400)); } }
+function logDay(){ const d0=lsGet("satp-days",[]), days=Array.isArray(d0)?d0:[], k=dayKey(); if(!days.includes(k)){ days.push(k); lsSet("satp-days",days.slice(-400)); } }
 // Days in a row with a finished drill or test, counting today or, if nothing yet today, yesterday.
 function streak(){
-  const days=new Set(lsGet("satp-days",[])), d=new Date(); let n=0;
+  const d0=lsGet("satp-days",[]), days=new Set(Array.isArray(d0)?d0:[]), d=new Date(); let n=0;
   if(!days.has(dayKey(d))) d.setDate(d.getDate()-1);
   while(days.has(dayKey(d))){ n++; d.setDate(d.getDate()-1); }
   return n;
@@ -1130,15 +1141,18 @@ function masteredCount(){ return LESSONS.filter(s=>{ const k=lessonState(s).k; r
 
 // Test results per skill over the last 5 tests that saved them, newest weighted most.
 function testSkillStats(){
-  const hist=store.get("hist",[]).filter(h=>h.sk).slice(-5).reverse(), out={};
+  const all=histList(), hist=all.filter(h=>h.sk&&typeof h.sk==="object").slice(-5).reverse(), out={};
   hist.forEach((h,i)=>{ const w=Math.pow(0.6,i);
-    Object.entries(h.sk).forEach(([s,[c,t]])=>{ const o=out[s]=out[s]||{c:0,t:0,wc:0,wt:0}; o.c+=c; o.t+=t; o.wc+=w*c; o.wt+=w*t; }); });
-  return {stats:out, tests:hist.length};
+    Object.entries(h.sk).forEach(([s,v])=>{ if(!SKILL_NAME[s]||!Array.isArray(v)) return; const c=+v[0], t=+v[1]; if(!(t>0&&c>=0&&c<=t)) return;
+      const o=out[s]=out[s]||{c:0,t:0,wc:0,wt:0}; o.c+=c; o.t+=t; o.wc+=w*c; o.wt+=w*t; }); });
+  return {stats:out, tests:hist.length, taken:all.length};
 }
+// Saved test history, keeping only well-formed entries (a hand-edited progress file can hold anything).
+function histList(){ const h=store.get("hist",[]); return Array.isArray(h)?h.filter(x=>x&&typeof x==="object"&&x.tid):[]; }
 // Tests finished before per-skill results were saved: fill in the latest one from its saved answers.
 function backfillHist(){
-  const A=store.get("lastAttempt",null), hist=store.get("hist",[]);
-  const h=A&&[...hist].reverse().find(x=>x.tid===A.tid);
+  const A=store.get("lastAttempt",null), hist=histList();
+  const h=A&&A.ans&&[...hist].reverse().find(x=>x.tid===A.tid);
   if(!h||h.sk||!FULL_TESTS.find(t=>t.id===A.tid)) return Promise.resolve(false);
   return loadTest(A.tid).then(()=>{ h.sk=skillTally(A); store.set("hist",hist); return true; }).catch(()=>false);
 }
@@ -1161,13 +1175,13 @@ function planGroups(rows){
   const next=rows.filter(r=>!isStrong(r)&&!quick.includes(r)).sort((a,b)=>b.pr-a.pr||b.w-a.w).slice(0,5);
   return {due:rows.filter(r=>r.due), next, quick, strong};
 }
-const TIER_CHIP={gold:["gold","Gold"],green:["green","Mastered"],notyet:["prog","Not yet"]};
 function planCard(r,why){
-  const ch=r.due?["due","Review due"]:TIER_CHIP[r.tier]||["","Not started"];
-  const go=r.due?"Review":r.tier?"Continue":"Start";
+  // Same labels as the mastery map and the area pages.
+  const ls=lessonState(r.slug), ch=r.due?["due","Review due"]:[ls.k,ls.t];
+  const go=r.due?"Review":ls.k?"Continue":"Start";
   return `<div class="pskill"><div class="pt"><a class="nm" href="${lessonHref(r.slug)}">${r.name}</a><span class="note">${DBY[r.area].name}</span></div>
     <div class="pm"><span class="chip ${ch[0]}">${ch[1]}</span><span class="note">${why||(r.t?`${r.c} of ${r.t} right on your tests`:"Not on your tests yet")}</span></div>
-    <a class="btn sm ${r.tier?"ghost":""}" href="${lessonHref(r.slug)}">${go}</a></div>`;
+    <a class="btn sm ${ls.k?"ghost":""}" href="${lessonHref(r.slug)}">${go}</a></div>`;
 }
 function fmtDay(d){ return d.toLocaleDateString("en-US",{month:"short",day:"numeric"}); }
 // Spread the skills that still need work over the weeks before the test date: one lesson per
@@ -1176,48 +1190,62 @@ function weekPlan(rows,cfg){
   const today=new Date(); today.setHours(0,0,0,0);
   const end=new Date(cfg.date+"T00:00:00"), left=Math.round((end-today)/DAY);
   if(!cfg.date||!(left>0)) return `<p class="note">Pick a test date in the future to see your weeks.</p>`;
-  const weeks=Math.min(Math.ceil(left/7),16), studyWeeks=weeks>=2?weeks-1:1;
+  // All the weeks before the test (the last one is kept for review), but only the next 16 are shown.
+  const total=Math.ceil(left/7), weeks=Math.min(total,16), studyWeeks=total>=2?total-1:1;
   const queue=rows.filter(r=>r.tier!=="gold"&&!(r.acc!=null&&r.acc>=.85&&r.tier==="green")).sort((a,b)=>b.pr-a.pr||b.w-a.w);
-  const per=Math.min(Math.ceil(queue.length/studyWeeks)||0,cfg.days);
+  // One lesson per study day at most, and never more lessons than days left when the test is under a week away.
+  const per=Math.min(Math.ceil(queue.length/studyWeeks)||0,cfg.days,total===1?left:cfg.days);
   const fits=per*studyWeeks, testsLeft=FULL_TESTS.filter(t=>testStatus(t.id).k==="avail");
   let ti=0, html="";
   for(let w=0;w<weeks;w++){
     const from=new Date(today.getTime()+w*7*DAY), to=new Date(Math.min(from.getTime()+6*DAY,end.getTime()-DAY));
-    const last=w===weeks-1&&weeks>=2, items=[];
+    const last=w===total-1&&total>=2, items=[];
     if(!last){ queue.slice(w*per,(w+1)*per).forEach(r=>items.push(`<li><a href="${lessonHref(r.slug)}">${r.name}</a> <span class="note">${r.tier?"retake the drill":"full lesson"}</span></li>`)); }
     if(w>=1&&!last) items.push(`<li>Review: retake one drill you finished last week, without looking at notes</li>`);
     if(w%2===1&&!last){ const t=testsLeft[ti++]; items.push(`<li><b>Full-length practice test</b>${t?`: <a href="${PATH.test}?start=${t.id}">${t.name}</a>`:""}, timed, in one sitting</li>`); }
     if(last){ const t=testsLeft[ti++]; items.push(`<li><b>Early in the week:</b> one last full-length test${t?` (<a href="${PATH.test}?start=${t.id}">${t.name}</a>)`:""}</li>`,`<li>Go over its missed questions and your saved takeaways</li>`,`<li>No new lessons. Rest the day before the test</li>`); }
     if(!items.length) items.push(`<li>Catch up on anything you missed, or retake a drill</li>`);
-    html+=`<div class="pweek"><div class="wh"><b>Week ${w+1}</b><span class="note">${fmtDay(from)} – ${fmtDay(to)}</span></div><ul>${items.join("")}</ul></div>`;
+    const span=dayKey(from)===dayKey(to)?fmtDay(from):`${fmtDay(from)} – ${fmtDay(to)}`;
+    html+=`<div class="pweek"><div class="wh"><b>Week ${w+1}</b><span class="note">${span}</span></div><ul>${items.join("")}</ul></div>`;
   }
   const over=queue.length-fits;
-  return `<p class="note">${left} days to go · ${queue.length} skill${queue.length===1?"":"s"} to work on · about ${per} lesson${per===1?"":"s"} a week${weeks===16&&left>112?" · showing the next 16 weeks":""}</p>
-    ${over>0?`<p class="pwarn">${over} skill${over===1?" doesn't":"s don't"} fit before your test at ${cfg.days} study days a week. Add a day, or focus on the skills at the top.</p>`:""}
-    <div class="pweeks">${html}</div>`;
+  return `<p class="note">${left} day${left===1?"":"s"} to go · ${queue.length} skill${queue.length===1?"":"s"} to work on · ${total===1?`${per} lesson${per===1?"":"s"} before the test`:`about ${per} lesson${per===1?"":"s"} a week`}${total>16?" · showing the next 16 weeks":""}</p>
+    ${over>0?`<p class="pwarn">${over} skill${over===1?" doesn't":"s don't"} fit before your test${total===1?"":` at ${cfg.days} study days a week. Add a day, or`}${total===1?". Focus":" focus"} on the skills at the top.</p>`:""}
+    <div class="pweeks">${html}</div>
+    ${total>16?`<p class="note">Your test is ${total} weeks away. Later weeks keep the same pattern, and the week before your test is kept for review and one last full-length test.</p>`:""}`;
+}
+// A saved value is loaded only if it is JSON of the shape this site writes for that key.
+function validProgress(k,v){
+  let x; try{ x=JSON.parse(v); }catch(e){ return false; }
+  const obj=o=>o!==null&&typeof o==="object"&&!Array.isArray(o);
+  if(k==="satportal:hist") return Array.isArray(x)&&x.every(h=>obj(h)&&typeof h.tid==="string"&&(h.sk==null||obj(h.sk)&&Object.values(h.sk).every(r=>Array.isArray(r)&&r.length===2&&r.every(n=>typeof n==="number"))));
+  if(k==="satp-days") return Array.isArray(x)&&x.every(d=>typeof d==="string"&&/^\d{4}-\d\d-\d\d$/.test(d));
+  if(k==="satp-plan") return obj(x);
+  if(/^satp-.+-(best|last)$/.test(k)) return obj(x)&&typeof x.score==="number"&&["gold","green","notyet"].includes(x.tier)&&(!/-last$/.test(k)||typeof x.at==="number");
+  return true;
 }
 function progressKeys(){ const ks=[]; try{ for(let i=0;i<localStorage.length;i++){ const k=localStorage.key(i); if(/^(satp-|satportal:)/.test(k)) ks.push(k); } }catch(e){} return ks; }
 
 function viewPlan(){
   setNav("study");
-  const rows=planRows(), g=planGroups(rows), {tests}=testSkillStats(), mastered=masteredCount(), st=streak();
-  const started=tests||rows.some(r=>r.tier);
-  const cfg=Object.assign({date:"",days:5},lsGet("satp-plan",{}));
-  const hist=store.get("hist",[]).filter(h=>h.tid), latest=hist[hist.length-1];
+  const rows=planRows(), g=planGroups(rows), {tests,taken}=testSkillStats(), mastered=masteredCount(), st=streak();
+  const started=taken||rows.some(r=>r.tier);
+  const pc=lsGet("satp-plan",{})||{}, cfg={date:/^\d{4}-\d\d-\d\d$/.test(pc.date)?pc.date:"", days:[2,3,4,5,6,7].includes(+pc.days)?+pc.days:5};
+  const hist=histList(), latest=hist[hist.length-1];
   app.innerHTML=`<div class="stack">
     <div class="crumbs"><a href="${PATH.study}">Study</a> / Study plan</div>
     <div class="stack" style="gap:10px"><span class="eyebrow">Study plan</span><h1>Your SAT study plan</h1>
       <p class="lead">Built from your practice tests and lesson drills, it shows which skills to study next and spreads them over the weeks before your test.</p></div>
     <div class="psum">
-      <div><span class="eyebrow">Tests used</span><b>${tests}</b></div>
+      <div><span class="eyebrow">Tests taken</span><b>${taken}</b></div>
       <div><span class="eyebrow">Skills mastered</span><b>${mastered}<small> / 30</small></b></div>
       <div><span class="eyebrow">Study streak</span><b>${st}<small> day${st===1?"":"s"}</small></b></div>
-      <div><span class="eyebrow">Latest score</span><b>${latest?latest.total:"—"}</b></div>
+      <div><span class="eyebrow">Latest score</span><b>${latest&&latest.total?latest.total:"—"}</b></div>
     </div>
     ${started?"":`<div class="panel nb pstart"><h2>Start with one full-length test</h2><p>Your plan gets personal once it has results. A full-length test shows how you do on every skill at once. You can also start with any lesson: its 10-question drill counts too.</p><div class="row"><a class="btn" href="${PATH.test}">Take a practice test</a><a class="btn ghost" href="${lessonHref(LESSONS[0])}">Start the first lesson</a></div></div>`}
     ${g.due.length?`<section class="stack" style="gap:12px" aria-labelledby="due"><h2 id="due">Reviews due (${g.due.length})</h2><p class="note">Skills you mastered a while ago. Retake the drill to keep them fresh.</p><div class="pskills">${g.due.map(r=>planCard(r)).join("")}</div></section>`:""}
     <section class="stack" style="gap:12px" aria-labelledby="next"><h2 id="next">Study next</h2>
-      <p class="note">${tests?"Ranked by how often each skill shows up on the SAT and how many questions you're missing.":"Until you take a test, this list follows how often each skill shows up on the SAT."}</p>
+      <p class="note">${tests?`Ranked by how often each skill shows up on the SAT and how many questions you're missing${taken>tests?`. ${taken-tests} older test${taken-tests===1?" was":"s were"} taken before results were saved by skill, so ${taken-tests===1?"it isn't":"they aren't"} counted here`:""}.`:taken?"Your earlier tests were taken before this site saved results by skill, so for now this list follows how often each skill shows up on the SAT. Your next full-length test makes it personal.":"Until you take a test, this list follows how often each skill shows up on the SAT."}</p>
       <div class="pskills">${g.next.map(r=>planCard(r)).join("")}</div></section>
     ${g.quick.length?`<section class="stack" style="gap:12px" aria-labelledby="quick"><h2 id="quick">Quick wins</h2><p class="note">You get most of these right already. A little work turns them into sure points.</p><div class="pskills">${g.quick.map(r=>planCard(r)).join("")}</div></section>`:""}
     <section class="panel nb stack" style="gap:14px" aria-labelledby="weeks"><h2 id="weeks">Your weekly plan</h2>
@@ -1255,10 +1283,11 @@ function viewPlan(){
   $("#pfile").onchange=e=>{ const f=e.target.files[0]; e.target.value=""; if(!f) return;
     f.text().then(txt=>{ const j=JSON.parse(txt);
       if(!j||j.app!=="sat.myroughpage.com"||typeof j.data!=="object") throw new Error("not ours");
-      const keys=Object.keys(j.data).filter(k=>/^(satp-|satportal:)/.test(k)&&typeof j.data[k]==="string");
+      const keys=Object.keys(j.data).filter(k=>/^(satp-|satportal:)/.test(k)&&typeof j.data[k]==="string"&&validProgress(k,j.data[k]));
       if(!keys.length) throw new Error("empty");
       pending={keys,data:j.data};
-      $("#pmsg").innerHTML=`This file was saved on ${esc(new Date(j.saved).toLocaleDateString("en-US",{month:"long",day:"numeric",year:"numeric"}))}. Loading it replaces the progress in this browser. <button class="btn sm" id="pyes">Replace my progress</button> <button class="btn sm ghost" id="pno">Cancel</button>`;
+      const when=new Date(j.saved), skipped=Object.keys(j.data).filter(k=>/^(satp-|satportal:)/.test(k)).length-keys.length;
+      $("#pmsg").innerHTML=`${isNaN(when)?"This is a progress file from this site.":`This file was saved on ${esc(when.toLocaleDateString("en-US",{month:"long",day:"numeric",year:"numeric"}))}.`}${skipped>0?` ${skipped} damaged item${skipped===1?" in it will be":"s in it will be"} skipped.`:""} Loading it replaces the progress in this browser. <button class="btn sm" id="pyes">Replace my progress</button> <button class="btn sm ghost" id="pno">Cancel</button>`;
       $("#pyes").onclick=()=>{ progressKeys().forEach(k=>localStorage.removeItem(k)); pending.keys.forEach(k=>localStorage.setItem(k,pending.data[k])); viewPlan(); $("#pmsg").textContent="Progress loaded."; };
       $("#pno").onclick=()=>{ pending=null; msg(""); };
     }).catch(()=>msg("That file isn't a progress file from this site."));

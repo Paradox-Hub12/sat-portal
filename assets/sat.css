@@ -352,6 +352,16 @@ nav.main a.on{color:var(--course-accent-text);font-weight:600}
 body.exam-mode nav.main,body.exam-mode .mrp-footer{display:none}
 @media (max-width:880px){ .mrp-header__slot{width:100%;justify-content:space-between} .pop{left:0;right:auto} }
 @media (max-width:520px){ .colorbtn .lbl{display:none} nav.main a{padding:0 8px!important} }
+/* Phones and small tablets: the header scrolls away with the page instead of staying pinned
+   (it is 3 rows tall here), and the course menu is one row you can swipe sideways. */
+@media (max-width:880px){
+  .mrp-header{position:relative}
+  nav.main{flex:1 1 100%;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;margin:0 -8px;padding:0 8px}
+  nav.main::-webkit-scrollbar{display:none}
+  nav.main a{white-space:nowrap;flex:none}
+  nav.main.more{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 36px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 36px),transparent)}
+  html .mmap,html .dex{scroll-margin-top:16px}
+}
 
 .wrap{max-width:1080px;margin:0 auto;padding-block:32px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 .stack{display:flex;flex-direction:column;gap:24px}
