@@ -133,7 +133,17 @@ function renderPage(shell, p, main, extraLd) {
     html = html.replace("</head>", () => `<link rel="stylesheet" href="/assets/lesson.css?v=${hash("assets/lesson.css")}">\n</head>`)
       .replace('<script src="/assets/sat.js', () => `<script>window.LESSON=${data};</script>\n<script src="/assets/lesson.js?v=${hash("assets/lesson.js")}" defer></script>\n<script src="/assets/sat.js`);
   }
+  if (p.strategy) html = html.replace('<script src="/assets/sat.js', () => `<script src="/assets/strategies.js?v=${hash("assets/strategies.js")}" defer></script>\n<script src="/assets/sat.js`);
   return html;
+}
+
+// Strategy guides are articles written for this site.
+function articleLd(p) {
+  return { "@context": "https://schema.org", "@type": "Article", headline: p.article.headline, description: p.description,
+    url: SITE + p.path, mainEntityOfPage: SITE + p.path, inLanguage: "en-US", isAccessibleForFree: true,
+    datePublished: "2026-12-04", dateModified: new Date().toISOString().slice(0, 10), image: SITE + SHARE_IMAGE,
+    author: { "@type": "Organization", name: BRAND, url: "https://myroughpage.com/" },
+    publisher: { "@type": "Organization", name: BRAND, url: "https://myroughpage.com/" } };
 }
 
 function serve() {
@@ -159,7 +169,7 @@ function sitemap() {
 (async () => {
   const shell = read("src/shell.html");
   PAGES.push(...lessonPages());
-  const extraFor = (p) => (p.path === "/" ? siteLd() : p.lesson ? [lessonLd(p)] : []);
+  const extraFor = (p) => (p.path === "/" ? siteLd() : p.lesson ? [lessonLd(p)] : p.article ? [articleLd(p)] : []);
   // 1. Write every page with an empty main, so the script can render it.
   for (const p of PAGES) write(fileFor(p), renderPage(shell, p, "", extraFor(p)));
 

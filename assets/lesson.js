@@ -62,7 +62,7 @@ S.innerHTML=[
  sec(4,`<p class="ls-why">${L.yourTurnIntro||"Same method, now you fill in the steps."}</p><div id="lsYT"></div>`),
  sec(5,`<p class="ls-why">Three quick questions with instant feedback. If you pick a wrong answer, you'll see why it looked right.</p><div id="lsQC"></div>`),
  sec(6,`<div id="lsDrill"></div>`),
- sec(7,`<div class="ls-take">${L.takeaway}</div><div class="ls-row"><button class="btn" id="lsSave" type="button">Save to my cheat sheet</button><span class="ls-muted" id="lsSaveMsg"></span></div>
+ sec(7,`<div class="ls-take">${L.takeaway}</div>${["Algebra","Advanced Math","Problem-Solving and Data Analysis","Geometry and Trigonometry"].includes(L.area.name)?`<p class="ls-muted ls-small">On test day you can check many of these questions with the built-in graphing calculator. See <a href="/strategies/desmos/">how to use Desmos on the SAT</a>.</p>`:""}<div class="ls-row"><button class="btn" id="lsSave" type="button">Save to my cheat sheet</button><span class="ls-muted" id="lsSaveMsg"></span></div>
    <div class="ls-two"><div><p class="eyebrow">${area.name} mastery map</p><div class="ls-map" id="lsMap"></div></div><div><p class="eyebrow">My cheat sheet</p><div class="ls-sheet" id="lsSheet"></div></div></div>
    <div class="ls-row"><a class="btn ghost" href="${area.path}">More ${area.name} skills</a>${L.next?`<a class="btn ghost" href="/lessons/${L.next[0]}.html">Next lesson: ${L.next[1]}</a>`:""}</div>
    <hr class="ls-hr"><p class="eyebrow">Back to the warm-up</p><p class="ls-muted">This is the question you tried at the start. Try it again now.</p><div id="lsHook2"></div>`)

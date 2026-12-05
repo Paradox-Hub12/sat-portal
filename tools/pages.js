@@ -87,6 +87,33 @@ const PAGES = [
     crumbs: [["Practice tests", "/practice-tests/"], ["Score report", "/practice-tests/results/"]],
   },
   {
+    path: "/strategies/", page: "strat-hub", nav: "strategies", strategy: true,
+    title: "SAT Strategies: Pacing, Desmos and Adaptive Tips | My Rough Page",
+    description: "Free digital SAT strategy guides: how to pace each module, how to use the built-in Desmos calculator, and how the adaptive modules work.",
+    crumbs: [["Strategies", "/strategies/"]],
+  },
+  {
+    path: "/strategies/pacing/", page: "strat-pacing", nav: "strategies", strategy: true,
+    title: "Digital SAT Pacing: Time Per Question Guide | My Rough Page",
+    description: "How much time you get per digital SAT question, where to check the clock, when to skip and come back, plus a pace planner for each module.",
+    crumbs: [["Strategies", "/strategies/"], ["Pacing", "/strategies/pacing/"]],
+    article: { headline: "Digital SAT pacing: how much time per question" },
+  },
+  {
+    path: "/strategies/desmos/", page: "strat-desmos", nav: "strategies", strategy: true,
+    title: "How to Use Desmos on the Digital SAT | My Rough Page",
+    description: "When the built-in Desmos calculator beats algebra on the SAT, with five step-by-step walkthroughs: systems, equations, vertices, regression and sliders.",
+    crumbs: [["Strategies", "/strategies/"], ["Desmos", "/strategies/desmos/"]],
+    article: { headline: "How to use Desmos on the digital SAT" },
+  },
+  {
+    path: "/strategies/adaptive-sat/", page: "strat-adaptive", nav: "strategies", strategy: true,
+    title: "How the Adaptive Digital SAT Works | My Rough Page",
+    description: "How the digital SAT's two modules work, how Module 1 decides your second module, how scoring works, and what it means for your test strategy.",
+    crumbs: [["Strategies", "/strategies/"], ["Adaptive SAT", "/strategies/adaptive-sat/"]],
+    article: { headline: "How the adaptive digital SAT works" },
+  },
+  {
     path: "/calculator/", page: "calculator", nav: "calculator",
     title: "SAT Calculator and Math Formula Sheet | My Rough Page",
     description: "A free calculator for SAT math practice, the formulas you are given on test day, and the extra formulas worth memorizing for the digital SAT.",

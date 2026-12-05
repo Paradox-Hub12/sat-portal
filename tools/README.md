@@ -34,4 +34,6 @@ The lesson's title and description live in `LESSONS` in `tools/pages.js`.
 SEO checklist for every new page: real address, unique title, a useful description, breadcrumbs,
 links to and from related pages, and a sitemap entry (automatic). No thin or keyword-stuffed pages.
 
+Strategy guides: `assets/strategies.js` draws the pages under `/strategies/` (pages with `strategy: true` in `tools/pages.js`; `article` adds Article markup).
+
 The link preview image is `assets/og/sat-share.png`, made from `tools/share-image.html` with `node tools/make-share-image.js`.

@@ -426,7 +426,7 @@ function lessonState(slug){
   return {k:"",t:"Not started"};
 }
 /* ---- real page addresses (one HTML page per section; see tools/pages.js) ---- */
-const PATH={home:"/",intro:"/sat-guide/",study:"/study/",plan:"/study/plan/",test:"/practice-tests/",results:"/practice-tests/results/",calculator:"/calculator/"};
+const PATH={home:"/",intro:"/sat-guide/",study:"/study/",plan:"/study/plan/",strat:"/strategies/",test:"/practice-tests/",results:"/practice-tests/results/",calculator:"/calculator/"};
 const AREA_SLUG={craft:"craft-and-structure",info:"information-and-ideas",conv:"standard-english-conventions",expr:"expression-of-ideas",alg:"algebra",adv:"advanced-math",psda:"problem-solving-and-data-analysis",geo:"geometry-and-trigonometry"};
 function areaHref(id){ return "/study/"+AREA_SLUG[id]+"/"; }
 
@@ -473,6 +473,7 @@ function viewHome(){
       <a class="pcard c3 rise" style="--i:2" href="${PATH.test}"><svg class="scribble" aria-hidden="true" viewBox="0 0 64 32" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M6 16l8 8L30 6M40 22h20M40 12h14"/></svg><span class="ico">${ICON.clock}</span><span class="meta">Full length · timed</span><h3>Practice tests</h3><p>Full-length tests timed like the SAT, with a built-in calculator and a score report.</p><span class="go">See all tests <i aria-hidden="true">→</i></span></a>
     </div>
   </section>
+  <p class="note" style="margin-top:-28px">Plus <a href="${PATH.strat}">strategy guides</a> on pacing, using Desmos, and how the adaptive SAT works.</p>
   <section class="h-sec" aria-labelledby="tests">
     <h2 id="tests" style="font-size:1.35rem">Practice tests</h2>
     ${testCards()}
@@ -508,6 +509,7 @@ function viewStudy(){
     <span class="eyebrow">Study</span><h1>Study every skill on the SAT</h1>
     <p class="lead">The digital SAT has two sections and eight areas. Pick an area to see its skills, a quick guide and practice questions.</p>
     <a class="next" href="${PATH.plan}" style="max-width:520px"><span class="ic">${ICON.arrow}</span><span><b>Your study plan</b><br><span class="s">The skills to study next, based on your tests and lessons</span></span></a>
+    <p class="note">Also see the <a href="${PATH.strat}">strategy guides</a> on pacing, the Desmos calculator and the adaptive format.</p>
     ${["rw","math"].map(s=>`<section class="stack" style="gap:14px" aria-labelledby="sec-${s}"><h2 id="sec-${s}">${SECTION_NAME[s]}</h2><div class="areas">${AREA_ORDER[s].map(areaCard).join("")}</div></section>`).join("")}
     ${masteryMap()}
   </div>`;
@@ -585,7 +587,7 @@ function viewCalculator(){
   const keys=["7","8","9","/","sqrt(","4","5","6","*","^","1","2","3","-","(","0",".","π","+",")"];
   app.innerHTML = `<div class="stack">
     <span class="eyebrow">Math tools</span><h1>Calculator</h1>
-    <p class="lead">The same calculator you can open during the Math modules of a practice test. On the real SAT you'll use the Desmos graphing calculator, so practice with it on the <a href="https://www.desmos.com/calculator" target="_blank" rel="noopener">Desmos website</a> too.</p>
+    <p class="lead">The same calculator you can open during the Math modules of a practice test. On the real SAT you'll use the Desmos graphing calculator, so practice with it on the <a href="https://www.desmos.com/calculator" target="_blank" rel="noopener">Desmos website</a> too. Our guide shows <a href="/strategies/desmos/">how to use Desmos on the SAT</a>, step by step.</p>
     <div class="pcalc" aria-label="Calculator">
       <div class="row" style="gap:6px"><span class="note">Angles in</span><button class="flag ${PC.deg?"on":""}" id="pdeg">Degrees</button><button class="flag ${PC.deg?"":"on"}" id="prad">Radians</button></div>
       <div class="cline" style="display:flex;gap:8px"><input id="pcin" style="flex:1;min-width:0;font-family:var(--f-mono);font-size:1.05rem;padding:9px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink)" autocomplete="off" spellcheck="false" aria-label="Calculator input" placeholder="Type, e.g. 3*(2+5)^2" value="${esc(PC.expr)}"><button class="btn sm" id="peq" aria-label="Calculate">=</button></div>
@@ -649,7 +651,8 @@ function viewIntro(){
       </div>
       <aside class="side panel" style="padding:18px"><h3>How to prepare</h3>
         <ol style="margin:0;padding-left:1.2em;display:flex;flex-direction:column;gap:10px">${steps.map(s=>`<li><b>${s[0]}.</b> <span class="note" style="color:var(--ink)">${s[1]}</span></li>`).join("")}</ol>
-        <a class="btn pencil sm" href="${PATH.test}">Take a practice test</a><a class="btn ghost sm" href="${PATH.study}">Start studying</a></aside>
+        <a class="btn pencil sm" href="${PATH.test}">Take a practice test</a><a class="btn ghost sm" href="${PATH.study}">Start studying</a>
+        <h3 style="margin-top:8px">Strategy guides</h3><ul style="margin:0;padding-left:1.2em;display:flex;flex-direction:column;gap:6px"><li><a href="/strategies/pacing/">Pacing: time per question</a></li><li><a href="/strategies/desmos/">Using Desmos on the SAT</a></li><li><a href="/strategies/adaptive-sat/">How the adaptive SAT works</a></li></ul></aside>
     </div>${footer()}</div>`;
 }
 
@@ -820,6 +823,7 @@ function viewTestIntro(){
   app.innerHTML = `<div class="stack">
     <span class="eyebrow">Practice tests</span><h1>Full-length practice tests</h1>
     <p class="lead">Each test follows the format of the digital SAT: two sections, two timed modules in each, and a 10-minute break in the middle. You get an estimated score and an explanation for every question when you finish.</p>
+    <p class="note">Before your first timed test, read the <a href="/strategies/pacing/">pacing guide</a> and <a href="/strategies/adaptive-sat/">how the adaptive SAT works</a>.</p>
     ${group(false,"sec-linear","Non-adaptive tests","Every module mixes easy, medium and hard questions, so everyone gets the same test. A good place to get your first score.")}
     ${group(true,"sec-adaptive","Adaptive tests","These adapt like the real SAT. How you do in Module 1 of each section decides whether Module 2 is easier or harder, and the harder path is the only way to the top scores.")}
     <div class="panel nb stack" style="gap:10px">
@@ -1318,7 +1322,8 @@ function route(){
   else if(pg==="calculator") viewCalculator();
   else if(pg==="intro") viewIntro();
   else if(pg==="404") view404();
-  else if(pg==="lesson") setNav("study"); /* lesson pages are drawn by assets/lesson.js */
+  else if(pg==="lesson") setNav("study");
+  else if(pg.startsWith("strat")) setNav("strategies"); /* strategy guides are drawn by assets/strategies.js */ /* lesson pages are drawn by assets/lesson.js */
   else viewHome();
   riseIn();
 }
