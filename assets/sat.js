@@ -479,7 +479,7 @@ function viewHome(){
   <section class="h-sec" aria-labelledby="paths">
     <h2 id="paths">Everything for the SAT in one place</h2>
     <div class="pcards">
-      <a class="pcard c1 rise" style="--i:0" href="${PATH.intro}"><svg class="scribble" aria-hidden="true" viewBox="0 0 64 32" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M2 20c8-14 14-14 18 0s10 14 16 0 12-14 26-4"/></svg><span class="ico">${ICON.info}</span><span class="meta">5 minute read</span><h3>Learn about the SAT</h3><p>What the test is, how it's scored, how long it takes, and how to register.</p><span class="go">Read the guide <i aria-hidden="true">→</i></span></a>
+      <a class="pcard c1 rise" style="--i:0" href="${PATH.intro}"><svg class="scribble" aria-hidden="true" viewBox="0 0 64 32" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M2 20c8-14 14-14 18 0s10 14 16 0 12-14 26-4"/></svg><span class="ico">${ICON.info}</span><span class="meta">5 minute read</span><h3>About the SAT</h3><p>What's on the test, how it's scored, and quick answers to common questions.</p><span class="go">Read it <i aria-hidden="true">→</i></span></a>
       <a class="pcard c2 rise" style="--i:1" href="${PATH.study}"><svg class="scribble" aria-hidden="true" viewBox="0 0 64 32" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M4 26l10-18 10 18M8 19h12M34 8v18M34 8h10a5 5 0 010 9H34h12a5 5 0 010 9H34"/></svg><span class="ico">${ICON.book}</span><span class="meta">8 areas · 30 skills</span><h3>Study</h3><p>Every skill on the test, area by area, with practice questions and explanations.</p><span class="go">Start studying <i aria-hidden="true">→</i></span></a>
       <a class="pcard c3 rise" style="--i:2" href="${PATH.test}"><svg class="scribble" aria-hidden="true" viewBox="0 0 64 32" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M6 16l8 8L30 6M40 22h20M40 12h14"/></svg><span class="ico">${ICON.clock}</span><span class="meta">Full length · timed</span><h3>Practice tests</h3><p>Full-length tests timed like the SAT, with a built-in calculator and a score report.</p><span class="go">See all tests <i aria-hidden="true">→</i></span></a>
     </div>
@@ -624,47 +624,54 @@ function viewCalculator(){
   $("#prad").onclick=()=>{ PC.deg=false; viewCalculator(); };
 }
 
-/* ---------------- INTRO ---------------- */
+/* ---------------- INTRO (About the SAT) ---------------- */
+// Each answer leads with a short direct answer (a); "more" adds detail. Search engines get both (FAQPage data).
+const FAQ_GROUPS=["The test","Timing and tools","Scores","Signing up and practice"];
 const FAQ = [
- ["What is the SAT?","The SAT is a standardized test that many colleges and universities, mostly in the United States, use when deciding which students to admit. It measures reading, writing and math skills that you build in high school. It is made by the College Board, a nonprofit organization."],
- ["Who takes it?","Mostly high school juniors and seniors (around ages 16 to 18) who plan to apply to college. Students around the world take it, and you can take it more than once."],
- ["Is it required?","It depends on the college. Some require SAT or ACT scores, some are \"test-optional\" (you choose whether to send scores), and a few don't look at scores at all. Policies change, so check the admissions page of each college you're interested in. A strong score can also help with scholarships."],
- ["How is the test given?","The SAT is fully digital. You take it on a laptop or tablet using the College Board's Bluebook app, at an official test center with a proctor. You can use your own device or request to borrow one."],
- ["What's on it?","Two sections. Reading and Writing has short passages, each with one question, testing comprehension, vocabulary in context, grammar and editing. Math covers algebra, advanced math (like quadratics and exponentials), data analysis, and geometry and trigonometry. A graphing calculator is built into the app, and you can bring an approved calculator too."],
- ["How long is it?","2 hours and 14 minutes of testing, plus a 10-minute break between the two sections."],
- ["How many questions are on the SAT?","98 in total. Reading and Writing has 54 questions, split into two 32-minute modules of 27 questions. Math has 44 questions, split into two 35-minute modules of 22 questions."],
- ["Can I use a calculator?","Yes, on the whole Math section. The Bluebook app has the Desmos graphing calculator built in, and you can also bring an approved calculator of your own. A reference sheet with common formulas is available during Math too."],
- ["How does the adaptive format work?","Each section has two modules. The first module mixes easy, medium and hard questions. How well you do on it decides whether your second module is harder or easier. The highest scores are only reachable through the harder second module, so accuracy in the first module matters."],
- ["How is it scored?","Each section is scored from 200 to 800, so the total is 400 to 1600. There is no penalty for wrong answers, so you should answer every question. The test is adaptive: how you do on the first module of a section decides whether the second module is easier or harder."],
- ["What's a good score?","It depends on the colleges you're aiming for. The average total score is roughly 1000 to 1050. Look up the middle 50% score range of each college on your list; scoring at or above that range makes your application more competitive."],
- ["When can I take it?","In the United States the SAT is offered several times a year, usually in March, May, June, August, October, November and December. International dates are slightly fewer. Many students take it for the first time in spring of junior year."],
- ["How do I register?","Create a free account on the College Board website, choose a date and test center, and pay the fee. Register at least a few weeks early because seats fill up. Fee waivers are available for eligible students in the US."],
- ["When do scores come out?","Usually within a few days to two weeks after the test. Many colleges \"superscore,\" which means they combine your best section scores from different test dates."],
- ["Are the practice tests on this site free?","Yes. Every lesson and full-length practice test on this site is free, with no sign-up. The tests follow the digital SAT format and give you an estimated score. For official practice, the College Board's Bluebook app also has free practice tests."]
+ {g:0,q:"What is the SAT?",a:"A college admissions test of reading, writing and math skills.",more:"Many colleges, mostly in the United States, use it when deciding who to admit. It is made by the College Board, a nonprofit organization."},
+ {g:0,q:"Who takes it?",a:"Mostly high school juniors and seniors who plan to apply to college.",more:"Students around the world take it, and you can take it more than once."},
+ {g:0,q:"Is it required?",a:"It depends on the college. Many are test-optional, so check each college's admissions page.",more:"Some colleges require scores, some let you choose whether to send them, and a few don't look at them. A strong score can also help with scholarships."},
+ {g:0,q:"How is the test given?",a:"On a laptop or tablet in the College Board's Bluebook app, at a test center.",more:"A proctor supervises the room. You can use your own device or ask to borrow one."},
+ {g:0,q:"What's on it?",a:"Reading and Writing first, then Math.",more:"Reading and Writing uses short passages with one question each: comprehension, vocabulary, grammar and editing. Math covers algebra, advanced math, data analysis, and geometry and trigonometry.",link:["See every skill",PATH.study]},
+ {g:1,q:"How long is it?",a:"2 hours 14 minutes of testing, plus a 10-minute break between the sections."},
+ {g:1,q:"How many questions are on the SAT?",a:"98: 54 in Reading and Writing and 44 in Math.",more:"Each section has two timed modules, shown in the test-day plan above."},
+ {g:1,q:"Can I use a calculator?",a:"Yes, on the whole Math section.",more:"The Desmos graphing calculator is built into the app, you can bring an approved calculator, and a formula sheet is provided.",link:["Using Desmos on the SAT","/strategies/desmos/"]},
+ {g:1,q:"How does the adaptive format work?",a:"How you do on the first module of a section decides whether the second module is easier or harder.",more:"The top scores are only reachable through the harder second module, so accuracy early on matters.",link:["How the adaptive SAT works","/strategies/adaptive-sat/"]},
+ {g:2,q:"How is it scored?",a:"200 to 800 per section, so 400 to 1600 in total.",more:"Wrong answers cost nothing, so answer every question."},
+ {g:2,q:"What's a good score?",a:"One at or above the middle 50% range of the colleges you're aiming for.",more:"The average total score is roughly 1000 to 1050."},
+ {g:2,q:"When do scores come out?",a:"Usually within a few days to two weeks.",more:"Many colleges \"superscore\": they combine your best section scores from different test dates."},
+ {g:3,q:"When can I take it?",a:"Several times a year. In the US, usually March, May, June, August, October, November and December.",more:"International dates are slightly fewer. Many students first take it in spring of junior year."},
+ {g:3,q:"How do I register?",a:"Make a free College Board account, pick a date and test center, and pay the fee.",more:"Register a few weeks early because seats fill up. Fee waivers are available for eligible students in the US."},
+ {g:3,q:"Are the practice tests on this site free?",a:"Yes. Every lesson and full-length practice test here is free, with no sign-up.",more:"The tests follow the digital SAT format and give an estimated score. The College Board's Bluebook app also has free official practice tests.",link:["See all practice tests",PATH.test]}
 ];
 function viewIntro(){
   setNav("intro");
-  const steps=[["Learn the format","Read this page and skim the lessons so nothing on test day surprises you."],["Take a practice test","Get a starting score and find your weakest areas."],["Study your weak areas","Work through the lessons and practice questions for those topics."],["Practice under time","Take more timed tests and review every mistake."],["Register and test","Pick a date that leaves you time to retake if you want to."]];
+  const day=[["rw","Reading and Writing","Module 1","27 questions","32 min",32],["rw","Reading and Writing","Module 2","27 questions","32 min",32],["brk","Break","","Optional","10 min",14],["m","Math","Module 1","22 questions","35 min",35],["m","Math","Module 2","22 questions","35 min",35]];
+  const steps=[["Learn the format","This page, in 5 minutes.","#questions"],["Take a practice test","Get a starting score.",PATH.test],["Study weak areas","Your plan picks the skills.","/study/plan/"],["Practice under time","Timed tests, then review.","/strategies/pacing/"],["Register and test","Leave time for a retake.","https://satsuite.collegeboard.org/sat/registration"]];
+  const qa=f=>`<details class="faq"><summary><span>${f.q}</span></summary><div class="ans"><p class="short">${f.a}</p>${f.more?`<p>${f.more}</p>`:""}${f.link?`<p><a href="${f.link[1]}">${f.link[0]} <span aria-hidden="true">→</span></a></p>`:""}</div></details>`;
   app.innerHTML = `<div class="stack">
-    <span class="eyebrow">Start here</span><h1>What is the SAT?</h1>
-    <p class="lead">A plain-language guide to the test: what it is, what's on it, how it's scored, and how to get ready.</p>
+    <span class="eyebrow">Start here</span><h1>About the SAT</h1>
+    <p class="lead">The digital SAT on one page: what's on it, how it's scored, and how to get ready.</p>
     <div class="facts">
       <div><div class="n">2</div><div class="l">Sections: Reading and Writing, then Math</div></div>
       <div><div class="n">2h 14m</div><div class="l">Testing time, plus a 10-minute break</div></div>
       <div><div class="n">400–1600</div><div class="l">Score range; 200–800 per section</div></div>
       <div><div class="n">0</div><div class="l">Points lost for wrong answers</div></div>
     </div>
-    <div class="topic-grid">
-      <div class="prose" style="max-width:none">
-        <h2 style="margin:0 0 4px">Common questions about the SAT</h2>
-        ${FAQ.map(f=>`<div class="skill"><h3>${f[0]}</h3><p>${f[1]}</p></div>`).join("")}
-        <p class="note">Dates, fees and college policies change. For official, current details, visit <a href="https://satsuite.collegeboard.org/sat" target="_blank" rel="noopener">the College Board's SAT page</a>.</p>
-      </div>
-      <aside class="side panel" style="padding:18px"><h3>How to prepare</h3>
-        <ol style="margin:0;padding-left:1.2em;display:flex;flex-direction:column;gap:10px">${steps.map(s=>`<li><b>${s[0]}.</b> <span class="note" style="color:var(--ink)">${s[1]}</span></li>`).join("")}</ol>
-        <a class="btn pencil sm" href="${PATH.test}">Take a practice test</a><a class="btn ghost sm" href="${PATH.study}">Start studying</a>
-        <h3 style="margin-top:8px">Strategy guides</h3><ul style="margin:0;padding-left:1.2em;display:flex;flex-direction:column;gap:6px"><li><a href="/strategies/pacing/">Pacing: time per question</a></li><li><a href="/strategies/desmos/">Using Desmos on the SAT</a></li><li><a href="/strategies/adaptive-sat/">How the adaptive SAT works</a></li></ul></aside>
-    </div>${footer()}</div>`;
+    <section class="panel nb stack" style="gap:12px" aria-labelledby="day-h">
+      <h2 id="day-h" class="h3">Test day at a glance</h2>
+      <ol class="daystrip">${day.map(d=>`<li class="${d[0]}" style="--w:${d[5]}"><b>${d[1]}</b>${d[2]?`<span>${d[2]}</span>`:""}<span class="dn">${d[3]}</span><span class="dt">${d[4]}</span></li>`).join("")}</ol>
+      <p class="note">Each module has its own timer. Module 2 is easier or harder depending on how you did in Module 1.</p>
+    </section>
+    <section class="stack" style="gap:12px" aria-labelledby="prep-h">
+      <h2 id="prep-h">How to prepare</h2>
+      <ol class="prep">${steps.map((s,i)=>`<li><a href="${s[2]}"${s[2].startsWith("http")?' target="_blank" rel="noopener"':""}><span class="num">${i+1}</span><b>${s[0]}</b><span>${s[1]}</span></a></li>`).join("")}</ol>
+    </section>
+    <section class="stack" style="gap:12px" id="questions" aria-labelledby="faq-h">
+      <h2 id="faq-h">Common questions about the SAT</h2>
+      <div class="faq-groups">${FAQ_GROUPS.map((g,i)=>`<div class="faq-group"><h3>${g}</h3>${FAQ.filter(f=>f.g===i).map(qa).join("")}</div>`).join("")}</div>
+      <p class="note">Dates, fees and college policies change. For current details, visit <a href="https://satsuite.collegeboard.org/sat" target="_blank" rel="noopener">the College Board's SAT page</a>. Strategy guides: <a href="/strategies/pacing/">pacing</a>, <a href="/strategies/desmos/">Desmos</a>, <a href="/strategies/adaptive-sat/">the adaptive SAT</a>.</p>
+    </section>${footer()}</div>`;
 }
 
 /* ---------------- FULL-LENGTH TESTS ---------------- */
@@ -1275,7 +1282,7 @@ function viewPlan(){
       <p>Memory fades without practice. Spacing your reviews out, rather than studying a skill once, is one of the best-supported ways to make learning stick. So a Mastered skill shows "Review due" after 7 days and a Gold skill after 14. Retaking the drill resets the clock.</p>
       <h3>How the weekly plan is built</h3>
       <p>Pick your test date and how many days a week you can study. The plan gives each study day one lesson, starting with your highest-priority skills, adds a full-length practice test every second week, and keeps the last week for light review and one final test. A lesson with its drill takes about 30 to 45 minutes, and a full-length test takes 2 hours and 14 minutes.</p>
-      <p>Your plan updates itself: take another test or finish another drill and the list changes the next time you open this page. To learn the test's timing and tools, read the <a href="${PATH.intro}">SAT guide</a>.</p>
+      <p>Your plan updates itself: take another test or finish another drill and the list changes the next time you open this page. To learn the test's timing and tools, read <a href="${PATH.intro}">About the SAT</a>.</p>
     </section>
   </div>`;
   const save=()=>{ cfg.date=$("#pdate").value; cfg.days=+$("#pdays").value; lsSet("satp-plan",cfg); $("#pweeks").innerHTML=weekPlan(rows,cfg); };
@@ -1344,7 +1351,7 @@ function view404(){
   app.innerHTML=`<div class="stack" style="align-items:flex-start">
     <span class="eyebrow">Page not found</span><h1>We couldn't find that page</h1>
     <p class="lead">The link may be old or mistyped. Here are the main parts of the site.</p>
-    <div class="row"><a class="btn" href="${PATH.home}">Home</a><a class="btn ghost" href="${PATH.intro}">SAT guide</a><a class="btn ghost" href="${PATH.study}">Study</a><a class="btn ghost" href="${PATH.test}">Practice tests</a></div>
+    <div class="row"><a class="btn" href="${PATH.home}">Home</a><a class="btn ghost" href="${PATH.intro}">About the SAT</a><a class="btn ghost" href="${PATH.study}">Study</a><a class="btn ghost" href="${PATH.test}">Practice tests</a></div>
   </div>`;
 }
 function route(){

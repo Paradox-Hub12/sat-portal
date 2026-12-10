@@ -910,3 +910,44 @@ details.guide > summary{border-bottom-color:color-mix(in srgb,var(--h) 18%,var(-
 @media (max-width:720px){ .facts4{grid-template-columns:1fr 1fr} }
 .dex:not(.done) .dgraph .poi,.dex:not(.done) .dgraph .pl{opacity:0}
 .dex .dgraph .poi,.dex .dgraph .pl{transition:opacity .3s}
+
+/* ===== About the SAT (/sat-guide/): test-day strip, prep path, tap-to-open FAQ ===== */
+.panel.nb h2.h3{font-size:1.15rem;align-self:flex-start;padding:0 2px;background:linear-gradient(transparent 62%,color-mix(in srgb,var(--h) 22%,transparent) 62%)}
+.daystrip{list-style:none;margin:0;padding:0;display:flex;gap:6px}
+.daystrip li{flex:var(--w) 1 0;min-width:0;display:flex;flex-direction:column;gap:2px;padding:12px 12px 10px;border-radius:10px;border:1.5px solid color-mix(in srgb,var(--h) 30%,var(--line));background:color-mix(in srgb,var(--h) 10%,var(--course-surface-raised));font-size:.86rem}
+.daystrip li.m{--h:var(--course-accent-text)}
+@supports (color:oklch(from red l c h)){ .daystrip li.m{--h:oklch(from var(--course-accent-text) l c calc(h + 55))} }
+.daystrip li.brk{background:var(--surface-2);border-style:dashed;color:var(--muted)}
+.daystrip b{font-family:var(--f-display);font-size:.9rem;line-height:1.2}
+.daystrip .dn{color:var(--muted)}
+.daystrip .dt{margin-top:auto;padding-top:6px;font:700 1.05rem var(--f-display);font-variant-numeric:tabular-nums;color:var(--h)}
+.daystrip li.brk .dt{color:var(--muted)}
+@media (max-width:640px){
+  .daystrip{flex-direction:column}
+  .daystrip li{display:grid;grid-template-columns:1fr auto;column-gap:10px;padding:10px 12px}
+  .daystrip li > *{grid-column:1}
+  .daystrip .dt{grid-column:2;grid-row:1 / span 3;align-self:center;margin:0;padding:0}
+}
+.prep{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:12px;counter-reset:none}
+.prep a{position:relative;display:flex;flex-direction:column;gap:4px;height:100%;box-sizing:border-box;padding:14px 14px 14px;border-radius:12px;text-decoration:none;color:var(--ink);
+  background:var(--course-surface-raised);border:1.5px solid color-mix(in srgb,var(--course-accent-text) 26%,var(--line));box-shadow:3px 3px 0 color-mix(in srgb,var(--course-accent-text) 16%,transparent)}
+.prep a:hover{border-color:color-mix(in srgb,var(--course-accent-text) 55%,var(--line))}
+.prep a:focus-visible{outline:3px solid var(--course-accent-text);outline-offset:3px}
+.prep .num{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--course-accent-text);color:var(--course-surface-raised);font:800 .95rem var(--f-display);margin-bottom:4px}
+.prep b{font-family:var(--f-display);line-height:1.2}
+.prep span:last-child{font-size:.86rem;color:var(--muted)}
+@media (max-width:880px){ .prep{grid-template-columns:1fr 1fr} }
+@media (max-width:420px){ .prep{grid-template-columns:1fr} .prep a{flex-direction:row;flex-wrap:wrap;align-items:center;column-gap:10px} .prep .num{margin:0} .prep span:last-child{flex-basis:100%;padding-left:40px} }
+.faq-groups{columns:2;column-gap:24px}
+@media (max-width:760px){ .faq-groups{columns:1} }
+.faq-group{display:flex;flex-direction:column;gap:8px;break-inside:avoid;margin-bottom:20px}
+.faq-group h3{color:var(--course-accent-text);font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;margin-bottom:2px}
+details.faq{background:var(--course-surface-raised);border:1.5px solid color-mix(in srgb,var(--course-accent-text) 20%,var(--line));border-radius:12px}
+details.faq > summary{list-style:none;cursor:pointer;min-height:48px;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;font-weight:600;font-family:var(--f-display);line-height:1.3}
+details.faq > summary::-webkit-details-marker{display:none}
+details.faq > summary::after{content:"+";flex:none;font:700 1.3rem/1 var(--f-display);color:var(--course-accent-text)}
+details.faq[open] > summary::after{content:"−"}
+details.faq > summary:focus-visible{outline:3px solid var(--course-accent-text);outline-offset:2px;border-radius:12px}
+details.faq .ans{padding:0 14px 12px;display:flex;flex-direction:column;gap:6px}
+details.faq .ans p{margin:0;font-size:.95rem}
+details.faq .ans .short{font-weight:600}
