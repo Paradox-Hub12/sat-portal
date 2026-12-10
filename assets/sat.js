@@ -685,6 +685,8 @@ const FULL_TESTS = [
   note:"As hard as Test 4", blurb:"98 new questions at the same tough level as Tests 4 and 5: dense passages, including short excerpts from classic literature, multi-step math, and a second module in each section at the level of the real SAT's harder module."},
  {id:"free-test-7", name:"Free Full-Length Test 7", file:"/tests/free-test-7.json", free:true,
   note:"As hard as Test 4", blurb:"98 new questions with a harder second module in each section, graphs in Reading and Writing, and trigonometry, circle and graph questions in Math."},
+ {id:"free-test-8", name:"Free Full-Length Test 8", file:"/tests/free-test-8.json", free:true,
+  note:"As hard as Test 4", blurb:"98 new questions with long, demanding passages and graphs in the harder Reading and Writing module, and multi-step algebra, circle and trigonometry questions in Math."},
  {id:"adaptive-test-1", name:"Adaptive Full-Length Test 1", file:"/tests/adaptive-test-1.json", adaptive:true,
   blurb:"Adapts like the real SAT. How you do in Module 1 of each section decides whether Module 2 is easier or harder, and the harder path is the only way to the top scores."},
  {id:"adaptive-test-2", name:"Adaptive Full-Length Test 2", file:"/tests/adaptive-test-2.json", adaptive:true,
