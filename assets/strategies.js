@@ -60,10 +60,10 @@ function pacing(){
     ${crumbs("Pacing")}
     <div class="stack" style="gap:10px"><span class="eyebrow">Strategy guide</span><h1>Digital SAT pacing: how much time per question</h1>
     <p class="lead">You get about 71 seconds per Reading and Writing question and about 95 seconds per Math question. Here is how to use them well, with checkpoints you can plan before test day.</p></div>
+    <aside class="inshort" aria-label="In short"><b>In short</b><ul><li>About 71 seconds per Reading and Writing question, 95 per Math question.</li><li>Answer what you can, guess and flag the rest, then come back.</li><li>Check the clock at the quarter, half and three-quarter marks.</li></ul></aside>
     <div class="facts4"><div><b>27</b><span>questions per Reading and Writing module</span></div><div><b>32 min</b><span>per Reading and Writing module</span></div><div><b>22</b><span>questions per Math module</span></div><div><b>35 min</b><span>per Math module</span></div></div>
     <section class="prose stack" style="gap:10px" aria-labelledby="time"><h2 id="time">The time you actually have</h2>
-      <p>The digital SAT has two sections, each split into two modules. Reading and Writing has two 32-minute modules of 27 questions. Math has two 35-minute modules of 22 questions. There is a 10-minute break between the sections. Testing time is 2 hours and 14 minutes, not counting the break.</p>
-      <p>Divide it out and you get about <b>71 seconds</b> for each Reading and Writing question and about <b>95 seconds</b> for each Math question. Those are averages, not limits. A comma question might take 25 seconds, and a hard data question might take two and a half minutes. Pacing is about letting the quick ones pay for the slow ones.</p>
+      <p>Divide the time by the questions and you get about <b>71 seconds</b> for each Reading and Writing question and about <b>95 seconds</b> for each Math question. Those are averages, not limits. A comma question might take 25 seconds, and a hard data question might take two and a half minutes. Pacing is about letting the quick ones pay for the slow ones.</p>
       <p>Within a module you can move freely. The question menu shows which questions you skipped or flagged, and you can jump to any of them until time runs out. When the timer ends, the module closes and you can't go back.</p>
     </section>
     <section class="panel nb stack" style="gap:14px" aria-labelledby="planner"><h2 id="planner">Pace planner</h2>
@@ -142,6 +142,7 @@ function desmos(){
     ${crumbs("Desmos")}
     <div class="stack" style="gap:10px"><span class="eyebrow">Strategy guide</span><h1>How to use Desmos on the digital SAT</h1>
     <p class="lead">Every Math question on the digital SAT comes with a built-in Desmos graphing calculator. Used well, it turns some of the hardest questions into 30-second problems. Here is when to use it and how.</p></div>
+    <aside class="inshort" aria-label="In short"><b>In short</b><ul><li>Graph it when two things are equal, or you need a vertex, zero or intersection.</li><li>Use a slider for "for what value of the constant" questions.</li><li>Skip it for one-line algebra: typing is slower than solving.</li></ul></aside>
     <section class="prose stack" style="gap:10px" aria-labelledby="what"><h2 id="what">What you get on test day</h2>
       <p>The Bluebook testing app includes a Desmos calculator on the whole Math section, with a graphing mode and a scientific mode. You can drag it anywhere on the screen and switch modes at any time. You may also bring your own approved calculator, but the built-in one graphs quickly and is the same for everyone, so practicing with it pays off. Calculators are not allowed in Reading and Writing.</p>
       <p>To practice, open the free <a href="https://www.desmos.com/calculator" target="_blank" rel="noopener">Desmos graphing calculator</a> in another tab and follow the examples below. The <a href="/calculator/">calculator page on this site</a> also has the formulas you are given on test day.</p>
@@ -157,8 +158,8 @@ function desmos(){
       <p>And when not to: if a question takes one line of algebra, like 3x + 7 = 22, typing it is slower than solving it. Questions about what a number means in context, or that ask for an expression rather than a number, usually need reasoning rather than a graph.</p>
     </section>
     <section class="stack" style="gap:16px" aria-labelledby="ex"><h2 id="ex">Five walkthroughs</h2>
-      <p class="note">Each example is an original SAT-style question. Try it yourself first, then reveal the steps one at a time.</p>
-      ${DEX.map(dexHTML).join("")}
+      <p class="note">Each example is an original SAT-style question. Try it yourself first, then reveal the steps one at a time. Tap an example to open it.</p>
+      ${DEX.map((e,i)=>i?`<details class="faq dexwrap"><summary><span>Example ${i+1}: ${e.t}</span></summary>${dexHTML(e,i)}</details>`:dexHTML(e,i)).join("")}
     </section>
     <section class="prose stack" style="gap:10px" aria-labelledby="tips"><h2 id="tips">Typing tips that save time</h2>
       <ul>
@@ -201,6 +202,7 @@ function adaptive(){
     ${crumbs("Adaptive SAT")}
     <div class="stack" style="gap:10px"><span class="eyebrow">Strategy guide</span><h1>How the adaptive digital SAT works</h1>
     <p class="lead">The digital SAT adapts once per section: how you do on the first module decides which version of the second module you get. Here is what that means and how to make it work for you.</p></div>
+    <aside class="inshort" aria-label="In short"><b>In short</b><ul><li>Module 1 of each section decides whether Module 2 is easier or harder.</li><li>Top scores come through the harder Module 2, so be careful in Module 1.</li><li>A harder Module 2 usually means Module 1 went well.</li></ul></aside>
     <section class="prose stack" style="gap:10px" aria-labelledby="two"><h2 id="two">Two sections, two modules each</h2>
       <p>The test has a Reading and Writing section and a Math section. Each section is split into two modules of equal length. In the first module of a section, every student gets a mix of easy, medium and hard questions. When it ends, the test uses your answers to choose your second module: one with more harder questions, or one with more easier questions. This is called multistage adaptive testing. It happens once for Reading and Writing and once for Math, not after every question.</p>
       <p>Inside a module, nothing changes as you go. You can skip questions, flag them and come back to them, just like on a paper test. The adapting only happens between modules.</p>
