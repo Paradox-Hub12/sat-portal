@@ -951,3 +951,16 @@ details.faq > summary:focus-visible{outline:3px solid var(--course-accent-text);
 details.faq .ans{padding:0 14px 12px;display:flex;flex-direction:column;gap:6px}
 details.faq .ans p{margin:0;font-size:.95rem}
 details.faq .ans .short{font-weight:600}
+
+/* ===== Slim test cards: "Test N", difficulty dots, status only when there is one ===== */
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.tlevel{display:inline-flex;align-items:center;gap:7px;font-size:.84rem;font-weight:600;color:var(--muted)}
+.tlevel .dots{display:inline-flex;gap:3px}
+.tlevel .dots i{width:8px;height:8px;border-radius:50%;border:1.5px solid var(--h);box-sizing:border-box}
+.tlevel .dots i.on{background:var(--h)}
+.tmini{min-height:150px}
+.tgrid .tmore{min-height:150px}
+.tmini h3{font-size:1.2rem}
+.tlist .tcard h3{font-size:1.25rem}
+.tcard.tall{border-style:dashed;justify-content:center}
+@media (max-width:520px){ .tmini{min-height:0} }

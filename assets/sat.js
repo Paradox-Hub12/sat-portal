@@ -385,8 +385,13 @@ function testStatus(id){
   const best=histList().filter(h=>h.tid===id).reduce((m,h)=>Math.max(m,h.total||0),0);
   return best?{k:"retake",best}:{k:"avail"};
 }
-const testTags=(adaptive,id)=>{ const st=id?testStatus(id):{k:"avail"};
-  return `<span class="ttags">${BADGE[st.k]}<span class="tag">${adaptive?"Adaptive":"Non-adaptive"}</span></span>`; };
+// Short card labels: "Test 5" plus a difficulty level, since the section heading already says
+// how long every test is and whether it adapts.
+const testNum=t=>t.name.match(/\d+$/)[0];
+const testLevel=t=>!t.note?0:/little tougher|Tougher harder/.test(t.note)?1:2;
+const LEVELS=["Standard","Tougher","Hard"];
+const levelTag=t=>{ const l=testLevel(t); return `<span class="tlevel"><span class="dots" aria-hidden="true">${[0,1,2].map(i=>`<i${i<=l?' class="on"':""}></i>`).join("")}</span>${LEVELS[l]}<span class="sr"> difficulty</span></span>`; };
+const statusTag=id=>{ const st=testStatus(id); return st.k==="avail"?"":`<span class="ttags">${BADGE[st.k]}</span>`; };
 const scoreStamp=b=>`<p class="tscore"><span>Best score</span><b>${b}</b></p>`;
 
 /* ---- the 30 skills, by area, in test order. Slugs match lesson files: lessons/<slug>.html ---- */
@@ -491,11 +496,14 @@ function viewHome(){
   </section></div>`;
 }
 function testCards(){
-  // Same names, labels and scores as the Practice tests page. Each card opens its test directly.
-  const ord=[...FULL_TESTS.filter(t=>!t.adaptive),...FULL_TESTS.filter(t=>t.adaptive)];
-  return `<div class="tlist">${ord.map((t,i)=>{ const st=testStatus(t.id), n=t.name.match(/\d+$/)[0];
-    const go=st.k==="progress"?"Resume":st.k==="retake"?"Retake":"Start";
-    return `<a class="tcard ${t.adaptive?"c4":"c1"} rise" style="--i:${i}" href="${PATH.test}?start=${t.id}"><span class="num" aria-hidden="true">${n}</span>${testTags(!!t.adaptive,t.id)}<h3><span class="hl">${t.name}</span></h3><p>98 questions · 2 h 14 min${t.note?` · ${t.note}`:""}</p>${st.best?scoreStamp(st.best):""}<span class="tgo-link">${go} <i aria-hidden="true">→</i></span></a>`; }).join("")}
+  // Home shows the next test of each kind (one in progress first, then the first not taken), then a link to all tests.
+  const next=adaptive=>{ const ts=FULL_TESTS.filter(t=>!!t.adaptive===adaptive);
+    return ts.find(t=>testStatus(t.id).k==="progress")||ts.find(t=>testStatus(t.id).k==="avail")||ts[0]; };
+  const nA=FULL_TESTS.filter(t=>t.adaptive).length, nL=FULL_TESTS.length-nA;
+  const card=(t,i)=>{ const st=testStatus(t.id); const go=st.k==="progress"?"Resume":st.k==="retake"?"Retake":"Start";
+    return `<a class="tcard ${t.adaptive?"c4":"c1"} rise" style="--i:${i}" href="${PATH.test}?start=${t.id}" aria-label="${go} ${t.name}"><span class="ttags"><span class="tag">${t.adaptive?"Adaptive":"Non-adaptive"}</span>${st.k==="avail"?"":BADGE[st.k]}</span><h3><span class="hl">Test ${testNum(t)}</span></h3>${levelTag(t)}${st.best?scoreStamp(st.best):""}<span class="tgo-link">${go} <i aria-hidden="true">→</i></span></a>`; };
+  return `<p class="note" style="margin-top:-6px">Every test: 98 questions, 2 h 14 min, with a score report.</p><div class="tlist">${card(next(false),0)}${card(next(true),1)}
+    <a class="tcard tall rise" style="--i:2" href="${PATH.test}"><h3><span class="hl">See all ${FULL_TESTS.length} tests</span></h3><p>${nL} non-adaptive · ${nA} adaptive</p><span class="tgo-link">All practice tests <i aria-hidden="true">→</i></span></a>
     </div>`;
 }
 
@@ -830,10 +838,9 @@ function viewTestIntro(){
   const card=(t,i)=>{ const mine=inProgress&&T.tid===t.id, n=t.name.match(/\d+$/)[0], b=best(t.id);
     return `<article class="tcard tmini ${t.adaptive?"c4":"c1"} rise" style="--i:${i}" id="t-${t.id}">
       <svg class="scribble" aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">${DOODLE[(+n-1)%DOODLE.length]}</svg>
-      <span class="num" aria-hidden="true">${n}</span>
-      ${testTags(!!t.adaptive, t.id)}
-      <h3><span class="hl">${t.name}</span></h3>
-      <p>98 questions · 2 h 14 min${t.note?`<br>${t.note}`:""}</p>
+      ${statusTag(t.id)}
+      <h3><span class="hl">Test ${n}</span><span class="sr"> (${t.adaptive?"adaptive":"non-adaptive"})</span></h3>
+      ${levelTag(t)}
       ${mine?`<p class="tprog">${tmodName(T.mi)}, question ${T.qi+1}</p>`:b?scoreStamp(b):""}
       <div class="tgo">${mine
         ? `<button class="btn pencil sm" data-resume="${t.id}">Resume</button><button class="btn ghost sm" data-restart="${t.id}">Start over</button>`
@@ -842,7 +849,7 @@ function viewTestIntro(){
     </article>`; };
   const group=(adaptive,id,title,intro)=>{ const ts=FULL_TESTS.filter(t=>!!t.adaptive===adaptive);
     return `<section class="stack tgroup" style="gap:12px" aria-labelledby="${id}">
-      <div class="tg-head"><h2 id="${id}">${title}</h2><span class="tg-count">${ts.length} ${ts.length===1?"test":"tests"}</span></div>
+      <div class="tg-head"><h2 id="${id}">${title}</h2><span class="tg-count">${ts.length} ${ts.length===1?"test":"tests"} · 98 questions · 2 h 14 min each</span></div>
       <p class="note" style="max-width:68ch">${intro}</p>
       <div class="tgrid">${ts.map(card).join("")}<div class="tcard tmore" aria-hidden="true"><span>More tests on the way</span></div></div>
     </section>`; };
@@ -850,8 +857,8 @@ function viewTestIntro(){
     <span class="eyebrow">Practice tests</span><h1>Full-length practice tests</h1>
     <p class="lead">Each test follows the format of the digital SAT: two sections, two timed modules in each, and a 10-minute break in the middle. You get an estimated score and an explanation for every question when you finish.</p>
     <p class="note">Before your first timed test, read the <a href="/strategies/pacing/">pacing guide</a> and <a href="/strategies/adaptive-sat/">how the adaptive SAT works</a>.</p>
-    ${group(false,"sec-linear","Non-adaptive tests","Every module mixes easy, medium and hard questions, so everyone gets the same test. A good place to get your first score.")}
-    ${group(true,"sec-adaptive","Adaptive tests","These adapt like the real SAT. How you do in Module 1 of each section decides whether Module 2 is easier or harder, and the harder path is the only way to the top scores.")}
+    ${group(false,"sec-linear","Non-adaptive tests","Everyone gets the same mix of easy, medium and hard questions. A good place to get your first score.")}
+    ${group(true,"sec-adaptive","Adaptive tests","Like the real SAT: Module 2 gets easier or harder depending on how you did in Module 1.")}
     <div class="panel nb stack" style="gap:10px">
       <h3>Every test has the same plan</h3>
       <div class="plan">${rows.map(r=>`<div class="${r[0]==="Break"?"brk":""}"><b>${r[0]}</b><span>${r[1]}</span><span>${r[2]}</span><span class="tm">${r[3]}</span></div>`).join("")}</div>
