@@ -964,3 +964,17 @@ details.faq .ans .short{font-weight:600}
 .tlist .tcard h3{font-size:1.25rem}
 .tcard.tall{border-style:dashed;justify-content:center}
 @media (max-width:520px){ .tmini{min-height:0} }
+
+/* ===== Study areas: practice one question at a time ===== */
+.qcard{counter-increment:none}
+.pq-slot{outline:none}
+.pq-nav{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.pq-pos{font-weight:600;color:var(--muted);font-size:.9rem}
+.pq-nav .btn:disabled{opacity:.4;cursor:default}
+@media (max-width:420px){ .pq-long{display:none} .pq-nav{flex-wrap:nowrap} }
+.hchips{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.hchips li{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:10px;background:var(--course-surface-raised);border:1.5px solid color-mix(in srgb,var(--course-accent-text) 18%,var(--line));font-size:.9rem;font-weight:600;line-height:1.3}
+.hchips svg{flex:none;width:22px;height:22px;color:var(--course-accent-text)}
+@media (max-width:880px){ .hchips{grid-template-columns:1fr 1fr} }
+@media (max-width:420px){ .hchips{grid-template-columns:1fr} }
+.hmore{margin:0;padding-left:1.2em;display:flex;flex-direction:column;gap:6px;font-size:.95rem}

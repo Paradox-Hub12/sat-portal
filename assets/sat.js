@@ -557,7 +557,8 @@ function viewTopic(id){
     </details>
     <section class="stack" style="gap:12px" aria-labelledby="practice"><h2 id="practice" style="font-size:1.3rem">Practice questions (${qs.length})</h2>
       <p class="note">Untimed. Pick an answer and press Check to see the explanation.</p>
-      <div class="stack" id="pq">${qs.map((q,i)=>practiceCard(q,i)).join("")}</div>
+      <div class="stack" id="pq" style="gap:12px">${qs.map((q,i)=>`<div class="pq-slot" data-i="${i}" style="counter-set:pq ${i+1}" tabindex="-1"${i?" hidden":""}>${practiceCard(q,i)}</div>`).join("")}
+        <div class="pq-nav"><button class="btn ghost sm" data-step="-1" disabled>← Previous</button><span class="pq-pos" aria-live="polite">Question 1 of ${qs.length}</span><button class="btn sm" data-step="1"${qs.length>1?"":" disabled"}>Next<span class="pq-long"> question</span> →</button></div></div>
     </section>
     <div class="row">${nextA?`<a class="btn ghost" href="${areaHref(nextA)}">Next area: ${DBY[nextA].name}</a>`:""}<a class="btn ghost" href="${PATH.study}">All areas</a></div>
   </div>`;
@@ -578,6 +579,13 @@ function practiceCard(q,i){
 }
 function bindPractice(){
   $("#pq").onclick = e=>{
+    const step=e.target.closest("[data-step]");
+    if(step){ const slots=[...document.querySelectorAll("#pq .pq-slot")], cur=slots.findIndex(x=>!x.hidden), nx=Math.max(0,Math.min(slots.length-1,cur+ +step.dataset.step));
+      slots.forEach((x,i)=>x.hidden=i!==nx);
+      const nav=$("#pq .pq-nav"); nav.querySelector('[data-step="-1"]').disabled=nx===0; nav.querySelector('[data-step="1"]').disabled=nx===slots.length-1;
+      nav.querySelector(".pq-pos").textContent=`Question ${nx+1} of ${slots.length}`;
+      const r=slots[nx].getBoundingClientRect(); if(r.top<0) slots[nx].scrollIntoView({block:"start"});
+      slots[nx].focus({preventScroll:true}); return; }
     const card=e.target.closest(".qcard"); if(!card) return; const q=QBY[card.dataset.q]; const st=pstate[q.id]=pstate[q.id]||{};
     const pick=e.target.closest("[data-pick]");
     if(pick&&!st.checked){ st.val=+pick.dataset.pick; card.outerHTML=practiceCard(q); return; }
@@ -652,9 +660,11 @@ const FAQ = [
  {g:3,q:"How do I register?",a:"Make a free College Board account, pick a date and test center, and pay the fee.",more:"Register a few weeks early because seats fill up. Fee waivers are available for eligible students in the US."},
  {g:3,q:"Are the practice tests on this site free?",a:"Yes. Every lesson and full-length practice test here is free, with no sign-up.",more:"The tests follow the digital SAT format and give an estimated score. The College Board's Bluebook app also has free official practice tests.",link:["See all practice tests",PATH.test]}
 ];
+// The 5 parts of test day, sized by time. Used on About the SAT and Practice tests.
+const TEST_DAY=[["rw","Reading and Writing","Module 1","27 questions","32 min",32],["rw","Reading and Writing","Module 2","27 questions","32 min",32],["brk","Break","","Optional","10 min",14],["m","Math","Module 1","22 questions","35 min",35],["m","Math","Module 2","22 questions","35 min",35]];
+const dayStrip=()=>`<ol class="daystrip">${TEST_DAY.map(d=>`<li class="${d[0]}" style="--w:${d[5]}"><b>${d[1]}</b>${d[2]?`<span>${d[2]}</span>`:""}<span class="dn">${d[3]}</span><span class="dt">${d[4]}</span></li>`).join("")}</ol>`;
 function viewIntro(){
   setNav("intro");
-  const day=[["rw","Reading and Writing","Module 1","27 questions","32 min",32],["rw","Reading and Writing","Module 2","27 questions","32 min",32],["brk","Break","","Optional","10 min",14],["m","Math","Module 1","22 questions","35 min",35],["m","Math","Module 2","22 questions","35 min",35]];
   const steps=[["Learn the format","This page, in 5 minutes.","#questions"],["Take a practice test","Get a starting score.",PATH.test],["Study weak areas","Your plan picks the skills.","/study/plan/"],["Practice under time","Timed tests, then review.","/strategies/pacing/"],["Register and test","Leave time for a retake.","https://satsuite.collegeboard.org/sat/registration"]];
   const qa=f=>`<details class="faq"><summary><span>${f.q}</span></summary><div class="ans"><p class="short">${f.a}</p>${f.more?`<p>${f.more}</p>`:""}${f.link?`<p><a href="${f.link[1]}">${f.link[0]} <span aria-hidden="true">→</span></a></p>`:""}</div></details>`;
   app.innerHTML = `<div class="stack">
@@ -668,7 +678,7 @@ function viewIntro(){
     </div>
     <section class="panel nb stack" style="gap:12px" aria-labelledby="day-h">
       <h2 id="day-h" class="h3">Test day at a glance</h2>
-      <ol class="daystrip">${day.map(d=>`<li class="${d[0]}" style="--w:${d[5]}"><b>${d[1]}</b>${d[2]?`<span>${d[2]}</span>`:""}<span class="dn">${d[3]}</span><span class="dt">${d[4]}</span></li>`).join("")}</ol>
+      ${dayStrip()}
       <p class="note">Each module has its own timer. Module 2 is easier or harder depending on how you did in Module 1.</p>
     </section>
     <section class="stack" style="gap:12px" aria-labelledby="prep-h">
@@ -832,7 +842,6 @@ function viewTestIntro(){
   const hist=histList();
   const inProgress = T && T.phase!=="done";
   const tname=id=>(FULL_TESTS.find(t=>t.id===id)||{name:"Practice test"}).name;
-  const rows=[["Reading and Writing","Module 1","27 questions","32 min"],["Reading and Writing","Module 2","27 questions","32 min"],["Break","","Optional","10 min"],["Math","Module 1","22 questions","35 min"],["Math","Module 2","22 questions","35 min"]];
   const best=id=>hist.filter(h=>h.tid===id).reduce((m,h)=>Math.max(m,h.total),0);
   const DOODLE=['<path d="M4 22c6-10 12-10 16 0s10 10 16 0"/>','<path d="M6 20l6 6 14-16"/>','<path d="M6 8h22M6 16h16M6 24h20"/>','<path d="M16 4l3 8 8 1-6 6 2 8-7-4-7 4 2-8-6-6 8-1z"/>','<path d="M4 26L16 6l12 20z"/>','<circle cx="16" cy="16" r="10"/><path d="M16 10v6l4 3"/>','<path d="M6 26V14M14 26V8M22 26V18M30 26V4"/>','<path d="M4 16h24M20 8l8 8-8 8"/>','<path d="M8 6c8 0 8 20 16 20M8 26c8 0 8-20 16-20"/>','<path d="M16 4v24M4 16h24"/>'];
   const card=(t,i)=>{ const mine=inProgress&&T.tid===t.id, n=t.name.match(/\d+$/)[0], b=best(t.id);
@@ -855,18 +864,21 @@ function viewTestIntro(){
     </section>`; };
   app.innerHTML = `<div class="stack">
     <span class="eyebrow">Practice tests</span><h1>Full-length practice tests</h1>
-    <p class="lead">Each test follows the format of the digital SAT: two sections, two timed modules in each, and a 10-minute break in the middle. You get an estimated score and an explanation for every question when you finish.</p>
+    <p class="lead">Timed like the digital SAT, with an estimated score and an explanation for every question.</p>
     <p class="note">Before your first timed test, read the <a href="/strategies/pacing/">pacing guide</a> and <a href="/strategies/adaptive-sat/">how the adaptive SAT works</a>.</p>
     ${group(false,"sec-linear","Non-adaptive tests","Everyone gets the same mix of easy, medium and hard questions. A good place to get your first score.")}
     ${group(true,"sec-adaptive","Adaptive tests","Like the real SAT: Module 2 gets easier or harder depending on how you did in Module 1.")}
-    <div class="panel nb stack" style="gap:10px">
-      <h3>Every test has the same plan</h3>
-      <div class="plan">${rows.map(r=>`<div class="${r[0]==="Break"?"brk":""}"><b>${r[0]}</b><span>${r[1]}</span><span>${r[2]}</span><span class="tm">${r[3]}</span></div>`).join("")}</div>
-      <p class="note">About 2 hours 14 minutes of testing time, plus the break.</p>
-    </div>
-    <div class="panel nb stack" style="gap:10px">
-      <h3>How the tests work</h3>
-      <ul style="margin:0;padding-left:1.2em;display:flex;flex-direction:column;gap:6px">
+    <section class="panel nb stack" style="gap:12px" aria-labelledby="plan-h">
+      <h2 id="plan-h" class="h3">Every test has the same plan</h2>
+      ${dayStrip()}
+      <ul class="hchips">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2h6"/></svg>A timer for each module</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></svg>Mark for review, cross out choices</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M8 6h8M8 11h.01M12 11h.01M16 11h.01M8 15h.01M12 15h.01M16 15h.01M8 18h.01M12 18h.01M16 18h.01"/></svg>Calculator and formula sheet</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>No penalty for guessing</li>
+      </ul>
+      <details class="faq"><summary><span>More about how the tests work</span></summary><div class="ans">
+      <ul class="hmore">
         <li>Each module has its own timer. When time runs out, the module ends and your answers are saved. You'll get a warning when 5 minutes are left.</li>
         <li>Within a module you can move between questions, mark questions for review, and cross out choices you've ruled out.</li>
         <li>Once you finish a module, you can't go back to it, just like on test day.</li>
@@ -876,7 +888,8 @@ function viewTestIntro(){
         <li>The answer choices are shuffled each time you take a test.</li>
         <li>Your progress is saved in this browser. If you close the page, the timer pauses and you can pick up where you left off.</li>
       </ul>
-    </div>
+      </div></details>
+    </section>
     ${hist.length?`<div class="panel nb"><h3>Your past scores</h3>${hist.slice(-6).reverse().map(h=>`<div class="domrow"><span>${tname(h.tid)}<br><span class="note">${new Date(h.at).toLocaleDateString(undefined,{month:"short",day:"numeric",year:"numeric"})}</span></span><span class="note">R&amp;W ${h.rw} · Math ${h.m}</span><span class="v">${h.total}</span></div>`).join("")}
       ${store.get("lastAttempt",null)?`<p style="margin-top:12px"><a href="${PATH.results}">See your latest score report</a></p>`:""}</div>`:""}
     ${footer()}</div>`;
