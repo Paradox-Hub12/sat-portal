@@ -77,7 +77,7 @@ const PAGES = [
   {
     path: "/practice-tests/", page: "test", nav: "test",
     title: "Free Full-Length SAT Practice Tests | My Rough Page",
-    description: "Twelve free full-length digital SAT practice tests, six of them adaptive: 98 timed questions each, a built-in calculator, an estimated score and explanations.",
+    description: "Thirteen free full-length digital SAT practice tests, seven of them adaptive: 98 timed questions each, a built-in calculator, an estimated score and explanations.",
     crumbs: [["Practice tests", "/practice-tests/"]],
   },
   {

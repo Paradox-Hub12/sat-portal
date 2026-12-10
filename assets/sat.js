@@ -694,7 +694,9 @@ const FULL_TESTS = [
  {id:"adaptive-test-5", name:"Adaptive Full-Length Test 5", file:"/tests/adaptive-test-5.json", adaptive:true,
   note:"As hard as Test 4", blurb:"A fifth adaptive test with all new questions. Like Test 4, its harder Module 2 is built from dense passages and multi-step math close to the hardest questions on the real SAT."},
  {id:"adaptive-test-6", name:"Adaptive Full-Length Test 6", file:"/tests/adaptive-test-6.json", adaptive:true,
-  note:"As hard as Test 4", blurb:"A sixth adaptive test with all new questions, at the same tough level as Tests 4 and 5. Its harder Module 2 uses dense passages and multi-step math close to the hardest questions on the real SAT."}
+  note:"As hard as Test 4", blurb:"A sixth adaptive test with all new questions, at the same tough level as Tests 4 and 5. Its harder Module 2 uses dense passages and multi-step math close to the hardest questions on the real SAT."},
+ {id:"adaptive-test-7", name:"Adaptive Full-Length Test 7", file:"/tests/adaptive-test-7.json", adaptive:true,
+  note:"As hard as Test 4", blurb:"A seventh adaptive test with all new questions. Its harder Module 2 is at the level of our toughest tests, and its Math modules include graph and scatterplot questions."}
 ];
 const ROUTE_AT = 0.6;   // share of Module 1 answered correctly that moves a student to the harder Module 2
 const DOMAIN_ID = {"Information and Ideas":"info","Craft and Structure":"craft","Standard English Conventions":"conv","Expression of Ideas":"expr",

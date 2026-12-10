@@ -25,6 +25,13 @@ Editing a lesson: change its file in `src/lessons/`, then run
 
 `check-lessons.js` checks every lesson for missing parts, broken answer keys, drill mix and wording rules.
 
+Checking tests: after adding or changing a test, run
+
+    node tools/check-tests.js
+
+It checks module sizes and times, answer keys, that explanations name choices as "Choice X" (so shuffled answers stay right),
+and grid-in answer length, and prints the easy/medium/hard mix of every path. `--all` also lists passages outside 25 to 150 words.
+
 Skills in tests: questions in `tests/*.json` name their skill in many ways. `SKILL_RULES` in `assets/sat.js` maps each
 label to its lesson, so the score report and study plan can link to it. After adding or changing a test, run
 
