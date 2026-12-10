@@ -1,0 +1,1786 @@
+{
+ "id": "free-test-8",
+ "title": "Free Full-Length Practice Test 8",
+ "adaptive": false,
+ "note": "All questions are original. They were first drafted with an AI writing tool and then checked, corrected, and partly rewritten for SAT Portal. Some passages describe hypothetical studies; data labeled hypothetical are invented for practice.",
+ "modules": [
+  {
+   "section": "rw",
+   "module": 1,
+   "minutes": 32,
+   "questions": [
+    {
+     "id": "rw1-01",
+     "number": 1,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Words in Context",
+     "difficulty": "easy",
+     "passage": "In a study of harbor porpoises in a busy shipping channel, researchers suspended underwater microphones that recorded the animals' clicks, sounds too high-pitched to be heard by people on shore. Because the microphones ran day and night, including during storms and long winter nights when boats could not go out, the recordings enabled the team to ______ the porpoises' activity at times when direct observation was impossible.",
+     "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+     "choices": {
+      "A": "monitor",
+      "B": "alter",
+      "C": "anticipate",
+      "D": "imitate"
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer because the microphones kept recording around the clock, so they let researchers keep track of the porpoises' activity as it happened; “monitor” means to observe continuously. Choice C is incorrect because “anticipate” means to predict, but the recordings capture activity as it happens rather than forecasting it. Choice D is incorrect because the researchers recorded the clicks; nothing suggests they copied them. Choice B is incorrect because the recordings observed the porpoises and did not change their behavior."
+    },
+    {
+     "id": "rw1-02",
+     "number": 2,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Words in Context",
+     "difficulty": "medium",
+     "passage": "In workshops that make mechanical watches, apprentices spend months learning to tell nearly invisible scratches apart from the intentional grooves cut into a metal component. The skill can look like an obsession with appearance, but watchmakers insist that the distinction is ______ to assembly: a scratch can create friction that slows the moving parts, whereas a groove may be exactly what allows those parts to move freely.",
+     "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+     "choices": {
+      "A": "incidental",
+      "B": "unrelated",
+      "C": "essential",
+      "D": "belated"
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer because a scratch can slow the parts while a groove can let them move, so telling the two apart is necessary for a working watch; “essential” means necessary. Choice B is incorrect because the text ties the distinction directly to how the parts move during assembly. Choice D is incorrect because “belated” means late, and the text says nothing about timing. Choice A is incorrect because “incidental” means minor or secondary, but the text stresses that the distinction decides whether the parts move freely."
+    },
+    {
+     "id": "rw1-03",
+     "number": 3,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Words in Context",
+     "difficulty": "hard",
+     "passage": "A group of historians studying a planned 1820s expedition to the interior found several letters in which merchants discussed supplies, routes, and the names of the guides who had been hired. None of the writers, however, claimed to have seen the party depart, and no later letter mentions its return. The historians therefore considered the letters ______ evidence that the expedition took place: they establish that careful arrangements were made but not that the travelers ever left.",
+     "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+     "choices": {
+      "A": "inadequate",
+      "B": "contradictory",
+      "C": "immaterial",
+      "D": "decisive"
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer because the letters show only that arrangements were made, so they fall short of proving the expedition happened; “inadequate” means insufficient. Choice D is incorrect because “decisive” means settling the question, but the historians say the letters do not show that the travelers left. Choice C is incorrect because “immaterial” means irrelevant, but the letters do bear on the question by showing that the trip was planned; they are simply not enough. Choice B is incorrect because nothing in the letters conflicts with the expedition having happened; they just fail to confirm it."
+    },
+    {
+     "id": "rw1-04",
+     "number": 4,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Words in Context",
+     "difficulty": "hard",
+     "passage": "When conservators examined the colors of a seventeenth-century painted ceiling, they discovered that several pigments had darkened through slow chemical reactions with the air; a bright blue, for instance, had turned a muddy green. A reconstruction based solely on the ceiling's present colors would therefore ______ the original palette, reproducing the effects of aging as though they were the painter's deliberate choices.",
+     "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+     "choices": {
+      "A": "reconstruct",
+      "B": "authenticate",
+      "C": "embellish",
+      "D": "misrepresent"
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer because a reconstruction that copies the darkened colors would present aging as the painter's intent and so give a false picture of the original palette; “misrepresent” means to portray inaccurately. Choice A is incorrect because the text's point is that such a reconstruction would get the original palette wrong, so it would not truly reconstruct it. Choice B is incorrect because “authenticate” means to confirm as genuine, the opposite of presenting aging as the painter's choice. Choice C is incorrect because “embellish” means to add decorative details, but the reconstruction would copy what is already there rather than add to it."
+    },
+    {
+     "id": "rw1-05",
+     "number": 5,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Text Structure and Purpose",
+     "difficulty": "easy",
+     "passage": "The following text is from a short story written for this test. Nuri has come back to the harbor town where his grandfather once fished.\n\nWhen the tide retreated, Nuri could see the iron ring in the quay where his grandfather had tied the fishing boat every evening for forty years. He knelt and laid a hand on the ring. It was cold, even in the afternoon sun, and rust had worn a groove where the rope used to rub. He had come to photograph the harbor for a travel magazine, but for a long while he left his camera in its bag.",
+     "prompt": "What is the main purpose of the detail that Nuri leaves his camera in its bag?",
+     "choices": {
+      "A": "To establish that Nuri doubts whether the rusted ring is interesting enough to include in the magazine.",
+      "B": "To suggest that the ring holds a personal meaning that briefly outweighs the task Nuri came to do.",
+      "C": "To indicate that Nuri plans to come back later and photograph the harbor when the light is better.",
+      "D": "To show that the cold, rusted metal has made Nuri reluctant to handle his expensive equipment."
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer because Nuri came to work, but after touching the ring his grandfather used every evening he sets the work aside for a long while, which shows how much the ring means to him. Choice C is incorrect because nothing in the text mentions the light or a plan to return. Choice A is incorrect because the text dwells on the ring's link to his grandfather, not on its value as a subject for the magazine. Choice D is incorrect because the coldness describes the ring, and nothing connects it to his camera."
+    },
+    {
+     "id": "rw1-06",
+     "number": 6,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Text Structure and Purpose",
+     "difficulty": "medium",
+     "passage": "Many deep-sea fish have organs called photophores that produce light. For decades, biologists discussed these organs mainly as lures, since some species dangle glowing tissue in front of their mouths to attract prey. In certain species, however, the photophores line the underside of the body, where their glow can match the faint sunlight filtering down from the surface. Seen from below against that dim light, such fish cast almost no silhouette, making them harder for predators looking upward to detect.",
+     "prompt": "Which choice best describes the function of the third sentence in the overall structure of the text?",
+     "choices": {
+      "A": "It explains why luring prey requires a fish to produce light on the underside of its body.",
+      "B": "It describes how the amount of sunlight reaching deep-sea habitats has changed over time.",
+      "C": "It introduces an observation that points to a second purpose for light-producing organs.",
+      "D": "It identifies a physical limit on how much light a deep-sea fish's organs can produce."
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer because “however” signals a departure from the lure explanation, and the placement of the organs it describes sets up the final sentence's point that the light also hides the fish from predators. Choice A is incorrect because the sentence presents the underside placement as different from the luring function, not as an explanation of it. Choice D is incorrect because the sentence says where the light is produced and what it matches, not how much light the organs can make. Choice B is incorrect because the sentence mentions faint sunlight but says nothing about any change over time."
+    },
+    {
+     "id": "rw1-07",
+     "number": 7,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Cross-Text Connections",
+     "difficulty": "medium",
+     "passage": "Text 1\nHistorian Neda Luo argues that the notes readers wrote in the margins of early printed books reveal how those books were used. When a reader copied a passage into the margin or marked it with a small drawn hand, Luo contends, the reader was likely treating the book as a reference work to be consulted again later.\n\nText 2\nHistorian Ivo Sen cautions that marginal notes are difficult to interpret. A copied or marked passage might signal agreement, an objection the reader planned to answer, or simply an exercise assigned by a teacher, and the notes themselves rarely say which.",
+     "prompt": "Based on the texts, how would Sen most likely respond to Luo's argument?",
+     "choices": {
+      "A": "By proposing that the age of a book, rather than its notes, determines how readers were likely to use it.",
+      "B": "By accepting that the notes are worth studying but questioning whether they reliably reveal a reader's purpose.",
+      "C": "By arguing that marginal notes are more useful for identifying a book's printer than for studying its readers.",
+      "D": "By suggesting that copied passages more often signal a reader's agreement than an intent to consult the book."
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer because Sen treats the notes as evidence worth interpreting but lists several reasons a reader might have marked a passage, so he would doubt that a mark shows the reader meant to consult the book again. Choice C is incorrect because Sen discusses readers' motives, not the printers of books. Choice A is incorrect because Sen never mentions a book's age. Choice D is incorrect because Sen names agreement as only one of several possibilities and says the notes rarely show which one applies."
+    },
+    {
+     "id": "rw1-08",
+     "number": 8,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Cross-Text Connections",
+     "difficulty": "hard",
+     "passage": "Text 1\nEcologist Mira Doss argues that island plant communities with few pollinator species are especially vulnerable to disruption. Because each pollinator may serve many plants, the loss of a single species could leave several plants without an effective pollinator.\n\nText 2\nEcologist Ben Imani studied three islands where the most common pollinator had sharply declined. Some plants began attracting other pollinators, but such shifts occurred far more often in plants whose open flowers had previously drawn several pollinator species than in plants with specialized flowers suited to a single visitor.",
+     "prompt": "Which choice best describes a difference in how Doss and Imani view the effects of losing a pollinator species?",
+     "choices": {
+      "A": "Doss doubts that the number of pollinator species on an island matters, while Imani treats that number as a predictor of island size.",
+      "B": "Doss emphasizes the risk to island plants in general, while Imani identifies a trait that may make some plants less vulnerable than others.",
+      "C": "Doss focuses on changes in the structure of island flowers, while Imani concentrates on changes in the size of pollinator populations.",
+      "D": "Doss emphasizes how readily island plants adapt to change, while Imani argues that pollinator losses usually prevent plants from adapting."
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer because Doss warns that losing one pollinator could harm several plants, while Imani found that plants with open flowers that already drew several pollinators often found new ones, so that trait may reduce the risk. Choice D is incorrect because it reverses the views: Doss stresses vulnerability, and Imani found that some plants did adapt. Choice C is incorrect because Doss does not discuss flower structure, and Imani's point concerns which plants found new pollinators, not population sizes. Choice A is incorrect because Doss argues that having few pollinator species matters, and neither ecologist connects pollinators to island size."
+    },
+    {
+     "id": "rw1-09",
+     "number": 9,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Central Ideas and Details",
+     "difficulty": "easy",
+     "passage": "In a study of traditional clay roof tiles from a coastal region, researchers found that small grooves along each tile's edges channeled rainwater away from the joints where neighboring tiles met. The tiles were also laid so that each one overlapped the tile below it, creating a second barrier against water blown sideways by storms. Together, these features made the roofs remarkably resistant to leaks, even though no mortar or sealant was used between the tiles.",
+     "prompt": "Which choice best states the main idea of the text?",
+     "choices": {
+      "A": "Traditional clay tiles cost more to produce than modern tiles because of their grooved edges.",
+      "B": "The grooves along the tiles' edges helped workers identify where individual tiles had been made.",
+      "C": "The overlapping arrangement of the tiles reduced the amount of rain that fell on the coastal roofs.",
+      "D": "The shape and arrangement of the tiles worked together to keep water out of the buildings."
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer because the text describes two features, the grooves and the overlapping layout, and concludes that together they made the roofs resistant to leaks. Choice A is incorrect because the text never discusses cost. Choice C is incorrect because overlapping kept water out of the joints; it could not change how much rain fell on the roof. Choice B is incorrect because the text says the grooves channeled water, not that they showed where tiles were made."
+    },
+    {
+     "id": "rw1-10",
+     "number": 10,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Central Ideas and Details",
+     "difficulty": "medium",
+     "passage": "An archive of handwritten shipping receipts from an eighteenth-century port records the names of merchants who sent and received goods, but the clerks who wrote the receipts spelled many names inconsistently. Researchers building a database from the receipts at first treated each spelling as a separate merchant. By comparing addresses, cargo types, and the names of business partners, they later found many cases in which several spellings referred to one person, and the revised database listed far fewer merchants than the first version.",
+     "prompt": "Which choice best states the main idea of the text?",
+     "choices": {
+      "A": "The port's receipts became more reliable after clerks adopted consistent ways of spelling merchants' names.",
+      "B": "Inconsistent spellings made it harder for the port's merchants to form lasting business partnerships.",
+      "C": "Cross-checking other details kept the researchers from counting some merchants more than once.",
+      "D": "Researchers found that addresses were less useful than names for telling the port's merchants apart."
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer because comparing addresses, cargo, and partners showed that several spellings named the same person, which reduced the inflated count of merchants. Choice A is incorrect because the text never says the clerks changed their spelling. Choice D is incorrect because addresses helped researchers see when different spellings named one person; names alone misled them. Choice B is incorrect because the spelling problem affected the researchers' count, not the merchants' partnerships."
+    },
+    {
+     "id": "rw1-11",
+     "number": 11,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Command of Evidence",
+     "difficulty": "hard",
+     "passage": "The following text is from a short story written for this test. Elena has written a play that opened the previous evening.\n\nElena unfolded the newspaper at the breakfast table. The review of her play occupied a narrow column beside the advertisements, and its last line called the play “the finest new work of the season.” She read the first paragraph twice, then the last. When her brother came in, she pushed the paper toward him, pointing not to the column but to a small photograph of the lead actor. “They caught the light rather well,” she said.",
+     "prompt": "Which quotation from the text most effectively illustrates the claim that Elena avoids drawing attention to her own success?",
+     "choices": {
+      "A": "“The review of her play occupied a narrow column beside the advertisements”",
+      "B": "“She read the first paragraph twice, then the last.”",
+      "C": "“its last line called the play ‘the finest new work of the season’”",
+      "D": "“pointing not to the column but to a small photograph of the lead actor”"
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer because instead of showing her brother the glowing review, Elena directs him to a photograph of someone else and comments only on the lighting. Choice B is incorrect because rereading the review shows her interest in it, not an effort to keep attention away from it. Choice A is incorrect because this describes where the review appeared, not how Elena behaves. Choice C is incorrect because this establishes that the play succeeded but not how Elena responds to the success."
+    },
+    {
+     "id": "rw1-12",
+     "number": 12,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Command of Evidence",
+     "difficulty": "hard",
+     "passage": "A materials researcher studying a porous mineral observed that water spreads across its surface faster in one direction than in the perpendicular direction. The mineral's surface is crossed by fine parallel channels, but its chemical composition also varies slightly from one region to another. The researcher hypothesizes that the channels, rather than the variations in composition, are responsible for the directional difference in spreading.",
+     "prompt": "Which finding, if true, would most directly support the researcher's hypothesis?",
+     "choices": {
+      "A": "Samples that differ in composition spread water at different rates along their channels.",
+      "B": "Water spreads at different rates on samples of the mineral kept at different air temperatures.",
+      "C": "Samples with wider channels absorb more water overall than samples with narrower channels do.",
+      "D": "On samples of uniform composition, water still spreads faster along the channels than across them."
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer because if the directional difference remains when composition does not vary, composition cannot explain it, leaving the channels as the cause. Choice C is incorrect because total absorption does not address the difference between directions. Choice B is incorrect because air temperature is not part of the hypothesis. Choice A is incorrect because this suggests that composition affects spreading, which is the explanation the researcher sets aside."
+    },
+    {
+     "id": "rw1-13",
+     "number": 13,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Command of Evidence",
+     "difficulty": "medium",
+     "passage": "An electronics manufacturer compared four methods of inspecting circuit boards for defects. Each method was used on the same batch of 200 boards, and the graph shows the number of defective boards each method detected. A quality engineer claims that method P was more effective than method R but less effective than method Q.",
+     "prompt": "Which choice most effectively uses data from the graph to support the engineer's claim?",
+     "choices": {
+      "A": "Method Q detected 45 defective boards, which is 10 fewer than method S and 20 more than method R.",
+      "B": "Method S detected 55 defective boards, more than any other method, and method R detected the fewest.",
+      "C": "Method P detected 35 defective boards, which is 10 more than method R and 10 fewer than method Q.",
+      "D": "Methods P and Q together detected 80 defective boards, the same total as methods R and S together."
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer because the claim places P between R and Q, and this choice gives P's count along with how it compares with both. Choice B is incorrect because this is accurate but never mentions method P. Choice D is incorrect because this is accurate but combines methods instead of comparing P with R and with Q. Choice A is incorrect because this is accurate but never mentions method P.",
+     "figure": "<svg viewBox=\"0 0 360 270\" role=\"img\" aria-label=\"Bar graph of defective boards detected by four inspection methods. P 35, Q 45, R 25, S 55.\" style=\"max-width:400px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit\"><line x1=\"52\" y1=\"224.0\" x2=\"346\" y2=\"224.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46\" y=\"227.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">0</text><line x1=\"52\" y1=\"191.7\" x2=\"346\" y2=\"191.7\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46\" y=\"195.2\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">10</text><line x1=\"52\" y1=\"159.3\" x2=\"346\" y2=\"159.3\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46\" y=\"162.8\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">20</text><line x1=\"52\" y1=\"127.0\" x2=\"346\" y2=\"127.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46\" y=\"130.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">30</text><line x1=\"52\" y1=\"94.7\" x2=\"346\" y2=\"94.7\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46\" y=\"98.2\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">40</text><line x1=\"52\" y1=\"62.3\" x2=\"346\" y2=\"62.3\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46\" y=\"65.8\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">50</text><line x1=\"52\" y1=\"30.0\" x2=\"346\" y2=\"30.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46\" y=\"33.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">60</text><rect x=\"63.0\" y=\"110.8\" width=\"49.4\" height=\"113.2\" fill=\"currentColor\" fill-opacity=\".55\" stroke=\"currentColor\"/><text x=\"88.8\" y=\"239\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">P</text><rect x=\"136.5\" y=\"78.5\" width=\"49.4\" height=\"145.5\" fill=\"currentColor\" fill-opacity=\".55\" stroke=\"currentColor\"/><text x=\"162.2\" y=\"239\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">Q</text><rect x=\"210.0\" y=\"143.2\" width=\"49.4\" height=\"80.8\" fill=\"currentColor\" fill-opacity=\".55\" stroke=\"currentColor\"/><text x=\"235.8\" y=\"239\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">R</text><rect x=\"283.5\" y=\"46.2\" width=\"49.4\" height=\"177.8\" fill=\"currentColor\" fill-opacity=\".55\" stroke=\"currentColor\"/><text x=\"309.2\" y=\"239\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">S</text><rect x=\"60\" y=\"8\" width=\"12\" height=\"12\" fill=\"currentColor\" fill-opacity=\".55\" stroke=\"currentColor\"/><text x=\"77\" y=\"18\" font-size=\"11\" fill=\"currentColor\">Defective boards found</text><line x1=\"52\" y1=\"224\" x2=\"346\" y2=\"224\" stroke=\"currentColor\" stroke-width=\"1.3\"/><line x1=\"52\" y1=\"30\" x2=\"52\" y2=\"224\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"199.0\" y=\"264\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Inspection method</text><text transform=\"translate(13 127.0) rotate(-90)\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Defective boards detected</text></svg>"
+    },
+    {
+     "id": "rw1-14",
+     "number": 14,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Command of Evidence",
+     "difficulty": "hard",
+     "passage": "A linguistics team tested two computer systems that label each word in historical documents by its part of speech. Each system completed four successive trials on new sets of 100 words, and the graph shows how many words each system labeled correctly. The team claims that both systems improved from trial to trial but that the newer system's advantage over the older system widened.",
+     "prompt": "Which choice most effectively uses data from the graph to support the team's claim?",
+     "choices": {
+      "A": "In trial 2, the newer system labeled 55 words correctly, while the older system labeled 40.",
+      "B": "The newer system labeled 85 words correctly in trial 4, its best result in any of the four trials.",
+      "C": "The older system's results rose steadily, from 35 correct labels in trial 1 to 55 correct labels in trial 4.",
+      "D": "Both systems improved in each trial, while the newer system's lead grew from 10 words to 30."
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer because it confirms that both systems improved and shows the newer system's lead growing from 10 words (45 vs. 35) in trial 1 to 30 words (85 vs. 55) in trial 4. Choice C is incorrect because this is accurate but describes only the older system. Choice B is incorrect because this is accurate but describes only the newer system. Choice A is incorrect because this is accurate but covers one trial, so it cannot show the advantage widening.",
+     "figure": "<svg viewBox=\"0 0 340 300\" role=\"img\" aria-label=\"Line graph of words labeled correctly in four trials. Newer system: 45, 55, 70, 85. Older system: 35, 40, 50, 55.\" style=\"max-width:380px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit\"><line x1=\"52.0\" y1=\"14\" x2=\"52.0\" y2=\"254\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"52.0\" y=\"269.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">1</text><line x1=\"143.3\" y1=\"14\" x2=\"143.3\" y2=\"254\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"143.3\" y=\"269.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">2</text><line x1=\"234.7\" y1=\"14\" x2=\"234.7\" y2=\"254\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"234.7\" y=\"269.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">3</text><line x1=\"326.0\" y1=\"14\" x2=\"326.0\" y2=\"254\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"326.0\" y=\"269.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">4</text><line x1=\"52\" y1=\"254.0\" x2=\"326\" y2=\"254.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46.0\" y=\"257.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">0</text><line x1=\"52\" y1=\"230.0\" x2=\"326\" y2=\"230.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46.0\" y=\"233.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">10</text><line x1=\"52\" y1=\"206.0\" x2=\"326\" y2=\"206.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46.0\" y=\"209.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">20</text><line x1=\"52\" y1=\"182.0\" x2=\"326\" y2=\"182.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46.0\" y=\"185.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">30</text><line x1=\"52\" y1=\"158.0\" x2=\"326\" y2=\"158.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46.0\" y=\"161.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">40</text><line x1=\"52\" y1=\"134.0\" x2=\"326\" y2=\"134.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46.0\" y=\"137.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">50</text><line x1=\"52\" y1=\"110.0\" x2=\"326\" y2=\"110.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46.0\" y=\"113.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">60</text><line x1=\"52\" y1=\"86.0\" x2=\"326\" y2=\"86.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46.0\" y=\"89.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">70</text><line x1=\"52\" y1=\"62.0\" x2=\"326\" y2=\"62.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46.0\" y=\"65.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">80</text><line x1=\"52\" y1=\"38.0\" x2=\"326\" y2=\"38.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46.0\" y=\"41.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">90</text><line x1=\"52\" y1=\"14.0\" x2=\"326\" y2=\"14.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46.0\" y=\"17.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">100</text><line x1=\"52\" y1=\"254\" x2=\"326\" y2=\"254\" stroke=\"currentColor\" stroke-width=\"1.3\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"254\" stroke=\"currentColor\" stroke-width=\"1.3\"/><line x1=\"52.0\" y1=\"146.0\" x2=\"143.3\" y2=\"122.0\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"143.3\" y1=\"122.0\" x2=\"234.7\" y2=\"86.0\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"234.7\" y1=\"86.0\" x2=\"326.0\" y2=\"50.0\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"52.0\" y1=\"170.0\" x2=\"143.3\" y2=\"158.0\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"143.3\" y1=\"158.0\" x2=\"234.7\" y2=\"134.0\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"234.7\" y1=\"134.0\" x2=\"326.0\" y2=\"122.0\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"52.0\" cy=\"146.0\" r=\"3.8\" fill=\"currentColor\"/><circle cx=\"143.3\" cy=\"122.0\" r=\"3.8\" fill=\"currentColor\"/><circle cx=\"234.7\" cy=\"86.0\" r=\"3.8\" fill=\"currentColor\"/><text x=\"226.7\" y=\"76.0\" font-size=\"11.5\" text-anchor=\"end\" fill=\"currentColor\">Newer</text><circle cx=\"326.0\" cy=\"50.0\" r=\"3.8\" fill=\"currentColor\"/><circle cx=\"52.0\" cy=\"170.0\" r=\"3.8\" fill=\"currentColor\"/><circle cx=\"143.3\" cy=\"158.0\" r=\"3.8\" fill=\"currentColor\"/><circle cx=\"234.7\" cy=\"134.0\" r=\"3.8\" fill=\"currentColor\"/><text x=\"242.7\" y=\"152.0\" font-size=\"11.5\" text-anchor=\"start\" fill=\"currentColor\">Older</text><circle cx=\"326.0\" cy=\"122.0\" r=\"3.8\" fill=\"currentColor\"/><text x=\"189.0\" y=\"294\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Trial</text><text transform=\"translate(13 134.0) rotate(-90)\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Words labeled correctly</text></svg>"
+    },
+    {
+     "id": "rw1-15",
+     "number": 15,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Inferences",
+     "difficulty": "medium",
+     "passage": "Scientists studying a species of shorebird filmed birds walking across two surfaces on a beach: firm, wet sand near the water and soft, dry sand farther up. In the tracks the birds left, the distance between successive footprints was consistently greater on firm sand than on soft sand. The videos showed, however, that the same birds walked at nearly the same speed on both surfaces. These results suggest that ______",
+     "prompt": "Which choice most logically completes the text?",
+     "choices": {
+      "A": "the birds change the length of their steps depending on the surface while keeping a similar overall pace.",
+      "B": "the birds walk faster on firm sand than on soft sand, which explains the greater spacing of their footprints.",
+      "C": "the birds prefer to feed on firm sand because walking there takes less effort than walking on soft sand.",
+      "D": "footprints left in soft sand give a more accurate record of a bird's walking speed than prints in firm sand do."
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer because the spacing between prints changed with the surface while speed did not, so the birds must have taken longer steps on firm sand (and correspondingly fewer per second). Choice D is incorrect because nothing indicates that either surface records speed more accurately. Choice C is incorrect because the study measured neither preference nor effort. Choice B is incorrect because the videos showed the birds walking at nearly the same speed on both surfaces."
+    },
+    {
+     "id": "rw1-16",
+     "number": 16,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Boundaries",
+     "difficulty": "easy",
+     "passage": "The expedition catalog lists the plant specimens found in each mountain ______ it also records the elevation at which every specimen was collected. Botanists use this information to compare how species are distributed at different heights, and several recent studies have relied on the catalog to track how those distributions have shifted as temperatures have risen.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "valley,",
+      "B": "valley;",
+      "C": "valley",
+      "D": "valley that"
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer because a semicolon correctly joins the two independent clauses “The expedition catalog lists… valley” and “it also records… collected”. Choice C is incorrect because it creates a run-on sentence by joining two independent clauses with no punctuation. Choice A is incorrect because it creates a comma splice by joining two independent clauses with only a comma. Choice D is incorrect because “that it also records the elevation” turns the second clause into an illogical description of the valley."
+    },
+    {
+     "id": "rw1-17",
+     "number": 17,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Boundaries",
+     "difficulty": "medium",
+     "passage": "Participants in the field-sketching workshop must bring three ______ a ruler, a soft pencil, and a notebook with unlined pages. The instructor explains that these simple tools are enough for the workshop's main activity, in which participants measure and draw the leaves, seeds, and bark of trees growing in the park.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "items",
+      "B": "items;",
+      "C": "items:",
+      "D": "items."
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer because a colon correctly introduces the list that specifies the three items. Choice A is incorrect because without punctuation, “items” runs directly into the list. Choice D is incorrect because a period leaves “a ruler, a soft pencil, and a notebook with unlined pages” as a fragment. Choice B is incorrect because a semicolon must join two independent clauses, and the list is not one."
+    },
+    {
+     "id": "rw1-18",
+     "number": 18,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Boundaries",
+     "difficulty": "medium",
+     "passage": "The survey's earliest responses, which were collected before the researchers clarified the wording of the final ______ were excluded from the analysis. The remaining responses were then checked for duplicate submissions and for entries in which participants had skipped more than half of the questions, and those were removed as well.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "question",
+      "B": "question:",
+      "C": "question;",
+      "D": "question,"
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer because a comma closes the nonrestrictive clause “which were collected… question” that begins after “responses,” separating it from the verb “were excluded”. Choice C is incorrect because a semicolon cannot separate the subject “responses” from its verb “were excluded”. Choice B is incorrect because a colon cannot separate the subject “responses” from its verb “were excluded”. Choice A is incorrect because the clause that opens with a comma after “responses” must also close with one."
+    },
+    {
+     "id": "rw1-19",
+     "number": 19,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Form, Structure, and Sense",
+     "difficulty": "easy",
+     "passage": "Each of the instruments used in the cloud-chamber experiment ______ a separate calibration certificate issued by its manufacturer. The researchers stored the certificates alongside the measurement records so that later investigators could judge how precise the instruments had been and whether any of them had drifted during the study.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "have",
+      "B": "having",
+      "C": "are having",
+      "D": "has"
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer because the singular subject “Each” needs the singular verb “has”; “of the instruments” does not change the subject's number. Choice A is incorrect because the plural verb “have” does not agree with the singular subject “Each”. Choice B is incorrect because “having” is not a finite verb, so the sentence would have no main verb. Choice C is incorrect because the plural verb “are having” does not agree with the singular subject “Each”."
+    },
+    {
+     "id": "rw1-20",
+     "number": 20,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Form, Structure, and Sense",
+     "difficulty": "medium",
+     "passage": "When the excavation team arrived at the riverbank site in May, the seasonal flooding was already over. The river ______ several days earlier, leaving behind a layer of fine sediment that the researchers could examine without disturbing the older deposits buried beneath it.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "had receded",
+      "B": "will have receded",
+      "C": "is receding",
+      "D": "recedes"
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer because the river went down before the team's arrival, itself a past event, so the past perfect “had receded” is needed. Choice D is incorrect because the present tense doesn't fit an event that happened days before a past arrival. Choice B is incorrect because the future perfect doesn't fit an event in the past. Choice C is incorrect because the present progressive doesn't fit a completed past event."
+    },
+    {
+     "id": "rw1-21",
+     "number": 21,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Form, Structure, and Sense",
+     "difficulty": "medium",
+     "passage": "After testing the prototype in a chamber with tightly controlled humidity, ______ The new casing was made from a composite that expands less when it absorbs moisture, which kept the internal components properly aligned during later trials.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "the engineers revised the casing design.",
+      "B": "the prototype's casing required a revision.",
+      "C": "a revision of the casing design was proposed.",
+      "D": "the casing design was revised by the engineers."
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer because the engineers did the testing, so “the engineers” must come right after the introductory phrase “After testing the prototype…”. Choice D is incorrect because the phrase would describe the casing design, which did not do the testing. Choice C is incorrect because the phrase would describe a revision, which did not do the testing. Choice B is incorrect because the phrase would describe the prototype's casing, which did not do the testing."
+    },
+    {
+     "id": "rw1-22",
+     "number": 22,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Form, Structure, and Sense",
+     "difficulty": "hard",
+     "passage": "A maintenance report on a textile mill's looms lists several steps for reducing vibration in the machines: replacing worn bearings, tightening the connections between moving parts, and ______ The report's authors recommend completing all three tasks before the looms are tested at a higher operating speed.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "to adjust the frame's position on the floor.",
+      "B": "adjusting the frame's position on the floor.",
+      "C": "adjustment of the frame's position on the floor.",
+      "D": "the frame's position on the floor is adjusted."
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer because the list uses “-ing” verb phrases (“replacing,” “tightening”), so “adjusting” keeps the series parallel. Choice C is incorrect because the noun phrase “adjustment of…” breaks the pattern of “-ing” verbs. Choice D is incorrect because an independent clause cannot be the third item in a list of “-ing” phrases. Choice A is incorrect because the infinitive “to adjust” breaks the pattern of “-ing” verbs."
+    },
+    {
+     "id": "rw1-23",
+     "number": 23,
+     "type": "mc",
+     "domain": "Expression of Ideas",
+     "skill": "Transitions",
+     "difficulty": "easy",
+     "passage": "Some species of alpine moss can survive months of freezing temperatures, lying dormant beneath the snow and resuming activity within hours once they thaw. ______ the moss can grow only during the brief periods when both liquid water and sunlight are available, so its growth in a typical year amounts to just a few millimeters.",
+     "prompt": "Which choice completes the text with the most logical transition?",
+     "choices": {
+      "A": "However,",
+      "B": "Consequently,",
+      "C": "Likewise,",
+      "D": "For example,"
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer because the moss's slow growth contrasts with its striking ability to survive the cold, and “However” signals that contrast. Choice C is incorrect because the limit on growth is not similar to the moss's resilience; it contrasts with it. Choice D is incorrect because the limit on growth is not an example of surviving freezing temperatures. Choice B is incorrect because the moss's slow growth is not a result of its ability to survive the cold."
+    },
+    {
+     "id": "rw1-24",
+     "number": 24,
+     "type": "mc",
+     "domain": "Expression of Ideas",
+     "skill": "Transitions",
+     "difficulty": "medium",
+     "passage": "In a laboratory study, one group of participants was asked to estimate the weight of an object before lifting it, while a second group lifted the same object without making an estimate. Afterward, both groups rated how heavy the object had felt. ______ the researchers could examine whether forming an expectation in advance changed how heavy the object seemed to participants.",
+     "prompt": "Which choice completes the text with the most logical transition?",
+     "choices": {
+      "A": "On the other hand,",
+      "B": "In a similar study,",
+      "C": "With this design,",
+      "D": "In the meantime,"
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer because the final sentence explains what the two-group setup just described allowed the researchers to do. Choice D is incorrect because the examination is not something that happened while the lifting took place; it is what the setup made possible. Choice B is incorrect because the sentence describes this study, not a different one. Choice A is incorrect because the sentence does not present a contrasting point."
+    },
+    {
+     "id": "rw1-25",
+     "number": 25,
+     "type": "mc",
+     "domain": "Expression of Ideas",
+     "skill": "Transitions",
+     "difficulty": "hard",
+     "passage": "A historian studying the records of a provincial court found that traveling merchants are mentioned far more often after a change in how court clerks were required to report cases. The historian argues that the increase may reflect more thorough record keeping rather than any growth in trade. ______ the historian recommends consulting independent records of commerce, such as tax receipts, before drawing conclusions about the regional economy.",
+     "prompt": "Which choice completes the text with the most logical transition?",
+     "choices": {
+      "A": "In particular,",
+      "B": "For that reason,",
+      "C": "By the same token,",
+      "D": "To put it differently,"
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer because the recommendation follows from the historian's doubt that the court records reflect real growth, and “For that reason” signals that cause-and-effect link. Choice C is incorrect because “By the same token” introduces a parallel point, but the recommendation is a consequence of the argument. Choice D is incorrect because the recommendation does not restate the argument in other words. Choice A is incorrect because the recommendation is not a specific instance of the argument."
+    },
+    {
+     "id": "rw1-26",
+     "number": 26,
+     "type": "mc",
+     "domain": "Expression of Ideas",
+     "skill": "Rhetorical Synthesis",
+     "difficulty": "medium",
+     "passage": "While researching a topic, a student has taken the following notes:\n• Architect Sima Rell designed the North Pavilion in 1984.\n• Its roof is supported by twelve columns.\n• Rell designed the West Pavilion in 1991.\n• Its roof is supported by eight columns.\n• Both pavilions are built of locally quarried limestone.",
+     "prompt": "The student wants to emphasize a similarity in the materials used for the two pavilions. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+     "choices": {
+      "A": "The West Pavilion, built of local limestone, has a roof supported by eight columns.",
+      "B": "Rell designed the North Pavilion in 1984 and the West Pavilion seven years later, in 1991.",
+      "C": "The North Pavilion's roof rests on twelve columns, while the West Pavilion's rests on eight.",
+      "D": "Both of Rell's pavilions, the North and the West, are built of locally quarried limestone."
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer because it names both pavilions and states the material they share. Choice B is incorrect because it gives the dates of the two pavilions, not their materials. Choice A is incorrect because it describes the material of only one pavilion. Choice C is incorrect because it contrasts the columns rather than noting a shared material."
+    },
+    {
+     "id": "rw1-27",
+     "number": 27,
+     "type": "mc",
+     "domain": "Expression of Ideas",
+     "skill": "Rhetorical Synthesis",
+     "difficulty": "hard",
+     "passage": "While researching a topic, a student has taken the following notes:\n• Engineer Davi Rook compared two devices for measuring the flow of water in streams.\n• Device J was easier to install.\n• Device K gave more precise measurements at low flow rates.\n• At high flow rates, the two devices were similarly precise.\n• Rook recommended device K for studies of slow-moving streams.",
+     "prompt": "The student wants to explain why Rook recommended device K despite device J's practical advantage. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+     "choices": {
+      "A": "Although device J was easier to install, Rook recommended K for slow streams because K was more precise at low flow rates.",
+      "B": "Rook compared the precision of two flow-measuring devices, J and K, at different flow rates and recommended device K for certain studies.",
+      "C": "Device K was recommended for studies of slow-moving streams because it was easier than device J to install in those conditions.",
+      "D": "The two devices gave similarly precise measurements at high flow rates, and device J had the advantage of being easier to install."
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer because it acknowledges J's easier installation and gives K's greater precision at low flow rates as the reason for the recommendation. Choice B is incorrect because it mentions the recommendation but neither J's advantage nor the reason for choosing K. Choice C is incorrect because it wrongly credits K with J's advantage of easier installation. Choice D is incorrect because it gives J's advantage but not the reason Rook recommended K."
+    }
+   ]
+  },
+  {
+   "section": "rw",
+   "module": 2,
+   "minutes": 32,
+   "questions": [
+    {
+     "id": "rw2-01",
+     "number": 1,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Words in Context",
+     "difficulty": "hard",
+     "passage": "In reconstructing the history of a regional sign language, linguist Avel Sen found that some gestures in early film recordings closely resembled gestures used by signers today. The resemblance alone, however, did not show that the gestures had been passed down continuously: several depicted ordinary actions, such as pouring or lifting, and could have arisen independently. Sen therefore treats visual resemblance as ______ evidence of continuity, useful alongside records of contact between communities but insufficient on its own.",
+     "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+     "choices": {
+      "A": "provisional",
+      "B": "cumulative",
+      "C": "unrelated",
+      "D": "authoritative"
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer because Sen accepts resemblance as evidence only tentatively, useful when supported by other records but not enough alone; “provisional” means accepted for now, pending confirmation. Choice D is incorrect because “authoritative” means conclusive, the opposite of “insufficient on its own”. Choice B is incorrect because “cumulative” means built up by additions, which does not describe evidence that is weak on its own. Choice C is incorrect because Sen still finds resemblance useful alongside other records, so it is not unrelated to continuity."
+    },
+    {
+     "id": "rw2-02",
+     "number": 2,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Words in Context",
+     "difficulty": "hard",
+     "passage": "Researchers studying a regional tax on imported dyes observed that the total amount of dye imported fell soon after the tax was introduced. A closer analysis showed that the decline was concentrated among workshops already in financial difficulty, while prosperous workshops kept buying as before. The researchers argued that the effect of the tax was ______ by each workshop's finances, a pattern that would have stayed hidden had they examined only the regional totals.",
+     "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+     "choices": {
+      "A": "measured",
+      "B": "conditioned",
+      "C": "anticipated",
+      "D": "replicated"
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer because how strongly the tax affected a workshop depended on that workshop's finances; “conditioned” means determined or shaped by. Choice A is incorrect because finances did not measure the tax's effect; they shaped how large it was. Choice C is incorrect because nothing suggests that the workshops' finances predicted the effect in advance. Choice D is incorrect because the effect was not copied by the workshops' finances; it varied with them."
+    },
+    {
+     "id": "rw2-03",
+     "number": 3,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Words in Context",
+     "difficulty": "hard",
+     "passage": "Critic Salma Dene notes that a composer's use of a familiar folk tune in a symphony might seem to express simple nostalgia. In the work she examines, however, the tune is repeatedly interrupted by passages whose rhythms clash with its expected meter, making listeners aware of the conventions that allow them to recognize the tune at all. The symphony's relationship to the folk tradition, Dene argues, is thus more ______ than affectionate: it uses inherited material to expose and question the tradition's underlying rules.",
+     "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+     "choices": {
+      "A": "ceremonious",
+      "B": "detached",
+      "C": "imitative",
+      "D": "analytical"
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer because the symphony examines and questions the conventions behind the tune, so its relationship to the tradition is one of close scrutiny; “analytical” fits. Choice C is incorrect because the interruptions break with the tune rather than copy it. Choice A is incorrect because “ceremonious” means formal and dignified, which says nothing about questioning conventions. Choice B is incorrect because “detached” suggests indifference, but the symphony engages closely with the tradition's rules."
+    },
+    {
+     "id": "rw2-04",
+     "number": 4,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Words in Context",
+     "difficulty": "hard",
+     "passage": "A team modeling how heat moves through layered rock found that a model based only on the properties of each individual layer predicted heat transfer well in samples with smooth boundaries between layers. In samples with irregular boundaries, though, the model consistently overestimated the rate of transfer. The team concluded that the layer-based model must be ______ by an account of what happens at the boundaries, since more precise measurements of the layers themselves would not resolve the discrepancy.",
+     "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+     "choices": {
+      "A": "augmented",
+      "B": "simplified",
+      "C": "superseded",
+      "D": "rejected"
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer because the model still works for smooth boundaries but misses something at irregular ones, so it needs to be supplemented; “augmented” means added to. Choice D is incorrect because the model works well for smooth boundaries, so the team keeps it rather than discarding it. Choice C is incorrect because “superseded” means replaced, but the team adds to the model rather than replacing it. Choice B is incorrect because the team calls for adding an account of the boundaries, which makes the model more complete, not simpler."
+    },
+    {
+     "id": "rw2-05",
+     "number": 5,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Text Structure and Purpose",
+     "difficulty": "hard",
+     "passage": "The following text is from a short story written for this test.\n\nAt the auction, the desk looked smaller than it had in her father's study. Its drawers stood open, and someone had placed a white card bearing a number on its polished surface. Ada watched a man lift the little brass handle she had been forbidden to touch as a child. He examined the hinge, pronounced it sound, and stepped away. She had imagined that recognizing the desk would be enough to make it familiar again. Instead, the strangers' practical gestures seemed to change the object before her eyes. When the auctioneer began speaking, she found that she could follow the bids quite calmly, as if they concerned an object she had never seen.",
+     "prompt": "What is the main function of the detail about the man examining the hinge in the text as a whole?",
+     "choices": {
+      "A": "It establishes a defect in the desk that helps explain why Ada's family decided to sell it.",
+      "B": "It contrasts Ada's childhood reluctance to touch the desk with her present interest in its workmanship.",
+      "C": "It illustrates how strangers' practical handling of the desk alters Ada's emotional response.",
+      "D": "It indicates that the other bidders recognize the desk's connection to Ada's father and value that history."
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer because the man treats the desk as a piece of furniture to be checked, and the text says such practical gestures changed the desk in Ada's eyes until she could watch it sold calmly. Choice B is incorrect because Ada watches the man; the text never shows her interested in the desk's workmanship. Choice A is incorrect because the man pronounces the hinge sound, so no defect is established. Choice D is incorrect because the strangers handle the desk practically, and nothing suggests they know its history."
+    },
+    {
+     "id": "rw2-06",
+     "number": 6,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Text Structure and Purpose",
+     "difficulty": "hard",
+     "passage": "Paleontologists working with isolated teeth of an extinct mammal have sometimes assigned specimens to different species on the basis of differences in tooth size. In a collection that includes animals of many ages, however, such differences may reflect growth rather than species boundaries. To investigate this possibility, one research team assembled teeth from a living relative for which the age of each animal was known. The team then examined whether the range of size variation within that single living species resembled the variation among the fossils. Although the comparison could not settle the classification of each fossil, it offered a way to judge whether size differences alone justified dividing the collection into several species.",
+     "prompt": "What is the main purpose of the third and fourth sentences in the text?",
+     "choices": {
+      "A": "They present observations showing that tooth size can reliably distinguish extinct species from living ones.",
+      "B": "They describe a comparison designed to test an alternative explanation for the variation among the fossils.",
+      "C": "They explain how the fossil collection allowed researchers to estimate the ages of animals of a living species.",
+      "D": "They identify the procedure by which researchers showed that all the fossils belonged to a single species."
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer because the sentences describe comparing size variation within one living species of known ages to the fossils, which tests whether growth, rather than separate species, explains the size differences. Choice D is incorrect because the text says the comparison could not settle each fossil's classification. Choice C is incorrect because the ages of the living animals were already known; they were not estimated from the fossils. Choice A is incorrect because the comparison tests whether size differences could come from growth, which casts doubt on using size alone."
+    },
+    {
+     "id": "rw2-07",
+     "number": 7,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Cross-Text Connections",
+     "difficulty": "hard",
+     "passage": "Text 1\nHistorian Amina Rell argues that inventories compiled when craft guilds were dissolved offer unusually detailed evidence of the productive capacity of early workshops. Unlike accounts written to advertise goods, the inventories record tools that may have been commercially important even when they were visually unremarkable. Rell proposes comparing the quantities of tools listed in different regions to investigate regional differences in manufacturing.\n\nText 2\nHistorian Beni Vos notes that the officials who compiled guild inventories were often required to distinguish items belonging to a guild from items belonging to individual workers. In places where workers supplied many of their own tools, an inventory might therefore record only a small share of the equipment actually used in production.",
+     "prompt": "Based on the texts, how would Vos most likely respond to Rell's proposed comparison?",
+     "choices": {
+      "A": "By suggesting that differences in recorded tools may reflect who owned the tools as well as productive capacity.",
+      "B": "By proposing that inventories be used to separate visually elaborate tools from tools that mattered to production.",
+      "C": "By maintaining that advertisements would reveal who owned the equipment more accurately than inventories would.",
+      "D": "By arguing that regions with fewer recorded tools probably relied less on workers who supplied their own equipment."
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer because Vos points out that inventories left out tools owned by workers, so a region with few listed tools might simply be one where workers owned more of them. Choice C is incorrect because Vos never discusses advertisements. Choice B is incorrect because Vos's concern is ownership, not how elaborate the tools looked. Choice D is incorrect because Vos's point implies the opposite: regions where workers owned more tools would show fewer recorded tools."
+    },
+    {
+     "id": "rw2-08",
+     "number": 8,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Cross-Text Connections",
+     "difficulty": "hard",
+     "passage": "Text 1\nEcologist Aki Noren argues that preserving a network of small ponds may support the genetic diversity of amphibians even if each pond holds a modest population. She emphasizes the movement of individuals among ponds, which allows genetic material to be exchanged across the landscape.\n\nText 2\nEcologist Mateo Quill accepts that movement can reduce genetic isolation but observes that periodic drying may wipe out the populations of small ponds. Where most ponds dry out in the same years, movement among them may not make up for the lack of lasting populations. Quill proposes studying the timing of drying in addition to measuring the distances between ponds.",
+     "prompt": "Which choice best describes the relationship between the two texts?",
+     "choices": {
+      "A": "Quill redirects Noren's argument toward pond size by proposing that distance matters less when ponds hold large populations.",
+      "B": "Quill qualifies Noren's argument by identifying a condition under which connected ponds may fail to preserve genetic diversity.",
+      "C": "Quill extends Noren's argument by proposing that frequent, simultaneous drying increases exchange between amphibian populations.",
+      "D": "Quill disputes Noren's premise that movement between ponds can influence the genetic composition of amphibian populations."
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer because Quill accepts that movement helps but adds that when ponds dry out together, movement may not be enough, a limit on Noren's claim. Choice A is incorrect because Quill focuses on when ponds dry, not on how pond size changes the importance of distance. Choice C is incorrect because Quill says simultaneous drying may undermine the benefits of movement, not increase exchange. Choice D is incorrect because Quill explicitly accepts that movement can reduce genetic isolation."
+    },
+    {
+     "id": "rw2-09",
+     "number": 9,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Central Ideas and Details",
+     "difficulty": "medium",
+     "passage": "The records of a nineteenth-century astronomical society include long discussions of instruments that were never built. A historian might be tempted to treat these discussions as digressions from the society's real achievements. Researcher Daria Voss argues instead that the proposals clarify the society's intellectual priorities, especially when members rejected a design not because it could not be built but because its measurements would have been hard to interpret. Some rejected instruments were technically more ambitious than the devices the society did build. Their rejection, Voss suggests, reveals a preference for observations that could be compared with existing records, a preference less apparent to a historian who examines only the surviving instruments.",
+     "prompt": "Which choice best states the main idea of the text?",
+     "choices": {
+      "A": "Voss concludes that the unbuilt instruments were, as a rule, technically less ambitious than the instruments the society built.",
+      "B": "Voss suggests that comparisons with earlier observations became possible because the society rejected ambitious designs.",
+      "C": "Voss argues that proposals for instruments never built reveal intellectual priorities that the surviving equipment obscures.",
+      "D": "Voss maintains that discussions of proposed instruments mainly reveal the limits of nineteenth-century manufacturing."
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer because the text centers on Voss's claim that the rejected proposals show the society's priorities, such as comparability with earlier records, which the surviving instruments alone do not reveal. Choice B is incorrect because the text says the rejections reveal a preference for comparable observations, not that they made comparison possible. Choice A is incorrect because the text says some rejected instruments were more ambitious than those built. Choice D is incorrect because the text stresses that designs were rejected even though they could be built."
+    },
+    {
+     "id": "rw2-10",
+     "number": 10,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Central Ideas and Details",
+     "difficulty": "medium",
+     "passage": "A study of merchants' letters from a region that was switching to a new system of weights and measures found that writers sometimes used both the old and the new units in the same letter. At first, the researchers read this as a sign of confusion about the new system. They later found that writers tended to use the new units when addressing government officials and the old units when writing to long-standing trading partners, and that the same writers converted accurately between the systems. The researchers concluded that mixing units may have helped merchants accommodate different audiences during the transition.",
+     "prompt": "Which choice best states the main idea of the text?",
+     "choices": {
+      "A": "Evidence that unit choice depended on the audience led researchers to rethink why merchants used both systems.",
+      "B": "Researchers found that merchants adopted the new units only after they had learned to convert between the systems.",
+      "C": "The new system of measurement made it harder for merchants to communicate quantities to government officials.",
+      "D": "Merchants' letters reveal that the older units were especially difficult to convert into the units of the new system."
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer because the text traces how evidence that merchants chose units according to their reader, while converting accurately, overturned the first explanation of confusion. Choice D is incorrect because the text says the writers converted accurately between the systems. Choice B is incorrect because the text says nothing about the order in which merchants learned to convert and adopted the new units. Choice C is incorrect because the merchants used the new units precisely when writing to officials."
+    },
+    {
+     "id": "rw2-11",
+     "number": 11,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Command of Evidence",
+     "difficulty": "hard",
+     "passage": "The following text is from a short story written for this test.\n\nAfter the council meeting, Sef carried the unsigned petition home in his coat. He had prepared a speech opposing the closing of the neighborhood workshop, but when the chair called his name, he found himself describing the building's cracked windows and the cost of heating its drafty rooms. At home he spread the petition beside his dinner plate. His daughter asked whether the council had agreed to keep the workshop open. “They understood the difficulty,” he said. She waited for him to continue. He folded the petition along its old creases, carefully aligning the corners.",
+     "prompt": "Which quotation from the text most effectively illustrates the claim that what Sef said at the meeting did not match the position he had meant to argue?",
+     "choices": {
+      "A": "“He had prepared a speech opposing the closing of the neighborhood workshop”",
+      "B": "“They understood the difficulty,” he said. She waited for him to continue.",
+      "C": "“he found himself describing the building's cracked windows and the cost of heating its drafty rooms”",
+      "D": "“At home he spread the petition beside his dinner plate. His daughter asked whether the council had agreed to keep the workshop open.”"
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer because instead of opposing the closing, Sef described the building's problems, the very points that support closing it. Choice B is incorrect because Sef's reply is vague, but it reports the council's view rather than what he himself argued. Choice D is incorrect because this describes the scene at home, not what Sef said at the meeting. Choice A is incorrect because this shows only what Sef intended to argue, not that his remarks departed from it."
+    },
+    {
+     "id": "rw2-12",
+     "number": 12,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Command of Evidence",
+     "difficulty": "hard",
+     "passage": "Researchers studying an underground stone chamber observed that sounds at certain frequencies lingered much longer than others after the source fell silent. One researcher proposes that this pattern arises mainly from the chamber's shape and dimensions rather than from the stone its walls are made of. To test the idea, she plans to build scale models of chambers that vary in size and in wall material and to record which frequencies persist in each.",
+     "prompt": "Which finding from the models, if true, would most directly support the researcher's proposal?",
+     "choices": {
+      "A": "In every model, the frequency of a sound affects how long the sound remains detectable after the source stops.",
+      "B": "Sounds at certain frequencies persist longer in models whose walls were sealed with a coating than in uncoated models.",
+      "C": "Models built to identical dimensions but made of different materials differ in how long several frequencies persist.",
+      "D": "Models made of the same material but built to different dimensions differ in which frequencies persist longest."
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer because if changing only the dimensions changes which frequencies persist, then shape and size, not material, drive the pattern. Choice C is incorrect because differences among models of the same size but different materials would point to the material, the explanation the researcher rejects. Choice B is incorrect because a wall coating changes the wall surface, not the chamber's shape or dimensions. Choice A is incorrect because a pattern found in every model cannot show whether dimensions or materials are responsible."
+    },
+    {
+     "id": "rw2-13",
+     "number": 13,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Command of Evidence",
+     "difficulty": "medium",
+     "passage": "A researcher compared two instruments that classify fragments of ancient glass by chemical composition. The fragments were sorted into four categories by how much their surfaces had been altered by weathering, from category 1 (least altered) to category 4 (most altered). She had expected the newer instrument's advantage to be largest for the most heavily altered fragments, but the results led her to revise that expectation: the newer instrument outperformed the older one in every category, yet its advantage peaked in an intermediate category.",
+     "prompt": "Which choice most effectively uses data from the graph to support the researcher's revised expectation?",
+     "choices": {
+      "A": "The newer instrument's advantage was 35 percentage points in category 3 but only 5 points in category 4.",
+      "B": "The older instrument's accuracy fell from 70% in category 1 to 50% in category 3 before rising slightly.",
+      "C": "The newer instrument correctly classified 85% of category 3 fragments but only 60% of category 4 fragments.",
+      "D": "In categories 1 and 2, the newer instrument's advantage over the older one was 10 percentage points each."
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer because the advantage is largest in category 3 (85% vs. 50%) and smallest in category 4 (60% vs. 55%), so it peaks in an intermediate category rather than the most altered one. Choice C is incorrect because this is accurate but describes only the newer instrument, not its advantage. Choice B is incorrect because this is accurate but describes only the older instrument. Choice D is incorrect because this is accurate but leaves out categories 3 and 4, so it cannot show where the advantage peaks.",
+     "figure": "<svg viewBox=\"0 0 360 270\" role=\"img\" aria-label=\"Grouped bar graph of the percent of glass fragments classified correctly in four weathering categories. Newer instrument: 80, 75, 85, 60. Older instrument: 70, 65, 50, 55.\" style=\"max-width:400px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit\"><line x1=\"52\" y1=\"224.0\" x2=\"346\" y2=\"224.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46\" y=\"227.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">0</text><line x1=\"52\" y1=\"204.6\" x2=\"346\" y2=\"204.6\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46\" y=\"208.1\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">10</text><line x1=\"52\" y1=\"185.2\" x2=\"346\" y2=\"185.2\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46\" y=\"188.7\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">20</text><line x1=\"52\" y1=\"165.8\" x2=\"346\" y2=\"165.8\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46\" y=\"169.3\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">30</text><line x1=\"52\" y1=\"146.4\" x2=\"346\" y2=\"146.4\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46\" y=\"149.9\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">40</text><line x1=\"52\" y1=\"127.0\" x2=\"346\" y2=\"127.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46\" y=\"130.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">50</text><line x1=\"52\" y1=\"107.6\" x2=\"346\" y2=\"107.6\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46\" y=\"111.1\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">60</text><line x1=\"52\" y1=\"88.2\" x2=\"346\" y2=\"88.2\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46\" y=\"91.7\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">70</text><line x1=\"52\" y1=\"68.8\" x2=\"346\" y2=\"68.8\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46\" y=\"72.3\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">80</text><line x1=\"52\" y1=\"49.4\" x2=\"346\" y2=\"49.4\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46\" y=\"52.9\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">90</text><line x1=\"52\" y1=\"30.0\" x2=\"346\" y2=\"30.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46\" y=\"33.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">100</text><rect x=\"63.0\" y=\"68.8\" width=\"23.7\" height=\"155.2\" fill=\"currentColor\" fill-opacity=\".7\" stroke=\"currentColor\"/><rect x=\"88.8\" y=\"88.2\" width=\"23.7\" height=\"135.8\" fill=\"currentColor\" fill-opacity=\".2\" stroke=\"currentColor\"/><text x=\"88.8\" y=\"239\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">1</text><rect x=\"136.5\" y=\"78.5\" width=\"23.7\" height=\"145.5\" fill=\"currentColor\" fill-opacity=\".7\" stroke=\"currentColor\"/><rect x=\"162.2\" y=\"97.9\" width=\"23.7\" height=\"126.1\" fill=\"currentColor\" fill-opacity=\".2\" stroke=\"currentColor\"/><text x=\"162.2\" y=\"239\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">2</text><rect x=\"210.0\" y=\"59.1\" width=\"23.7\" height=\"164.9\" fill=\"currentColor\" fill-opacity=\".7\" stroke=\"currentColor\"/><rect x=\"235.8\" y=\"127.0\" width=\"23.7\" height=\"97.0\" fill=\"currentColor\" fill-opacity=\".2\" stroke=\"currentColor\"/><text x=\"235.8\" y=\"239\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">3</text><rect x=\"283.5\" y=\"107.6\" width=\"23.7\" height=\"116.4\" fill=\"currentColor\" fill-opacity=\".7\" stroke=\"currentColor\"/><rect x=\"309.2\" y=\"117.3\" width=\"23.7\" height=\"106.7\" fill=\"currentColor\" fill-opacity=\".2\" stroke=\"currentColor\"/><text x=\"309.2\" y=\"239\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">4</text><rect x=\"60\" y=\"8\" width=\"12\" height=\"12\" fill=\"currentColor\" fill-opacity=\".7\" stroke=\"currentColor\"/><text x=\"77\" y=\"18\" font-size=\"11\" fill=\"currentColor\">Newer</text><rect x=\"140\" y=\"8\" width=\"12\" height=\"12\" fill=\"currentColor\" fill-opacity=\".2\" stroke=\"currentColor\"/><text x=\"157\" y=\"18\" font-size=\"11\" fill=\"currentColor\">Older</text><line x1=\"52\" y1=\"224\" x2=\"346\" y2=\"224\" stroke=\"currentColor\" stroke-width=\"1.3\"/><line x1=\"52\" y1=\"30\" x2=\"52\" y2=\"224\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"199.0\" y=\"264\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Weathering category</text><text transform=\"translate(13 127.0) rotate(-90)\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Correctly classified (%)</text></svg>"
+    },
+    {
+     "id": "rw2-14",
+     "number": 14,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Command of Evidence",
+     "difficulty": "hard",
+     "passage": "A team evaluating a new process for recovering a valuable metal from mining waste compared it with the conventional method at four temperatures. Earlier work suggested that higher temperatures improve recovery for both methods, so the team focused on the size of the new process's advantage. The team concluded that the new process offered its greatest advantage at the second temperature, even though it recovered the most metal at the fourth. A decision to replace the conventional method, the team noted, depends on the gain over existing performance.",
+     "prompt": "Which choice most effectively uses data from the graph to support the team's conclusion?",
+     "choices": {
+      "A": "Recovery by the conventional method rose from 35 units at the first temperature to 85 units at the fourth temperature.",
+      "B": "At the fourth temperature, the new process recovered 90 units, more than it recovered at any other temperature.",
+      "C": "The new process recovered 25 more units at the second temperature than it did at the first temperature tested.",
+      "D": "The new process recovered 30 more units than the conventional method at the second temperature but only 5 more at the fourth."
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer because the gap between the methods is 30 units at the second temperature (65 vs. 35) and only 5 at the fourth (90 vs. 85), so the advantage is largest at the second. Choice B is incorrect because this is accurate but concerns the amount the new process recovered, which the team says is not the deciding factor. Choice A is incorrect because this is accurate but describes only the conventional method. Choice C is incorrect because this is accurate but compares the new process with itself, not with the conventional method.",
+     "figure": "<svg viewBox=\"0 0 340 300\" role=\"img\" aria-label=\"Line graph of metal recovered at four temperature settings. New process: 40, 65, 75, 90. Conventional method: 35, 35, 55, 85.\" style=\"max-width:380px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit\"><line x1=\"52.0\" y1=\"14\" x2=\"52.0\" y2=\"254\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"52.0\" y=\"269.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">1</text><line x1=\"143.3\" y1=\"14\" x2=\"143.3\" y2=\"254\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"143.3\" y=\"269.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">2</text><line x1=\"234.7\" y1=\"14\" x2=\"234.7\" y2=\"254\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"234.7\" y=\"269.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">3</text><line x1=\"326.0\" y1=\"14\" x2=\"326.0\" y2=\"254\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"326.0\" y=\"269.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">4</text><line x1=\"52\" y1=\"254.0\" x2=\"326\" y2=\"254.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46.0\" y=\"257.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">0</text><line x1=\"52\" y1=\"230.0\" x2=\"326\" y2=\"230.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46.0\" y=\"233.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">10</text><line x1=\"52\" y1=\"206.0\" x2=\"326\" y2=\"206.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46.0\" y=\"209.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">20</text><line x1=\"52\" y1=\"182.0\" x2=\"326\" y2=\"182.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46.0\" y=\"185.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">30</text><line x1=\"52\" y1=\"158.0\" x2=\"326\" y2=\"158.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46.0\" y=\"161.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">40</text><line x1=\"52\" y1=\"134.0\" x2=\"326\" y2=\"134.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46.0\" y=\"137.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">50</text><line x1=\"52\" y1=\"110.0\" x2=\"326\" y2=\"110.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46.0\" y=\"113.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">60</text><line x1=\"52\" y1=\"86.0\" x2=\"326\" y2=\"86.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46.0\" y=\"89.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">70</text><line x1=\"52\" y1=\"62.0\" x2=\"326\" y2=\"62.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46.0\" y=\"65.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">80</text><line x1=\"52\" y1=\"38.0\" x2=\"326\" y2=\"38.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46.0\" y=\"41.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">90</text><line x1=\"52\" y1=\"14.0\" x2=\"326\" y2=\"14.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46.0\" y=\"17.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">100</text><line x1=\"52\" y1=\"254\" x2=\"326\" y2=\"254\" stroke=\"currentColor\" stroke-width=\"1.3\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"254\" stroke=\"currentColor\" stroke-width=\"1.3\"/><line x1=\"52.0\" y1=\"158.0\" x2=\"143.3\" y2=\"98.0\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"143.3\" y1=\"98.0\" x2=\"234.7\" y2=\"74.0\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"234.7\" y1=\"74.0\" x2=\"326.0\" y2=\"38.0\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"52.0\" y1=\"170.0\" x2=\"143.3\" y2=\"170.0\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"143.3\" y1=\"170.0\" x2=\"234.7\" y2=\"122.0\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"234.7\" y1=\"122.0\" x2=\"326.0\" y2=\"50.0\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"52.0\" cy=\"158.0\" r=\"3.8\" fill=\"currentColor\"/><circle cx=\"143.3\" cy=\"98.0\" r=\"3.8\" fill=\"currentColor\"/><text x=\"135.3\" y=\"88.0\" font-size=\"11.5\" text-anchor=\"end\" fill=\"currentColor\">New process</text><circle cx=\"234.7\" cy=\"74.0\" r=\"3.8\" fill=\"currentColor\"/><circle cx=\"326.0\" cy=\"38.0\" r=\"3.8\" fill=\"currentColor\"/><circle cx=\"52.0\" cy=\"170.0\" r=\"3.8\" fill=\"currentColor\"/><circle cx=\"143.3\" cy=\"170.0\" r=\"3.8\" fill=\"currentColor\"/><text x=\"151.3\" y=\"188.0\" font-size=\"11.5\" text-anchor=\"start\" fill=\"currentColor\">Conventional</text><circle cx=\"234.7\" cy=\"122.0\" r=\"3.8\" fill=\"currentColor\"/><circle cx=\"326.0\" cy=\"50.0\" r=\"3.8\" fill=\"currentColor\"/><text x=\"189.0\" y=\"294\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Temperature setting</text><text transform=\"translate(13 134.0) rotate(-90)\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Metal recovered (units)</text></svg>"
+    },
+    {
+     "id": "rw2-15",
+     "number": 15,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Inferences",
+     "difficulty": "hard",
+     "passage": "Archaeologists investigating an ancient settlement found that imported pottery made up a growing share of the vessels in household trash deposits during a period when the population was thought to have declined. One explanation was that the remaining households had gained greater access to imported goods. Another was that local vessels had become scarcer, so imported vessels made up a larger proportion of the remains even though each household used no more of them. To distinguish these possibilities, the archaeologists estimated the number of imported vessels per occupied dwelling, counting dwellings from evidence independent of the pottery. That estimate changed little across the period, even as the imported share rose. These results suggest that ______",
+     "prompt": "Which choice most logically completes the text?",
+     "choices": {
+      "A": "the population decline was probably caused by a shortage of vessels produced in the settlement.",
+      "B": "the rising imported share need not indicate that households acquired more imported vessels.",
+      "C": "the independent count of dwellings is less reliable than an estimate based on the pottery deposits.",
+      "D": "the increase in the imported share shows that the total quantity of imported pottery grew over the period."
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer because imported vessels per dwelling stayed about the same while their share rose, which fits the second explanation: fewer local vessels, not more imported ones per household. Choice A is incorrect because the text offers no evidence about what caused the population decline. Choice D is incorrect because a stable number per dwelling during a population decline suggests the total did not grow. Choice C is incorrect because nothing in the text questions the independent count; it is what made the comparison possible."
+    },
+    {
+     "id": "rw2-16",
+     "number": 16,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Boundaries",
+     "difficulty": "medium",
+     "passage": "A museum catalog divides a workshop's surviving drawings into two sets. The first, which includes sketches for objects known to have been produced, is arranged by each object's intended ______ the second, whose link to finished objects is uncertain, is arranged by similarities in composition.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "function,",
+      "B": "function",
+      "C": "function;",
+      "D": "function, which"
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer because a semicolon correctly joins the two independent clauses about the first and second sets. Choice B is incorrect because it creates a run-on sentence by joining two independent clauses with no punctuation. Choice A is incorrect because it creates a comma splice by joining two independent clauses with only a comma. Choice D is incorrect because “which” would leave the sentence about the second set without a main verb in a grammatical structure."
+    },
+    {
+     "id": "rw2-17",
+     "number": 17,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Boundaries",
+     "difficulty": "medium",
+     "passage": "A review discusses three studies of the same rock samples: one by Nara Bell, who measured changes in the samples' mineral ______ one by Davi Ro, who examined the effects of pressure; and one by Asha Lin, whose analysis focused on temperature. Because the studies used different procedures, the reviewer organizes their findings by measurement conditions.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "content;",
+      "B": "content",
+      "C": "content:",
+      "D": "content, and"
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer because items in a list that already contain commas must be separated by semicolons, as the semicolon after “pressure” shows. Choice B is incorrect because without punctuation, the first and second items in the list run together. Choice D is incorrect because “and” belongs only before the last item, and a comma cannot separate items that contain commas. Choice C is incorrect because a colon cannot separate one list item from the next."
+    },
+    {
+     "id": "rw2-18",
+     "number": 18,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Boundaries",
+     "difficulty": "hard",
+     "passage": "The interpretation of a series of small marks on a set of ancient ______ marks that some researchers had dismissed as decoration—changed after a study of where the marks appear. They occur most often on the parts of the vessels that would have been visible when the vessels were stored together, suggesting that the marks helped users tell the vessels apart.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "vessels",
+      "B": "vessels—",
+      "C": "vessels, and",
+      "D": "vessels;"
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer because the phrase “marks that some researchers had dismissed as decoration” is set off by a dash after it, so a matching dash is needed before it. Choice A is incorrect because without punctuation, the interrupting phrase is not set off from the rest of the sentence. Choice D is incorrect because a semicolon cannot set off a phrase that interrupts a single clause. Choice C is incorrect because “and” wrongly makes the description of the marks a second item rather than an interruption."
+    },
+    {
+     "id": "rw2-19",
+     "number": 19,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Form, Structure, and Sense",
+     "difficulty": "hard",
+     "passage": "The extent to which the differences between the two sets of measurements reflect real changes in the samples, rather than differences in the procedures used to take the measurements, ______ difficult to determine from the surviving laboratory notebooks, which record the instruments used but not the conditions of each trial.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "have remained",
+      "B": "remain",
+      "C": "remains",
+      "D": "are remaining"
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer because the subject is the singular noun “extent,” so the singular verb “remains” is needed; the plural nouns that follow it are inside modifying phrases. Choice A is incorrect because the plural verb “have remained” does not agree with the singular subject “extent”. Choice B is incorrect because the plural verb “remain” does not agree with the singular subject “extent”. Choice D is incorrect because the plural verb “are remaining” does not agree with the singular subject “extent”."
+    },
+    {
+     "id": "rw2-20",
+     "number": 20,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Form, Structure, and Sense",
+     "difficulty": "medium",
+     "passage": "The city's two botanical gardens share a seed bank, but each garden keeps ______ own records of which seeds were collected, where they came from, and how often they have been tested for viability. Curators say that comparing the two sets of records occasionally reveals seeds that were cataloged twice.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "they're",
+      "B": "their",
+      "C": "it's",
+      "D": "its"
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer because the singular possessive pronoun “its” agrees with the singular antecedent “each garden”. Choice B is incorrect because the plural pronoun “their” does not agree with the singular “each garden”. Choice C is incorrect because “it's” means “it is,” which makes no sense before “own records”. Choice A is incorrect because “they're” means “they are” and is plural, which does not fit."
+    },
+    {
+     "id": "rw2-21",
+     "number": 21,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Form, Structure, and Sense",
+     "difficulty": "medium",
+     "passage": "Unlike the instruments used in the earlier investigation, which recorded pressure changes at a single location, ______ That design allowed the researchers to trace how a disturbance traveled through the pipeline and to estimate how long it took to pass from one section to the next.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "the researchers in the later investigation recorded pressure at several locations.",
+      "B": "pressure at several locations was recorded by the instruments used in the later investigation.",
+      "C": "the later investigation's measurements included pressure readings taken at several locations.",
+      "D": "the instruments used in the later investigation recorded pressure at several locations."
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer because the opening phrase compares instruments, so the main clause must begin with the later investigation's instruments. Choice B is incorrect because it compares the earlier instruments with pressure. Choice C is incorrect because it compares the earlier instruments with measurements. Choice A is incorrect because it compares the earlier instruments with researchers."
+    },
+    {
+     "id": "rw2-22",
+     "number": 22,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Form, Structure, and Sense",
+     "difficulty": "hard",
+     "passage": "The historian's account of how a popular type of printed image circulated emphasizes not the distances over which copies were sold but ______ By comparing where copies were sold with where surviving copies show signs of display, she shows that many traveled far after purchase.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "the variety of settings using them.",
+      "B": "that various settings had used them.",
+      "C": "the variety of settings in which they were used.",
+      "D": "the settings in which they were using."
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer because “not… but” requires parallel items, and the noun phrase “the variety of settings in which they were used” matches “the distances over which copies were sold”. Choice B is incorrect because a “that” clause is not parallel with the noun phrase “the distances…”. Choice D is incorrect because “they were using” makes the copies the ones doing the using. Choice A is incorrect because it says the settings used the copies, which is illogical; people in those settings used them."
+    },
+    {
+     "id": "rw2-23",
+     "number": 23,
+     "type": "mc",
+     "domain": "Expression of Ideas",
+     "skill": "Transitions",
+     "difficulty": "medium",
+     "passage": "An investigation of several sets of historical performance instructions found that they differed in how precisely they specified the timing of particular movements. One researcher suggested that the differences reflected different audiences: experienced performers could rely on established conventions, whereas beginners needed more explicit directions. She later found, however, that highly detailed instructions were sometimes written for experienced performers learning a newly developed technique. ______ the researcher cautioned against treating the level of detail as a reliable indicator of the intended audience without additional evidence about the technique being taught.",
+     "prompt": "Which choice completes the text with the most logical transition?",
+     "choices": {
+      "A": "Accordingly,",
+      "B": "More precisely,",
+      "C": "In comparison,",
+      "D": "Meanwhile,"
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer because the caution follows from the finding that detailed instructions were also written for experienced performers, and “Accordingly” signals that consequence. Choice C is incorrect because the sentence does not compare two things. Choice D is incorrect because the caution is not something happening at the same time; it results from the finding. Choice B is incorrect because the caution is a consequence of the finding, not a more exact restatement of it."
+    },
+    {
+     "id": "rw2-24",
+     "number": 24,
+     "type": "mc",
+     "domain": "Expression of Ideas",
+     "skill": "Transitions",
+     "difficulty": "hard",
+     "passage": "An economist studying a change in licensing rules found that the number of registered workshops rose after the rules were simplified. Independent estimates of the number of workshops actually operating, however, showed little change over the same period. The economist therefore proposed that the rise in registrations reflected a change in the behavior of existing workshops rather than an expansion of the industry. ______ the economist suggested that the registration records might still reveal something about the reform: whether workshops that had operated without registering became more willing to join the formal system.",
+     "prompt": "Which choice completes the text with the most logical transition?",
+     "choices": {
+      "A": "Consequently,",
+      "B": "Specifically,",
+      "C": "Even so,",
+      "D": "Likewise,"
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer because although the registrations don't show the industry growing, the economist still finds them useful, and “Even so” signals that concession. Choice D is incorrect because the final sentence is not similar to the previous point; it holds onto value in records that were just discounted. Choice B is incorrect because the final sentence doesn't spell out the details of the previous claim. Choice A is incorrect because the records' remaining value is not a result of their failure to show growth."
+    },
+    {
+     "id": "rw2-25",
+     "number": 25,
+     "type": "mc",
+     "domain": "Expression of Ideas",
+     "skill": "Transitions",
+     "difficulty": "hard",
+     "passage": "Researchers studying a freshwater invertebrate found that individuals raised under varying temperatures later tolerated temperature changes better than individuals raised under constant conditions. They found no matching improvement in tolerance to low oxygen, even though low oxygen often accompanies temperature changes in the animal's habitat. The team therefore cautioned against describing the response as a general improvement in tolerance to environmental stress. ______ the evidence pointed to an adjustment specific to temperature that left the animals' responses to other kinds of stress unchanged.",
+     "prompt": "Which choice completes the text with the most logical transition?",
+     "choices": {
+      "A": "For example,",
+      "B": "Rather,",
+      "C": "In addition,",
+      "D": "Similarly,"
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer because the final sentence replaces the rejected description (a general improvement) with a more accurate one (a temperature-specific adjustment), and “Rather” signals that correction. Choice A is incorrect because the final sentence is not an example of the caution; it offers an alternative description. Choice C is incorrect because the final sentence replaces the rejected description rather than adding a further point. Choice D is incorrect because the final sentence corrects the rejected description rather than likening something to it."
+    },
+    {
+     "id": "rw2-26",
+     "number": 26,
+     "type": "mc",
+     "domain": "Expression of Ideas",
+     "skill": "Rhetorical Synthesis",
+     "difficulty": "medium",
+     "passage": "While researching a topic, a student has taken the following notes:\n• Researcher Eda Sen examined two approaches to classifying handwritten symbols.\n• Approach J groups symbols by overall shape.\n• Approach K groups symbols by the order in which their strokes were made.\n• In carefully written texts, both approaches classified most symbols the same way.\n• In rapidly written texts, J sometimes grouped together symbols that K placed in different categories.\n• Other evidence shows that some symbols J grouped together in rapidly written texts served different functions.",
+     "prompt": "The student wants to explain why approach K may be especially useful for classifying rapidly written symbols. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+     "choices": {
+      "A": "K groups symbols by stroke order, a method that matched J's classifications in the sample of carefully written texts.",
+      "B": "In rapidly written texts, J and K sometimes classified symbols differently, suggesting that writing speed affects symbols' shapes.",
+      "C": "J and K classified carefully written symbols similarly, though J examines overall shape while K examines stroke order.",
+      "D": "K separated rapidly written symbols that J grouped together, some of which other evidence shows served different functions."
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer because it shows that in rapidly written texts K kept apart symbols that other evidence shows had different functions, while J lumped them together. Choice B is incorrect because it notes a difference between the approaches but not which one was more accurate. Choice C is incorrect because it concerns carefully written texts, not rapidly written ones. Choice A is incorrect because it concerns carefully written texts, not rapidly written ones."
+    },
+    {
+     "id": "rw2-27",
+     "number": 27,
+     "type": "mc",
+     "domain": "Expression of Ideas",
+     "skill": "Rhetorical Synthesis",
+     "difficulty": "hard",
+     "passage": "While researching a topic, a student has taken the following notes:\n• Historian Miro Lann examined records of two regional craft exhibitions held in 1910 and 1925.\n• Both exhibitions displayed objects made by local craft workers.\n• The 1910 catalog grouped objects by material.\n• The 1925 catalog grouped objects by intended use.\n• Several kinds of objects appeared at both exhibitions.\n• Lann argues that comparing category totals directly could hide continuities in what was displayed.",
+     "prompt": "The student wants to explain the methodological concern Lann identifies while acknowledging evidence of continuity. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+     "choices": {
+      "A": "The 1910 exhibition grouped locally made objects by material, whereas the 1925 exhibition grouped the objects by their intended uses.",
+      "B": "Lann compared the catalogs' category totals to determine whether the change in grouping reflected changes in the objects displayed.",
+      "C": "The exhibitions included similar kinds of objects, which Lann attributes to the continued participation of the same local craft workers.",
+      "D": "Similar objects appeared at both exhibitions, but the shift from grouping by material to grouping by use complicates comparing totals."
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer because it notes the continuity (similar objects at both shows) and explains Lann's concern that the different grouping schemes make direct comparison of totals misleading. Choice A is incorrect because it describes the change in grouping but neither the continuity nor Lann's concern. Choice B is incorrect because it misrepresents Lann, who warns against comparing totals directly. Choice C is incorrect because it gives an explanation for the continuity that the notes never mention and leaves out Lann's concern."
+    }
+   ]
+  },
+  {
+   "section": "math",
+   "module": 1,
+   "minutes": 35,
+   "questions": [
+    {
+     "id": "math1-01",
+     "number": 1,
+     "type": "mc",
+     "domain": "Algebra",
+     "skill": "Linear equations in one variable",
+     "difficulty": "easy",
+     "prompt": "A sound technician pays a one-time fee of $36 to rent a mixing board, plus $9 for each microphone rented. The total cost is $117. How many microphones are rented?",
+     "choices": {
+      "A": "9",
+      "B": "17",
+      "C": "81",
+      "D": "13"
+     },
+     "answer": "A",
+     "explanation": "Choice A is correct. The microphones cost 117 − 36 = 81 dollars, and 81/9 = 9. Choice D results from dividing the total cost by 9 without first subtracting the fee. Choice B results from adding the fee to the total instead of subtracting it: (117 + 36)/9 = 17. Choice C is the cost of the microphones in dollars, not the number of microphones."
+    },
+    {
+     "id": "math1-02",
+     "number": 2,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Equivalent expressions",
+     "difficulty": "easy",
+     "prompt": "Which expression is equivalent to 5(2<i>x</i> − 3) − 2(<i>x</i> + 4)?",
+     "choices": {
+      "A": "8<i>x</i> − 19",
+      "B": "12<i>x</i> − 23",
+      "C": "8<i>x</i> − 7",
+      "D": "8<i>x</i> − 23"
+     },
+     "answer": "D",
+     "explanation": "Choice D is correct. Distributing gives 10<i>x</i> − 15 − 2<i>x</i> − 8, which combines to 8<i>x</i> − 23. Choice C results from distributing −2 to <i>x</i> but adding 8 instead of subtracting it. Choice B results from adding 2<i>x</i> instead of subtracting it. Choice A results from subtracting 4 instead of 2(4) = 8."
+    },
+    {
+     "id": "math1-03",
+     "number": 3,
+     "type": "mc",
+     "domain": "Problem-Solving and Data Analysis",
+     "skill": "Percentages",
+     "difficulty": "easy",
+     "prompt": "The bar graph shows the number of parcels sorted by each of four teams in one hour. What percent of all the parcels sorted by the four teams were sorted by team C?",
+     "choices": {
+      "A": "43%",
+      "B": "30%",
+      "C": "25%",
+      "D": "60%"
+     },
+     "answer": "B",
+     "explanation": "Choice B is correct. The four teams sorted 25 + 45 + 60 + 70 = 200 parcels, and team C sorted 60. Since 60/200 = 0.30, team C sorted 30%. Choice C assumes the teams sorted equal shares of the parcels. Choice A compares team C with the other three teams combined: 60/140 ≈ 43%. Choice D is the number of parcels team C sorted, not a percent of the total.",
+     "figure": "<svg viewBox=\"0 0 340 260\" role=\"img\" aria-label=\"Bar graph of parcels sorted in one hour. Team A 25, team B 45, team C 60, team D 70.\" style=\"max-width:380px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit\"><line x1=\"52\" y1=\"214.0\" x2=\"326\" y2=\"214.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46\" y=\"217.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">0</text><line x1=\"52\" y1=\"189.0\" x2=\"326\" y2=\"189.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46\" y=\"192.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">10</text><line x1=\"52\" y1=\"164.0\" x2=\"326\" y2=\"164.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46\" y=\"167.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">20</text><line x1=\"52\" y1=\"139.0\" x2=\"326\" y2=\"139.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46\" y=\"142.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">30</text><line x1=\"52\" y1=\"114.0\" x2=\"326\" y2=\"114.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46\" y=\"117.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">40</text><line x1=\"52\" y1=\"89.0\" x2=\"326\" y2=\"89.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46\" y=\"92.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">50</text><line x1=\"52\" y1=\"64.0\" x2=\"326\" y2=\"64.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46\" y=\"67.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">60</text><line x1=\"52\" y1=\"39.0\" x2=\"326\" y2=\"39.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46\" y=\"42.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">70</text><line x1=\"52\" y1=\"14.0\" x2=\"326\" y2=\"14.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46\" y=\"17.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">80</text><rect x=\"65.7\" y=\"151.5\" width=\"41.1\" height=\"62.5\" fill=\"currentColor\" fill-opacity=\".55\" stroke=\"currentColor\"/><text x=\"86.2\" y=\"229\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">A</text><rect x=\"134.2\" y=\"101.5\" width=\"41.1\" height=\"112.5\" fill=\"currentColor\" fill-opacity=\".55\" stroke=\"currentColor\"/><text x=\"154.8\" y=\"229\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">B</text><rect x=\"202.7\" y=\"64.0\" width=\"41.1\" height=\"150.0\" fill=\"currentColor\" fill-opacity=\".55\" stroke=\"currentColor\"/><text x=\"223.2\" y=\"229\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">C</text><rect x=\"271.2\" y=\"39.0\" width=\"41.1\" height=\"175.0\" fill=\"currentColor\" fill-opacity=\".55\" stroke=\"currentColor\"/><text x=\"291.8\" y=\"229\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">D</text><line x1=\"52\" y1=\"214\" x2=\"326\" y2=\"214\" stroke=\"currentColor\" stroke-width=\"1.3\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"214\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"189.0\" y=\"254\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Team</text><text transform=\"translate(13 114.0) rotate(-90)\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Parcels sorted</text></svg>"
+    },
+    {
+     "id": "math1-04",
+     "number": 4,
+     "type": "mc",
+     "domain": "Geometry and Trigonometry",
+     "skill": "Circles",
+     "difficulty": "easy",
+     "prompt": "A circular dial has a circumference of 18π centimeters. What is the radius of the dial, in centimeters?",
+     "choices": {
+      "A": "18",
+      "B": "9",
+      "C": "4.5",
+      "D": "81"
+     },
+     "answer": "B",
+     "explanation": "Choice B is correct. The circumference is 2π<i>r</i>, so 2π<i>r</i> = 18π and <i>r</i> = 9. Choice C results from dividing 18 by 4 instead of by 2. Choice A is the diameter of the dial. Choice D is the square of the radius, as if the area formula had been used.",
+     "figure": "<svg viewBox=\"0 0 300 215\" role=\"img\" aria-label=\"A circle with a radius labeled r.\" style=\"max-width:300px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit\"><circle cx=\"150\" cy=\"105\" r=\"80\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"150\" y1=\"105\" x2=\"219.3\" y2=\"65.0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"150\" cy=\"105\" r=\"2.8\" fill=\"currentColor\"/><text x=\"180\" y=\"81\" font-size=\"13\" font-style=\"italic\" fill=\"currentColor\">r</text></svg>"
+    },
+    {
+     "id": "math1-05",
+     "number": 5,
+     "type": "mc",
+     "domain": "Algebra",
+     "skill": "Linear functions",
+     "difficulty": "medium",
+     "prompt": "A temperature sensor is calibrated so that a reading of 14 units corresponds to 32 degrees and a reading of 22 units corresponds to 52 degrees. The relationship between reading and temperature is linear. What temperature, in degrees, corresponds to a reading of 18 units?",
+     "choices": {
+      "A": "42",
+      "B": "47",
+      "C": "45",
+      "D": "2.5"
+     },
+     "answer": "A",
+     "explanation": "Choice A is correct. The temperature rises 52 − 32 = 20 degrees over 22 − 14 = 8 units, or 2.5 degrees per unit. A reading of 18 is 4 units above 14, so the temperature is 32 + 4(2.5) = 42 degrees. Choice D is the rate of change in degrees per unit, not a temperature. Choice C results from treating the relationship as proportional: 18(2.5) = 45. Choice B results from moving only 2 units down from 22: 52 − 2(2.5) = 47."
+    },
+    {
+     "id": "math1-06",
+     "number": 6,
+     "type": "spr",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear functions",
+     "difficulty": "easy",
+     "prompt": "The mass, in grams, of a sample is modeled by <i>M</i>(<i>t</i>) = 96(0.75)<sup><i>t</i></sup>, where <i>t</i> is the time in hours. By what percent does the mass of the sample decrease each hour?",
+     "answer": [
+      "25"
+     ],
+     "explanation": "The correct answer is 25. Each hour the mass is multiplied by 0.75, so 75% remains and 100% − 75% = 25% is lost."
+    },
+    {
+     "id": "math1-07",
+     "number": 7,
+     "type": "mc",
+     "domain": "Algebra",
+     "skill": "Systems of two linear equations in two variables",
+     "difficulty": "medium",
+     "prompt": "A laboratory orders 24 racks. Some of the racks hold 8 samples each, and the rest hold 14 samples each. Together the racks hold 258 samples. How many of the racks hold 14 samples?",
+     "choices": {
+      "A": "6",
+      "B": "13",
+      "C": "11",
+      "D": "66"
+     },
+     "answer": "C",
+     "explanation": "Choice C is correct. If <i>y</i> racks hold 14 samples, 24 − <i>y</i> hold 8, so 8(24 − <i>y</i>) + 14<i>y</i> = 258. This gives 192 + 6<i>y</i> = 258, so <i>y</i> = 11. Choice A is the difference between the two rack sizes, 14 − 8. Choice B is the number of racks that hold 8 samples. Choice D is the value of 6<i>y</i> before dividing by 6."
+    },
+    {
+     "id": "math1-08",
+     "number": 8,
+     "type": "mc",
+     "domain": "Problem-Solving and Data Analysis",
+     "skill": "Probability and conditional probability",
+     "difficulty": "medium",
+     "prompt": "The table shows the results of a quality test on two types of valves. Of the valves that passed, what fraction were type R?",
+     "choices": {
+      "A": "3/8",
+      "B": "7/20",
+      "C": "7/10",
+      "D": "7/12"
+     },
+     "answer": "D",
+     "explanation": "Choice D is correct. 84 valves passed, and 49 of them were type R, so the fraction is 49/84 = 7/12. Choice B is 49/140, the fraction of all valves that were type R and passed. Choice A is 21/56, the fraction of the failed valves that were type R. Choice C is 49/70, the fraction of type R valves that passed.",
+     "table": {
+      "title": "Valve Test Results",
+      "headers": [
+       "Type",
+       "Passed",
+       "Failed",
+       "Total"
+      ],
+      "rows": [
+       [
+        "R",
+        "49",
+        "21",
+        "70"
+       ],
+       [
+        "S",
+        "35",
+        "35",
+        "70"
+       ],
+       [
+        "Total",
+        "84",
+        "56",
+        "140"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "math1-09",
+     "number": 9,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+     "difficulty": "medium",
+     "prompt": "2<i>x</i>² − 11<i>x</i> + 12 = 0<br><br>What is the greater solution to the given equation?",
+     "choices": {
+      "A": "4",
+      "B": "11/2",
+      "C": "6",
+      "D": "3/2"
+     },
+     "answer": "A",
+     "explanation": "Choice A is correct. Factoring gives (2<i>x</i> − 3)(<i>x</i> − 4) = 0, so the solutions are 3/2 and 4. The greater solution is 4. Choice D is the smaller solution. Choice B is the sum of the solutions, −(−11)/2. Choice C is the product of the solutions, 12/2."
+    },
+    {
+     "id": "math1-10",
+     "number": 10,
+     "type": "spr",
+     "domain": "Algebra",
+     "skill": "Linear inequalities in one or two variables",
+     "difficulty": "medium",
+     "prompt": "A workshop has $286 available for parts. It must buy one fitting that costs $46, and it will spend the rest on connectors that cost $7.50 each. What is the greatest number of connectors the workshop can buy?",
+     "answer": [
+      "32"
+     ],
+     "explanation": "The correct answer is 32. If <i>n</i> connectors are bought, 46 + 7.5<i>n</i> ≤ 286, so 7.5<i>n</i> ≤ 240 and <i>n</i> ≤ 32. The greatest number is 32."
+    },
+    {
+     "id": "math1-11",
+     "number": 11,
+     "type": "mc",
+     "domain": "Geometry and Trigonometry",
+     "skill": "Right triangles and trigonometry",
+     "difficulty": "medium",
+     "prompt": "In right triangle <i>KLM</i>, angle <i>L</i> is a right angle, <i>KM</i> = 37, and <i>KL</i> = 12. What is the value of sin <i>K</i>?",
+     "choices": {
+      "A": "35/37",
+      "B": "12/35",
+      "C": "12/37",
+      "D": "35/12"
+     },
+     "answer": "A",
+     "explanation": "Choice A is correct. By the Pythagorean theorem, <i>LM</i> = √(37² − 12²) = √1,225 = 35. The side opposite angle <i>K</i> is <i>LM</i>, so sin <i>K</i> = 35/37. Choice C is cos <i>K</i>, adjacent over hypotenuse. Choice B is adjacent over opposite, the reciprocal of tan <i>K</i>. Choice D is tan <i>K</i>, opposite over adjacent.",
+     "figure": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Right triangle KLM with the right angle at L. Side KL is 12 and hypotenuse KM is 37.\" style=\"max-width:330px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit\"><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"><path d=\"M40 170 L280 40 L280 170 Z\"/><path d=\"M267 170 V157 H280\"/></g><g fill=\"currentColor\" font-size=\"13\"><text x=\"24\" y=\"175\">K</text><text x=\"286\" y=\"40\">M</text><text x=\"286\" y=\"182\">L</text><text x=\"150\" y=\"95\" text-anchor=\"end\">37</text><text x=\"160\" y=\"190\" text-anchor=\"middle\">12</text></g></svg>"
+    },
+    {
+     "id": "math1-12",
+     "number": 12,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Equivalent expressions",
+     "difficulty": "medium",
+     "prompt": "For <i>x</i> > 0, which expression is equivalent to √(72<i>x</i>⁶)?",
+     "choices": {
+      "A": "36<i>x</i>³√2",
+      "B": "6<i>x</i>²√2",
+      "C": "6<i>x</i>³",
+      "D": "6<i>x</i>³√2"
+     },
+     "answer": "D",
+     "explanation": "Choice D is correct. Since 72<i>x</i>⁶ = 36 · 2 · (<i>x</i>³)², √(72<i>x</i>⁶) = 6<i>x</i>³√2. Choice C leaves out the factor √2 that remains from 72 = 36 · 2. Choice B results from dividing the exponent 6 by 3 instead of by 2. Choice A takes 36 out of the root without finding its square root."
+    },
+    {
+     "id": "math1-13",
+     "number": 13,
+     "type": "mc",
+     "domain": "Algebra",
+     "skill": "Linear equations in two variables",
+     "difficulty": "medium",
+     "prompt": "Line <i>p</i> has the equation 4<i>x</i> + 3<i>y</i> = 21. Line <i>q</i> is parallel to line <i>p</i> and passes through the point (−3, 5). What is the <i>y</i>-coordinate of the <i>y</i>-intercept of line <i>q</i>?",
+     "choices": {
+      "A": "7",
+      "B": "1",
+      "C": "5",
+      "D": "9"
+     },
+     "answer": "B",
+     "explanation": "Choice B is correct. Line <i>p</i> has slope −4/3, so line <i>q</i> is <i>y</i> − 5 = −(4/3)(<i>x</i> + 3). When <i>x</i> = 0, <i>y</i> = 5 − 4 = 1. Choice C is the <i>y</i>-coordinate of the given point. Choice A is the <i>y</i>-intercept of line <i>p</i>, 21/3. Choice D results from adding (4/3)(3) = 4 to 5 instead of subtracting it."
+    },
+    {
+     "id": "math1-14",
+     "number": 14,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear functions",
+     "difficulty": "hard",
+     "prompt": "The graph of the quadratic function <i>f</i> is shown. Its vertex is (2, −9), and its leading coefficient is 1. What is the sum of the zeros of the function <i>g</i>, where <i>g</i>(<i>x</i>) = <i>f</i>(<i>x</i> − 3)?",
+     "choices": {
+      "A": "10",
+      "B": "−2",
+      "C": "7",
+      "D": "4"
+     },
+     "answer": "A",
+     "explanation": "Choice A is correct. <i>f</i>(<i>x</i>) = (<i>x</i> − 2)² − 9 has zeros −1 and 5. The graph of <i>g</i> is the graph of <i>f</i> shifted 3 units right, so its zeros are 2 and 8, with sum 10. Choice B results from shifting the graph 3 units left. Choice D is the sum of the zeros of <i>f</i>. Choice C results from adding 3 only once instead of to each zero.",
+     "figure": "<svg viewBox=\"0 0 340 320\" role=\"img\" aria-label=\"Graph of an upward-opening parabola with vertex (2, −9) crossing the x-axis at −1 and 5.\" style=\"max-width:380px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit\"><line x1=\"24.0\" y1=\"14\" x2=\"24.0\" y2=\"296\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"24.0\" y=\"216.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">-4</text><line x1=\"49.2\" y1=\"14\" x2=\"49.2\" y2=\"296\" stroke=\"currentColor\" stroke-opacity=\".15\"/><line x1=\"74.3\" y1=\"14\" x2=\"74.3\" y2=\"296\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"74.3\" y=\"216.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">-2</text><line x1=\"99.5\" y1=\"14\" x2=\"99.5\" y2=\"296\" stroke=\"currentColor\" stroke-opacity=\".15\"/><line x1=\"124.7\" y1=\"14\" x2=\"124.7\" y2=\"296\" stroke=\"currentColor\" stroke-opacity=\".15\"/><line x1=\"149.8\" y1=\"14\" x2=\"149.8\" y2=\"296\" stroke=\"currentColor\" stroke-opacity=\".15\"/><line x1=\"175.0\" y1=\"14\" x2=\"175.0\" y2=\"296\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"175.0\" y=\"216.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">2</text><line x1=\"200.2\" y1=\"14\" x2=\"200.2\" y2=\"296\" stroke=\"currentColor\" stroke-opacity=\".15\"/><line x1=\"225.3\" y1=\"14\" x2=\"225.3\" y2=\"296\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"225.3\" y=\"216.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">4</text><line x1=\"250.5\" y1=\"14\" x2=\"250.5\" y2=\"296\" stroke=\"currentColor\" stroke-opacity=\".15\"/><line x1=\"275.7\" y1=\"14\" x2=\"275.7\" y2=\"296\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"275.7\" y=\"216.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">6</text><line x1=\"300.8\" y1=\"14\" x2=\"300.8\" y2=\"296\" stroke=\"currentColor\" stroke-opacity=\".15\"/><line x1=\"326.0\" y1=\"14\" x2=\"326.0\" y2=\"296\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"326.0\" y=\"216.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">8</text><line x1=\"24\" y1=\"296.0\" x2=\"326\" y2=\"296.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"119.7\" y=\"299.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">-10</text><line x1=\"24\" y1=\"249.0\" x2=\"326\" y2=\"249.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><line x1=\"24\" y1=\"202.0\" x2=\"326\" y2=\"202.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><line x1=\"24\" y1=\"155.0\" x2=\"326\" y2=\"155.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><line x1=\"24\" y1=\"108.0\" x2=\"326\" y2=\"108.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"119.7\" y=\"111.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">10</text><line x1=\"24\" y1=\"61.0\" x2=\"326\" y2=\"61.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><line x1=\"24\" y1=\"14.0\" x2=\"326\" y2=\"14.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"119.7\" y=\"17.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">20</text><line x1=\"24\" y1=\"202.0\" x2=\"326\" y2=\"202.0\" stroke=\"currentColor\" stroke-width=\"1.3\"/><line x1=\"124.7\" y1=\"14\" x2=\"124.7\" y2=\"296\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"324\" y=\"196.0\" font-size=\"12\" font-style=\"italic\" text-anchor=\"end\" fill=\"currentColor\">x</text><text x=\"130.7\" y=\"24\" font-size=\"12\" font-style=\"italic\" fill=\"currentColor\">y</text><text x=\"119.7\" y=\"216.0\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">O</text><polyline points=\"64.3,104.6 66.1,110.6 68.0,116.5 69.8,122.4 71.6,128.1 73.5,133.7 75.3,139.2 77.2,144.6 79.0,149.9 80.9,155.1 82.7,160.2 84.6,165.2 86.4,170.1 88.3,174.9 90.1,179.6 92.0,184.2 93.8,188.7 95.6,193.1 97.5,197.4 99.3,201.6 101.2,205.7 103.0,209.7 104.9,213.6 106.7,217.4 108.6,221.1 110.4,224.7 112.3,228.2 114.1,231.5 115.9,234.8 117.8,238.0 119.6,241.1 121.5,244.1 123.3,247.0 125.2,249.7 127.0,252.4 128.9,255.0 130.7,257.5 132.6,259.9 134.4,262.1 136.2,264.3 138.1,266.4 139.9,268.4 141.8,270.2 143.6,272.0 145.5,273.7 147.3,275.2 149.2,276.7 151.0,278.1 152.9,279.3 154.7,280.5 156.5,281.5 158.4,282.5 160.2,283.4 162.1,284.1 163.9,284.8 165.8,285.3 167.6,285.8 169.5,286.1 171.3,286.4 173.2,286.5 175.0,286.6 176.8,286.5 178.7,286.4 180.5,286.1 182.4,285.8 184.2,285.3 186.1,284.8 187.9,284.1 189.8,283.4 191.6,282.5 193.5,281.5 195.3,280.5 197.1,279.3 199.0,278.1 200.8,276.7 202.7,275.2 204.5,273.7 206.4,272.0 208.2,270.2 210.1,268.4 211.9,266.4 213.8,264.3 215.6,262.1 217.4,259.9 219.3,257.5 221.1,255.0 223.0,252.4 224.8,249.7 226.7,247.0 228.5,244.1 230.4,241.1 232.2,238.0 234.1,234.8 235.9,231.5 237.7,228.2 239.6,224.7 241.4,221.1 243.3,217.4 245.1,213.6 247.0,209.7 248.8,205.7 250.7,201.6 252.5,197.4 254.4,193.1 256.2,188.7 258.1,184.2 259.9,179.6 261.7,174.9 263.6,170.1 265.4,165.2 267.3,160.2 269.1,155.1 271.0,149.9 272.8,144.6 274.7,139.2 276.5,133.7 278.4,128.1 280.2,122.4 282.0,116.5 283.9,110.6 285.7,104.6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/></svg>"
+    },
+    {
+     "id": "math1-15",
+     "number": 15,
+     "type": "spr",
+     "domain": "Problem-Solving and Data Analysis",
+     "skill": "Two-variable data: models and scatterplots",
+     "difficulty": "medium",
+     "prompt": "The scatterplot shows the drying time for coatings of five thicknesses, along with the line of best fit, <i>y</i> = 2<i>x</i> + 10, where <i>x</i> is the thickness in micrometers and <i>y</i> is the drying time in minutes. For the coating with a thickness of 15 micrometers, what is the observed drying time minus the drying time predicted by the line of best fit?",
+     "answer": [
+      "5"
+     ],
+     "explanation": "The correct answer is 5. The line predicts 2(15) + 10 = 40 minutes. The scatterplot shows an observed time of 45 minutes, so the difference is 45 − 40 = 5.",
+     "figure": "<svg viewBox=\"0 0 340 320\" role=\"img\" aria-label=\"Scatterplot of drying time against thickness with points (5, 18), (10, 32), (15, 45), (20, 48), (25, 62) and the line y = 2x + 10.\" style=\"max-width:380px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit\"><line x1=\"52.0\" y1=\"14\" x2=\"52.0\" y2=\"274\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"52.0\" y=\"289.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">0</text><line x1=\"97.7\" y1=\"14\" x2=\"97.7\" y2=\"274\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"97.7\" y=\"289.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">5</text><line x1=\"143.3\" y1=\"14\" x2=\"143.3\" y2=\"274\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"143.3\" y=\"289.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">10</text><line x1=\"189.0\" y1=\"14\" x2=\"189.0\" y2=\"274\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"189.0\" y=\"289.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">15</text><line x1=\"234.7\" y1=\"14\" x2=\"234.7\" y2=\"274\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"234.7\" y=\"289.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">20</text><line x1=\"280.3\" y1=\"14\" x2=\"280.3\" y2=\"274\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"280.3\" y=\"289.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">25</text><line x1=\"326.0\" y1=\"14\" x2=\"326.0\" y2=\"274\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"326.0\" y=\"289.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">30</text><line x1=\"52\" y1=\"274.0\" x2=\"326\" y2=\"274.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46.0\" y=\"277.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">0</text><line x1=\"52\" y1=\"255.4\" x2=\"326\" y2=\"255.4\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46.0\" y=\"258.9\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">5</text><line x1=\"52\" y1=\"236.9\" x2=\"326\" y2=\"236.9\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46.0\" y=\"240.4\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">10</text><line x1=\"52\" y1=\"218.3\" x2=\"326\" y2=\"218.3\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46.0\" y=\"221.8\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">15</text><line x1=\"52\" y1=\"199.7\" x2=\"326\" y2=\"199.7\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46.0\" y=\"203.2\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">20</text><line x1=\"52\" y1=\"181.1\" x2=\"326\" y2=\"181.1\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46.0\" y=\"184.6\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">25</text><line x1=\"52\" y1=\"162.6\" x2=\"326\" y2=\"162.6\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46.0\" y=\"166.1\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">30</text><line x1=\"52\" y1=\"144.0\" x2=\"326\" y2=\"144.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46.0\" y=\"147.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">35</text><line x1=\"52\" y1=\"125.4\" x2=\"326\" y2=\"125.4\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46.0\" y=\"128.9\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">40</text><line x1=\"52\" y1=\"106.9\" x2=\"326\" y2=\"106.9\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46.0\" y=\"110.4\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">45</text><line x1=\"52\" y1=\"88.3\" x2=\"326\" y2=\"88.3\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46.0\" y=\"91.8\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">50</text><line x1=\"52\" y1=\"69.7\" x2=\"326\" y2=\"69.7\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46.0\" y=\"73.2\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">55</text><line x1=\"52\" y1=\"51.1\" x2=\"326\" y2=\"51.1\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46.0\" y=\"54.6\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">60</text><line x1=\"52\" y1=\"32.6\" x2=\"326\" y2=\"32.6\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46.0\" y=\"36.1\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">65</text><line x1=\"52\" y1=\"14.0\" x2=\"326\" y2=\"14.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46.0\" y=\"17.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">70</text><line x1=\"52\" y1=\"274\" x2=\"326\" y2=\"274\" stroke=\"currentColor\" stroke-width=\"1.3\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"274\" stroke=\"currentColor\" stroke-width=\"1.3\"/><line x1=\"52.0\" y1=\"236.9\" x2=\"326.0\" y2=\"14.0\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"97.7\" cy=\"207.1\" r=\"3.4\" fill=\"currentColor\"/><circle cx=\"143.3\" cy=\"155.1\" r=\"3.4\" fill=\"currentColor\"/><circle cx=\"189.0\" cy=\"106.9\" r=\"3.4\" fill=\"currentColor\"/><circle cx=\"234.7\" cy=\"95.7\" r=\"3.4\" fill=\"currentColor\"/><circle cx=\"280.3\" cy=\"43.7\" r=\"3.4\" fill=\"currentColor\"/><text x=\"189.0\" y=\"314\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Thickness (micrometers)</text><text transform=\"translate(13 144.0) rotate(-90)\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Drying time (minutes)</text></svg>"
+    },
+    {
+     "id": "math1-16",
+     "number": 16,
+     "type": "mc",
+     "domain": "Algebra",
+     "skill": "Systems of two linear equations in two variables",
+     "difficulty": "hard",
+     "prompt": "5<i>x</i> − 2<i>y</i> = 16<br>15<i>x</i> + <i>k</i><i>y</i> = <i>c</i><br><br>In the given system of equations, <i>k</i> and <i>c</i> are constants. The system has infinitely many solutions. What is the value of <i>c</i> + <i>k</i>?",
+     "choices": {
+      "A": "−42",
+      "B": "6",
+      "C": "42",
+      "D": "48"
+     },
+     "answer": "C",
+     "explanation": "Choice C is correct. For infinitely many solutions, the second equation must be 3 times the first: 15<i>x</i> − 6<i>y</i> = 48. So <i>k</i> = −6, <i>c</i> = 48, and <i>c</i> + <i>k</i> = 42. Choice A results from using <i>k</i> = 6 and <i>c</i> = −48, the wrong signs for both. Choice B is the value of <i>k</i> with its sign reversed. Choice D is the value of <i>c</i> alone."
+    },
+    {
+     "id": "math1-17",
+     "number": 17,
+     "type": "mc",
+     "domain": "Algebra",
+     "skill": "Linear inequalities in one or two variables",
+     "difficulty": "hard",
+     "prompt": "A lab must test exactly 36 samples. A rapid test takes 4 minutes per sample and a detailed test takes 9 minutes per sample. The total testing time can be at most 224 minutes, and at least 12 samples must receive the detailed test. How many different numbers of detailed tests are possible?",
+     "choices": {
+      "A": "16",
+      "B": "4",
+      "C": "5",
+      "D": "17"
+     },
+     "answer": "C",
+     "explanation": "Choice C is correct. If <i>d</i> samples get the detailed test, the time is 4(36 − <i>d</i>) + 9<i>d</i> = 144 + 5<i>d</i> ≤ 224, so <i>d</i> ≤ 16. With <i>d</i> ≥ 12, the possible values are 12, 13, 14, 15, and 16: five values. Choice B leaves out one endpoint, 12 or 16. Choice A is the greatest possible number of detailed tests, not the number of possibilities. Choice D counts every value from 0 to 16, ignoring the requirement of at least 12."
+    },
+    {
+     "id": "math1-18",
+     "number": 18,
+     "type": "mc",
+     "domain": "Geometry and Trigonometry",
+     "skill": "Lines, angles, and triangles",
+     "difficulty": "hard",
+     "prompt": "In the figure, segment <i>AB</i> is parallel to segment <i>CD</i>. Points <i>A</i> and <i>C</i> lie on one ray from point <i>P</i>, and points <i>B</i> and <i>D</i> lie on the other. <i>PA</i> = 9, <i>AC</i> = 6, and <i>BD</i> = 8. What is the length of <i>PB</i>?",
+     "choices": {
+      "A": "4.8",
+      "B": "12",
+      "C": "20",
+      "D": "16/3"
+     },
+     "answer": "B",
+     "explanation": "Choice B is correct. Triangles <i>PAB</i> and <i>PCD</i> are similar, so <i>PA</i>/<i>AC</i> = <i>PB</i>/<i>BD</i>. Then 9/6 = <i>PB</i>/8, so <i>PB</i> = 12. Choice D results from setting <i>PB</i>/<i>BD</i> equal to <i>AC</i>/<i>PA</i> instead of <i>PA</i>/<i>AC</i>. Choice A results from setting <i>PB</i>/<i>BD</i> equal to <i>PA</i>/<i>PC</i> = 9/15. Choice C is the length of <i>PD</i>, not <i>PB</i>.",
+     "figure": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Two rays from point P. Points A and C lie on one ray, with PA = 9 and AC = 6. Points B and D lie on the other ray, with BD = 8. Segments AB and CD are parallel.\" style=\"max-width:300px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit\"><g stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"none\"><line x1=\"30\" y1=\"175\" x2=\"290\" y2=\"175\"/><line x1=\"30\" y1=\"175\" x2=\"259.6\" y2=\"-4.4\"/><line x1=\"150\" y1=\"175\" x2=\"135.9\" y2=\"92.3\"/><line x1=\"250\" y1=\"175\" x2=\"224.2\" y2=\"23.3\"/></g><g fill=\"currentColor\" font-size=\"13\"><text x=\"16\" y=\"180\">P</text><text x=\"146\" y=\"192\">A</text><text x=\"246\" y=\"192\">C</text><text x=\"119.9\" y=\"88.3\">B</text><text x=\"208.2\" y=\"19.3\">D</text><text x=\"90.0\" y=\"192\" text-anchor=\"middle\">9</text><text x=\"200.0\" y=\"192\" text-anchor=\"middle\">6</text><text x=\"168.0\" y=\"51.8\" text-anchor=\"middle\">8</text></g></svg>"
+    },
+    {
+     "id": "math1-19",
+     "number": 19,
+     "type": "spr",
+     "domain": "Algebra",
+     "skill": "Linear equations in one variable",
+     "difficulty": "medium",
+     "prompt": "For constants <i>a</i> and <i>b</i>, the expression (<i>a</i> − 2)<i>x</i> + 3<i>b</i> is equivalent to 7<i>x</i> − 12. What is the value of <i>a</i> + <i>b</i>?",
+     "answer": [
+      "5"
+     ],
+     "explanation": "The correct answer is 5. Matching coefficients gives <i>a</i> − 2 = 7, so <i>a</i> = 9, and 3<i>b</i> = −12, so <i>b</i> = −4. Then <i>a</i> + <i>b</i> = 5."
+    },
+    {
+     "id": "math1-20",
+     "number": 20,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear functions",
+     "difficulty": "medium",
+     "prompt": "The function <i>f</i>(<i>x</i>) = <i>x</i>² + <i>p</i><i>x</i> + <i>q</i>, where <i>p</i> and <i>q</i> are constants, has zeros at −6 and 2. For what value of <i>x</i> does <i>f</i>(<i>x</i>) reach its minimum?",
+     "choices": {
+      "A": "2",
+      "B": "−4",
+      "C": "−2",
+      "D": "−6"
+     },
+     "answer": "C",
+     "explanation": "Choice C is correct. A parabola's vertex lies halfway between its zeros, at <i>x</i> = (−6 + 2)/2 = −2. Choice D is one of the zeros. Choice B is the sum of the zeros, not their average. Choice A is one of the zeros."
+    },
+    {
+     "id": "math1-21",
+     "number": 21,
+     "type": "mc",
+     "domain": "Algebra",
+     "skill": "Systems of two linear equations in two variables",
+     "difficulty": "hard",
+     "prompt": "A machine cuts small and large panels. Each small panel takes the same amount of time, and each large panel takes the same amount of time. Cutting 5 small and 3 large panels takes 46 minutes, and cutting 2 small and 4 large panels takes 40 minutes. How many minutes does it take to cut 7 small and 7 large panels?",
+     "choices": {
+      "A": "80",
+      "B": "92",
+      "C": "46",
+      "D": "86"
+     },
+     "answer": "D",
+     "explanation": "Choice D is correct. If a small panel takes <i>s</i> minutes and a large panel takes <i>ℓ</i> minutes, then 5<i>s</i> + 3<i>ℓ</i> = 46 and 2<i>s</i> + 4<i>ℓ</i> = 40. Adding the two equations gives 7<i>s</i> + 7{ℓ} = 46 + 40 = 86. (Solving fully gives <i>s</i> = 32/7 and {ℓ} = 54/7.) Choice C is the time for the first order only. Choice A is twice the time for the second order. Choice B is twice the time for the first order."
+    },
+    {
+     "id": "math1-22",
+     "number": 22,
+     "type": "spr",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+     "difficulty": "medium",
+     "prompt": "5/(<i>x</i> − 1) + 2/(<i>x</i> − 1) = 3/2<br><br>What is the solution to the given equation?",
+     "answer": [
+      "17/3",
+      "5.666",
+      "5.667"
+     ],
+     "explanation": "The correct answer is 17/3. Combining the fractions gives 7/(<i>x</i> − 1) = 3/2, so 3(<i>x</i> − 1) = 14, <i>x</i> − 1 = 14/3, and <i>x</i> = 17/3."
+    }
+   ]
+  },
+  {
+   "section": "math",
+   "module": 2,
+   "minutes": 35,
+   "questions": [
+    {
+     "id": "math2-01",
+     "number": 1,
+     "type": "mc",
+     "domain": "Algebra",
+     "skill": "Linear functions",
+     "difficulty": "medium",
+     "prompt": "A supplier's total bill for <i>n</i> components is a linear function of <i>n</i> and includes a one-time preparation charge. The bill for 18 components is $149. Increasing the order from 18 to 27 components increases the bill by 36%. What is the preparation charge, in dollars?",
+     "choices": {
+      "A": "95.36",
+      "B": "53.64",
+      "C": "107.28",
+      "D": "41.72"
+     },
+     "answer": "D",
+     "explanation": "Choice D is correct. The increase is 0.36(149) = 53.64 dollars for 9 more components, or 5.96 dollars per component. For 18 components, the component cost is 18(5.96) = 107.28, so the preparation charge is 149 − 107.28 = 41.72. Choice B is the increase in the bill, not the preparation charge. Choice A results from subtracting the cost of only 9 components, 53.64, from 149. Choice C is the cost of the 18 components, not the preparation charge."
+    },
+    {
+     "id": "math2-02",
+     "number": 2,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear functions",
+     "difficulty": "hard",
+     "prompt": "The quadratic function <i>f</i> has its vertex at (−3, 8). The function <i>g</i> is defined by <i>g</i>(<i>x</i>) = 2<i>f</i>(<i>x</i> + 5) − 7. The two zeros of <i>g</i> are 6 units apart. What is the value of <i>f</i>(0)?",
+     "choices": {
+      "A": "8",
+      "B": "7/2",
+      "C": "−1/2",
+      "D": "25/2"
+     },
+     "answer": "B",
+     "explanation": "Choice B is correct. Write <i>f</i>(<i>x</i>) = <i>a</i>(<i>x</i> + 3)² + 8. Then <i>g</i>(<i>x</i>) = 2<i>a</i>(<i>x</i> + 8)² + 9. The zeros are 3 units on either side of <i>x</i> = −8, so 2<i>a</i>(9) + 9 = 0 and <i>a</i> = −1/2. Then <i>f</i>(0) = −(1/2)(9) + 8 = 7/2. Choice C is the value of <i>a</i>, not <i>f</i>(0). Choice A is the <i>y</i>-coordinate of the vertex of <i>f</i>. Choice D results from using <i>a</i> = 1/2 instead of −1/2."
+    },
+    {
+     "id": "math2-03",
+     "number": 3,
+     "type": "mc",
+     "domain": "Problem-Solving and Data Analysis",
+     "skill": "Two-variable data: models and scatterplots",
+     "difficulty": "medium",
+     "prompt": "The scatterplot shows five observations and the line <i>y</i> = 1.5<i>x</i> + 10, which a researcher uses to predict <i>y</i> from <i>x</i>. The observations at <i>x</i> = 20 and <i>x</i> = 40 are removed. What is the mean residual (observed minus predicted) of the remaining three observations?",
+     "choices": {
+      "A": "−5/3",
+      "B": "5/3",
+      "C": "5",
+      "D": "2/5"
+     },
+     "answer": "B",
+     "explanation": "Choice B is correct. The remaining observations are (10, 30), (30, 60), and (50, 80). The line predicts 25, 55, and 85, so the residuals are 5, 5, and −5. Their mean is 5/3. Choice A uses predicted minus observed. Choice D is the mean residual of all five observations. Choice C is the residual of a single observation, such as (10, 30).",
+     "figure": "<svg viewBox=\"0 0 340 320\" role=\"img\" aria-label=\"Scatterplot with points (10, 30), (20, 35), (30, 60), (40, 72), (50, 80) and the line y = 1.5x + 10.\" style=\"max-width:380px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit\"><line x1=\"52.0\" y1=\"14\" x2=\"52.0\" y2=\"274\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"52.0\" y=\"289.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">0</text><line x1=\"97.7\" y1=\"14\" x2=\"97.7\" y2=\"274\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"97.7\" y=\"289.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">10</text><line x1=\"143.3\" y1=\"14\" x2=\"143.3\" y2=\"274\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"143.3\" y=\"289.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">20</text><line x1=\"189.0\" y1=\"14\" x2=\"189.0\" y2=\"274\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"189.0\" y=\"289.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">30</text><line x1=\"234.7\" y1=\"14\" x2=\"234.7\" y2=\"274\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"234.7\" y=\"289.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">40</text><line x1=\"280.3\" y1=\"14\" x2=\"280.3\" y2=\"274\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"280.3\" y=\"289.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">50</text><line x1=\"326.0\" y1=\"14\" x2=\"326.0\" y2=\"274\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"326.0\" y=\"289.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">60</text><line x1=\"52\" y1=\"274.0\" x2=\"326\" y2=\"274.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46.0\" y=\"277.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">0</text><line x1=\"52\" y1=\"248.0\" x2=\"326\" y2=\"248.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46.0\" y=\"251.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">10</text><line x1=\"52\" y1=\"222.0\" x2=\"326\" y2=\"222.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46.0\" y=\"225.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">20</text><line x1=\"52\" y1=\"196.0\" x2=\"326\" y2=\"196.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46.0\" y=\"199.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">30</text><line x1=\"52\" y1=\"170.0\" x2=\"326\" y2=\"170.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46.0\" y=\"173.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">40</text><line x1=\"52\" y1=\"144.0\" x2=\"326\" y2=\"144.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46.0\" y=\"147.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">50</text><line x1=\"52\" y1=\"118.0\" x2=\"326\" y2=\"118.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46.0\" y=\"121.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">60</text><line x1=\"52\" y1=\"92.0\" x2=\"326\" y2=\"92.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46.0\" y=\"95.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">70</text><line x1=\"52\" y1=\"66.0\" x2=\"326\" y2=\"66.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46.0\" y=\"69.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">80</text><line x1=\"52\" y1=\"40.0\" x2=\"326\" y2=\"40.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46.0\" y=\"43.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">90</text><line x1=\"52\" y1=\"14.0\" x2=\"326\" y2=\"14.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46.0\" y=\"17.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">100</text><line x1=\"52\" y1=\"274\" x2=\"326\" y2=\"274\" stroke=\"currentColor\" stroke-width=\"1.3\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"274\" stroke=\"currentColor\" stroke-width=\"1.3\"/><line x1=\"52.0\" y1=\"248.0\" x2=\"326.0\" y2=\"14.0\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"97.7\" cy=\"196.0\" r=\"3.4\" fill=\"currentColor\"/><circle cx=\"143.3\" cy=\"183.0\" r=\"3.4\" fill=\"currentColor\"/><circle cx=\"189.0\" cy=\"118.0\" r=\"3.4\" fill=\"currentColor\"/><circle cx=\"234.7\" cy=\"86.8\" r=\"3.4\" fill=\"currentColor\"/><circle cx=\"280.3\" cy=\"66.0\" r=\"3.4\" fill=\"currentColor\"/><text x=\"189.0\" y=\"314\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">x</text><text transform=\"translate(13 144.0) rotate(-90)\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">y</text></svg>"
+    },
+    {
+     "id": "math2-04",
+     "number": 4,
+     "type": "mc",
+     "domain": "Geometry and Trigonometry",
+     "skill": "Circles",
+     "difficulty": "hard",
+     "prompt": "In the <i>xy</i>-plane, the graph of <i>x</i>² − 12<i>x</i> + <i>y</i>² + 4<i>y</i> + <i>c</i> = 0, where <i>c</i> is a constant, is a circle that is tangent to the <i>y</i>-axis. What is the value of <i>c</i>?",
+     "choices": {
+      "A": "34",
+      "B": "36",
+      "C": "76",
+      "D": "4"
+     },
+     "answer": "D",
+     "explanation": "Choice D is correct. Completing the squares gives (<i>x</i> − 6)² + (<i>y</i> + 2)² = 40 − <i>c</i>. The center is (6, −2), and a circle tangent to the <i>y</i>-axis has radius equal to the center's distance from that axis, 6. So 40 − <i>c</i> = 36 and <i>c</i> = 4. Choice A results from setting 40 − <i>c</i> equal to the radius, 6, instead of its square. Choice B results from making the circle tangent to the <i>x</i>-axis, with radius 2. Choice C results from adding 36 to 40 instead of subtracting."
+    },
+    {
+     "id": "math2-05",
+     "number": 5,
+     "type": "mc",
+     "domain": "Algebra",
+     "skill": "Systems of two linear equations in two variables",
+     "difficulty": "medium",
+     "prompt": "Two batches of a pigment mixture cost $116 and $100. The first batch contains 7 units of pigment U and 4 units of pigment V, and the second contains 3 units of U and 8 units of V. Each pigment has a fixed cost per unit. What is the cost, in dollars, of a batch containing 11 units of U and 12 units of V?",
+     "choices": {
+      "A": "216",
+      "B": "232",
+      "C": "228",
+      "D": "12"
+     },
+     "answer": "C",
+     "explanation": "Choice C is correct. Doubling the first equation gives 14<i>u</i> + 8<i>v</i> = 232; subtracting 3<i>u</i> + 8<i>v</i> = 100 gives 11<i>u</i> = 132, so <i>u</i> = 12, and then <i>v</i> = 8. The cost is 11(12) + 12(8) = 228. Choice D is the cost of one unit of pigment U. Choice A is the sum of the two batch costs, which would be correct only for 10 units of U and 12 of V. Choice B is twice the cost of the first batch."
+    },
+    {
+     "id": "math2-06",
+     "number": 6,
+     "type": "spr",
+     "domain": "Advanced Math",
+     "skill": "Equivalent expressions",
+     "difficulty": "medium",
+     "prompt": "For all <i>x</i> ≠ −4, (<i>x</i>² + <i>p</i><i>x</i> + <i>q</i>)/(<i>x</i> + 4) = <i>x</i> − 3 + 10/(<i>x</i> + 4), where <i>p</i> and <i>q</i> are constants. What is the value of <i>pq</i>?",
+     "answer": [
+      "-2"
+     ],
+     "explanation": "The correct answer is −2. Multiplying both sides by <i>x</i> + 4 gives <i>x</i>² + <i>p</i><i>x</i> + <i>q</i> = (<i>x</i> − 3)(<i>x</i> + 4) + 10 = <i>x</i>² + <i>x</i> − 2. So <i>p</i> = 1, <i>q</i> = −2, and <i>pq</i> = −2."
+    },
+    {
+     "id": "math2-07",
+     "number": 7,
+     "type": "mc",
+     "domain": "Algebra",
+     "skill": "Linear inequalities in one or two variables",
+     "difficulty": "hard",
+     "prompt": "For positive constants <i>a</i> and <i>b</i>, the solution set of <i>a</i><i>x</i> − 12 ≤ 5<i>x</i> + <i>b</i> is <i>x</i> ≥ −6, and the solution set of 2<i>a</i><i>x</i> + <i>b</i> < 22 is <i>x</i> < 4. What is the value of <i>a</i> + <i>b</i>?",
+     "choices": {
+      "A": "2",
+      "B": "6",
+      "C": "8",
+      "D": "12"
+     },
+     "answer": "C",
+     "explanation": "Choice C is correct. The first inequality is (<i>a</i> − 5)<i>x</i> ≤ <i>b</i> + 12; since its solution is <i>x</i> ≥ −6, <i>a</i> − 5 < 0 and (<i>b</i> + 12)/(<i>a</i> − 5) = −6, so <i>b</i> = 18 − 6<i>a</i>. The second gives (22 − <i>b</i>)/(2<i>a</i>) = 4, so <i>b</i> = 22 − 8<i>a</i>. Then 18 − 6<i>a</i> = 22 − 8<i>a</i>, so <i>a</i> = 2, <i>b</i> = 6, and <i>a</i> + <i>b</i> = 8. Choice A is the value of <i>a</i>. Choice B is the value of <i>b</i>. Choice D is the product <i>ab</i>, not the sum."
+    },
+    {
+     "id": "math2-08",
+     "number": 8,
+     "type": "mc",
+     "domain": "Problem-Solving and Data Analysis",
+     "skill": "Probability and conditional probability",
+     "difficulty": "medium",
+     "prompt": "The table shows test results for a sample of type S and type T components. A new sample has the same number of type S components as the original sample and twice as many type T components. If each type passes at the same rate as in the original sample, what fraction of the new sample is expected to pass?",
+     "choices": {
+      "A": "24/35",
+      "B": "4/5",
+      "C": "3/5",
+      "D": "7/10"
+     },
+     "answer": "A",
+     "explanation": "Choice A is correct. Type S passes at 48/60 = 0.8 and type T at 24/40 = 0.6. The new sample has 60 type S and 80 type T components, so 0.8(60) + 0.6(80) = 96 of 140 are expected to pass: 96/140 = 24/35. Choice C is the pass rate of type T alone. Choice D is the pass rate of the original sample, which does not account for the extra type T components. Choice B is the pass rate of type S alone.",
+     "table": {
+      "title": "Component Test Results",
+      "headers": [
+       "Type",
+       "Passed",
+       "Failed",
+       "Total"
+      ],
+      "rows": [
+       [
+        "S",
+        "48",
+        "12",
+        "60"
+       ],
+       [
+        "T",
+        "24",
+        "16",
+        "40"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "math2-09",
+     "number": 9,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear functions",
+     "difficulty": "medium",
+     "prompt": "The functions <i>f</i>(<i>x</i>) = <i>c</i> · 2<sup><i>x</i>/3</sup> and <i>g</i>(<i>x</i>) = <i>d</i> · 4<sup><i>x</i>/3</sup>, where <i>c</i> and <i>d</i> are positive constants, satisfy <i>f</i>(6) = <i>g</i>(6). What is the value of <i>f</i>(−3)/<i>g</i>(−3)?",
+     "choices": {
+      "A": "4",
+      "B": "2",
+      "C": "1/8",
+      "D": "8"
+     },
+     "answer": "D",
+     "explanation": "Choice D is correct. <i>f</i>(6) = 4<i>c</i> and <i>g</i>(6) = 16<i>d</i>, so <i>c</i> = 4<i>d</i>. Then <i>f</i>(−3)/<i>g</i>(−3) = (<i>c</i>/2)/(<i>d</i>/4) = 2<i>c</i>/<i>d</i> = 8. Choice C is the reciprocal of the correct ratio. Choice B leaves out the factor <i>c</i>/<i>d</i> = 4. Choice A is <i>c</i>/<i>d</i> alone, leaving out the ratio of the powers."
+    },
+    {
+     "id": "math2-10",
+     "number": 10,
+     "type": "spr",
+     "domain": "Algebra",
+     "skill": "Linear functions",
+     "difficulty": "hard",
+     "prompt": "A device reports a value <i>r</i> that is a linear function of the actual value <i>t</i>. When <i>t</i> = 20, <i>r</i> = 17, and when <i>t</i> = 50, <i>r</i> = 53. The absolute difference between <i>r</i> and <i>t</i> must be at most 2. The actual values <i>t</i> that meet this requirement form an interval. What is the length of the interval?",
+     "answer": [
+      "20"
+     ],
+     "explanation": "The correct answer is 20. The slope is (53 − 17)/(50 − 20) = 1.2, so <i>r</i> = 1.2<i>t</i> − 7 and <i>r</i> − <i>t</i> = 0.2<i>t</i> − 7. The condition |0.2<i>t</i> − 7| ≤ 2 gives 5 ≤ 0.2<i>t</i> ≤ 9, or 25 ≤ <i>t</i> ≤ 45, an interval of length 20."
+    },
+    {
+     "id": "math2-11",
+     "number": 11,
+     "type": "mc",
+     "domain": "Geometry and Trigonometry",
+     "skill": "Right triangles and trigonometry",
+     "difficulty": "hard",
+     "prompt": "In right triangle <i>ABC</i>, angle <i>B</i> is a right angle and tan <i>A</i> = 5/12. A second triangle is similar to triangle <i>ABC</i>. The area of the second triangle, in square units, is 3 times its perimeter, in units. What is the length of the hypotenuse of the second triangle?",
+     "choices": {
+      "A": "39",
+      "B": "117",
+      "C": "36",
+      "D": "13"
+     },
+     "answer": "A",
+     "explanation": "Choice A is correct. The sides of the second triangle are 5<i>k</i>, 12<i>k</i>, and 13<i>k</i>. Its area is 30<i>k</i>² and its perimeter is 30<i>k</i>, so 30<i>k</i>² = 90<i>k</i> and <i>k</i> = 3. The hypotenuse is 13(3) = 39. Choice D is the hypotenuse when <i>k</i> = 1. Choice C is the longer leg, 12(3). Choice B results from multiplying 13 by <i>k</i>² = 9 instead of <i>k</i> = 3.",
+     "figure": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Right triangle ABC with the right angle at B.\" style=\"max-width:330px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit\"><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"><path d=\"M40 170 L280 40 L280 170 Z\"/><path d=\"M267 170 V157 H280\"/></g><g fill=\"currentColor\" font-size=\"13\"><text x=\"24\" y=\"175\">A</text><text x=\"286\" y=\"40\">C</text><text x=\"286\" y=\"182\">B</text></g></svg>"
+    },
+    {
+     "id": "math2-12",
+     "number": 12,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear functions",
+     "difficulty": "hard",
+     "prompt": "The quadratic function <i>f</i>(<i>x</i>) = <i>a</i><i>x</i>² + <i>b</i><i>x</i> + <i>c</i> has an average rate of change of 14 over the interval 1 ≤ <i>x</i> ≤ 4 and an average rate of change of 32 over the interval 4 ≤ <i>x</i> ≤ 7. If <i>f</i>(1) = 5, what is the value of <i>f</i>(0)?",
+     "choices": {
+      "A": "3",
+      "B": "1",
+      "C": "−1",
+      "D": "7"
+     },
+     "answer": "A",
+     "explanation": "Choice A is correct. For a quadratic, the average rate of change from <i>m</i> to <i>n</i> is <i>a</i>(<i>m</i> + <i>n</i>) + <i>b</i>. So 5<i>a</i> + <i>b</i> = 14 and 11<i>a</i> + <i>b</i> = 32, giving <i>a</i> = 3 and <i>b</i> = −1. Then <i>f</i>(1) = 3 − 1 + <i>c</i> = 5, so <i>c</i> = 3, and <i>f</i>(0) = <i>c</i> = 3. Choice C is the value of <i>b</i>. Choice B results from using <i>b</i> = 1 instead of −1. Choice D results from adding <i>a</i> + <i>b</i> = 2 to <i>f</i>(1) instead of subtracting it."
+    },
+    {
+     "id": "math2-13",
+     "number": 13,
+     "type": "mc",
+     "domain": "Algebra",
+     "skill": "Linear equations in two variables",
+     "difficulty": "hard",
+     "prompt": "A device measures a constant quantity <i>t</i>. Setting P reports <i>t</i> + 6, and setting Q reports <i>t</i> − 9. In a first batch of 40 measurements, the mean reported value is 31. A second batch of 60 measurements uses setting Q twice as many times as the first batch did, and its mean reported value is 29. What is the value of <i>t</i>?",
+     "choices": {
+      "A": "16",
+      "B": "37",
+      "C": "25",
+      "D": "31"
+     },
+     "answer": "D",
+     "explanation": "Choice D is correct. Let <i>q</i> be the number of Q measurements in the first batch. Then 40<i>t</i> + 6(40 − <i>q</i>) − 9<i>q</i> = 1,240, so 40<i>t</i> − 15<i>q</i> = 1,000, and 60<i>t</i> + 6(60 − 2<i>q</i>) − 9(2<i>q</i>) = 1,740, so 60<i>t</i> − 30<i>q</i> = 1,380. Doubling the first equation and subtracting the second gives 20<i>t</i> = 620, so <i>t</i> = 31. Choice A is the number of Q measurements in the first batch. Choice C results from subtracting 6 from the first batch's mean, as if every measurement had used setting P. Choice B is the value setting P reports when <i>t</i> = 31."
+    },
+    {
+     "id": "math2-14",
+     "number": 14,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear functions",
+     "difficulty": "hard",
+     "prompt": "The graph of <i>f</i>(<i>x</i>) = (<i>x</i> − 1)² − 4 is shown. The graph of <i>g</i>(<i>x</i>) = <i>f</i>(<i>x</i> − <i>h</i>) + <i>k</i>, where <i>h</i> > 0, has its vertex at a <i>y</i>-coordinate of −13 and intersects the graph of <i>f</i> at <i>x</i> = −3. What is the value of <i>h</i>?",
+     "choices": {
+      "A": "9",
+      "B": "3",
+      "C": "5",
+      "D": "1"
+     },
+     "answer": "D",
+     "explanation": "Choice D is correct. The vertex of <i>g</i> is 9 units lower than that of <i>f</i>, so <i>k</i> = −9. Since <i>f</i>(−3) = 12, <i>g</i>(−3) = (−3 − <i>h</i> − 1)² − 4 − 9 = 12, so (<i>h</i> + 4)² = 25. With <i>h</i> > 0, <i>h</i> + 4 = 5 and <i>h</i> = 1. Choice B is the positive zero of <i>f</i>. Choice C is the value of <i>h</i> + 4. Choice A is the absolute value of the rejected solution, <i>h</i> = −9.",
+     "figure": "<svg viewBox=\"0 0 340 320\" role=\"img\" aria-label=\"Graph of an upward-opening parabola with vertex (1, −4) crossing the x-axis at −1 and 3.\" style=\"max-width:380px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit\"><line x1=\"24.0\" y1=\"14\" x2=\"24.0\" y2=\"296\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"24.0\" y=\"253.6\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">-5</text><line x1=\"49.2\" y1=\"14\" x2=\"49.2\" y2=\"296\" stroke=\"currentColor\" stroke-opacity=\".15\"/><line x1=\"74.3\" y1=\"14\" x2=\"74.3\" y2=\"296\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"74.3\" y=\"253.6\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">-3</text><line x1=\"99.5\" y1=\"14\" x2=\"99.5\" y2=\"296\" stroke=\"currentColor\" stroke-opacity=\".15\"/><line x1=\"124.7\" y1=\"14\" x2=\"124.7\" y2=\"296\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"124.7\" y=\"253.6\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">-1</text><line x1=\"149.8\" y1=\"14\" x2=\"149.8\" y2=\"296\" stroke=\"currentColor\" stroke-opacity=\".15\"/><line x1=\"175.0\" y1=\"14\" x2=\"175.0\" y2=\"296\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"175.0\" y=\"253.6\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">1</text><line x1=\"200.2\" y1=\"14\" x2=\"200.2\" y2=\"296\" stroke=\"currentColor\" stroke-opacity=\".15\"/><line x1=\"225.3\" y1=\"14\" x2=\"225.3\" y2=\"296\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"225.3\" y=\"253.6\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">3</text><line x1=\"250.5\" y1=\"14\" x2=\"250.5\" y2=\"296\" stroke=\"currentColor\" stroke-opacity=\".15\"/><line x1=\"275.7\" y1=\"14\" x2=\"275.7\" y2=\"296\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"275.7\" y=\"253.6\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">5</text><line x1=\"300.8\" y1=\"14\" x2=\"300.8\" y2=\"296\" stroke=\"currentColor\" stroke-opacity=\".15\"/><line x1=\"326.0\" y1=\"14\" x2=\"326.0\" y2=\"296\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"326.0\" y=\"253.6\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">7</text><line x1=\"24\" y1=\"296.0\" x2=\"326\" y2=\"296.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"144.8\" y=\"299.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">-5</text><line x1=\"24\" y1=\"239.6\" x2=\"326\" y2=\"239.6\" stroke=\"currentColor\" stroke-opacity=\".15\"/><line x1=\"24\" y1=\"183.2\" x2=\"326\" y2=\"183.2\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"144.8\" y=\"186.7\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">5</text><line x1=\"24\" y1=\"126.8\" x2=\"326\" y2=\"126.8\" stroke=\"currentColor\" stroke-opacity=\".15\"/><line x1=\"24\" y1=\"70.4\" x2=\"326\" y2=\"70.4\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"144.8\" y=\"73.9\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">15</text><line x1=\"24\" y1=\"14.0\" x2=\"326\" y2=\"14.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><line x1=\"24\" y1=\"239.6\" x2=\"326\" y2=\"239.6\" stroke=\"currentColor\" stroke-width=\"1.3\"/><line x1=\"149.8\" y1=\"14\" x2=\"149.8\" y2=\"296\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"324\" y=\"233.6\" font-size=\"12\" font-style=\"italic\" text-anchor=\"end\" fill=\"currentColor\">x</text><text x=\"155.8\" y=\"24\" font-size=\"12\" font-style=\"italic\" fill=\"currentColor\">y</text><text x=\"144.8\" y=\"253.6\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">O</text><polyline points=\"59.2,46.0 61.2,53.9 63.1,61.7 65.0,69.3 67.0,76.8 68.9,84.2 70.8,91.4 72.7,98.5 74.7,105.4 76.6,112.3 78.5,119.0 80.5,125.5 82.4,132.0 84.3,138.3 86.2,144.4 88.2,150.5 90.1,156.4 92.0,162.1 94.0,167.8 95.9,173.3 97.8,178.6 99.8,183.9 101.7,189.0 103.6,194.0 105.5,198.8 107.5,203.5 109.4,208.1 111.3,212.5 113.3,216.8 115.2,221.0 117.1,225.0 119.0,229.0 121.0,232.7 122.9,236.4 124.8,239.9 126.8,243.3 128.7,246.5 130.6,249.6 132.6,252.6 134.5,255.5 136.4,258.2 138.3,260.8 140.3,263.2 142.2,265.6 144.1,267.7 146.1,269.8 148.0,271.7 149.9,273.5 151.8,275.2 153.8,276.7 155.7,278.1 157.6,279.3 159.6,280.5 161.5,281.5 163.4,282.3 165.4,283.1 167.3,283.7 169.2,284.1 171.1,284.5 173.1,284.7 175.0,284.7 176.9,284.7 178.9,284.5 180.8,284.1 182.7,283.7 184.6,283.1 186.6,282.3 188.5,281.5 190.4,280.5 192.4,279.3 194.3,278.1 196.2,276.7 198.2,275.2 200.1,273.5 202.0,271.7 203.9,269.8 205.9,267.7 207.8,265.6 209.7,263.2 211.7,260.8 213.6,258.2 215.5,255.5 217.4,252.6 219.4,249.6 221.3,246.5 223.2,243.3 225.2,239.9 227.1,236.4 229.0,232.7 231.0,229.0 232.9,225.0 234.8,221.0 236.7,216.8 238.7,212.5 240.6,208.1 242.5,203.5 244.5,198.8 246.4,194.0 248.3,189.0 250.2,183.9 252.2,178.6 254.1,173.3 256.0,167.8 258.0,162.1 259.9,156.4 261.8,150.5 263.8,144.4 265.7,138.3 267.6,132.0 269.5,125.5 271.5,119.0 273.4,112.3 275.3,105.4 277.3,98.5 279.2,91.4 281.1,84.2 283.0,76.8 285.0,69.3 286.9,61.7 288.8,53.9 290.8,46.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/></svg>"
+    },
+    {
+     "id": "math2-15",
+     "number": 15,
+     "type": "spr",
+     "domain": "Problem-Solving and Data Analysis",
+     "skill": "Percentages",
+     "difficulty": "hard",
+     "prompt": "A plant processes material in batches. For every 2 batches that yield compound X, it processes 1 batch that yields compound Y. The graph shows the amount recovered from one batch of each type by the standard process and by a revised process. If the plant switches from the standard process to the revised process and keeps the same mix of batches, its total recovery increases by what fraction of its total recovery under the standard process?",
+     "answer": [
+      "2/5",
+      ".4"
+     ],
+     "explanation": "The correct answer is 2/5. Under the standard process, every 3 batches recover 2(35) + 80 = 150 units. Under the revised process they recover 2(65) + 80 = 210 units. The increase is 60/150 = 2/5.",
+     "figure": "<svg viewBox=\"0 0 360 270\" role=\"img\" aria-label=\"Grouped bar graph of recovery per batch. Compound X: standard 35, revised 65. Compound Y: standard 80, revised 80.\" style=\"max-width:400px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit\"><line x1=\"52\" y1=\"224.0\" x2=\"346\" y2=\"224.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46\" y=\"227.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">0</text><line x1=\"52\" y1=\"204.6\" x2=\"346\" y2=\"204.6\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46\" y=\"208.1\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">10</text><line x1=\"52\" y1=\"185.2\" x2=\"346\" y2=\"185.2\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46\" y=\"188.7\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">20</text><line x1=\"52\" y1=\"165.8\" x2=\"346\" y2=\"165.8\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46\" y=\"169.3\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">30</text><line x1=\"52\" y1=\"146.4\" x2=\"346\" y2=\"146.4\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46\" y=\"149.9\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">40</text><line x1=\"52\" y1=\"127.0\" x2=\"346\" y2=\"127.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46\" y=\"130.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">50</text><line x1=\"52\" y1=\"107.6\" x2=\"346\" y2=\"107.6\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46\" y=\"111.1\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">60</text><line x1=\"52\" y1=\"88.2\" x2=\"346\" y2=\"88.2\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46\" y=\"91.7\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">70</text><line x1=\"52\" y1=\"68.8\" x2=\"346\" y2=\"68.8\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46\" y=\"72.3\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">80</text><line x1=\"52\" y1=\"49.4\" x2=\"346\" y2=\"49.4\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46\" y=\"52.9\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">90</text><line x1=\"52\" y1=\"30.0\" x2=\"346\" y2=\"30.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46\" y=\"33.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">100</text><rect x=\"74.0\" y=\"156.1\" width=\"49.4\" height=\"67.9\" fill=\"currentColor\" fill-opacity=\".2\" stroke=\"currentColor\"/><rect x=\"125.5\" y=\"97.9\" width=\"49.4\" height=\"126.1\" fill=\"currentColor\" fill-opacity=\".7\" stroke=\"currentColor\"/><text x=\"125.5\" y=\"239\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">Compound X</text><rect x=\"221.1\" y=\"68.8\" width=\"49.4\" height=\"155.2\" fill=\"currentColor\" fill-opacity=\".2\" stroke=\"currentColor\"/><rect x=\"272.5\" y=\"68.8\" width=\"49.4\" height=\"155.2\" fill=\"currentColor\" fill-opacity=\".7\" stroke=\"currentColor\"/><text x=\"272.5\" y=\"239\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">Compound Y</text><rect x=\"60\" y=\"8\" width=\"12\" height=\"12\" fill=\"currentColor\" fill-opacity=\".2\" stroke=\"currentColor\"/><text x=\"77\" y=\"18\" font-size=\"11\" fill=\"currentColor\">Standard</text><rect x=\"140\" y=\"8\" width=\"12\" height=\"12\" fill=\"currentColor\" fill-opacity=\".7\" stroke=\"currentColor\"/><text x=\"157\" y=\"18\" font-size=\"11\" fill=\"currentColor\">Revised</text><line x1=\"52\" y1=\"224\" x2=\"346\" y2=\"224\" stroke=\"currentColor\" stroke-width=\"1.3\"/><line x1=\"52\" y1=\"30\" x2=\"52\" y2=\"224\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"199.0\" y=\"264\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Batch type</text><text transform=\"translate(13 127.0) rotate(-90)\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Recovery per batch (units)</text></svg>"
+    },
+    {
+     "id": "math2-16",
+     "number": 16,
+     "type": "mc",
+     "domain": "Algebra",
+     "skill": "Linear functions",
+     "difficulty": "medium",
+     "prompt": "The lines <i>y</i> = <i>a</i><i>x</i> + <i>b</i> and <i>y</i> = <i>b</i><i>x</i> + <i>a</i> intersect at (1, 6), where <i>a</i> and <i>b</i> are constants. The line <i>y</i> = <i>a</i><i>x</i> + <i>b</i> passes through (3, −10). At what <i>x</i>-coordinate does the line <i>y</i> = <i>b</i><i>x</i> + <i>a</i> intersect the line <i>y</i> = 3<i>x</i> − 12?",
+     "choices": {
+      "A": "4/11",
+      "B": "−4/11",
+      "C": "14",
+      "D": "−8"
+     },
+     "answer": "B",
+     "explanation": "Choice B is correct. From (1, 6), <i>a</i> + <i>b</i> = 6, and from (3, −10), 3<i>a</i> + <i>b</i> = −10, so <i>a</i> = −8 and <i>b</i> = 14. Setting 14<i>x</i> − 8 = 3<i>x</i> − 12 gives 11<i>x</i> = −4, so <i>x</i> = −4/11. Choice D is the value of <i>a</i>. Choice A results from a sign error when solving 11<i>x</i> = −4. Choice C is the value of <i>b</i>."
+    },
+    {
+     "id": "math2-17",
+     "number": 17,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear functions",
+     "difficulty": "medium",
+     "prompt": "The polynomial <i>P</i> is defined by <i>P</i>(<i>x</i>) = (<i>x</i> − 2)(<i>x</i> + 5)(<i>x</i> − <i>k</i>) + <i>r</i>, where <i>k</i> and <i>r</i> are constants. If <i>P</i>(2) = 18 and <i>P</i>(1) = −12, what is the value of <i>P</i>(−1)?",
+     "choices": {
+      "A": "−18",
+      "B": "−4",
+      "C": "54",
+      "D": "−36"
+     },
+     "answer": "A",
+     "explanation": "Choice A is correct. <i>P</i>(2) = <i>r</i> = 18. Then <i>P</i>(1) = (−1)(6)(1 − <i>k</i>) + 18 = −12, so 1 − <i>k</i> = 5 and <i>k</i> = −4. So <i>P</i>(−1) = (−3)(4)(3) + 18 = −18. Choice D leaves out the constant <i>r</i>. Choice B is the value of <i>k</i>. Choice C results from a sign error in the product (−3)(4)(3), which gives 36 + 18."
+    },
+    {
+     "id": "math2-18",
+     "number": 18,
+     "type": "mc",
+     "domain": "Geometry and Trigonometry",
+     "skill": "Circles",
+     "difficulty": "hard",
+     "prompt": "In the figure, <i>O</i> is the center of the circle, the shaded sector <i>AOB</i> has a central angle of 108°, and its area is 48π square units. Point <i>C</i> lies on the circle outside the sector. What is the product of the radius of the circle and the measure, in degrees, of angle <i>ACB</i>?",
+     "choices": {
+      "A": "216",
+      "B": "216√10",
+      "C": "54√10",
+      "D": "432√10"
+     },
+     "answer": "B",
+     "explanation": "Choice B is correct. The sector is 108/360 = 0.3 of the circle, so 0.3π<i>r</i>² = 48π, <i>r</i>² = 160, and <i>r</i> = 4√10. Inscribed angle <i>ACB</i> is half the central angle, 54°. The product is 54(4√10) = 216√10. Choice C uses √10 instead of the radius 4√10. Choice A uses 4 instead of the radius 4√10. Choice D uses the central angle, 108°, instead of the inscribed angle.",
+     "figure": "<svg viewBox=\"0 0 300 225\" role=\"img\" aria-label=\"Circle with center O. Shaded sector AOB has a central angle of 108 degrees. Point C is on the circle opposite the sector, with chords CA and CB.\" style=\"max-width:300px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit\"><path d=\"M150 110 L200.0 41.2 A85 85 0 0 1 200.0 178.8 Z\" fill=\"currentColor\" fill-opacity=\".15\" stroke=\"currentColor\" stroke-width=\"1.3\"/><circle cx=\"150\" cy=\"110\" r=\"85\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"65.0\" y1=\"110.0\" x2=\"200.0\" y2=\"41.2\" stroke=\"currentColor\" stroke-width=\"1.3\"/><line x1=\"65.0\" y1=\"110.0\" x2=\"200.0\" y2=\"178.8\" stroke=\"currentColor\" stroke-width=\"1.3\"/><circle cx=\"150\" cy=\"110\" r=\"2.8\" fill=\"currentColor\"/><g fill=\"currentColor\" font-size=\"13\"><text x=\"134\" y=\"115\">O</text><text x=\"205.0\" y=\"37.2\">A</text><text x=\"205.0\" y=\"190.8\">B</text><text x=\"49.0\" y=\"115.0\">C</text><text x=\"172\" y=\"115\" font-size=\"12\">108°</text></g></svg>"
+    },
+    {
+     "id": "math2-19",
+     "number": 19,
+     "type": "spr",
+     "domain": "Algebra",
+     "skill": "Linear inequalities in one or two variables",
+     "difficulty": "hard",
+     "prompt": "A fabrication shop must make exactly 48 pieces using methods A and B. Each piece made by method A uses 3 minutes and 4 grams of material, and each piece made by method B uses 7 minutes and 2 grams. The shop has at most 120 grams of material and at most <i>T</i> minutes of machine time. Exactly four numbers of method-B pieces satisfy both limits. What is the least possible integer value of <i>T</i>?",
+     "answer": [
+      "300"
+     ],
+     "explanation": "The correct answer is 300. With <i>b</i> pieces by method B, the material limit is 4(48 − <i>b</i>) + 2<i>b</i> ≤ 120, so <i>b</i> ≥ 36. The time is 3(48 − <i>b</i>) + 7<i>b</i> = 144 + 4<i>b</i> ≤ <i>T</i>. Exactly four values means <i>b</i> = 36, 37, 38, 39 must work, so 144 + 4(39) = 300 ≤ <i>T</i>, and <i>b</i> = 40 must not (304 > <i>T</i>). The least <i>T</i> is 300."
+    },
+    {
+     "id": "math2-20",
+     "number": 20,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+     "difficulty": "hard",
+     "prompt": "The graphs of <i>y</i> = <i>x</i>² − 8<i>x</i> + 22 and <i>y</i> = <i>m</i><i>x</i> + 6, where <i>m</i> > 0, intersect at two points whose <i>x</i>-coordinates differ by 6. What is the value of <i>m</i>?",
+     "choices": {
+      "A": "6",
+      "B": "18",
+      "C": "2",
+      "D": "10"
+     },
+     "answer": "C",
+     "explanation": "Choice C is correct. Setting the equations equal gives <i>x</i>² − (8 + <i>m</i>)<i>x</i> + 16 = 0. The difference between the roots is √((8 + <i>m</i>)² − 64) = 6, so (8 + <i>m</i>)² = 100 and 8 + <i>m</i> = 10. So <i>m</i> = 2. Choice A is the difference between the <i>x</i>-coordinates. Choice D is the value of 8 + <i>m</i>. Choice B results from setting <i>m</i> − 8, instead of 8 + <i>m</i>, equal to 10."
+    },
+    {
+     "id": "math2-21",
+     "number": 21,
+     "type": "mc",
+     "domain": "Algebra",
+     "skill": "Systems of two linear equations in two variables",
+     "difficulty": "medium",
+     "prompt": "Filling 4 small cylinders and 3 large cylinders takes a machine 30 seconds, and filling 7 small and 6 large cylinders takes 54 seconds. Each small cylinder holds 21 milliliters and each large cylinder holds 32 milliliters. How much greater, in milliliters per second, is the machine's filling rate for a large cylinder than for a small cylinder?",
+     "choices": {
+      "A": "3.5",
+      "B": "12.5",
+      "C": "16",
+      "D": "4"
+     },
+     "answer": "B",
+     "explanation": "Choice B is correct. Doubling the first equation gives 8<i>s</i> + 6<i>ℓ</i> = 60; subtracting 7<i>s</i> + 6<i>ℓ</i> = 54 gives <i>s</i> = 6 seconds, and then <i>ℓ</i> = 2 seconds. The rates are 21/6 = 3.5 and 32/2 = 16 milliliters per second, a difference of 12.5. Choice A is the rate for a small cylinder. Choice D is the difference between the filling times, in seconds. Choice C is the rate for a large cylinder."
+    },
+    {
+     "id": "math2-22",
+     "number": 22,
+     "type": "spr",
+     "domain": "Geometry and Trigonometry",
+     "skill": "Area and volume",
+     "difficulty": "hard",
+     "prompt": "A rectangular display panel has a perimeter of 92 centimeters. A margin 3 centimeters wide runs along every edge, and the rectangle inside the margin has an area of 264 square centimeters. What is the positive difference, in centimeters, between the length and the width of the panel?",
+     "answer": [
+      "10"
+     ],
+     "explanation": "The correct answer is 10. Let the panel be <i>L</i> by <i>W</i>, so <i>L</i> + <i>W</i> = 46. The inner rectangle is (<i>L</i> − 6) by (<i>W</i> − 6), so <i>LW</i> − 6(46) + 36 = 264 and <i>LW</i> = 504. Then (<i>L</i> − <i>W</i>)² = 46² − 4(504) = 100, so the difference is 10."
+    }
+   ]
+  }
+ ]
+}
