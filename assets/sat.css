@@ -318,7 +318,7 @@
   --r:14px;
 }
 *{box-sizing:border-box}
-body{background:var(--bg); color:var(--ink); font-family:var(--f-ui); font-size:16px; line-height:1.6}
+body{background:var(--bg); color:var(--ink); font-family:var(--f-ui); font-size:1rem; line-height:1.6}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:21;background:var(--brand-card)}
 a{color:var(--link)}
 h1,h2,h3{font-family:var(--f-display);text-wrap:balance;line-height:1.15;margin:0;letter-spacing:-.01em}
@@ -984,3 +984,139 @@ details.faq .ans .short{font-weight:600}
 .inshort b{font-family:var(--f-display);font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:var(--course-accent-text)}
 .inshort ul{margin:6px 0 0;padding-left:1.2em;display:flex;flex-direction:column;gap:4px}
 details.dexwrap > .dex{margin:0 10px 10px;box-shadow:none}
+
+/* =====================================================================
+   LOOKS (data-skin on <html>): Notebook is the default (no attribute).
+   Pastel and Arena change only course tokens, page surfaces and card
+   styling. The brand logo, wording, badges and focus ring stay the same.
+   Timed tests stay plain in every look.
+   ===================================================================== */
+/* ---------- Pastel: light ---------- */
+html[data-skin="pastel"]{
+  --course-surface:#faf6ef; --course-surface-raised:#ffffff; --course-sunk:#f2ece3; --course-ink:#2a2235; --course-ink-soft:#5f566b; --course-border:#e6ded4;
+  --course-heading-font:"Nunito",system-ui,-apple-system,"Segoe UI",sans-serif; --course-radius:24px;
+  --brand-surface:#faf6ef; --brand-surface-sunk:#f2ece3; --brand-card:#fffdf9; --brand-border:#e6ded4;
+  --t1:#e4dcff; --t2:#ffe0d2; --t3:#dcf0dc; --t4:#fbecb4; --t-chip:rgba(255,255,255,.72); --soft-shadow:0 2px 14px rgba(42,34,53,.07)}
+/* ---------- Pastel: dark (keep these two blocks identical) ---------- */
+@media (prefers-color-scheme:dark){ html[data-skin="pastel"]:not([data-theme="light"]){
+  --course-surface:#18151f; --course-surface-raised:#221e2b; --course-sunk:#2b2636; --course-ink:#f6f1fb; --course-ink-soft:#c1b7cd; --course-border:#3a3446;
+  --brand-surface:#18151f; --brand-surface-sunk:#141119; --brand-card:#201c29; --brand-border:#3a3446;
+  --t1:#3a2f5c; --t2:#4f3432; --t3:#24402f; --t4:#463d24; --t-chip:rgba(0,0,0,.25); --soft-shadow:0 2px 14px rgba(0,0,0,.3)}}
+html[data-skin="pastel"][data-theme="dark"]{
+  --course-surface:#18151f; --course-surface-raised:#221e2b; --course-sunk:#2b2636; --course-ink:#f6f1fb; --course-ink-soft:#c1b7cd; --course-border:#3a3446;
+  --brand-surface:#18151f; --brand-surface-sunk:#141119; --brand-card:#201c29; --brand-border:#3a3446;
+  --t1:#3a2f5c; --t2:#4f3432; --t3:#24402f; --t4:#463d24; --t-chip:rgba(0,0,0,.25); --soft-shadow:0 2px 14px rgba(0,0,0,.3)}
+/* ---------- Arena: light ---------- */
+html[data-skin="arena"]{
+  --course-surface:#f1f3f9; --course-surface-raised:#ffffff; --course-sunk:#e6e9f2; --course-ink:#121626; --course-ink-soft:#535d75; --course-border:#d4d9e6;
+  --course-heading-font:"Space Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif; --course-radius:10px;
+  --brand-surface:#f1f3f9; --brand-surface-sunk:#e6e9f2; --brand-card:#ffffff; --brand-border:#d4d9e6;
+  --grid:rgba(18,22,38,.05)}
+/* ---------- Arena: dark (keep these two blocks identical) ---------- */
+@media (prefers-color-scheme:dark){ html[data-skin="arena"]:not([data-theme="light"]){
+  --course-surface:#0d111e; --course-surface-raised:#161b2c; --course-sunk:#1d2337; --course-ink:#f1f4ff; --course-ink-soft:#a2aac1; --course-border:#2d3550;
+  --brand-surface:#0d111e; --brand-surface-sunk:#0a0d17; --brand-card:#121727; --brand-border:#2d3550; --brand-focus-gap:#0d111e;
+  --grid:rgba(255,255,255,.035)}}
+html[data-skin="arena"][data-theme="dark"]{
+  --course-surface:#0d111e; --course-surface-raised:#161b2c; --course-sunk:#1d2337; --course-ink:#f1f4ff; --course-ink-soft:#a2aac1; --course-border:#2d3550;
+  --brand-surface:#0d111e; --brand-surface-sunk:#0a0d17; --brand-card:#121727; --brand-border:#2d3550; --brand-focus-gap:#0d111e;
+  --grid:rgba(255,255,255,.035)}
+
+/* ---------- Shared: drop the notebook paper in Pastel and Arena ---------- */
+html[data-skin] :is(.pcard,.tcard,.area,.skills,.qcard,.side.panel,details.guide,.worked,.pcalc,.facts>div,.tcard.review,.panel.nb,.tmini){
+  --nb-paper:var(--course-surface-raised); background-image:none!important; transform:none!important}
+html[data-skin] :is(.pcard h3,.tcard h3,.area h3,.tcard.review h3,.facts .n,.tg-head h2,.tmini h3 .hl,.panel.nb h3,.qnum .n,.prose .skill h3,.side.panel h3,.tlist .tcard h3 .hl,.panel.nb h2.h3){background:none!important}
+html[data-skin] .scribble,html[data-skin] .pcalc::before{display:none}
+html[data-skin] .area .pct{transform:none}
+html[data-skin] .qcard .tag{background:var(--course-tint)!important;border-radius:999px;padding:2px 10px}
+html[data-skin] .exam-body .right{background:var(--course-surface-raised)}
+
+/* ---------- Pastel cards: soft color tiles ---------- */
+html[data-skin="pastel"] :is(.pcard,.tcard,.area,.tmini){background:var(--t1)!important;border:0!important;border-radius:26px!important;box-shadow:none!important;--h:var(--course-ink)}
+html[data-skin="pastel"] :is(.pcard.c2,.tcard.c4,.area:nth-child(4n+2),#sec-adaptive .tmini){background:var(--t2)!important}
+html[data-skin="pastel"] :is(.pcard.c3,.area:nth-child(4n+3)){background:var(--t3)!important}
+html[data-skin="pastel"] :is(.tcard.tall,.area:nth-child(4n+4)){background:var(--t4)!important}
+html[data-skin="pastel"] :is(.skills,.qcard,.side.panel,details.guide,.worked,.pcalc,.facts>div,.tcard.review,.panel.nb){background:var(--course-surface-raised)!important;border:1px solid var(--course-border)!important;border-radius:22px!important;box-shadow:var(--soft-shadow)!important}
+html[data-skin="pastel"] :is(.pcard,.tcard,.area,.tmini) .tag{background:var(--t-chip);color:var(--course-ink)}
+html[data-skin="pastel"] .pcard .ico{border:0!important;background:var(--t-chip)!important;border-radius:16px!important;color:var(--course-ink)}
+html[data-skin="pastel"] :is(.btn,.tag,.chip){border-radius:999px}
+html[data-skin="pastel"] .panel,html[data-skin="pastel"] .exam{border-radius:22px}
+@media (prefers-reduced-motion:no-preference){
+  html[data-skin="pastel"] :is(.pcard,a.tcard,.area,.tmini){transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s}
+  html[data-skin="pastel"] :is(.pcard,a.tcard,.area,.tmini):hover{transform:translateY(-3px)!important;box-shadow:var(--soft-shadow)!important}
+}
+
+/* ---------- Arena cards: sharp panels with a color bar ---------- */
+html[data-skin="arena"] body:not(.exam-mode){background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:32px 32px}
+html[data-skin="arena"] :is(.pcard,.tcard,.area,.tmini){background:var(--course-surface-raised)!important;border:1px solid var(--course-border)!important;border-radius:10px!important;box-shadow:inset 0 3px 0 var(--course-accent)!important;--h:var(--course-accent-text)}
+html[data-skin="arena"] .tcard.tall{box-shadow:none!important;border-style:dashed!important}
+html[data-skin="arena"] :is(.skills,.qcard,.side.panel,details.guide,.worked,.pcalc,.facts>div,.tcard.review,.panel.nb){background:var(--course-surface-raised)!important;border:1px solid var(--course-border)!important;border-radius:10px!important;box-shadow:none!important}
+html[data-skin="arena"] .pcard .ico{border:1.5px solid var(--course-accent)!important;border-radius:8px!important}
+html[data-skin="arena"] :is(.btn,.tag,.chip){border-radius:6px}
+html[data-skin="arena"] :is(h1,h2){letter-spacing:-.03em}
+@media (prefers-reduced-motion:no-preference){
+  html[data-skin="arena"] :is(.pcard,a.tcard,.area,.tmini){transition:box-shadow .2s,border-color .2s}
+  html[data-skin="arena"] :is(.pcard,a.tcard,.area,.tmini):hover{border-color:var(--course-accent)!important;box-shadow:inset 0 3px 0 var(--course-accent),0 0 22px color-mix(in srgb,var(--course-accent) 22%,transparent)!important}
+}
+
+/* ---------- Text options (only in the Change theme panel) ---------- */
+html[data-size="large"]{font-size:112.5%}
+html[data-read="easy"]{
+  --course-heading-font:"Atkinson Hyperlegible",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --course-body-font:"Atkinson Hyperlegible",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-read:"Atkinson Hyperlegible",Georgia,serif}
+
+/* ---------- Header theme button ---------- */
+.themebtn .brush{width:18px!important;height:18px!important;color:var(--brand-ink-soft)}
+.mrp-footer .themelink{background:none;border:0;padding:0;font:inherit;color:inherit;text-decoration:underline;cursor:pointer;min-height:44px}
+
+/* ---------- Theme panel (first visit + Change theme) ---------- */
+dialog.tp{width:min(720px,calc(100% - 24px));max-height:calc(100dvh - 24px);overflow:auto;margin:auto auto 24px;padding:22px 22px 18px;border:1px solid var(--brand-border);border-radius:22px;background:var(--brand-card);color:var(--brand-ink);box-shadow:0 20px 60px rgba(0,0,0,.3);font-family:var(--brand-font-ui)}
+dialog.tp::backdrop{background:rgba(10,12,20,.45)}
+.tp h2{font:800 1.35rem var(--course-heading-font);margin:0 0 2px;color:var(--brand-ink)}
+.tp .sub{color:var(--brand-ink-soft);font-size:.92rem;margin:0 0 14px}
+.tp .looks{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.tp .look{border:2px solid var(--brand-border);border-radius:16px;padding:8px;background:none;text-align:left;cursor:pointer;color:var(--brand-ink);display:block}
+.tp .look[aria-checked="true"]{border-color:var(--course-accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--course-accent) 25%,transparent)}
+.tp .look b{display:block;font-size:.95rem;margin:8px 2px 0}
+.tp .look small{display:block;color:var(--brand-ink-soft);font-size:.78rem;margin:0 2px 2px}
+.tp .mini{height:84px;border-radius:10px;display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:8px;overflow:hidden}
+.tp .mini i{display:block;border-radius:6px}
+.tp .m-nb{background:#f6f7f9}
+.tp .m-nb i{background:#fffbea repeating-linear-gradient(to bottom,transparent 0 7px,rgba(0,0,0,.08) 7px 8px);border:1.5px solid #b7c6ee;box-shadow:2px 2px 0 #c9d6f6}
+.tp .m-pa{background:#faf6ef}
+.tp .m-pa i{border-radius:12px}
+.tp .m-pa i:nth-child(1){background:#e4dcff}.tp .m-pa i:nth-child(2){background:#ffe0d2}.tp .m-pa i:nth-child(3){background:#dcf0dc}.tp .m-pa i:nth-child(4){background:#fbecb4}
+.tp .m-ar{background:#0d111e linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px) 0 0/12px 12px}
+.tp .m-ar i{background:#161b2c;border:1px solid #2d3550;box-shadow:inset 0 2px 0 #b8f23a;border-radius:3px}
+.tp .row{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-top:16px}
+.tp .grp{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.tp .lbl{font-size:.78rem;font-weight:600;color:var(--brand-ink-soft);text-transform:uppercase;letter-spacing:.06em;min-width:52px}
+.tp .dots{display:flex;flex-wrap:wrap;gap:2px}
+.tp .dots button{width:44px;height:44px;border:0;background:none;padding:0;display:grid;place-items:center;cursor:pointer;border-radius:50%}
+.tp .dots button i{width:30px;height:30px;border-radius:50%;display:block;border:3px solid var(--brand-card);box-shadow:0 0 0 1.5px var(--brand-border)}
+.tp .dots button[aria-checked="true"] i{box-shadow:0 0 0 2.5px var(--brand-ink)}
+.tp .seg{display:flex;border:1px solid var(--brand-border);border-radius:999px;padding:2px}
+.tp .seg button{min-height:40px;padding:0 14px;border:0;background:none;border-radius:999px;font-size:.88rem;color:var(--brand-ink-soft);cursor:pointer}
+.tp .seg button[aria-checked="true"]{background:var(--brand-surface-sunk);color:var(--brand-ink);font-weight:600}
+.tp .text[hidden]{display:none}
+.tp .acts{display:flex;justify-content:space-between;align-items:center;margin-top:18px;gap:10px;flex-wrap:wrap}
+.tp .skip{background:none;border:0;color:var(--brand-ink-soft);text-decoration:underline;font-size:.92rem;min-height:44px;padding:0 4px;cursor:pointer}
+.tp .go{background:var(--course-accent);color:var(--course-on-accent);border:0;border-radius:999px;padding:0 24px;min-height:46px;font-weight:600;font-size:1rem;cursor:pointer}
+.tp button:focus-visible{outline:none;box-shadow:0 0 0 2px var(--brand-focus-gap),0 0 0 5px var(--brand-focus)}
+.tp .dots button:focus-visible{box-shadow:none}
+.tp .dots button:focus-visible i{box-shadow:0 0 0 2px var(--brand-focus-gap),0 0 0 5px var(--brand-focus)}
+@media (max-width:560px){
+  dialog.tp{width:100%;max-width:100%;margin:auto 0 0;border-radius:22px 22px 0 0;padding:18px 16px calc(16px + env(safe-area-inset-bottom,0px));border-bottom:0}
+  .tp .looks{grid-template-columns:1fr;gap:8px}
+  .tp .look{display:grid;grid-template-columns:96px 1fr;grid-template-rows:auto auto;column-gap:12px;align-items:center;padding:6px}
+  .tp .look .mini{grid-row:1/3;height:56px}
+  .tp .look b{margin-top:0;align-self:end}
+  .tp .look small{align-self:start}
+}
+@media (prefers-reduced-motion:no-preference){
+  dialog.tp[open]{animation:tp-up .3s cubic-bezier(.2,.8,.2,1)}
+  @keyframes tp-up{from{transform:translateY(24px);opacity:0}to{transform:none;opacity:1}}
+}
+/* "More tests on the way" stays a dashed placeholder in every look */
+html[data-skin] .tcard.tmore{background:none!important;box-shadow:none!important;border:2px dashed var(--course-border)!important}
