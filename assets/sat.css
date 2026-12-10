@@ -978,3 +978,9 @@ details.faq .ans .short{font-weight:600}
 @media (max-width:880px){ .hchips{grid-template-columns:1fr 1fr} }
 @media (max-width:420px){ .hchips{grid-template-columns:1fr} }
 .hmore{margin:0;padding-left:1.2em;display:flex;flex-direction:column;gap:6px;font-size:.95rem}
+
+/* ===== Strategy guides: "In short" box, folded Desmos examples ===== */
+.inshort{border-left:4px solid var(--course-accent-text);background:color-mix(in srgb,var(--course-accent-text) 7%,var(--course-surface-raised));border-radius:0 12px 12px 0;padding:14px 18px;max-width:72ch}
+.inshort b{font-family:var(--f-display);font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:var(--course-accent-text)}
+.inshort ul{margin:6px 0 0;padding-left:1.2em;display:flex;flex-direction:column;gap:4px}
+details.dexwrap > .dex{margin:0 10px 10px;box-shadow:none}
