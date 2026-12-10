@@ -772,7 +772,9 @@ const FULL_TESTS = [
  {id:"adaptive-test-7", name:"Adaptive Full-Length Test 7", file:"/tests/adaptive-test-7.json", adaptive:true,
   note:"As hard as Test 4", blurb:"A seventh adaptive test with all new questions. Its harder Module 2 is at the level of our toughest tests, and its Math modules include graph and scatterplot questions."},
  {id:"adaptive-test-8", name:"Adaptive Full-Length Test 8", file:"/tests/adaptive-test-8.json", adaptive:true,
-  note:"As hard as Test 4", blurb:"An eighth adaptive test with all new questions. Its harder Module 2 matches our toughest tests, and its Math modules include graphs, tables and trigonometry."}
+  note:"As hard as Test 4", blurb:"An eighth adaptive test with all new questions. Its harder Module 2 matches our toughest tests, and its Math modules include graphs, tables and trigonometry."},
+ {id:"adaptive-test-9", name:"Adaptive Full-Length Test 9", file:"/tests/adaptive-test-9.json", adaptive:true,
+  note:"As hard as Test 4", blurb:"A ninth adaptive test with all new questions. Its harder Module 2 has long, dense passages and some of our hardest multi-step math, with graphs, tables and circle questions."}
 ];
 const ROUTE_AT = 0.6;   // share of Module 1 answered correctly that moves a student to the harder Module 2
 const DOMAIN_ID = {"Information and Ideas":"info","Craft and Structure":"craft","Standard English Conventions":"conv","Expression of Ideas":"expr",
