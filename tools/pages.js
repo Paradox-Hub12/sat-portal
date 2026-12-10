@@ -17,9 +17,9 @@ const PAGES = [
   },
   {
     path: "/sat-guide/", page: "intro", nav: "intro",
-    title: "What Is the SAT? Digital SAT Guide and FAQ | My Rough Page",
-    description: "A plain-language guide to the digital SAT: what's on it, how long it takes, how scoring and the adaptive format work, calculators, test dates and how to prepare.",
-    crumbs: [["SAT guide", "/sat-guide/"]],
+    title: "About the SAT: Digital SAT Guide and FAQ | My Rough Page",
+    description: "What the digital SAT is, how long it takes, how scoring and the adaptive format work, and how to prepare, with quick answers to common questions.",
+    crumbs: [["About the SAT", "/sat-guide/"]],
     faq: true,
   },
   {
@@ -122,7 +122,7 @@ const PAGES = [
   {
     path: "/404.html", page: "404", nav: "", noindex: true, file: "404.html",
     title: "Page not found | My Rough Page SAT",
-    description: "This page doesn't exist. Find SAT lessons, the SAT guide and free practice tests from the home page.",
+    description: "This page doesn't exist. Find SAT lessons, an overview of the SAT and free practice tests from the home page.",
     crumbs: [],
   },
 ];

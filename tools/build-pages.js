@@ -78,7 +78,7 @@ function siteLd() {
 function faqLd(faq) {
   return {
     "@context": "https://schema.org", "@type": "FAQPage",
-    mainEntity: faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })),
+    mainEntity: faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.more ? f.a + " " + f.more : f.a } })),
   };
 }
 
