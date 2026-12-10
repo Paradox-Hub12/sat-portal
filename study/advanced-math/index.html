@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kalam:wght@700&family=Lexend:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=JetBrains+Mono:wght@500;700&display=swap">
-<link rel="stylesheet" href="/assets/sat.css?v=a64e4c9094">
+<link rel="stylesheet" href="/assets/sat.css?v=6a2591f0b0">
 <script>(function(){try{var r=document.documentElement,m=localStorage.getItem("sat-mode"),a=localStorage.getItem("sat-accent");if(m==="dark"||m==="light")r.setAttribute("data-theme",m);var A={blue:["#1d4ed8","#e7eefd","#8fb0ff","#1b2742"],teal:["#0f766e","#dcf3f0","#5eead4","#13302f"],violet:["#6d28d9","#efe8fd","#b9a4fb","#272044"],green:["#15803d","#e2f4e7","#6ee79a","#15301f"],rose:["#be123c","#fde7ec","#fb8aa0","#391a24"],orange:["#c2410c","#fdeadf","#fda36b","#3a2416"]},c=A[a];if(!c)return;var d=m==="dark"||(m!=="light"&&matchMedia("(prefers-color-scheme: dark)").matches),s=r.style;s.setProperty("--course-accent",d?c[2]:c[0]);s.setProperty("--course-accent-text",d?c[2]:c[0]);s.setProperty("--course-tint",d?c[3]:c[1]);s.setProperty("--course-on-accent",d?"#0b1020":"#ffffff")}catch(e){}})();</script>
 <noscript><style>.rise{opacity:1!important;transform:none!important}</style></noscript>
 </head>
@@ -74,7 +74,7 @@
     </details>
     <section class="stack" style="gap:12px" aria-labelledby="practice"><h2 id="practice" style="font-size:1.3rem">Practice questions (10)</h2>
       <p class="note">Untimed. Pick an answer and press Check to see the explanation.</p>
-      <div class="stack" id="pq"><div class="qcard" data-q="m6">
+      <div class="stack" id="pq" style="gap:12px"><div class="pq-slot" data-i="0" style="counter-set:pq 1" tabindex="-1"><div class="qcard" data-q="m6">
     <div class="row"><span class="tag">Quadratic equations</span></div>
     
     <p class="qstem">What is the sum of the solutions to the equation <i>x</i>² − 4<i>x</i> + 3 = 0?</p>
@@ -83,21 +83,21 @@
       <span class="hint">Enter a number, fraction like 3/4, or decimal.</span></div>
     <div class="row"><button class="btn sm" data-check="">Check answer</button></div>
     
-  </div><div class="qcard" data-q="m7">
+  </div></div><div class="pq-slot" data-i="1" style="counter-set:pq 2" tabindex="-1" hidden=""><div class="qcard" data-q="m7">
     <div class="row"><span class="tag">Exponential functions</span></div>
     
     <p class="qstem">A colony of bacteria starts with 500 cells and doubles every 3 hours. Which function gives the number of cells <i>P</i> after <i>t</i> hours?</p>
     <ul class="choices" role="list"><li class="choice"><button class="opt" data-pick="0"><span class="bub">A</span><span class="txt"><i>P</i>(<i>t</i>) = 500(2)<sup><i>t</i>/3</sup></span></button></li><li class="choice"><button class="opt" data-pick="1"><span class="bub">B</span><span class="txt"><i>P</i>(<i>t</i>) = 500(2)<sup>3<i>t</i></sup></span></button></li><li class="choice"><button class="opt" data-pick="2"><span class="bub">C</span><span class="txt"><i>P</i>(<i>t</i>) = 500 + 2<i>t</i>/3</span></button></li><li class="choice"><button class="opt" data-pick="3"><span class="bub">D</span><span class="txt"><i>P</i>(<i>t</i>) = 500(3)<sup><i>t</i>/2</sup></span></button></li></ul>
     <div class="row"><button class="btn sm" data-check="">Check answer</button></div>
     
-  </div><div class="qcard" data-q="m8">
+  </div></div><div class="pq-slot" data-i="2" style="counter-set:pq 3" tabindex="-1" hidden=""><div class="qcard" data-q="m8">
     <div class="row"><span class="tag">Equivalent expressions</span></div>
     
     <p class="qstem">Which expression is equivalent to (<i>x</i> + 3)(<i>x</i> − 3)?</p>
     <ul class="choices" role="list"><li class="choice"><button class="opt" data-pick="0"><span class="bub">A</span><span class="txt"><i>x</i>² − 9</span></button></li><li class="choice"><button class="opt" data-pick="1"><span class="bub">B</span><span class="txt"><i>x</i>² + 9</span></button></li><li class="choice"><button class="opt" data-pick="2"><span class="bub">C</span><span class="txt"><i>x</i>² − 6<i>x</i> − 9</span></button></li><li class="choice"><button class="opt" data-pick="3"><span class="bub">D</span><span class="txt"><i>x</i>² + 6<i>x</i> − 9</span></button></li></ul>
     <div class="row"><button class="btn sm" data-check="">Check answer</button></div>
     
-  </div><div class="qcard" data-q="m9">
+  </div></div><div class="pq-slot" data-i="3" style="counter-set:pq 4" tabindex="-1" hidden=""><div class="qcard" data-q="m9">
     <div class="row"><span class="tag">Function notation</span></div>
     
     <p class="qstem">The function <i>f</i> is defined by <i>f</i>(<i>x</i>) = 3<i>x</i>² − 2. What is the value of <i>f</i>(−2)?</p>
@@ -106,14 +106,14 @@
       <span class="hint">Enter a number, fraction like 3/4, or decimal.</span></div>
     <div class="row"><button class="btn sm" data-check="">Check answer</button></div>
     
-  </div><div class="qcard" data-q="m10">
+  </div></div><div class="pq-slot" data-i="4" style="counter-set:pq 5" tabindex="-1" hidden=""><div class="qcard" data-q="m10">
     <div class="row"><span class="tag">Quadratic graphs</span></div>
     
     <p class="qstem">What is the minimum value of <i>y</i> = (<i>x</i> − 2)² + 5?</p>
     <ul class="choices" role="list"><li class="choice"><button class="opt" data-pick="0"><span class="bub">A</span><span class="txt">−2</span></button></li><li class="choice"><button class="opt" data-pick="1"><span class="bub">B</span><span class="txt">2</span></button></li><li class="choice"><button class="opt" data-pick="2"><span class="bub">C</span><span class="txt">5</span></button></li><li class="choice"><button class="opt" data-pick="3"><span class="bub">D</span><span class="txt">7</span></button></li></ul>
     <div class="row"><button class="btn sm" data-check="">Check answer</button></div>
     
-  </div><div class="qcard" data-q="n6">
+  </div></div><div class="pq-slot" data-i="5" style="counter-set:pq 6" tabindex="-1" hidden=""><div class="qcard" data-q="n6">
     <div class="row"><span class="tag">Quadratic equations</span></div>
     
     <p class="qstem">What is the positive solution to the equation <i>x</i>² − 49 = 0?</p>
@@ -122,28 +122,28 @@
       <span class="hint">Enter a number, fraction like 3/4, or decimal.</span></div>
     <div class="row"><button class="btn sm" data-check="">Check answer</button></div>
     
-  </div><div class="qcard" data-q="n7">
+  </div></div><div class="pq-slot" data-i="6" style="counter-set:pq 7" tabindex="-1" hidden=""><div class="qcard" data-q="n7">
     <div class="row"><span class="tag">Function notation</span></div>
     
     <p class="qstem">The function <i>f</i> is defined by <i>f</i>(<i>x</i>) = <i>x</i>² + 2<i>x</i>. What is the value of <i>f</i>(3)?</p>
     <ul class="choices" role="list"><li class="choice"><button class="opt" data-pick="0"><span class="bub">A</span><span class="txt">9</span></button></li><li class="choice"><button class="opt" data-pick="1"><span class="bub">B</span><span class="txt">11</span></button></li><li class="choice"><button class="opt" data-pick="2"><span class="bub">C</span><span class="txt">15</span></button></li><li class="choice"><button class="opt" data-pick="3"><span class="bub">D</span><span class="txt">21</span></button></li></ul>
     <div class="row"><button class="btn sm" data-check="">Check answer</button></div>
     
-  </div><div class="qcard" data-q="n8">
+  </div></div><div class="pq-slot" data-i="7" style="counter-set:pq 8" tabindex="-1" hidden=""><div class="qcard" data-q="n8">
     <div class="row"><span class="tag">Equivalent expressions</span></div>
     
     <p class="qstem">Which expression is equivalent to 2<i>x</i>(<i>x</i> + 5) − 3<i>x</i>?</p>
     <ul class="choices" role="list"><li class="choice"><button class="opt" data-pick="0"><span class="bub">A</span><span class="txt">2<i>x</i>² + 7<i>x</i></span></button></li><li class="choice"><button class="opt" data-pick="1"><span class="bub">B</span><span class="txt">2<i>x</i>² + 2<i>x</i></span></button></li><li class="choice"><button class="opt" data-pick="2"><span class="bub">C</span><span class="txt">2<i>x</i>² + 13<i>x</i></span></button></li><li class="choice"><button class="opt" data-pick="3"><span class="bub">D</span><span class="txt">2<i>x</i>² + 10<i>x</i> − 3</span></button></li></ul>
     <div class="row"><button class="btn sm" data-check="">Check answer</button></div>
     
-  </div><div class="qcard" data-q="n9">
+  </div></div><div class="pq-slot" data-i="8" style="counter-set:pq 9" tabindex="-1" hidden=""><div class="qcard" data-q="n9">
     <div class="row"><span class="tag">Exponential functions</span></div>
     
     <p class="qstem">A car is worth $20,000 when it is new, and its value decreases by 10% each year. Which function gives the car's value <i>V</i>, in dollars, <i>t</i> years after it is new?</p>
     <ul class="choices" role="list"><li class="choice"><button class="opt" data-pick="0"><span class="bub">A</span><span class="txt"><i>V</i>(<i>t</i>) = 20,000(0.9)<sup><i>t</i></sup></span></button></li><li class="choice"><button class="opt" data-pick="1"><span class="bub">B</span><span class="txt"><i>V</i>(<i>t</i>) = 20,000(0.1)<sup><i>t</i></sup></span></button></li><li class="choice"><button class="opt" data-pick="2"><span class="bub">C</span><span class="txt"><i>V</i>(<i>t</i>) = 20,000(1.1)<sup><i>t</i></sup></span></button></li><li class="choice"><button class="opt" data-pick="3"><span class="bub">D</span><span class="txt"><i>V</i>(<i>t</i>) = 20,000 − 0.1<i>t</i></span></button></li></ul>
     <div class="row"><button class="btn sm" data-check="">Check answer</button></div>
     
-  </div><div class="qcard" data-q="n10">
+  </div></div><div class="pq-slot" data-i="9" style="counter-set:pq 10" tabindex="-1" hidden=""><div class="qcard" data-q="n10">
     <div class="row"><span class="tag">Quadratic equations</span></div>
     
     <p class="qstem">What is the product of the solutions to the equation <i>x</i>² − 7<i>x</i> + 10 = 0?</p>
@@ -153,6 +153,7 @@
     <div class="row"><button class="btn sm" data-check="">Check answer</button></div>
     
   </div></div>
+        <div class="pq-nav"><button class="btn ghost sm" data-step="-1" disabled="">← Previous</button><span class="pq-pos" aria-live="polite">Question 1 of 10</span><button class="btn sm" data-step="1">Next<span class="pq-long"> question</span> →</button></div></div>
     </section>
     <div class="row"><a class="btn ghost" href="/study/problem-solving-and-data-analysis/">Next area: Problem-Solving and Data Analysis</a><a class="btn ghost" href="/study/">All areas</a></div>
   </div></main>
@@ -179,6 +180,6 @@
   </div>
 </footer>
 
-<script src="/assets/sat.js?v=30115f7770" defer></script>
+<script src="/assets/sat.js?v=7e9eed514e" defer></script>
 </body>
 </html>
