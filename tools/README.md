@@ -32,6 +32,14 @@ Checking tests: after adding or changing a test, run
 It checks module sizes and times, answer keys, that explanations name choices as "Choice X" (so shuffled answers stay right),
 and grid-in answer length, and prints the easy/medium/hard mix of every path. `--all` also lists passages outside 25 to 150 words.
 
+Checking scores: after adding or changing a test, or changing `SCORE` in `assets/sat.js`, run
+
+    node tools/check-scoring.js            # add --table for score tables, --sim for simulated accuracy
+
+It runs the site's own scoring code on every test and path and flags scores that drop as more answers are
+right, an easier path that tops out above 680 or below 520, and a harder path whose floor is too high.
+How scoring works: `docs/sat-test-playbook.md`, section 3.
+
 Skills in tests: questions in `tests/*.json` name their skill in many ways. `SKILL_RULES` in `assets/sat.js` maps each
 label to its lesson, so the score report and study plan can link to it. After adding or changing a test, run
 

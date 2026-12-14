@@ -878,20 +878,78 @@ function saveT(){ if(T) store.set("attempt",T); }
 function clearT(){ store.set("attempt",null); }
 
 /* ---- scoring ---- */
-// Estimate only: harder questions count a little more, then the weighted share correct
-// is placed on the 200-800 scale for each section.
-const WEIGHT={easy:1, medium:1.25, hard:1.5};
+// Estimate only. A simplified version of the item response theory (IRT) model the real SAT uses.
+// Every question gets a difficulty from its easy/medium/hard label and from the module it sits in.
+// The student's skill is estimated from exactly which questions they got right (3-parameter model:
+// a wrong answer on an easy question costs more than one on a hard question, since hard questions
+// can be missed by strong students and easy ones can be guessed), capped at 50 points away from the typical
+// score for that number right. Skill is then turned into a
+// 200-800 section score with a curve fitted to the College Board's official raw-to-score tables
+// (paper versions of digital Practice Tests 4, 5, 7, 9 and 11). tools/check-scoring.js checks every test.
+const SCORE={
+  D:1.7, A:0.8,                         // slope of every question
+  GUESS:0.2,                            // chance of guessing a 4-choice question right (grid-ins: 0)
+  B:{easy:-1, medium:0, hard:1},        // difficulty of each label
+  SHIFT:{routing:0, easier:-0.25, harder:0.25}, // the same label is a bit easier/harder in the easier/harder Module 2
+  PRIOR_SD:2,                           // weak pull toward an average student, so short odd patterns stay sensible
+  PATTERN:50,                           // most points the right/wrong pattern can add or take away (see sectionScore)
+  // Official tables: share of the section answered right -> section score (mean of the 5 tables' ranges)
+  REF:{rw:[[0,200],[.076,213],[.152,249],[.227,297],[.303,356],[.379,394],[.455,432],[.53,474],[.606,516],[.682,564],[.758,618],[.833,670],[.909,730],[.955,767],[1,800]],
+       math:[[0,200],[.093,226],[.185,303],[.278,361],[.37,397],[.463,437],[.556,493],[.648,547],[.741,605],[.833,675],[.926,754],[.963,784],[1,800]]},
+  REF_MIX:{easy:.3, medium:.4, hard:.3} // mix of the official linear forms the tables belong to (about 30/40/30)
+};
+function scItem(diff,tier,mc){ return {b:SCORE.B[diff]+(SCORE.SHIFT[tier]||0), c:mc?SCORE.GUESS:0}; }
+function scP(it,th){ return it.c+(1-it.c)/(1+Math.exp(-SCORE.D*SCORE.A*(th-it.b))); }
+// skill estimate: the most likely skill given the right/wrong pattern (with the weak prior),
+// searched from -4 to 4 in steps of 0.1, then 0.01 around the best step
+function scTheta(items,right){
+  const ll=th=>items.reduce((s,it,i)=>{ const p=scP(it,th); return s+Math.log(right[i]?p:1-p); }, -th*th/(2*SCORE.PRIOR_SD*SCORE.PRIOR_SD));
+  let bt=0, best=-Infinity;
+  for(let k=-40;k<=40;k++){ const v=ll(k/10); if(v>best){ best=v; bt=k/10; } }
+  const c=bt;
+  for(let k=-10;k<=10;k++){ const th=c+k/100; if(th<-4||th>4) continue; const v=ll(th); if(v>best){ best=v; bt=th; } }
+  return bt;
+}
+// skill -> 200-800: expected share right on an official-style form at that skill, read off the official table
+function scShare(th){
+  return Object.entries(SCORE.REF_MIX).reduce((s,[d,w])=>s+w*scP(scItem(d,"routing",true),th),0);
+}
+function scTable(sec,x){
+  const ref=SCORE.REF[sec]; x=Math.min(1,Math.max(0,x));
+  for(let i=1;i<ref.length;i++) if(x<=ref[i][0]){ const [x0,y0]=ref[i-1],[x1,y1]=ref[i]; return y0+(y1-y0)*(x-x0)/(x1-x0); }
+  return 800;
+}
+// skill -> section score. The tables are in raw share, which includes lucky guesses, so a very weak student's
+// expected share sits near 0.2. Near that floor, lean on the share r the student actually got right instead.
+function scFromTheta(sec,th,r){
+  const x=scShare(th), w=Math.min(1,Math.max(0,(0.3-x)/0.1));   // w: 1 at the guessing floor, 0 from a share of 0.3 up
+  return scTable(sec, x-w*Math.max(0,x-r));
+}
+// items: [{diff, tier, mc}], right: [true/false] -> section score (rounded to 10)
+function sectionScore(sec,items,right){
+  if(right.every(Boolean)) return 800;
+  if(!right.some(Boolean)) return 200;
+  const its=items.map(q=>scItem(q.diff,q.tier,q.mc)), k=right.filter(Boolean).length, r=k/right.length;
+  // typical score for k right on these questions: the skill whose expected number right is k
+  let lo=-4, hi=4;
+  for(let n=0;n<40;n++){ const m=(lo+hi)/2; its.reduce((s,it)=>s+scP(it,m),0)<k ? lo=m : hi=m; }
+  const typ=scFromTheta(sec,lo,r);
+  // which questions were right moves the score, but by at most PATTERN points either way, because our
+  // easy/medium/hard labels are careful judgments, not difficulties measured on thousands of students
+  const pat=scFromTheta(sec,scTheta(its,right),r);
+  const s=Math.min(typ+SCORE.PATTERN, Math.max(typ-SCORE.PATTERN, pat));
+  return Math.max(200,Math.min(800,Math.round(s/10)*10));
+}
+// END SCORING (tools/check-scoring.js reads everything from "/* ---- scoring ---- */" to here)
 function tally(t){
   const ft=FT[t.tid], out={};
   ["rw","math"].forEach(sec=>{
-    const ids=pathMods(t).filter(m=>m.key===sec).flatMap(m=>m.ids);
-    let w=0, wc=0, c=0;
-    ids.forEach(id=>{ const q=qv(ft.qby[id],t), ok=isCorrect(q,t.ans[id]); w+=WEIGHT[q.diff]; if(ok){wc+=WEIGHT[q.diff]; c++;} });
-    // Adaptive tests: the easier Module 2 path is placed on 200-600 and the harder path on 300-800,
-    // so, as on the real SAT, the top scores are reachable only through the harder module.
-    const s=wc/w, tier=ft.meta.adaptive?((t.route&&t.route[sec])||"easier"):null;
-    const raw= tier==="harder" ? 300+500*s : tier==="easier" ? 200+400*s : 200+600*s;
-    out[sec]={c, t:ids.length, tier, score:Math.round(raw/10)*10};
+    const items=[], right=[];
+    pathMods(t).filter(m=>m.key===sec).forEach(m=>m.ids.forEach(id=>{
+      const q=qv(ft.qby[id],t); items.push({diff:q.diff, tier:m.tier||"routing", mc:!q.spr}); right.push(isCorrect(q,t.ans[id]));
+    }));
+    const tier=ft.meta.adaptive?((t.route&&t.route[sec])||"easier"):null;
+    out[sec]={c:right.filter(Boolean).length, t:items.length, tier, score:sectionScore(sec,items,right)};
   });
   out.total=out.rw.score+out.math.score; return out;
 }
@@ -1188,8 +1246,8 @@ function viewResults(){
     ${ft.meta.adaptive?`<div class="panel"><h3>Your path through the test</h3>
       ${["rw","math"].map(k=>{ const m1=taken.find(m=>m.key===k&&m.tier==="routing"), hard=r[k].tier==="harder";
         return `<p style="margin:10px 0 0"><b>${k==="rw"?"Reading and Writing":"Math"}:</b> ${(A.routeC||{})[k]??"?"} of ${m1.ids.length} correct in Module 1, so you took the <b>${hard?"harder":"easier"} Module 2</b>.</p>`; }).join("")}
-      <p class="note" style="margin-top:10px">Answering ${Math.round(ROUTE_AT*100)}% or more of Module 1 correctly leads to the harder Module 2. On the easier path a section score can reach about 600; the harder path opens the full range up to 800.</p></div>`:""}
-    <p class="note">This is an estimate. Harder questions count a little more, then your result is placed on the 200–800 scale for each section. Official SAT scores come from the College Board and can differ.</p>
+      <p class="note" style="margin-top:10px">Answering ${Math.round(ROUTE_AT*100)}% or more of Module 1 correctly leads to the harder Module 2. On the easier path a section score tops out at about 600 to 650; the harder path opens the full range up to 800.</p></div>`:""}
+    <p class="note">This is an estimate. Like the real SAT, it looks at which questions you got right, not just how many: missing an easy question costs more than missing a hard one. It is matched to the College Board's official score tables. Official SAT scores come from the College Board and can differ.</p>
     <div class="panel"><h3>By skill area</h3>
       ${dom.map(x=>`<div class="domrow"><a href="${areaHref(x.d.id)}">${x.d.name}</a><span class="bar"><i style="width:${x.t?x.c/x.t*100:0}%;background:${col(x.c/x.t)}"></i></span><span class="v">${x.c}/${x.t}</span></div>`).join("")}
       ${order[0]&&order[0].c<order[0].t?`<p style="margin-top:14px">Lowest areas on this test: ${order.filter(x=>x.c<x.t).slice(0,2).map(x=>`<a href="${areaHref(x.d.id)}">${x.d.name}</a>`).join(" and ")}.</p>`:`<p style="margin-top:14px">Every question correct. Excellent work.</p>`}
