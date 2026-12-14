@@ -761,6 +761,10 @@ const FULL_TESTS = [
   note:"As hard as Test 4", blurb:"98 new questions. Its second modules have long, academic passages and some of our hardest multi-step math, with scatterplots, similar figures and frequency graphs."},
  {id:"free-test-10", name:"Free Full-Length Test 10", file:"/tests/free-test-10.json", free:true,
   note:"As hard as Test 4", blurb:"98 new questions with dense hard-module passages, data questions on graphs, and multi-step Math on systems, trigonometry, circles and absolute value."},
+ {id:"free-test-11", name:"Free Full-Length Test 11", file:"/tests/free-test-11.json", free:true,
+  note:"As hard as Test 4", blurb:"98 new questions. Its second modules have long research passages with graphs and multi-step Math on rational functions, similar triangles, circles and data tables."},
+ {id:"free-test-12", name:"Free Full-Length Test 12", file:"/tests/free-test-12.json", free:true,
+  note:"As hard as Test 4", blurb:"98 new questions with dense hard-module passages and some of our hardest Math: counting with constraints, circles in the xy-plane, roots of quadratics and data puzzles."},
  {id:"adaptive-test-1", name:"Adaptive Full-Length Test 1", file:"/tests/adaptive-test-1.json", adaptive:true,
   blurb:"Adapts like the real SAT. How you do in Module 1 of each section decides whether Module 2 is easier or harder, and the harder path is the only way to the top scores."},
  {id:"adaptive-test-2", name:"Adaptive Full-Length Test 2", file:"/tests/adaptive-test-2.json", adaptive:true,
@@ -780,7 +784,11 @@ const FULL_TESTS = [
  {id:"adaptive-test-9", name:"Adaptive Full-Length Test 9", file:"/tests/adaptive-test-9.json", adaptive:true,
   note:"As hard as Test 4", blurb:"A ninth adaptive test with all new questions. Its harder Module 2 has long, dense passages and some of our hardest multi-step math, with graphs, tables and circle questions."},
  {id:"adaptive-test-10", name:"Adaptive Full-Length Test 10", file:"/tests/adaptive-test-10.json", adaptive:true,
-  note:"As hard as Test 4", blurb:"A tenth adaptive test with all new questions. Its harder Module 2 has long research passages, graphs and literary questions, and multi-step algebra, data and geometry in Math."}
+  note:"As hard as Test 4", blurb:"A tenth adaptive test with all new questions. Its harder Module 2 has long research passages, graphs and literary questions, and multi-step algebra, data and geometry in Math."},
+ {id:"adaptive-test-11", name:"Adaptive Full-Length Test 11", file:"/tests/adaptive-test-11.json", adaptive:true,
+  note:"As hard as Test 4", blurb:"An eleventh adaptive test with all new questions. Its harder Module 2 has long research passages and literary questions, and multi-step Math on polynomials, rational functions and geometry."},
+ {id:"adaptive-test-12", name:"Adaptive Full-Length Test 12", file:"/tests/adaptive-test-12.json", adaptive:true,
+  note:"As hard as Test 4", blurb:"A twelfth adaptive test with all new questions. Its harder Module 2 has dense passages with graphs, and Math on exponential models, counting, area and data."}
 ];
 const ROUTE_AT = 0.6;   // share of Module 1 answered correctly that moves a student to the harder Module 2
 const DOMAIN_ID = {"Information and Ideas":"info","Craft and Structure":"craft","Standard English Conventions":"conv","Expression of Ideas":"expr",
