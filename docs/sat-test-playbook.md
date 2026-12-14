@@ -160,12 +160,41 @@ Checked 2026-12-14. Record the URL, the date you checked and anything that chang
   house thresholds, not calibrated against real SAT data. Set in `assets/sat.js` as `ROUTE_AT = 0.6` and
   stored in the JSON as `"routing": {"rw": {"threshold": 0.6}, "math": {"threshold": 0.6}}`.
 
-### Score estimate (assets/sat.js, `tally()`)
+### Score estimate (assets/sat.js, `sectionScore()`; since 2026-12-14)
 
-- Weights: easy 1, medium 1.25, hard 1.5. `s` = weighted share correct over the modules taken.
-- Free test: section = 200 + 600·s. Adaptive easier path: 200 + 400·s (caps near 600). Adaptive harder
-  path: 300 + 500·s (up to 800). Rounded to the nearest 10. The report says it is an estimate.
-- Because the score depends on the difficulty labels, **labels must be honest** (section 5).
+The site uses a simplified version of the item response theory (IRT) the real SAT uses. We have no student
+data, so question difficulties come from our labels, and the score scale comes from official tables.
+
+- **Each question's difficulty** comes from its label and module: easy -1, medium 0, hard +1 (3-parameter
+  model, slope 0.8 x 1.7, guessing 0.2 for multiple choice and 0 for grid-ins). In the easier Module 2 every
+  label counts 0.25 easier, in the harder Module 2 0.25 harder. Free tests use the labels only.
+- **Skill** is estimated from exactly which questions the student got right (the most likely skill, with a
+  weak pull toward average). A wrong answer on an easy question costs more than one on a hard question. The
+  pattern can move the score by **at most 50 points** either way from the typical score for that number
+  right, because our labels are careful judgments, not difficulties measured on real students.
+- **The 200-800 scale** is fitted to the College Board's official raw-to-score tables for the paper versions
+  of digital Practice Tests 4, 5, 7, 9 and 11 (mean of each range; `SCORE.REF`). A skill is turned into the
+  share an average-mix (30/40/30) official form would have right at that skill, then read off that table.
+  So 50% right on a 30/40/30 test is about 450-460, like the official tables, and 50% right on one of our
+  harder tests is worth more (about 500-550).
+- All right = 800, none right = 200. Near the guessing floor the score leans on the actual share right.
+- **The easier path tops out around 600-650** and the harder path reaches 800. Nothing is hard-coded: it
+  follows from the difficulty of the questions on each path.
+- **Routing cutoff checked 2026-12-14:** 2,000+ simulated students per adaptive test at every cutoff from 40%
+  to 70%. The score error hardly changed (about ±31-33 points per section at every cutoff), so we kept 60%.
+  Simulated error is about ±31 on adaptive tests and ±35 on free tests, close to the real SAT's own
+  margin (about ±30-40 per section).
+- Because the score depends on the difficulty labels, **labels must be honest** (section 5). A test with
+  mislabelled questions gets wrong scores.
+- Scores students saved before 2026-12-14 keep the old numbers (the old formula was a straight line:
+  weights 1/1.25/1.5, free 200+600·s, easier 200+400·s, harder 300+500·s).
+
+**Every new test must pass `node tools/check-scoring.js`** (add `--table` for a score table per path,
+`--sim` for simulated accuracy and routing share). It fails a test when the score ever drops as more
+answers are right, when the easier path's best possible score is above 680 or below 520, or when the
+weakest harder-path result (just routed, nothing right in Module 2) is above 520. If it fails, the
+difficulty labels or the module mix are off: fix the test, not the scoring. Change `SCORE` in
+`assets/sat.js` only on purpose, for every test at once, and re-run the check on all tests.
 
 ### Answer order on the site
 
@@ -516,7 +545,8 @@ Run these in order. Fix, then re-run only what failed.
 1. **Blueprint check:** module sizes, minutes, domain counts, SPR count, skill order, difficulty mix,
    graphs/figures present. `node tools/check-tests.js` (sizes, minutes, keys, explanation format, SPR
    length, path mix; `--all` lists passages outside 25-150 words). `node tools/check-skills.js` (every
-   question maps to a lesson in the right area).
+   question maps to a lesson in the right area). `node tools/check-scoring.js` (score estimate for every
+   path, section 3).
 2. **Math keys in code:** every Math key computed with sympy (Appendix A). Every SPR accepted string
    equal to the answer. Every wrong-choice reason recomputed.
 3. **Overlap:** 8-gram check against official tests and all live tests; topic grep; number-set grep
@@ -561,7 +591,7 @@ output. A report without these files behind it is not proof.
       light, dark and phone widths; no answer-giving captions.
 - [ ] Overlap: 8-gram, topic, number-set and fingerprint checks done against all live tests and the
       official references; every close match decided.
-- [ ] `check-tests.js`, `check-skills.js`, shuffle simulation and e2e (both routes, boundaries, 1600
+- [ ] `check-tests.js`, `check-skills.js`, `check-scoring.js`, shuffle simulation and e2e (both routes, boundaries, 1600
       all-correct, no console errors) pass.
 - [ ] Report to the owner lists weaknesses first and marks anything NOT RUN.
 
@@ -656,6 +686,7 @@ Repo: `Paradox-Hub12/sat-portal` (GitHub Pages, custom domain sat.myroughpage.co
    ```
    node tools/check-tests.js
    node tools/check-skills.js
+   node tools/check-scoring.js
    node tools/build-pages.js      # rebuilds pages and sitemap.xml (lastmod dates)
    ```
 5. Run the end-to-end check (section 10, gate 8).
@@ -749,6 +780,9 @@ items, no repeated templates, no reuse of our live items.
 ## 15. Mistakes we have already made (do not repeat them)
 
 - Inflated difficulty labels (batches 1-3). Fix: anchored rater, honest labels.
+- Straight-line score formula (until 2026-12-14): it over-scored our easiest tests by 30-50 points per section
+  and under-scored our hardest adaptive tests by up to 70 (Math). Fix: IRT-style scoring fitted to official
+  tables, checked by `tools/check-scoring.js` (section 3).
 - Hard Math built from 1-2 step templates. Fix: counting/parameter/two-idea items (section 7).
 - Keys mostly "A" in early lesson drills (all-A scored 9/10). Fix: balance rule + shuffle.
 - Explanations with lower-case "choice X" broke after shuffling (fixed in the regex; still write "Choice X").
