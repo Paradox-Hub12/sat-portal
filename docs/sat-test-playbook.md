@@ -54,6 +54,11 @@ Contents
    description and sitemap date must be updated when tests are added (section 12).
 10. **Ship through a pull request** to the repo `Paradox-Hub12/sat-portal`. The site is GitHub Pages
     from `main`.
+11. **Report honestly.** Lead every report with weaknesses. Give each check a status: PASS, FAIL, NOT RUN
+    or PROVISIONAL. Never claim a check that was not actually run, and never call a test "verified"
+    because a script agrees with the stored key (that only shows the file is self-consistent).
+12. **Never silently overwrite a live test.** A fix to a live test is its own reviewed change (PR) with a
+    list of the items changed, before and after. Never use an old test as the source of "new" items.
 
 ---
 
@@ -62,6 +67,22 @@ Contents
 These facts were true from 2024 through 2026. **Re-check them on satsuite.collegeboard.org at the start
 of any new batch** (search "digital SAT test specifications" and "assessment framework for the digital
 SAT suite"). If the College Board changed anything, update this file first.
+
+### Official source register (recheck and update the date each time)
+
+Checked 2026-12-14. Record the URL, the date you checked and anything that changed.
+
+- Structure: https://satsuite.collegeboard.org/sat/whats-on-the-test/structure
+- How scores are calculated: https://satsuite.collegeboard.org/scores/what-scores-mean/how-scores-calculated
+  (real scoring uses item response theory and unscored pretest items; our simple router and score
+  estimate are not that system and must never be called official)
+- Reading and Writing skills: https://satsuite.collegeboard.org/k12-educators/about/alignment/reading
+- Math skills: https://satsuite.collegeboard.org/k12-educators/about/alignment/math
+- Domains, skills and difficulty: https://satsuite.collegeboard.org/practice/content-domains
+- Grid-in rules: https://satsuite.collegeboard.org/sat/whats-on-the-test/math/student-produced
+- Official example questions (for calibration, never copying):
+  https://satsuite.collegeboard.org/practice/student-question-bank/reading-writing and the Bluebook
+  practice tests
 
 ### Structure and timing
 
@@ -133,8 +154,10 @@ SAT suite"). If the College Board changed anything, update this file first.
 ### Adaptive test: 6 modules, 147 questions
 
 - `rw 1 routing`, `rw 2 easier`, `rw 2 harder`, `math 1 routing`, `math 2 easier`, `math 2 harder`.
-- Routing: a student who answers **60% or more** of Module 1 correctly (16+ of 27 RW, 14+ of 22 Math)
-  gets the harder Module 2, otherwise the easier one. Set in `assets/sat.js` as `ROUTE_AT = 0.6` and
+- Routing: a student who answers **60% or more** of Module 1 correctly gets the harder Module 2,
+  otherwise the easier one. Because the site checks `correct / total >= 0.6`, that means **17+ of 27 in RW**
+  (16/27 is 59.3%) and **14+ of 22 in Math**. ChatGPT drafts route RW at 16; our site does not. These are
+  house thresholds, not calibrated against real SAT data. Set in `assets/sat.js` as `ROUTE_AT = 0.6` and
   stored in the JSON as `"routing": {"rw": {"threshold": 0.6}, "math": {"threshold": 0.6}}`.
 
 ### Score estimate (assets/sat.js, `tally()`)
@@ -189,7 +212,12 @@ Within each skill group, put easier items first and harder items later (the real
 |---|---|---|---|
 | Free Module 1 / adaptive routing Module 1 | 4-8 | 9-12 | 5-10 |
 | Adaptive easier Module 2 | 6-13 | 9-16 | 0-6 |
-| Free Module 2 / adaptive harder Module 2 | 0-1 | 9-16 | 11+ labelled, of which Math has **7+ items rated 4-5** on the anchored rater |
+| Free Module 2 / adaptive harder Module 2 | 0-1 | 9-16 | 11+ labelled, of which Math has **7+ items rated 4-5** on the anchored rater (aim for 9-10) |
+
+Extra targets: the adaptive easier Module 2 still has **4-6 genuinely hard items**; Module 1 has real hard
+items, not mostly easy ones; the hard RW Module 2 aims for **8+ truly top-band items** (9-10 is better),
+knowing that RW rates low on the rater (section 5), so label honestly and say when it falls short. A
+shortfall is a weakness to fix by replacing weak items, not by relabelling.
 
 Look at the live tests for reference: `node tools/check-tests.js` prints the mix of every path.
 Adaptive Test 10 and Free Test 10 are good current models.
@@ -240,6 +268,11 @@ This is the part we got wrong most often. Lessons learned:
   - conventions items that test subtle structures (supplements with dashes, colon before an
     explanation, subject-verb agreement across a long interrupter, possessive vs plural in context);
   - rhetorical synthesis where two choices both use the notes but only one meets the stated goal.
+- **Do not fake difficulty** with length, long arithmetic, messy decimals or rare words. Difficulty must
+  come from the reasoning.
+- **Write a one-line rationale for every hard item** (keep it in the source file): what is unknown, what
+  must be connected, which tempting mistake it sets up, and why it stays hard with Desmos or careful
+  reading. If you cannot write it, the item is probably not hard.
 - **Method that works for rebuilding a hard module:** rate the whole module first (baseline), then replace
   the items that rate 3 at the later positions with counting/parameter/two-idea items, and re-rate only the
   new ones. Drop a replacement RW item if it rates lower than the item it replaced.
@@ -253,11 +286,26 @@ This is the part we got wrong most often. Lessons learned:
 - 25-150 words per passage (pairs: each text shorter, total within ~150). Easy items can be 30-60 words,
   hard items 90-150. Conventions items are usually shorter than reading items. Do not pad grammar passages
   to 100+ words just to look hard.
+- Target average passage length: Module 1 about 65-85 words, easier Module 2 about 55-75, harder Module 2
+  about 100-120 (many hard passages 100-150). Measure the displayed text (strip HTML; for paired texts count
+  both; for rhetorical synthesis count the notes). Report min, max and mean per module. Never pad to hit
+  an average; write a shorter passage when the skill needs less and a fuller one elsewhere.
+- Every sentence must have a job: context, a qualification, evidence, a contrast, an alternative cause, a
+  literary voice, or the grammar point being tested. Delete empty description, repeated claims and
+  generic "more research is needed" lines. Do not give every passage the same shape (for example
+  "experiment, then a generic caution"). Read each passage aloud once.
 - Every sentence must be needed and must follow from the one before. **No stuck-in filler sentences.**
   Watch pronoun and article order: "the technician" cannot appear before "a technician" is introduced;
   "They" must clearly refer to the right noun.
 - Mix of subjects in each module: literature (at least 2), history/social studies, humanities/arts,
   natural science, social science. Include at least one paired-text item and one older-style text.
+- At least 2 literary passages per RW module. Give the actual prose or verse, with imagery, action or
+  tension, never a summary like "In an original fictional story, ...".
+- Vary the argument structures: alternative mechanism, selection bias, reading of a text, limits of the
+  evidence, boundary conditions, opposing models, qualified agreement, scope of a claim. Hard items
+  should make the student connect details, not find one highlighted sentence.
+- Keep vocabulary in the SAT range: no gratuitous rare words ("underdetermined", "incommensurable").
+  Do not reuse an author, book or central topic in two modules of the same test.
 - Literature: original fiction or poetry written for the test, or a short public-domain excerpt (first
   published before 1929), credited the way the SAT does: "The following text is from Thomas Hardy's 1874
   novel <i>Far from the Madding Crowd</i>. Gabriel Oak is a young farmer in an English village." Do not
@@ -285,6 +333,20 @@ This is the part we got wrong most often. Lessons learned:
 - Rhetorical Synthesis: "While researching a topic, a student has taken the following notes:" then bullet
   notes, then "The student wants to [goal]. Which choice most effectively uses relevant information from
   the notes to accomplish this goal?"
+
+### One right answer: checks per skill
+
+- Inferences: the key must follow from the text, not merely be possible in the real world.
+- Quantitative evidence: the graph or table must select exactly one choice. Check direction, absolute vs
+  relative change, units, groups and denominators.
+- Words in Context: every option fits the grammatical slot and is plausible alone.
+- Transitions: only one logical relation fits; never two equivalent connectors among the choices.
+- Conventions: insert each full option into the full sentence; check punctuation outside the blank,
+  clause boundaries, tense, reference and other readings.
+- Rhetorical Synthesis: the key meets the stated goal, not just "uses true facts from the notes".
+- Structure/purpose: underline exactly the sentence or part the question asks about.
+- Graphs in RW: 1-2 real line or bar graphs per module (a table may be extra, not a substitute). The graph
+  must be needed to answer.
 
 ### Distractor rules
 
@@ -320,6 +382,17 @@ table, scatterplot), sentence structures and topics.
 
 ### General rules
 
+- Plan before choosing numbers: the concept, the unknown asked for, the constraints, the representation
+  and the solution chain. Never start from an old stem and swap numbers.
+- State everything needed for one answer: units, exact or approximate, positive or integer constraints,
+  which root is asked for. Check denominators and radicals for excluded values, extraneous roots,
+  degenerate cases, integer feasibility and all possible solutions. For a one-answer question, rule out
+  every other reading.
+- Write the correct answer and solution first, then three wrong answers, each the computed result of a
+  named mistake (wrong sign, dropped term, wrong denominator, reversed relationship, wrong root, misread
+  graph, off by one, percent vs percentage point, wrong scale power, radius vs diameter, unit mix-up).
+  No impossible values (a sine above 1), no two equivalent choices, no duplicates.
+- Note the strongest wrong choice and why it fails (in the explanation or the source file).
 - Use the official skill names (section 2) in the `skill` field; `tools/check-skills.js` maps them to lessons.
 - Context items must be realistic and use units correctly. Numbers must be reasonable.
 - Every multiple-choice distractor comes from a real error (sign error, wrong operation, solving for the
@@ -337,7 +410,9 @@ table, scatterplot), sentence structures and topics.
 - `answer` is a list of accepted strings. The first one is the main answer and must fit: 5 characters,
   6 with a leading minus. Add accepted equivalents: for 35/6 add "5.833"; for 2/3 add ".6666", ".6667",
   "0.666", "0.667". The site compares numbers within 1e-6, so list each rounding you accept.
-- Use fraction and negative answers sometimes (real hard items do).
+- Use fraction and negative answers sometimes (real hard items do). Never ask for an irrational exact
+  grid-in answer or one that cannot be entered. Test the accepted forms and a few rejected ones (wrong
+  rounding like 0.66 for 2/3, a mixed number, a nearby wrong value).
 - Explanation starts "The correct answer is X."
 
 ### Hard Math recipes that rate 4-5
@@ -356,6 +431,14 @@ table, scatterplot), sentence structures and topics.
 
 ### Figures
 
+- Each Math module has 2-3 real data displays (for example a scatterplot with a drawn line of best fit, a
+  bar or line graph, a two-way table). Each Math module also has at least one function graph or geometry
+  figure, and each test path has trigonometry, angle and circle items.
+- Clean tick spacing (0, 10, 20 ...), no value labels printed on bars, axes and units labelled, legends
+  that do not cover data, and series told apart by marker or line style, not only by shade.
+- In geometry figures mark right angles, equal sides, parallels and given angles. Never let a drawing
+  suggest a property the text does not state.
+- Check every figure in a real browser at desktop and phone widths.
 - Inline SVG using `currentColor` (so it works in light and dark mode), `role="img"` and an
   `aria-label` that describes the figure and holds the data. No hard-coded colors and no `fill="white"`
   (use `fill="none"`). Shading with `fill="currentColor" fill-opacity=".18"`.
@@ -379,6 +462,15 @@ number set, grep the live tests for it (Appendix A, overlap script).
 ## 8. Originality, copyright and topic overlap
 
 - Never copy or closely paraphrase official questions or passages. Use them only to learn style.
+- **Coverage grid with fingerprints, before writing.** For every planned item note: module, skill,
+  setting, reasoning mechanism, representation, unknown, intended trap and a one-line structural
+  fingerprint (for example "recover two functions from their sum and difference, then impose a ratio").
+  Compare fingerprints with the live tests before writing and again after revising. A reworded item with
+  the same fingerprint, or the same numbers, is a near-copy: replace it with an independent design.
+  For RW compare topic, study design, evidence relationship and passage shape. Sharing a syllabus skill or
+  standard stem wording is not a duplicate.
+- Automated similarity is only a screen. Read the closest matches yourself and record each decision
+  (kept, reason / replaced).
 - **8-gram check:** no 8-word run (and few 6-word runs) shared with the official tests or our live tests,
   except standard question stems (Appendix A).
 - **Topic check:** a new passage must not use a topic the official practice tests use (examples we had to
@@ -400,6 +492,8 @@ number set, grep the live tests for it (Appendix A, overlap script).
   a balancing function (Appendix A `balance()`): per module, no letter above 35%, no run longer than 2,
   letter counts within 2 of each other, and no "blocks of 4" that use each letter once (a pattern ChatGPT
   drafts had). The function permutes choices and rewrites letters in the explanation.
+- Also reject visible patterns such as strict alternation (A-B-A-B) or repeated blocks. Record the seed
+  used so the build can be reproduced. Never move key positions to hide a length tell: fix the wording.
 - The site reshuffles again on every attempt, so the file's order matters only for the first attempt and
   for the balance check, but both must pass.
 - **Explanation format (required, checked by `tools/check-tests.js`):**
@@ -428,7 +522,9 @@ Run these in order. Fix, then re-run only what failed.
 3. **Overlap:** 8-gram check against official tests and all live tests; topic grep; number-set grep
    (Appendix A).
 4. **Blind solvers:** independent fresh AI agents (or people) take each module cold, without keys or
-   labels, and return answer + confidence + note per item (Appendix B). Use at least 2 solvers per module.
+   labels, and return answer + confidence + note per item (Appendix B). Use at least 2 solvers per module. Solvers must be truly separate: a script that evaluates the same
+   expression the author wrote is not a blind solve. Export a question-only copy (no key, explanation,
+   difficulty or notes), commit all answers, then compare. If no independent solver was used, say so.
    **Every key must match.** Any disagreement means either our key is wrong or the item has two defensible
    answers: fix the item, never argue the solver down. Re-solve fixed items.
 5. **Difficulty gate:** anchored rater on the hard modules (section 5). Hard Math Module 2: 7+ items at 4-5.
@@ -439,12 +535,35 @@ Run these in order. Fix, then re-run only what failed.
 7. **Shuffle check:** simulate 30 retakes per test: no module over 35%, no run over 2, a retry never keeps
    a key under the same letter, and every explanation still names the right letter after relabelling
    (Appendix A `shuf.js`).
-8. **End-to-end in a browser:** serve the repo (`python3 -m http.server 8765` from the repo root) and run
+8. **End-to-end in a browser** (also test the routing boundaries: 16 vs 17 correct in RW Module 1, 13 vs
+   14 in Math Module 1; a few grid-in entries that must be accepted and rejected; timer expiry; a phone-size
+   viewport): serve the repo (`python3 -m http.server 8765` from the repo root) and run
    Playwright (Appendix A `e2e.js`): an all-correct run scores 1600 and routes to the harder modules; an
    all-wrong run routes to the easier modules; no console errors. Take screenshots of a few figure items in
    light and dark mode and look at them.
 9. **Human-readable review:** read every passage once more for filler sentences, broken references,
    wording slips, wrong facts and HTML that renders oddly (an underline that renders bold, etc.).
+
+Keep the evidence with the sources in the project files (`sat-portal/tests/source/<batch>/`): blind
+solver answers, the rater's ratings, the overlap hits and decisions, the tell statistics, and the e2e
+output. A report without these files behind it is not proof.
+
+### Release checklist (all must be true before the PR)
+
+- [ ] Right module count, sizes, minutes, domain mix, 5-6 grid-ins per Math module; unique ids.
+- [ ] Every passage original (or credited public domain), 25-150 words, sensible averages, no filler.
+- [ ] Every Math key computed; every module blind-solved by independent solvers with all keys matching;
+      no double answers; every wrong choice a real, computed mistake.
+- [ ] Key letters: no letter over 35%, no run over 2, no blocks or alternation; length tells within target.
+- [ ] Difficulty: easier Module 2 has 4-6 hard items; hard Math Module 2 has 7+ items rated 4-5 on the
+      anchored rater; labels honest; every hard item has a rationale.
+- [ ] Graphs: RW line/bar graphs, Math data displays, trig, circles, figures; rendered and checked in
+      light, dark and phone widths; no answer-giving captions.
+- [ ] Overlap: 8-gram, topic, number-set and fingerprint checks done against all live tests and the
+      official references; every close match decided.
+- [ ] `check-tests.js`, `check-skills.js`, shuffle simulation and e2e (both routes, boundaries, 1600
+      all-correct, no console errors) pass.
+- [ ] Report to the owner lists weaknesses first and marks anything NOT RUN.
 
 ---
 
@@ -575,6 +694,9 @@ Keep sources (the Python files that build the JSON) in the project files under
 10. **Save notes** for next time: what was used, what failed, new lessons. Add new lessons to section 15
     of this file in the same PR or a follow-up.
 
+If work was interrupted, look at the actual files and notes and resume from the last step that was
+verified. Do not restart, and do not assume a draft was approved.
+
 Batches: make one free and one adaptive test per batch (245 questions). Do not start the next batch until
 the owner asks.
 
@@ -608,6 +730,15 @@ Then adapt:
   RW Module 2 = RW2H; Math Module 1 = M1 with a few M2E items swapped in; Math Module 2 = M2H.
 - Then run all gates in section 10 and publish as in section 12.
 
+ChatGPT's own "SAT Test Factory" skill (uploaded 2026-12-14) was merged into this playbook. Parts we did
+not adopt, and why: separate student and teacher HTML files and a PDF report (our site is the delivery,
+and the explanations are the teacher material); not showing a score estimate (the site shows one, clearly
+labelled as an estimate, by the owner's choice); its bank schema (we use the JSON in section 11); a fixed
+17/5 split per Math module (we allow 5-6 grid-ins); its "route RW at 16" (our site needs 17). When we
+adapt a ChatGPT draft, its teacher file's fields (strongest wrong choice, distractor reasons, ratings)
+are useful raw material for our explanations, but its own verification claims are not evidence: a
+"verified" key in a draft has been wrong before.
+
 Prompt ideas that improved ChatGPT drafts over time: hash keys in the student file, separate teacher file,
 no A-B-C-D blocks, explanations that quote choice text, real graphs without captions, trig and figures in
 every Math module, key neither longest nor shortest, 90-150 word hard passages, at least 8 truly hard M2H
@@ -633,6 +764,8 @@ items, no repeated templates, no reuse of our live items.
   tell, absolute words, telegraphed answers, filler sentences, data captions, values on gridlines, split
   sentences around figures, label collisions, throwaway distractors, near-twins of our items, "original
   literary prose" labels inside passages, underlines rendering bold, teacher mode leaking keys.
+- A ChatGPT draft's "verified" key was wrong (Practice Test 11, M2E-01: its own check had the same
+  error). Draft verification claims are not evidence; solve every item yourself.
 - The `.confirm` box showing although hidden (CSS `display:flex` beats `[hidden]`). Fixed in site v6.
 - Running a check script from the wrong folder gives false problems: run scripts from the folder their
   relative paths expect.
@@ -694,6 +827,9 @@ for name, mod in [("M1", m_r), ("M2E", m_e), ("M2H", m_h)]:
         if not ok: bad += 1; print(name, i, "MISMATCH", q['answer'], v)
 print("bad", bad)
 ```
+
+`eval` is safe here only because the `chk` expressions are written by us. Never `eval` text taken from
+an uploaded draft; reconstruct the math yourself.
 
 Note: for SPR, the extra accepted decimals (like "5.833") are only close to the exact value; compare
 with a tolerance of 1e-3 and make sure the main answer is exact.
@@ -794,20 +930,23 @@ W = ('always', 'never', 'entirely', 'must', 'every', 'only', 'all', 'completely'
 t = json.load(open(sys.argv[1]))
 for m in t['modules']:
     if m['section'] != 'rw': continue
-    longest = shortest = n = absw = 0
+    longest = shortest = tl = ts = n = absw = 0
     for q in m['questions']:
         if q['skill'] in ('Words in Context', 'Transitions', 'Boundaries', 'Form, Structure, and Sense'): continue
         n += 1; L = {k: len(v) for k, v in q['choices'].items()}; K = q['answer']
         if L[K] == max(L.values()) and list(L.values()).count(L[K]) == 1: longest += 1
         if L[K] == min(L.values()) and list(L.values()).count(L[K]) == 1: shortest += 1
+        tl += L[K] == max(L.values()); ts += L[K] == min(L.values())   # including ties
         absw += sum(1 for k, v in q['choices'].items() if k != K and any(re.search(rf'\b{w}\b', v.lower()) for w in W))
     keys = [q['answer'] for q in m['questions'] if q['type'] == 'mc']
-    print(m['module'], m.get('tier', ''), f"reading items {n}: key longest {longest}, shortest {shortest};",
+    print(m['module'], m.get('tier', ''), f"reading items {n}: key longest {longest} ({tl} with ties), shortest {shortest} ({ts} with ties);",
           f"wrong choices with absolute words {absw};", dict(collections.Counter(keys)))
 ```
 
 Target: key uniquely longest and uniquely shortest each about n/4 or less; absolute words spread across
-right and wrong choices.
+right and wrong choices. Also count ties: in RW the key should be longest **including ties** and shortest
+including ties no more than 30% of the multiple-choice items each (8 of 27). In Math, numeric options often
+tie, so aim for unique extremes at or under 30% and report ties honestly. Never pad choices to pass.
 
 ### A7. Shuffle simulation (Node, run from the repo root)
 
@@ -962,4 +1101,5 @@ Math templates already used: see the list at the end of section 7.
 
 _History: method built from November to December 2026 across 20 tests (Free 1-10, Adaptive 1-10),
 a full independent review on 2026-12-04 (0 wrong keys in 1,470 questions after fixes) and reviews of 8
-outside drafts. Update this file whenever the method changes._
+outside drafts. On 2026-12-14 the best parts of ChatGPT's "SAT Test Factory" skill were merged in.
+Update this file whenever the method changes._
