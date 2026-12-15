@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kalam:wght@700&family=Lexend:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=JetBrains+Mono:wght@500;700&display=swap">
-<link rel="stylesheet" href="/assets/sat.css?v=08e7f31f98">
+<link rel="stylesheet" href="/assets/sat.css?v=11356b361e">
 <script>(function(){try{var r=document.documentElement,L=localStorage,m=L.getItem("sat-mode"),k=L.getItem("sat-skin"),a=L.getItem("sat-accent"),F={pastel:"Nunito:wght@700;800",arena:"Space+Grotesk:wght@500;600;700",easy:"Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400"},f=function(n){var l=document.createElement("link");l.rel="stylesheet";l.id="font-"+n;l.href="https://fonts.googleapis.com/css2?family="+F[n]+"&display=swap";document.head.appendChild(l)};if(m==="dark"||m==="light")r.setAttribute("data-theme",m);if(k==="pastel"||k==="arena"){r.setAttribute("data-skin",k);f(k)}if(L.getItem("sat-size")==="large")r.setAttribute("data-size","large");if(L.getItem("sat-read")==="easy"){r.setAttribute("data-read","easy");f("easy")}var A={blue:["#1d4ed8","#e7eefd","#8fb0ff","#1b2742"],teal:["#0f766e","#dcf3f0","#5eead4","#13302f"],violet:["#6d28d9","#efe8fd","#b9a4fb","#272044"],green:["#15803d","#e2f4e7","#6ee79a","#15301f"],rose:["#be123c","#fde7ec","#fb8aa0","#391a24"],orange:["#c2410c","#fdeadf","#fda36b","#3a2416"],lime:["#4d7c0f","#ecf6d6","#b8f23a","#25321a"]},c=A[a]||A[{pastel:"violet",arena:"lime"}[k]];if(!c)return;var d=m==="dark"||(m!=="light"&&matchMedia("(prefers-color-scheme: dark)").matches),s=r.style;s.setProperty("--course-accent",d?c[2]:c[0]);s.setProperty("--course-accent-text",d?c[2]:c[0]);s.setProperty("--course-tint",d?c[3]:c[1]);s.setProperty("--course-on-accent",d?"#0b1020":"#ffffff")}catch(e){}})();</script>
 <noscript><style>.rise{opacity:1!important;transform:none!important}</style></noscript>
 </head>
@@ -60,10 +60,11 @@
 <main class="wrap" id="app" tabindex="-1"><div class="stack">
     <span class="eyebrow">Mock tests</span><h1>Mini mock tests</h1>
     <p class="lead">Short timed sets for quick revision: 12 Reading and Writing questions, then 10 Math questions, in about 30 minutes.</p>
+    <p class="tcounts"><b>12 mini tests:</b> 5 easy · 5 medium · 2 hard</p>
     <p class="note" style="max-width:70ch">Each mini test covers all eight SAT skill areas, keeps the real test's time per question and explains every answer. You get your number right and the skills to review, not a 400–1600 score: 22 questions are too few for an honest estimate. For a score, take a <a href="/practice-tests/">full-length practice test</a>.</p>
     
     <section class="stack tgroup" style="gap:12px" aria-labelledby="sec-easy">
-      <div class="tg-head"><h2 id="sec-easy">Easy</h2><span class="tg-count">5 tests · 22 questions · 30 min each</span></div>
+      <div class="tg-head"><h2 id="sec-easy">Easy</h2><span class="tg-count"><b>5 available</b> · 22 questions · 30 min each</span></div>
       <p class="note" style="max-width:68ch">The basics of every question type. Good for a first check or a quick warm-up.</p>
       <div class="tgrid"><article class="tcard tmini c1 rise" style="--i:0" id="t-mini-easy-1">
       <svg class="scribble" aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22c6-10 12-10 16 0s10 10 16 0"></path></svg>
@@ -107,7 +108,7 @@
       <div class="confirm" data-ask="mini-easy-5" hidden=""><p></p><div class="row"><button class="btn sm" data-yes="mini-easy-5">Yes, start</button><button class="btn ghost sm" data-no="mini-easy-5">Cancel</button></div></div>
     </article></div>
     </section><section class="stack tgroup" style="gap:12px" aria-labelledby="sec-medium">
-      <div class="tg-head"><h2 id="sec-medium">Medium</h2><span class="tg-count">5 tests · 22 questions · 30 min each</span></div>
+      <div class="tg-head"><h2 id="sec-medium">Medium</h2><span class="tg-count"><b>5 available</b> · 22 questions · 30 min each</span></div>
       <p class="note" style="max-width:68ch">Questions at the level of a typical SAT module. Good for regular revision.</p>
       <div class="tgrid"><article class="tcard tmini c1 rise" style="--i:0" id="t-mini-medium-1">
       <svg class="scribble" aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22c6-10 12-10 16 0s10 10 16 0"></path></svg>
@@ -151,7 +152,7 @@
       <div class="confirm" data-ask="mini-medium-5" hidden=""><p></p><div class="row"><button class="btn sm" data-yes="mini-medium-5">Yes, start</button><button class="btn ghost sm" data-no="mini-medium-5">Cancel</button></div></div>
     </article></div>
     </section><section class="stack tgroup" style="gap:12px" aria-labelledby="sec-hard">
-      <div class="tg-head"><h2 id="sec-hard">Hard</h2><span class="tg-count">2 tests · 22 questions · 30 min each</span></div>
+      <div class="tg-head"><h2 id="sec-hard">Hard</h2><span class="tg-count"><b>2 available</b> · 22 questions · 30 min each</span></div>
       <p class="note" style="max-width:68ch">Questions from the level of the SAT's harder second module. For students aiming at 1400+.</p>
       <div class="tgrid"><article class="tcard tmini c1 rise" style="--i:0" id="t-mini-hard-1">
       <svg class="scribble" aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22c6-10 12-10 16 0s10 10 16 0"></path></svg>
@@ -206,6 +207,6 @@
   </div>
 </footer>
 
-<script src="/assets/sat.js?v=91d3cb51f8" defer></script>
+<script src="/assets/sat.js?v=a67c619b1e" defer></script>
 </body>
 </html>

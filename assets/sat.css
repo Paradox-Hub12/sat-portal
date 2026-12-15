@@ -783,6 +783,16 @@ details.guide > summary{border-bottom-color:color-mix(in srgb,var(--h) 18%,var(-
 .tmini .confirm{font-size:.82rem;padding:10px}
 .tmini .confirm:not([hidden]) ~ *{display:none}
 .tmore{display:flex;align-items:center;justify-content:center;min-height:190px;border:2px dashed color-mix(in srgb,var(--course-ink) 16%,transparent);border-radius:14px;color:var(--muted);font-size:.85rem;text-align:center;padding:16px}
+.tmore-go{flex-direction:column;gap:10px;text-decoration:none;color:var(--muted);transition:border-color .2s,color .2s}
+.tmore-go:hover{border-color:var(--h,var(--course-accent-text));color:var(--ink)}
+@media (min-width:900px){ .tgrid.few{grid-template-columns:repeat(5,minmax(0,1fr))} }
+@media (max-width:520px){ .tgrid.few .tmore-go{grid-column:1/-1;min-height:0;flex-direction:row;padding:14px} }
+.tg-head h2 a{color:inherit;text-decoration:none}
+.tg-head h2 a:hover{text-decoration:underline}
+.tg-count b{color:var(--ink)}
+.tmore-go .btn{white-space:nowrap}
+.tcounts{font-size:.95rem}
+.tcounts a{font-weight:600}
 @media (max-width:520px){ .tgrid{grid-template-columns:1fr 1fr;gap:12px} .tmini{min-height:0} .tmore{min-height:120px} }
 
 /* Inside a timed test: only a touch of the notebook, so nothing distracts */

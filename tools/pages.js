@@ -76,9 +76,21 @@ const PAGES = [
   },
   {
     path: "/practice-tests/", page: "test", nav: "test",
-    title: "Free Full-Length SAT Practice Tests | My Rough Page",
-    description: "Twenty-four free full-length digital SAT practice tests, twelve of them adaptive: 98 timed questions each, a built-in calculator, an estimated score and explanations.",
+    title: "36 Free SAT Practice Tests: Full-Length, Adaptive and Mini | My Rough Page",
+    description: "Free digital SAT practice tests: 12 non-adaptive and 12 adaptive full-length tests with an estimated score, plus 12 mini tests for 30-minute revision. Every answer explained.",
     crumbs: [["Practice tests", "/practice-tests/"]],
+  },
+  {
+    path: "/practice-tests/non-adaptive/", page: "test-linear", nav: "test",
+    title: "12 Free Full-Length SAT Practice Tests (Non-Adaptive) | My Rough Page",
+    description: "Twelve free full-length digital SAT practice tests where everyone gets the same questions: 98 timed questions each, a built-in calculator, an estimated score and explanations.",
+    crumbs: [["Practice tests", "/practice-tests/"], ["Non-adaptive tests", "/practice-tests/non-adaptive/"]],
+  },
+  {
+    path: "/practice-tests/adaptive/", page: "test-adaptive", nav: "test",
+    title: "12 Free Adaptive SAT Practice Tests, Full-Length | My Rough Page",
+    description: "Twelve free full-length adaptive SAT practice tests: Module 2 gets easier or harder like the real digital SAT. 98 timed questions, an estimated score and explanations.",
+    crumbs: [["Practice tests", "/practice-tests/"], ["Adaptive tests", "/practice-tests/adaptive/"]],
   },
   {
     path: "/mock-tests/", page: "mock", nav: "test",
