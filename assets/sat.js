@@ -549,9 +549,9 @@ function testCards(){
   const C=TEST_COUNTS();
   const card=(t,i)=>{ const st=testStatus(t.id); const go=st.k==="progress"?"Resume":st.k==="retake"?"Retake":"Start";
     return `<a class="tcard ${t.adaptive?"c4":"c1"} rise" style="--i:${i}" href="${PATH.test}?start=${t.id}" aria-label="${go} ${t.name}"><span class="ttags"><span class="tag">${t.adaptive?"Adaptive":"Non-adaptive"}</span>${st.k==="avail"?"":BADGE[st.k]}</span><h3><span class="hl">Test ${testNum(t)}</span></h3>${levelTag(t)}${st.best?scoreStamp(st.best):""}<span class="tgo-link">${go} <i aria-hidden="true">→</i></span></a>`; };
-  return `<p class="tcounts" style="margin-top:-6px"><b>${C.all} free tests:</b> <a href="${PATH.lin}">${C.lin} non-adaptive</a> · <a href="${PATH.ada}">${C.ada} adaptive</a> · <a href="${PATH.mock}">${C.mini} mini</a></p>
+  return `<p class="tcounts" style="margin-top:-6px"><b>${C.all} free tests:</b> <a href="${PATH.mock}">${C.mini} mini</a> · <a href="${PATH.lin}">${C.lin} non-adaptive</a> · <a href="${PATH.ada}">${C.ada} adaptive</a></p>
     <p class="note">Every full-length test: 98 questions, 2 h 14 min, with a score report.</p><div class="tlist">${card(next(false),0)}${card(next(true),1)}
-    <a class="tcard tall rise" style="--i:2" href="${PATH.test}"><h3><span class="hl">See all ${C.all} tests</span></h3><p>${C.lin} non-adaptive · ${C.ada} adaptive · ${C.mini} mini</p><span class="tgo-link">All practice tests <i aria-hidden="true">→</i></span></a>
+    <a class="tcard tall rise" style="--i:2" href="${PATH.test}"><h3><span class="hl">See all ${C.all} tests</span></h3><p>${C.mini} mini · ${C.lin} non-adaptive · ${C.ada} adaptive</p><span class="tgo-link">All practice tests <i aria-hidden="true">→</i></span></a>
     </div>
     <p class="note" style="margin-top:10px">Only have 30 minutes? Try one of ${MINI_TESTS.length} <a href="${PATH.mock}">mini mock tests</a>: 22 questions at an easy, medium or hard level.</p>`;
 }
@@ -1042,14 +1042,14 @@ function viewTestIntro(){
   app.innerHTML = `<div class="stack">
     ${hub?`<span class="eyebrow">Practice tests</span><h1>Free SAT practice tests</h1>
     <p class="lead">Full-length tests timed like the digital SAT, with an estimated score, plus short mini tests for quick revision. Every question is explained.</p>
-    <p class="tcounts"><b>${C.all} free tests:</b> <a href="${PATH.lin}">${C.lin} non-adaptive</a> · <a href="${PATH.ada}">${C.ada} adaptive</a> · <a href="${PATH.mock}">${C.mini} mini</a></p>`
+    <p class="tcounts"><b>${C.all} free tests:</b> <a href="${PATH.mock}">${C.mini} mini</a> · <a href="${PATH.lin}">${C.lin} non-adaptive</a> · <a href="${PATH.ada}">${C.ada} adaptive</a></p>`
     :`<span class="eyebrow"><a href="${PATH.test}">Practice tests</a></span><h1>${kind?"Adaptive":"Non-adaptive"} practice tests</h1>
     <p class="lead">${kind?"Full-length tests that adapt like the real SAT, with an estimated score and an explanation for every question.":"Full-length tests where everyone gets the same questions, with an estimated score and an explanation for every question."}</p>`}
     <p class="note">Before your first timed test, read the <a href="/strategies/pacing/">pacing guide</a> and <a href="/strategies/adaptive-sat/">how the adaptive SAT works</a>.${hub?"":` Also try the <a href="${kind?PATH.lin:PATH.ada}">${kind?"non-adaptive":"adaptive"} tests</a> or a 30-minute <a href="${PATH.mock}">mini test</a>.`}</p>
     ${other?otherNote():""}
+    ${hub?minigroup():""}
     ${kind!==true?group(false,"sec-linear","Non-adaptive tests","Everyone gets the same mix of easy, medium and hard questions. A good place to get your first score.",hub):""}
     ${kind!==false?group(true,"sec-adaptive","Adaptive tests","Like the real SAT: Module 2 gets easier or harder depending on how you did in Module 1.",hub):""}
-    ${hub?minigroup():""}
     <section class="panel nb stack" style="gap:12px" aria-labelledby="plan-h">
       <h2 id="plan-h" class="h3">Every test has the same plan</h2>
       ${dayStrip()}
