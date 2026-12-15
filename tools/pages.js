@@ -261,6 +261,22 @@ const CHEATSHEETS = [
 ];
 
 const CHAPTERS = [
+  { slug: "number-types", area: "alg", title: "Number Types for the SAT: Integers, Primes, Factors | My Rough Page",
+    description: "Free SAT math basics chapter: integers, rational and irrational numbers, even and odd rules, primes, factors, GCF, LCM and remainders, with step-by-step examples and practice." },
+  { slug: "order-of-operations", area: "alg", title: "Order of Operations for the SAT, Explained Simply | My Rough Page",
+    description: "Free SAT math basics chapter: the order of operations, left-to-right ties, negatives with exponents, fraction bars and plugging in values, with walkthroughs and SAT-style practice." },
+  { slug: "positive-and-negative-numbers", area: "alg", title: "Positive and Negative Numbers: SAT Math Basics | My Rough Page",
+    description: "Free SAT math basics chapter: adding, subtracting, multiplying and dividing negative numbers, absolute value and distance on the number line, with walkthroughs and practice." },
+  { slug: "like-terms-and-distributing", area: "alg", title: "Like Terms and Distributing: SAT Algebra Basics | My Rough Page",
+    description: "Free SAT math basics chapter: combining like terms, distributing (including negatives), multiplying two binomials, factoring out a common factor and matching coefficients." },
+  { slug: "fractions-decimals-and-percents", area: "alg", title: "Fractions, Decimals and Percents: SAT Math Basics | My Rough Page",
+    description: "Free SAT math basics chapter: adding, multiplying and dividing fractions, converting between fractions, decimals and percents, and percent increase and decrease." },
+  { slug: "exponent-basics", area: "alg", title: "Exponent Rules and Square Roots: SAT Math Basics | My Rough Page",
+    description: "Free SAT math basics chapter: exponent rules, zero and negative exponents, powers of products and simplifying square roots, with step-by-step examples and practice." },
+  { slug: "word-problems-into-algebra", area: "alg", title: "Turning Word Problems into Algebra for the SAT | My Rough Page",
+    description: "Free SAT math basics chapter: translating words into equations, the \"less than\" trap, starting value plus rate models and a step-by-step method, with SAT-style practice." },
+  { slug: "sentence-building-blocks", area: "conv", title: "Subjects, Verbs and Clauses: SAT Grammar Basics | My Rough Page",
+    description: "Free SAT grammar basics chapter: finding the subject and main verb, independent and dependent clauses, phrases, fragments and run-ons, with walkthroughs and SAT-style practice." },
   { slug: "linear-equations-one-variable", area: "alg",
     title: "Linear Equations in One Variable, Explained: SAT Chapter | My Rough Page",
     description: "A full SAT chapter on linear equations in one variable: balancing, clearing fractions, solution counts, word problems and Desmos, with labs and 6 practice questions." },

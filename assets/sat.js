@@ -513,7 +513,7 @@ const CHAPTER_LIST=[
   ["words-in-context","Words in context","craft",0,["words-in-context"]],["text-structure-and-purpose","Text structure and purpose","craft",0,["text-structure-and-purpose"]],["cross-text-connections","Cross-text connections","craft",0,["cross-text-connections"]],
   ["central-ideas-and-details","Central ideas and details","info",0,["central-ideas-and-details"]],["command-of-evidence","Command of evidence: text and data","info",0,["command-of-evidence-textual","command-of-evidence-quantitative"]],["inferences","Inferences","info",0,["inferences"]]
 ];
-const CHAPTERS_READY=["linear-equations-one-variable"];
+const CHAPTERS_READY=["linear-equations-one-variable","number-types","order-of-operations","positive-and-negative-numbers","like-terms-and-distributing","fractions-decimals-and-percents","exponent-basics","word-problems-into-algebra","sentence-building-blocks"];
 const chapterHref=slug=>`/study/chapters/${slug}/`;
 const chReady=c=>CHAPTERS_READY.includes(c[0]);
 const chaptersFor=skill=>CHAPTER_LIST.filter(c=>c[4].includes(skill)&&chReady(c));

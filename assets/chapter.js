@@ -26,14 +26,15 @@ function balancedOrders(qs){
 }
 
 /* ---------- page ---------- */
-const lessonHref=`/lessons/${C.lesson}.html`;
+const lessonHref=C.lesson?`/lessons/${C.lesson}.html`:"";
+const nLabs=C.sections.filter(s=>s.lab).length;
 function head(){
   return `<nav class="crumbs" aria-label="Breadcrumb"><a href="/study/">Study</a> › <a href="${C.area.path}">${C.area.name}</a> › ${esc(C.h1)}</nav>
   <header class="ch-head stack" style="gap:10px">
     <span class="eyebrow">${C.unit}</span>
     <h1>${C.h1}</h1>
     <p class="lead">${C.intro}</p>
-    <div class="ch-meta"><span class="chip">${C.minutes} min read</span><span class="chip">${C.sections.filter(s=>s.lab).length} interactive labs</span><span class="chip">${C.check.length} practice questions</span><a class="ch-quick" href="${lessonHref}">Quick lesson instead →</a></div>
+    <div class="ch-meta"><span class="chip">${C.minutes} min read</span>${nLabs?`<span class="chip">${nLabs} interactive lab${nLabs>1?"s":""}</span>`:""}<span class="chip">${C.check.length} practice questions</span>${lessonHref?`<a class="ch-quick" href="${lessonHref}">Quick lesson instead →</a>`:""}</div>
   </header>
   <aside class="inshort" aria-label="In short"><b>In short</b><ul>${C.inShort.map(x=>`<li>${x}</li>`).join("")}</ul></aside>
   <div class="ch-keys">${C.keys.map((k,i)=>`<div class="ch-key k${i+1}"><span class="ch-key-t">${k.t}</span><b>${k.big}</b><p>${k.d}</p></div>`).join("")}</div>
@@ -69,7 +70,7 @@ function checkShell(){
 }
 function foot(){
   return `<section class="panel nb ch-end"><h2 class="h3">The whole chapter in two sentences</h2><p>${C.takeaway}</p>
-    <div class="row"><a class="btn" href="${lessonHref}">Practise with the quick lesson</a><a class="btn ghost" href="${C.area.path}">Back to ${C.area.name}</a><a class="btn ghost" href="/study/chapters/">All chapters</a></div></section>`;
+    <div class="row">${C.next?`<a class="btn" href="/study/chapters/${C.next[0]}/">Next: ${C.next[1]} →</a>`:""}${lessonHref?`<a class="btn${C.next?" ghost":""}" href="${lessonHref}">Practise with the quick lesson</a>`:""}<a class="btn ghost" href="${C.area.path}">Back to ${C.area.name}</a><a class="btn ghost" href="/study/chapters/">All chapters</a></div></section>`;
 }
 app.innerHTML=`<article class="ch stack">${head()}${C.sections.map(section).join("")}${checkShell()}${foot()}</article>`;
 
