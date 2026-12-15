@@ -436,8 +436,8 @@ function testStatus(id){
 const testNum=t=>t.name.match(/\d+$/)[0];
 const testLevel=t=>!t.note?0:/little tougher|Tougher harder/.test(t.note)?1:2;
 const LEVELS=["Standard","Tougher","Hard"];
-const levelTag=t=>{ const l=testLevel(t); return `<span class="tlevel"><span class="dots" aria-hidden="true">${[0,1,2].map(i=>`<i${i<=l?' class="on"':""}></i>`).join("")}</span>${LEVELS[l]}<span class="sr"> difficulty</span></span>`; };
-const miniLevelTag=lv=>{ const l=["easy","medium","hard"].indexOf(lv); return `<span class="tlevel"><span class="dots" aria-hidden="true">${[0,1,2].map(i=>`<i${i<=l?' class="on"':""}></i>`).join("")}</span>${["Easy","Medium","Hard"][l]}<span class="sr"> difficulty</span></span>`; };
+const levelTag=t=>{ const l=testLevel(t); return `<span class="tlevel lv${l}"><span class="dots" aria-hidden="true">${[0,1,2].map(i=>`<i${i<=l?' class="on"':""}></i>`).join("")}</span>${LEVELS[l]}<span class="sr"> difficulty</span></span>`; };
+const miniLevelTag=lv=>{ const l=["easy","medium","hard"].indexOf(lv); return `<span class="tlevel lv${l}"><span class="dots" aria-hidden="true">${[0,1,2].map(i=>`<i${i<=l?' class="on"':""}></i>`).join("")}</span>${["Easy","Medium","Hard"][l]}<span class="sr"> difficulty</span></span>`; };
 const statusTag=id=>{ const st=testStatus(id); return st.k==="avail"?"":`<span class="ttags">${BADGE[st.k]}</span>`; };
 const scoreStamp=b=>`<p class="tscore"><span>Best score</span><b>${b}</b></p>`;
 
@@ -857,15 +857,17 @@ const FULL_TESTS = [
 const MINI_LEVELS=[["easy","Easy","The basics of every question type. Good for a first check or a quick warm-up."],
   ["medium","Medium","Questions at the level of a typical SAT module. Good for regular revision."],
   ["hard","Hard","Questions from the level of the SAT's harder second module. For students aiming at 1400+."]];
-const MINI_TESTS = [["easy",5],["medium",5],["hard",2]].flatMap(([lv,n])=>Array.from({length:n},(_,i)=>{ const L=MINI_LEVELS.find(x=>x[0]===lv)[1];
-  return {id:`mini-${lv}-${i+1}`, name:`${L} Mini Test ${i+1}`, file:`/tests/mini/mini-${lv}-${i+1}.json`, mini:true, level:lv}; }));
+// Mini Test 1-12 came first (Easy 1-5, Medium 6-10, Hard 11-12); later batches are added at the end so existing numbers never change.
+// Mini Test 13-20 (from Practice Test 13): Easy 13-16, Medium 17-19, Hard 20. The level shows as dots on each card.
+// Mini Test 21-24: Hard 4-7, new items written for SAT Portal.
+const MINI_BATCHES = [[["easy",1,5],["medium",1,5],["hard",1,2]], [["easy",6,9],["medium",6,8],["hard",3,3]], [["hard",4,7]]];
+const MINI_TESTS = MINI_BATCHES.flat().flatMap(([lv,a,b])=>Array.from({length:b-a+1},(_,i)=>({id:`mini-${lv}-${a+i}`, file:`/tests/mini/mini-${lv}-${a+i}.json`, mini:true, level:lv})))
+  .map((t,i)=>({...t, name:`Mini Test ${i+1}`}));
 const testMeta=id=>FULL_TESTS.find(t=>t.id===id)||MINI_TESTS.find(t=>t.id===id);
 const isMini=id=>!!MINI_TESTS.find(t=>t.id===id);
 // Each kind of test has its own page; the practice tests page shows a few of each.
 const testPage=t=>t.mini?PATH.mock:t.adaptive?PATH.ada:PATH.lin;
 const TEST_COUNTS=()=>{ const a=FULL_TESTS.filter(t=>t.adaptive).length; return {all:FULL_TESTS.length+MINI_TESTS.length, lin:FULL_TESTS.length-a, ada:a, mini:MINI_TESTS.length}; };
-// Minis in level order Easy 1, Medium 1, Hard 1, Easy 2, ... so the practice tests page shows a mix of levels.
-const MINI_MIX=()=>{ const by=MINI_LEVELS.map(([lv])=>MINI_TESTS.filter(t=>t.level===lv)), out=[]; for(let i=0;i<Math.max(...by.map(b=>b.length));i++) by.forEach(b=>b[i]&&out.push(b[i])); return out; };
 // The tests a visitor sees first: one in progress, then ones not taken yet, then ones already taken.
 const pickTests=(ts,n)=>{ const k=t=>testStatus(t.id).k; return ["progress","avail","retake"].flatMap(x=>ts.filter(t=>k(t)===x)).slice(0,n); };
 const ROUTE_AT = 0.6;   // share of Module 1 answered correctly that moves a student to the harder Module 2
@@ -1044,10 +1046,10 @@ function viewTestIntro(){
   const best=id=>hist.filter(h=>h.tid===id).reduce((m,h)=>Math.max(m,h.total),0);
   const DOODLE=['<path d="M4 22c6-10 12-10 16 0s10 10 16 0"/>','<path d="M6 20l6 6 14-16"/>','<path d="M6 8h22M6 16h16M6 24h20"/>','<path d="M16 4l3 8 8 1-6 6 2 8-7-4-7 4 2-8-6-6 8-1z"/>','<path d="M4 26L16 6l12 20z"/>','<circle cx="16" cy="16" r="10"/><path d="M16 10v6l4 3"/>','<path d="M6 26V14M14 26V8M22 26V18M30 26V4"/>','<path d="M4 16h24M20 8l8 8-8 8"/>','<path d="M8 6c8 0 8 20 16 20M8 26c8 0 8-20 16-20"/>','<path d="M16 4v24M4 16h24"/>'];
   const card=(t,i)=>{ const mine=inProgress&&T.tid===t.id, n=t.name.match(/\d+$/)[0], b=t.mini?testStatus(t.id).best:best(t.id);
-    return `<article class="tcard tmini ${t.adaptive?"c4":"c1"} rise" style="--i:${i}" id="t-${t.id}">
+    return `<article class="tcard tmini ${t.mini?"c5":t.adaptive?"c4":"c1"} rise" style="--i:${i}" id="t-${t.id}">
       <svg class="scribble" aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">${DOODLE[(+n-1)%DOODLE.length]}</svg>
       ${statusTag(t.id)}
-      <h3><span class="hl">${t.mini?(hub?t.name.replace(" Test",""):"Mini Test "+n):"Test "+n}</span><span class="sr"> (${t.mini?t.level:t.adaptive?"adaptive":"non-adaptive"})</span></h3>
+      <h3><span class="hl">${t.mini?t.name:"Test "+n}</span><span class="sr"> (${t.mini?t.level:t.adaptive?"adaptive":"non-adaptive"})</span></h3>
       ${t.mini?miniLevelTag(t.level):levelTag(t)}
       ${mine?`<p class="tprog">${tmodName(T.mi)}, question ${T.qi+1}</p>`:b?scoreStamp(b):""}
       <div class="tgo">${mine
@@ -1067,7 +1069,7 @@ function viewTestIntro(){
   const minigroup=()=>`<section class="stack tgroup" style="gap:12px" aria-labelledby="sec-mini">
       <div class="tg-head"><h2 id="sec-mini"><a href="${PATH.mock}">Mini tests</a></h2><span class="tg-count">${avail(C.mini)} · 22 questions · 30 min each</span></div>
       <p class="note" style="max-width:68ch">Short timed sets for quick revision, at easy, medium and hard levels. You get your number right and the skills to review, not a 400–1600 score.</p>
-      <div class="tgrid few">${pickTests(MINI_MIX(),4).map(card).join("")}${more(PATH.mock,`${C.mini} mini tests`)}</div>
+      <div class="tgrid few">${pickTests(MINI_TESTS,4).map(card).join("")}${more(PATH.mock,`${C.mini} mini tests`)}</div>
     </section>`;
   const mgroup=([lv,L,intro])=>{ const ts=MINI_TESTS.filter(t=>t.level===lv);
     return `<section class="stack tgroup" style="gap:12px" aria-labelledby="sec-${lv}">

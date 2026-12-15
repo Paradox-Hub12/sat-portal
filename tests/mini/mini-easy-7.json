@@ -1,0 +1,411 @@
+{
+ "id": "mini-easy-7",
+ "title": "Easy Mini Test 7",
+ "mini": true,
+ "level": "easy",
+ "note": "All questions are original. They were first drafted with an AI writing tool and then checked, corrected, and partly rewritten for SAT Portal. Some passages describe hypothetical studies; data labeled hypothetical are invented for practice.",
+ "modules": [
+  {
+   "section": "rw",
+   "module": 1,
+   "minutes": 14,
+   "questions": [
+    {
+     "id": "rw-01",
+     "number": 1,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Words in Context",
+     "passage": "When researchers catalogue handmade wooden toys, they distinguish marks produced during manufacture from marks added by later owners. The researchers have independently identified several workshop locations from dated purchase receipts. A set of parallel cuts near a toy's base may be characteristic of a particular workshop. Isolated scratches on its painted surfaces are less useful because they could have been made decades later. The cuts are thus more ______ of the toy's place of manufacture than the scratches are.",
+     "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+     "choices": {
+      "A": "protective",
+      "B": "indicative",
+      "C": "dependent",
+      "D": "representative"
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer. The parallel cuts \"may be characteristic of a particular workshop,\" while the scratches \"could have been made decades later.\" So the cuts are better evidence of where the toy was made. \"Indicative of\" means serving as a sign of, which fits this meaning. Choice A is incorrect. \"Protective\" means guarding something, but the cuts do not guard the place of manufacture. Choice C is incorrect. \"Dependent\" means relying on something, but the passage is about the cuts as evidence, not about the cuts relying on the workshop. Choice D is incorrect. \"Representative\" means a typical example of a group, but the cuts are signs that point to a workshop, not examples of a place.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "rw-02",
+     "number": 2,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Text Structure and Purpose",
+     "passage": "The council chamber had been fitted with a new table of pale wood, large enough for the papers to lie flat. Elias, who had served as clerk under three administrations, kept turning toward the corner where his old desk had stood. The councilors spoke briskly, pleased that no one would need to shift a document to make room for another. <u>When the chairman asked for the minutes of a meeting held twenty years before, Elias reached without looking into the deep drawer of the little cabinet that the workmen had neglected to remove.</u> The new table was a marvel of convenience, he decided, but the cabinet was still the room's memory.",
+     "prompt": "Which choice best describes the function of the underlined portion in the text as a whole?",
+     "choices": {
+      "A": "It illustrates a form of usefulness that the new arrangement has not replaced.",
+      "B": "It describes an inconvenience produced by the cramped arrangement of the older room.",
+      "C": "It suggests the chairman regrets replacing the clerk’s desk.",
+      "D": "It reveals that Elias is unable to adapt his filing methods to the new furniture."
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer. The new table is praised for convenience, but when an old record is needed, Elias finds it in the old cabinet without even looking. This sets up the last sentence, which calls the cabinet \"the room's memory.\" The underlined sentence shows a kind of usefulness that the new table has not replaced. Choice B is incorrect. Elias finds the minutes easily, so the sentence does not show an inconvenience of the old room. Choice C is incorrect. The chairman only asks for the minutes; the text never says how he feels about the old desk. Choice D is incorrect. Elias quickly finds the record, so nothing shows that he cannot adapt to the new furniture.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-03",
+     "number": 3,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Text Structure and Purpose",
+     "passage": "In a hypothetical analysis of handwritten scores, two musicians identify small changes in the spacing of notes. The first treats the spacing as evidence that the composer intended rhythmic variation. The second observes that the changes also occur on pages where the scribe had to fit unusually long lines of music into a narrow area. The second musician therefore compares passages written with abundant space to passages crowded near page margins. This comparison is designed to distinguish notational intent from constraints imposed by the page.",
+     "prompt": "Which choice best describes the main purpose of the text?",
+     "choices": {
+      "A": "To show that a composer’s rhythmic decisions depended on the scribe’s work",
+      "B": "To explain how crowded passages should be performed",
+      "C": "To describe a way to distinguish two causes of unusual spacing",
+      "D": "To explain why the musicians favor manuscripts with different types of spacing"
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer. The first musician thinks the spacing shows the composer's intended rhythm, while the second thinks crowding on the page may explain it. The second musician compares roomy passages with crowded ones, and the text says this comparison \"is designed to distinguish notational intent from constraints imposed by the page.\" Choice A is incorrect. The text does not show that the composer's rhythm depended on the scribe; the cause of the spacing is still being tested. Choice B is incorrect. The text never discusses how any passage should be performed. Choice D is incorrect. The text does not say that either musician prefers certain manuscripts.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "rw-04",
+     "number": 4,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Cross-Text Connections",
+     "passage": "Text 1\nIn a hypothetical linguistic study, frequent use of a regional expression in public notices is taken as evidence that the expression had become accepted in formal writing. The authors argue that repeated official use indicates a change in the expression's social status. \n\nText 2\nA study of a different expression finds that official notices adopted wording from a standard form distributed to local offices, even though officials avoided that wording in independently composed letters. The authors caution that a change in institutional documents may reflect a change in the mechanism of production rather than in the writer's linguistic preferences. They suggest examining documents prepared without the standardized form.",
+     "prompt": "Based on the texts, how would the author of Text 2 most likely respond to the claim in Text 1?",
+     "choices": {
+      "A": "By rejecting official notices as a source for the study of institutional language practices",
+      "B": "By arguing that the expression's frequent appearance indicates its rising status among local writers",
+      "C": "By questioning whether the notices independently reflect the writers' acceptance of the expression",
+      "D": "By suggesting that changes in social status generally precede the distribution of standardized forms"
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer. Text 1 treats frequent use in official notices as a sign that writers accepted the expression. Text 2 finds that notices can copy wording from a standard form that officials avoided in their own letters. So the author of Text 2 would question whether the notices really show the writers' own acceptance of the expression. Choice A is incorrect. Text 2 still uses official notices as evidence; it only warns about how to read them. Choice B is incorrect. This agrees with Text 1, but Text 2 warns against drawing that conclusion from notices. Choice D is incorrect. Text 2 says nothing about whether changes in status usually come before standardized forms.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-05",
+     "number": 5,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Command of Evidence: Textual",
+     "passage": "A conservation scientist hypothesizes that a particular varnish darkens under visible light because an additive reacts with oxygen. In preliminary trials, varnished samples under light darkened faster than samples stored in darkness. However, the illuminated chamber was slightly warmer. To establish that the proposed reaction, rather than warming, caused the darkening, the scientist designs a trial with identical temperature and light conditions for all samples.",
+     "prompt": "Which finding, if true, would most directly support the scientist's hypothesis?",
+     "choices": {
+      "A": "Samples without varnish remain lighter than samples bearing a layer of the varnish.",
+      "B": "Samples containing the additive darken in oxygen-rich air but not in oxygen-depleted air.",
+      "C": "Samples containing less varnish darken to a smaller extent under the same light intensity.",
+      "D": "Samples in warm illuminated air darken faster than samples in cool illuminated air."
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer. The scientist thinks the darkening happens because the additive reacts with oxygen. If samples with the additive darken in air with plenty of oxygen but not in air with little oxygen, this shows that oxygen is needed for the darkening, which directly supports the hypothesis. Choice A is incorrect. This only shows that the varnish darkens, not that oxygen and the additive cause it. Choice C is incorrect. This shows that more varnish means more darkening, but it does not test the role of oxygen. Choice D is incorrect. This finding supports warming as the cause, which is the competing explanation the scientist wants to rule out.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "rw-06",
+     "number": 6,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Command of Evidence: Quantitative",
+     "passage": "In a hypothetical experiment, two grades of a porous material are saturated with water and then left to dry under identical conditions. The two grades absorb different starting amounts. A researcher argues that the fine grade loses water more slowly over the observed interval, although it initially contains less water than the coarse grade. The graph shows the volume of water remaining in each sample at four hourly measurements.",
+     "prompt": "Which choice most effectively uses data from the graph to support the researcher's argument?",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Water remaining over time; Coarse: 1 68, 2 56, 3 44, 4 32; Fine: 1 46, 2 45, 3 43, 4 42\" viewBox=\"0 0 460 280\" style=\"max-width:460px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit;font-size:14px;fill:currentColor\"><text x=\"230\" y=\"16\" text-anchor=\"middle\" font-weight=\"bold\">Water remaining over time</text><line x1=\"64\" y1=\"211.0\" x2=\"432\" y2=\"211.0\" stroke=\"currentColor\" opacity=\".18\"/><text x=\"55\" y=\"215.0\" text-anchor=\"end\">0</text><line x1=\"64\" y1=\"166.75\" x2=\"432\" y2=\"166.75\" stroke=\"currentColor\" opacity=\".18\"/><text x=\"55\" y=\"170.75\" text-anchor=\"end\">20</text><line x1=\"64\" y1=\"122.5\" x2=\"432\" y2=\"122.5\" stroke=\"currentColor\" opacity=\".18\"/><text x=\"55\" y=\"126.5\" text-anchor=\"end\">40</text><line x1=\"64\" y1=\"78.25\" x2=\"432\" y2=\"78.25\" stroke=\"currentColor\" opacity=\".18\"/><text x=\"55\" y=\"82.25\" text-anchor=\"end\">60</text><line x1=\"64\" y1=\"34.0\" x2=\"432\" y2=\"34.0\" stroke=\"currentColor\" opacity=\".18\"/><text x=\"55\" y=\"38.0\" text-anchor=\"end\">80</text><path d=\"M64 34V211H432\" fill=\"none\" stroke=\"currentColor\"/><text x=\"110.0\" y=\"228\" text-anchor=\"middle\">1</text><text x=\"202.0\" y=\"228\" text-anchor=\"middle\">2</text><text x=\"294.0\" y=\"228\" text-anchor=\"middle\">3</text><text x=\"386.0\" y=\"228\" text-anchor=\"middle\">4</text><polyline points=\"110.0,60.55000000000001 202.0,87.10000000000001 294.0,113.64999999999999 386.0,140.2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"110.0\" cy=\"60.55000000000001\" r=\"3.6\" fill=\"currentColor\"/><circle cx=\"202.0\" cy=\"87.10000000000001\" r=\"3.6\" fill=\"currentColor\"/><circle cx=\"294.0\" cy=\"113.64999999999999\" r=\"3.6\" fill=\"currentColor\"/><circle cx=\"386.0\" cy=\"140.2\" r=\"3.6\" fill=\"currentColor\"/><text x=\"64\" y=\"269\" font-size=\"11\">Solid: Coarse</text><polyline points=\"110.0,109.22500000000001 202.0,111.4375 294.0,115.8625 386.0,118.075\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><circle cx=\"110.0\" cy=\"109.22500000000001\" r=\"3.6\" fill=\"currentColor\"/><circle cx=\"202.0\" cy=\"111.4375\" r=\"3.6\" fill=\"currentColor\"/><circle cx=\"294.0\" cy=\"115.8625\" r=\"3.6\" fill=\"currentColor\"/><circle cx=\"386.0\" cy=\"118.075\" r=\"3.6\" fill=\"currentColor\"/><text x=\"239\" y=\"269\" font-size=\"11\">Dashed: Fine</text><text x=\"248.0\" y=\"246\" text-anchor=\"middle\">Hour</text><text transform=\"translate(15 122.5) rotate(-90)\" text-anchor=\"middle\">Water (mL)</text></svg>",
+     "choices": {
+      "A": "The fine grade contains more water than the coarse grade at hour 1.",
+      "B": "The coarse grade has less water at hour 4 than the fine grade has at hour 1.",
+      "C": "The fine grade declines by 4 mL while the coarse grade declines by 36 mL.",
+      "D": "The coarse grade declines by 12 mL between hours 2 and 4."
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer. The researcher argues that the fine grade loses water more slowly. From hour 1 to hour 4, the fine grade goes from 46 to 42 mL, a loss of 4 mL, while the coarse grade goes from 68 to 32 mL, a loss of 36 mL. This directly shows the slower loss. Choice A is incorrect. At hour 1 the fine grade has 46 mL and the coarse grade has 68 mL, so the fine grade has less water, not more. Choice B is incorrect. This compares amounts at two different times, which does not show how fast each grade loses water. Choice D is incorrect. The coarse grade actually drops from 56 to 32 mL between hours 2 and 4, which is 24 mL, and this choice says nothing about the fine grade.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "rw-07",
+     "number": 7,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Inferences",
+     "passage": "A hypothetical archive holds letters exchanged between two instrument makers. One maker frequently requests more accurate drawings from the other, but these requests appear less often after a third person begins forwarding physical prototypes between the workshops. Neither maker appears to have improved his drawing technique in the later letters. The reduction in requests for drawings is therefore consistent with the possibility that ______",
+     "prompt": "Which choice most logically completes the text?",
+     "choices": {
+      "A": "the prototypes supplied information that drawings had previously needed to convey.",
+      "B": "the makers had begun to regard accurate drawings as unnecessary for their customers.",
+      "C": "the surviving later letters contain fewer technical discussions than the earlier letters.",
+      "D": "the third person taught the makers how to draft more detailed illustrations."
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer. Requests for better drawings dropped after a third person began sending physical prototypes between the workshops, and neither maker drew any better. This fits the idea that the prototypes gave the makers the information they had once needed from drawings. Choice B is incorrect. The text is about communication between the two workshops and says nothing about customers. Choice C is incorrect. The text reports fewer requests for drawings, not fewer technical discussions in general. Choice D is incorrect. The text says that neither maker improved his drawing technique, which goes against the idea that someone taught them to draw better.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "rw-08",
+     "number": 8,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Boundaries",
+     "passage": "A fictional cartographer developed an unusual method for showing elevation on a map printed with a limited number of colors. Instead of assigning a separate color to each elevation band, she used progressively denser patterns of diagonal ______ system permitted the printed map to convey several distinct ranges of elevation without requiring additional inks. The printer could reproduce the patterns using the same black ink already used for the outlines of roads and buildings. A later edition retained the patterning but changed the background color to improve legibility.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "lines, this",
+      "B": "lines this",
+      "C": "lines; this,",
+      "D": "lines. This"
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer. \"Instead of assigning a separate color to each elevation band, she used progressively denser patterns of diagonal lines\" is a complete sentence. \"This system permitted the printed map...\" is another complete sentence. A period correctly separates them. Choice A is incorrect. A comma alone cannot join two independent clauses; this creates a comma splice. Choice B is incorrect. With no punctuation at all, the two independent clauses run together. Choice C is incorrect. The semicolon is fine, but the comma after \"this\" wrongly separates \"this\" from the noun \"system\" that it describes.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "rw-09",
+     "number": 9,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Form, Structure, and Sense",
+     "passage": "A collection of fictional notebooks includes sketches of devices drawn by several apprentices. Each sketch bears the initials of its maker, and some contain notes explaining how the devices were meant to operate. The initials on the first two sketches are identical to ______ on the fifth sketch, suggesting that these three designs were produced by the same apprentice.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "that",
+      "B": "those",
+      "C": "it",
+      "D": "them"
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer. The sentence compares the initials on the first two sketches with the initials on the fifth sketch. The blank stands for \"the initials,\" which is plural, so the plural pronoun \"those\" is correct. Choice A is incorrect. \"That\" is singular, so it cannot stand for the plural noun \"initials.\" Choice C is incorrect. \"It\" is singular, so it does not agree with the plural noun \"initials.\" Choice D is incorrect. \"Them\" cannot be followed by a phrase like \"on the fifth sketch\" to point back to a noun in a comparison; \"those\" is the pronoun used for this purpose.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "rw-10",
+     "number": 10,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Form, Structure, and Sense",
+     "passage": "The historian found two plans of a city gate in a municipal archive. One was drawn before a major renovation and the other after it. The historian compared the drawings to establish which elements of the ______ original design had survived the renovation and which had been replaced.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "gates'",
+      "B": "gate",
+      "C": "gates",
+      "D": "gate's"
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer. The passage is about a single city gate, and the original design belongs to that gate. The singular possessive form \"gate's\" shows this ownership. Choice A is incorrect. \"Gates'\" is a plural possessive, but the passage refers to only one gate. Choice B is incorrect. \"Gate\" has no apostrophe, so it does not show that the design belongs to the gate, and \"the gate original design\" is not correct English. Choice C is incorrect. \"Gates\" is a plural noun with no apostrophe, so it neither refers to one gate nor shows possession.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "rw-11",
+     "number": 11,
+     "type": "mc",
+     "domain": "Expression of Ideas",
+     "skill": "Transitions",
+     "passage": "A fictional bakery introduces two kinds of paper bags for its bread. The thicker bags resist tearing, but they take up more space on the storage shelves. The smaller loaves weigh considerably less and place less strain on a bag. ______ the bakery continues to use thinner bags for smaller loaves, which do not require as much protection.",
+     "prompt": "Which choice completes the text with the most logical transition?",
+     "choices": {
+      "A": "Therefore,",
+      "B": "For example,",
+      "C": "Likewise,",
+      "D": "Earlier,"
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer. The thicker bags resist tearing but take up more shelf space, and smaller loaves put less strain on a bag. Because of these facts, the bakery keeps using thinner bags for smaller loaves. \"Therefore\" correctly signals that this decision is a result of the points before it. Choice B is incorrect. \"For example\" introduces an example, but the bakery's choice is a result, not an example of the earlier points. Choice C is incorrect. \"Likewise\" signals a similar point, but the last sentence is a conclusion drawn from the earlier facts. Choice D is incorrect. \"Earlier\" signals a time order, but the text does not describe events in a sequence.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "rw-12",
+     "number": 12,
+     "type": "mc",
+     "domain": "Expression of Ideas",
+     "skill": "Rhetorical Synthesis",
+     "passage": "While researching a topic, a student has taken the following notes:\n• A hypothetical project uses two kinds of porous blocks to collect moisture.\n• Type F has narrow channels; type W has wider channels.\n• F collects less moisture per hour but retains a larger fraction overnight.\n• W collects more per hour but loses a larger fraction overnight.\nThe student wants to contrast the two kinds in terms of both collection and retention.",
+     "prompt": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+     "choices": {
+      "A": "W collects moisture more quickly, although some of the moisture escapes overnight.",
+      "B": "The project compares two porous materials whose channels differ in width and whose collection rates differ.",
+      "C": "F and W contain different channels and lose different proportions of moisture overnight.",
+      "D": "F collects moisture more slowly but retains a larger fraction overnight than W does."
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer. The student wants to contrast type F and type W in both collection and retention. This sentence says that type F collects moisture more slowly but keeps a larger fraction overnight than type W does, so it covers both points. Choice A is incorrect. It describes only type W and does not directly compare it with type F. Choice B is incorrect. It mentions collection rates but says nothing about retention. Choice C is incorrect. It mentions the overnight loss but says nothing about how fast each kind collects moisture.",
+     "difficulty": "easy"
+    }
+   ]
+  },
+  {
+   "section": "math",
+   "module": 1,
+   "minutes": 16,
+   "questions": [
+    {
+     "id": "math-01",
+     "number": 1,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear functions",
+     "prompt": "The graph of <i>y</i>=<i>f</i>(<i>x</i>) is shown. It represents a parabola with vertex (3, 2) and passes through (1, 10). What is <i>f</i>(6)?",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Graph of f; data points [(1, 10), (3, 2), (5, 10)]\" viewBox=\"0 0 460 265\" style=\"max-width:460px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit;font-size:14px;fill:currentColor\"><text x=\"235\" y=\"16\" text-anchor=\"middle\" font-weight=\"bold\">Graph of f</text><path d=\"M66 214.0H430\" stroke=\"currentColor\" opacity=\".17\"/><text x=\"58\" y=\"218.0\" text-anchor=\"end\">0</text><path d=\"M66 167.75H430\" stroke=\"currentColor\" opacity=\".17\"/><text x=\"58\" y=\"171.75\" text-anchor=\"end\">10</text><path d=\"M66 121.5H430\" stroke=\"currentColor\" opacity=\".17\"/><text x=\"58\" y=\"125.5\" text-anchor=\"end\">20</text><path d=\"M66 75.25H430\" stroke=\"currentColor\" opacity=\".17\"/><text x=\"58\" y=\"79.25\" text-anchor=\"end\">30</text><path d=\"M66 29.0H430\" stroke=\"currentColor\" opacity=\".17\"/><text x=\"58\" y=\"33.0\" text-anchor=\"end\">40</text><path d=\"M66.0 29V214\" stroke=\"currentColor\" opacity=\".12\"/><text x=\"66.0\" y=\"231\" text-anchor=\"middle\">0</text><path d=\"M118.0 29V214\" stroke=\"currentColor\" opacity=\".12\"/><text x=\"118.0\" y=\"231\" text-anchor=\"middle\">1</text><path d=\"M170.0 29V214\" stroke=\"currentColor\" opacity=\".12\"/><text x=\"170.0\" y=\"231\" text-anchor=\"middle\">2</text><path d=\"M222.0 29V214\" stroke=\"currentColor\" opacity=\".12\"/><text x=\"222.0\" y=\"231\" text-anchor=\"middle\">3</text><path d=\"M274.0 29V214\" stroke=\"currentColor\" opacity=\".12\"/><text x=\"274.0\" y=\"231\" text-anchor=\"middle\">4</text><path d=\"M326.0 29V214\" stroke=\"currentColor\" opacity=\".12\"/><text x=\"326.0\" y=\"231\" text-anchor=\"middle\">5</text><path d=\"M378.0 29V214\" stroke=\"currentColor\" opacity=\".12\"/><text x=\"378.0\" y=\"231\" text-anchor=\"middle\">6</text><path d=\"M430.0 29V214\" stroke=\"currentColor\" opacity=\".12\"/><text x=\"430.0\" y=\"231\" text-anchor=\"middle\">7</text><path d=\"M66 29V214H430\" fill=\"none\" stroke=\"currentColor\"/><polyline fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" points=\"66.0,121.5 67.8,123.4 69.6,125.3 71.5,127.2 73.3,129.1 75.1,130.9 76.9,132.7 78.7,134.5 80.6,136.3 82.4,138.1 84.2,139.8 86.0,141.5 87.8,143.2 89.7,144.8 91.5,146.5 93.3,148.1 95.1,149.7 96.9,151.2 98.8,152.8 100.6,154.3 102.4,155.8 104.2,157.3 106.0,158.8 107.9,160.2 109.7,161.6 111.5,163.0 113.3,164.3 115.1,165.7 117.0,167.0 118.8,168.3 120.6,169.6 122.4,170.8 124.2,172.1 126.1,173.3 127.9,174.4 129.7,175.6 131.5,176.7 133.3,177.9 135.2,179.0 137.0,180.0 138.8,181.1 140.6,182.1 142.4,183.1 144.3,184.1 146.1,185.0 147.9,186.0 149.7,186.9 151.5,187.8 153.4,188.6 155.2,189.5 157.0,190.3 158.8,191.1 160.6,191.9 162.5,192.6 164.3,193.4 166.1,194.1 167.9,194.7 169.7,195.4 171.6,196.0 173.4,196.7 175.2,197.3 177.0,197.8 178.8,198.4 180.7,198.9 182.5,199.4 184.3,199.9 186.1,200.3 187.9,200.8 189.8,201.2 191.6,201.6 193.4,202.0 195.2,202.3 197.0,202.6 198.9,202.9 200.7,203.2 202.5,203.4 204.3,203.7 206.1,203.9 208.0,204.1 209.8,204.2 211.6,204.4 213.4,204.5 215.2,204.6 217.1,204.7 218.9,204.7 220.7,204.7 222.5,204.7 224.3,204.7 226.2,204.7 228.0,204.6 229.8,204.5 231.6,204.4 233.4,204.3 235.3,204.1 237.1,204.0 238.9,203.8 240.7,203.6 242.5,203.3 244.4,203.0 246.2,202.7 248.0,202.4 249.8,202.1 251.6,201.7 253.5,201.4 255.3,201.0 257.1,200.5 258.9,200.1 260.7,199.6 262.6,199.1 264.4,198.6 266.2,198.1 268.0,197.5 269.8,196.9 271.7,196.3 273.5,195.7 275.3,195.0 277.1,194.4 278.9,193.7 280.8,192.9 282.6,192.2 284.4,191.4 286.2,190.6 288.0,189.8 289.9,189.0 291.7,188.1 293.5,187.3 295.3,186.4 297.1,185.4 299.0,184.5 300.8,183.5 302.6,182.5 304.4,181.5 306.2,180.5 308.1,179.4 309.9,178.3 311.7,177.2 313.5,176.1 315.3,174.9 317.2,173.8 319.0,172.6 320.8,171.4 322.6,170.1 324.4,168.9 326.3,167.6 328.1,166.3 329.9,164.9 331.7,163.6 333.5,162.2 335.4,160.8 337.2,159.4 339.0,157.9 340.8,156.5 342.6,155.0 344.5,153.4 346.3,151.9 348.1,150.4 349.9,148.8 351.7,147.2 353.6,145.5 355.4,143.9 357.2,142.2 359.0,140.5 360.8,138.8 362.7,137.1 364.5,135.3 366.3,133.5 368.1,131.7 369.9,129.9 371.8,128.0 373.6,126.2 375.4,124.3 377.2,122.3 379.0,120.4 380.9,118.4 382.7,116.4 384.5,114.4 386.3,112.4 388.1,110.3 390.0,108.2 391.8,106.1 393.6,104.0 395.4,101.9 397.2,99.7 399.1,97.5 400.9,95.3 402.7,93.1 404.5,90.8 406.3,88.5 408.2,86.2 410.0,83.9 411.8,81.5 413.6,79.1 415.4,76.7 417.3,74.3 419.1,71.9 420.9,69.4 422.7,66.9 424.5,64.4 426.4,61.9 428.2,59.3 430.0,56.8\"/><circle cx=\"118.0\" cy=\"167.75\" r=\"4\" fill=\"currentColor\"/><circle cx=\"222.0\" cy=\"204.75\" r=\"4\" fill=\"currentColor\"/><circle cx=\"326.0\" cy=\"167.75\" r=\"4\" fill=\"currentColor\"/><text x=\"248\" y=\"249\" text-anchor=\"middle\">x</text><text transform=\"translate(16 122) rotate(-90)\" text-anchor=\"middle\">y</text></svg>",
+     "choices": {
+      "A": "18",
+      "B": "14",
+      "C": "20",
+      "D": "8"
+     },
+     "answer": "C",
+     "explanation": "Choice C is correct. With vertex (3, 2), the function has the form <i>f</i>(<i>x</i>) = <i>a</i>(<i>x</i> − 3)² + 2. Since the graph passes through (1, 10), 10 = <i>a</i>(1 − 3)² + 2, so 4<i>a</i> = 8 and <i>a</i> = 2. Then <i>f</i>(6) = 2(6 − 3)² + 2 = 2(9) + 2 = 20. Choice A is incorrect. This is 2(9) = 18, which leaves out the + 2. Choice B is incorrect. This comes from using 2<i>x</i> + 2 = 14, which ignores the squaring and the shift. Choice D is incorrect. This comes from forgetting to square: 2(6 − 3) + 2 = 8.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "math-02",
+     "number": 2,
+     "type": "mc",
+     "domain": "Problem-Solving and Data Analysis",
+     "skill": "One-variable data: distributions and measures of center and spread",
+     "prompt": "The bar graph shows counts for a set of integer measurements. One measurement equal to 8 is removed and replaced by a measurement equal to 18. By how much does the mean increase?",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Distribution of measurements; Count: 2 3, 4 5, 6 8, 8 4\" viewBox=\"0 0 460 280\" style=\"max-width:460px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit;font-size:14px;fill:currentColor\"><text x=\"230\" y=\"16\" text-anchor=\"middle\" font-weight=\"bold\">Distribution of measurements</text><line x1=\"64\" y1=\"211.0\" x2=\"432\" y2=\"211.0\" stroke=\"currentColor\" opacity=\".18\"/><text x=\"55\" y=\"215.0\" text-anchor=\"end\">0</text><line x1=\"64\" y1=\"175.6\" x2=\"432\" y2=\"175.6\" stroke=\"currentColor\" opacity=\".18\"/><text x=\"55\" y=\"179.6\" text-anchor=\"end\">2</text><line x1=\"64\" y1=\"140.2\" x2=\"432\" y2=\"140.2\" stroke=\"currentColor\" opacity=\".18\"/><text x=\"55\" y=\"144.2\" text-anchor=\"end\">4</text><line x1=\"64\" y1=\"104.8\" x2=\"432\" y2=\"104.8\" stroke=\"currentColor\" opacity=\".18\"/><text x=\"55\" y=\"108.8\" text-anchor=\"end\">6</text><line x1=\"64\" y1=\"69.4\" x2=\"432\" y2=\"69.4\" stroke=\"currentColor\" opacity=\".18\"/><text x=\"55\" y=\"73.4\" text-anchor=\"end\">8</text><line x1=\"64\" y1=\"34.0\" x2=\"432\" y2=\"34.0\" stroke=\"currentColor\" opacity=\".18\"/><text x=\"55\" y=\"38.0\" text-anchor=\"end\">10</text><path d=\"M64 34V211H432\" fill=\"none\" stroke=\"currentColor\"/><text x=\"110.0\" y=\"228\" text-anchor=\"middle\">2</text><text x=\"202.0\" y=\"228\" text-anchor=\"middle\">4</text><text x=\"294.0\" y=\"228\" text-anchor=\"middle\">6</text><text x=\"386.0\" y=\"228\" text-anchor=\"middle\">8</text><rect x=\"89.0\" y=\"157.9\" width=\"42\" height=\"53.099999999999994\" fill=\"currentColor\" fill-opacity=\"0.26\" stroke=\"currentColor\"/><rect x=\"181.0\" y=\"122.5\" width=\"42\" height=\"88.5\" fill=\"currentColor\" fill-opacity=\"0.26\" stroke=\"currentColor\"/><rect x=\"273.0\" y=\"69.4\" width=\"42\" height=\"141.6\" fill=\"currentColor\" fill-opacity=\"0.26\" stroke=\"currentColor\"/><rect x=\"365.0\" y=\"140.2\" width=\"42\" height=\"70.80000000000001\" fill=\"currentColor\" fill-opacity=\"0.26\" stroke=\"currentColor\"/><text x=\"248.0\" y=\"246\" text-anchor=\"middle\">Value</text><text transform=\"translate(15 122.5) rotate(-90)\" text-anchor=\"middle\">Frequency</text></svg>",
+     "choices": {
+      "A": "1",
+      "B": "1/2",
+      "C": "9/10",
+      "D": "10/19"
+     },
+     "answer": "B",
+     "explanation": "Choice B is correct. The bar graph shows 3 + 5 + 8 + 4 = 20 measurements. Replacing an 8 with an 18 increases the sum by 18 − 8 = 10, but the number of measurements stays 20. So the mean increases by 10/20 = 1/2. Choice A is incorrect. This divides the change of 10 by 10 instead of by the 20 measurements. Choice C is incorrect. This uses the new value 18 instead of the change, giving 18/20 = 9/10. Choice D is incorrect. This divides by 19, as if the number of measurements went down by 1, even though the removed value was replaced.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "math-03",
+     "number": 3,
+     "type": "mc",
+     "domain": "Algebra",
+     "skill": "Linear equations in two variables",
+     "prompt": "A line L passes through (6, 11) and has equation <i>a</i><i>x</i>−4<i>y</i>=8 for some constant <i>a</i>. What is the <i>x</i>-intercept of L?",
+     "choices": {
+      "A": "12/13",
+      "B": "13/12",
+      "C": "2",
+      "D": "26/3"
+     },
+     "answer": "A",
+     "explanation": "Choice A is correct. Since the line passes through (6, 11), substitute into <i>ax</i> − 4<i>y</i> = 8: 6<i>a</i> − 44 = 8, so 6<i>a</i> = 52 and <i>a</i> = 26/3. The <i>x</i>-intercept is where <i>y</i> = 0, so <i>ax</i> = 8 and <i>x</i> = 8 ÷ (26/3) = 24/26 = 12/13. Choice B is incorrect. This is the reciprocal of the correct answer, from computing <i>a</i>/8 instead of 8/<i>a</i>. Choice C is incorrect. This is 8 ÷ 4, which uses the coefficient of <i>y</i> instead of <i>a</i>. Choice D is incorrect. This is the value of <i>a</i>, not the <i>x</i>-intercept.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "math-04",
+     "number": 4,
+     "type": "mc",
+     "domain": "Geometry and Trigonometry",
+     "skill": "Circles",
+     "prompt": "In the circle shown, the central angle of the shaded sector is 90°. Its arc has length 6π units. What is the area of the shaded sector, in square units?",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Circle with center O and sector bounded by two perpendicular radii; arc AB is a quarter circle.\" viewBox=\"0 0 460 265\" style=\"max-width:460px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit;font-size:14px;fill:currentColor\"><path d=\"M220 130 L320 130 A100 100 0 0 0 220 30 Z\" fill=\"currentColor\" fill-opacity=\".16\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"220\" cy=\"130\" r=\"100\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><path d=\"M245 130V105H220\" fill=\"none\" stroke=\"currentColor\"/><text x=\"270\" y=\"146\" text-anchor=\"middle\">r</text><text x=\"209\" y=\"145\">O</text><text x=\"220\" y=\"23\">A</text><text x=\"328\" y=\"134\">B</text></svg>",
+     "choices": {
+      "A": "144π",
+      "B": "72π",
+      "C": "36π",
+      "D": "9π"
+     },
+     "answer": "C",
+     "explanation": "Choice C is correct. A 90° sector is one-fourth of the circle, so its arc is one-fourth of the circumference: (1/4)(2π<i>r</i>) = 6π. This gives π<i>r</i>/2 = 6π, so <i>r</i> = 12. The sector's area is one-fourth of the circle's area: (1/4)π(12)² = (1/4)(144π) = 36π. Choice A is incorrect. This is the area of the whole circle. Choice B is incorrect. This is half of the circle's area instead of one-fourth. Choice D is incorrect. This comes from using 6 as the radius, so (1/4)π(6)² = 9π.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "math-05",
+     "number": 5,
+     "type": "spr",
+     "domain": "Algebra",
+     "skill": "Linear functions",
+     "prompt": "For a linear function <i>f</i>, <i>f</i>(<i>x</i>+3)=<i>f</i>(<i>x</i>)+21 for every real <i>x</i>. If <i>f</i>(6)=45, what is <i>f</i>(0)?",
+     "answer": [
+      "3"
+     ],
+     "explanation": "The correct answer is 3. The equation <i>f</i>(<i>x</i> + 3) = <i>f</i>(<i>x</i>) + 21 means that each time <i>x</i> increases by 3, <i>f</i>(<i>x</i>) increases by 21. So each time <i>x</i> decreases by 3, <i>f</i>(<i>x</i>) decreases by 21. Going from <i>x</i> = 6 to <i>x</i> = 0 is two decreases of 3. Therefore <i>f</i>(0) = 45 − 2(21) = 45 − 42 = 3.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "math-06",
+     "number": 6,
+     "type": "mc",
+     "domain": "Problem-Solving and Data Analysis",
+     "skill": "One-variable data: distributions and measures of center and spread",
+     "prompt": "The bar graph shows the frequency of each score earned by a group of students on a short quiz. What is the mean score?",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Quiz scores; Students: 2 1, 4 3, 6 6, 8 4, 10 2\" viewBox=\"0 0 460 280\" style=\"max-width:460px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit;font-size:14px;fill:currentColor\"><text x=\"230\" y=\"16\" text-anchor=\"middle\" font-weight=\"bold\">Quiz scores</text><line x1=\"64\" y1=\"211.0\" x2=\"432\" y2=\"211.0\" stroke=\"currentColor\" opacity=\".18\"/><text x=\"55\" y=\"215.0\" text-anchor=\"end\">0</text><line x1=\"64\" y1=\"166.75\" x2=\"432\" y2=\"166.75\" stroke=\"currentColor\" opacity=\".18\"/><text x=\"55\" y=\"170.75\" text-anchor=\"end\">2</text><line x1=\"64\" y1=\"122.5\" x2=\"432\" y2=\"122.5\" stroke=\"currentColor\" opacity=\".18\"/><text x=\"55\" y=\"126.5\" text-anchor=\"end\">4</text><line x1=\"64\" y1=\"78.25\" x2=\"432\" y2=\"78.25\" stroke=\"currentColor\" opacity=\".18\"/><text x=\"55\" y=\"82.25\" text-anchor=\"end\">6</text><line x1=\"64\" y1=\"34.0\" x2=\"432\" y2=\"34.0\" stroke=\"currentColor\" opacity=\".18\"/><text x=\"55\" y=\"38.0\" text-anchor=\"end\">8</text><path d=\"M64 34V211H432\" fill=\"none\" stroke=\"currentColor\"/><text x=\"100.8\" y=\"228\" text-anchor=\"middle\">2</text><text x=\"174.4\" y=\"228\" text-anchor=\"middle\">4</text><text x=\"248.0\" y=\"228\" text-anchor=\"middle\">6</text><text x=\"321.6\" y=\"228\" text-anchor=\"middle\">8</text><text x=\"395.2\" y=\"228\" text-anchor=\"middle\">10</text><rect x=\"79.8\" y=\"188.875\" width=\"42\" height=\"22.125\" fill=\"currentColor\" fill-opacity=\"0.26\" stroke=\"currentColor\"/><rect x=\"153.4\" y=\"144.625\" width=\"42\" height=\"66.375\" fill=\"currentColor\" fill-opacity=\"0.26\" stroke=\"currentColor\"/><rect x=\"227.0\" y=\"78.25\" width=\"42\" height=\"132.75\" fill=\"currentColor\" fill-opacity=\"0.26\" stroke=\"currentColor\"/><rect x=\"300.6\" y=\"122.5\" width=\"42\" height=\"88.5\" fill=\"currentColor\" fill-opacity=\"0.26\" stroke=\"currentColor\"/><rect x=\"374.2\" y=\"166.75\" width=\"42\" height=\"44.25\" fill=\"currentColor\" fill-opacity=\"0.26\" stroke=\"currentColor\"/><text x=\"248.0\" y=\"246\" text-anchor=\"middle\">Score</text><text transform=\"translate(15 122.5) rotate(-90)\" text-anchor=\"middle\">Frequency</text></svg>",
+     "choices": {
+      "A": "25/4",
+      "B": "34/5",
+      "C": "6",
+      "D": "51/8"
+     },
+     "answer": "D",
+     "explanation": "Choice D is correct. The number of students is 1 + 3 + 6 + 4 + 2 = 16. The sum of all scores is 2(1) + 4(3) + 6(6) + 8(4) + 10(2) = 2 + 12 + 36 + 32 + 20 = 102. The mean is 102/16 = 51/8. Choice A is incorrect. This is 100/16, which leaves out the score of 2 from the sum. Choice B is incorrect. This is 102/15, which divides by 15 instead of 16 students. Choice C is incorrect. This averages the five score values 2, 4, 6, 8, and 10 without using how many students earned each one.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "math-07",
+     "number": 7,
+     "type": "mc",
+     "domain": "Geometry and Trigonometry",
+     "skill": "Right triangles and trigonometry",
+     "prompt": "A straight support makes an acute angle θ with a horizontal floor. If sin θ=3/5 and the horizontal distance from its lower end to the point directly below its upper end is 16 meters, how long, in meters, is the support?",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Right triangle ABC, right angle B, BC=16, AB=height, AC=support, angle C=θ\" viewBox=\"0 0 460 265\" style=\"max-width:460px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit;font-size:14px;fill:currentColor\"><path d=\"M76 210 H375 L76 45 Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M76 190H96V210\" fill=\"none\" stroke=\"currentColor\"/><text x=\"226\" y=\"232\" text-anchor=\"middle\">16</text><text x=\"53\" y=\"130\" text-anchor=\"middle\">height</text><text x=\"237\" y=\"112\" text-anchor=\"middle\">support</text><text x=\"330\" y=\"199\">θ</text><text x=\"72\" y=\"35\">A</text><text x=\"63\" y=\"226\">B</text><text x=\"382\" y=\"215\">C</text></svg>",
+     "choices": {
+      "A": "20",
+      "B": "12",
+      "C": "80/3",
+      "D": "16"
+     },
+     "answer": "A",
+     "explanation": "Choice A is correct. The support is the hypotenuse of a right triangle, and the 16-meter horizontal distance is the leg next to θ. Since sin θ = 3/5, the sides are in the ratio 3 : 4 : 5, so cos θ = 4/5. If the support has length <i>s</i>, then 16/<i>s</i> = 4/5, so <i>s</i> = 20 meters. Choice B is incorrect. This is the vertical height, 16 × 3/4 = 12, not the support. Choice C is incorrect. This comes from treating 16 as the side opposite θ: 16 ÷ (3/5) = 80/3. Choice D is incorrect. This is the horizontal distance, not the length of the support.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "math-08",
+     "number": 8,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+     "prompt": "The quadratic expression <i>x</i>²+<i>b</i><i>x</i>+<i>c</i> equals zero at <i>x</i>=6 and <i>x</i>=−12. What is <i>b</i>+<i>c</i>?",
+     "choices": {
+      "A": "−78",
+      "B": "−66",
+      "C": "78",
+      "D": "−72"
+     },
+     "answer": "B",
+     "explanation": "Choice B is correct. Since the expression equals zero at <i>x</i> = 6 and <i>x</i> = −12, it factors as (<i>x</i> − 6)(<i>x</i> + 12) = <i>x</i>² + 6<i>x</i> − 72. So <i>b</i> = 6 and <i>c</i> = −72, and <i>b</i> + <i>c</i> = 6 + (−72) = −66. Choice A is incorrect. This uses the sum of the roots, −6, as <i>b</i>, giving −6 − 72 = −78. Choice C is incorrect. This uses <i>c</i> = 72 instead of −72, giving 6 + 72 = 78. Choice D is incorrect. This is the value of <i>c</i> alone.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "math-09",
+     "number": 9,
+     "type": "mc",
+     "domain": "Algebra",
+     "skill": "Linear inequalities in one or two variables",
+     "prompt": "A workshop can spend at most $140 on two kinds of components. One kind costs $11 each and the other costs $17 each. It must buy exactly 10 components. What is the greatest number of $17 components it can buy?",
+     "choices": {
+      "A": "6",
+      "B": "8",
+      "C": "4",
+      "D": "5"
+     },
+     "answer": "D",
+     "explanation": "Choice D is correct. Let <i>t</i> be the number of $17 components, so 10 − <i>t</i> components cost $11. The total cost is 11(10 − <i>t</i>) + 17<i>t</i> = 110 + 6<i>t</i>. This must be at most 140, so 6<i>t</i> ≤ 30 and <i>t</i> ≤ 5. The greatest number is 5, which costs exactly $140. Choice A is incorrect. Six $17 components would cost 110 + 36 = $146, which is over the limit. Choice B is incorrect. This comes from dividing 140 by 17 and ignoring the other components. Choice C is incorrect. This treats the limit as strictly less than $140, but spending exactly $140 is allowed.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "math-10",
+     "number": 10,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear functions",
+     "prompt": "A quantity increases exponentially so that its value is multiplied by 4 every 6 years. By what factor does it increase over a period of 9 years?",
+     "choices": {
+      "A": "8",
+      "B": "6",
+      "C": "16",
+      "D": "12"
+     },
+     "answer": "A",
+     "explanation": "Choice A is correct. The value is multiplied by 4 every 6 years, so over 3 years it is multiplied by √4 = 2, because 2 × 2 = 4. Nine years is three 3-year periods, so the total factor is 2 × 2 × 2 = 8. Another way: 4<sup>9/6</sup> = 4<sup>3/2</sup> = 8. Choice B is incorrect. This treats the growth as linear, 4 × (9/6) = 6. Choice C is incorrect. This multiplies by 4 twice, which is the factor over 12 years, not 9. Choice D is incorrect. This multiplies 4 by 3, the number of 3-year periods, instead of using repeated multiplication.",
+     "difficulty": "easy"
+    }
+   ]
+  }
+ ]
+}
