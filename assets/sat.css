@@ -673,6 +673,8 @@ details.guide .prose{padding:16px 0 20px}
 .pcard.c2{--h:oklch(from var(--course-accent-text) l c calc(h + 55))}
 .pcard.c3{--h:oklch(from var(--course-accent-text) l c calc(h - 70))}
 .tcard.c4{--h:oklch(from var(--course-accent-text) l c calc(h + 180))}
+.tcard.c5{--h:oklch(from var(--course-accent-text) l c calc(h - 70))}
+.tcard.tmini.c5{background:color-mix(in srgb,var(--h) 7%,var(--course-surface-raised))}
 }
 .pcard{border-radius:18px;box-shadow:4px 4px 0 color-mix(in srgb,var(--h) 22%,transparent)}
 .tcard{border-radius:14px;box-shadow:3px 3px 0 color-mix(in srgb,var(--h) 18%,transparent)}
@@ -968,6 +970,21 @@ details.faq .ans .short{font-weight:600}
 .tlevel .dots{display:inline-flex;gap:3px}
 .tlevel .dots i{width:8px;height:8px;border-radius:50%;border:1.5px solid var(--h);box-sizing:border-box}
 .tlevel .dots i.on{background:var(--h)}
+/* Difficulty colors: green (easy), orange (medium), red (hard). Text is a shade darker than the dots for contrast. */
+.tlevel.lv0{--lv:#16a34a;--lv-t:#166534}
+.tlevel.lv1{--lv:#ea580c;--lv-t:#9a3412}
+.tlevel.lv2{--lv:#dc2626;--lv-t:#991b1b}
+:root[data-theme="dark"] .tlevel.lv0{--lv:#4ade80;--lv-t:#86efac}
+:root[data-theme="dark"] .tlevel.lv1{--lv:#fb923c;--lv-t:#fdba74}
+:root[data-theme="dark"] .tlevel.lv2{--lv:#f87171;--lv-t:#fca5a5}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]) .tlevel.lv0{--lv:#4ade80;--lv-t:#86efac}
+  :root:not([data-theme="light"]) .tlevel.lv1{--lv:#fb923c;--lv-t:#fdba74}
+  :root:not([data-theme="light"]) .tlevel.lv2{--lv:#f87171;--lv-t:#fca5a5}
+}
+.tlevel[class*="lv"]{color:var(--lv-t)}
+.tlevel[class*="lv"] .dots i{border-color:var(--lv)}
+.tlevel[class*="lv"] .dots i.on{background:var(--lv)}
 .tmini{min-height:150px}
 .tgrid .tmore{min-height:150px}
 .tmini h3{font-size:1.2rem}
@@ -1044,7 +1061,7 @@ html[data-skin] .exam-body .right{background:var(--course-surface-raised)}
 /* ---------- Pastel cards: soft color tiles ---------- */
 html[data-skin="pastel"] :is(.pcard,.tcard,.area,.tmini){background:var(--t1)!important;border:0!important;border-radius:26px!important;box-shadow:none!important;--h:var(--course-ink)}
 html[data-skin="pastel"] :is(.pcard.c2,.tcard.c4,.area:nth-child(4n+2),#sec-adaptive .tmini){background:var(--t2)!important}
-html[data-skin="pastel"] :is(.pcard.c3,.area:nth-child(4n+3)){background:var(--t3)!important}
+html[data-skin="pastel"] :is(.pcard.c3,.area:nth-child(4n+3),.tcard.c5){background:var(--t3)!important}
 html[data-skin="pastel"] :is(.tcard.tall,.area:nth-child(4n+4)){background:var(--t4)!important}
 html[data-skin="pastel"] :is(.skills,.qcard,.side.panel,details.guide,.worked,.pcalc,.facts>div,.tcard.review,.panel.nb){background:var(--course-surface-raised)!important;border:1px solid var(--course-border)!important;border-radius:22px!important;box-shadow:var(--soft-shadow)!important}
 html[data-skin="pastel"] :is(.pcard,.tcard,.area,.tmini) .tag{background:var(--t-chip);color:var(--course-ink)}
