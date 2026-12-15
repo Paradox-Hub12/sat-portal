@@ -1,0 +1,405 @@
+{
+ "id": "mini-easy-6",
+ "title": "Easy Mini Test 6",
+ "mini": true,
+ "level": "easy",
+ "note": "All questions are original. They were first drafted with an AI writing tool and then checked, corrected, and partly rewritten for SAT Portal. Some passages describe hypothetical studies; data labeled hypothetical are invented for practice.",
+ "modules": [
+  {
+   "section": "rw",
+   "module": 1,
+   "minutes": 14,
+   "questions": [
+    {
+     "id": "rw-01",
+     "number": 1,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Words in Context",
+     "passage": "A hypothetical study of painted architectural fragments finds that some fragments from a later period resemble examples from a much earlier period more closely than they resemble other fragments dated to their own time. One interpretation is that later painters intentionally revived an older style; another is that the earlier-looking fragments were incorrectly dated. The archaeologists hesitate to use style alone to ______ the chronology established by chemical analysis of the binding material. Binder chemistry and stylistic resemblance offer different kinds of evidence, which need not correspond closely. They note that stylistic conventions can survive, disappear, and reappear, whereas a change in a laboratory date would require a reason to question the chemical evidence itself.",
+     "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+     "choices": {
+      "A": "overturn",
+      "B": "presuppose",
+      "C": "replicate",
+      "D": "extend"
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer. The archaeologists do not want style alone to undo the dating from chemical analysis, since a change in a laboratory date \"would require a reason to question the chemical evidence itself.\" \"Overturn\" means to reverse or throw out, which fits this hesitation to reject the established chronology. Choice B is incorrect. \"Presuppose\" means to assume something in advance, which does not describe using style to challenge a chronology. Choice C is incorrect. \"Replicate\" means to repeat or copy, but the issue is whether style should reverse the chronology, not reproduce it. Choice D is incorrect. \"Extend\" means to lengthen or add to, but the passage is about challenging the chronology, not stretching it further.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-02",
+     "number": 2,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Words in Context",
+     "passage": "In a hypothetical model of coastal fog, a researcher distinguishes an assumption that determines the model's predictions from one that merely allows the predictions to be calculated efficiently. The assumption that droplets are evenly distributed simplifies the mathematics, yet relaxing it changes the predicted duration of the fog by less than the uncertainty in the measurements. By contrast, replacing the model's estimate of wind direction changes even the ordering of the sites by predicted fog duration. The researcher consequently regards the even-distribution assumption as ______ to the model's explanatory success: abandoning it would complicate the calculation without undermining the result for which the model was designed.",
+     "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+     "choices": {
+      "A": "integral",
+      "B": "dispensable",
+      "C": "conducive",
+      "D": "instrumental"
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer. The text explains that relaxing the even-distribution assumption changes the predictions \"by less than the uncertainty in the measurements\" and that abandoning it \"would complicate the calculation without undermining the result.\" The assumption is therefore not needed for the model's explanatory success; it is \"dispensable,\" meaning able to be done without. Choice A is incorrect. \"Integral\" means essential, the opposite of what the text says about this assumption; it better describes the wind-direction estimate. Choice C is incorrect. \"Conducive\" means helping to bring something about; the assumption makes calculation efficient, but the text stresses that it is not responsible for the model's explanatory success. Choice D is incorrect. \"Instrumental\" means playing an important role in achieving a result, which contradicts the claim that abandoning the assumption would not undermine the result.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-03",
+     "number": 3,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Text Structure and Purpose",
+     "passage": "A hypothetical legal historian examines regulations requiring merchants to identify the origin of goods sold at regional fairs. An earlier study interpreted the regulations primarily as an attempt to protect buyers from counterfeit merchandise. The historian finds, however, that the rules also applied to goods whose origin was readily apparent from their appearance. Moreover, the rules specified how revenues from sales should be divided among regional authorities. She proposes that the regulations served an administrative purpose alongside a consumer-protection purpose. Her account does not deny that buyers benefited; rather, it suggests that the earlier interpretation cannot explain several provisions that were central to the rules.",
+     "prompt": "Which choice best describes the main purpose of the text?",
+     "choices": {
+      "A": "To trace a transfer of authority over regional fairs",
+      "B": "To argue that the earlier study classified the goods subject to the regulations incorrectly",
+      "C": "To explain why the regulations were less effective at protecting consumers than had been assumed",
+      "D": "To propose a second function for rules previously interpreted more narrowly"
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer. An earlier study saw the regulations \"primarily as an attempt to protect buyers,\" and the historian proposes that they also \"served an administrative purpose.\" Her account keeps the first purpose and adds a second one. Choice A is incorrect. The text mentions how revenues were divided among authorities, but it never describes authority over the fairs passing from one group to another. Choice B is incorrect. The historian questions why the rules existed, not how the earlier study grouped the goods. Choice C is incorrect. The historian says her account \"does not deny that buyers benefited,\" so she does not argue that the rules protected consumers poorly.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-04",
+     "number": 4,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Command of Evidence: Textual",
+     "passage": "In a hypothetical study, an acoustics team notices that small clay vessels with identical volumes can have different resonant frequencies. The vessels differ in the length of their necks, but the thickness of their walls also varies slightly. The team proposes that the neck length, rather than wall thickness, accounts for the observed frequency differences. To distinguish the explanations, the team plans a second experiment in which one feature is varied while the other is held constant.",
+     "prompt": "Which finding, if true, would most directly support the team's proposal?",
+     "choices": {
+      "A": "Frequency differences between vessels become easier to detect when recordings are made in quiet rooms.",
+      "B": "With equal wall thickness, changing neck length changes resonant frequency.",
+      "C": "Vessels made using the same neck mold tend to have similar walls and internal volumes.",
+      "D": "With equal neck length, changing wall thickness alters the resonant frequency of the vessels."
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer. The team proposes that neck length, not wall thickness, causes the frequency differences. If changing neck length changes the frequency while wall thickness stays the same, neck length alone must be having the effect, which directly supports the proposal. Choice A is incorrect. Quiet rooms only make the differences easier to hear; they say nothing about which feature causes them. Choice C is incorrect. Vessels being similar in walls and volume does not show what affects their resonant frequency. Choice D is incorrect. This finding shows that wall thickness affects frequency, which supports the competing explanation rather than the team's proposal.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "rw-05",
+     "number": 5,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Command of Evidence: Quantitative",
+     "passage": "A hypothetical materials study tracks the concentration of a marker initially distributed through two protective layers. The concentrations differ at the first measurement, so a researcher warns that comparing the final concentrations alone would not establish which layer lost a larger proportion of its initial marker. Her claim is that the difference persists after accounting for the distinct starting concentrations: layer V retains a smaller fraction of its original concentration than layer U does by week 3. A fixed decline of ten percentage points would therefore represent different proportional losses depending on the initial level. The graph reports concentrations on a common percentage scale, but the values at week 0 are not 100 for either layer.",
+     "prompt": "Which choice most directly supports the researcher’s claim by comparing the fractions of the original concentrations retained?",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Remaining marker concentration; Layer U: 0 78, 1 68, 2 59, 3 51; Layer V: 0 75, 1 64, 2 53, 3 42\" viewBox=\"0 0 460 280\" style=\"max-width:460px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit;font-size:14px;fill:currentColor\"><text x=\"230\" y=\"16\" text-anchor=\"middle\" font-weight=\"bold\">Remaining marker concentration</text><line x1=\"64\" y1=\"211.0\" x2=\"432\" y2=\"211.0\" stroke=\"currentColor\" opacity=\".18\"/><text x=\"55\" y=\"215.0\" text-anchor=\"end\">0</text><line x1=\"64\" y1=\"175.6\" x2=\"432\" y2=\"175.6\" stroke=\"currentColor\" opacity=\".18\"/><text x=\"55\" y=\"179.6\" text-anchor=\"end\">20</text><line x1=\"64\" y1=\"140.2\" x2=\"432\" y2=\"140.2\" stroke=\"currentColor\" opacity=\".18\"/><text x=\"55\" y=\"144.2\" text-anchor=\"end\">40</text><line x1=\"64\" y1=\"104.8\" x2=\"432\" y2=\"104.8\" stroke=\"currentColor\" opacity=\".18\"/><text x=\"55\" y=\"108.8\" text-anchor=\"end\">60</text><line x1=\"64\" y1=\"69.4\" x2=\"432\" y2=\"69.4\" stroke=\"currentColor\" opacity=\".18\"/><text x=\"55\" y=\"73.4\" text-anchor=\"end\">80</text><line x1=\"64\" y1=\"34.0\" x2=\"432\" y2=\"34.0\" stroke=\"currentColor\" opacity=\".18\"/><text x=\"55\" y=\"38.0\" text-anchor=\"end\">100</text><path d=\"M64 34V211H432\" fill=\"none\" stroke=\"currentColor\"/><text x=\"110.0\" y=\"228\" text-anchor=\"middle\">0</text><text x=\"202.0\" y=\"228\" text-anchor=\"middle\">1</text><text x=\"294.0\" y=\"228\" text-anchor=\"middle\">2</text><text x=\"386.0\" y=\"228\" text-anchor=\"middle\">3</text><polyline points=\"110.0,72.94 202.0,90.63999999999999 294.0,106.57000000000001 386.0,120.73\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"110.0\" cy=\"72.94\" r=\"3.6\" fill=\"currentColor\"/><circle cx=\"202.0\" cy=\"90.63999999999999\" r=\"3.6\" fill=\"currentColor\"/><circle cx=\"294.0\" cy=\"106.57000000000001\" r=\"3.6\" fill=\"currentColor\"/><circle cx=\"386.0\" cy=\"120.73\" r=\"3.6\" fill=\"currentColor\"/><text x=\"64\" y=\"269\" font-size=\"11\">Solid: Layer U</text><polyline points=\"110.0,78.25 202.0,97.72 294.0,117.19 386.0,136.66\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><circle cx=\"110.0\" cy=\"78.25\" r=\"3.6\" fill=\"currentColor\"/><circle cx=\"202.0\" cy=\"97.72\" r=\"3.6\" fill=\"currentColor\"/><circle cx=\"294.0\" cy=\"117.19\" r=\"3.6\" fill=\"currentColor\"/><circle cx=\"386.0\" cy=\"136.66\" r=\"3.6\" fill=\"currentColor\"/><text x=\"239\" y=\"269\" font-size=\"11\">Dashed: Layer V</text><text x=\"248.0\" y=\"246\" text-anchor=\"middle\">Week</text><text transform=\"translate(15 122.5) rotate(-90)\" text-anchor=\"middle\">Concentration (%)</text></svg>",
+     "choices": {
+      "A": "U begins near 78% on the plotted concentration scale, compared with an initial reading near 75% for V.",
+      "B": "U loses approximately 27 percentage points on the plotted scale, while V loses approximately 33 points.",
+      "C": "U retains about 65% of its initial concentration, compared with 56% for V.",
+      "D": "At week 3, U’s concentration is about 51% and V’s is about 42%."
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer. The researcher's claim is about the fraction of each layer's original concentration that remains. Layer U goes from 78 to 51, and 51/78 is about 65%. Layer V goes from 75 to 42, and 42/75 is 56%. So layer V keeps a smaller fraction, as claimed. Choice A is incorrect. It gives only the starting values, which say nothing about how much of each layer's marker was kept. Choice B is incorrect. It compares losses in percentage points, and the researcher warns that a fixed point decline means different proportional losses. Choice D is incorrect. It compares only the final readings, which the researcher says cannot settle the question.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-06",
+     "number": 6,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Inferences",
+     "passage": "In a hypothetical study of ancient building blocks, a specialist finds that quarry marks on a group of blocks are consistently oriented toward the interior of a wall. This arrangement might suggest that the builders intended to conceal the marks. However, the marks were cut into the flattest surface of each block, and structural analysis indicates that this surface had to face inward for the blocks to fit against the wall's supporting core. Experiments with replicas establish that reversing such a block leaves an irregular gap between the block and the core. The specialist proposes that the orientation of the marks provides limited evidence of an intention to hide them, since ______",
+     "prompt": "Which choice most logically completes the text?",
+     "choices": {
+      "A": "the builders’ preference for hiding the marks could have influenced which of the surfaces was made the flattest.",
+      "B": "exposed quarry marks could have been eroded before the wall was examined.",
+      "C": "structural requirements predict the marks’ orientation without a preference for concealment.",
+      "D": "workers may have altered the marks on some of the blocks between the time of quarrying and the time of construction."
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer. The marks were cut into the flattest surface, and that surface \"had to face inward\" for the blocks to fit against the wall's core. So the inward orientation would happen even if the builders did not care about hiding the marks, which is why it gives limited evidence of concealment. Choice A is incorrect. This idea would actually make concealment more likely, so it does not explain why the evidence is weak. Choice B is incorrect. The passage says nothing about erosion, and erosion would not explain why the marks face inward. Choice D is incorrect. Changes to the marks before construction would not explain which way the marks face in the finished wall.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-07",
+     "number": 7,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Boundaries",
+     "passage": "The village's first public clock, which was installed on the roof of the market hall in 1881, ______ from the roof during a storm many decades later. The clock’s mechanism was damaged when it struck the ground, but the face was recovered. A photograph from the previous year helped the repair team reconstruct the decorative frame around the clock face.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "fell;",
+      "B": "fell,",
+      "C": "fell:",
+      "D": "fell"
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer. The subject \"The village's first public clock\" goes with the verb \"fell,\" and \"from the roof during a storm\" tells where and when it fell. No punctuation should come between the verb and this phrase. Choice A is incorrect. A semicolon must join two independent clauses, but \"from the roof during a storm many decades later\" is not a clause. Choice B is incorrect. The comma wrongly separates the verb \"fell\" from the phrase that completes its meaning. Choice C is incorrect. A colon should follow a complete clause and introduce an explanation or list, and the words after \"fell\" are neither.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "rw-08",
+     "number": 8,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Form, Structure, and Sense",
+     "passage": "The manager of a fictional printmaking studio asked each apprentice to record the changes made during preparation of a printing plate. The records were intended not as instructions for the public but as a means of determining why later impressions sometimes differed from earlier ones. Some apprentices worked with plates that had already been used, making records of their initial condition particularly important. The manager required each record to include a description of the plate's initial condition, the materials used during preparation, and ______ that had been observed in the earliest impressions.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "any irregularities",
+      "B": "observing irregularities",
+      "C": "to observe irregularities",
+      "D": "any irregularities were observed"
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer. The sentence lists three things each record had to include: \"a description,\" \"the materials,\" and a third noun phrase. \"Any irregularities\" is a noun phrase that matches the other items, and \"that had been observed\" correctly describes it. Choice B is incorrect. \"Observing irregularities\" is an action, not an item in the list, and it clashes with \"that had been observed.\" Choice C is incorrect. \"To observe irregularities\" names an action to take, not something written in a record, so it breaks the pattern of the list. Choice D is incorrect. \"Any irregularities were observed\" is a full clause, and it cannot be followed by \"that had been observed.\"",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-09",
+     "number": 9,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Form, Structure, and Sense",
+     "passage": "The collection of early mechanical pencils, including several models with unusually complicated feed mechanisms, ______ to a single inventor's workshop. Archivists established the connection by comparing the manufacturers' stamps on the pencils with a set of invoices preserved by the inventor's family.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "belongs",
+      "B": "belong",
+      "C": "have belonged",
+      "D": "are belonging"
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer. The subject of the sentence is \"The collection,\" which is singular, so it needs the singular verb \"belongs.\" The phrase \"including several models with unusually complicated feed mechanisms\" comes between the subject and the verb but does not change the subject. Choice B is incorrect. \"Belong\" is plural and seems to agree with \"models,\" which is not the subject. Choice C is incorrect. \"Have belonged\" is a plural verb form, but the subject \"collection\" is singular. Choice D is incorrect. \"Are belonging\" is plural, and the progressive form is not used to describe a fixed relationship like ownership.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "rw-10",
+     "number": 10,
+     "type": "mc",
+     "domain": "Expression of Ideas",
+     "skill": "Transitions",
+     "passage": "In a hypothetical examination of woven fragments, a scholar finds that several pieces display a distinctive arrangement of threads. The arrangement occurs in fragments attributed to two workshops. The scholar argues that the arrangement was probably not a signature of a particular workshop, as it had previously been considered. ______ she does not conclude that it was common throughout the region: the surviving samples represent a narrow set of sites, and an estimate of the wider distribution would require additional material. The new evidence thus challenges one claim without establishing the broader alternative.",
+     "prompt": "Which choice completes the text with the most logical transition?",
+     "choices": {
+      "A": "Specifically,",
+      "B": "However,",
+      "C": "Likewise,",
+      "D": "Accordingly,"
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer. The scholar rejects the idea that the arrangement was a workshop's signature. A reader might then expect her to say it was common across the region, but she does not. \"However\" correctly signals this contrast with what might be expected. Choice A is incorrect. \"Specifically\" introduces a detail or example of the previous claim, but this sentence limits the claim instead. Choice C is incorrect. \"Likewise\" signals a similar point, but this sentence sets a limit on the conclusion rather than adding a similar one. Choice D is incorrect. \"Accordingly\" signals a result, but refusing to conclude that the pattern was common does not follow as a result of the previous claim.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-11",
+     "number": 11,
+     "type": "mc",
+     "domain": "Expression of Ideas",
+     "skill": "Transitions",
+     "passage": "A researcher studying miniature maps discovers that several contain the same unusual spelling of a harbor's name. She initially suspects that the maps were copied from one printed atlas. A later search reveals that the spelling also appears in a manuscript directory circulated among navigators. ______ the shared spelling is compatible with two distinct sources and cannot by itself establish which was used.",
+     "prompt": "Which choice completes the text with the most logical transition?",
+     "choices": {
+      "A": "Meanwhile,",
+      "B": "Instead,",
+      "C": "Likewise,",
+      "D": "Thus,"
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer. The researcher first suspects a printed atlas, then finds the same spelling in a manuscript directory. Because the spelling appears in both, it cannot show which source was used. \"Thus\" correctly introduces this conclusion. Choice A is incorrect. \"Meanwhile\" signals that two things happen at the same time, but the final sentence is a conclusion, not a simultaneous event. Choice B is incorrect. \"Instead\" signals a replacement or alternative, but the final sentence does not replace anything mentioned before. Choice C is incorrect. \"Likewise\" signals a similar point, but the final sentence draws a conclusion from the evidence rather than adding a similar example.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "rw-12",
+     "number": 12,
+     "type": "mc",
+     "domain": "Expression of Ideas",
+     "skill": "Rhetorical Synthesis",
+     "passage": "While researching a topic, a student has taken the following notes:\n• A hypothetical research project estimated travel times along two historic routes.\n• Model J assumes travelers walk at a constant speed.\n• Model K incorporates a reduction in walking speed on steep slopes.\n• Both predict similar travel times for route A, which is nearly level.\n• K predicts a longer time than J for route B, which has steep sections.\n• The only surviving diary with travel times describes a journey along route A.\n• The time in the diary is close to the predictions of both models.\nThe student wants to explain why agreement with the diary cannot distinguish the competing models.",
+     "prompt": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+     "choices": {
+      "A": "K predicts longer travel for route B because it accounts for slower walking on steep slopes.",
+      "B": "The diary gives a travel time close to both predictions, and one model incorporates a variable that the other model omits from its calculation.",
+      "C": "The diary describes route A, where the predictions agree, rather than route B, where they diverge.",
+      "D": "The two historic routes differ in steepness, and the research project compared models based on different assumptions about travelers’ walking speeds."
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer. Model J and model K give similar predictions for route A but different predictions for route B. Because the diary describes route A, where the models agree, matching the diary cannot show which model is better. This choice explains exactly that. Choice A is incorrect. It explains why model K predicts a longer time on route B but does not mention the diary at all. Choice B is incorrect. It notes that the diary matches both models but does not explain that the diary covers the route where they agree. Choice D is incorrect. It describes the routes and the models in general but never says which route the diary describes.",
+     "difficulty": "medium"
+    }
+   ]
+  },
+  {
+   "section": "math",
+   "module": 1,
+   "minutes": 16,
+   "questions": [
+    {
+     "id": "math-01",
+     "number": 1,
+     "type": "mc",
+     "domain": "Problem-Solving and Data Analysis",
+     "skill": "Two-variable data: models and scatterplots",
+     "prompt": "A scatterplot shows measurements of a response <i>y</i> at different settings <i>x</i>. The fitted line passes through (0, 8) and (10, 48). According to the line, by how much does the predicted response increase when <i>x</i> increases from 2 to 6?",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Response versus setting; data points [(1, 11), (2, 18), (4, 23), (6, 31), (8, 42), (9, 43)]\" viewBox=\"0 0 460 265\" style=\"max-width:460px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit;font-size:14px;fill:currentColor\"><text x=\"235\" y=\"16\" text-anchor=\"middle\" font-weight=\"bold\">Response versus setting</text><path d=\"M66 214.0H430\" stroke=\"currentColor\" opacity=\".17\"/><text x=\"58\" y=\"218.0\" text-anchor=\"end\">0</text><path d=\"M66 183.16666666666666H430\" stroke=\"currentColor\" opacity=\".17\"/><text x=\"58\" y=\"187.16666666666666\" text-anchor=\"end\">10</text><path d=\"M66 152.33333333333334H430\" stroke=\"currentColor\" opacity=\".17\"/><text x=\"58\" y=\"156.33333333333334\" text-anchor=\"end\">20</text><path d=\"M66 121.5H430\" stroke=\"currentColor\" opacity=\".17\"/><text x=\"58\" y=\"125.5\" text-anchor=\"end\">30</text><path d=\"M66 90.66666666666667H430\" stroke=\"currentColor\" opacity=\".17\"/><text x=\"58\" y=\"94.66666666666667\" text-anchor=\"end\">40</text><path d=\"M66 59.833333333333314H430\" stroke=\"currentColor\" opacity=\".17\"/><text x=\"58\" y=\"63.833333333333314\" text-anchor=\"end\">50</text><path d=\"M66 29.0H430\" stroke=\"currentColor\" opacity=\".17\"/><text x=\"58\" y=\"33.0\" text-anchor=\"end\">60</text><path d=\"M66.0 29V214\" stroke=\"currentColor\" opacity=\".12\"/><text x=\"66.0\" y=\"231\" text-anchor=\"middle\">0</text><path d=\"M138.8 29V214\" stroke=\"currentColor\" opacity=\".12\"/><text x=\"138.8\" y=\"231\" text-anchor=\"middle\">2</text><path d=\"M211.6 29V214\" stroke=\"currentColor\" opacity=\".12\"/><text x=\"211.6\" y=\"231\" text-anchor=\"middle\">4</text><path d=\"M284.4 29V214\" stroke=\"currentColor\" opacity=\".12\"/><text x=\"284.4\" y=\"231\" text-anchor=\"middle\">6</text><path d=\"M357.2 29V214\" stroke=\"currentColor\" opacity=\".12\"/><text x=\"357.2\" y=\"231\" text-anchor=\"middle\">8</text><path d=\"M430.0 29V214\" stroke=\"currentColor\" opacity=\".12\"/><text x=\"430.0\" y=\"231\" text-anchor=\"middle\">10</text><path d=\"M66 29V214H430\" fill=\"none\" stroke=\"currentColor\"/><polyline fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" points=\"66.0,189.3 67.8,188.7 69.6,188.1 71.5,187.5 73.3,186.9 75.1,186.2 76.9,185.6 78.7,185.0 80.6,184.4 82.4,183.8 84.2,183.2 86.0,182.6 87.8,181.9 89.7,181.3 91.5,180.7 93.3,180.1 95.1,179.5 96.9,178.8 98.8,178.2 100.6,177.6 102.4,177.0 104.2,176.4 106.0,175.8 107.9,175.2 109.7,174.5 111.5,173.9 113.3,173.3 115.1,172.7 117.0,172.1 118.8,171.4 120.6,170.8 122.4,170.2 124.2,169.6 126.1,169.0 127.9,168.4 129.7,167.8 131.5,167.1 133.3,166.5 135.2,165.9 137.0,165.3 138.8,164.7 140.6,164.1 142.4,163.4 144.3,162.8 146.1,162.2 147.9,161.6 149.7,161.0 151.5,160.3 153.4,159.7 155.2,159.1 157.0,158.5 158.8,157.9 160.6,157.3 162.5,156.7 164.3,156.0 166.1,155.4 167.9,154.8 169.7,154.2 171.6,153.6 173.4,152.9 175.2,152.3 177.0,151.7 178.8,151.1 180.7,150.5 182.5,149.9 184.3,149.2 186.1,148.6 187.9,148.0 189.8,147.4 191.6,146.8 193.4,146.2 195.2,145.6 197.0,144.9 198.9,144.3 200.7,143.7 202.5,143.1 204.3,142.5 206.1,141.9 208.0,141.2 209.8,140.6 211.6,140.0 213.4,139.4 215.2,138.8 217.1,138.1 218.9,137.5 220.7,136.9 222.5,136.3 224.3,135.7 226.2,135.1 228.0,134.4 229.8,133.8 231.6,133.2 233.4,132.6 235.3,132.0 237.1,131.4 238.9,130.8 240.7,130.1 242.5,129.5 244.4,128.9 246.2,128.3 248.0,127.7 249.8,127.1 251.6,126.4 253.5,125.8 255.3,125.2 257.1,124.6 258.9,124.0 260.7,123.4 262.6,122.7 264.4,122.1 266.2,121.5 268.0,120.9 269.8,120.3 271.7,119.6 273.5,119.0 275.3,118.4 277.1,117.8 278.9,117.2 280.8,116.6 282.6,115.9 284.4,115.3 286.2,114.7 288.0,114.1 289.9,113.5 291.7,112.9 293.5,112.2 295.3,111.6 297.1,111.0 299.0,110.4 300.8,109.8 302.6,109.2 304.4,108.5 306.2,107.9 308.1,107.3 309.9,106.7 311.7,106.1 313.5,105.5 315.3,104.9 317.2,104.2 319.0,103.6 320.8,103.0 322.6,102.4 324.4,101.8 326.3,101.2 328.1,100.5 329.9,99.9 331.7,99.3 333.5,98.7 335.4,98.1 337.2,97.5 339.0,96.8 340.8,96.2 342.6,95.6 344.5,95.0 346.3,94.4 348.1,93.8 349.9,93.1 351.7,92.5 353.6,91.9 355.4,91.3 357.2,90.7 359.0,90.0 360.8,89.4 362.7,88.8 364.5,88.2 366.3,87.6 368.1,87.0 369.9,86.4 371.8,85.7 373.6,85.1 375.4,84.5 377.2,83.9 379.0,83.3 380.9,82.6 382.7,82.0 384.5,81.4 386.3,80.8 388.1,80.2 390.0,79.6 391.8,79.0 393.6,78.3 395.4,77.7 397.2,77.1 399.1,76.5 400.9,75.9 402.7,75.2 404.5,74.6 406.3,74.0 408.2,73.4 410.0,72.8 411.8,72.2 413.6,71.5 415.4,70.9 417.3,70.3 419.1,69.7 420.9,69.1 422.7,68.5 424.5,67.9 426.4,67.2 428.2,66.6 430.0,66.0\"/><circle cx=\"102.4\" cy=\"180.08333333333334\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138.8\" cy=\"158.5\" r=\"4\" fill=\"currentColor\"/><circle cx=\"211.6\" cy=\"143.08333333333331\" r=\"4\" fill=\"currentColor\"/><circle cx=\"284.4\" cy=\"118.41666666666666\" r=\"4\" fill=\"currentColor\"/><circle cx=\"357.2\" cy=\"84.5\" r=\"4\" fill=\"currentColor\"/><circle cx=\"393.6\" cy=\"81.41666666666666\" r=\"4\" fill=\"currentColor\"/><text x=\"248\" y=\"249\" text-anchor=\"middle\">Setting</text><text transform=\"translate(16 122) rotate(-90)\" text-anchor=\"middle\">Response</text></svg>",
+     "choices": {
+      "A": "32",
+      "B": "24",
+      "C": "8",
+      "D": "16"
+     },
+     "answer": "D",
+     "explanation": "Choice D is correct. The slope of the line is (48 − 8)/(10 − 0) = 40/10 = 4. This means the predicted response goes up 4 for each increase of 1 in <i>x</i>. When <i>x</i> increases from 2 to 6, it increases by 4, so the predicted response increases by 4 × 4 = 16. Choice A is incorrect. This is the predicted response at <i>x</i> = 6, which is 8 + 4(6) = 32, not the increase. Choice B is incorrect. This is the slope times 6, the ending value of <i>x</i>, instead of times the change in <i>x</i>. Choice C is incorrect. This is the slope times 2, the starting value of <i>x</i>, instead of times the change in <i>x</i>.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "math-02",
+     "number": 2,
+     "type": "mc",
+     "domain": "Algebra",
+     "skill": "Linear functions",
+     "prompt": "Two measurement scales are related by a linear function. An increase of 15 units on scale X corresponds to an increase of 24 units on scale Y. When X=10, Y=−6. At what value of X is Y=18?",
+     "choices": {
+      "A": "20",
+      "B": "25",
+      "C": "34",
+      "D": "15"
+     },
+     "answer": "B",
+     "explanation": "Choice B is correct. For every 15 units that X increases, Y increases by 24 units. To go from Y = −6 to Y = 18, Y must increase by 18 − (−6) = 24. So X must increase by 15, from 10 to 10 + 15 = 25. Choice A is incorrect. This value comes from doubling the starting X value of 10, which does not use the rate of change. Choice C is incorrect. This comes from adding the change in Y, 24, to the starting X value, 10. Choice D is incorrect. This is the increase in X, but it forgets to add that increase to the starting X value of 10.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "math-03",
+     "number": 3,
+     "type": "mc",
+     "domain": "Algebra",
+     "skill": "Linear inequalities in one or two variables",
+     "prompt": "A collector can buy between 9 and 14 packages of a material, inclusive. Each package contains 18 sheets. The collector already has 33 sheets and needs at least 250 sheets in total. What is the least number of packages the collector can buy to meet the requirement?",
+     "choices": {
+      "A": "13",
+      "B": "9",
+      "C": "14",
+      "D": "12"
+     },
+     "answer": "A",
+     "explanation": "Choice A is correct. If the collector buys <i>n</i> packages, the total number of sheets is 33 + 18<i>n</i>. This must be at least 250: 33 + 18<i>n</i> ≥ 250, so 18<i>n</i> ≥ 217 and <i>n</i> ≥ 217/18 ≈ 12.06. The least whole number that works is 13, which is within the allowed range of 9 to 14. Choice B is incorrect. Nine packages give only 33 + 162 = 195 sheets. Choice C is incorrect. This comes from ignoring the 33 sheets already owned, since 18<i>n</i> ≥ 250 gives <i>n</i> ≥ 13.9. Choice D is incorrect. This comes from rounding 12.06 down; 12 packages give 249 sheets, which is not enough.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "math-04",
+     "number": 4,
+     "type": "mc",
+     "domain": "Algebra",
+     "skill": "Linear functions",
+     "prompt": "A machine initially contains 120 liters of liquid. For the first 8 minutes it loses liquid at a constant rate of 5 liters per minute. After 8 minutes, the remaining liquid is drained at a constant rate of <i>r</i> liters per minute. If the machine is empty 28 minutes after it begins losing liquid, what is <i>r</i>?",
+     "choices": {
+      "A": "3",
+      "B": "5",
+      "C": "4",
+      "D": "6"
+     },
+     "answer": "C",
+     "explanation": "Choice C is correct. In the first 8 minutes the machine loses 5 × 8 = 40 liters, so 120 − 40 = 80 liters remain. The machine is empty at 28 minutes, so the second period lasts 28 − 8 = 20 minutes. The rate is <i>r</i> = 80/20 = 4 liters per minute. Choice A is incorrect. This comes from dividing 80 liters by the full 28 minutes, about 2.9, and rounding to 3. Choice B is incorrect. This assumes the rate stays at 5 liters per minute, but at that rate the machine would be empty after 24 minutes. Choice D is incorrect. This comes from dividing all 120 liters by 20 minutes, ignoring the 40 liters lost in the first 8 minutes.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "math-05",
+     "number": 5,
+     "type": "spr",
+     "domain": "Algebra",
+     "skill": "Systems of two linear equations in two variables",
+     "prompt": "The sum of two numbers is 31. Increasing the first by 4 and decreasing the second by 3 makes the first twice the second. What was the first number before the changes?",
+     "answer": [
+      "52/3",
+      "17.33"
+     ],
+     "explanation": "The correct answer is 52/3. Let <i>a</i> be the first number and <i>b</i> the second number. Then <i>a</i> + <i>b</i> = 31 and <i>a</i> + 4 = 2(<i>b</i> − 3). The second equation becomes <i>a</i> + 4 = 2<i>b</i> − 6, so <i>a</i> = 2<i>b</i> − 10. Substituting into the first equation gives 2<i>b</i> − 10 + <i>b</i> = 31, so 3<i>b</i> = 41 and <i>b</i> = 41/3. Then <i>a</i> = 31 − 41/3 = 52/3. The answer can also be entered as 17.33.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "math-06",
+     "number": 6,
+     "type": "spr",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear functions",
+     "prompt": "The function <i>h</i>(<i>x</i>)=−3(<i>x</i>−<i>p</i>)²+28, where <i>p</i> is positive, has <i>h</i>(0)=1. What is the value of <i>h</i>(2<i>p</i>)?",
+     "answer": [
+      "1"
+     ],
+     "explanation": "The correct answer is 1. Since <i>h</i>(0) = 1, substitute <i>x</i> = 0: −3(0 − <i>p</i>)² + 28 = 1. This gives −3<i>p</i>² = −27, so <i>p</i>² = 9. Since <i>p</i> is positive, <i>p</i> = 3. Then <i>h</i>(2<i>p</i>) = <i>h</i>(6) = −3(6 − 3)² + 28 = −3(9) + 28 = 1. This makes sense because the graph is symmetric about the line <i>x</i> = <i>p</i>, and 0 and 2<i>p</i> are the same distance from <i>p</i>.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "math-07",
+     "number": 7,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+     "prompt": "The equation √(2<i>x</i>+15)=<i>x</i>+3 has exactly one real solution. What is the value of that solution?",
+     "choices": {
+      "A": "√10",
+      "B": "2 + √10",
+      "C": "−2−√10",
+      "D": "−2 + √10"
+     },
+     "answer": "D",
+     "explanation": "Choice D is correct. Squaring both sides gives 2<i>x</i> + 15 = <i>x</i>² + 6<i>x</i> + 9, so <i>x</i>² + 4<i>x</i> − 6 = 0. The quadratic formula gives <i>x</i> = (−4 ± √40)/2 = −2 ± √10. A square root cannot be negative, so <i>x</i> + 3 must be at least 0. For <i>x</i> = −2 − √10, <i>x</i> + 3 = 1 − √10, which is negative, so that value does not work. The only solution is −2 + √10. Choice A is incorrect. This leaves out the −2 from the quadratic formula. Choice B is incorrect. This uses the wrong sign on the 2, as if −<i>b</i>/(2<i>a</i>) were 2 instead of −2. Choice C is incorrect. This is the extra solution created by squaring, and it makes the right side of the equation negative.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "math-08",
+     "number": 8,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+     "prompt": "The product of two positive numbers is 96, and their difference is 4. What is the sum of their squares?",
+     "choices": {
+      "A": "208",
+      "B": "192",
+      "C": "200",
+      "D": "16"
+     },
+     "answer": "A",
+     "explanation": "Choice A is correct. Call the numbers <i>u</i> and <i>v</i>, with <i>u</i> − <i>v</i> = 4 and <i>uv</i> = 96. Since (<i>u</i> − <i>v</i>)² = <i>u</i>² − 2<i>uv</i> + <i>v</i>², the sum of the squares is <i>u</i>² + <i>v</i>² = (<i>u</i> − <i>v</i>)² + 2<i>uv</i> = 16 + 192 = 208. As a check, the numbers are 12 and 8, and 144 + 64 = 208. Choice B is incorrect. This is 2<i>uv</i> alone, without adding (<i>u</i> − <i>v</i>)² = 16. Choice C is incorrect. This adds 2 × 4 = 8 to 192 instead of 4² = 16. Choice D is incorrect. This is only the square of the difference, (<i>u</i> − <i>v</i>)².",
+     "difficulty": "medium"
+    },
+    {
+     "id": "math-09",
+     "number": 9,
+     "type": "mc",
+     "domain": "Geometry and Trigonometry",
+     "skill": "Circles",
+     "prompt": "A circle has center O and radius <i>r</i>. A chord AB has midpoint M, and OM is perpendicular to AB. The length of AB is 4 times the length of OM. If the area of triangle OAB is 98 square units, what is the value of <i>r</i>²?",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Circle centered at O, chord AB; OM perpendicular to AB at midpoint M. OM=d, OB=r.\" viewBox=\"0 0 460 265\" style=\"max-width:460px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit;font-size:14px;fill:currentColor\"><circle cx=\"225\" cy=\"128\" r=\"98\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M141 178 H309 M225 128V178 M225 128L309 178\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M225 165H238V178\" fill=\"none\" stroke=\"currentColor\"/><circle cx=\"225\" cy=\"128\" r=\"3\"/><text x=\"211\" y=\"120\">O</text><text x=\"126\" y=\"194\">A</text><text x=\"313\" y=\"194\">B</text><text x=\"212\" y=\"195\">M</text><text x=\"238\" y=\"151\">d</text><text x=\"279\" y=\"143\">r</text></svg>",
+     "choices": {
+      "A": "833",
+      "B": "196",
+      "C": "245",
+      "D": "490"
+     },
+     "answer": "C",
+     "explanation": "Choice C is correct. Let OM = <i>d</i>, so AB = 4<i>d</i>. OM is the height of triangle OAB, so its area is (1/2)(4<i>d</i>)(<i>d</i>) = 2<i>d</i>² = 98, which gives <i>d</i>² = 49. Since M is the midpoint, MB = 2<i>d</i>. In right triangle OMB, <i>r</i>² = <i>d</i>² + (2<i>d</i>)² = 5<i>d</i>² = 5(49) = 245. Choice A is incorrect. This uses the whole chord as a leg: <i>d</i>² + (4<i>d</i>)² = 17(49) = 833. Choice B is incorrect. This is only (2<i>d</i>)² = 196, the square of half the chord, and leaves out <i>d</i>². Choice D is incorrect. This is double the correct value, 2(245) = 490.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "math-10",
+     "number": 10,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Equivalent expressions",
+     "prompt": "The polynomial P is defined by P(<i>x</i>)=(<i>x</i>−2)(<i>x</i>−5)(<i>x</i>−9). A second polynomial Q is defined by Q(<i>x</i>)=P(<i>x</i>)+<i>k</i>(<i>x</i>−2)(<i>x</i>−5), where <i>k</i> is a constant. If Q(13)=0, what is Q(0)?",
+     "choices": {
+      "A": "−90",
+      "B": "−130",
+      "C": "−50",
+      "D": "130"
+     },
+     "answer": "B",
+     "explanation": "Choice B is correct. Both terms of <i>Q</i>(<i>x</i>) share the factors (<i>x</i> − 2)(<i>x</i> − 5), so <i>Q</i>(<i>x</i>) = (<i>x</i> − 2)(<i>x</i> − 5)(<i>x</i> − 9 + <i>k</i>). Since <i>Q</i>(13) = 0 and 13 is neither 2 nor 5, 13 − 9 + <i>k</i> = 0, so <i>k</i> = −4. Then <i>Q</i>(<i>x</i>) = (<i>x</i> − 2)(<i>x</i> − 5)(<i>x</i> − 13), and <i>Q</i>(0) = (−2)(−5)(−13) = −130. Choice A is incorrect. This is <i>P</i>(0) = (−2)(−5)(−9), which ignores the added term. Choice C is incorrect. This uses <i>k</i> = 4, giving (−2)(−5)(−5) = −50. Choice D is incorrect. This drops the negative sign of the third factor.",
+     "difficulty": "medium"
+    }
+   ]
+  }
+ ]
+}
