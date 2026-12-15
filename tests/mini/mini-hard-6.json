@@ -1,8 +1,8 @@
 {
- "id": "mini-veryhard-3",
- "title": "Very Hard Mini Test 3",
+ "id": "mini-hard-6",
+ "title": "Hard Mini Test 6",
  "mini": true,
- "level": "veryhard",
+ "level": "hard",
  "note": "All questions are original and were written for SAT Portal. Some passages describe hypothetical studies; data labeled hypothetical are invented for practice. Short stories and poems identified as written for this test are original.",
  "modules": [
   {

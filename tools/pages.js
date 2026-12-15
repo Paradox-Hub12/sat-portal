@@ -77,7 +77,7 @@ const PAGES = [
   {
     path: "/practice-tests/", page: "test", nav: "test",
     title: "36 Free SAT Practice Tests: Full-Length, Adaptive and Mini | My Rough Page",
-    description: "Free digital SAT practice tests: 12 non-adaptive and 12 adaptive full-length tests with an estimated score, plus 20 mini tests for 30-minute revision. Every answer explained.",
+    description: "Free digital SAT practice tests: 12 non-adaptive and 12 adaptive full-length tests with an estimated score, plus 24 mini tests for 30-minute revision. Every answer explained.",
     crumbs: [["Practice tests", "/practice-tests/"]],
   },
   {
@@ -95,7 +95,7 @@ const PAGES = [
   {
     path: "/mock-tests/", page: "mock", nav: "test",
     title: "Free SAT Mini Mock Tests: 30-Minute Practice | My Rough Page",
-    description: "Twenty free 30-minute SAT mini mock tests at easy, medium and hard levels: 12 Reading and Writing and 10 Math questions each, timed, with every answer explained.",
+    description: "Twenty-four free 30-minute SAT mini mock tests at easy, medium and hard levels: 12 Reading and Writing and 10 Math questions each, timed, with every answer explained.",
     crumbs: [["Practice tests", "/practice-tests/"], ["Mini mock tests", "/mock-tests/"]],
   },
   {

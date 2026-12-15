@@ -1,8 +1,8 @@
 {
- "id": "mini-veryhard-2",
- "title": "Very Hard Mini Test 2",
+ "id": "mini-hard-5",
+ "title": "Hard Mini Test 5",
  "mini": true,
- "level": "veryhard",
+ "level": "hard",
  "note": "All questions are original and were written for SAT Portal. Some passages describe hypothetical studies; data labeled hypothetical are invented for practice. Short stories and poems identified as written for this test are original.",
  "modules": [
   {
@@ -37,8 +37,8 @@
      "prompt": "Which choice best describes the overall structure of the text?",
      "choices": {
       "A": "It describes a feature of old objects that was taken as evidence of a physical process, then presents evidence that the feature instead resulted from how the objects were made and installed.",
-      "B": "It presents two competing explanations for the uneven thickness of old window panes, then argues that the available evidence cannot yet decide between them.",
-      "C": "It explains how a method of making window glass was developed, then shows that medieval glaziers improved on that method over the centuries.",
+      "B": "It presents two competing explanations for the uneven thickness of old window panes, then argues that the evidence available so far cannot yet decide which of the two explanations is right.",
+      "C": "It explains how medieval glaziers developed a method of making window glass, then shows that later glaziers refined that method so that each pane could be made far more evenly over the centuries.",
       "D": "It identifies a flaw in medieval window glass, then describes the steps later glaziers took to prevent the flaw from appearing in their own work."
      },
      "answer": "A",

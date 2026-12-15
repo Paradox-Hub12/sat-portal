@@ -802,7 +802,8 @@ const MINI_LEVELS=[["easy","Easy","The basics of every question type. Good for a
   ["hard","Hard","Questions from the level of the SAT's harder second module. For students aiming at 1400+."]];
 // Mini Test 1-12 came first (Easy 1-5, Medium 6-10, Hard 11-12); later batches are added at the end so existing numbers never change.
 // Mini Test 13-20 (from Practice Test 13): Easy 13-16, Medium 17-19, Hard 20. The level shows as dots on each card.
-const MINI_BATCHES = [[["easy",1,5],["medium",1,5],["hard",1,2]], [["easy",6,9],["medium",6,8],["hard",3,3]]];
+// Mini Test 21-24: Hard 4-7, new items written for SAT Portal.
+const MINI_BATCHES = [[["easy",1,5],["medium",1,5],["hard",1,2]], [["easy",6,9],["medium",6,8],["hard",3,3]], [["hard",4,7]]];
 const MINI_TESTS = MINI_BATCHES.flat().flatMap(([lv,a,b])=>Array.from({length:b-a+1},(_,i)=>({id:`mini-${lv}-${a+i}`, file:`/tests/mini/mini-${lv}-${a+i}.json`, mini:true, level:lv})))
   .map((t,i)=>({...t, name:`Mini Test ${i+1}`}));
 const testMeta=id=>FULL_TESTS.find(t=>t.id===id)||MINI_TESTS.find(t=>t.id===id);

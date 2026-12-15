@@ -1,8 +1,8 @@
 {
- "id": "mini-veryhard-4",
- "title": "Very Hard Mini Test 4",
+ "id": "mini-hard-7",
+ "title": "Hard Mini Test 7",
  "mini": true,
- "level": "veryhard",
+ "level": "hard",
  "note": "All questions are original and were written for SAT Portal. Some passages describe hypothetical studies; data labeled hypothetical are invented for practice. Short stories and poems identified as written for this test are original.",
  "modules": [
   {
@@ -70,7 +70,7 @@
      "passage": "In \"The Ferryman's Daughter,\" a short story written for this test, the narrator returns to her father's house by the river after many years away. She observes that her father, a man of few words, shows his affection for her through practical acts rather than through anything he says.",
      "prompt": "Which quotation from the story most effectively illustrates the narrator's claim?",
      "choices": {
-      "A": "\"He had rebuilt the dock the summer after I left, and he showed it to every visitor who came down to the river.\"",
+      "A": "\"He had rebuilt the dock the summer after I left, and he showed it with some pride to every visitor who came down the path to the river.\"",
       "B": "\"He said little at supper, but when I mentioned the cold he stared at the stove for a long time.\"",
       "C": "\"The boat I had learned to row in was pulled up on the bank, freshly caulked and painted, though he had not taken it out in years.\"",
       "D": "\"'You always did like that boat,' he said, and went back to mending his net.\""
@@ -87,10 +87,10 @@
      "passage": "Ecologist Rafael Ortiz cleared plots of bare rock at three elevations on a mountain and, five years later, measured how much of each plot had been recolonized by two moss species. Ortiz concludes that elevation affected the two species very differently: one species' recolonization depended strongly on elevation, while the other's changed relatively little.",
      "prompt": "Which choice best describes data from the graph that support Ortiz's conclusion?",
      "choices": {
-      "A": "At the middle elevation, species A covered a greater percentage of the plots than species B did.",
-      "B": "Both species covered a smaller percentage of the plots at the high elevation than at the low elevation.",
+      "A": "At the middle elevation, species A covered a greater percentage of the plots than species B did, so species A was the more common of the two mosses in the middle plots.",
+      "B": "Both species covered a smaller percentage of the plots at the high elevation than they did at the low elevation, so neither species reached its greatest cover at the top of the slope.",
       "C": "Species A's cover fell from about 62 percent at the low elevation to about 21 percent at the high elevation, while species B's fell only from about 40 percent to about 33 percent.",
-      "D": "At the low elevation, species A covered about 22 percentage points more of the plots than species B did."
+      "D": "At the low elevation, species A covered about 22 percentage points more of the plots than species B did, making species A the dominant moss in the lowest plots."
      },
      "answer": "C",
      "explanation": "Choice C is the best answer. Ortiz concludes that one species' recolonization depended strongly on elevation while the other's changed little. Species A's cover dropped by about 41 percentage points from the low to the high elevation, while species B's dropped by only about 7, which shows exactly that difference. Choice A is incorrect because it compares the species at a single elevation and so says nothing about how each responded to changes in elevation. Choice B is incorrect because it describes a way the two species were alike, which does not support the claim that elevation affected them very differently. Choice D is incorrect because it describes only the low elevation and does not show how either species changed with elevation.",
@@ -105,10 +105,10 @@
      "passage": "Many books printed in Europe between the 1450s and the 1490s left blank spaces at the beginnings of chapters where a large decorated initial letter would go, often with a tiny printed guide letter in the space to show which letter was meant. In surviving copies, these spaces hold everything from lavish painted letters with gold leaf to plain letters in red ink to nothing at all. Moreover, copies from the same print run are frequently decorated in styles that match the regions where the books were later owned rather than the city where they were printed, and some copies bear decoration in styles that did not come into fashion until decades after the books were printed. These patterns suggest that ______",
      "prompt": "Which choice most logically completes the text?",
      "choices": {
-      "A": "printers decorated each copy in the style of the region where they expected that copy to be sold.",
+      "A": "printers decorated each copy themselves, in the style of the region where they expected that particular copy to be sold.",
       "B": "the decoration of a printed book was usually arranged after it left the printer, according to the means and local practices of its owner.",
       "C": "printers expected owners to arrange for decoration, but most owners chose to leave the spaces empty.",
-      "D": "decorators added the guide letters to the blank spaces so that owners could choose which initials should be painted."
+      "D": "decorators added the small guide letters to the blank spaces so that each owner could choose which initials should be painted."
      },
      "answer": "B",
      "explanation": "Choice B is the best answer. Copies from the same print run vary from lavish to plain to undecorated, their styles match where the books were later owned, and some decoration is in styles that appeared decades after printing. All of this points to decoration added after the books left the printer, by or for each owner. Choice A is incorrect because decoration in styles that did not exist until decades after printing could not have been added by the printer before sale. Choice C is incorrect because many copies were decorated, some lavishly, and the text gives no evidence that most were left empty. Choice D is incorrect because the text says the guide letters were printed, not added by decorators."
@@ -208,8 +208,8 @@
      "prompt": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
      "choices": {
       "A": "Using a machine-learning program to separate birds from rain, the researchers analyzed 24 years of data from 143 weather radar stations.",
-      "B": "Weather radar stations, though built to detect rain, also detect flying animals, so they record the nighttime migration of birds across the United States.",
-      "C": "Analyzing 24 years of data from 143 weather radar stations, the researchers found that spring migration had shifted earlier in the fastest-warming regions.",
+      "B": "Weather radar stations, though they were built to detect rain, also detect flying animals, so for decades they have recorded the nighttime migration of birds across the United States.",
+      "C": "Analyzing 24 years of data from 143 weather radar stations, the researchers found that spring migration had shifted earlier, especially in the regions of the country that were warming fastest.",
       "D": "Because weather radar detects flying birds as well as rain, the researchers could analyze 24 years of data from 143 stations, using a machine-learning program to separate birds from rain."
      },
      "answer": "D",
