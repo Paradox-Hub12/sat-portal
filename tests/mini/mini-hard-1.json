@@ -1,0 +1,400 @@
+{
+ "id": "mini-hard-1",
+ "title": "Hard Mini Test 1",
+ "mini": true,
+ "level": "hard",
+ "note": "All questions are original. They were first drafted with an AI writing tool and then checked, corrected, and partly rewritten for SAT Portal. Some passages describe hypothetical studies; data labeled hypothetical are invented for practice.",
+ "modules": [
+  {
+   "section": "rw",
+   "module": 1,
+   "minutes": 14,
+   "questions": [
+    {
+     "id": "rw-01",
+     "number": 1,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Words in Context",
+     "passage": "When acoustic engineers mapped sound propagation inside the fourth-century BCE theater at Epidaurus, their measurements overturned the widespread belief that its terraced limestone bowl amplifies an actor’s voice like a megaphone. In fact, vocal sound pressure declines with distance across the amphitheater nearly as rapidly as it does in an open field. What the periodic spacing of the corrugated limestone seat rows actually accomplishes is an acoustic filter that suppresses low-frequency wind murmur and crowd rustle below 500 hertz, leaving higher consonant frequencies intelligible sixty meters away. The theater’s renowned clarity thus stems less from boosting speech than from ______ the ambient noise that ordinarily masks it.",
+     "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+     "choices": {
+      "A": "corroborating",
+      "B": "attenuating",
+      "C": "magnifying",
+      "D": "emulating"
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer. The passage says the seat rows act as \"an acoustic filter that suppresses\" low-frequency background noise, so the theater's clarity comes from weakening that noise. \"Attenuating\" means reducing in strength, which matches this suppression. Choice C is incorrect. \"Magnifying\" means making something larger or stronger, the opposite of suppressing ambient noise, and the passage contrasts the theater's effect with \"boosting.\" Choice D is incorrect. \"Emulating\" means imitating, and the passage gives no sense that the theater imitates ambient noise; it filters that noise out. Choice A is incorrect. \"Corroborating\" means confirming or supporting, which makes no sense with background noise that the seat rows \"suppress.\"",
+     "difficulty": "hard"
+    },
+    {
+     "id": "rw-02",
+     "number": 2,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Text Structure and Purpose",
+     "passage": "The following text is adapted from Sarah Orne Jewett’s 1896 novel <i>The Country of the Pointed Firs</i>. The narrator is boarding in a quiet Maine coastal village with Mrs. Todd, a local herbalist.\n\nThere were some strange and pungent odors that roused a dim sense and remembrance of something in the forgotten past. Some of these might once have belonged to sacred and mystic rites, and have had some occult knowledge handed with them down the centuries; <u>but now they pertained only to humble compounds brewed at intervals with molasses or vinegar or spirits in a small caldron on Mrs. Todd’s kitchen stove.</u>",
+     "prompt": "Which choice best describes the function of the underlined portion in the text as a whole?",
+     "choices": {
+      "A": "It explains why coastal villagers preferred kitchen remedies over prescriptions from physicians.",
+      "B": "It illustrates how the narrator gradually overcomes her initial suspicion of Mrs. Todd’s garden.",
+      "C": "It contrasts the herbs’ lofty, ancient associations with their modest domestic preparation.",
+      "D": "It suggests that Mrs. Todd lacks the formal training needed to prepare effective herbal remedies."
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer. The underlined clause turns from the odors' possible link to \"sacred and mystic rites\" and \"occult knowledge\" to their present use in \"humble compounds\" brewed on Mrs. Todd's kitchen stove. It sets the herbs' grand, ancient associations against their ordinary domestic use. Choice A is incorrect. The passage never mentions physicians or prescriptions, so it says nothing about why villagers might prefer kitchen remedies over them. Choice B is incorrect. The passage shows no suspicion of Mrs. Todd's garden on the narrator's part and no change in her attitude; it only describes the odors and how the herbs are used now. Choice D is incorrect. Calling the compounds \"humble\" describes how simple they are, not any lack of skill or training on Mrs. Todd's part, and the passage never questions whether her remedies work.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-03",
+     "number": 3,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Cross-Text Connections",
+     "passage": "Text 1\nBotanist Nadia Osei attributes the extraordinary longevity of Great Basin bristlecone pines—at least one documented specimen exceeding 4,800 years—chiefly to their dense, resin-saturated heartwood, which strongly resists fungal rot and bark-boring insects. In her account, this durable chemical defense enables ancient trunks to remain structurally intact on windswept ridges for millennia after less resinous conifers succumb to internal decay.\n\nText 2\nDendroecologist Tomas Herrera observes that many multi-millennial bristlecone pines retain only a narrow, ribbon-like strip of living bark and cambium winding up an otherwise dead trunk. He argues that this sectoral dieback, by shedding large fractions of the foliage canopy during prolonged arid spells, sharply lowers overall water demand and keeps the surviving vascular strip alive when full-crowned trees suffer fatal hydraulic collapse.",
+     "prompt": "Based on the texts, which statement best characterizes the relationship between Osei’s view and Herrera’s view?",
+     "choices": {
+      "A": "Both identify traits behind pine longevity, though Osei emphasizes decay resistance and Herrera stresses water economy.",
+      "B": "Osei attributes longevity to traits that slow growth, whereas Herrera attributes it to traits that speed recovery after drought.",
+      "C": "Both conclude that dense resin matters chiefly because it lowers a tree's water demand during prolonged arid spells.",
+      "D": "Herrera challenges Osei’s findings by showing that dense resin accelerates sectoral vascular dieback."
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer. Osei credits the trees' age to \"resin-saturated heartwood\" that resists rot and insects, while Herrera credits it to sectoral dieback that \"sharply lowers overall water demand.\" Both explain longevity through different traits that can coexist: decay resistance and water economy. Choice B is incorrect. Neither text discusses growth rate or recovery speed; Herrera describes dieback that lowers water demand during drought. Choice D is incorrect. Herrera never mentions resin or Osei's findings, and nothing in Text 2 suggests that resin speeds up dieback; he simply describes a separate water-saving mechanism. Choice C is incorrect. Only Herrera discusses water demand, and he ties it to sectoral dieback, not to resin.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-04",
+     "number": 4,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Central Ideas and Details",
+     "passage": "In nineteenth-century travelogues, European observers occasionally described West African kora performers as tuning their twenty-one-string bridge-harps imprecisely whenever a scale departed from Western equal temperament. Ethnomusicologist Aminata Diallo demonstrates through archival recordings and workshop interviews that these pitch intervals were neither accidental nor inconsistent: across Senegambia, hereditary musicians maintain four distinct named tunings—including tomora and hardino—each shifting specific string pitches by deliberate microtonal intervals to match particular historical epics and vocal ranges. Measuring kora intonation against equal temperament as a universal standard, Diallo concludes, misinterprets deliberate modal architecture as technical error.",
+     "prompt": "Which choice best states the main idea of the text?",
+     "choices": {
+      "A": "Contemporary Senegambian performers have gradually replaced traditional named tunings with standard equal temperament.",
+      "B": "Kora tunings departing from Western equal temperament reflect systematic musical conventions rather than imprecision.",
+      "C": "European travelers accurately cataloged four regional kora tunings but disagreed on which epics suited them.",
+      "D": "Vocal range limitations prevent kora musicians from performing multiple historical epics on a single harp."
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer. Diallo shows that kora pitch intervals are \"neither accidental nor inconsistent\" but belong to four named tunings with \"deliberate microtonal intervals,\" and she concludes that judging them by equal temperament mistakes \"deliberate modal architecture\" for \"technical error.\" The main idea is that these tunings follow systematic conventions rather than showing imprecision. Choice A is incorrect. The passage says hereditary musicians still \"maintain\" the four named tunings and never suggests those tunings are being replaced by equal temperament. Choice C is incorrect. The European travelers described the tuning as imprecise rather than cataloging four tunings; it is Diallo who documents the named tunings. Choice D is incorrect. The passage says the tunings are matched to particular epics and vocal ranges, but it never claims that vocal range stops musicians from playing several epics on one harp.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-05",
+     "number": 5,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Command of Evidence: Textual",
+     "passage": "In the poem “Low Water at the Weir,” the speaker observes a retired lockkeeper who continues visiting a timber canal lock years after river freight was diverted to a concrete bypass channel. Literary critic Maren Halvorsen argues that the poem portrays the lockkeeper’s daily visit not as stubborn denial that the old canal is obsolete, but as a conscious commitment to honoring a craft whose discipline retains dignity even after its commercial utility has ended.",
+     "prompt": "Which quotation from “Low Water at the Weir” most effectively illustrates Halvorsen’s claim?",
+     "choices": {
+      "A": "“Across the basin where the reeds have grown, / the concrete spillway pours a steady white / that drowns the creaking of the timber doors / and leaves the narrow towpath dry by noon.”",
+      "B": "“He tells the boys along the stone embankment / that spring floods soon will break the modern wall / and bring the timber lock its traffic back / before the autumn barges reach the mill.”",
+      "C": "“The ledger in his cottage holds no dates / beyond the winter when the gate was chained, / its final column ruled in faded ink / and weighted shut beneath a river stone.”",
+      "D": "“He checks the rusted winch at six each dusk, / though barges take the concrete channel now, / and oils the gears as if a craft deserves / its measure kept when no one pays the toll.”"
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer. Halvorsen claims that the lockkeeper knows the canal is obsolete but keeps honoring the craft's dignity anyway. The quotation shows both: he knows \"barges take the concrete channel now,\" yet he still oils the gears \"as if a craft deserves / its measure kept when no one pays the toll.\" Choice A is incorrect. These lines describe the spillway, reeds, and towpath without mentioning the lockkeeper or any commitment to his craft. Choice B is incorrect. The lockkeeper's prediction that floods will bring traffic back to the timber lock shows the stubborn denial that Halvorsen says the poem does not portray. Choice C is incorrect. The closed ledger shows that the lock's working life has ended, but it shows no ongoing visits or commitment to honoring the craft.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-06",
+     "number": 6,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Command of Evidence: Quantitative",
+     "passage": "Ecologists investigating artificial night lighting measured nocturnal pollen transfer on wildflower plots across four habitats, comparing naturally dark plots with matched plots illuminated by overhead LEDs. The team hypothesized that artificial light disrupts nocturnal moth foraging most acutely in open, low-canopy habitats where moths lack shadowed foliage in which to shelter from predators. Consequently, they predicted that although LED lighting would lower pollen transfer at every site, both the largest absolute reduction and the largest proportional reduction would occur at the open heath rather than at the site with the highest dark-plot baseline.",
+     "prompt": "Which choice most effectively uses data from the graph to support the team’s prediction?",
+     "choices": {
+      "A": "LED lighting lowered mean pollen transfer from 64 to 58 grains at the fen and from 54 to 38 grains at the meadow, demonstrating that moist sites resist light disruption.",
+      "B": "LEDs lowered counts at every site; the orchard had the highest dark mean at 72 grains, yet the heath dropped most—from 46 to 21 grains, over half.",
+      "C": "The heath recorded the lowest LED-lit count at 21 grains per stigma, whereas the orchard recorded 63 grains under LED lighting, a gap of 42 grains between habitats.",
+      "D": "Although the orchard experienced a 9-grain drop under LED lighting, the meadow dropped by 16 grains, confirming that shaded plots lose more pollen than open ones."
+     },
+     "answer": "B",
+     "figure": "<svg viewBox=\"0 0 360 270\" role=\"img\" aria-label=\"Nocturnal Pollen Transfer by Habitat Site. Ambient dark: Meadow 54, Orchard 72, Heath 46, Fen 64; LED lit: Meadow 38, Orchard 63, Heath 21, Fen 58\" style=\"max-width:400px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit\"><line x1=\"52\" y1=\"224.0\" x2=\"346\" y2=\"224.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46\" y=\"227.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">0</text><line x1=\"52\" y1=\"175.5\" x2=\"346\" y2=\"175.5\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46\" y=\"179.0\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">20</text><line x1=\"52\" y1=\"127.0\" x2=\"346\" y2=\"127.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46\" y=\"130.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">40</text><line x1=\"52\" y1=\"78.5\" x2=\"346\" y2=\"78.5\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46\" y=\"82.0\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">60</text><line x1=\"52\" y1=\"30.0\" x2=\"346\" y2=\"30.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46\" y=\"33.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">80</text><rect x=\"63.0\" y=\"93.0\" width=\"23.7\" height=\"131.0\" fill=\"currentColor\" fill-opacity=\".15\" stroke=\"currentColor\"/><rect x=\"88.8\" y=\"131.9\" width=\"23.7\" height=\"92.1\" fill=\"currentColor\" fill-opacity=\".6\" stroke=\"currentColor\"/><text x=\"88.8\" y=\"239\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">Meadow</text><rect x=\"136.5\" y=\"49.4\" width=\"23.7\" height=\"174.6\" fill=\"currentColor\" fill-opacity=\".15\" stroke=\"currentColor\"/><rect x=\"162.2\" y=\"71.2\" width=\"23.7\" height=\"152.8\" fill=\"currentColor\" fill-opacity=\".6\" stroke=\"currentColor\"/><text x=\"162.2\" y=\"239\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">Orchard</text><rect x=\"210.0\" y=\"112.5\" width=\"23.7\" height=\"111.5\" fill=\"currentColor\" fill-opacity=\".15\" stroke=\"currentColor\"/><rect x=\"235.8\" y=\"173.1\" width=\"23.7\" height=\"50.9\" fill=\"currentColor\" fill-opacity=\".6\" stroke=\"currentColor\"/><text x=\"235.8\" y=\"239\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">Heath</text><rect x=\"283.5\" y=\"68.8\" width=\"23.7\" height=\"155.2\" fill=\"currentColor\" fill-opacity=\".15\" stroke=\"currentColor\"/><rect x=\"309.2\" y=\"83.3\" width=\"23.7\" height=\"140.7\" fill=\"currentColor\" fill-opacity=\".6\" stroke=\"currentColor\"/><text x=\"309.2\" y=\"239\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">Fen</text><rect x=\"60\" y=\"8\" width=\"12\" height=\"12\" fill=\"currentColor\" fill-opacity=\".15\" stroke=\"currentColor\"/><text x=\"77\" y=\"18\" font-size=\"11\" fill=\"currentColor\">Ambient dark</text><rect x=\"168\" y=\"8\" width=\"12\" height=\"12\" fill=\"currentColor\" fill-opacity=\".6\" stroke=\"currentColor\"/><text x=\"185\" y=\"18\" font-size=\"11\" fill=\"currentColor\">LED lit</text><line x1=\"52\" y1=\"224\" x2=\"346\" y2=\"224\" stroke=\"currentColor\" stroke-width=\"1.3\"/><line x1=\"52\" y1=\"30\" x2=\"52\" y2=\"224\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"199.0\" y=\"264\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\"></text><text transform=\"translate(13 127.0) rotate(-90)\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Pollen (grains/stigma)</text></svg>",
+     "explanation": "Choice B is the best answer. The team predicted drops at every site, with the largest absolute and proportional drop at the heath rather than at the site with the highest dark-plot count. The graph shows LED counts lower at all four sites, the orchard with the highest dark mean (72), and the heath falling from 46 to 21 grains, a 25-grain drop of more than half, larger than any other site's. Choice D is incorrect. The meadow and orchard are not the open heath the prediction focuses on, and the claim that shaded plots lose more pollen contradicts the hypothesis that open habitats are hit hardest. Choice C is incorrect. Comparing LED-lit counts between the heath and the orchard says nothing about how much each site dropped from its dark baseline, which is what the prediction concerns. Choice A is incorrect. The fen and meadow figures do not address the heath at all, and the passage never mentions site moisture, so the conclusion about moist sites is unsupported.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "rw-07",
+     "number": 7,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Boundaries",
+     "passage": "During the 1910s, silent-film laboratories did not rely on delicate hand-painting alone to add color to monochrome ______ immersed entire positive reels in chemical dye baths—amber for lamplit interiors, blue for nocturnal exteriors, and sepia for sunlit courtyards—to establish mood and time of day for audiences.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "prints technicians",
+      "B": "prints, instead, technicians",
+      "C": "prints; technicians",
+      "D": "prints, technicians"
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer. Both \"During the 1910s, silent-film laboratories did not rely on delicate hand-painting alone to add color to monochrome prints\" and \"technicians immersed entire positive reels in chemical dye baths\" are independent clauses. A semicolon correctly joins two independent clauses. Choice B is incorrect. Joining two independent clauses with only commas around the adverb \"instead\" creates a comma splice. Choice A is incorrect. Running the two independent clauses together with no punctuation creates a fused sentence. Choice D is incorrect. Joining two independent clauses with only a comma creates a comma splice.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "rw-08",
+     "number": 8,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Boundaries",
+     "passage": "Edo-period Japanese temple carpenters joined load-bearing cypress beams without iron nails by carving interlocking timber joints known as <i>kigumi</i>. Three structural principles governed these ______ alignment of wood grain with expected shear forces, precision tolerances for seasonal humidity swings, and detachability of weathered timbers for future replacement.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "joints",
+      "B": "joints.",
+      "C": "joints:",
+      "D": "joints;"
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer. \"Three structural principles governed these joints\" is a complete independent clause, and the items that follow are a list explaining what those principles are. A colon is the right mark to introduce a list after an independent clause. Choice B is incorrect. A period would leave the list of three principles standing alone as a sentence fragment with no main verb. Choice D is incorrect. A semicolon must join two independent clauses, but the list that follows is not an independent clause. Choice A is incorrect. Leaving out punctuation runs the noun \"joints\" straight into the list, producing a confusing, ungrammatical sentence.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-09",
+     "number": 9,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Form, Structure, and Sense",
+     "passage": "By measuring optically stimulated luminescence in buried quartz grains, geomorphologists can determine when meandering rivers abandoned former bends to create oxbow lakes. Unlike radiocarbon dating of organic debris, which can yield inflated ages when older driftwood washes downstream into younger silt, ______ the last instant sediment grains were exposed to daylight.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "geomorphologists using luminescence determine",
+      "B": "luminescence dating directly records",
+      "C": "quartz grains dated by luminescence record",
+      "D": "the burial of quartz grains determines"
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer. The sentence begins \"Unlike radiocarbon dating,\" so the subject that follows must be another dating method for a logical comparison. \"Luminescence dating directly records\" compares one dating method with another. Choice A is incorrect. This choice illogically compares radiocarbon dating, a method, with geomorphologists, who are people. Choice C is incorrect. This choice illogically compares radiocarbon dating, a method, with quartz grains, which are a material being dated. Choice D is incorrect. This choice illogically compares radiocarbon dating with the burial of quartz grains, an event, and burial does not itself determine anything.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "rw-10",
+     "number": 10,
+     "type": "mc",
+     "domain": "Expression of Ideas",
+     "skill": "Transitions",
+     "passage": "Biologists studying migratory monarch butterflies long assumed that the insects’ magnetic compass operated independently of ambient illumination, much like an iron needle aligning with Earth’s field. Controlled flight-simulator trials overturned that view by demonstrating that monarchs lose directional orientation in complete darkness or under long-wavelength red light. ______, the compass engages only when light-sensitive proteins in the antennae absorb short-wavelength ultraviolet and blue light, so geomagnetic sensing depends directly on that light.",
+     "prompt": "Which choice completes the text with the most logical transition?",
+     "choices": {
+      "A": "More specifically,",
+      "B": "Consequently,",
+      "C": "Nevertheless,",
+      "D": "By contrast,"
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer. The previous sentence reports a general finding: monarchs lose orientation in darkness or under red light. The next sentence gives the more precise mechanism behind that finding, light-sensitive proteins that absorb ultraviolet and blue light, so “More specifically” is the logical transition. Choice B is incorrect. \"Consequently\" presents the eye-protein mechanism as a result of the flight-simulator trials, but the mechanism explains the trial results; it was not caused by them. Choice D is incorrect. \"By contrast\" signals a difference, but the sentence about light-dependent eye proteins agrees with the finding that monarchs lose orientation without suitable light. Choice C is incorrect. \"Nevertheless\" signals that something happens despite the previous point, but the light-dependent mechanism is consistent with the trial results, not in tension with them.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "rw-11",
+     "number": 11,
+     "type": "mc",
+     "domain": "Expression of Ideas",
+     "skill": "Transitions",
+     "passage": "Architectural historians frequently chart the spread of reinforced concrete in early twentieth-century port cities by tallying national patent filings for engineered steel-bar framing systems. Yet harbor builders often adapted unpatented local aggregates and improvised timber formwork years before applying for formal design patents. ______, patent registries alone can make regional adoption of reinforced concrete appear both later and more centralized than surviving warehouse foundations actually indicate.",
+     "prompt": "Which choice completes the text with the most logical transition?",
+     "choices": {
+      "A": "For this reason,",
+      "B": "In comparison,",
+      "C": "Even so,",
+      "D": "Previously,"
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer. The preceding sentence explains that builders used unpatented methods years before filing patents, and the final sentence gives the result: patent records make adoption look later and more centralized than it was. \"For this reason\" correctly marks that cause-and-effect relationship. Choice B is incorrect. \"In comparison\" signals a comparison between two things, but the final sentence draws a consequence from the previous one instead of comparing anything. Choice D is incorrect. \"Previously\" signals an earlier time, but the final sentence describes what follows from relying on patent registries, not something that happened before. Choice C is incorrect. \"Even so\" signals a contrast with what came before, but the distortion in patent records follows directly from builders' unpatented early adaptations rather than contrasting with them.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-12",
+     "number": 12,
+     "type": "mc",
+     "domain": "Expression of Ideas",
+     "skill": "Rhetorical Synthesis",
+     "passage": "While researching clinical communication, a student has taken the following notes:\n• Hospital safety researchers audited 420 nursing shift handoffs across three surgical wards.\n• Wards using a structured five-item verbal checklist reduced omitted medication alerts by 34% compared with unstructured notes.\n• Structured handoffs averaged 1.8 minutes longer per patient than unstructured handoffs.\n• Nurses on wards with heavy overnight admissions reported that checklist adherence fell whenever two or more emergency transfers arrived simultaneously.\n• The audit tracked omitted alerts during handoff but did not measure downstream patient readmission rates.",
+     "prompt": "The student wants to present the structured checklist’s main safety benefit while identifying both an operational constraint observed during busy shifts and a limit of the audit’s scope. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+     "choices": {
+      "A": "Across three surgical wards, nurses struggled to maintain checklist adherence during simultaneous emergency transfers, which prevented the audit from measuring downstream readmission rates.",
+      "B": "Structured handoffs reduced omitted medication alerts by 34% and lowered patient readmissions, even though they averaged 1.8 minutes longer per patient than unstructured shift notes.",
+      "C": "Although structured verbal checklists reduced omitted medication alerts by 34% across 420 surgical handoffs, they averaged 1.8 additional minutes per patient compared with unstructured notes.",
+      "D": "A structured five-item checklist cut omitted medication alerts by 34%, though adherence slipped during simultaneous emergency transfers and the audit did not track patient readmissions."
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer. The student needs the safety benefit, a busy-shift constraint, and a limit on the audit's scope. This sentence gives the 34% cut in omitted alerts, notes that adherence \"slipped during simultaneous emergency transfers,\" and states that the audit \"did not track patient readmissions.\" Choice B is incorrect. The notes say the audit did not measure readmission rates, so claiming that structured handoffs \"lowered patient readmissions\" is unsupported, and this choice omits the busy-shift constraint. Choice C is incorrect. This choice gives the safety benefit and the extra time per patient but leaves out both the drop in adherence during busy shifts and the audit's failure to measure readmissions. Choice A is incorrect. This choice leaves out the checklist's safety benefit and wrongly claims that poor adherence prevented the audit from measuring readmissions; the notes give no such causal link.",
+     "difficulty": "medium"
+    }
+   ]
+  },
+  {
+   "section": "math",
+   "module": 1,
+   "minutes": 16,
+   "questions": [
+    {
+     "id": "math-01",
+     "number": 1,
+     "type": "mc",
+     "domain": "Algebra",
+     "skill": "Linear equations in one variable",
+     "prompt": "In the equation 7(2<i>x</i> − 5) + 4<i>x</i> = <i>a</i>(3<i>x</i> + 1) − 11, <i>a</i> is a constant. If the equation has no solution, what is the value of <i>a</i>?",
+     "choices": {
+      "A": "4",
+      "B": "18",
+      "C": "2",
+      "D": "6"
+     },
+     "answer": "D",
+     "explanation": "Choice D is correct. Simplify both sides: 18<i>x</i> − 35 = 3<i>ax</i> + (<i>a</i> − 11). For no solution, the coefficients of <i>x</i> must be equal while the constants differ: 3<i>a</i> = 18 ⇒ <i>a</i> = 6, and indeed −35 ≠ 6 − 11 = −5. Choice C yields 6<i>x</i> on the right instead of matching 18<i>x</i>. Choice A produces a single unique solution rather than matching the <i>x</i>-coefficients. Choice B forgets to divide the <i>x</i>-coefficient 18 by 3.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "math-02",
+     "number": 2,
+     "type": "mc",
+     "domain": "Algebra",
+     "skill": "Systems of two linear equations in two variables",
+     "prompt": "In the system of equations below, <i>k</i> and <i>c</i> are constants.<br><br><i>kx</i> − 12<i>y</i> = 28<br>5<i>x</i> − 15<i>y</i> = <i>c</i><br><br>If the system has infinitely many solutions, what is the value of <i>k</i> + <i>c</i>?",
+     "choices": {
+      "A": "43",
+      "B": "39",
+      "C": "31",
+      "D": "27"
+     },
+     "answer": "B",
+     "explanation": "Choice B is correct. For infinitely many solutions, corresponding coefficients and constants must share the same ratio: <i>k</i>/5 = (−12)/(−15) = 28/<i>c</i>. Since (−12)/(−15) = 4/5, we get <i>k</i> = 4 and 28/<i>c</i> = 4/5 ⇒ <i>c</i> = 35. Thus <i>k</i> + <i>c</i> = 4 + 35 = 39. Choice D multiplies 28 by 4/5 instead of dividing by 4/5. Choice C subtracts <i>k</i> from <i>c</i> instead of adding. Choice A miscalculates <i>k</i> as 8 instead of 4.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "math-03",
+     "number": 3,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Equivalent expressions",
+     "prompt": "A quadratic function f satisfies f(1)=f(9)=0 and f(5)=32. Which expression represents f(x+1)?",
+     "choices": {
+      "A": "−2(x−5)²+32",
+      "B": "−2(x−4)²+32",
+      "C": "2(x−4)²+32",
+      "D": "−2(x−6)²+32"
+     },
+     "answer": "B",
+     "explanation": "Choice B is correct. The vertex is (5,32), and 0=16a+32 gives a=−2. Replacing x by x+1 yields −2(x−4)²+32. Choice C uses the wrong sign for the leading coefficient. Choice D shifts the graph right instead of left. Choice A does not shift the graph.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "math-04",
+     "number": 4,
+     "type": "mc",
+     "domain": "Problem-Solving and Data Analysis",
+     "skill": "Two-variable data: models and scatterplots",
+     "prompt": "A fitted line predicts the output of a device from its input setting. The setting is initially 2 and is then increased by 4. The actual output increases by 9. By how much does the predicted increase exceed the actual increase?",
+     "choices": {
+      "A": "−3",
+      "B": "12",
+      "C": "9",
+      "D": "3"
+     },
+     "answer": "D",
+     "figure": "<svg role=\"img\" aria-label=\"Scatterplot; fitted line y=3x+5; observations [(1, 9), (2, 10), (3, 16), (4, 15), (5, 21), (6, 23), (7, 25), (8, 31), (9, 32)].\" viewBox=\"0 0 500 310\" style=\"max-width:460px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit;font-size:16px;fill:currentColor\"><text x=\"250\" y=\"17\" text-anchor=\"middle\" >Output</text><line x1=\"75\" y1=\"30\" x2=\"75\" y2=\"230\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"250\" text-anchor=\"middle\" >0</text><line x1=\"113\" y1=\"30\" x2=\"113\" y2=\"230\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"113\" y=\"250\" text-anchor=\"middle\" >1</text><line x1=\"151\" y1=\"30\" x2=\"151\" y2=\"230\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"151\" y=\"250\" text-anchor=\"middle\" >2</text><line x1=\"189\" y1=\"30\" x2=\"189\" y2=\"230\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"189\" y=\"250\" text-anchor=\"middle\" >3</text><line x1=\"227\" y1=\"30\" x2=\"227\" y2=\"230\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"227\" y=\"250\" text-anchor=\"middle\" >4</text><line x1=\"265\" y1=\"30\" x2=\"265\" y2=\"230\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"265\" y=\"250\" text-anchor=\"middle\" >5</text><line x1=\"303\" y1=\"30\" x2=\"303\" y2=\"230\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"303\" y=\"250\" text-anchor=\"middle\" >6</text><line x1=\"341\" y1=\"30\" x2=\"341\" y2=\"230\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"341\" y=\"250\" text-anchor=\"middle\" >7</text><line x1=\"379\" y1=\"30\" x2=\"379\" y2=\"230\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"379\" y=\"250\" text-anchor=\"middle\" >8</text><line x1=\"417\" y1=\"30\" x2=\"417\" y2=\"230\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"417\" y=\"250\" text-anchor=\"middle\" >9</text><line x1=\"455\" y1=\"30\" x2=\"455\" y2=\"230\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"455\" y=\"250\" text-anchor=\"middle\" >10</text><line x1=\"75\" y1=\"230.0\" x2=\"455\" y2=\"230.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"65\" y=\"234.0\" text-anchor=\"end\" >0</text><line x1=\"75\" y1=\"180.0\" x2=\"455\" y2=\"180.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"65\" y=\"184.0\" text-anchor=\"end\" >10</text><line x1=\"75\" y1=\"130.0\" x2=\"455\" y2=\"130.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"65\" y=\"134.0\" text-anchor=\"end\" >20</text><line x1=\"75\" y1=\"80.0\" x2=\"455\" y2=\"80.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"65\" y=\"84.0\" text-anchor=\"end\" >30</text><line x1=\"75\" y1=\"30.0\" x2=\"455\" y2=\"30.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"65\" y=\"34.0\" text-anchor=\"end\" >40</text><line x1=\"75\" y1=\"30\" x2=\"75\" y2=\"230\" stroke=\"currentColor\" /><line x1=\"75\" y1=\"230\" x2=\"455\" y2=\"230\" stroke=\"currentColor\" /><text x=\"265\" y=\"280\" text-anchor=\"middle\" >Input setting</text><line x1=\"75\" y1=\"205.0\" x2=\"455\" y2=\"55.0\" stroke=\"currentColor\" stroke-width=\"2.5\"/><circle cx=\"113\" cy=\"185.0\" r=\"4\" fill=\"currentColor\" /><circle cx=\"151\" cy=\"180.0\" r=\"4\" fill=\"currentColor\" /><circle cx=\"189\" cy=\"150.0\" r=\"4\" fill=\"currentColor\" /><circle cx=\"227\" cy=\"155.0\" r=\"4\" fill=\"currentColor\" /><circle cx=\"265\" cy=\"125.0\" r=\"4\" fill=\"currentColor\" /><circle cx=\"303\" cy=\"115.0\" r=\"4\" fill=\"currentColor\" /><circle cx=\"341\" cy=\"105.0\" r=\"4\" fill=\"currentColor\" /><circle cx=\"379\" cy=\"75.0\" r=\"4\" fill=\"currentColor\" /><circle cx=\"417\" cy=\"70.0\" r=\"4\" fill=\"currentColor\" /></svg>",
+     "explanation": "Choice D is correct. The fitted slope is 3, so the prediction increases by 12. Subtract 9. Choice A reverses the subtraction. Choice B reports the entire predicted increase. Choice C reports the actual increase.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "math-05",
+     "number": 5,
+     "type": "mc",
+     "domain": "Geometry and Trigonometry",
+     "skill": "Area and volume",
+     "prompt": "An inverted right circular cone (vertex pointing downward) has height 24 centimeters and base radius 9 centimeters. Water fills the cone to a depth of 16 centimeters measured from the vertex. All of this water is poured into an empty right circular cylinder of radius 8 centimeters. What is the depth of the water in the cylinder, in centimeters?",
+     "choices": {
+      "A": "6.75",
+      "B": "9",
+      "C": "3",
+      "D": "4.5"
+     },
+     "answer": "C",
+     "explanation": "Choice C is correct. By similar triangles, the water’s surface radius is 9 × (16/24) = 6 cm. The volume of water is (1/3)π(6<sup>2</sup>)(16) = 192π cm<sup>3</sup>. Pouring this into a cylinder of base area π(8<sup>2</sup>) = 64π cm<sup>2</sup> yields a depth of 192π / 64π = 3 centimeters. Choice D scales the volume linearly by 16/24 instead of cubically by (16/24)<sup>3</sup>. Choice A uses the full cone base radius 9 cm for the water surface instead of 6 cm. Choice B omits the 1/3 factor in the cone volume formula.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "math-06",
+     "number": 6,
+     "type": "mc",
+     "domain": "Geometry and Trigonometry",
+     "skill": "Lines, angles, and triangles",
+     "prompt": "Points A, B, C, and D lie on a circle. Points C and D are on opposite arcs determined by chord AB. Angle ACB measures 37°, and angle DAB measures 18°. What is the measure, in degrees, of angle ABD?",
+     "choices": {
+      "A": "19",
+      "B": "37",
+      "C": "125",
+      "D": "55"
+     },
+     "answer": "A",
+     "figure": "<svg role=\"img\" aria-label=\"A and B are chord endpoints; C lies on one arc and D on the other. Figure not drawn to scale.\" viewBox=\"0 0 500 260\" style=\"max-width:460px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit;font-size:16px;fill:currentColor\"><title>Four points on a circle</title><rect width=\"500\" height=\"260\" fill=\"none\"/><g stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"><circle cx=\"250\" cy=\"128\" r=\"102\" fill=\"currentColor\" fill-opacity=\".1\"/><path d=\"M158 84 L342 84 L250 230 Z M158 84 L250 26 L342 84\"/><g stroke=\"none\" fill=\"currentColor\" font-size=\"15\"><text x=\"140\" y=\"80\">A</text><text x=\"350\" y=\"80\">B</text><text x=\"243\" y=\"248\">C</text><text x=\"245\" y=\"18\">D</text></g></g></svg><p class=\"small muted\" style=\"text-align:center;margin-top:4px\">Figure not drawn to scale.</p>",
+     "explanation": "Choice A is correct. Angles ACB and ADB intercept the two complementary arcs between A and B, so their measures sum to 180°. Angle ADB is 143°. In triangle ADB, angle ABD=180−143−18=19°. Choice C uses 37° as angle ADB instead of its supplementary angle: 180−37−18. Choice B uses angle ACB rather than solving the requested angle. Choice D adds 37° and 18° rather than finding the third angle.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "math-07",
+     "number": 7,
+     "type": "spr",
+     "domain": "Algebra",
+     "skill": "Linear inequalities in one or two variables",
+     "prompt": "In the <i>xy</i>-plane, a point (<i>a</i>, <i>b</i>) is a solution to the system of inequalities below.<br><br><i>y</i> > 3<i>x</i> − 14<br><i>y</i> < −1/2<i>x</i> + 21<br><br>What is the greatest possible integer value of <i>a</i>?",
+     "answer": [
+      "9"
+     ],
+     "explanation": "The correct answer is 9. For a value <i>b</i> to exist strictly between 3<i>a</i> − 14 and −(1/2)<i>a</i> + 21, we must have 3<i>a</i> − 14 < −(1/2)<i>a</i> + 21. Adding (1/2)<i>a</i> + 14 to both sides gives (7/2)<i>a</i> < 35, so <i>a</i> < 10. The greatest integer strictly less than 10 is 9.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "math-08",
+     "number": 8,
+     "type": "spr",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+     "prompt": "What value of <i>x</i> is the solution to the equation below?<br><br>5/(<i>x</i> − 3) + 2/(<i>x</i> + 3) = 44/(<i>x</i><sup>2</sup> − 9)<br><br>",
+     "answer": [
+      "5"
+     ],
+     "explanation": "The correct answer is 5. Note that <i>x</i><sup>2</sup> − 9 = (<i>x</i> − 3)(<i>x</i> + 3). Multiply both sides by (<i>x</i> − 3)(<i>x</i> + 3) (for <i>x</i> ≠ ±3): 5(<i>x</i> + 3) + 2(<i>x</i> − 3) = 44 ⇒ 7<i>x</i> + 9 = 44 ⇒ 7<i>x</i> = 35 ⇒ <i>x</i> = 5.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "math-09",
+     "number": 9,
+     "type": "spr",
+     "domain": "Problem-Solving and Data Analysis",
+     "skill": "One-variable data: distributions and measures of center and spread",
+     "prompt": "A dataset consists of 7 distinct positive integers with a minimum value of 9, a median of 18, and a mean of 22. What is the greatest possible value of the largest integer in the dataset?",
+     "answer": [
+      "67"
+     ],
+     "explanation": "The correct answer is 67. The sum of all 7 integers is 7 × 22 = 154. To maximize the largest integer <i>x</i><sub>7</sub>, make the other six distinct integers as small as possible: 9, 10, 11, 18, 19, and 20, whose sum is 87. Therefore <i>x</i><sub>7</sub> = 154 − 87 = 67.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "math-10",
+     "number": 10,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear functions",
+     "prompt": "In the <i>xy</i>-plane, the graph of <i>f</i>(<i>x</i>) = <i>ax</i><sup>2</sup> + <i>bx</i> + 29, where <i>a</i> and <i>b</i> are constants, is tangent to the line <i>y</i> = 8<i>x</i> − 3 at the point where <i>x</i> = 4. What is the minimum value of <i>f</i>(<i>x</i>)?",
+     "choices": {
+      "A": "21",
+      "B": "25",
+      "C": "19",
+      "D": "29"
+     },
+     "answer": "A",
+     "explanation": "Choice A is correct. Tangency at <i>x</i> = 4 means <i>f</i>(<i>x</i>) − (8<i>x</i> − 3) = <i>ax</i><sup>2</sup> + (<i>b</i> − 8)<i>x</i> + 32 equals <i>a</i>(<i>x</i> − 4)<sup>2</sup> = <i>ax</i><sup>2</sup> − 8<i>ax</i> + 16<i>a</i>. Matching constants gives 16<i>a</i> = 32 ⇒ <i>a</i> = 2; matching <i>x</i>-terms gives <i>b</i> − 8 = −16 ⇒ <i>b</i> = −8. Thus <i>f</i>(<i>x</i>) = 2<i>x</i><sup>2</sup> − 8<i>x</i> + 29 = 2(<i>x</i> − 2)<sup>2</sup> + 21, whose minimum value is 21. Choice C uses <i>a</i> = 1 with a shifted vertex. Choice B subtracts 4 from 29 instead of finding the vertex value. Choice D gives <i>f</i>(4) and <i>f</i>(0) rather than the minimum value.",
+     "difficulty": "hard"
+    }
+   ]
+  }
+ ]
+}

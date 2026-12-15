@@ -1,0 +1,404 @@
+{
+ "id": "mini-easy-4",
+ "title": "Easy Mini Test 4",
+ "mini": true,
+ "level": "easy",
+ "note": "All questions are original. They were first drafted with an AI writing tool and then checked, corrected, and partly rewritten for SAT Portal. Some passages describe hypothetical studies; data labeled hypothetical are invented for practice.",
+ "modules": [
+  {
+   "section": "rw",
+   "module": 1,
+   "minutes": 14,
+   "questions": [
+    {
+     "id": "rw-01",
+     "number": 1,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Words in Context",
+     "passage": "In arid regions of Oman, traditional gravity-fed irrigation channels called aflaj have distributed mountain spring water to date-palm groves for over a millennium. Because individual farmers cannot enlarge their own diversion gates without reducing flow to downstream neighbors, village water councils enforce strict scheduling rules. Historians emphasize that the system’s longevity reflects not only hydraulic engineering but also the ______ agreements that keep shared water rights stable across generations.",
+     "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+     "choices": {
+      "A": "adversarial",
+      "B": "cooperative",
+      "C": "temporary",
+      "D": "lucrative"
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer. The text says village councils enforce rules so farmers do not take water from \"downstream neighbors,\" describing shared rights kept stable through collective effort, so \"cooperative\" agreements fits. Choice C is incorrect. The agreements keep water rights stable across generations, so they are not temporary. Choice A is incorrect. \"Adversarial\" means hostile or opposing, which contradicts the text's description of agreements that keep shared water rights \"stable across generations.\" Choice D is incorrect. The text concerns keeping water rights stable and shared, not making money.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "rw-02",
+     "number": 2,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Words in Context",
+     "passage": "A furniture maker began using a wooden template to guide the cutting of curved chair legs. Previously, she drew each curve by hand and then adjusted the legs until they matched. With the template, she can trace the same curve on each piece of wood. The template makes the shapes of the legs more ______ from chair to chair.",
+     "prompt": "Which choice completes the text with the most logical and precise word?",
+     "choices": {
+      "A": "distinctive",
+      "B": "consistent",
+      "C": "elaborate",
+      "D": "adaptable"
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer because “consistent” fits the context. The template produces similar curves repeatedly. Choice D is incorrect. Suggests the shapes can be modified for different uses, not that they match. Choice C is incorrect. Suggests more detailed curves, which the template does not establish. Choice A is incorrect. Suggests unusual or recognizable features, rather than sameness across chairs.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "rw-03",
+     "number": 3,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Words in Context",
+     "passage": "In a trial of two methods for counting seeds, a machine was accurate when seeds passed through it separately. When seeds touched one another, the machine sometimes counted two seeds as one. The researcher arranged the seeds in a single row before feeding them into the machine to ______ this source of error.",
+     "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+     "choices": {
+      "A": "reproduce",
+      "B": "document",
+      "C": "minimize",
+      "D": "locate"
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer because “minimize” fits the context. Separating seeds decreases counting errors. Choice D is incorrect. The error has already been identified. Choice B is incorrect. Recording the error is not the purpose of the row. Choice A is incorrect. The arrangement seeks to prevent it.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "rw-04",
+     "number": 4,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Text Structure and Purpose",
+     "passage": "Some species of tiny ocean organisms produce mineral structures that remain after the organisms die. The structures settle through the water and accumulate in sediment on the seabed. Because different species thrive under different water temperatures, scientists examining layers of these structures can estimate how the temperature of the ocean changed long before modern instruments were available.",
+     "prompt": "Which choice best describes the function of the final sentence?",
+     "choices": {
+      "A": "It presents a limitation of the method described in the previous sentence.",
+      "B": "It introduces a problem that prevents scientists from interpreting seabed sediments.",
+      "C": "It offers an explanation for why the structures settle through the water.",
+      "D": "It identifies a scientific use for the accumulated structures described earlier."
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer. It connects accumulated structures and species preferences to historical temperature reconstruction. Choice C is incorrect. the sentence explains how the structures are used, not why they settle. Choice B is incorrect. The sentence explains a use, not a barrier. Choice A is incorrect. the sentence presents a use of the structures, not a limitation.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "rw-05",
+     "number": 5,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Central Ideas and Details",
+     "passage": "To produce a series of detailed photographs of a large tapestry, a photographer divides it into a grid and photographs each section separately. The photographer later combines the images into a single digital picture. This method allows the finished image to show details that would be difficult to capture in one photograph of the tapestry taken from a distance.",
+     "prompt": "What does the text indicate about the method used by the photographer?",
+     "choices": {
+      "A": "It allows a picture of the entire tapestry to contain finer detail.",
+      "B": "It allows a photographer to examine the reverse side of the tapestry.",
+      "C": "It reduces the number of photographs required to record the tapestry.",
+      "D": "It changes the arrangement of the design depicted on the tapestry."
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer. Multiple close images preserve detail while showing the whole work. Choice C is incorrect. The method requires multiple photos. Choice D is incorrect. The arrangement is preserved, not changed. Choice B is incorrect. The reverse side is not discussed.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "rw-06",
+     "number": 6,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Command of Evidence: Textual",
+     "passage": "A historian suggests that the small holes in some surviving clay lamps were used to attach handles that have since broken off. She notes that the holes occur in pairs near the same edge of each lamp. The historian has not found any detached handles at the excavation site. Other researchers have suggested that the holes were made to decorate the lamps.",
+     "prompt": "Which finding would most directly support the handle explanation?",
+     "choices": {
+      "A": "Several lamps with holes have designs painted around their rims.",
+      "B": "The clay used for the lamps was obtained from nearby deposits.",
+      "C": "The holes on several lamps have approximately the same diameter.",
+      "D": "A complete lamp retains a handle fitted into a matching pair of holes."
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer. An intact example directly establishes the proposed function. Choice B is incorrect. Material source does not establish the holes' function. Choice C is incorrect. Consistent size is compatible with either explanation. Choice A is incorrect. Decoration does not distinguish the holes' purpose.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "rw-07",
+     "number": 7,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Inferences",
+     "passage": "A scholar examining a collection of family photographs found that most of the photographs taken before a certain year were posed indoors. Later photographs included a large number of outdoor scenes, including people engaged in sports and at picnics. The shift coincided with the family's purchase of a smaller camera that was easier to carry.",
+     "prompt": "Which inference is best supported by the text?",
+     "choices": {
+      "A": "The more portable camera may have helped the family photograph a wider range of activities.",
+      "B": "The later photographs were likely taken by a professional rather than by members of the family.",
+      "C": "The earlier camera probably captured sharper images than the camera the family later purchased.",
+      "D": "The family likely became more interested in indoor photography after purchasing the smaller camera."
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer. Portability plausibly enables the shift to outdoor activity photographs. Choice B is incorrect. The photographer's professional status is unknown. Choice C is incorrect. Image sharpness is not reported. Choice D is incorrect. The observed shift is toward outdoor photographs.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "rw-08",
+     "number": 8,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Boundaries",
+     "passage": "A team studied the way that a small bird builds its nest. The researchers recorded the location of each nest ______ compared the recordings with photographs taken several months later, after the birds had left. The photographs were taken from the same positions as the earlier observations so that changes to the nests could be identified.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": ", they",
+      "B": "; and",
+      "C": "and,",
+      "D": "and"
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer. “And” coordinates recorded and compared with a shared subject. Choice B is incorrect. The phrase after the semicolon is not an independent clause. Choice C is incorrect. A comma improperly separates and from its verb. Choice A is incorrect. This creates a comma splice.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "rw-09",
+     "number": 9,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Form, Structure, and Sense",
+     "passage": "An artist made several small models before carving a large figure from stone. The models ______ displayed beside the completed carving so that visitors can see how the design developed. Each model shows a different arrangement of the figure’s arms, whereas the final stone carving follows the arrangement shown in the last model.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "is",
+      "B": "was",
+      "C": "has been",
+      "D": "are"
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer. Models requires a plural verb. Choice B is incorrect. The auxiliary disagrees with models. Choice C is incorrect. Has disagrees with the plural subject. Choice A is incorrect. The subject models is plural.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "rw-10",
+     "number": 10,
+     "type": "mc",
+     "domain": "Expression of Ideas",
+     "skill": "Transitions",
+     "passage": "Some instruments measure the depth of water by sending sound pulses toward the bottom and measuring the time required for an echo to return. The speed of sound in water varies with temperature. ______ an instrument that assumes a constant speed of sound may give an inaccurate depth when the water temperature changes substantially.",
+     "prompt": "Which choice completes the text with the most logical transition?",
+     "choices": {
+      "A": "Previously,",
+      "B": "Meanwhile,",
+      "C": "Therefore,",
+      "D": "Nevertheless,"
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer because “Therefore,” fits the context. The assumption can cause inaccurate measurements because sound speed varies. Choice A is incorrect. The conclusion is not a prior event. Choice B is incorrect. No concurrent unrelated action is described. Choice D is incorrect. The potential error follows from changing sound speed rather than contrasting with it.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "rw-11",
+     "number": 11,
+     "type": "mc",
+     "domain": "Expression of Ideas",
+     "skill": "Transitions",
+     "passage": "A library wanted to reduce damage to its oversized maps. The maps were consulted by researchers who needed to compare details printed across broad areas of paper. Some maps were too large to fit on the existing shelves without folding. ______ the library installed wider drawers that could hold the maps flat.",
+     "prompt": "Which choice completes the text with the most logical transition?",
+     "choices": {
+      "A": "Therefore,",
+      "B": "In contrast,",
+      "C": "Similarly,",
+      "D": "Previously,"
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer because “Therefore,” fits the context. The new drawers solve the storage problem. Choice B is incorrect. The action follows the problem rather than contradicting it. Choice D is incorrect. The installation responds to the problem. Choice C is incorrect. The second sentence is a solution, not a parallel case.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "rw-12",
+     "number": 12,
+     "type": "mc",
+     "domain": "Expression of Ideas",
+     "skill": "Rhetorical Synthesis",
+     "passage": "While researching a topic, a student has taken the following notes:\n• Artist Mira Pell produced a series of relief prints in 2009.\n• She carved the printing blocks from linoleum.\n• Artist Tavi Noor produced a series of prints in 2015.\n• Noor carved the printing blocks from wood.\n• Both artists used the blocks to print images of marine animals.",
+     "prompt": "The student wants to emphasize what the two series depict in common. Which choice most effectively uses relevant information from the notes?",
+     "choices": {
+      "A": "Pell and Noor both produced print series depicting marine animals.",
+      "B": "Pell used linoleum for her prints in 2009, while Noor used wood in 2015.",
+      "C": "Pell produced a series of relief prints from linoleum blocks several years before Noor's series.",
+      "D": "Noor carved wood blocks to produce a series of prints depicting marine animals in 2015."
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer. The common subject is explicitly stated for both. Choice D is incorrect. It gives the subject for Noor, not the comparison. Choice B is incorrect. This emphasizes material and date differences. Choice C is incorrect. It does not identify the common subject.",
+     "difficulty": "easy"
+    }
+   ]
+  },
+  {
+   "section": "math",
+   "module": 1,
+   "minutes": 16,
+   "questions": [
+    {
+     "id": "math-01",
+     "number": 1,
+     "type": "mc",
+     "domain": "Algebra",
+     "skill": "Linear equations in two variables",
+     "prompt": "What is the slope of the line defined by the equation 6<i>x</i> − 3<i>y</i> = 18 in the <i>xy</i>-plane?",
+     "choices": {
+      "A": "6",
+      "B": "2",
+      "C": "−2",
+      "D": "−6"
+     },
+     "answer": "B",
+     "explanation": "Choice B is correct. Solve for <i>y</i>: −3<i>y</i> = −6<i>x</i> + 18, so <i>y</i> = 2<i>x</i> − 6. The slope is 2. Choice D uses the <i>y</i>-intercept instead of the slope. Choice C drops the negative sign when dividing by −3. Choice A uses the coefficient of <i>x</i> without dividing by 3.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "math-02",
+     "number": 2,
+     "type": "mc",
+     "domain": "Algebra",
+     "skill": "Linear functions",
+     "prompt": "A diver descends at a constant rate. Her depth below the surface, in meters, t minutes after starting is d(t)=4+3t. What does 4 represent?",
+     "choices": {
+      "A": "The number of minutes needed to reach the surface.",
+      "B": "The increase in depth during each minute.",
+      "C": "The depth reached three minutes after starting.",
+      "D": "The depth at the beginning of the descent."
+     },
+     "answer": "D",
+     "explanation": "Choice D is correct. At t=0, d(0)=4. The intercept is the starting depth. Choice B is incorrect. This is the slope, 3. Choice C is incorrect. d(3)=13, not 4. Choice A is incorrect. The intercept is a depth, not elapsed time.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "math-03",
+     "number": 3,
+     "type": "mc",
+     "domain": "Algebra",
+     "skill": "Linear equations in one variable",
+     "prompt": "A ceramic kiln takes 3 hours and 45 minutes to heat to its operating temperature. Its temperature increases by an average of 4 degrees each minute. What is the total temperature increase in degrees?",
+     "choices": {
+      "A": "720",
+      "B": "1380",
+      "C": "900",
+      "D": "180"
+     },
+     "answer": "C",
+     "explanation": "Choice C is correct. There are 225 minutes; multiply by 4. Choice D uses the final 45 minutes only. Choice B treats 3 hours 45 minutes as 345 minutes. Choice A uses 180 minutes instead of 225.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "math-04",
+     "number": 4,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Equivalent expressions",
+     "prompt": "Which expression is equivalent to (5x+9)+(2x−11)?",
+     "choices": {
+      "A": "7x+20",
+      "B": "7x+2",
+      "C": "3x−2",
+      "D": "7x−2"
+     },
+     "answer": "D",
+     "explanation": "Choice D is correct. Combine like terms: 7x and −2. Choice B reverses the sign of the constant. Choice C subtracts the variable coefficients. Choice A adds absolute constants.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "math-05",
+     "number": 5,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear functions",
+     "prompt": "The graph shows a quadratic function f. At what x-value is f(x) at its minimum?",
+     "choices": {
+      "A": "3",
+      "B": "4",
+      "C": "7",
+      "D": "−1"
+     },
+     "answer": "A",
+     "figure": "<svg role=\"img\" aria-label=\"Graph of an upward quadratic with zeros -1, 7, vertex at x=3.\" viewBox=\"0 0 500 310\" style=\"max-width:460px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit;font-size:16px;fill:currentColor\"><line x1=\"55.0\" y1=\"35\" x2=\"55.0\" y2=\"255\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"55.0\" y=\"273\" text-anchor=\"middle\" >-3</text><line x1=\"88.75\" y1=\"35\" x2=\"88.75\" y2=\"255\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"88.75\" y=\"273\" text-anchor=\"middle\" >-2</text><line x1=\"122.5\" y1=\"35\" x2=\"122.5\" y2=\"255\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"122.5\" y=\"273\" text-anchor=\"middle\" >-1</text><line x1=\"156.25\" y1=\"35\" x2=\"156.25\" y2=\"255\" stroke=\"currentColor\" stroke-opacity=\".18\" /><line x1=\"190.0\" y1=\"35\" x2=\"190.0\" y2=\"255\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"190.0\" y=\"273\" text-anchor=\"middle\" >1</text><line x1=\"223.75\" y1=\"35\" x2=\"223.75\" y2=\"255\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"223.75\" y=\"273\" text-anchor=\"middle\" >2</text><line x1=\"257.5\" y1=\"35\" x2=\"257.5\" y2=\"255\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"257.5\" y=\"273\" text-anchor=\"middle\" >3</text><line x1=\"291.25\" y1=\"35\" x2=\"291.25\" y2=\"255\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"291.25\" y=\"273\" text-anchor=\"middle\" >4</text><line x1=\"325.0\" y1=\"35\" x2=\"325.0\" y2=\"255\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"325.0\" y=\"273\" text-anchor=\"middle\" >5</text><line x1=\"358.75\" y1=\"35\" x2=\"358.75\" y2=\"255\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"358.75\" y=\"273\" text-anchor=\"middle\" >6</text><line x1=\"392.5\" y1=\"35\" x2=\"392.5\" y2=\"255\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"392.5\" y=\"273\" text-anchor=\"middle\" >7</text><line x1=\"426.25\" y1=\"35\" x2=\"426.25\" y2=\"255\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"426.25\" y=\"273\" text-anchor=\"middle\" >8</text><line x1=\"460.0\" y1=\"35\" x2=\"460.0\" y2=\"255\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"460.0\" y=\"273\" text-anchor=\"middle\" >9</text><line x1=\"55\" y1=\"255.0\" x2=\"460\" y2=\"255.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"47\" y=\"259.0\" text-anchor=\"end\" >-20</text><line x1=\"55\" y1=\"230.55555555555554\" x2=\"460\" y2=\"230.55555555555554\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"47\" y=\"234.55555555555554\" text-anchor=\"end\" >-15</text><line x1=\"55\" y1=\"206.11111111111111\" x2=\"460\" y2=\"206.11111111111111\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"47\" y=\"210.11111111111111\" text-anchor=\"end\" >-10</text><line x1=\"55\" y1=\"181.66666666666669\" x2=\"460\" y2=\"181.66666666666669\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"47\" y=\"185.66666666666669\" text-anchor=\"end\" >-5</text><line x1=\"55\" y1=\"157.22222222222223\" x2=\"460\" y2=\"157.22222222222223\" stroke=\"currentColor\" stroke-opacity=\".18\" /><line x1=\"55\" y1=\"132.77777777777777\" x2=\"460\" y2=\"132.77777777777777\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"47\" y=\"136.77777777777777\" text-anchor=\"end\" >5</text><line x1=\"55\" y1=\"108.33333333333334\" x2=\"460\" y2=\"108.33333333333334\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"47\" y=\"112.33333333333334\" text-anchor=\"end\" >10</text><line x1=\"55\" y1=\"83.88888888888889\" x2=\"460\" y2=\"83.88888888888889\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"47\" y=\"87.88888888888889\" text-anchor=\"end\" >15</text><line x1=\"55\" y1=\"59.44444444444446\" x2=\"460\" y2=\"59.44444444444446\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"47\" y=\"63.44444444444446\" text-anchor=\"end\" >20</text><line x1=\"55\" y1=\"35.0\" x2=\"460\" y2=\"35.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"47\" y=\"39.0\" text-anchor=\"end\" >25</text><line x1=\"156.25\" y1=\"35\" x2=\"156.25\" y2=\"255\" stroke=\"currentColor\" /><line x1=\"55\" y1=\"157.22222222222223\" x2=\"460\" y2=\"157.22222222222223\" stroke=\"currentColor\" /><text x=\"470\" y=\"151.22222222222223\" text-anchor=\"middle\" >x</text><text x=\"168.25\" y=\"27\" text-anchor=\"middle\" >y</text><polyline points=\"55.00,59.44 58.38,65.26 61.75,70.98 65.12,76.60 68.50,82.13 71.88,87.56 75.25,92.88 78.62,98.12 82.00,103.25 85.38,108.28 88.75,113.22 92.12,118.06 95.50,122.80 98.88,127.45 102.25,132.00 105.62,136.44 109.00,140.80 112.38,145.05 115.75,149.20 119.12,153.26 122.50,157.22 125.88,161.08 129.25,164.85 132.62,168.52 136.00,172.08 139.38,175.56 142.75,178.93 146.12,182.20 149.50,185.38 152.88,188.46 156.25,191.44 159.62,194.33 163.00,197.12 166.38,199.80 169.75,202.40 173.12,204.89 176.50,207.28 179.88,209.58 183.25,211.78 186.62,213.88 190.00,215.89 193.37,217.80 196.75,219.60 200.12,221.32 203.50,222.93 206.88,224.44 210.25,225.86 213.62,227.18 217.00,228.40 220.38,229.53 223.75,230.56 227.12,231.48 230.50,232.32 233.88,233.05 237.25,233.68 240.62,234.22 244.00,234.66 247.38,235.00 250.75,235.25 254.12,235.40 257.50,235.44 260.88,235.40 264.25,235.25 267.62,235.00 271.00,234.66 274.38,234.22 277.75,233.68 281.12,233.05 284.50,232.32 287.88,231.48 291.25,230.56 294.62,229.53 298.00,228.40 301.38,227.18 304.75,225.86 308.12,224.44 311.50,222.93 314.88,221.32 318.25,219.60 321.62,217.80 325.00,215.89 328.38,213.88 331.75,211.78 335.13,209.58 338.50,207.28 341.88,204.89 345.25,202.40 348.62,199.80 352.00,197.12 355.38,194.33 358.75,191.44 362.12,188.46 365.50,185.38 368.88,182.20 372.25,178.93 375.62,175.56 379.00,172.08 382.37,168.52 385.75,164.85 389.12,161.08 392.50,157.22 395.88,153.26 399.25,149.20 402.62,145.05 406.00,140.80 409.38,136.44 412.75,132.00 416.12,127.45 419.50,122.80 422.88,118.06 426.25,113.22 429.62,108.28 433.00,103.25 436.38,98.12 439.75,92.88 443.12,87.56 446.50,82.13 449.88,76.60 453.25,70.98 456.62,65.26 460.00,59.44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\"/></svg>",
+     "explanation": "Choice A is correct. The midpoint of roots −1 and 7 is 3. Choice C uses the larger x-intercept. Choice D uses the smaller x-intercept. Choice B uses half the distance between the intercepts.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "math-06",
+     "number": 6,
+     "type": "mc",
+     "domain": "Problem-Solving and Data Analysis",
+     "skill": "Ratios, rates, proportional relationships, and units",
+     "prompt": "A beverage recipe uses 350 milliliters of fruit concentrate to prepare 2.1 liters of punch. At this same ratio, how many milliliters of fruit concentrate are needed to prepare 5.4 liters of punch?",
+     "choices": {
+      "A": "900",
+      "B": "700",
+      "C": "1,050",
+      "D": "850"
+     },
+     "answer": "A",
+     "explanation": "Choice A is correct. Set up the proportion 350 / 2.1 = <i>x</i> / 5.4. Notice 5.4 / 2.1 = 54 / 21 = 18 / 7, so <i>x</i> = 350 × (18/7) = 50 × 18 = 900 milliliters. Choice B doubles 350 mL as if scaling to 4.2 liters. Choice D approximates the ratio inaccurately. Choice C triples 350 mL as if scaling to 6.3 liters.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "math-07",
+     "number": 7,
+     "type": "mc",
+     "domain": "Problem-Solving and Data Analysis",
+     "skill": "Probability and conditional probability",
+     "prompt": "The table shows the results of classifying pollen samples. If a sample is selected at random from the morning samples, what is the probability that it was identified?",
+     "choices": {
+      "A": "16/35",
+      "B": "4/5",
+      "C": "1/5",
+      "D": "8/13"
+     },
+     "answer": "B",
+     "figure": "<svg role=\"img\" aria-label=\"Pollen sample classification. Morning: 32 identified, 8 unidentified. Afternoon: 20 identified, 10 unidentified.\" viewBox=\"0 0 500 171\"><rect width=\"500\" height=\"100%\" fill=\"none\"/><text x=\"250\" y=\"20\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"600\">Pollen sample classification</text><rect x=\"20.0\" y=\"35\" width=\"153.33333333333334\" height=\"38\" stroke=\"currentColor\" stroke-opacity=\".5\" fill=\"currentColor\" fill-opacity=\".1\"/><text x=\"96.66666666666667\" y=\"59\" text-anchor=\"middle\" font-size=\"12\">Sample</text><rect x=\"173.33333333333334\" y=\"35\" width=\"153.33333333333334\" height=\"38\" stroke=\"currentColor\" stroke-opacity=\".5\" fill=\"currentColor\" fill-opacity=\".1\"/><text x=\"250.0\" y=\"59\" text-anchor=\"middle\" font-size=\"12\">Identified</text><rect x=\"326.6666666666667\" y=\"35\" width=\"153.33333333333334\" height=\"38\" stroke=\"currentColor\" stroke-opacity=\".5\" fill=\"currentColor\" fill-opacity=\".1\"/><text x=\"403.33333333333337\" y=\"59\" text-anchor=\"middle\" font-size=\"12\">Unidentified</text><rect x=\"20.0\" y=\"73\" width=\"153.33333333333334\" height=\"38\" stroke=\"currentColor\" stroke-opacity=\".5\" fill=\"none\"/><text x=\"96.66666666666667\" y=\"97\" text-anchor=\"middle\" font-size=\"12\">Morning</text><rect x=\"173.33333333333334\" y=\"73\" width=\"153.33333333333334\" height=\"38\" stroke=\"currentColor\" stroke-opacity=\".5\" fill=\"none\"/><text x=\"250.0\" y=\"97\" text-anchor=\"middle\" font-size=\"12\">32</text><rect x=\"326.6666666666667\" y=\"73\" width=\"153.33333333333334\" height=\"38\" stroke=\"currentColor\" stroke-opacity=\".5\" fill=\"none\"/><text x=\"403.33333333333337\" y=\"97\" text-anchor=\"middle\" font-size=\"12\">8</text><rect x=\"20.0\" y=\"111\" width=\"153.33333333333334\" height=\"38\" stroke=\"currentColor\" stroke-opacity=\".5\" fill=\"none\"/><text x=\"96.66666666666667\" y=\"135\" text-anchor=\"middle\" font-size=\"12\">Afternoon</text><rect x=\"173.33333333333334\" y=\"111\" width=\"153.33333333333334\" height=\"38\" stroke=\"currentColor\" stroke-opacity=\".5\" fill=\"none\"/><text x=\"250.0\" y=\"135\" text-anchor=\"middle\" font-size=\"12\">20</text><rect x=\"326.6666666666667\" y=\"111\" width=\"153.33333333333334\" height=\"38\" stroke=\"currentColor\" stroke-opacity=\".5\" fill=\"none\"/><text x=\"403.33333333333337\" y=\"135\" text-anchor=\"middle\" font-size=\"12\">10</text></svg>",
+     "explanation": "Choice B is correct. The morning total is 32+8=40. Identified morning samples are 32, so 32/40=4/5. Choice D uses the total identified samples as denominator, reversing the condition. Choice C finds the probability of being unidentified among morning samples. Choice A uses all 70 samples as denominator.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "math-08",
+     "number": 8,
+     "type": "mc",
+     "domain": "Geometry and Trigonometry",
+     "skill": "Right triangles and trigonometry",
+     "prompt": "In a right triangle, the hypotenuse is 37 centimeters and the sine of an acute angle is 12/37. What is the length, in centimeters, of the leg opposite that angle?",
+     "choices": {
+      "A": "25",
+      "B": "35",
+      "C": "12",
+      "D": "37"
+     },
+     "answer": "C",
+     "figure": "<svg role=\"img\" aria-label=\"Right triangle with hypotenuse 37 and an acute angle theta. The leg opposite theta is marked with a question mark.\" viewBox=\"0 0 500 310\" style=\"max-width:460px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit;font-size:16px;fill:currentColor\"><polygon points=\"85,235 390,235 390,70\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\" /><polygon points=\"372,235 372,217 390,217 390,235\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\" /><text x=\"414\" y=\"153\" text-anchor=\"middle\" >?</text><text x=\"220\" y=\"135\" text-anchor=\"middle\" >37</text><text x=\"133\" y=\"224\" text-anchor=\"middle\" >θ</text><text x=\"250\" y=\"287\" text-anchor=\"middle\" >Figure not drawn to scale</text></svg>",
+     "explanation": "Choice C is correct. Sine is opposite over hypotenuse; multiply 12/37 by 37 to get 12. Choice B finds the other leg. Choice A subtracts the numerator from the denominator. Choice D reports the hypotenuse.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "math-09",
+     "number": 9,
+     "type": "spr",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear functions",
+     "prompt": "A laboratory isotope sample has an initial mass of 1,280 milligrams, and its mass halves every 6 hours. According to this exponential decay model, what will the sample’s mass, in milligrams, be after 18 hours?",
+     "answer": [
+      "160"
+     ],
+     "explanation": "The correct answer is 160. In 18 hours, there are 18 ÷ 6 = 3 half-lives. Thus the remaining mass is 1,280 × (1/2)<sup>3</sup> = 1,280 ÷ 8 = 160 milligrams.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "math-10",
+     "number": 10,
+     "type": "spr",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+     "prompt": "In the <i>xy</i>-plane, the graph of <i>y</i> = <i>x</i><sup>2</sup> − 5 intersects the line <i>y</i> = 4<i>x</i> at two points. What is the positive <i>x</i>-coordinate of intersection?",
+     "answer": [
+      "5"
+     ],
+     "explanation": "The correct answer is 5. Set the equations equal: <i>x</i><sup>2</sup> − 5 = 4<i>x</i> ⇒ <i>x</i><sup>2</sup> − 4<i>x</i> − 5 = 0 ⇒ (<i>x</i> − 5)(<i>x</i> + 1) = 0. The positive <i>x</i>-coordinate is 5.",
+     "difficulty": "easy"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,436 @@
+{
+ "id": "mini-easy-3",
+ "title": "Easy Mini Test 3",
+ "mini": true,
+ "level": "easy",
+ "note": "All questions are original. They were first drafted with an AI writing tool and then checked, corrected, and partly rewritten for SAT Portal. Some passages describe hypothetical studies; data labeled hypothetical are invented for practice.",
+ "modules": [
+  {
+   "section": "rw",
+   "module": 1,
+   "minutes": 14,
+   "questions": [
+    {
+     "id": "rw-01",
+     "number": 1,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Words in Context",
+     "passage": "When city archivists digitized nineteenth-century municipal ledgers, they noticed that handwritten entries from several drought years had faded and were hard to read in places. Rather than accepting uncertain readings, historians cross-checked the ledgers against the city's printed annual budget reports to ______ the damaged tax totals.",
+     "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+     "choices": {
+      "A": "estimate",
+      "B": "supplement",
+      "C": "omit",
+      "D": "verify"
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer. The historians checked the hard-to-read totals against a second official source rather than accepting uncertain readings, so they set out to “verify,” or confirm, the totals. Choice C is incorrect. \"Omit\" means leave out, but the historians were consulting other sources precisely to recover the damaged totals, not to discard them. Choice A is incorrect. Historians cross-checked the totals against other records instead of estimating them. Choice B is incorrect. The newspaper reports were used to check the existing totals, not to add to them.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "rw-02",
+     "number": 2,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Words in Context",
+     "passage": "A tailor developed a pattern for a jacket with detachable pockets. Customers could add a large pocket when carrying tools and replace it with a smaller pocket for ordinary use. This feature made the jacket more ______ than a jacket with permanently sewn pockets. The fastening points were positioned along the same seam, allowing each pocket to be attached without a change to the basic jacket pattern.",
+     "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+     "choices": {
+      "A": "traditional",
+      "B": "stylish",
+      "C": "protective",
+      "D": "adaptable"
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer because “adaptable” fits the context. The interchangeable pockets adapt to different needs. Choice A is incorrect. The text describes a new design. Choice B is incorrect. The benefit is functional, not decorative. Choice C is incorrect. The pockets are not compared for protection.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "rw-03",
+     "number": 3,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Text Structure and Purpose",
+     "passage": "Many homeowners assume that sweeping fallen autumn leaves off a lawn is essential for protecting next spring’s grass. Urban ecologists point out, however, that a thin layer of shredded leaves decomposes over winter, returning nitrogen and organic carbon to the soil while insulating overwintering pollinator larvae. <u>Rather than treating autumn leaf litter as yard waste to be bagged and trucked to landfills, ecologists recommend mulching a light layer directly into garden beds and turf.</u>",
+     "prompt": "Which choice best describes the function of the underlined sentence in the text as a whole?",
+     "choices": {
+      "A": "It introduces a new scientific study questioning whether shredded leaf litter actually decomposes over winter.",
+      "B": "It introduces a common belief that the rest of the text supports.",
+      "C": "It offers a practical recommendation based on the ecological benefits described earlier.",
+      "D": "It presents evidence that leaf litter returns nitrogen to the soil."
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer. The earlier sentences describe the benefits of leaf litter (returning nitrogen and carbon, insulating pollinator larvae), and the underlined sentence turns those benefits into practical advice to mulch leaves rather than bag them. Choice B is incorrect. The common belief appears in the first sentence, and the text challenges it. Choice D is incorrect. The evidence about nitrogen comes in the previous sentence; the underlined sentence makes a recommendation. Choice A is incorrect. The underlined sentence mentions no new study and does not question decomposition; it recommends mulching on the basis of the decomposition benefits already described.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "rw-04",
+     "number": 4,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Cross-Text Connections",
+     "passage": "Text 1\n A researcher studying handwriting recognition argues that a system trained on formal handwriting may make frequent errors when transcribing hurried personal notes, because letters in such notes often differ in shape from the training examples.\n\nText 2\n A computer scientist finds that systems trained on hurried notes sometimes make errors on neatly written historical documents because old letterforms differ from the modern letterforms in their training material.",
+     "prompt": "Which statement would both authors most likely support?",
+     "choices": {
+      "A": "Recognition systems may make errors when input letterforms differ from the training examples.",
+      "B": "Historical documents are harder to transcribe accurately than hurried notes written today.",
+      "C": "A system trained on personal notes is generally more reliable than one trained on formal handwriting.",
+      "D": "Recognition errors in formal documents can usually be reduced by training on neater handwriting."
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer. Both emphasize mismatch between training forms and input forms. Choice B is incorrect. The authors do not compare those tasks directly. Choice C is incorrect. No comparison establishes general reliability. Choice D is incorrect. Historical letterforms, not neatness, are the issue in Text 2.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "rw-05",
+     "number": 5,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Command of Evidence: Textual",
+     "passage": "In the poem “Morning Ferry,” the speaker rides a commuter boat across a misty bay at dawn. A reviewer argues that the poem highlights how shared quiet routines can foster an unspoken sense of camaraderie among strangers.",
+     "prompt": "Which quotation from “Morning Ferry” most effectively illustrates the reviewer’s claim?",
+     "choices": {
+      "A": "“The ferry captain checks the magnetic compass twice beside the helm / before steering the steel bow toward the eastern pier.”",
+      "B": "“No commuter speaks before the foghorn sounds, / yet twenty gloved hands steady one brass rail / and nod as harbor lights appear.”",
+      "C": "“The engine rumbles below deck while seagulls circle above the stack.”",
+      "D": "“A quiet ticket clerk tallies morning fares inside the heated booth / and stacks the paper stubs in tidy cardboard trays.”"
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer. The quotation shows strangers who do not speak (\"No commuter speaks\") yet act together, with \"twenty gloved hands\" steadying \"one brass rail\" and nodding, a shared quiet routine that creates unspoken camaraderie. Choice C is incorrect. This line describes the engine and seagulls, not any interaction or shared routine among the passengers. Choice D is incorrect. This line focuses on a single clerk working alone in a booth and shows no connection among strangers. Choice A is incorrect. This line describes only the captain's individual navigation routine and shows no bond among the commuters.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "rw-06",
+     "number": 6,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Command of Evidence: Quantitative",
+     "passage": "A horticulture student compared the number of seeds that sprouted in four trays. Each tray contained 50 seeds from the same packet, and each received a different watering schedule. The seeds were kept in the same room, and each tray contained the same kind of soil. The student used the chart to compare the results at the end of one week.",
+     "prompt": "Which statement accurately describes the data?",
+     "choices": {
+      "A": "Tray M had twice as many sprouted seeds as tray K.",
+      "B": "Tray N had fewer sprouted seeds than tray K.",
+      "C": "Tray K had more sprouted seeds than tray L.",
+      "D": "Tray L had the same number of sprouted seeds as tray M."
+     },
+     "answer": "A",
+     "figure": "<svg role=\"img\" aria-label=\"Seeds sprouted; K: 20, L: 30, M: 40, N: 30\" viewBox=\"0 0 500 310\" style=\"max-width:460px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit;font-size:16px;fill:currentColor\"><text x=\"250\" y=\"17\" text-anchor=\"middle\" >Seeds sprouted</text><line x1=\"85\" y1=\"230.0\" x2=\"465\" y2=\"230.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"234.0\" text-anchor=\"end\" >0</text><line x1=\"85\" y1=\"190.0\" x2=\"465\" y2=\"190.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"194.0\" text-anchor=\"end\" >10</text><line x1=\"85\" y1=\"150.0\" x2=\"465\" y2=\"150.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"154.0\" text-anchor=\"end\" >20</text><line x1=\"85\" y1=\"110.0\" x2=\"465\" y2=\"110.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"114.0\" text-anchor=\"end\" >30</text><line x1=\"85\" y1=\"70.0\" x2=\"465\" y2=\"70.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"74.0\" text-anchor=\"end\" >40</text><line x1=\"85\" y1=\"30.0\" x2=\"465\" y2=\"30.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"34.0\" text-anchor=\"end\" >50</text><line x1=\"85\" y1=\"30\" x2=\"85\" y2=\"230\" stroke=\"currentColor\" /><line x1=\"85\" y1=\"230\" x2=\"465\" y2=\"230\" stroke=\"currentColor\" /><text x=\"132.5\" y=\"252\" text-anchor=\"middle\" >K</text><text x=\"227.5\" y=\"252\" text-anchor=\"middle\" >L</text><text x=\"322.5\" y=\"252\" text-anchor=\"middle\" >M</text><text x=\"417.5\" y=\"252\" text-anchor=\"middle\" >N</text><rect x=\"110.5\" y=\"150.0\" width=\"44\" height=\"80.0\" fill=\"currentColor\"/><rect x=\"205.5\" y=\"110.0\" width=\"44\" height=\"120.0\" fill=\"currentColor\"/><rect x=\"300.5\" y=\"70.0\" width=\"44\" height=\"160.0\" fill=\"currentColor\"/><rect x=\"395.5\" y=\"110.0\" width=\"44\" height=\"120.0\" fill=\"currentColor\"/></svg>",
+     "explanation": "Choice A is the best answer. The graph shows 40 sprouted seeds in tray M and 20 in tray K, so tray M had twice as many. Choice B is incorrect. Tray N (30) had more sprouted seeds than tray K (20), not fewer. Choice D is incorrect. Tray L had 30 sprouted seeds and tray M had 40. Choice C is incorrect. Tray K (20) had fewer sprouted seeds than tray L (30).",
+     "difficulty": "easy"
+    },
+    {
+     "id": "rw-07",
+     "number": 7,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Inferences",
+     "passage": "An instructor compared two ways of teaching students to recognize musical intervals. Students in one group heard intervals in the same order during each lesson, while students in the other group heard them in varying orders. Both groups did well on a test using the familiar order. On a test using unfamiliar orders, however, the second group performed better. This suggests that ______.",
+     "prompt": "Which choice most logically completes the text?",
+     "choices": {
+      "A": "familiar test order prevents learners from recognizing intervals accurately.",
+      "B": "the second group's advantage depends on repeating the familiar lesson order.",
+      "C": "varied practice may help learners recognize intervals in unfamiliar orders.",
+      "D": "the first group learned more intervals because its lessons were more predictable."
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer. The second group transferred learning to new arrangements. Choice A is incorrect. Both groups did well in familiar order. Choice D is incorrect. The number of intervals learned is not established. Choice B is incorrect. Their advantage appeared in unfamiliar order.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "rw-08",
+     "number": 8,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Boundaries",
+     "passage": "The builder tested three shapes for the roof of a small model house. ______ the builder found that the curved shape allowed rainwater to run off more evenly than the flat shape. The builder then marked the positions where water left each roof, since a roof that drains unevenly might require additional gutters.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "Pouring each roof was,",
+      "B": "After pouring water over each roof,",
+      "C": "Each roof pouring water,",
+      "D": "After each roof poured water,"
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer. The opening modifier logically modifies the builder. Choice A is incorrect. The result is syntactically incomplete. Choice D is incorrect. The roof is not the person doing the pouring. Choice C is incorrect. The phrase assigns the action to the roof.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "rw-09",
+     "number": 9,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Form, Structure, and Sense",
+     "passage": "Although redwood trees along the California coast grow taller than thirty-story buildings, their root systems extend only six to twelve feet downward. Instead of anchoring deeply, the roots ______ outward and intertwine with neighboring trees for stability against coastal gales.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "has spread",
+      "B": "was spreading",
+      "C": "spreads",
+      "D": "spread"
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer. The subject \"the roots\" is plural, and the sentence describes an ongoing present fact parallel to \"intertwine,\" so the plural present-tense \"spread\" is correct. Choice A is incorrect. The singular verb \"has spread\" does not agree with the plural subject \"the roots,\" creating a subject-verb disagreement. Choice B is incorrect. The singular past-progressive \"was spreading\" disagrees with the plural subject \"the roots\" and breaks the present-tense parallel with \"intertwine.\" Choice C is incorrect. The singular verb \"spreads\" does not agree with the plural subject \"the roots\" and is not parallel with the plural \"intertwine.\"",
+     "difficulty": "easy"
+    },
+    {
+     "id": "rw-10",
+     "number": 10,
+     "type": "mc",
+     "domain": "Expression of Ideas",
+     "skill": "Transitions",
+     "passage": "Solar panels convert sunlight into electricity most efficiently when their silicon cells remain relatively cool. ______ engineers installing arrays in hot desert climates often mount panels on elevated racks that allow air to circulate beneath the glass and carry away excess heat.",
+     "prompt": "Which choice completes the text with the most logical transition?",
+     "choices": {
+      "A": "Nevertheless,",
+      "B": "In comparison,",
+      "C": "Consequently,",
+      "D": "Meanwhile,"
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer. Because panels work best when their cells \"remain relatively cool,\" engineers in hot climates mount them on racks that let air \"carry away excess heat\"; the second sentence is a result of the first, so \"Consequently\" fits. Choice D is incorrect. \"Meanwhile\" signals something happening at the same time, but the engineers' practice is a result of the cooling requirement, not a simultaneous event. Choice A is incorrect. \"Nevertheless\" signals a contrast, but elevating panels to cool them follows logically from the need for cool cells rather than going against it. Choice B is incorrect. \"In comparison\" signals a comparison between two things, but the second sentence presents a consequence of the first, not a point of comparison.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "rw-11",
+     "number": 11,
+     "type": "mc",
+     "domain": "Expression of Ideas",
+     "skill": "Transitions",
+     "passage": "A scientist examined recordings of a mechanical device at different operating speeds. At low speeds, the recordings showed a clear repeating signal. At higher speeds, the signal became harder to distinguish because another part of the device vibrated at a similar frequency. ______ the scientist decided to use a separate sensor for the higher-speed measurements.",
+     "prompt": "Which choice completes the text with the most logical transition?",
+     "choices": {
+      "A": "Similarly,",
+      "B": "Consequently,",
+      "C": "On the other hand,",
+      "D": "In the meantime,"
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer because “Consequently,” fits the context. The interference motivates the use of a separate sensor. Choice A is incorrect. The decision does not describe a parallel case. Choice C is incorrect. The decision follows from the problem. Choice D is incorrect. The decision is a result rather than a simultaneous event.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "rw-12",
+     "number": 12,
+     "type": "mc",
+     "domain": "Expression of Ideas",
+     "skill": "Rhetorical Synthesis",
+     "passage": "While researching a topic, a student has taken these notes:\n• Two types of protective packaging were tested.\n• Type R is made from folded paper.\n• Type S is made from molded pulp.\n• Type R can be stored flat before use.\n• Type S keeps its three-dimensional shape before use.\n• Both protect the same kind of object.\n• The warehouse must keep a supply of unused packaging ready for daily shipments.",
+     "prompt": "The student wants to contrast the storage properties of the packaging. Which choice most effectively uses relevant information?",
+     "choices": {
+      "A": "Type S is made from molded pulp rather than folded paper.",
+      "B": "Both packaging types can protect the same kind of object during transport.",
+      "C": "Type R is a protective packaging made by folding a sheet of paper.",
+      "D": "Type R can be stored flat, whereas type S retains its molded shape."
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer. The choice directly contrasts their shapes before use. Choice B is incorrect. This emphasizes a similarity in use. Choice C is incorrect. This does not compare the storage properties. Choice A is incorrect. This compares material rather than storage.",
+     "difficulty": "easy"
+    }
+   ]
+  },
+  {
+   "section": "math",
+   "module": 1,
+   "minutes": 16,
+   "questions": [
+    {
+     "id": "math-01",
+     "number": 1,
+     "type": "mc",
+     "domain": "Algebra",
+     "skill": "Linear inequalities in one or two variables",
+     "prompt": "Which inequality represents all values of <i>x</i> that satisfy 3<i>x</i> − 4 ≤ 20?",
+     "choices": {
+      "A": "<i>x</i> ≥ 8",
+      "B": "<i>x</i> ≤ 24",
+      "C": "<i>x</i> ≤ 8",
+      "D": "<i>x</i> ≤ 16/3"
+     },
+     "answer": "C",
+     "explanation": "Choice C is correct. Add 4 to both sides to get 3<i>x</i> ≤ 24, then divide both sides by 3 to obtain <i>x</i> ≤ 8. Choice D subtracts 4 from 20 instead of adding 4. Choice B forgets to divide by 3. Choice A incorrectly reverses the inequality sign when dividing by positive 3.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "math-02",
+     "number": 2,
+     "type": "mc",
+     "domain": "Algebra",
+     "skill": "Linear equations in one variable",
+     "prompt": "If 8−5x=−22, what is x?",
+     "choices": {
+      "A": "2.8",
+      "B": "−6",
+      "C": "30",
+      "D": "6"
+     },
+     "answer": "D",
+     "explanation": "Choice D is correct. Subtract 8 to get −5x=−30, then divide by −5: x=6. Choice A adds 8 to −22 rather than subtracting it, then divides by −5. Choice C obtains the magnitude of −5x but does not divide by 5. Choice B subtracts 8 but loses the negative sign on the coefficient.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "math-03",
+     "number": 3,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+     "prompt": "What is the positive solution to the equation <i>x</i><sup>2</sup> − 3<i>x</i> − 28 = 0?",
+     "choices": {
+      "A": "7",
+      "B": "2",
+      "C": "4",
+      "D": "3"
+     },
+     "answer": "A",
+     "explanation": "Choice A is correct. Factor the quadratic as (<i>x</i> − 7)(<i>x</i> + 4) = 0. The solutions are <i>x</i> = 7 and <i>x</i> = −4, so the positive solution is 7. Choice B yields 4 − 6 − 28 = −30 ≠ 0. Choice D uses the linear coefficient rather than solving the quadratic. Choice C gives the magnitude of the negative root −4.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "math-04",
+     "number": 4,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Equivalent expressions",
+     "prompt": "Which expression is equivalent to 3<i>x</i><sup>2</sup> − 48?",
+     "choices": {
+      "A": "3(<i>x</i> − 8)(<i>x</i> + 8)",
+      "B": "3(<i>x</i> − 4)(<i>x</i> + 4)",
+      "C": "3(<i>x</i> − 4)<sup>2</sup>",
+      "D": "(3<i>x</i> − 4)(<i>x</i> + 12)"
+     },
+     "answer": "B",
+     "explanation": "Choice B is correct. Factor out the greatest common factor 3: 3(<i>x</i><sup>2</sup> − 16). Then factor the difference of squares: 3(<i>x</i> − 4)(<i>x</i> + 4). Choice A takes half of 16 instead of the square root of 16. Choice D expands to 3<i>x</i><sup>2</sup> + 32<i>x</i> − 48. Choice C expands to 3<i>x</i><sup>2</sup> − 24<i>x</i> + 48 rather than 3<i>x</i><sup>2</sup> − 48.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "math-05",
+     "number": 5,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear functions",
+     "prompt": "A yeast culture begins with 200 cells and increases by 50% every hour. Which value is the number of cells in the culture after 3 hours?",
+     "choices": {
+      "A": "900",
+      "B": "600",
+      "C": "675",
+      "D": "500"
+     },
+     "answer": "C",
+     "explanation": "Choice C is correct. Each hour multiplies the count by 1.5. After 3 hours: 200 × 1.5 = 300; 300 × 1.5 = 450; 450 × 1.5 = 675 cells. Choice D adds 100 cells per hour linearly instead of compounding by 50%. Choice B multiplies 200 by 3 directly. Choice A miscalculates the compound growth after 3 hours.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "math-06",
+     "number": 6,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear functions",
+     "prompt": "A device loses 15% of its charge each hour. If its initial charge is 400 units, how many units remain after 2 hours?",
+     "choices": {
+      "A": "289",
+      "B": "370",
+      "C": "340",
+      "D": "280"
+     },
+     "answer": "A",
+     "explanation": "Choice A is correct. Each hour retains 85%. After two hours: 400(0.85)²=289. Choice C applies one hour of decay. Choice D subtracts 15% of the original charge twice: 400(1−0.30). Choice B is incorrect. subtracts 15 units each hour instead of 15 percent of the charge.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "math-07",
+     "number": 7,
+     "type": "mc",
+     "domain": "Problem-Solving and Data Analysis",
+     "skill": "Probability and conditional probability",
+     "prompt": "The table summarizes the commute status of 120 transit riders on a rainy Monday morning.<br><br>If one rider who experienced a delay is chosen at random, what is the probability that the rider traveled by bus?",
+     "table": {
+      "headers": [
+       "Transit Mode",
+       "On Time",
+       "Delayed",
+       "Total"
+      ],
+      "rows": [
+       [
+        "Bus",
+        "42",
+        "18",
+        "60"
+       ],
+       [
+        "Commuter Rail",
+        "48",
+        "12",
+        "60"
+       ],
+       [
+        "<strong>Total</strong>",
+        "90",
+        "30",
+        "120"
+       ]
+      ]
+     },
+     "choices": {
+      "A": "2/5",
+      "B": "3/20",
+      "C": "3/10",
+      "D": "3/5"
+     },
+     "answer": "D",
+     "explanation": "Choice D is correct. There are 30 delayed riders in total, of whom 18 traveled by bus. Thus the conditional probability is 18/30 = 3/5. Choice B divides 18 by all 120 riders rather than the 30 delayed riders. Choice C divides 18 by the 60 bus riders instead of conditioning on delayed riders. Choice A gives the probability that a delayed rider took commuter rail (12/30).",
+     "difficulty": "easy"
+    },
+    {
+     "id": "math-08",
+     "number": 8,
+     "type": "mc",
+     "domain": "Problem-Solving and Data Analysis",
+     "skill": "One-variable data: distributions and measures of center and spread",
+     "prompt": "The graph gives the number of spools used by four machines during a shift. How many more spools did machine N use than machine L?",
+     "choices": {
+      "A": "20",
+      "B": "30",
+      "C": "10",
+      "D": "40"
+     },
+     "answer": "A",
+     "figure": "<svg role=\"img\" aria-label=\"Spools used; K: 10, L: 20, M: 30, N: 40\" viewBox=\"0 0 500 310\" style=\"max-width:460px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit;font-size:16px;fill:currentColor\"><text x=\"250\" y=\"17\" text-anchor=\"middle\" >Spools used</text><line x1=\"85\" y1=\"230.0\" x2=\"465\" y2=\"230.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"234.0\" text-anchor=\"end\" >0</text><line x1=\"85\" y1=\"190.0\" x2=\"465\" y2=\"190.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"194.0\" text-anchor=\"end\" >10</text><line x1=\"85\" y1=\"150.0\" x2=\"465\" y2=\"150.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"154.0\" text-anchor=\"end\" >20</text><line x1=\"85\" y1=\"110.0\" x2=\"465\" y2=\"110.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"114.0\" text-anchor=\"end\" >30</text><line x1=\"85\" y1=\"70.0\" x2=\"465\" y2=\"70.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"74.0\" text-anchor=\"end\" >40</text><line x1=\"85\" y1=\"30.0\" x2=\"465\" y2=\"30.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"34.0\" text-anchor=\"end\" >50</text><line x1=\"85\" y1=\"30\" x2=\"85\" y2=\"230\" stroke=\"currentColor\" /><line x1=\"85\" y1=\"230\" x2=\"465\" y2=\"230\" stroke=\"currentColor\" /><text x=\"132.5\" y=\"252\" text-anchor=\"middle\" >K</text><text x=\"227.5\" y=\"252\" text-anchor=\"middle\" >L</text><text x=\"322.5\" y=\"252\" text-anchor=\"middle\" >M</text><text x=\"417.5\" y=\"252\" text-anchor=\"middle\" >N</text><rect x=\"110.5\" y=\"190.0\" width=\"44\" height=\"40.0\" fill=\"currentColor\"/><rect x=\"205.5\" y=\"150.0\" width=\"44\" height=\"80.0\" fill=\"currentColor\"/><rect x=\"300.5\" y=\"110.0\" width=\"44\" height=\"120.0\" fill=\"currentColor\"/><rect x=\"395.5\" y=\"70.0\" width=\"44\" height=\"160.0\" fill=\"currentColor\"/></svg>",
+     "explanation": "Choice A is correct. Machine N used 40 spools and machine L used 20, so the difference is 40 − 20 = 20. Choice D is the number of spools machine N used. Choice B is the difference between machines N and K. Choice C is the difference between machines L and K.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "math-09",
+     "number": 9,
+     "type": "mc",
+     "domain": "Geometry and Trigonometry",
+     "skill": "Lines, angles, and triangles",
+     "prompt": "In triangle <i>ABC</i>, side <i>AC</i> is extended to point <i>D</i>. If ∠<i>BAC</i> = 48° and ∠<i>ABC</i> = 67°, what is the measure of exterior angle ∠<i>BCD</i>, in degrees?",
+     "figure": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Triangle ABC with side AC extended past C to point D. Angle A is 48 degrees and angle B is 67 degrees.\" style=\"max-width:340px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit\"><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"><path d=\"M30 160 L150 40 L230 160 Z\"/><path d=\"M230 160 L300 160\"/></g><text x=\"20.0\" y=\"176.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\"><tspan font-style=\"italic\">A</tspan></text><text x=\"150.0\" y=\"32.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\"><tspan font-style=\"italic\">B</tspan></text><text x=\"230.0\" y=\"178.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\"><tspan font-style=\"italic\">C</tspan></text><text x=\"300.0\" y=\"178.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\"><tspan font-style=\"italic\">D</tspan></text><text x=\"68.0\" y=\"152.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">48°</text><text x=\"148.0\" y=\"70.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">67°</text><text x=\"310.0\" y=\"195.0\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">Note: Figure not drawn to scale.</text></svg>",
+     "choices": {
+      "A": "132",
+      "B": "115",
+      "C": "113",
+      "D": "65"
+     },
+     "answer": "B",
+     "explanation": "Choice B is correct. By the exterior angle theorem, the measure of an exterior angle of a triangle equals the sum of the two remote interior angles: 48° + 67° = 115°. Choice D gives the interior angle ∠<i>ACB</i> rather than the exterior angle ∠<i>BCD</i>. Choice C subtracts 67° from 180° instead of finding ∠<i>BAC</i> + ∠<i>ABC</i>. Choice A subtracts 48° from 180°.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "math-10",
+     "number": 10,
+     "type": "spr",
+     "domain": "Algebra",
+     "skill": "Linear functions",
+     "prompt": "A ceramic tile has mass 320 grams. An empty shipping box has mass 140 grams. A box contains 6 identical tiles. What is the total mass, in grams, of the box and tiles?",
+     "answer": [
+      "2060"
+     ],
+     "explanation": "The correct answer is 2060. Total=6(320)+140=2060.",
+     "difficulty": "easy"
+    }
+   ]
+  }
+ ]
+}

@@ -427,6 +427,7 @@ BADGE.progress='<span class="mrp-badge mrp-badge--building">In progress</span>';
 function testStatus(id){
   const a=(typeof T!=="undefined"&&T)||store.get("attempt",null);
   if(a&&a.tid===id&&a.phase!=="done") return {k:"progress"};
+  if(isMini(id)){ const b=miniHist().filter(h=>h.tid===id).reduce((m,h)=>h.c>(m?m.c:-1)?h:m,null); return b?{k:"retake",best:`${b.c}/${b.t}`}:{k:"avail"}; }
   const best=histList().filter(h=>h.tid===id).reduce((m,h)=>Math.max(m,h.total||0),0);
   return best?{k:"retake",best}:{k:"avail"};
 }
@@ -436,6 +437,7 @@ const testNum=t=>t.name.match(/\d+$/)[0];
 const testLevel=t=>!t.note?0:/little tougher|Tougher harder/.test(t.note)?1:2;
 const LEVELS=["Standard","Tougher","Hard"];
 const levelTag=t=>{ const l=testLevel(t); return `<span class="tlevel"><span class="dots" aria-hidden="true">${[0,1,2].map(i=>`<i${i<=l?' class="on"':""}></i>`).join("")}</span>${LEVELS[l]}<span class="sr"> difficulty</span></span>`; };
+const miniLevelTag=lv=>{ const l=["easy","medium","hard"].indexOf(lv); return `<span class="tlevel"><span class="dots" aria-hidden="true">${[0,1,2].map(i=>`<i${i<=l?' class="on"':""}></i>`).join("")}</span>${["Easy","Medium","Hard"][l]}<span class="sr"> difficulty</span></span>`; };
 const statusTag=id=>{ const st=testStatus(id); return st.k==="avail"?"":`<span class="ttags">${BADGE[st.k]}</span>`; };
 const scoreStamp=b=>`<p class="tscore"><span>Best score</span><b>${b}</b></p>`;
 
@@ -487,7 +489,7 @@ function lessonState(slug){
   return {k:"",t:"Not started"};
 }
 /* ---- real page addresses (one HTML page per section; see tools/pages.js) ---- */
-const PATH={home:"/",intro:"/sat-guide/",study:"/study/",plan:"/study/plan/",strat:"/strategies/",test:"/practice-tests/",results:"/practice-tests/results/",calculator:"/calculator/"};
+const PATH={home:"/",intro:"/sat-guide/",study:"/study/",plan:"/study/plan/",strat:"/strategies/",test:"/practice-tests/",mock:"/mock-tests/",results:"/practice-tests/results/",calculator:"/calculator/"};
 const AREA_SLUG={craft:"craft-and-structure",info:"information-and-ideas",conv:"standard-english-conventions",expr:"expression-of-ideas",alg:"algebra",adv:"advanced-math",psda:"problem-solving-and-data-analysis",geo:"geometry-and-trigonometry"};
 function areaHref(id){ return "/study/"+AREA_SLUG[id]+"/"; }
 
@@ -534,7 +536,7 @@ function viewHome(){
       <a class="pcard c3 rise" style="--i:2" href="${PATH.test}"><svg class="scribble" aria-hidden="true" viewBox="0 0 64 32" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M6 16l8 8L30 6M40 22h20M40 12h14"/></svg><span class="ico">${ICON.clock}</span><span class="meta">Full length · timed</span><h3>Practice tests</h3><p>Full-length tests timed like the SAT, with a built-in calculator and a score report.</p><span class="go">See all tests <i aria-hidden="true">→</i></span></a>
     </div>
   </section>
-  <p class="note" style="margin-top:-28px">Plus <a href="${PATH.strat}">strategy guides</a> on pacing, using Desmos, and how the adaptive SAT works.</p>
+  <p class="note" style="margin-top:-28px">Plus <a href="${PATH.mock}">mini mock tests</a> for 30-minute revision, and <a href="${PATH.strat}">strategy guides</a> on pacing, using Desmos, and how the adaptive SAT works.</p>
   <section class="h-sec" aria-labelledby="tests">
     <h2 id="tests" style="font-size:1.35rem">Practice tests</h2>
     ${testCards()}
@@ -549,7 +551,8 @@ function testCards(){
     return `<a class="tcard ${t.adaptive?"c4":"c1"} rise" style="--i:${i}" href="${PATH.test}?start=${t.id}" aria-label="${go} ${t.name}"><span class="ttags"><span class="tag">${t.adaptive?"Adaptive":"Non-adaptive"}</span>${st.k==="avail"?"":BADGE[st.k]}</span><h3><span class="hl">Test ${testNum(t)}</span></h3>${levelTag(t)}${st.best?scoreStamp(st.best):""}<span class="tgo-link">${go} <i aria-hidden="true">→</i></span></a>`; };
   return `<p class="note" style="margin-top:-6px">Every test: 98 questions, 2 h 14 min, with a score report.</p><div class="tlist">${card(next(false),0)}${card(next(true),1)}
     <a class="tcard tall rise" style="--i:2" href="${PATH.test}"><h3><span class="hl">See all ${FULL_TESTS.length} tests</span></h3><p>${nL} non-adaptive · ${nA} adaptive</p><span class="tgo-link">All practice tests <i aria-hidden="true">→</i></span></a>
-    </div>`;
+    </div>
+    <p class="note" style="margin-top:10px">Only have 30 minutes? Try one of ${MINI_TESTS.length} <a href="${PATH.mock}">mini mock tests</a>: 22 questions at an easy, medium or hard level.</p>`;
 }
 
 function footer(){ return ""; }
@@ -790,6 +793,16 @@ const FULL_TESTS = [
  {id:"adaptive-test-12", name:"Adaptive Full-Length Test 12", file:"/tests/adaptive-test-12.json", adaptive:true,
   note:"As hard as Test 4", blurb:"A twelfth adaptive test with all new questions. Its harder Module 2 has dense passages with graphs, and Math on exponential models, counting, area and data."}
 ];
+
+// Mini mock tests: short timed sets for quick revision (12 Reading and Writing questions in 14 minutes,
+// then 10 Math questions in 16 minutes). They live in tests/mini/ and show a raw score, not a 400-1600 estimate.
+const MINI_LEVELS=[["easy","Easy","The basics of every question type. Good for a first check or a quick warm-up."],
+  ["medium","Medium","Questions at the level of a typical SAT module. Good for regular revision."],
+  ["hard","Hard","Questions from the level of the SAT's harder second module. For students aiming at 1400+."]];
+const MINI_TESTS = [["easy",5],["medium",5],["hard",2]].flatMap(([lv,n])=>Array.from({length:n},(_,i)=>{ const L=MINI_LEVELS.find(x=>x[0]===lv)[1];
+  return {id:`mini-${lv}-${i+1}`, name:`${L} Mini Test ${i+1}`, file:`/tests/mini/mini-${lv}-${i+1}.json`, mini:true, level:lv}; }));
+const testMeta=id=>FULL_TESTS.find(t=>t.id===id)||MINI_TESTS.find(t=>t.id===id);
+const isMini=id=>!!MINI_TESTS.find(t=>t.id===id);
 const ROUTE_AT = 0.6;   // share of Module 1 answered correctly that moves a student to the harder Module 2
 const DOMAIN_ID = {"Information and Ideas":"info","Craft and Structure":"craft","Standard English Conventions":"conv","Expression of Ideas":"expr",
   "Algebra":"alg","Advanced Math":"adv","Problem-Solving and Data Analysis":"psda","Geometry and Trigonometry":"geo"};
@@ -825,7 +838,7 @@ function adaptQ(raw, sec){
 }
 function loadTest(id){
   if(FT[id]) return Promise.resolve(FT[id]);
-  const meta=FULL_TESTS.find(t=>t.id===id);
+  const meta=testMeta(id);
   return fetch(meta.file).then(r=>{ if(!r.ok) throw new Error(r.status); return r.json(); }).then(data=>{
     const qby={}, mods=data.modules.map(m=>{
       const ids=m.questions.map(raw=>{ const q=adaptQ(raw,m.section); qby[q.id]=q; return q.id; });
@@ -956,19 +969,20 @@ function tally(t){
 
 /* ---- test home ---- */
 function viewTestIntro(){
+  const mini=document.body.dataset.page==="mock", LIST=mini?MINI_TESTS:FULL_TESTS;
   setNav("test"); clearInterval(tick); if(T&&T.phase!=="done") saveT();
   if(!T){ const saved=store.get("attempt",null); if(saved&&saved.phase!=="done") T=saved; }
   const hist=histList();
   const inProgress = T && T.phase!=="done";
-  const tname=id=>(FULL_TESTS.find(t=>t.id===id)||{name:"Practice test"}).name;
+  const tname=id=>(testMeta(id)||{name:"Practice test"}).name;
   const best=id=>hist.filter(h=>h.tid===id).reduce((m,h)=>Math.max(m,h.total),0);
   const DOODLE=['<path d="M4 22c6-10 12-10 16 0s10 10 16 0"/>','<path d="M6 20l6 6 14-16"/>','<path d="M6 8h22M6 16h16M6 24h20"/>','<path d="M16 4l3 8 8 1-6 6 2 8-7-4-7 4 2-8-6-6 8-1z"/>','<path d="M4 26L16 6l12 20z"/>','<circle cx="16" cy="16" r="10"/><path d="M16 10v6l4 3"/>','<path d="M6 26V14M14 26V8M22 26V18M30 26V4"/>','<path d="M4 16h24M20 8l8 8-8 8"/>','<path d="M8 6c8 0 8 20 16 20M8 26c8 0 8-20 16-20"/>','<path d="M16 4v24M4 16h24"/>'];
-  const card=(t,i)=>{ const mine=inProgress&&T.tid===t.id, n=t.name.match(/\d+$/)[0], b=best(t.id);
+  const card=(t,i)=>{ const mine=inProgress&&T.tid===t.id, n=t.name.match(/\d+$/)[0], b=t.mini?testStatus(t.id).best:best(t.id);
     return `<article class="tcard tmini ${t.adaptive?"c4":"c1"} rise" style="--i:${i}" id="t-${t.id}">
       <svg class="scribble" aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">${DOODLE[(+n-1)%DOODLE.length]}</svg>
       ${statusTag(t.id)}
-      <h3><span class="hl">Test ${n}</span><span class="sr"> (${t.adaptive?"adaptive":"non-adaptive"})</span></h3>
-      ${levelTag(t)}
+      <h3><span class="hl">${t.mini?"Mini Test":"Test"} ${n}</span><span class="sr"> (${t.mini?t.level:t.adaptive?"adaptive":"non-adaptive"})</span></h3>
+      ${t.mini?miniLevelTag(t.level):levelTag(t)}
       ${mine?`<p class="tprog">${tmodName(T.mi)}, question ${T.qi+1}</p>`:b?scoreStamp(b):""}
       <div class="tgo">${mine
         ? `<button class="btn pencil sm" data-resume="${t.id}">Resume</button><button class="btn ghost sm" data-restart="${t.id}">Start over</button>`
@@ -981,10 +995,36 @@ function viewTestIntro(){
       <p class="note" style="max-width:68ch">${intro}</p>
       <div class="tgrid">${ts.map(card).join("")}<div class="tcard tmore" aria-hidden="true"><span>More tests on the way</span></div></div>
     </section>`; };
+  const mgroup=([lv,L,intro])=>{ const ts=MINI_TESTS.filter(t=>t.level===lv);
+    return `<section class="stack tgroup" style="gap:12px" aria-labelledby="sec-${lv}">
+      <div class="tg-head"><h2 id="sec-${lv}">${L}</h2><span class="tg-count">${ts.length} ${ts.length===1?"test":"tests"} · 22 questions · 30 min each</span></div>
+      <p class="note" style="max-width:68ch">${intro}</p>
+      <div class="tgrid">${ts.map(card).join("")}</div>
+    </section>`; };
+  const mh=miniHist(), other=inProgress&&!LIST.some(t=>t.id===T.tid);
+  if(mini){ app.innerHTML = `<div class="stack">
+    <span class="eyebrow">Mock tests</span><h1>Mini mock tests</h1>
+    <p class="lead">Short timed sets for quick revision: 12 Reading and Writing questions, then 10 Math questions, in about 30 minutes.</p>
+    <p class="note" style="max-width:70ch">Each mini test covers all eight SAT skill areas, keeps the real test's time per question and explains every answer. You get your number right and the skills to review, not a 400–1600 score: 22 questions are too few for an honest estimate. For a score, take a <a href="${PATH.test}">full-length practice test</a>.</p>
+    ${other?`<p class="panel">You have ${tname(T.tid)} in progress. <a href="${PATH.test}">Go to practice tests</a> to resume it.</p>`:""}
+    ${MINI_LEVELS.map(mgroup).join("")}
+    <section class="panel nb stack" style="gap:12px" aria-labelledby="mplan-h">
+      <h2 id="mplan-h" class="h3">How a mini test works</h2>
+      <ul class="hmore">
+        <li>Reading and Writing first: 12 questions in 14 minutes. Then Math: 10 questions in 16 minutes, with the calculator and formula sheet. There is no break.</li>
+        <li>The questions mix every skill area, and the answer choices are shuffled each time you take a test.</li>
+        <li>At the end you see every answer explained, with a link to the lesson for each skill. Your results also feed <a href="${PATH.plan}">your study plan</a>.</li>
+        <li>Your progress is saved in this browser. If you close the page, the timer pauses.</li>
+      </ul>
+    </section>
+    ${mh.length?`<div class="panel nb"><h3>Your recent mini tests</h3>${mh.slice(-6).reverse().map(h=>`<div class="domrow"><span>${tname(h.tid)}<br><span class="note">${new Date(h.at).toLocaleDateString(undefined,{month:"short",day:"numeric",year:"numeric"})}</span></span><span class="note">R&amp;W ${h.rw}/12 · Math ${h.m}/10</span><span class="v">${h.c}/${h.t}</span></div>`).join("")}</div>`:""}
+    ${footer()}</div>`; }
+  else {
   app.innerHTML = `<div class="stack">
     <span class="eyebrow">Practice tests</span><h1>Full-length practice tests</h1>
     <p class="lead">Timed like the digital SAT, with an estimated score and an explanation for every question.</p>
-    <p class="note">Before your first timed test, read the <a href="/strategies/pacing/">pacing guide</a> and <a href="/strategies/adaptive-sat/">how the adaptive SAT works</a>.</p>
+    <p class="note">Before your first timed test, read the <a href="/strategies/pacing/">pacing guide</a> and <a href="/strategies/adaptive-sat/">how the adaptive SAT works</a>. Short on time? Try a 30-minute <a href="${PATH.mock}">mini mock test</a>.</p>
+    ${other?`<p class="panel">You have ${tname(T.tid)} in progress. <a href="${PATH.mock}">Go to mini mock tests</a> to resume it.</p>`:""}
     ${group(false,"sec-linear","Non-adaptive tests","Everyone gets the same mix of easy, medium and hard questions. A good place to get your first score.")}
     ${group(true,"sec-adaptive","Adaptive tests","Like the real SAT: Module 2 gets easier or harder depending on how you did in Module 1.")}
     <section class="panel nb stack" style="gap:12px" aria-labelledby="plan-h">
@@ -1012,6 +1052,7 @@ function viewTestIntro(){
     ${hist.length?`<div class="panel nb"><h3>Your past scores</h3>${hist.slice(-6).reverse().map(h=>`<div class="domrow"><span>${tname(h.tid)}<br><span class="note">${new Date(h.at).toLocaleDateString(undefined,{month:"short",day:"numeric",year:"numeric"})}</span></span><span class="note">R&amp;W ${h.rw} · Math ${h.m}</span><span class="v">${h.total}</span></div>`).join("")}
       ${store.get("lastAttempt",null)?`<p style="margin-top:12px"><a href="${PATH.results}">See your latest score report</a></p>`:""}</div>`:""}
     ${footer()}</div>`;
+  }
   const begin=(id,po)=>loadTest(id).then(()=>{ const la=store.get("lastAttempt",null); T={tid:id, ord:makeOrder(FT[id], po||(T&&T.tid===id&&T.ord)||(la&&la.tid===id&&la.ord)||null), route:{}, mi:0, qi:0, ans:{}, mark:{}, elim:{}, left:FT[id].mods[0].secs, hide:false, ref:false, calc:false, review:false, phase:"module", warned:false, used:[]}; saveT(); startTimer(); renderExam(); }).catch(loadFail);
   const ask=id=>{ const a=document.querySelector(`[data-ask="${id}"]`); a.hidden=false; a.querySelector("[data-yes]").focus(); };
   app.onclick=e=>{
@@ -1025,7 +1066,7 @@ function viewTestIntro(){
   };
   // Links from the home page cards: /practice-tests/?start=<test id> opens that test.
   const want=new URLSearchParams(location.search).get("start");
-  if(want&&FULL_TESTS.some(t=>t.id===want)){
+  if(want&&LIST.some(t=>t.id===want)){
     history.replaceState(null,"",location.pathname);
     if(inProgress&&T.tid===want) loadTest(T.tid).then(()=>{ startTimer(); renderExam(); }).catch(loadFail);
     else if(inProgress){ const c=document.getElementById("t-"+want); if(c){ c.scrollIntoView({block:"center"}); ask(want); } }
@@ -1033,7 +1074,7 @@ function viewTestIntro(){
   }
 }
 function loadFail(err){ if(err) console.error(err); app.insertAdjacentHTML("afterbegin",`<p class="panel" style="border-color:var(--wrong)">The test questions didn't load. Check your connection and try again.</p>`); }
-function tmodName(mi){ const m=FT[T.tid]?tmods()[mi]:null; return m?`${m.name}, Module ${m.module}`:["Reading and Writing, Module 1","Reading and Writing, Module 2","Math, Module 1","Math, Module 2"][mi]; }
+function tmodName(mi){ const m=FT[T.tid]?tmods()[mi]:null; return m?(FT[T.tid].meta.mini?m.name:`${m.name}, Module ${m.module}`):["Reading and Writing, Module 1","Reading and Writing, Module 2","Math, Module 1","Math, Module 2"][mi]; }
 
 /* ---- timer ---- */
 function startTimer(){
@@ -1067,7 +1108,7 @@ function renderExam(){
   if(T.phase==="break") return renderBreak();
   const mods=tmods(), M=mods[T.mi], q=tq(M.ids[T.qi]), val=T.ans[q.id];
   const ansd=id=>{ const v=T.ans[id]; return v!=null&&v!==""; };
-  const head=`<div class="exam-head"><span class="ttl">${M.name}: Module ${M.module}</span>
+  const head=`<div class="exam-head"><span class="ttl">${M.name}${FT[T.tid].meta.mini?"":`: Module ${M.module}`}</span>
       ${M.key==="math"?`<button class="flag ${T.calc?"on":""}" id="calcb">Calculator</button><button class="flag ${T.ref?"on":""}" id="refb">Formulas</button>`:""}
       ${timerHTML()}</div><p id="warn" class="warn" role="status" ${T.left<=300&&T.left>240?"":"hidden"}>5 minutes left in this module.</p>
       ${T.ref&&M.key==="math"?`<div class="drawer">${refHTML()}</div>`:""}
@@ -1078,7 +1119,7 @@ function renderExam(){
       <div style="padding:24px" class="stack"><h3>Check your work</h3><p>You answered ${M.ids.filter(ansd).length} of ${M.ids.length} questions in this module. Select any question to go back to it.</p>
       <div class="navgrid" id="ng">${M.ids.map((id,i)=>`<button data-go="${i}" class="${ansd(id)?"ans":""} ${T.mark[id]?"mk":""}" aria-label="Question ${i+1}">${i+1}</button>`).join("")}</div>
       <div class="legend"><span>Filled: answered</span><span>Dashed: unanswered</span><span>Dot: marked for review</span></div>
-      <div id="subAsk" class="confirm" hidden><p>${last?"Submit the test? You won't be able to change any answers.":"Move on to the next module? You won't be able to come back to this one."}</p>
+      <div id="subAsk" class="confirm" hidden><p>${last?"Submit the test? You won't be able to change any answers.":(FT[T.tid].meta.mini?"Move on to Math? You won't be able to come back to Reading and Writing.":"Move on to the next module? You won't be able to come back to this one.")}</p>
         <div class="row"><button class="btn pencil sm" id="subYes">${last?"Yes, submit":"Yes, continue"}</button><button class="btn ghost sm" id="subNo">Not yet</button></div></div></div>
       <div class="exam-foot"><button class="btn ghost sm" id="back">Back to questions</button><span class="sp"></span><button class="btn pencil sm" id="sub">${last?"Submit test":"Next module"}</button></div></div>
       ${exitHTML()}`;
@@ -1119,7 +1160,7 @@ function renderExam(){
   $("#mk").onclick=()=>{ T.mark[q.id]=!T.mark[q.id]; saveT(); renderExam(); };
   bindCommon();
 }
-function exitHTML(){ return `<p class="note" style="margin-top:12px">Your answers are saved in this browser. <a href="${PATH.test}" id="exit">Save and exit</a> (the timer pauses until you come back).</p>`; }
+function exitHTML(){ return `<p class="note" style="margin-top:12px">Your answers are saved in this browser. <a href="${T&&isMini(T.tid)?PATH.mock:PATH.test}" id="exit">Save and exit</a> (the timer pauses until you come back).</p>`; }
 function bindCommon(){
   const rb=$("#refb"); if(rb) rb.onclick=()=>{T.ref=!T.ref;saveT();renderExam();};
   const cb=$("#calcb"); if(cb) cb.onclick=()=>{T.calc=!T.calc;saveT();renderExam();};
@@ -1137,7 +1178,7 @@ function finishModule(timeUp){
     T.route[M.key]= c/M.ids.length>=ROUTE_AT ? "harder" : "easier"; T.routeC[M.key]=c;
   }
   const next=tmods(); T.mi++; T.left=next[T.mi].secs;
-  if(next[from].key!==next[T.mi].key){ T.phase="break"; T.breakLeft=BREAK_SECS; }
+  if(next[from].key!==next[T.mi].key&&!FT[T.tid].meta.mini){ T.phase="break"; T.breakLeft=BREAK_SECS; }
   T.note = timeUp ? `Time ran out on ${tmodName(from)}, so your answers were submitted.` : "";
   saveT(); renderExam();
 }
@@ -1161,8 +1202,10 @@ function skillTally(t){
 }
 function finishTest(){
   T.phase="done"; clearInterval(tick);
-  const r=tally(T); const hist=histList(); hist.push({tid:T.tid,at:Date.now(),rw:r.rw.score,m:r.math.score,total:r.total,sk:skillTally(T)}); store.set("hist",hist.slice(-20));
-  store.set("last",{total:r.total}); store.set("lastAttempt",T); clearT(); logDay();
+  const r=tally(T);
+  if(isMini(T.tid)){ const mh=miniHist(); mh.push({tid:T.tid,at:Date.now(),rw:r.rw.c,m:r.math.c,c:r.rw.c+r.math.c,t:r.rw.t+r.math.t,sk:skillTally(T)}); store.set("minihist",mh.slice(-30)); }
+  else { const hist=histList(); hist.push({tid:T.tid,at:Date.now(),rw:r.rw.score,m:r.math.score,total:r.total,sk:skillTally(T)}); store.set("hist",hist.slice(-20)); store.set("last",{total:r.total}); }
+  store.set("lastAttempt",T); clearT(); logDay();
   location.href=PATH.results;
 }
 
@@ -1229,25 +1272,31 @@ function viewResults(){
   const A=store.get("lastAttempt",null);
   if(!A){ location.replace(PATH.test); return; }
   if(!FT[A.tid]){ app.innerHTML=`<p class="note">Loading your score report…</p>`; return loadTest(A.tid).then(viewResults).catch(loadFail); }
-  const ft=FT[A.tid], r=tally(A), taken=pathMods(A), takenIds=taken.flatMap(m=>m.ids);
+  const ft=FT[A.tid], r=tally(A), taken=pathMods(A), takenIds=taken.flatMap(m=>m.ids), mini=!!ft.meta.mini;
   const dom=DOMAINS.map(d=>{ const ids=takenIds.filter(id=>ft.qby[id].d===d.id); const c=ids.filter(id=>isCorrect(qv(ft.qby[id],A),A.ans[id])).length; return {d,c,t:ids.length}; });
   const order=dom.filter(x=>x.t).sort((a,b)=>a.c/a.t-b.c/b.t);
   const byDiff=["easy","medium","hard"].map(k=>{ const ids=takenIds.filter(id=>ft.qby[id].diff===k); return {k,c:ids.filter(id=>isCorrect(qv(ft.qby[id],A),A.ans[id])).length,t:ids.length}; });
   const col=p=>p>=.75?"var(--right)":p>=.5?"var(--pencil)":"var(--wrong)";
   app.innerHTML=`<div class="stack">
     <span class="eyebrow">${ft.meta.name} · Score report</span>
-    <div class="panel scorehead">
+    ${mini?`<div class="panel scorehead">
+      <div class="total">${r.rw.c+r.math.c}/${r.rw.t+r.math.t}<small>QUESTIONS CORRECT</small></div>
+      <div class="secscores">
+        <div><span class="eyebrow">Reading and Writing</span><div class="n">${r.rw.c}/${r.rw.t}</div><span class="note">${Math.round(r.rw.c/r.rw.t*100)}% correct</span></div>
+        <div><span class="eyebrow">Math</span><div class="n">${r.math.c}/${r.math.t}</div><span class="note">${Math.round(r.math.c/r.math.t*100)}% correct</span></div>
+      </div>
+    </div>`:`<div class="panel scorehead">
       <div class="total">${r.total}<small>ESTIMATED TOTAL · 400–1600</small></div>
       <div class="secscores">
         <div><span class="eyebrow">Reading and Writing</span><div class="n">${r.rw.score}</div><span class="note">${r.rw.c} of ${r.rw.t} correct</span></div>
         <div><span class="eyebrow">Math</span><div class="n">${r.math.score}</div><span class="note">${r.math.c} of ${r.math.t} correct</span></div>
       </div>
-    </div>
+    </div>`}
     ${ft.meta.adaptive?`<div class="panel"><h3>Your path through the test</h3>
       ${["rw","math"].map(k=>{ const m1=taken.find(m=>m.key===k&&m.tier==="routing"), hard=r[k].tier==="harder";
         return `<p style="margin:10px 0 0"><b>${k==="rw"?"Reading and Writing":"Math"}:</b> ${(A.routeC||{})[k]??"?"} of ${m1.ids.length} correct in Module 1, so you took the <b>${hard?"harder":"easier"} Module 2</b>.</p>`; }).join("")}
       <p class="note" style="margin-top:10px">Answering ${Math.round(ROUTE_AT*100)}% or more of Module 1 correctly leads to the harder Module 2. On the easier path a section score tops out at about 600 to 650; the harder path opens the full range up to 800.</p></div>`:""}
-    <p class="note">This is an estimate. Like the real SAT, it looks at which questions you got right, not just how many: missing an easy question costs more than missing a hard one. It is matched to the College Board's official score tables. Official SAT scores come from the College Board and can differ.</p>
+    ${mini?`<p class="note">A mini test is too short for an honest 400–1600 estimate, so it shows how many you got right and which skills to review. For a score, take a <a href="${PATH.test}">full-length practice test</a>.</p>`:`<p class="note">This is an estimate. Like the real SAT, it looks at which questions you got right, not just how many: missing an easy question costs more than missing a hard one. It is matched to the College Board's official score tables. Official SAT scores come from the College Board and can differ.</p>`}
     <div class="panel"><h3>By skill area</h3>
       ${dom.map(x=>`<div class="domrow"><a href="${areaHref(x.d.id)}">${x.d.name}</a><span class="bar"><i style="width:${x.t?x.c/x.t*100:0}%;background:${col(x.c/x.t)}"></i></span><span class="v">${x.c}/${x.t}</span></div>`).join("")}
       ${order[0]&&order[0].c<order[0].t?`<p style="margin-top:14px">Lowest areas on this test: ${order.filter(x=>x.c<x.t).slice(0,2).map(x=>`<a href="${areaHref(x.d.id)}">${x.d.name}</a>`).join(" and ")}.</p>`:`<p style="margin-top:14px">Every question correct. Excellent work.</p>`}
@@ -1255,12 +1304,12 @@ function viewResults(){
     ${skillPanel(A)}
     <div class="panel"><h3>By difficulty</h3>
       ${byDiff.map(x=>`<div class="domrow"><span style="text-transform:capitalize">${x.k}</span><span class="bar"><i style="width:${x.c/x.t*100}%;background:${col(x.c/x.t)}"></i></span><span class="v">${x.c}/${x.t}</span></div>`).join("")}
-      <p class="note" style="margin-top:10px">Time used: ${pathMods(A).map((m,i)=>`${m.name.split(" ")[0]==="Reading"?"R&amp;W":"Math"} ${m.module}: ${fmtTime(A.used[i]||0)} of ${m.secs/60}:00`).join(" · ")}</p>
+      <p class="note" style="margin-top:10px">Time used: ${pathMods(A).map((m,i)=>`${m.name.split(" ")[0]==="Reading"?"R&amp;W":"Math"}${mini?"":" "+m.module}: ${fmtTime(A.used[i]||0)} of ${m.secs/60}:00`).join(" · ")}</p>
     </div>
-    <div class="row"><a class="btn pencil" href="${PATH.plan}">Open your study plan</a><a class="btn ghost" href="${PATH.test}">Back to practice tests</a><a class="btn ghost" href="${PATH.study}">Go to lessons</a></div>
+    <div class="row"><a class="btn pencil" href="${PATH.plan}">Open your study plan</a><a class="btn ghost" href="${mini?PATH.mock:PATH.test}">${mini?"Back to mini mock tests":"Back to practice tests"}</a><a class="btn ghost" href="${PATH.study}">Go to lessons</a></div>
     <div class="panel"><h2>Answer review</h2><p class="note" style="margin-top:6px">Open any question to see the correct answer and the explanation.</p>
       <div class="row" style="margin-top:12px" id="rf"><button class="flag on" data-f="all">All questions</button><button class="flag" data-f="miss">Incorrect or skipped only</button></div>
-      <div id="rv">${taken.map(m=>`<h3 style="margin-top:20px">${m.name}: Module ${m.module}${m.tier&&m.tier!=="routing"?` (${m.tier})`:""}</h3>${m.ids.map((id,i)=>{ const q=qv(ft.qby[id],A), v=A.ans[id], skip=v==null||v==="", ok=isCorrect(q,v);
+      <div id="rv">${taken.map(m=>`<h3 style="margin-top:20px">${m.name}${mini?"":`: Module ${m.module}`}${m.tier&&m.tier!=="routing"?` (${m.tier})`:""}</h3>${m.ids.map((id,i)=>{ const q=qv(ft.qby[id],A), v=A.ans[id], skip=v==null||v==="", ok=isCorrect(q,v);
         return `<details class="review-item" data-ok="${ok?1:0}"><summary><span class="dot ${ok?"ok":skip?"skip":"no"}"></span>Question ${i+1} <span class="tag">${q.sk}</span><span class="note">${ok?"Correct":skip?"Not answered":"Incorrect"} · ${q.diff}</span></summary>
         ${q.p?`<div class="passage">${q.p}</div>`:""}${q.pre||""}<div class="qstem">${q.q}</div>${q.spr?`<p>Your answer: <b>${skip?"none":esc(v)}</b></p>`:choicesHTML(q,v,"review")}${explainHTML(q,v)}${q.ls?`<a class="learn ${ok?"":"on"}" href="${lessonHref(q.ls)}">${ICON.book}<span>Learn this skill: <b>${SKILL_NAME[q.ls]}</b> lesson</span><i aria-hidden="true">→</i></a>`:""}</details>`; }).join("")}`).join("")}</div>
     </div>${footer()}</div>`;
@@ -1295,7 +1344,7 @@ function masteredCount(){ return LESSONS.filter(s=>{ const k=lessonState(s).k; r
 
 // Test results per skill over the last 5 tests that saved them, newest weighted most.
 function testSkillStats(){
-  const all=histList(), hist=all.filter(h=>h.sk&&typeof h.sk==="object").slice(-5).reverse(), out={};
+  const all=histList(), hist=[...all,...miniHist()].filter(h=>h.sk&&typeof h.sk==="object").sort((a,b)=>(a.at||0)-(b.at||0)).slice(-5).reverse(), out={};
   hist.forEach((h,i)=>{ const w=Math.pow(0.6,i);
     Object.entries(h.sk).forEach(([s,v])=>{ if(!SKILL_NAME[s]||!Array.isArray(v)) return; const c=+v[0], t=+v[1]; if(!(t>0&&c>=0&&c<=t)) return;
       const o=out[s]=out[s]||{c:0,t:0,wc:0,wt:0}; o.c+=c; o.t+=t; o.wc+=w*c; o.wt+=w*t; }); });
@@ -1303,6 +1352,8 @@ function testSkillStats(){
 }
 // Saved test history, keeping only well-formed entries (a hand-edited progress file can hold anything).
 function histList(){ const h=store.get("hist",[]); return Array.isArray(h)?h.filter(x=>x&&typeof x==="object"&&x.tid):[]; }
+// Finished mini mock tests: {tid, at, rw, m (right answers), c, t, sk}.
+function miniHist(){ const h=store.get("minihist",[]); return Array.isArray(h)?h.filter(x=>x&&typeof x==="object"&&x.tid&&x.t>0):[]; }
 // Tests finished before per-skill results were saved: fill in the latest one from its saved answers.
 function backfillHist(){
   const A=store.get("lastAttempt",null), hist=histList();
@@ -1496,10 +1547,10 @@ function view404(){
 function route(){
   if(followLegacy()) return;
   const pg=document.body.dataset.page||"home";
-  if(pg!=="test"){ clearInterval(tick); if(T&&T.phase!=="done") saveT(); }
+  if(pg!=="test"&&pg!=="mock"){ clearInterval(tick); if(T&&T.phase!=="done") saveT(); }
   if(pg==="study") viewStudy();
   else if(pg.startsWith("topic-")) viewTopic(pg.slice(6));
-  else if(pg==="test") viewTestIntro();
+  else if(pg==="test"||pg==="mock") viewTestIntro();
   else if(pg==="results") viewResults();
   else if(pg==="plan"){ viewPlan(); backfillHist().then(ch=>{ if(ch) viewPlan(); }); }
   else if(pg==="calculator") viewCalculator();

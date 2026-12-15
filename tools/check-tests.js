@@ -1,5 +1,6 @@
-// Checks every practice test in tests/*.json. Run: node tools/check-tests.js
-// - module sizes (27 Reading and Writing, 22 Math) and timing
+// Checks every practice test in tests/*.json and every mini mock test in tests/mini/*.json. Run: node tools/check-tests.js
+// - module sizes (27 Reading and Writing, 22 Math; mini tests 12 and 10) and timing (32/35 minutes; mini 14/16)
+// - mini tests: one Reading and Writing module, then one Math module, with every one of the 8 domains present
 // - each multiple-choice question has choices A-D and a key among them
 // - the explanation names the right letter first ("Choice X is ...") and names choices only as "Choice X",
 //   so the site can relabel letters when it shuffles answers
@@ -12,11 +13,22 @@ let problems = 0, notes = 0;
 const bad = (f, id, msg) => { problems++; console.log(`PROBLEM ${f} ${id}: ${msg}`); };
 const note = (f, id, msg) => { notes++; if (process.argv.includes("--all")) console.log(`note ${f} ${id}: ${msg}`); };
 const words = s => (s.replace(/<[^>]+>/g, " ").match(/[A-Za-z0-9’']+/g) || []).length;
-for (const f of fs.readdirSync(dir).filter(f => f.endsWith(".json")).sort()) {
+const files = [...fs.readdirSync(dir).filter(f => f.endsWith(".json")).sort(),
+  ...fs.readdirSync(path.join(dir, "mini")).filter(f => f.endsWith(".json")).sort((x, y) => x.localeCompare(y, undefined, { numeric: true })).map(f => "mini/" + f)];
+const DOMAINS = ["Craft and Structure", "Information and Ideas", "Standard English Conventions", "Expression of Ideas",
+  "Algebra", "Advanced Math", "Problem-Solving and Data Analysis", "Geometry and Trigonometry"];
+for (const f of files) {
   const t = JSON.parse(fs.readFileSync(path.join(dir, f), "utf8"));
+  if (t.mini) {
+    if (t.modules.map(m => m.section).join() !== "rw,math") bad(f, "modules", "a mini test needs one rw module, then one math module");
+    const doms = new Set(t.modules.flatMap(m => m.questions.map(q => q.domain)));
+    DOMAINS.filter(d => !doms.has(d)).forEach(d => bad(f, "domains", `no ${d} question`));
+    const ids = t.modules.flatMap(m => m.questions.map(q => q.id));
+    if (new Set(ids).size !== ids.length) bad(f, "ids", "question ids are not unique");
+  }
   const mix = {};
   for (const m of t.modules) {
-    const want = m.section === "rw" ? 27 : 22, mins = m.section === "rw" ? 32 : 35;
+    const want = t.mini ? (m.section === "rw" ? 12 : 10) : (m.section === "rw" ? 27 : 22), mins = t.mini ? (m.section === "rw" ? 14 : 16) : (m.section === "rw" ? 32 : 35);
     const name = `${m.section}${m.module}${m.tier ? " " + m.tier : ""}`;
     if (m.questions.length !== want) bad(f, name, `has ${m.questions.length} questions, expected ${want}`);
     if (m.minutes !== mins) bad(f, name, `is ${m.minutes} minutes, expected ${mins}`);

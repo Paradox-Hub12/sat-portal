@@ -1,0 +1,453 @@
+{
+ "id": "mini-hard-2",
+ "title": "Hard Mini Test 2",
+ "mini": true,
+ "level": "hard",
+ "note": "All questions are original. They were first drafted with an AI writing tool and then checked, corrected, and partly rewritten for SAT Portal. Some passages describe hypothetical studies; data labeled hypothetical are invented for practice.",
+ "modules": [
+  {
+   "section": "rw",
+   "module": 1,
+   "minutes": 14,
+   "questions": [
+    {
+     "id": "rw-01",
+     "number": 1,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Words in Context",
+     "passage": "In fourteenth- and fifteenth-century Italian panel painting, studio masters customarily brushed a muted greenish earth underlayer known as verdaccio across faces and hands before building up translucent rose and ochre glazes. Modern gallery visitors who examine unfinished or heavily abraded panels sometimes mistake this cool olive tone for an eccentric color experiment or chemical alteration of the paint film. Conservators point out, however, that verdaccio was never designed to serve as a final visual surface; its role was strictly ______, establishing cool shadow values that lent optical warmth and volumetric depth to the semi-transparent layers painted over it.",
+     "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+     "choices": {
+      "A": "ornamental",
+      "B": "idiosyncratic",
+      "C": "instrumental",
+      "D": "incidental"
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer. Conservators say verdaccio \"was never designed to serve as a final visual surface\" and that it existed to establish \"cool shadow values that lent optical warmth and volumetric depth\" to the layers above. \"Instrumental\" means serving as a means to an end, which fits this supporting, functional role. Choice A is incorrect. \"Ornamental\" means decorative, but the passage stresses that verdaccio was never meant to be a visible final surface, so it was not decoration. Choice D is incorrect. \"Incidental\" means minor or accidental, but the passage describes verdaccio as a deliberate step that produced shadow values and depth. Choice B is incorrect. \"Idiosyncratic\" means peculiar to an individual, which echoes the visitors' mistaken idea of an \"eccentric color experiment\" that conservators reject.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "rw-02",
+     "number": 2,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Words in Context",
+     "passage": "Paleoclimatologists reconstructing sixteenth-century droughts in the West African Sahel often pair varved lake-sediment cores with family chronicles preserved in Timbuktu’s private libraries. Lake cores capture gradual, decadal shifts in monsoon intensity and windblown dust, whereas family chronicles register abrupt grain-price spikes, livestock losses, and seasonal migrations along the Niger bend. Because each record tracks phenomena invisible to the other, historians do not treat the chronicles as a mere backup for geological cores. Instead, they regard the two archives as ______ lines of evidence that together clarify anomalies either source alone would leave ambiguous.",
+     "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+     "choices": {
+      "A": "interchangeable",
+      "B": "speculative",
+      "C": "redundant",
+      "D": "complementary"
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer. The passage says each record \"tracks phenomena invisible to the other\" and that together they \"clarify anomalies either source alone would leave ambiguous.\" \"Complementary\" describes sources that each supply what the other lacks. Choice B is incorrect. \"Speculative\" means based on guesswork, but the passage treats both archives as reliable records of real phenomena. Choice C is incorrect. \"Redundant\" means duplicating each other, but the passage stresses that the records capture different phenomena and rejects treating one as a \"mere backup.\" Choice A is incorrect. \"Interchangeable\" means either could replace the other, but each record captures something the other cannot.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-03",
+     "number": 3,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Text Structure and Purpose",
+     "passage": "Marine geologists long assumed that deep-sea glass sponges had ceased building large reefs after the Jurassic period, persisting today solely as scattered individuals on muddy abyssal plains. When sonar surveys off British Columbia in 1987 uncovered towering mounds of living hexactinellid sponges spanning hundreds of square kilometers, researchers initially hailed the formations as living fossils preserved undisturbed in cold, sheltered continental-shelf troughs. <u>Subsequent radiocarbon dating of sediment cores, however, revealed that the reefs began colonizing the seabed only 9,000 years ago, after retreating glaciers exposed hard, silica-rich ridges.</u> Rather than surviving unbroken since the Jurassic period, glass sponge reefs appear to reassemble whenever dissolved silica and clean bottom currents align.",
+     "prompt": "Which choice best describes the function of the underlined sentence in the text as a whole?",
+     "choices": {
+      "A": "It identifies the biochemical process by which living sponges extract silica from glacial ridges.",
+      "B": "It provides dating evidence that overturns an initial assumption about the reefs’ continuity.",
+      "C": "It supports the claim that modern glass sponges are anatomically distinct from Jurassic species.",
+      "D": "It explains why sonar surveys conducted prior to 1987 failed to detect deep-sea sponge mounds."
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer. Researchers first hailed the reefs as \"living fossils\" that had survived since the Jurassic, but the underlined sentence reports radiocarbon dates showing the reefs began only 9,000 years ago. The final sentence confirms that this evidence overturns the belief that the reefs had \"survived unbroken.\" Choice D is incorrect. The underlined sentence concerns when the reefs formed, not any sonar surveys before 1987 or why such surveys might have missed the mounds. Choice A is incorrect. The sentence says the reefs settled on silica-rich ridges exposed by glaciers, but it describes no biochemical process for extracting silica. Choice C is incorrect. The sentence dates the reefs' formation and says nothing about anatomical differences between modern and Jurassic sponges.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-04",
+     "number": 4,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Cross-Text Connections",
+     "passage": "Text 1\nEconomic historian Clara Lindholm argues that the Hanseatic League’s standardized municipal weigh-houses in Baltic ports substantially lowered transaction costs by guaranteeing that merchants from distant towns traded grain, timber, and wax under uniform measures. Because wholesale buyers no longer needed to reweigh shipments at every pier or dispute local weights, standardized civic scales directly accelerated long-distance maritime commerce.\n\nText 2\nArchivist Henrik Solberg notes that civic ordinances mandated passage through municipal weigh-houses primarily so town treasurers could assess customs duties accurately. Although uniform scales did make bulk weights more predictable, Solberg shows from port ledgers that mandatory queues and weighing tariffs frequently delayed perishable cargoes and led smaller coastal traders to transact outside official wharves.",
+     "prompt": "Based on the texts, how would Solberg (Text 2) most likely respond to Lindholm’s claim in Text 1?",
+     "choices": {
+      "A": "By arguing that smaller coastal traders benefited more from municipal weigh-houses than bulk merchants did.",
+      "B": "By suggesting that customs duties were collected more efficiently after merchants abandoned official wharves.",
+      "C": "By noting that mandatory customs queues and fees offset much of the commercial convenience of weigh-houses.",
+      "D": "By denying that Hanseatic weigh-houses maintained uniform measurement standards across Baltic ports."
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer. Solberg grants that uniform scales made weights \"more predictable\" but shows from port ledgers that \"mandatory queues and weighing tariffs frequently delayed\" cargoes and pushed smaller traders off official wharves. He would most likely answer that these costs canceled out much of the convenience Lindholm emphasizes. Choice A is incorrect. Solberg says smaller coastal traders were driven to trade \"outside official wharves,\" which suggests they gained little from the weigh-houses, not that they benefited more than bulk merchants. Choice D is incorrect. Solberg explicitly concedes that \"uniform scales did make bulk weights more predictable,\" so he would not deny that the weigh-houses kept uniform standards. Choice B is incorrect. Solberg never discusses how efficiently duties were collected after traders left official wharves, and trading outside official wharves would more likely have helped them avoid duties.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "rw-05",
+     "number": 5,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Command of Evidence: Textual",
+     "passage": "Chitons—armored marine mollusks that scrape microalgae from wave-battered rock—grow rows of radular teeth capped with magnetite, one of the hardest biologically synthesized minerals known. Materials biologist Keiko Sato hypothesizes that these teeth resist shattering under repeated impact not primarily because magnetite itself is tough, but because an underlying scaffold of organic chitin fibers deflects microscopic fractures before they can propagate through the brittle mineral cap. A competing hypothesis attributes the teeth’s fracture resistance solely to the thickness and curved arch geometry of the magnetite cap itself.",
+     "prompt": "Which finding, if true, would most directly support Sato’s hypothesis over the competing hypothesis?",
+     "choices": {
+      "A": "Magnetite caps from chitons living on granite shores are thicker than caps from chitons grazing on softer sandstone.",
+      "B": "Spectroscopic analysis confirms that the magnetite crystals in chiton teeth contain trace levels of iron and phosphorus.",
+      "C": "Synthetic magnetite tips matching natural geometry fracture at lower loads than intact chitin-backed teeth.",
+      "D": "Chitons continuously replace worn front teeth with newly mineralized teeth advancing along the radula."
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer. Sato credits the chitin scaffold, while the competing hypothesis credits only the cap's thickness and geometry. If synthetic magnetite tips with the same geometry but no chitin backing break at lower loads than natural teeth, then geometry alone cannot explain the toughness, and the scaffold must contribute. Choice B is incorrect. The trace iron and phosphorus in the magnetite say nothing about either the chitin scaffold or the cap's geometry, so this finding does not help decide between the hypotheses. Choice D is incorrect. Continuous replacement of worn teeth explains how chitons cope with wear, not why each tooth resists shattering, so it does not separate the two hypotheses. Choice A is incorrect. Thicker caps on harder rock, if anything, fit the competing hypothesis's emphasis on cap thickness and do not show any role for the chitin scaffold.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "rw-06",
+     "number": 6,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Command of Evidence: Quantitative",
+     "passage": "Agronomists testing pine-derived biochar as a drought-resilience amendment tracked volumetric soil moisture in amended plots and unamended control plots across four weeks following a single irrigation event. Earlier column trials suggested that biochar’s porous lattice slows rapid gravitational drainage during the first two weeks, after which surface evaporation from both soils proceeds at comparable rates—causing the moisture advantage of amended plots over control plots to peak at week 2 and gradually narrow thereafter. The researchers concluded that their field data aligned with this model.",
+     "prompt": "Which choice most effectively uses data from the graph to support the researchers’ conclusion?",
+     "choices": {
+      "A": "By week 4, control soil reached 31% moisture while biochar soil stayed at 39%, confirming that biochar halted evaporative loss during the final two weeks.",
+      "B": "Control soil dropped by 15 percentage points between week 1 and week 2, whereas biochar soil dropped by 11 percentage points between week 2 and week 3.",
+      "C": "Biochar-amended soil retained more moisture than control soil across all four weeks, falling steadily from 64% in week 1 to 39% in week 4.",
+      "D": "Biochar’s moisture lead grew from 6 percentage points in week 1 to 14 points in week 2, before narrowing to 11 points in week 3 and 8 in week 4."
+     },
+     "answer": "D",
+     "figure": "<svg viewBox=\"0 0 360 280\" role=\"img\" aria-label=\"Volumetric Soil Moisture Following Irrigation. Pine biochar (%): Week 1 64, Week 2 57, Week 3 46, Week 4 39; Control soil (%): Week 1 58, Week 2 43, Week 3 35, Week 4 31\" style=\"max-width:400px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit\"><line x1=\"56\" y1=\"234.0\" x2=\"346\" y2=\"234.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"50.0\" y=\"237.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">0</text><line x1=\"56\" y1=\"205.4\" x2=\"346\" y2=\"205.4\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"50.0\" y=\"208.9\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">10</text><line x1=\"56\" y1=\"176.9\" x2=\"346\" y2=\"176.9\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"50.0\" y=\"180.4\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">20</text><line x1=\"56\" y1=\"148.3\" x2=\"346\" y2=\"148.3\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"50.0\" y=\"151.8\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">30</text><line x1=\"56\" y1=\"119.7\" x2=\"346\" y2=\"119.7\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"50.0\" y=\"123.2\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">40</text><line x1=\"56\" y1=\"91.1\" x2=\"346\" y2=\"91.1\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"50.0\" y=\"94.6\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">50</text><line x1=\"56\" y1=\"62.6\" x2=\"346\" y2=\"62.6\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"50.0\" y=\"66.1\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">60</text><line x1=\"56\" y1=\"34.0\" x2=\"346\" y2=\"34.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"50.0\" y=\"37.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">70</text><polyline points=\"92.2,51.1 164.8,71.1 237.2,102.6 309.8,122.6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" /><circle cx=\"92.2\" cy=\"51.1\" r=\"3.5\" fill=\"currentColor\"/><circle cx=\"164.8\" cy=\"71.1\" r=\"3.5\" fill=\"currentColor\"/><circle cx=\"237.2\" cy=\"102.6\" r=\"3.5\" fill=\"currentColor\"/><circle cx=\"309.8\" cy=\"122.6\" r=\"3.5\" fill=\"currentColor\"/><polyline points=\"92.2,68.3 164.8,111.1 237.2,134.0 309.8,145.4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><rect x=\"88.8\" y=\"64.8\" width=\"7\" height=\"7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"161.2\" y=\"107.6\" width=\"7\" height=\"7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"233.8\" y=\"130.5\" width=\"7\" height=\"7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"306.2\" y=\"141.9\" width=\"7\" height=\"7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"60\" y1=\"14\" x2=\"82\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"1.8\" /><text x=\"87.0\" y=\"18.0\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\">Pine biochar (%)</text><line x1=\"210\" y1=\"14\" x2=\"232\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><text x=\"237.0\" y=\"18.0\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\">Control soil (%)</text><text x=\"92.2\" y=\"249.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">Week 1</text><text x=\"164.8\" y=\"249.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">Week 2</text><text x=\"237.2\" y=\"249.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">Week 3</text><text x=\"309.8\" y=\"249.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">Week 4</text><line x1=\"56\" y1=\"234\" x2=\"346\" y2=\"234\" stroke=\"currentColor\" stroke-width=\"1.3\"/><line x1=\"56\" y1=\"34\" x2=\"56\" y2=\"234\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text transform=\"translate(13 134.0) rotate(-90)\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Soil moisture (%)</text></svg>",
+     "explanation": "Choice D is the best answer. The model predicts that biochar's moisture advantage peaks at week 2 and then narrows gradually. The graph shows that lead going from 6 points (64 vs. 58) to 14 points (57 vs. 43), then shrinking to 11 (46 vs. 35) and 8 (39 vs. 31), which matches that pattern. Choice B is incorrect. This choice compares one soil's drop over one interval with the other soil's drop over a different interval, so it never shows how the gap between the soils peaks and then narrows. Choice C is incorrect. Showing that biochar soil stayed wetter and declined steadily does not establish that its advantage peaked at week 2 and then narrowed, which is the model's key claim. Choice A is incorrect. Biochar soil fell from 46% to 39% between weeks 3 and 4, so it did not halt evaporative loss, and the model says evaporation proceeds at comparable rates in both soils.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-07",
+     "number": 7,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Inferences",
+     "passage": "Inca administrators recorded tribute obligations and demographic counts on knotted cotton cords called quipus. Because Spanish colonial chronicles describe quipu keepers reading aloud detailed accounts from these cords, several scholars have hypothesized that non-numerical knot patterns functioned as a phonetic script encoding spoken syllables. In a recent archival study, epigrapher Valeria Quispe compared two eighteenth-century Andean village quipus with contemporary Spanish parish letters authored by the same community. Specific color-and-ply cord combinations matched distinct family surnames listed in the letters consistently, yet no cord combination recurred across unrelated words sharing identical syllables. These findings suggest that the non-numerical cords in these quipus ______.",
+     "prompt": "Which choice most logically completes the text?",
+     "choices": {
+      "A": "identified particular surnames or groups rather than functioning as a syllabic script.",
+      "B": "demonstrated that colonial chroniclers fabricated accounts of officials consulting knotted cords.",
+      "C": "were attached by colonial clerks who misunderstood how earlier numerical tribute knots were tied.",
+      "D": "encoded complete spoken sentences whenever artisans spun cotton cords from multiple dyed fibers."
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer. Quispe found that cord combinations \"matched distinct family surnames\" consistently, but \"no cord combination recurred across unrelated words sharing identical syllables.\" This suggests the cords marked names or groups rather than encoding syllables. Choice D is incorrect. The study found no syllable-level encoding, so it offers no support for the much stronger claim that the cords recorded complete spoken sentences. Choice B is incorrect. The findings concern how the cords encode information, not whether chroniclers' accounts of quipu reading were true, and nothing suggests those accounts were fabricated. Choice C is incorrect. Nothing in the study points to colonial clerks attaching cords or misunderstanding numerical knots; the cords consistently matched the community's own surnames.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "rw-08",
+     "number": 8,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Boundaries",
+     "passage": "In medieval Iceland, the annual assembly known as the Althing entrusted a single elected official called the Lawspeaker with preserving statutory ______ each summer from the Law Rock, the official recited one-third of the commonwealth’s legal code from memory so that any disputed statute could be verified publicly before judges ruled.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "custom",
+      "B": "custom; and",
+      "C": "custom:",
+      "D": "custom,"
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer. The first part (\"the Althing entrusted ... the Lawspeaker with preserving statutory custom\") is an independent clause, and the second explains how that custom was preserved. A colon correctly joins an independent clause to a following clause that explains it. Choice A is incorrect. With no punctuation, two independent clauses run together into a fused sentence. Choice B is incorrect. Using a semicolon together with \"and\" to join these clauses is redundant punctuation, and it loses the explanatory link that the second clause has to \"preserving statutory custom.\" Choice D is incorrect. Joining two independent clauses with only a comma creates a comma splice.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-09",
+     "number": 9,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Form, Structure, and Sense",
+     "passage": "Along hydrothermal vents on the East Pacific Rise, giant tubeworms thrive without mouths or digestive tracts by sheltering billions of sulfide-oxidizing bacteria inside a specialized internal organ. Neither the crushing ambient pressures nor the sudden fluctuation in mineral-rich vent plumes ______ this symbiotic partnership from converting dissolved hydrogen sulfide into organic carbon.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "prevents",
+      "B": "are preventing",
+      "C": "prevent",
+      "D": "have prevented"
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer. In a \"neither ... nor\" construction, the verb agrees with the nearer subject, here the singular \"fluctuation.\" The singular present-tense verb \"prevents\" agrees with it and fits the present-tense description of the vents. Choice D is incorrect. \"Have prevented\" is a plural verb, so it does not agree with the nearer singular subject \"fluctuation.\" Choice B is incorrect. \"Are preventing\" is a plural verb, so it does not agree with the nearer singular subject \"fluctuation.\" Choice C is incorrect. \"Prevent\" is a plural verb, so it does not agree with the nearer singular subject \"fluctuation.\"",
+     "difficulty": "hard"
+    },
+    {
+     "id": "rw-10",
+     "number": 10,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Form, Structure, and Sense",
+     "passage": "When oceanographers deployed autonomous profiling floats beneath Antarctic sea ice in 2022, the sensors transmitted salinity profiles from winter polynyas that research vessels ______ unable to enter during polar storms. Those profiles revealed far faster dense-water formation than summer shipboard surveys had predicted.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "have previously been",
+      "B": "had previously been",
+      "C": "will previously be",
+      "D": "are previously"
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer. The 2022 deployment is in the past tense, and the vessels' inability to enter the polynyas came before it. The past perfect \"had previously been\" correctly marks an earlier past condition. Choice C is incorrect. \"Will previously be\" puts the future tense together with \"previously,\" which is illogical and does not fit a past-tense account of 2022. Choice A is incorrect. The present perfect \"have previously been\" ties the vessels' inability to the present instead of to a time before the past-tense 2022 deployment. Choice D is incorrect. \"Are previously\" pairs the present tense with \"previously,\" which is ungrammatical, and it clashes with the past-tense narrative.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-11",
+     "number": 11,
+     "type": "mc",
+     "domain": "Expression of Ideas",
+     "skill": "Transitions",
+     "passage": "Several European municipalities replaced fixed-interval traffic signals along major transit avenues with radar-guided intersections designed to extend green phases for approaching express buses. Six-month audits confirmed that express buses cleared upgraded corridors nearly 18% faster during morning rush hours and adhered more closely to posted timetables. ______, pedestrian crossing wait times lengthened at several busy junctions, prompting planners to cap signal extensions during afternoon school dismissals.",
+     "prompt": "Which choice completes the text with the most logical transition?",
+     "choices": {
+      "A": "At the same time,",
+      "B": "In other words,",
+      "C": "For instance,",
+      "D": "Accordingly,"
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer. The audits found a benefit (faster, more punctual buses), and the next sentence reports a drawback that happened alongside it (longer pedestrian waits). \"At the same time\" correctly introduces this concurrent, offsetting consequence. Choice C is incorrect. \"For instance\" introduces an example of what came before, but longer pedestrian waits are not an example of faster bus service. Choice D is incorrect. \"Accordingly\" presents the longer waits as a fitting result of the audit findings, but the sentence introduces a separate drawback, not something that follows from the buses' improved timeliness. Choice B is incorrect. \"In other words\" signals a restatement, but longer pedestrian waits do not restate the bus speed and punctuality gains.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-12",
+     "number": 12,
+     "type": "mc",
+     "domain": "Expression of Ideas",
+     "skill": "Rhetorical Synthesis",
+     "passage": "While researching urban cooling strategies, a student has taken the following notes:\n• Urban climatologist Priya Nair compared street-level microclimates in two Phoenix neighborhoods during July 2024.\n• Neighborhood A applied high-albedo white pavement sealants across 12 residential blocks.\n• Neighborhood B planted drought-tolerant mesquite shade canopies along 12 comparable blocks.\n• At 2:00 p.m., pavement surface temperatures dropped by 6°C in Neighborhood A and 11°C under the canopies in Neighborhood B.\n• Reflected solar radiation from the white sealant slightly raised perceived radiant heat for pedestrians walking in Neighborhood A.\n• Shade canopies in Neighborhood B lowered both surface temperature and perceived pedestrian radiant heat.",
+     "prompt": "The student wants to explain why lower pavement temperatures alone do not guarantee greater comfort for pedestrians. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+     "choices": {
+      "A": "In July 2024, Priya Nair compared 12 blocks coated with white pavement sealants against 12 blocks planted with drought-tolerant mesquite canopies.",
+      "B": "Neighborhood A’s sealant cooled pavement by 6°C, yet reflected sunlight slightly raised perceived radiant heat for pedestrians.",
+      "C": "Because Neighborhood B lowered both surface temperature and radiant heat, mesquite canopies are the most durable cooling measure for desert cities.",
+      "D": "Mesquite shade canopies in Neighborhood B lowered pavement temperatures by 11°C at 2:00 p.m., surpassing the 6°C drop recorded in Neighborhood A."
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer. To show that cooler pavement alone does not guarantee pedestrian comfort, the student needs a case where pavement cooled but pedestrians felt hotter. The notes give exactly that: Neighborhood A's sealant cooled pavement by 6°C, yet reflected sunlight \"slightly raised perceived radiant heat for pedestrians.\" Choice D is incorrect. This choice only compares the size of the pavement cooling in the two neighborhoods and says nothing about how pedestrians felt. Choice A is incorrect. This choice describes how the study was set up without reporting any results about pavement temperature or pedestrian comfort. Choice C is incorrect. This choice makes an unsupported claim about durability, which the notes never mention, and it does not explain why lower pavement temperature alone may fail to improve comfort.",
+     "difficulty": "medium"
+    }
+   ]
+  },
+  {
+   "section": "math",
+   "module": 1,
+   "minutes": 16,
+   "questions": [
+    {
+     "id": "math-01",
+     "number": 1,
+     "type": "mc",
+     "domain": "Algebra",
+     "skill": "Linear functions",
+     "prompt": "The table shows three values of a linear function <i>f</i>, where <i>k</i> is a constant.<br><br>What is the value of <i>k</i>?",
+     "table": {
+      "headers": [
+       "x",
+       "f(x)"
+      ],
+      "rows": [
+       [
+        "2",
+        "<i>k</i>"
+       ],
+       [
+        "6",
+        "3<i>k</i> + 2"
+       ],
+       [
+        "10",
+        "44"
+       ]
+      ]
+     },
+     "choices": {
+      "A": "6",
+      "B": "8",
+      "C": "2",
+      "D": "4"
+     },
+     "answer": "B",
+     "explanation": "Choice B is correct. Because <i>x</i> increases by 4 in each step, <i>f</i>(<i>x</i>) must increase by the same amount each time: (3<i>k</i> + 2) − <i>k</i> = 44 − (3<i>k</i> + 2). Simplifying gives 2<i>k</i> + 2 = 42 − 3<i>k</i> ⇒ 5<i>k</i> = 40 ⇒ <i>k</i> = 8. Choice C gives consecutive differences of 6 and 36, which are not equal. Choice D gives consecutive differences of 10 and 30, which are not equal. Choice A gives consecutive differences of 14 and 24, which are not equal.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "math-02",
+     "number": 2,
+     "type": "mc",
+     "domain": "Problem-Solving and Data Analysis",
+     "skill": "One-variable data: distributions and measures of center and spread",
+     "prompt": "The frequency table summarizes the values in two 12-item datasets, Data Set A and Data Set B.<br><br>Which statement correctly compares the means and standard deviations of the two datasets?",
+     "table": {
+      "headers": [
+       "Value",
+       "Data Set A Frequency",
+       "Data Set B Frequency"
+      ],
+      "rows": [
+       [
+        "30",
+        "3",
+        "1"
+       ],
+       [
+        "40",
+        "2",
+        "3"
+       ],
+       [
+        "50",
+        "2",
+        "4"
+       ],
+       [
+        "60",
+        "2",
+        "3"
+       ],
+       [
+        "70",
+        "3",
+        "1"
+       ]
+      ]
+     },
+     "choices": {
+      "A": "Both datasets have the same mean, and Data Set B has a greater standard deviation than Data Set A.",
+      "B": "Data Set A has a greater mean and a greater standard deviation than Data Set B.",
+      "C": "Data Set B has a greater mean, and both datasets have the same standard deviation.",
+      "D": "Both datasets have the same mean, and Data Set A has a greater standard deviation than Data Set B."
+     },
+     "answer": "D",
+     "explanation": "Choice D is correct. Both datasets are symmetric around 50, so both have a mean of 50. Because Data Set A has more observations at the farthest extremes (30 and 70) whereas Data Set B clusters more observations near 50, Data Set A has a greater standard deviation. Choice C the means are equal and the spreads differ. Choice A Data Set B concentrates more values near the center (40, 50, 60), giving it a smaller spread. Choice B both symmetric datasets have an identical mean of 50.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "math-03",
+     "number": 3,
+     "type": "mc",
+     "domain": "Algebra",
+     "skill": "Linear inequalities in one or two variables",
+     "prompt": "A cargo ferry can carry a maximum total vehicle weight of 85 metric tons and at most 22 vehicles per crossing. Each delivery van weighs 2.4 metric tons, and each box truck weighs 5.5 metric tons. If a crossing must carry at least 8 box trucks, what is the maximum number of delivery vans the ferry can carry on that crossing?",
+     "choices": {
+      "A": "14",
+      "B": "10",
+      "C": "17",
+      "D": "12"
+     },
+     "answer": "A",
+     "explanation": "Choice A is correct. To maximize vans <i>v</i>, set trucks <i>t</i> = 8. The weight constraint gives 2.4<i>v</i> + 5.5(8) ≤ 85 ⇒ 2.4<i>v</i> ≤ 41 ⇒ <i>v</i> ≤ 17.08. However, the vehicle-count constraint requires <i>v</i> + 8 ≤ 22 ⇒ <i>v</i> ≤ 14. Both constraints must hold, so the maximum is 14 vans. Choice B understates the remaining vehicle capacity. Choice D leaves two unused vehicle spots well below the weight limit. Choice C satisfies the weight limit (84.8 ≤ 85) but violates the 22-vehicle maximum (17 + 8 = 25).",
+     "difficulty": "hard"
+    },
+    {
+     "id": "math-04",
+     "number": 4,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Equivalent expressions",
+     "prompt": "If (<i>ax</i> + 4)(3<i>x</i> − <i>b</i>) = 15<i>x</i><sup>2</sup> + <i>cx</i> − 28 for all values of <i>x</i>, where <i>a</i>, <i>b</i>, and <i>c</i> are constants, what is the value of <i>c</i>?",
+     "choices": {
+      "A": "47",
+      "B": "23",
+      "C": "−23",
+      "D": "−12"
+     },
+     "answer": "C",
+     "explanation": "Choice C is correct. Expand the left side: 3<i>ax</i><sup>2</sup> + (12 − <i>ab</i>)<i>x</i> − 4<i>b</i> = 15<i>x</i><sup>2</sup> + <i>cx</i> − 28. Matching coefficients gives 3<i>a</i> = 15 ⇒ <i>a</i> = 5 and −4<i>b</i> = −28 ⇒ <i>b</i> = 7. Therefore <i>c</i> = 12 − (5)(7) = 12 − 35 = −23. Choice D uses only −4(3) while omitting the −<i>ab</i> product. Choice B reverses the sign of the linear term. Choice A adds 35 and 12 instead of combining −35<i>x</i> and +12<i>x</i>.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "math-05",
+     "number": 5,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear functions",
+     "prompt": "The function h(t)=a·bᵗ satisfies h(1)=48 and h(4)=6, where a and b are positive. What is h(2)?",
+     "choices": {
+      "A": "16",
+      "B": "12",
+      "C": "96",
+      "D": "24"
+     },
+     "answer": "D",
+     "explanation": "Choice D is correct. Three steps give a factor of 1/8, so b=1/2; h(2)=24. Choice A uses a factor of one-third instead of one-half. Choice B moves two hours forward from t=1 instead of one. Choice C doubles rather than halves.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "math-06",
+     "number": 6,
+     "type": "mc",
+     "domain": "Problem-Solving and Data Analysis",
+     "skill": "Percentages",
+     "prompt": "A wind turbine’s annual energy output decreased by <i>p</i>% during its first year of operation and then decreased by (<i>p</i> + 10)% during its second year. At the end of the second year, its output was 56% of its initial output. What is the value of <i>p</i>?",
+     "choices": {
+      "A": "20",
+      "B": "22",
+      "C": "17",
+      "D": "30"
+     },
+     "answer": "A",
+     "explanation": "Choice A is correct. Let <i>u</i> = 1 − <i>p</i>/100 be the first-year multiplier. Then the second-year multiplier is <i>u</i> − 0.10. Solving <i>u</i>(<i>u</i> − 0.10) = 0.56 gives <i>u</i><sup>2</sup> − 0.10<i>u</i> − 0.56 = 0 ⇒ (<i>u</i> − 0.80)(<i>u</i> + 0.70) = 0. Since <i>u</i> > 0, <i>u</i> = 0.80 and <i>p</i> = 20. Choice C solves <i>p</i> + (<i>p</i> + 10) = 44 linearly instead of compounding the decreases. Choice B splits the total 44% drop equally across both years. Choice D gives the second-year percentage decrease <i>p</i> + 10 rather than <i>p</i>.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "math-07",
+     "number": 7,
+     "type": "spr",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear functions",
+     "prompt": "A rectangular display has perimeter 58 centimeters and area 180 square centimeters. What is the positive difference, in centimeters, between its length and width?",
+     "answer": [
+      "11"
+     ],
+     "explanation": "The correct answer is 11. If l+w=29 and lw=180, (l−w)²=29²−4(180)=121, so the difference is 11.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "math-08",
+     "number": 8,
+     "type": "spr",
+     "domain": "Geometry and Trigonometry",
+     "skill": "Right triangles and trigonometry",
+     "prompt": "In right triangle <i>ABC</i>, angle <i>C</i> is a right angle, <i>AB</i> = 50, and cos(<i>B</i>) = 3/5. Point <i>D</i> lies on side <i>AB</i> such that segment <i>CD</i> is perpendicular to side <i>AB</i>. What is the length of segment <i>AD</i>?",
+     "figure": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Right triangle ABC with the right angle at C. Segment CD is drawn from C perpendicular to hypotenuse AB, meeting it at D.\" style=\"max-width:340px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit\"><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"><path d=\"M30 170 L290 170 L196 45 Z\"/><path d=\"M196 45 L196 170\"/><path d=\"M196 159 H207 V170\"/></g><path d=\"M186.4 52.2 L193.6 61.8 L203.2 54.6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"20.0\" y=\"186.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\"><tspan font-style=\"italic\">A</tspan></text><text x=\"300.0\" y=\"186.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\"><tspan font-style=\"italic\">B</tspan></text><text x=\"196.0\" y=\"37.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\"><tspan font-style=\"italic\">C</tspan></text><text x=\"196.0\" y=\"188.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\"><tspan font-style=\"italic\">D</tspan></text></svg>",
+     "answer": [
+      "32"
+     ],
+     "explanation": "The correct answer is 32. In right triangle <i>ABC</i>, cos(<i>B</i>) = <i>BC</i>/<i>AB</i> = 3/5, so <i>BC</i> = (3/5)(50) = 30. By the Pythagorean theorem, <i>AC</i> = √(50<sup>2</sup> − 30<sup>2</sup>) = 40. Since right triangle <i>ACD</i> shares angle <i>A</i> with right triangle <i>ABC</i>, △<i>ACD</i> ∼ △<i>ABC</i>, giving <i>AD</i>/<i>AC</i> = <i>AC</i>/<i>AB</i> ⇒ <i>AD</i> = 40<sup>2</sup>/50 = 1,600/50 = 32.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "math-09",
+     "number": 9,
+     "type": "mc",
+     "domain": "Algebra",
+     "skill": "Systems of two linear equations in two variables",
+     "prompt": "In the system of equations below, <i>k</i> is an integer constant.<br><br><i>kx</i> − 3<i>y</i> = 15<br>2<i>x</i> + <i>y</i> = 6<br><br>For how many integer values of <i>k</i> does the system have a unique solution (<i>x</i>, <i>y</i>) that lies in Quadrant IV (<i>x</i> > 0 and <i>y</i> < 0)?",
+     "choices": {
+      "A": "11",
+      "B": "12",
+      "C": "10",
+      "D": "9"
+     },
+     "answer": "C",
+     "explanation": "Choice C is correct. Substitute <i>y</i> = 6 − 2<i>x</i> into the first equation: <i>kx</i> − 3(6 − 2<i>x</i>) = 15 ⇒ (<i>k</i> + 6)<i>x</i> = 33 ⇒ <i>x</i> = 33/(<i>k</i> + 6). Requiring <i>x</i> > 0 gives <i>k</i> > −6. Requiring <i>y</i> = 6 − 2<i>x</i> < 0 gives <i>x</i> > 3 ⇒ 33/(<i>k</i> + 6) > 3 ⇒ <i>k</i> + 6 < 11 ⇒ <i>k</i> < 5. The integers strictly between −6 and 5 are −5 through 4, totaling 10 values. Choice D omits one of the valid endpoint integers. Choice A improperly includes <i>k</i> = 5, which places the solution on the <i>x</i>-axis (<i>y</i> = 0). Choice B improperly includes both boundary values.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "math-10",
+     "number": 10,
+     "type": "spr",
+     "domain": "Geometry and Trigonometry",
+     "skill": "Circles",
+     "prompt": "In the <i>xy</i>-plane, a circle with an integer radius has equation <i>x</i><sup>2</sup> + <i>y</i><sup>2</sup> − 12<i>x</i> + 8<i>y</i> + <i>c</i> = 0, where <i>c</i> is a constant. The point (10, −1) lies strictly inside the circle, and the point (12, 1) lies strictly outside the circle. What is the sum of all possible values of <i>c</i>?",
+     "answer": [
+      "19"
+     ],
+     "explanation": "The correct answer is 19. Complete the square: (<i>x</i> − 6)<sup>2</sup> + (<i>y</i> + 4)<sup>2</sup> = 52 − <i>c</i> = <i>r</i><sup>2</sup>, with center (6, −4). The squared distance from (6, −4) to (10, −1) is 4<sup>2</sup> + 3<sup>2</sup> = 25, and to (12, 1) is 6<sup>2</sup> + 5<sup>2</sup> = 61. Thus 25 < <i>r</i><sup>2</sup> < 61, so integer radius <i>r</i> ∈ {6, 7}, giving <i>r</i><sup>2</sup> ∈ {36, 49}. Solving 52 − <i>c</i> = 36 and 52 − <i>c</i> = 49 yields <i>c</i> = 16 and <i>c</i> = 3, whose sum is 19.",
+     "difficulty": "hard"
+    }
+   ]
+  }
+ ]
+}

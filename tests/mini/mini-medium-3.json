@@ -1,0 +1,402 @@
+{
+ "id": "mini-medium-3",
+ "title": "Medium Mini Test 3",
+ "mini": true,
+ "level": "medium",
+ "note": "All questions are original. They were first drafted with an AI writing tool and then checked, corrected, and partly rewritten for SAT Portal. Some passages describe hypothetical studies; data labeled hypothetical are invented for practice.",
+ "modules": [
+  {
+   "section": "rw",
+   "module": 1,
+   "minutes": 14,
+   "questions": [
+    {
+     "id": "rw-01",
+     "number": 1,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Words in Context",
+     "passage": "The leaves of a certain water plant float flat on the surface of a pond. When heavy rain temporarily pushes a leaf underwater, a thin layer of air remains trapped among the tiny hairs covering its upper surface. As the leaf rises again, the air layer helps prevent water from covering the entire leaf. The hairs therefore help ______ the leaf's dry upper surface.",
+     "prompt": "Which choice completes the text with the most logical and precise word?",
+     "choices": {
+      "A": "reposition",
+      "B": "increase",
+      "C": "maintain",
+      "D": "reinforce"
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer because “maintain” fits the context. The trapped air preserves the leaf’s dry upper surface. Choice B is incorrect. Concerns the extent of the surface, not keeping it dry. Choice A is incorrect. Would change the location of the surface rather than prevent wetting. Choice D is incorrect. Would improve structural strength, which is not described.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-02",
+     "number": 2,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Text Structure and Purpose",
+     "passage": "An engineer investigated a way to make a hand-operated water pump easier to use. The new handle was longer than the original one. <u>During testing, the handle required less force but moved through a greater distance.</u> Both trials moved the same quantity of water during one full stroke of the handle. The engineer explained that this was an expected trade-off rather than evidence that the pump used less energy.",
+     "prompt": "Which choice best describes the function of the underlined sentence in the text as a whole?",
+     "choices": {
+      "A": "It describes a problem that made the new handle unusable.",
+      "B": "It identifies a change the engineer plans to make in a later test.",
+      "C": "It reports an observation that the engineer then interprets.",
+      "D": "It gives a reason for abandoning the original water pump."
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer. The next sentence interprets the force-distance observation. Choice D is incorrect. The original pump's abandonment is not discussed. Choice B is incorrect. The observation comes from a completed test. Choice A is incorrect. The trade-off does not establish unusability.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-03",
+     "number": 3,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Cross-Text Connections",
+     "passage": "Text 1\nAstronomer Sofia Delgado argues that funding should prioritize large ground-based optical telescopes equipped with adaptive optics—deformable mirrors that correct atmospheric blur hundreds of times per second. Because ground observatories cost far less to maintain and upgrade than orbital craft, Delgado contends they offer the most sustainable path for next-generation spectroscopy.\n\nText 2\nAstrophysicist Kenji Takahashi acknowledges that adaptive optics have dramatically sharpened ground-based visible-light imagery. Nevertheless, he notes that Earth’s atmosphere absorbs virtually all far-ultraviolet and much mid-infrared radiation before it ever reaches a mountaintop mirror, making space-based observatories irreplaceable for studying cool dust disks and hot young stars.",
+     "prompt": "Based on the texts, how would Takahashi (Text 2) most likely respond to Delgado’s argument in Text 1?",
+     "choices": {
+      "A": "By claiming that deformable adaptive-optics mirrors distort visible-light astronomical spectra rather than sharpening them.",
+      "B": "By suggesting that mountaintop observatories should be relocated to higher elevations so they can capture far-ultraviolet light.",
+      "C": "By arguing that ground telescopes cost more to maintain than Delgado claims.",
+      "D": "By agreeing adaptive optics sharpen ground images while noting atmospheric absorption keeps space telescopes essential."
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer. Takahashi grants that adaptive optics \"have dramatically sharpened ground-based visible-light imagery\" but stresses that the atmosphere absorbs far-ultraviolet and much mid-infrared light, \"making space-based observatories irreplaceable,\" so he would agree in part with Delgado while insisting space telescopes remain essential. Choice A is incorrect. Takahashi explicitly acknowledges that adaptive optics \"have dramatically sharpened\" visible-light imagery, so he would not claim they distort it. Choice B is incorrect. Takahashi says the atmosphere absorbs far-ultraviolet light \"before it ever reaches a mountaintop mirror,\" implying that no ground site solves the problem, and he never proposes relocating observatories. Choice C is incorrect. Takahashi does not address cost; his point concerns which kinds of light reach the ground.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-04",
+     "number": 4,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Command of Evidence: Textual",
+     "passage": "In the short story “The Salt Pan Surveyor,” a cartographer spends a dry season mapping shallow evaporation ponds along an arid coast. Literary critic Claire Beaumont argues that the story portrays the cartographer’s precise measurements not as cold detachment from the landscape, but as an attentive form of devotion that reveals subtle beauty others overlook.",
+     "prompt": "Which quotation from “The Salt Pan Surveyor” most effectively illustrates Beaumont’s claim?",
+     "choices": {
+      "A": "“She folded the finished survey map into its canvas tube without looking back at the shoreline, eager for the cooler air of the inland rail station.”",
+      "B": "“She checked each reading twice and recorded the results in a waterproof ledger before moving to the next pond.”",
+      "C": "“She logged every millimeter of brine crust carefully, noticing noon light turn the rims pale violet where others saw only glare.”",
+      "D": "“By Thursday the tripod warped in the heat, forcing her to request stakes from the depot.”"
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer. The quotation joins painstaking measurement (\"logged every millimeter of brine crust carefully\") with attentive noticing of beauty others miss (\"pale violet where others saw only glare\"), exactly the devotion Beaumont describes. Choice D is incorrect. This quotation describes a practical equipment problem with the tripod and shows neither devotion to the landscape nor any overlooked beauty. Choice A is incorrect. Leaving \"without looking back at the shoreline\" and being \"eager\" to depart suggests detachment from the landscape, the opposite of the devotion Beaumont describes. Choice B is incorrect. This shows care with measurements but not any attention to the landscape's beauty.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-05",
+     "number": 5,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Command of Evidence: Quantitative",
+     "passage": "Marine biologists studying kelp-forest recovery after a marine heatwave tracked sea urchin density and young kelp blade density across four annual surveys at a coastal reserve where predatory sea stars had recently returned. The biologists hypothesized that kelp recovery would lag behind predator return by one year: urchin populations would decline sharply between Year 1 and Year 2, whereas kelp blade density would remain minimal until Year 3 once grazing pressure stayed below 4 urchins per square meter.",
+     "prompt": "Which choice most effectively uses data from the graph to support the biologists’ hypothesis?",
+     "choices": {
+      "A": "In Year 1, sea urchin density stood at 14 per square meter compared with 2 kelp blades/m², proving kelp cannot survive whenever more than 10 urchins occupy a square meter.",
+      "B": "Urchins fell from 14 to 5/m² by Year 2 while kelp stayed at 2–4 blades/m², surging to 26 in Year 3 once urchins hit 3/m².",
+      "C": "Young kelp blade density rose steadily from 2 blades/m² in Year 1 to 34 blades/m² in Year 4, demonstrating that kelp forests recovered immediately once sea stars returned.",
+      "D": "Between Years 3 and 4, urchins fell by just 1/m², suggesting sea stars stopped eating them."
+     },
+     "answer": "B",
+     "figure": "<svg viewBox=\"0 0 360 280\" role=\"img\" aria-label=\"Urchin Grazing vs. Young Kelp Recovery. Sea urchins (per m²): Year 1 14, Year 2 5, Year 3 3, Year 4 2; Young kelp (blades/m²): Year 1 2, Year 2 4, Year 3 26, Year 4 34\" style=\"max-width:400px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit\"><line x1=\"56\" y1=\"234.0\" x2=\"346\" y2=\"234.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"50.0\" y=\"237.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">0</text><line x1=\"56\" y1=\"184.0\" x2=\"346\" y2=\"184.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"50.0\" y=\"187.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">10</text><line x1=\"56\" y1=\"134.0\" x2=\"346\" y2=\"134.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"50.0\" y=\"137.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">20</text><line x1=\"56\" y1=\"84.0\" x2=\"346\" y2=\"84.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"50.0\" y=\"87.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">30</text><line x1=\"56\" y1=\"34.0\" x2=\"346\" y2=\"34.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"50.0\" y=\"37.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">40</text><polyline points=\"92.2,164.0 164.8,209.0 237.2,219.0 309.8,224.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" /><circle cx=\"92.2\" cy=\"164.0\" r=\"3.5\" fill=\"currentColor\"/><circle cx=\"164.8\" cy=\"209.0\" r=\"3.5\" fill=\"currentColor\"/><circle cx=\"237.2\" cy=\"219.0\" r=\"3.5\" fill=\"currentColor\"/><circle cx=\"309.8\" cy=\"224.0\" r=\"3.5\" fill=\"currentColor\"/><polyline points=\"92.2,224.0 164.8,214.0 237.2,104.0 309.8,64.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><rect x=\"88.8\" y=\"220.5\" width=\"7\" height=\"7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"161.2\" y=\"210.5\" width=\"7\" height=\"7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"233.8\" y=\"100.5\" width=\"7\" height=\"7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"306.2\" y=\"60.5\" width=\"7\" height=\"7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"60\" y1=\"14\" x2=\"82\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"1.8\" /><text x=\"87.0\" y=\"18.0\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\">Sea urchins (per m²)</text><line x1=\"210\" y1=\"14\" x2=\"232\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><text x=\"237.0\" y=\"18.0\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\">Young kelp (blades/m²)</text><text x=\"92.2\" y=\"249.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">Year 1</text><text x=\"164.8\" y=\"249.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">Year 2</text><text x=\"237.2\" y=\"249.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">Year 3</text><text x=\"309.8\" y=\"249.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">Year 4</text><line x1=\"56\" y1=\"234\" x2=\"346\" y2=\"234\" stroke=\"currentColor\" stroke-width=\"1.3\"/><line x1=\"56\" y1=\"34\" x2=\"56\" y2=\"234\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text transform=\"translate(13 134.0) rotate(-90)\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Count per m²</text></svg>",
+     "explanation": "Choice B is the best answer. The hypothesis predicts a sharp urchin drop from Year 1 to Year 2, minimal kelp until Year 3, and kelp recovery once urchins stay below 4 per square meter; the graph shows urchins falling from 14 to 5, kelp holding at 2 to 4 blades, and kelp jumping to 26 in Year 3 when urchins reach 3. Choice A is incorrect. This choice uses only Year 1 data and draws a sweeping conclusion about a 10-urchin threshold that the hypothesis never mentions, so it says nothing about the predicted one-year lag. Choice C is incorrect. Kelp did not recover immediately (it stayed at 2 to 4 blades through Year 2 before surging), so this claim contradicts both the graph and the hypothesis's predicted lag. Choice D is incorrect. The small urchin decline between Years 3 and 4 does not address the predicted Year 1 to Year 2 drop or the delayed kelp recovery, and nothing in the data shows sea stars stopped eating urchins.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-06",
+     "number": 6,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Inferences",
+     "passage": "A team compared two groups of young birds learning to obtain food from a container. One group watched an adult bird open the container, while the other group saw the container opened automatically. The container required a small door to be slid sideways before the food became accessible. Birds in both groups opened it more quickly than birds that had seen no demonstration. The result suggests that ______.",
+     "prompt": "Which choice most logically completes the text?",
+     "choices": {
+      "A": "young birds learn more effectively from adults than from automatic demonstrations.",
+      "B": "seeing the container open can assist learning even without an adult demonstrator.",
+      "C": "the automatic device provided the birds with a larger amount of food.",
+      "D": "birds that have not seen a demonstration are unable to open the container."
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer. Both kinds of demonstration improve performance. Choice D is incorrect. They opened it more slowly, not necessarily unsuccessfully. Choice A is incorrect. The groups both benefit; no relative advantage is given. Choice C is incorrect. Food quantities are not reported.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-07",
+     "number": 7,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Boundaries",
+     "passage": "Every winter, thousands of monarch butterflies cluster tightly on oyamel fir branches high in central Mexico’s Sierra Madre ______ this dense blanket of wings shields the colony from freezing night winds.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "mountains.",
+      "B": "mountains,",
+      "C": "mountains; while",
+      "D": "mountains"
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer. Both \"Every winter, thousands of monarch butterflies cluster tightly... Sierra Madre mountains\" and \"this dense blanket of wings shields the colony from freezing night winds\" are independent clauses, so a period correctly separates them into two sentences. Choice D is incorrect. Joining two independent clauses with no punctuation or conjunction creates a run-on (fused) sentence. Choice C is incorrect. Adding \"while\" turns the second clause into a dependent clause, and a semicolon cannot be followed by a dependent clause, which leaves a fragment after the semicolon. Choice B is incorrect. Joining two independent clauses with only a comma creates a comma splice.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-08",
+     "number": 8,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Boundaries",
+     "passage": "The classroom contains two models of the same ______ one made from wood and one made from card. Both reproduce the same arrangement of supporting columns, although the materials differ in thickness. Students use the models to compare how the materials respond to pressure.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "building:",
+      "B": "building and",
+      "C": "building;",
+      "D": "building's"
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer. A colon introduces an explanation of the two models. Choice D is incorrect. The possessive has no following possessed noun. Choice C is incorrect. The following phrase is not a complete sentence. Choice B is incorrect. The conjunction improperly coordinates an explanatory phrase with building.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-09",
+     "number": 9,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Form, Structure, and Sense",
+     "passage": "Although the collection of nineteenth-century maritime charts stored in the Lisbon archive ______ severely water-damaged after a basement flood in 1967, paper conservators recently stabilized nearly all forty-two sheets using Japanese mulberry tissue.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "have been",
+      "B": "are",
+      "C": "was",
+      "D": "were"
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer. The subject of the dependent clause is the singular noun \"collection\" (\"of nineteenth-century maritime charts\" is a modifying phrase), and the event happened in 1967, so the singular past-tense \"was\" is correct. Choice D is incorrect. The plural verb \"were\" agrees with \"charts\" rather than with the true singular subject \"collection,\" creating a subject-verb disagreement. Choice B is incorrect. The plural present-tense \"are\" disagrees with the singular subject \"collection\" and also clashes with the past event \"after a basement flood in 1967.\" Choice A is incorrect. The plural \"have been\" disagrees with the singular subject \"collection,\" and the present perfect does not fit damage tied to a specific past date, 1967.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-10",
+     "number": 10,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Form, Structure, and Sense",
+     "passage": "The museum has a collection of early cameras. The cameras were designed for photographers who sometimes needed different lenses for distant or nearby subjects. Several of the cameras ______ fitted with lenses that could be removed, allowing photographers to replace a damaged lens without replacing the entire device.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "is",
+      "B": "are",
+      "C": "was",
+      "D": "has been"
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer. Several takes a plural verb. Choice D is incorrect. The auxiliary has is singular. Choice C is incorrect. The singular verb does not agree with several. Choice A is incorrect. Several is plural.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-11",
+     "number": 11,
+     "type": "mc",
+     "domain": "Expression of Ideas",
+     "skill": "Transitions",
+     "passage": "A researcher investigating a historic theater discovered that its balcony had been added several years after the building opened. The original plans depict seats arranged on a single level. ______ photographs from the later period show a second level supported by a row of columns that did not exist in the earlier design.",
+     "prompt": "Which choice completes the text with the most logical transition?",
+     "choices": {
+      "A": "In summary,",
+      "B": "In particular,",
+      "C": "For this reason,",
+      "D": "By contrast,"
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer because “By contrast,” fits the context. The photographs are contrasted with the original plans. Choice A is incorrect. The later images add new information rather than summarize. Choice B is incorrect. The later balcony is a contrast, not a detail of the single-level plans. Choice C is incorrect. The single-level plans are not the cause of the photographic depiction.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-12",
+     "number": 12,
+     "type": "mc",
+     "domain": "Expression of Ideas",
+     "skill": "Rhetorical Synthesis",
+     "passage": "While researching renewable energy storage, a student has taken the following notes:\n• Pumped-storage hydropower accounts for over 90% of utility-scale electricity storage worldwide.\n• During periods of surplus electricity, pumps push water uphill from a lower reservoir into an upper reservoir.\n• When electricity demand spikes, water flows back downhill through turbines to generate power within minutes.\n• Unlike lithium-ion battery farms, pumped-storage facilities require steep mountainous terrain and large water supplies.",
+     "prompt": "The student wants to explain how pumped-storage hydropower works while also noting a geographic constraint on where it can be built. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+     "choices": {
+      "A": "Accounting for over 90% of utility-scale electricity storage worldwide, pumped-storage hydropower responds to sudden spikes in electricity demand within minutes.",
+      "B": "Pumped-storage hydropower, which requires steep terrain and large water supplies, accounts for over 90% of utility-scale electricity storage worldwide.",
+      "C": "Unlike battery farms, pumped storage supplies over 90% of global grid storage.",
+      "D": "Pumped-storage hydropower pumps surplus water uphill and releases it through turbines at peak demand, though it needs steep terrain and ample water."
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer. The sentence explains how the system works (it \"pumps surplus water uphill and releases it through turbines at peak demand\") and notes the geographic constraint that it \"needs steep terrain and ample water,\" fulfilling both parts of the goal. Choice A is incorrect. This sentence gives the technology's market share and response time but never explains the pumping mechanism or mentions any geographic constraint. Choice C is incorrect. This sentence only compares pumped storage with battery farms in terms of market share; it neither explains how the technology works nor names the terrain and water requirements. Choice B is incorrect. It notes the geographic constraint but does not explain how pumped storage works.",
+     "difficulty": "medium"
+    }
+   ]
+  },
+  {
+   "section": "math",
+   "module": 1,
+   "minutes": 16,
+   "questions": [
+    {
+     "id": "math-01",
+     "number": 1,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear functions",
+     "prompt": "The function <i>P</i>(<i>t</i>) = 450(1.08)<sup><i>t</i></sup> models the estimated number of nesting ospreys in a coastal estuary <i>t</i> years after 2015. Which statement is the best interpretation of the number 1.08 in this model?",
+     "choices": {
+      "A": "The estimated number of nesting ospreys increases by 8% each year.",
+      "B": "There were 108 nesting ospreys in the estuary in 2015.",
+      "C": "The estimated number of nesting ospreys increases by 108 birds each year.",
+      "D": "The estimated number of nesting ospreys increases by 1.08% each year."
+     },
+     "answer": "A",
+     "explanation": "Choice A is correct. In an exponential model <i>P</i>(<i>t</i>) = <i>P</i><sub>0</sub>(1 + <i>r</i>)<sup><i>t</i></sup>, the base 1.08 = 1 + 0.08 indicates an annual increase of 8%. Choice D forgets to subtract 1 before converting the growth factor to a percentage. Choice B confuses the growth factor 1.08 with the initial value 450. Choice C confuses an exponential growth factor with a constant linear addition.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "math-02",
+     "number": 2,
+     "type": "mc",
+     "domain": "Algebra",
+     "skill": "Linear equations in one variable",
+     "prompt": "An automatic instrument makes 42 measurements in 6 minutes. It works at the same rate throughout a 95-minute period but is switched off for 11 minutes during that period. How many measurements does it make?",
+     "choices": {
+      "A": "77",
+      "B": "511",
+      "C": "588",
+      "D": "665"
+     },
+     "answer": "C",
+     "explanation": "Choice C is correct. Rate=42/6=7 measurements per minute. Active time=95−11=84 minutes. 7·84=588. Choice A computes the measurements omitted during the 11 minutes off. Choice B subtracts the 11-minute interruption twice: 7(95−22)=511. Choice D multiplies by the full 95 minutes.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "math-03",
+     "number": 3,
+     "type": "mc",
+     "domain": "Algebra",
+     "skill": "Systems of two linear equations in two variables",
+     "prompt": "A community theater sold 35 tickets to a matinee performance. Adult tickets cost $12 each and student tickets cost $7 each. If total ticket sales were $345, how many adult tickets were sold?",
+     "choices": {
+      "A": "28",
+      "B": "23",
+      "C": "20",
+      "D": "25"
+     },
+     "answer": "C",
+     "explanation": "Choice C is correct. Let <i>a</i> be adult tickets and <i>s</i> = 35 − <i>a</i> be student tickets. Then 12<i>a</i> + 7(35 − <i>a</i>) = 345 ⇒ 5<i>a</i> + 245 = 345 ⇒ 5<i>a</i> = 100 ⇒ <i>a</i> = 20. Choice B yields $360 in total sales instead of $345. Choice D yields $370 in total sales instead of $345. Choice A divides $345 by $12 without accounting for student tickets.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "math-04",
+     "number": 4,
+     "type": "mc",
+     "domain": "Algebra",
+     "skill": "Linear inequalities in one or two variables",
+     "prompt": "A cabinet can hold at most 118 kilograms. It already contains equipment weighing 43 kilograms. Boxes weighing 9 kilograms each are added. What is the greatest number of boxes that can be added?",
+     "choices": {
+      "A": "13",
+      "B": "8",
+      "C": "4",
+      "D": "9"
+     },
+     "answer": "B",
+     "explanation": "Choice B is correct. The remaining capacity is 75 kg; floor(75/9)=8. Choice A divides the full capacity by 9, ignoring equipment. Choice D rounds 75/9 upward despite the capacity restriction. Choice C divides the existing equipment weight by 9.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "math-05",
+     "number": 5,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+     "prompt": "The equation (x−3)²=25 has two real solutions. What is the sum of those two solutions?",
+     "choices": {
+      "A": "−2",
+      "B": "10",
+      "C": "8",
+      "D": "6"
+     },
+     "answer": "D",
+     "explanation": "Choice D is correct. The solutions are 3+5 and 3−5, whose sum is 6. Choice A reports the smaller solution. Choice B reports the difference between solutions. Choice C reports the larger solution.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "math-06",
+     "number": 6,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear functions",
+     "prompt": "A quadratic function f(x)=(x−p)(x+9) has y-intercept −54. What is the sum of its two zeros?",
+     "choices": {
+      "A": "−3",
+      "B": "3",
+      "C": "−15",
+      "D": "15"
+     },
+     "answer": "A",
+     "explanation": "Choice A is correct. f(0)=−9p=−54, so p=6. The zeros are 6 and −9; sum −3. Choice C uses −p as the first zero as well as −9. Choice D adds the magnitudes of the two zeros. Choice B reverses the sign of the sum.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "math-07",
+     "number": 7,
+     "type": "mc",
+     "domain": "Problem-Solving and Data Analysis",
+     "skill": "Percentages",
+     "prompt": "A winter coat’s original price was reduced by 20% during a clearance sale. After a 10% sales tax was applied to the discounted price, a customer paid $132. What was the coat’s original price, in dollars?",
+     "choices": {
+      "A": "145",
+      "B": "120",
+      "C": "138",
+      "D": "150"
+     },
+     "answer": "D",
+     "explanation": "Choice D is correct. Let <i>p</i> be the original price. A 20% discount multiplies by 0.80, and a 10% tax multiplies by 1.10. Thus (0.80)(1.10)<i>p</i> = 0.88<i>p</i> = 132, so <i>p</i> = 132 / 0.88 = 150. Choice B divides $132 by 1.10 without reversing the 20% discount. Choice C adds 10% instead of reversing the compounded discount and tax. Choice A applies a single net 10% adjustment improperly.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "math-08",
+     "number": 8,
+     "type": "mc",
+     "domain": "Geometry and Trigonometry",
+     "skill": "Circles",
+     "prompt": "In the <i>xy</i>-plane, a circle is defined by the equation <i>x</i><sup>2</sup> + <i>y</i><sup>2</sup> − 8<i>x</i> + 6<i>y</i> = 24. What is the length of the circle’s diameter?",
+     "choices": {
+      "A": "10",
+      "B": "14",
+      "C": "49",
+      "D": "7"
+     },
+     "answer": "B",
+     "explanation": "Choice B is correct. Complete the square for both variables: (<i>x</i><sup>2</sup> − 8<i>x</i> + 16) + (<i>y</i><sup>2</sup> + 6<i>y</i> + 9) = 24 + 16 + 9 = 49, or (<i>x</i> − 4)<sup>2</sup> + (<i>y</i> + 3)<sup>2</sup> = 7<sup>2</sup>. Thus the radius is 7 and the diameter is 2(7) = 14. Choice D gives the radius rather than the diameter. Choice A estimates the radius inaccurately. Choice C gives <i>r</i><sup>2</sup> rather than 2<i>r</i>.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "math-09",
+     "number": 9,
+     "type": "spr",
+     "domain": "Algebra",
+     "skill": "Linear functions",
+     "prompt": "A technician mixes two liquids. Liquid A contains 12 grams of dissolved material per liter and liquid B contains 28 grams per liter. The mixture contains 20 liters and 368 grams of dissolved material. How many liters of liquid B are used?",
+     "answer": [
+      "8"
+     ],
+     "explanation": "The correct answer is 8. Starting with 20 liters of A would yield 240 grams. Each liter switched to B adds 16 grams, so 128/16=8.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "math-10",
+     "number": 10,
+     "type": "spr",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+     "prompt": "In the equation 2<i>x</i><sup>2</sup> − 12<i>x</i> + <i>c</i> = 0, <i>c</i> is a constant. If the equation has no real solutions, what is the least possible integer value of <i>c</i>?",
+     "answer": [
+      "19"
+     ],
+     "explanation": "The correct answer is 19. A quadratic equation has no real solutions when its discriminant <i>b</i><sup>2</sup> − 4<i>ac</i> < 0. Here (−12)<sup>2</sup> − 4(2)(<i>c</i>) < 0 ⇒ 144 − 8<i>c</i> < 0 ⇒ <i>c</i> > 18. The least integer strictly greater than 18 is 19.",
+     "difficulty": "medium"
+    }
+   ]
+  }
+ ]
+}

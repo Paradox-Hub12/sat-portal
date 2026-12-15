@@ -1,0 +1,404 @@
+{
+ "id": "mini-medium-1",
+ "title": "Medium Mini Test 1",
+ "mini": true,
+ "level": "medium",
+ "note": "All questions are original. They were first drafted with an AI writing tool and then checked, corrected, and partly rewritten for SAT Portal. Some passages describe hypothetical studies; data labeled hypothetical are invented for practice.",
+ "modules": [
+  {
+   "section": "rw",
+   "module": 1,
+   "minutes": 14,
+   "questions": [
+    {
+     "id": "rw-01",
+     "number": 1,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Words in Context",
+     "passage": "An art critic observes that a series of paintings of the same kitchen differs substantially in its depiction of light and color but barely at all in its arrangement of furniture. By keeping the composition stable, the artist makes small differences in illumination particularly noticeable. The repetition, the critic argues, serves to ______ the variations rather than diminish their effect.",
+     "prompt": "Which choice completes the text with the most logical and precise word?",
+     "choices": {
+      "A": "reconcile",
+      "B": "accentuate",
+      "C": "reproduce",
+      "D": "complicate"
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer because “accentuate” fits the context. “Accentuate” means make more noticeable; the stable arrangement emphasizes changes in illumination. Choice A is incorrect. Would mean resolving incompatibility between variations rather than emphasizing them. Choice D is incorrect. Would imply adding complexity to the variations, not highlighting their effect. Choice C is incorrect. Would mean copying the lighting variations rather than making them noticeable.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-02",
+     "number": 2,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Text Structure and Purpose",
+     "passage": "The following text is adapted from Mark Twain’s 1883 memoir <i>Life on the Mississippi</i>. The narrator recalls his apprenticeship learning to pilot steamboats along the river.\n\nThe face of the water, in time, became a wonderful book—a book that was a dead language to the uneducated passenger, but which told its mind to me without reserve, delivering its most cherished secrets as clearly as if it uttered them with a voice. <u>And it was not a book to be read once and thrown aside, for it had a new story to tell every day.</u>",
+     "prompt": "Which choice best describes the function of the underlined sentence in the text as a whole?",
+     "choices": {
+      "A": "It concedes that the narrator's comparison of the river to a book has limits.",
+      "B": "It suggests that the river became harder to read as the narrator gained experience.",
+      "C": "It contrasts the narrator's view of the river with the view of the uneducated passenger.",
+      "D": "It emphasizes that reading the river required continual attention because conditions changed daily."
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer. The underlined sentence extends the comparison of the river to a book by saying it \"had a new story to tell every day.\" This emphasizes that the river kept changing, so reading it took continual attention. Choice B is incorrect. The sentence says the river had a new story each day, not that it grew harder to read. Choice C is incorrect. The contrast with the passenger is made in the first sentence, not the underlined one. Choice A is incorrect. The sentence extends the book comparison rather than limiting it.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-03",
+     "number": 3,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Cross-Text Connections",
+     "passage": "Text 1\n A city museum curator argues that displaying tools beside products made with them helps visitors understand how familiar objects were manufactured. A finished object often conceals the operations that gave it its shape.\n\nText 2\n An exhibit designer argues that showing a tool is helpful but that a short demonstration is often necessary for visitors to understand how the tool was actually used.",
+     "prompt": "How would the author of Text 2 most likely respond to Text 1?",
+     "choices": {
+      "A": "By rejecting the idea that tools should be displayed beside finished products.",
+      "B": "By agreeing that tools are useful exhibits while arguing that they rarely need further explanation.",
+      "C": "By claiming that finished objects show visitors how they were made more clearly than tools do.",
+      "D": "By agreeing that tools are useful exhibits and recommending demonstrations of how they operate."
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer. Text 2 agrees with the usefulness of tools and adds demonstrations. Choice A is incorrect. the designer says showing a tool is helpful, so the designer does not reject displaying tools. Choice B is incorrect. the designer says a demonstration is often necessary, so the tools do need more explanation. Choice C is incorrect. Text 1 says finished objects conceal how they were made, and Text 2 never disputes this.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-04",
+     "number": 4,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Command of Evidence: Quantitative",
+     "passage": "To evaluate whether replacing smooth asphalt with porous permeable pavement reduces street-level stormwater runoff, civil engineers monitored four matched parking-lot sections during heavy spring rainstorms. They predicted that although porous pavement would capture more rainfall than asphalt at every storm intensity, the reduction in surface runoff would be proportionally greatest during lighter storms, before the underlying gravel bed approached saturation in heavier downpours.",
+     "prompt": "Which choice most effectively uses data from the graph to support the engineers’ prediction?",
+     "choices": {
+      "A": "Porous pavement runoff rose from 2 mm/hr during a 15 mm/hr storm to 28 mm/hr during a 60 mm/hr storm, showing permeable beds lose all drainage capacity.",
+      "B": "At 30 mm/hr, smooth asphalt generated 23 mm/hr of runoff compared with 7 mm/hr on porous pavement, a smaller absolute gap than observed during the 60 mm/hr downpour.",
+      "C": "Porous pavement cut runoff at every intensity, dropping it 80% at 15 mm/hr (10 to 2) versus 42% at 60 mm/hr (48 to 28).",
+      "D": "During a 60 mm/hr storm, asphalt produced 48 mm/hr of runoff, nearly five times its 15 mm/hr level."
+     },
+     "answer": "C",
+     "figure": "<svg viewBox=\"0 0 360 270\" role=\"img\" aria-label=\"Surface Runoff by Rainfall Intensity. Smooth asphalt: 15 mm/hr 10, 30 mm/hr 23, 45 mm/hr 36, 60 mm/hr 48; Porous pavement: 15 mm/hr 2, 30 mm/hr 7, 45 mm/hr 16, 60 mm/hr 28\" style=\"max-width:400px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit\"><line x1=\"52\" y1=\"224.0\" x2=\"346\" y2=\"224.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46\" y=\"227.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">0</text><line x1=\"52\" y1=\"188.7\" x2=\"346\" y2=\"188.7\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46\" y=\"192.2\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">10</text><line x1=\"52\" y1=\"153.5\" x2=\"346\" y2=\"153.5\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46\" y=\"157.0\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">20</text><line x1=\"52\" y1=\"118.2\" x2=\"346\" y2=\"118.2\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46\" y=\"121.7\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">30</text><line x1=\"52\" y1=\"82.9\" x2=\"346\" y2=\"82.9\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46\" y=\"86.4\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">40</text><line x1=\"52\" y1=\"47.6\" x2=\"346\" y2=\"47.6\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46\" y=\"51.1\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">50</text><rect x=\"63.0\" y=\"188.7\" width=\"23.7\" height=\"35.3\" fill=\"currentColor\" fill-opacity=\".15\" stroke=\"currentColor\"/><rect x=\"88.8\" y=\"216.9\" width=\"23.7\" height=\"7.1\" fill=\"currentColor\" fill-opacity=\".6\" stroke=\"currentColor\"/><text x=\"88.8\" y=\"239\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">15 mm/hr</text><rect x=\"136.5\" y=\"142.9\" width=\"23.7\" height=\"81.1\" fill=\"currentColor\" fill-opacity=\".15\" stroke=\"currentColor\"/><rect x=\"162.2\" y=\"199.3\" width=\"23.7\" height=\"24.7\" fill=\"currentColor\" fill-opacity=\".6\" stroke=\"currentColor\"/><text x=\"162.2\" y=\"239\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">30 mm/hr</text><rect x=\"210.0\" y=\"97.0\" width=\"23.7\" height=\"127.0\" fill=\"currentColor\" fill-opacity=\".15\" stroke=\"currentColor\"/><rect x=\"235.8\" y=\"167.6\" width=\"23.7\" height=\"56.4\" fill=\"currentColor\" fill-opacity=\".6\" stroke=\"currentColor\"/><text x=\"235.8\" y=\"239\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">45 mm/hr</text><rect x=\"283.5\" y=\"54.7\" width=\"23.7\" height=\"169.3\" fill=\"currentColor\" fill-opacity=\".15\" stroke=\"currentColor\"/><rect x=\"309.2\" y=\"125.2\" width=\"23.7\" height=\"98.8\" fill=\"currentColor\" fill-opacity=\".6\" stroke=\"currentColor\"/><text x=\"309.2\" y=\"239\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">60 mm/hr</text><rect x=\"60\" y=\"8\" width=\"12\" height=\"12\" fill=\"currentColor\" fill-opacity=\".15\" stroke=\"currentColor\"/><text x=\"77\" y=\"18\" font-size=\"11\" fill=\"currentColor\">Smooth asphalt</text><rect x=\"181\" y=\"8\" width=\"12\" height=\"12\" fill=\"currentColor\" fill-opacity=\".6\" stroke=\"currentColor\"/><text x=\"198\" y=\"18\" font-size=\"11\" fill=\"currentColor\">Porous pavement</text><line x1=\"52\" y1=\"224\" x2=\"346\" y2=\"224\" stroke=\"currentColor\" stroke-width=\"1.3\"/><line x1=\"52\" y1=\"30\" x2=\"52\" y2=\"224\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"199.0\" y=\"264\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\"></text><text transform=\"translate(13 127.0) rotate(-90)\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Surface runoff (mm/hr)</text></svg>",
+     "explanation": "Choice C is the best answer. The engineers predicted lower runoff on porous pavement at every intensity, with the proportional reduction greater in lighter storms than in extreme ones. The graph shows lower porous-pavement runoff at all four intensities and a cut of 80% at 15 mm/hr (10 to 2) compared with about 42% at 60 mm/hr (48 to 28). Choice B is incorrect. Comparing absolute gaps at 30 and 60 mm/hr does not address the proportional reduction that the prediction concerns, and a larger absolute gap at 60 mm/hr could seem to cut against the prediction. Choice A is incorrect. Porous pavement still produced far less runoff than asphalt at 60 mm/hr (28 vs. 48), so the claim that it loses all drainage capacity contradicts the data, and the choice never compares it with asphalt. Choice D is incorrect. This choice describes asphalt alone and never compares it with porous pavement, so it cannot show how much porous pavement reduced runoff.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "rw-05",
+     "number": 5,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Inferences",
+     "passage": "A team studied how a layer of sand affected the cooling of ceramic tiles. Tiles covered by sand cooled more slowly in a windy outdoor location than uncovered tiles. In a sheltered location, covered and uncovered tiles cooled at similar rates. The team noted that the sand might have reduced the effect of wind rather than substantially changing the tiles themselves. Thus ______.",
+     "prompt": "Which choice most logically completes the text?",
+     "choices": {
+      "A": "the tiles with sand probably had a different composition from the uncovered tiles.",
+      "B": "the observed cooling difference may depend on exposure to moving air.",
+      "C": "the sand increased the cooling rate in the sheltered location.",
+      "D": "the amount of sand is sufficient to predict cooling in either location."
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer. The difference appeared in wind but not shelter. Choice C is incorrect. Rates were similar there. Choice D is incorrect. The location conditions mattered. Choice A is incorrect. Composition differences are not given.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-06",
+     "number": 6,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Boundaries",
+     "passage": "Built in 1889 as the entrance arch for the Paris World’s Fair, the Eiffel Tower was originally scheduled to be dismantled after twenty ______ its height made it an ideal mast for early radio telegraphy, French military engineers argued successfully to keep the iron lattice standing.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "years, since",
+      "B": "years, because",
+      "C": "years because",
+      "D": "years. Because"
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer. \"The Eiffel Tower was originally scheduled to be dismantled after twenty years\" is a complete sentence, and \"Because its height made it an ideal mast ..., French military engineers argued successfully ...\" is a second complete sentence that begins with a subordinate clause. A period correctly separates the two sentences. Choice A is incorrect. Attaching \"since its height made it an ideal mast...\" to the first clause and then adding \"French military engineers argued...\" after only a comma creates a comma splice. Choice C is incorrect. With no punctuation before \"because,\" the subordinate clause attaches to the first sentence, and the independent clause about French military engineers follows only a comma, creating a run-on (comma splice). Choice B is incorrect. The comma before \"because\" still leaves the independent clause \"French military engineers argued successfully...\" joined to the first sentence by only a comma, creating a comma splice.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "rw-07",
+     "number": 7,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Boundaries",
+     "passage": "Marie Tharp—the oceanographic cartographer whose hand-drawn maps revealed the 40,000-mile Mid-Ocean ______ provided crucial visual evidence that helped confirm the theory of plate tectonics.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "Ridge,",
+      "B": "Ridge:",
+      "C": "Ridge—",
+      "D": "Ridge;"
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer. The phrase describing Tharp begins with an em dash after \"Marie Tharp,\" so it must close with a matching em dash before the main verb \"provided.\" Matching dashes correctly set off the interrupting phrase. Choice A is incorrect. A comma cannot close a phrase that was opened with an em dash; paired punctuation must match. Choice B is incorrect. A colon cannot close a phrase opened with a dash, and it wrongly separates the subject \"Marie Tharp\" from its verb \"provided.\" Choice D is incorrect. A semicolon must join two independent clauses, but here it would separate the subject \"Marie Tharp\" from its verb \"provided.\"",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-08",
+     "number": 8,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Boundaries",
+     "passage": "A natural history exhibit includes a model of the skeleton of a small prehistoric ______ the model was constructed from measurements of several fossils found at different sites. The exhibit also explains how researchers can use incomplete remains to estimate the shape of a whole skeleton.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "mammal;",
+      "B": "mammal,",
+      "C": "mammal",
+      "D": "mammal and;"
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer. The semicolon separates two independent clauses. Choice B is incorrect. The comma produces a comma splice. Choice D is incorrect. A semicolon cannot follow the conjunction in that position. Choice C is incorrect. The clauses need a boundary.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-09",
+     "number": 9,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Boundaries",
+     "passage": "The catalog lists the three colors in which the new drawing pencil is ______ charcoal gray, dark blue, and deep green. Each of the colors is sold individually, as well as in a set of three pencils packaged with a small sharpener and eraser.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "available:",
+      "B": "available;",
+      "C": "available",
+      "D": "available."
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer. A colon introduces the list after an independent clause. Choice B is incorrect. The list is not an independent clause following a semicolon. Choice D is incorrect. A period would leave a fragment. Choice C is incorrect. The list requires a boundary after available.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-10",
+     "number": 10,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Form, Structure, and Sense",
+     "passage": "When the museum opened its renovated textile wing last October, curators displayed a woven silk tapestry that artisans in Lyon ______ nearly two centuries earlier.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "are completing",
+      "B": "will complete",
+      "C": "had completed",
+      "D": "complete"
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer. The tapestry was completed nearly two centuries before the past-tense museum opening (\"last October\"). The past perfect \"had completed\" correctly marks an action finished before another past event. Choice A is incorrect. The present progressive \"are completing\" says the artisans are still working on the tapestry now, which conflicts with its completion \"nearly two centuries earlier.\" Choice B is incorrect. The future tense \"will complete\" is illogical for work done \"nearly two centuries earlier.\" Choice D is incorrect. The present tense \"complete\" does not fit an action finished two centuries before a past event.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-11",
+     "number": 11,
+     "type": "mc",
+     "domain": "Expression of Ideas",
+     "skill": "Transitions",
+     "passage": "On paper, replacing single-use glass bottles with lighter aluminum cans appears straightforward because aluminum requires far less fuel to ship by truck. ______, smelting virgin aluminum ore consumes vast amounts of electricity, so the environmental advantage holds consistently only when cans are manufactured from recycled scrap.",
+     "prompt": "Which choice completes the text with the most logical transition?",
+     "choices": {
+      "A": "Consequently,",
+      "B": "Correspondingly,",
+      "C": "In practice,",
+      "D": "For example,"
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer. The first sentence describes how the switch looks \"On paper\" (cans need less shipping fuel), and the next sentence gives a real-world caveat about the electricity needed to smelt virgin aluminum. \"In practice\" correctly sets real-world conditions against the theoretical advantage. Choice A is incorrect. \"Consequently\" presents the energy cost of smelting as a result of aluminum's lighter shipping weight, but the two facts are not cause and effect. Choice D is incorrect. \"For example\" introduces an illustration, but the electricity cost of smelting is a qualification of the shipping advantage, not an example of it. Choice B is incorrect. \"Correspondingly\" signals a similar or matching point, but the smelting cost works against the shipping advantage instead of matching it.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "rw-12",
+     "number": 12,
+     "type": "mc",
+     "domain": "Expression of Ideas",
+     "skill": "Rhetorical Synthesis",
+     "passage": "While researching a topic, a student has taken the following notes:\n• Researcher P. Eno examined two methods for identifying plant seeds in sediment.\n• Method K uses visible features of the seed coat.\n• Method L uses molecular traces extracted from the seed.\n• In Eno's experiment, K identified 80% of intact seeds and 30% of damaged seeds.\n• L identified 70% of intact seeds and 60% of damaged seeds.",
+     "prompt": "The student wants to explain why Method K's advantage depends on seed condition. Which choice most effectively uses relevant information from the notes?",
+     "choices": {
+      "A": "Method L identified 60% of damaged seeds, whereas Method K identified 80% of intact seeds in Eno's experiment.",
+      "B": "Method K outperformed L for intact seeds, but L outperformed K for damaged seeds.",
+      "C": "Eno found that Method K identified a greater proportion of intact seeds than it identified of damaged seeds.",
+      "D": "Methods K and L identify seeds using distinct kinds of evidence: visible features and molecular traces, respectively."
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer. The comparison is made across both methods within each condition, and reverses. Choice A is incorrect. Comparing unlike conditions does not establish how the advantage changes. Choice C is incorrect. It describes K alone, not its advantage over L. Choice D is incorrect. The techniques differ but no performance condition is described.",
+     "difficulty": "medium"
+    }
+   ]
+  },
+  {
+   "section": "math",
+   "module": 1,
+   "minutes": 16,
+   "questions": [
+    {
+     "id": "math-01",
+     "number": 1,
+     "type": "mc",
+     "domain": "Algebra",
+     "skill": "Linear inequalities in one or two variables",
+     "prompt": "A portable radio can receive signals from two channels that use different data rates. Channel P transmits 11 units of data per second and channel Q transmits 17. A total of 38 seconds is used for the two channels, and at least 500 units must be transmitted. What is the least whole number of seconds that must be devoted to channel Q?",
+     "choices": {
+      "A": "24",
+      "B": "38",
+      "C": "14",
+      "D": "13"
+     },
+     "answer": "C",
+     "explanation": "Choice C is correct. Let q be time for Q. 17q+11(38−q)≥500. Then 6q≥82, so q≥13.667; least integer 14. Choice D rounds the lower bound down even though 13 does not satisfy the requirement. Choice B uses the total duration as though all time must be assigned to Q. Choice A finds the time available for channel P when Q is used for 14 seconds.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "math-02",
+     "number": 2,
+     "type": "mc",
+     "domain": "Algebra",
+     "skill": "Linear equations in one variable",
+     "prompt": "A measuring instrument displays 17 when its actual input is 5 and displays 29 when its actual input is 11. The displayed value is a linear function of the actual input. What displayed value corresponds to actual input 0?",
+     "choices": {
+      "A": "7",
+      "B": "2",
+      "C": "12",
+      "D": "−7"
+     },
+     "answer": "A",
+     "explanation": "Choice A is correct. Slope=(29−17)/(11−5)=2. Subtract 2(5) from 17 to obtain 7. Choice D uses the negative of the intercept. Choice B reports the rate of change. Choice C reports the difference between observed displayed values.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "math-03",
+     "number": 3,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Equivalent expressions",
+     "prompt": "The equation <i>T</i> = 2<i>a</i>/(<i>b</i> + <i>c</i>) relates positive quantities <i>T</i>, <i>a</i>, <i>b</i>, and <i>c</i>. Which equation correctly expresses <i>b</i> in terms of <i>T</i>, <i>a</i>, and <i>c</i>?",
+     "choices": {
+      "A": "<i>b</i> = (2<i>a</i> + <i>cT</i>)/<i>T</i>",
+      "B": "<i>b</i> = (2<i>a</i> − <i>cT</i>)/<i>T</i>",
+      "C": "<i>b</i> = <i>T</i>/2<i>a</i> − <i>c</i>",
+      "D": "<i>b</i> = (2<i>a</i> − <i>c</i>)/<i>T</i>"
+     },
+     "answer": "B",
+     "explanation": "Choice B is correct. Multiply both sides by (<i>b</i> + <i>c</i>): <i>T</i>(<i>b</i> + <i>c</i>) = 2<i>a</i>. Divide by <i>T</i>: <i>b</i> + <i>c</i> = 2<i>a</i>/<i>T</i>. Subtract <i>c</i>: <i>b</i> = 2<i>a</i>/<i>T</i> − <i>c</i> = (2<i>a</i> − <i>cT</i>)/<i>T</i>. Choice A adds <i>c</i> instead of subtracting <i>c</i>. Choice D subtracts <i>c</i> from the numerator without multiplying by <i>T</i>. Choice C inverts the fraction 2<i>a</i>/<i>T</i>.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "math-04",
+     "number": 4,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear functions",
+     "prompt": "The function <i>f</i> is defined by <i>f</i>(<i>x</i>) = (<i>x</i> − 5)<sup>2</sup> + 12. If the function <i>g</i> is defined by <i>g</i>(<i>x</i>) = <i>f</i>(<i>x</i> + 3) − 8, for what value of <i>x</i> does <i>g</i>(<i>x</i>) reach its minimum value?",
+     "choices": {
+      "A": "5",
+      "B": "2",
+      "C": "8",
+      "D": "4"
+     },
+     "answer": "B",
+     "explanation": "Choice B is correct. Substitute <i>x</i> + 3 into <i>f</i>: <i>g</i>(<i>x</i>) = ((<i>x</i> + 3) − 5)<sup>2</sup> + 12 − 8 = (<i>x</i> − 2)<sup>2</sup> + 4. The vertex of <i>g</i> is (2, 4), so <i>g</i>(<i>x</i>) reaches its minimum at <i>x</i> = 2. Choice D gives the minimum <i>y</i>-value of <i>g</i> rather than the <i>x</i>-value. Choice A gives the <i>x</i>-coordinate of the vertex of <i>f</i> without applying the horizontal shift. Choice C shifts the vertex right by 3 units instead of left by 3 units.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "math-05",
+     "number": 5,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear functions",
+     "prompt": "A population of 640 organisms decreases by 25% each day. What is its expected size after two days?",
+     "choices": {
+      "A": "40",
+      "B": "320",
+      "C": "360",
+      "D": "480"
+     },
+     "answer": "C",
+     "explanation": "Choice C is correct. Multiply by (0.75)². Choice A retains 25% instead of 75% twice. Choice B subtracts 25% of the initial population twice. Choice D applies the decrease once.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "math-06",
+     "number": 6,
+     "type": "mc",
+     "domain": "Problem-Solving and Data Analysis",
+     "skill": "Two-variable data: models and scatterplots",
+     "prompt": "The fitted line in the scatterplot predicts y from x. What is the predicted value of y at x=6?",
+     "choices": {
+      "A": "18",
+      "B": "11",
+      "C": "32",
+      "D": "29"
+     },
+     "answer": "D",
+     "figure": "<svg role=\"img\" aria-label=\"Scatterplot; fitted line y=3x+11; observations [(1, 15), (2, 16), (3, 22), (4, 21), (5, 27), (6, 29), (7, 31), (8, 37), (9, 38)].\" viewBox=\"0 0 500 310\" style=\"max-width:460px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit;font-size:16px;fill:currentColor\"><text x=\"250\" y=\"17\" text-anchor=\"middle\" >y</text><line x1=\"75\" y1=\"30\" x2=\"75\" y2=\"230\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"250\" text-anchor=\"middle\" >0</text><line x1=\"113\" y1=\"30\" x2=\"113\" y2=\"230\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"113\" y=\"250\" text-anchor=\"middle\" >1</text><line x1=\"151\" y1=\"30\" x2=\"151\" y2=\"230\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"151\" y=\"250\" text-anchor=\"middle\" >2</text><line x1=\"189\" y1=\"30\" x2=\"189\" y2=\"230\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"189\" y=\"250\" text-anchor=\"middle\" >3</text><line x1=\"227\" y1=\"30\" x2=\"227\" y2=\"230\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"227\" y=\"250\" text-anchor=\"middle\" >4</text><line x1=\"265\" y1=\"30\" x2=\"265\" y2=\"230\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"265\" y=\"250\" text-anchor=\"middle\" >5</text><line x1=\"303\" y1=\"30\" x2=\"303\" y2=\"230\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"303\" y=\"250\" text-anchor=\"middle\" >6</text><line x1=\"341\" y1=\"30\" x2=\"341\" y2=\"230\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"341\" y=\"250\" text-anchor=\"middle\" >7</text><line x1=\"379\" y1=\"30\" x2=\"379\" y2=\"230\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"379\" y=\"250\" text-anchor=\"middle\" >8</text><line x1=\"417\" y1=\"30\" x2=\"417\" y2=\"230\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"417\" y=\"250\" text-anchor=\"middle\" >9</text><line x1=\"455\" y1=\"30\" x2=\"455\" y2=\"230\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"455\" y=\"250\" text-anchor=\"middle\" >10</text><line x1=\"75\" y1=\"230.0\" x2=\"455\" y2=\"230.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"65\" y=\"234.0\" text-anchor=\"end\" >0</text><line x1=\"75\" y1=\"190.0\" x2=\"455\" y2=\"190.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"65\" y=\"194.0\" text-anchor=\"end\" >10</text><line x1=\"75\" y1=\"150.0\" x2=\"455\" y2=\"150.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"65\" y=\"154.0\" text-anchor=\"end\" >20</text><line x1=\"75\" y1=\"110.0\" x2=\"455\" y2=\"110.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"65\" y=\"114.0\" text-anchor=\"end\" >30</text><line x1=\"75\" y1=\"70.0\" x2=\"455\" y2=\"70.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"65\" y=\"74.0\" text-anchor=\"end\" >40</text><line x1=\"75\" y1=\"30.0\" x2=\"455\" y2=\"30.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"65\" y=\"34.0\" text-anchor=\"end\" >50</text><line x1=\"75\" y1=\"30\" x2=\"75\" y2=\"230\" stroke=\"currentColor\" /><line x1=\"75\" y1=\"230\" x2=\"455\" y2=\"230\" stroke=\"currentColor\" /><text x=\"265\" y=\"280\" text-anchor=\"middle\" >x</text><line x1=\"75\" y1=\"186.0\" x2=\"455\" y2=\"66.0\" stroke=\"currentColor\" stroke-width=\"2.5\"/><circle cx=\"113\" cy=\"170.0\" r=\"4\" fill=\"currentColor\" /><circle cx=\"151\" cy=\"166.0\" r=\"4\" fill=\"currentColor\" /><circle cx=\"189\" cy=\"142.0\" r=\"4\" fill=\"currentColor\" /><circle cx=\"227\" cy=\"146.0\" r=\"4\" fill=\"currentColor\" /><circle cx=\"265\" cy=\"122.0\" r=\"4\" fill=\"currentColor\" /><circle cx=\"303\" cy=\"114.0\" r=\"4\" fill=\"currentColor\" /><circle cx=\"341\" cy=\"106.0\" r=\"4\" fill=\"currentColor\" /><circle cx=\"379\" cy=\"82.0\" r=\"4\" fill=\"currentColor\" /><circle cx=\"417\" cy=\"78.0\" r=\"4\" fill=\"currentColor\" /></svg>",
+     "explanation": "Choice D is correct. The fitted line has slope 3 and intercept 11, giving 29. Choice B reports the intercept. Choice A multiplies x by slope but omits the intercept. Choice C uses x=7 instead of x=6.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "math-07",
+     "number": 7,
+     "type": "mc",
+     "domain": "Geometry and Trigonometry",
+     "skill": "Circles",
+     "prompt": "In the circle with center <i>O</i>, the radius is 18 and the length of minor arc <i>AB</i> is 5π. What is the area of shaded sector <i>AOB</i>?",
+     "figure": "<svg viewBox=\"0 0 320 220\" role=\"img\" aria-label=\"Circle with center O. Radii OA and OB bound a shaded sector AOB.\" style=\"max-width:340px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit\"><path d=\"M160 110 L239.9 80.9 A85 85 0 0 0 189.1 30.1 Z\" fill=\"currentColor\" fill-opacity=\".25\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"160\" cy=\"110\" r=\"85\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"160\" cy=\"110\" r=\"2.5\" fill=\"currentColor\"/><text x=\"152.0\" y=\"126.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\"><tspan font-style=\"italic\">O</tspan></text><text x=\"251.9\" y=\"86.9\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\"><tspan font-style=\"italic\">B</tspan></text><text x=\"193.1\" y=\"22.1\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\"><tspan font-style=\"italic\">A</tspan></text></svg>",
+     "choices": {
+      "A": "25π",
+      "B": "15π",
+      "C": "36π",
+      "D": "45π"
+     },
+     "answer": "D",
+     "explanation": "Choice D is correct. The circle’s full circumference is 2π(18) = 36π, so minor arc <i>AB</i> is 5π / 36π = 5/36 of the circle. Multiplying by the full circle’s area π(18)<sup>2</sup> = 324π gives sector area (5/36)(324π) = 5 × 9π = 45π. Choice B divides the sector area by 3. Choice A squares 5 instead of multiplying (1/2) × radius × arc length. Choice C gives the circle’s circumference 2π(18) rather than sector area.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "math-08",
+     "number": 8,
+     "type": "spr",
+     "domain": "Algebra",
+     "skill": "Systems of two linear equations in two variables",
+     "prompt": "The solution to the system of equations below is (<i>x</i>, <i>y</i>).<br><br>3<i>x</i> + 2<i>y</i> = 26<br><i>x</i> − <i>y</i> = 2<br><br>What is the value of 5<i>x</i> + <i>y</i>?",
+     "answer": [
+      "34"
+     ],
+     "explanation": "The correct answer is 34. From the second equation, <i>x</i> = <i>y</i> + 2. Substituting into the first equation yields 3(<i>y</i> + 2) + 2<i>y</i> = 26, so 5<i>y</i> + 6 = 26 and <i>y</i> = 4. Then <i>x</i> = 6, and 5<i>x</i> + <i>y</i> = 5(6) + 4 = 34.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "math-09",
+     "number": 9,
+     "type": "spr",
+     "domain": "Algebra",
+     "skill": "Systems of two linear equations in two variables",
+     "prompt": "A table lamp and a floor lamp together cost $85. The floor lamp costs $19 more than twice the table lamp. What is the cost of the table lamp in dollars?",
+     "answer": [
+      "22"
+     ],
+     "explanation": "The correct answer is 22. If the table lamp costs t dollars, the floor lamp costs 2t + 19 dollars, so t + 2t + 19 = 85. Then 3t = 66 and t = 22.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "math-10",
+     "number": 10,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+     "prompt": "A rectangular pane is 5 centimeters longer than it is wide. A decorative frame covers a 1-centimeter strip along each side of the pane, leaving a visible rectangle of area 66 square centimeters. What is the full width of the pane, in centimeters?",
+     "choices": {
+      "A": "8",
+      "B": "6",
+      "C": "11",
+      "D": "13"
+     },
+     "answer": "A",
+     "explanation": "Choice A is correct. The visible dimensions are w−2 and w+3. Their product is 66, so (w−8)(w+9)=0 and w=8. Choice D reports the full length. Choice B reports the visible width rather than the full width. Choice C reports the visible length.",
+     "difficulty": "hard"
+    }
+   ]
+  }
+ ]
+}

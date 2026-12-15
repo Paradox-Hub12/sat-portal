@@ -1,0 +1,401 @@
+{
+ "id": "mini-easy-1",
+ "title": "Easy Mini Test 1",
+ "mini": true,
+ "level": "easy",
+ "note": "All questions are original. They were first drafted with an AI writing tool and then checked, corrected, and partly rewritten for SAT Portal. Some passages describe hypothetical studies; data labeled hypothetical are invented for practice.",
+ "modules": [
+  {
+   "section": "rw",
+   "module": 1,
+   "minutes": 14,
+   "questions": [
+    {
+     "id": "rw-01",
+     "number": 1,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Words in Context",
+     "passage": "Although nineteenth-century botanical illustrator Marianne North worked rapidly in oil paint rather than slower watercolor, her field paintings of tropical orchids and pitcher plants were anything but careless. Botanists at Kew Gardens still value her paintings because she ______ the forms and colors of plants growing in their natural settings with remarkable accuracy.",
+     "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+     "choices": {
+      "A": "exaggerated",
+      "B": "omitted",
+      "C": "disregarded",
+      "D": "captured"
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer. Botanists still value North's paintings because they show plants “with remarkable accuracy,” so “captured,” meaning accurately depicted, is the precise word. Choice A is incorrect. \"Exaggerated\" means overstated or distorted, which contradicts the \"remarkable accuracy\" that makes the paintings useful to botanists. Choice C is incorrect. \"Disregarded\" means ignored, which contradicts the claim that her paintings were \"anything but careless\" and show details accurately. Choice B is incorrect. \"Omitted\" means left out, but botanists consult the paintings precisely because those minute details are present.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "rw-02",
+     "number": 2,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Words in Context",
+     "passage": "A company that makes paper lanterns tested a new folding method. Lanterns folded using the method took up less room in their shipping boxes, although they opened to the same size as before. The company adopted the method to make its packed products more ______. The shipping manager had measured the depth of a stack of ten folded lanterns rather than comparing single lanterns, whose creases were difficult to align.",
+     "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+     "choices": {
+      "A": "compact",
+      "B": "light",
+      "C": "flexible",
+      "D": "durable"
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer because “compact” fits the context. Less storage space means more compact products. Choice C is incorrect. The lanterns open to the same size; flexibility was not tested. Choice D is incorrect. The test concerns space, not resistance to damage. Choice B is incorrect. Visibility in the box is irrelevant.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "rw-03",
+     "number": 3,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Text Structure and Purpose",
+     "passage": "I found the envelope in the pocket of Father's old apron. He had written my name on it in the tall, elaborate letters he used for the signs in his shop. Inside lay a narrow strip of paper on which he had drawn the outline of a key. I smiled, for I knew which drawer he meant, and where he kept its key.",
+     "prompt": "Which choice best describes the narrator's reaction to the drawing?",
+     "choices": {
+      "A": "The narrator recognizes a familiar reference in the drawing.",
+      "B": "The narrator is surprised by the father's skill at drawing keys.",
+      "C": "The narrator plans to use the drawing as a sign for the shop.",
+      "D": "The narrator worries that a key has been lost from a drawer."
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer. The narrator knows the intended drawer and key location. Choice B is incorrect. The smile comes from recognition, not artistic admiration. Choice D is incorrect. The narrator knows where the key is. Choice C is incorrect. The drawing is a message, not a shop sign.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "rw-04",
+     "number": 4,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Cross-Text Connections",
+     "passage": "Text 1\n\nA survey found that readers who used a printed glossary remembered more unfamiliar terms than readers who did not. The author argues that looking up terms improves recall.\n\nText 2\n\nReaders who choose to consult a glossary may already be more motivated to learn. Assigning readers to glossary and no-glossary groups at random would help determine the effect of the glossary itself.",
+     "prompt": "Based on the texts, how would the author of Text 2 most likely respond to the claim in Text 1?",
+     "choices": {
+      "A": "The survey proves that motivated readers learn fewer terms when given a glossary.",
+      "B": "A printed glossary probably reduces motivation for learning unfamiliar terms.",
+      "C": "Motivation, rather than glossary use, could explain the difference in recall.",
+      "D": "Readers should choose their own groups in a further experiment."
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer. Text 2 identifies a possible preexisting difference. Choice A is incorrect. No such result is reported. Choice B is incorrect. Text 2 does not claim that. Choice D is incorrect. Text 2 recommends random assignment.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "rw-05",
+     "number": 5,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Central Ideas and Details",
+     "passage": "In coastal Ecuador, weavers craft finely plaited hats—commonly misnamed Panama hats—from the young shoots of the toquilla palm. After harvesting the stalks, artisans strip the outer green fibers, boil the pale inner strands, and sun-dry them until they turn supple and ivory-colored. A single superfino hat can require more than two months of tight hand-weaving, often done early in the morning or late in the evening when coastal humidity keeps the fibers flexible enough to bend without snapping.",
+     "prompt": "According to the text, why do weavers often work on superfino toquilla hats during the early morning or late evening?",
+     "choices": {
+      "A": "Higher humidity keeps the palm fibers flexible so they do not snap.",
+      "B": "Toquilla palm shoots can only be harvested safely before daytime coastal temperatures rise.",
+      "C": "Direct midday sunlight causes the boiled inner palm strands to lose their ivory color.",
+      "D": "Wholesale buyers arrive at workshops only in the morning."
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer. The text states that the weaving is \"often done early in the morning or late in the evening when coastal humidity keeps the fibers flexible enough to bend without snapping.\" Choice D is incorrect. The text never mentions wholesale buyers or when they visit workshops. Choice C is incorrect. The text says the strands are sun-dried until they turn ivory-colored, so it never suggests that sunlight makes them lose that color. Choice B is incorrect. The text explains the timing of the weaving, not the harvest, and never says when shoots can be safely harvested.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "rw-06",
+     "number": 6,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Command of Evidence: Textual",
+     "passage": "A researcher suspects that a certain kind of small beetle prefers a dark resting place to a brightly lit one. To test the idea, the researcher places beetles in a container with two connected chambers, one dark and one illuminated. Both chambers have the same temperature and floor material.",
+     "prompt": "Which result would most directly support the researcher's suspicion?",
+     "choices": {
+      "A": "Some beetles move repeatedly between the two connected chambers.",
+      "B": "The beetles move more quickly on one kind of floor in a separate experiment.",
+      "C": "The beetles in the container are active at several different temperatures.",
+      "D": "Most beetles enter the dark chamber when released between chambers."
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer. A disproportionate choice of the dark chamber supports the preference. Choice B is incorrect. This concerns floor material rather than lighting. Choice C is incorrect. Temperature was controlled in the test. Choice A is incorrect. Movement alone does not show a preference.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "rw-07",
+     "number": 7,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Command of Evidence: Quantitative",
+     "passage": "A community workshop offered introductory sessions in several craft techniques. The organizer counted participants who completed each session rather than people who registered but did not attend. The numbers shown in the graph were used when deciding which sessions to offer again. The sessions took place in rooms of comparable size, and the workshop was particularly interested in the number of participants who finished.",
+     "prompt": "Which statement is supported by the graph?",
+     "choices": {
+      "A": "Casting had more completions than carving and dyeing combined.",
+      "B": "More people completed carving than casting and dyeing combined.",
+      "C": "The number completing dyeing was twice the number completing casting.",
+      "D": "The same number completed carving and dyeing sessions."
+     },
+     "answer": "B",
+     "figure": "<svg role=\"img\" aria-label=\"Session completions; Carving: 50, Casting: 20, Dyeing: 10\" viewBox=\"0 0 500 310\" style=\"max-width:460px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit;font-size:16px;fill:currentColor\"><text x=\"250\" y=\"17\" text-anchor=\"middle\" >Session completions</text><line x1=\"85\" y1=\"230.0\" x2=\"465\" y2=\"230.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"234.0\" text-anchor=\"end\" >0</text><line x1=\"85\" y1=\"196.66666666666666\" x2=\"465\" y2=\"196.66666666666666\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"200.66666666666666\" text-anchor=\"end\" >10</text><line x1=\"85\" y1=\"163.33333333333331\" x2=\"465\" y2=\"163.33333333333331\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"167.33333333333331\" text-anchor=\"end\" >20</text><line x1=\"85\" y1=\"130.0\" x2=\"465\" y2=\"130.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"134.0\" text-anchor=\"end\" >30</text><line x1=\"85\" y1=\"96.66666666666666\" x2=\"465\" y2=\"96.66666666666666\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"100.66666666666666\" text-anchor=\"end\" >40</text><line x1=\"85\" y1=\"63.33333333333334\" x2=\"465\" y2=\"63.33333333333334\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"67.33333333333334\" text-anchor=\"end\" >50</text><line x1=\"85\" y1=\"30.0\" x2=\"465\" y2=\"30.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"34.0\" text-anchor=\"end\" >60</text><line x1=\"85\" y1=\"30\" x2=\"85\" y2=\"230\" stroke=\"currentColor\" /><line x1=\"85\" y1=\"230\" x2=\"465\" y2=\"230\" stroke=\"currentColor\" /><text x=\"148.33333333333334\" y=\"252\" text-anchor=\"middle\" >Carving</text><text x=\"275.0\" y=\"252\" text-anchor=\"middle\" >Casting</text><text x=\"401.6666666666667\" y=\"252\" text-anchor=\"middle\" >Dyeing</text><rect x=\"126.33333333333334\" y=\"63.33333333333334\" width=\"44\" height=\"166.66666666666666\" fill=\"currentColor\"/><rect x=\"253.0\" y=\"163.33333333333331\" width=\"44\" height=\"66.66666666666669\" fill=\"currentColor\"/><rect x=\"379.6666666666667\" y=\"196.66666666666666\" width=\"44\" height=\"33.33333333333334\" fill=\"currentColor\"/></svg>",
+     "explanation": "Choice B is the best answer. Carving is 50 versus 20+10. Choice D is incorrect. The bars have different heights. Choice C is incorrect. Dyeing is less than casting. Choice A is incorrect. Casting is smaller than their combined total.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "rw-08",
+     "number": 8,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Boundaries",
+     "passage": "The new exhibition presents a group of instruments made by different craftspeople. Two of the instruments belonged to the same musician ______ the others were acquired from several unrelated collections over a period of twenty years. The exhibition labels give the date and place of manufacture for each instrument when this information can be established from the records.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": ", but,",
+      "B": ",",
+      "C": ";",
+      "D": "and,"
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer. A semicolon joins the two independent clauses. Choice D is incorrect. This misplaces a comma. Choice B is incorrect. A comma alone cannot join independent clauses. Choice A is incorrect. The comma after but is unnecessary and interrupts the clause.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "rw-09",
+     "number": 9,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Form, Structure, and Sense",
+     "passage": "Every autumn, bar-tailed godwits depart Alaska’s coastal mudflats and fly nonstop across the Pacific Ocean to New Zealand. During this eleven-day journey, each bird ______ continuously without landing to eat or drink.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "navigate",
+      "B": "have navigated",
+      "C": "are navigating",
+      "D": "navigates"
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer. The subject \"each bird\" is singular, and the passage describes a recurring event in the present tense (\"depart,\" \"fly\"), so the singular present-tense \"navigates\" is correct. Choice A is incorrect. The plural verb form \"navigate\" does not agree with the singular subject \"each bird,\" creating a subject-verb disagreement. Choice C is incorrect. The plural verb phrase \"are navigating\" does not agree with the singular subject \"each bird,\" creating a subject-verb disagreement. Choice B is incorrect. The plural verb phrase \"have navigated\" does not agree with the singular subject \"each bird,\" creating a subject-verb disagreement.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "rw-10",
+     "number": 10,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Form, Structure, and Sense",
+     "passage": "The first stage of making the instrument involves shaping a wooden tube. The tube, ______ from a single piece of wood, is then fitted with several metal rings to prevent the ends from splitting. The maker checks the thickness of the tube at both ends before fitting the rings because the wood can crack under pressure.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "had carved",
+      "B": "carved",
+      "C": "carves",
+      "D": "was carved"
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer. “Carved” is a past participle modifying tube. Choice D is incorrect. The modifier would introduce a second finite verb. Choice C is incorrect. The tube does not perform the cutting. Choice A is incorrect. The subject does not perform this action.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "rw-11",
+     "number": 11,
+     "type": "mc",
+     "domain": "Expression of Ideas",
+     "skill": "Transitions",
+     "passage": "A small library moved its collection of large maps to a room with wider tables. Visitors could then unfold the maps without letting their edges hang over the furniture. ______ the move made it easier for visitors to examine the maps without damaging them. The library also provided supports for maps with fragile folds, allowing visitors to keep part of a map raised while examining another section.",
+     "prompt": "Which choice completes the text with the most logical transition?",
+     "choices": {
+      "A": "Nevertheless,",
+      "B": "As a result,",
+      "C": "Previously,",
+      "D": "For comparison,"
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer because “As a result,” fits the context. Wider tables led to easier and safer examination. Choice A is incorrect. The result is consistent with the preceding benefit. Choice D is incorrect. The final sentence is a consequence, not a comparison. Choice C is incorrect. The ease of examination follows the move.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "rw-12",
+     "number": 12,
+     "type": "mc",
+     "domain": "Expression of Ideas",
+     "skill": "Rhetorical Synthesis",
+     "passage": "While researching a topic, a student has taken these notes:\n• A photographer uses a fixed camera for a sequence of images.\n• A moving camera changes the viewpoint between photographs.\n• A fixed viewpoint helps compare the positions of moving objects.\n• A moving viewpoint can reveal surfaces hidden in the first image.",
+     "prompt": "The student wants to describe a benefit of using the fixed camera. Which choice most effectively uses relevant information?",
+     "choices": {
+      "A": "Changing the camera position changes the viewpoint of each photograph.",
+      "B": "A moving camera can reveal surfaces that were hidden in an earlier image.",
+      "C": "A fixed camera makes the positions of moving objects easier to compare.",
+      "D": "Both methods can produce a sequence of photographs of an object."
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer. The fixed viewpoint facilitates position comparisons. Choice A is incorrect. This describes the alternative method. Choice B is incorrect. This is a benefit of the moving camera. Choice D is incorrect. This does not specify the fixed camera's benefit.",
+     "difficulty": "easy"
+    }
+   ]
+  },
+  {
+   "section": "math",
+   "module": 1,
+   "minutes": 16,
+   "questions": [
+    {
+     "id": "math-01",
+     "number": 1,
+     "type": "mc",
+     "domain": "Algebra",
+     "skill": "Linear equations in one variable",
+     "prompt": "If 5<i>x</i> + 9 = 44, what is the value of <i>x</i>?",
+     "choices": {
+      "A": "11",
+      "B": "5",
+      "C": "9",
+      "D": "7"
+     },
+     "answer": "D",
+     "explanation": "Choice D is correct. Subtract 9 from both sides: 5<i>x</i> = 35. Divide by 5: <i>x</i> = 7. Choice B gives 5(5) + 9 = 34 instead of 44. Choice C gives 5(9) + 9 = 54. Choice A adds 9 to 44 before dividing improperly.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "math-02",
+     "number": 2,
+     "type": "mc",
+     "domain": "Algebra",
+     "skill": "Linear functions",
+     "prompt": "A museum charges a fixed booking fee of $12 and $8 per group member. Which expression gives the total cost for x group members?",
+     "choices": {
+      "A": "12x+8",
+      "B": "8x+12",
+      "C": "8x−12",
+      "D": "20x"
+     },
+     "answer": "B",
+     "explanation": "Choice B is correct. Multiply $8 by x and add $12. Choice C subtracts rather than adds the booking fee. Choice D charges both amounts per member. Choice A swaps fixed fee and per-member charge.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "math-03",
+     "number": 3,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Equivalent expressions",
+     "prompt": "Which expression is equivalent to 5x²+15x?",
+     "choices": {
+      "A": "x(x + 3)",
+      "B": "5x(x + 15)",
+      "C": "5x(x + 3)",
+      "D": "5(x + 3)"
+     },
+     "answer": "C",
+     "explanation": "Choice C is correct. The greatest common factor is 5x. Dividing each term by it leaves x+3. Choice B fails to divide 15x by 5x. Choice D omits the x from the common factor. Choice A omits the factor 5.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "math-04",
+     "number": 4,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear functions",
+     "prompt": "The graph of the absolute value function h is shown. What is the value of h(−4)?",
+     "choices": {
+      "A": "4",
+      "B": "3",
+      "C": "1",
+      "D": "5"
+     },
+     "answer": "B",
+     "figure": "<svg role=\"img\" aria-label=\"Graph of h; values at integer x: (-6,5), (-4,3), (-2,1), (0,3), (2,5), (4,7)\" viewBox=\"0 0 500 260\" style=\"max-width:460px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit;font-size:16px;fill:currentColor\"><title>Graph of h</title><rect width=\"500\" height=\"260\" fill=\"none\"/><g stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"><defs><clipPath id=\"clip16\"><rect x=\"65\" y=\"25\" width=\"390\" height=\"195\"/></clipPath></defs><path d=\"M65.0 25V220\" stroke=\"currentColor\" stroke-opacity=\".18\"/><text x=\"65.0\" y=\"238\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"12\">-6</text><path d=\"M143.0 25V220\" stroke=\"currentColor\" stroke-opacity=\".18\"/><text x=\"143.0\" y=\"238\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"12\">-4</text><path d=\"M221.0 25V220\" stroke=\"currentColor\" stroke-opacity=\".18\"/><text x=\"221.0\" y=\"238\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"12\">-2</text><path d=\"M299.0 25V220\" stroke=\"currentColor\" stroke-opacity=\".18\"/><text x=\"299.0\" y=\"238\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"12\">0</text><path d=\"M377.0 25V220\" stroke=\"currentColor\" stroke-opacity=\".18\"/><text x=\"377.0\" y=\"238\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"12\">2</text><path d=\"M455.0 25V220\" stroke=\"currentColor\" stroke-opacity=\".18\"/><text x=\"455.0\" y=\"238\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"12\">4</text><path d=\"M65 220.0H455\" stroke=\"currentColor\" stroke-opacity=\".18\"/><text x=\"56\" y=\"224.0\" text-anchor=\"end\" stroke=\"none\" fill=\"currentColor\" font-size=\"12\">0</text><path d=\"M65 171.25H455\" stroke=\"currentColor\" stroke-opacity=\".18\"/><text x=\"56\" y=\"175.25\" text-anchor=\"end\" stroke=\"none\" fill=\"currentColor\" font-size=\"12\">2</text><path d=\"M65 122.5H455\" stroke=\"currentColor\" stroke-opacity=\".18\"/><text x=\"56\" y=\"126.5\" text-anchor=\"end\" stroke=\"none\" fill=\"currentColor\" font-size=\"12\">4</text><path d=\"M65 73.75H455\" stroke=\"currentColor\" stroke-opacity=\".18\"/><text x=\"56\" y=\"77.75\" text-anchor=\"end\" stroke=\"none\" fill=\"currentColor\" font-size=\"12\">6</text><path d=\"M65 25.0H455\" stroke=\"currentColor\" stroke-opacity=\".18\"/><text x=\"56\" y=\"29.0\" text-anchor=\"end\" stroke=\"none\" fill=\"currentColor\" font-size=\"12\">8</text><path d=\"M299.0 25V220\"/><path d=\"M65 220.0H455\"/><polyline clip-path=\"url(#clip16)\" stroke=\"currentColor\" stroke-width=\"3\" points=\"65.00,98.12 66.63,99.14 68.25,100.16 69.88,101.17 71.50,102.19 73.12,103.20 74.75,104.22 76.38,105.23 78.00,106.25 79.62,107.27 81.25,108.28 82.87,109.30 84.50,110.31 86.13,111.33 87.75,112.34 89.38,113.36 91.00,114.38 92.62,115.39 94.25,116.41 95.88,117.42 97.50,118.44 99.12,119.45 100.75,120.47 102.37,121.48 104.00,122.50 105.63,123.52 107.25,124.53 108.88,125.55 110.50,126.56 112.12,127.58 113.75,128.59 115.38,129.61 117.00,130.62 118.62,131.64 120.25,132.66 121.88,133.67 123.50,134.69 125.13,135.70 126.75,136.72 128.38,137.73 130.00,138.75 131.62,139.77 133.25,140.78 134.88,141.80 136.50,142.81 138.12,143.83 139.75,144.84 141.38,145.86 143.00,146.88 144.62,147.89 146.25,148.91 147.88,149.92 149.50,150.94 151.12,151.95 152.75,152.97 154.38,153.98 156.00,155.00 157.62,156.02 159.25,157.03 160.88,158.05 162.50,159.06 164.12,160.08 165.75,161.09 167.38,162.11 169.00,163.12 170.62,164.14 172.25,165.16 173.88,166.17 175.50,167.19 177.12,168.20 178.75,169.22 180.38,170.23 182.00,171.25 183.62,172.27 185.25,173.28 186.88,174.30 188.50,175.31 190.12,176.33 191.75,177.34 193.38,178.36 195.00,179.38 196.62,180.39 198.25,181.41 199.88,182.42 201.50,183.44 203.12,184.45 204.75,185.47 206.38,186.48 208.00,187.50 209.62,188.52 211.25,189.53 212.88,190.55 214.50,191.56 216.12,192.58 217.75,193.59 219.38,194.61 221.00,195.62 222.62,194.61 224.25,193.59 225.88,192.58 227.50,191.56 229.12,190.55 230.75,189.53 232.38,188.52 234.00,187.50 235.62,186.48 237.25,185.47 238.88,184.45 240.50,183.44 242.13,182.42 243.75,181.41 245.38,180.39 247.00,179.38 248.62,178.36 250.25,177.34 251.88,176.33 253.50,175.31 255.12,174.30 256.75,173.28 258.38,172.27 260.00,171.25 261.62,170.23 263.25,169.22 264.88,168.20 266.50,167.19 268.12,166.17 269.75,165.16 271.38,164.14 273.00,163.12 274.62,162.11 276.25,161.09 277.88,160.08 279.50,159.06 281.12,158.05 282.75,157.03 284.38,156.02 286.00,155.00 287.62,153.98 289.25,152.97 290.88,151.95 292.50,150.94 294.12,149.92 295.75,148.91 297.38,147.89 299.00,146.88 300.62,145.86 302.25,144.84 303.88,143.83 305.50,142.81 307.12,141.80 308.75,140.78 310.38,139.77 312.00,138.75 313.62,137.73 315.25,136.72 316.88,135.70 318.50,134.69 320.12,133.67 321.75,132.66 323.38,131.64 325.00,130.62 326.62,129.61 328.25,128.59 329.88,127.58 331.50,126.56 333.12,125.55 334.75,124.53 336.38,123.52 338.00,122.50 339.62,121.48 341.25,120.47 342.88,119.45 344.50,118.44 346.12,117.42 347.75,116.41 349.38,115.39 351.00,114.38 352.62,113.36 354.25,112.34 355.88,111.33 357.50,110.31 359.12,109.30 360.75,108.28 362.38,107.27 364.00,106.25 365.62,105.23 367.25,104.22 368.88,103.20 370.50,102.19 372.12,101.17 373.75,100.16 375.38,99.14 377.00,98.12 378.62,97.11 380.25,96.09 381.88,95.08 383.50,94.06 385.13,93.05 386.75,92.03 388.38,91.02 390.00,90.00 391.62,88.98 393.25,87.97 394.88,86.95 396.50,85.94 398.12,84.92 399.75,83.91 401.38,82.89 403.00,81.88 404.62,80.86 406.25,79.84 407.88,78.83 409.50,77.81 411.12,76.80 412.75,75.78 414.38,74.77 416.00,73.75 417.62,72.73 419.25,71.72 420.88,70.70 422.50,69.69 424.12,68.67 425.75,67.66 427.37,66.64 429.00,65.62 430.62,64.61 432.25,63.59 433.88,62.58 435.50,61.56 437.12,60.55 438.75,59.53 440.38,58.52 442.00,57.50 443.63,56.48 445.25,55.47 446.88,54.45 448.50,53.44 450.12,52.42 451.75,51.41 453.38,50.39 455.00,49.38\"/><g stroke=\"none\" fill=\"currentColor\" font-size=\"13\"><text x=\"470\" y=\"238\">x</text><text x=\"12\" y=\"18\">y</text></g></g></svg>",
+     "explanation": "Choice B is correct. The graph gives h(−4)=3. Choice A reads the magnitude of the input instead of the output. Choice C reads the minimum value at x=−2. Choice D uses x=2 rather than −4.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "math-05",
+     "number": 5,
+     "type": "mc",
+     "domain": "Problem-Solving and Data Analysis",
+     "skill": "Percentages",
+     "prompt": "Out of 240 trees planted in a city park, 35% are red maples. How many red maples were planted in the park?",
+     "choices": {
+      "A": "72",
+      "B": "78",
+      "C": "60",
+      "D": "84"
+     },
+     "answer": "D",
+     "explanation": "Choice D is correct. Multiply 240 by 0.35: 0.35 × 240 = 84 red maples. Choice C calculates 25% of 240 instead of 35%. Choice A calculates 30% of 240 instead of 35%. Choice B underestimates 35% of 240.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "math-06",
+     "number": 6,
+     "type": "mc",
+     "domain": "Geometry and Trigonometry",
+     "skill": "Right triangles and trigonometry",
+     "prompt": "In right triangle <i>DEF</i>, angle <i>E</i> is a right angle, <i>DE</i> = 8, and <i>EF</i> = 15. What is the value of sin(<i>D</i>)?",
+     "figure": "<svg viewBox=\"0 0 300 190\" role=\"img\" aria-label=\"Right triangle DEF with the right angle at E. DE is 8 and EF is 15.\" style=\"max-width:340px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit\"><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"><path d=\"M40 160 L40 40 L260 40 Z\"/><path d=\"M40 53 H53 V40\"/></g><text x=\"28.0\" y=\"165.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\"><tspan font-style=\"italic\">D</tspan></text><text x=\"28.0\" y=\"36.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\"><tspan font-style=\"italic\">E</tspan></text><text x=\"272.0\" y=\"40.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\"><tspan font-style=\"italic\">F</tspan></text><text x=\"28.0\" y=\"105.0\" font-size=\"13\" text-anchor=\"end\" fill=\"currentColor\">8</text><text x=\"150.0\" y=\"32.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">15</text></svg>",
+     "choices": {
+      "A": "8/15",
+      "B": "15/8",
+      "C": "15/17",
+      "D": "8/17"
+     },
+     "answer": "C",
+     "explanation": "Choice C is correct. By the Pythagorean theorem, hypotenuse <i>DF</i> = √(8<sup>2</sup> + 15<sup>2</sup>) = √289 = 17. Side <i>EF</i> = 15 is opposite angle <i>D</i>, so sin(<i>D</i>) = 15/17. Choice A gives tan(<i>F</i>) rather than sin(<i>D</i>). Choice D gives cos(<i>D</i>) = adjacent/hypotenuse rather than sin(<i>D</i>). Choice B gives tan(<i>D</i>) = opposite/adjacent rather than sin(<i>D</i>).",
+     "difficulty": "easy"
+    },
+    {
+     "id": "math-07",
+     "number": 7,
+     "type": "mc",
+     "domain": "Geometry and Trigonometry",
+     "skill": "Lines, angles, and triangles",
+     "prompt": "Two straight lines intersect. An angle measuring 68° is adjacent to an angle measuring x°. What is x?",
+     "choices": {
+      "A": "112",
+      "B": "22",
+      "C": "248",
+      "D": "68"
+     },
+     "answer": "A",
+     "figure": "<svg role=\"img\" aria-label=\"Two intersecting lines; labeled adjacent angles form a straight line. Figure not to scale.\" viewBox=\"0 0 500 260\" style=\"max-width:460px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit;font-size:16px;fill:currentColor\"><title>Adjacent angles</title><rect width=\"500\" height=\"260\" fill=\"none\"/><g stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"><path d=\"M65 135H435 M200 240L290 30\"/><g stroke=\"none\" fill=\"currentColor\" font-size=\"17\"><text x=\"273\" y=\"119\">68°</text><text x=\"185\" y=\"119\">x°</text></g></g></svg><p class=\"small muted\" style=\"text-align:center;margin-top:4px\">Figure not drawn to scale.</p>",
+     "explanation": "Choice A is correct. Adjacent angles on a straight line sum to 180°. x=180−68=112. Choice D confuses adjacent angles with vertical angles. Choice C adds 68 to 180 rather than subtracting. Choice B subtracts the known angle from 90 rather than 180.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "math-08",
+     "number": 8,
+     "type": "spr",
+     "domain": "Algebra",
+     "skill": "Linear equations in two variables",
+     "prompt": "In the <i>xy</i>-plane, line <i>m</i> is parallel to the line <i>y</i> = −3<i>x</i> + 5 and passes through the point (4, −1). What is the <i>y</i>-coordinate of the <i>y</i>-intercept of line <i>m</i>?",
+     "answer": [
+      "11"
+     ],
+     "explanation": "The correct answer is 11. Parallel lines share the same slope, so line <i>m</i> has equation <i>y</i> = −3<i>x</i> + <i>b</i>. Substituting (4, −1) gives −1 = −12 + <i>b</i>, so <i>b</i> = 11.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "math-09",
+     "number": 9,
+     "type": "spr",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+     "prompt": "What value of <i>x</i> satisfies the equation √(3<i>x</i> + 7) = 5?",
+     "answer": [
+      "6"
+     ],
+     "explanation": "The correct answer is 6. Square both sides to get 3<i>x</i> + 7 = 25. Subtract 7 to obtain 3<i>x</i> = 18, and divide by 3 to get <i>x</i> = 6. Checking: √(18 + 7) = √25 = 5.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "math-10",
+     "number": 10,
+     "type": "spr",
+     "domain": "Problem-Solving and Data Analysis",
+     "skill": "One-variable data: distributions and measures of center and spread",
+     "prompt": "On a chemistry exam, the 20 students in Section A earned a mean score of 78, and the 30 students in Section B earned a mean score of 88. What was the mean score of all 50 students combined?",
+     "answer": [
+      "84"
+     ],
+     "explanation": "The correct answer is 84. The total score in Section A is 20 × 78 = 1,560, and the total score in Section B is 30 × 88 = 2,640. Dividing the combined sum 4,200 by 50 total students gives a combined mean of 84.",
+     "difficulty": "easy"
+    }
+   ]
+  }
+ ]
+}

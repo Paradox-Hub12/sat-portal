@@ -1,0 +1,404 @@
+{
+ "id": "mini-medium-4",
+ "title": "Medium Mini Test 4",
+ "mini": true,
+ "level": "medium",
+ "note": "All questions are original. They were first drafted with an AI writing tool and then checked, corrected, and partly rewritten for SAT Portal. Some passages describe hypothetical studies; data labeled hypothetical are invented for practice.",
+ "modules": [
+  {
+   "section": "rw",
+   "module": 1,
+   "minutes": 14,
+   "questions": [
+    {
+     "id": "rw-01",
+     "number": 1,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Words in Context",
+     "passage": "A display at a science center lets visitors compare the resistance of two springs. The springs appear alike when resting on a table, but one stretches much farther when the same weight is attached. Visitors can move the weight from one spring to the other without changing its mass. The display makes an otherwise ______ difference in their properties easy to observe.",
+     "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+     "choices": {
+      "A": "subtle",
+      "B": "random",
+      "C": "obvious",
+      "D": "fixed"
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer because “subtle” fits the context. “Subtle” means not readily noticeable. Choice D is incorrect. The duration of the difference is not relevant. Choice C is incorrect. Without testing, the difference is difficult to see. Choice B is incorrect. The difference reflects the springs' properties.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-02",
+     "number": 2,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Text Structure and Purpose",
+     "passage": "Hassan unfolded the cloth he had woven and spread it over a table. The border on one end was wider than the border on the other. He reached for a pair of scissors, then noticed how the wider border lay along the edge of the table. <u>He moved the cloth a little until the border hung evenly over that edge.</u> He put away the scissors.",
+     "prompt": "Which choice best describes the function of the underlined sentence in the text as a whole?",
+     "choices": {
+      "A": "It explains why the table's edge damaged the woven cloth.",
+      "B": "It shows Hassan discovering a second mistake in the woven cloth.",
+      "C": "It shows Hassan using what had seemed to be a flaw.",
+      "D": "It describes Hassan's final step in trimming the wider border."
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer. He uses the uneven border to fit the table. Choice B is incorrect. He finds a satisfactory arrangement. Choice A is incorrect. No damage occurs. Choice D is incorrect. He puts away the scissors without trimming.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-03",
+     "number": 3,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Cross-Text Connections",
+     "passage": "Text 1\n A historian argues that a city's new market hall encouraged merchants to specialize in a narrow range of goods because customers could compare several shops in one building.\n\nText 2\n Records show that merchants in the city had already begun specializing before the hall opened. These businesses were listed in earlier records that identified the goods sold by each shop. Some had moved into the hall precisely because they were seeking more customers for their specialized goods.",
+     "prompt": "Based on the texts, how would the author of Text 2 most likely respond to the claim in Text 1?",
+     "choices": {
+      "A": "Specialization may have contributed to merchants' decision to enter the hall.",
+      "B": "The opening of the hall probably initiated specialization among local merchants.",
+      "C": "The merchants likely stopped specializing when they entered the market hall.",
+      "D": "Customers had little opportunity to compare specialized shops inside the market hall."
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer. Text 2 offers a possible reverse causal direction. Choice D is incorrect. Text 2 does not describe comparison opportunities. Choice B is incorrect. Text 2 places specialization earlier. Choice C is incorrect. Text 2 describes moving there to seek customers for specialized goods.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-04",
+     "number": 4,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Central Ideas and Details",
+     "passage": "During the 1790s, France built a nationwide chain of hilltop towers fitted with pivoted wooden arms—the Chappe optical semaphore—capable of relaying coded messages from Paris to Lille in under an hour. Because operators read neighboring towers through brass telescopes, thick fog and darkness halted transmission, and every relay link demanded alert watchers stationed along the entire route. Yet media historians note that the network’s enduring legacy was organizational rather than optical: its numeric codebooks, priority routing for state dispatches, and built-in error-check signals established administrative routines that electrical telegraph networks later adopted almost intact.",
+     "prompt": "Which choice best states the main idea of the text?",
+     "choices": {
+      "A": "Frequent fog and darkness prevented the Chappe optical semaphore from linking major French cities.",
+      "B": "Electrical telegraphy replaced the Chappe semaphore mainly because hilltop stations required costly telescopes.",
+      "C": "Trained semaphore watchers decoded priority state dispatches faster than early electrical operators could.",
+      "D": "Despite optical limits, the Chappe network pioneered procedures later used in electrical telegraphy."
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer. The text grants the semaphore's optical limits (fog, darkness, constant watchers) but says its \"enduring legacy was organizational rather than optical,\" because its codebooks, routing, and error checks were later adopted \"almost intact\" by electrical telegraph networks. Choice A is incorrect. The text says fog and darkness \"halted transmission\" at times, yet it also says the network relayed messages from Paris to Lille in under an hour, and this weakness is only a detail, not the main idea. Choice C is incorrect. The text never compares how quickly semaphore watchers and electrical operators decoded dispatches. Choice B is incorrect. The text never explains why electrical telegraphy replaced the semaphore and does not mention the cost of telescopes.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-05",
+     "number": 5,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Command of Evidence: Quantitative",
+     "passage": "Food scientists stored two batches of fresh strawberries at 4°C for eight days—one batch in standard vented plastic clamshells and a second batch in sealed breathable-film trays designed to slow respiration. The scientists predicted that both containers would preserve similar vitamin C levels during the first two days, after which vitamin C would decline noticeably faster in the standard vented clamshells.",
+     "prompt": "Which choice most effectively uses data from the graph to support the scientists’ prediction?",
+     "choices": {
+      "A": "Between Day 4 and Day 6 of refrigerated storage, vitamin C content in the standard vented plastic clamshells declined by 7 mg/100g.",
+      "B": "Strawberries in both containers began at 60 mg/100g, and those in breathable-film trays still had 49 mg/100g on Day 8.",
+      "C": "Strawberries stored in breathable-film trays still lost 11 mg/100g of vitamin C over eight days, proving refrigeration cannot slow nutrient loss.",
+      "D": "Both stayed near 58–59 mg/100g through Day 2, then clamshells fell to 34 by Day 8 versus 49 in breathable trays."
+     },
+     "answer": "D",
+     "figure": "<svg viewBox=\"0 0 360 280\" role=\"img\" aria-label=\"Vitamin C Retention in Refrigerated Strawberries. Breathable-film tray: Day 0 60, Day 2 59, Day 4 56, Day 6 53, Day 8 49; Standard clamshell: Day 0 60, Day 2 58, Day 4 50, Day 6 43, Day 8 34\" style=\"max-width:400px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit\"><line x1=\"56\" y1=\"234.0\" x2=\"346\" y2=\"234.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"50.0\" y=\"237.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">0</text><line x1=\"56\" y1=\"205.4\" x2=\"346\" y2=\"205.4\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"50.0\" y=\"208.9\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">10</text><line x1=\"56\" y1=\"176.9\" x2=\"346\" y2=\"176.9\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"50.0\" y=\"180.4\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">20</text><line x1=\"56\" y1=\"148.3\" x2=\"346\" y2=\"148.3\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"50.0\" y=\"151.8\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">30</text><line x1=\"56\" y1=\"119.7\" x2=\"346\" y2=\"119.7\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"50.0\" y=\"123.2\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">40</text><line x1=\"56\" y1=\"91.1\" x2=\"346\" y2=\"91.1\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"50.0\" y=\"94.6\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">50</text><line x1=\"56\" y1=\"62.6\" x2=\"346\" y2=\"62.6\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"50.0\" y=\"66.1\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">60</text><line x1=\"56\" y1=\"34.0\" x2=\"346\" y2=\"34.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"50.0\" y=\"37.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">70</text><polyline points=\"85.0,62.6 143.0,65.4 201.0,74.0 259.0,82.6 317.0,94.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" /><circle cx=\"85.0\" cy=\"62.6\" r=\"3.5\" fill=\"currentColor\"/><circle cx=\"143.0\" cy=\"65.4\" r=\"3.5\" fill=\"currentColor\"/><circle cx=\"201.0\" cy=\"74.0\" r=\"3.5\" fill=\"currentColor\"/><circle cx=\"259.0\" cy=\"82.6\" r=\"3.5\" fill=\"currentColor\"/><circle cx=\"317.0\" cy=\"94.0\" r=\"3.5\" fill=\"currentColor\"/><polyline points=\"85.0,62.6 143.0,68.3 201.0,91.1 259.0,111.1 317.0,136.9\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><rect x=\"81.5\" y=\"59.1\" width=\"7\" height=\"7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"139.5\" y=\"64.8\" width=\"7\" height=\"7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"197.5\" y=\"87.6\" width=\"7\" height=\"7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"255.5\" y=\"107.6\" width=\"7\" height=\"7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"313.5\" y=\"133.4\" width=\"7\" height=\"7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"60\" y1=\"14\" x2=\"82\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"1.8\" /><text x=\"87.0\" y=\"18.0\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\">Breathable-film tray</text><line x1=\"210\" y1=\"14\" x2=\"232\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><text x=\"237.0\" y=\"18.0\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\">Standard clamshell</text><text x=\"85.0\" y=\"249.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">Day 0</text><text x=\"143.0\" y=\"249.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">Day 2</text><text x=\"201.0\" y=\"249.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">Day 4</text><text x=\"259.0\" y=\"249.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">Day 6</text><text x=\"317.0\" y=\"249.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">Day 8</text><line x1=\"56\" y1=\"234\" x2=\"346\" y2=\"234\" stroke=\"currentColor\" stroke-width=\"1.3\"/><line x1=\"56\" y1=\"34\" x2=\"56\" y2=\"234\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text transform=\"translate(13 134.0) rotate(-90)\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Vitamin C (mg per 100 g)</text></svg>",
+     "explanation": "Choice D is the best answer. The prediction calls for similar vitamin C levels through Day 2 and a faster decline in clamshells afterward; the graph shows both containers near 58 to 59 mg/100g on Day 2, then the clamshell berries dropping to 34 by Day 8 compared with 49 in the breathable trays. Choice C is incorrect. This choice considers only the breathable-film trays and draws a conclusion about refrigeration in general, without comparing the two containers as the prediction requires. Choice A is incorrect. This choice reports a decline for the clamshells alone over a single interval, so it shows neither the similar early levels nor a faster decline relative to the breathable trays. Choice B is incorrect. It gives no data for the clamshells after Day 0, so it cannot show when the two containers diverged.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-06",
+     "number": 6,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Inferences",
+     "passage": "A manufacturer tested whether placing a rubber mat under a vibrating machine reduced the noise heard in an adjoining room. The noise was measured at the same position in the adjoining room during both trials. The mat reduced noise when the machine was placed on a wooden platform but made little difference when the machine stood on a concrete floor. The manufacturer therefore suspected that ______.",
+     "prompt": "Which choice most logically completes the text?",
+     "choices": {
+      "A": "the machine was operating at a lower speed during the wooden-platform trial.",
+      "B": "the material beneath the machine partly determines the mat’s effectiveness.",
+      "C": "the mat increases vibration on concrete.",
+      "D": "noise from the machine depends primarily on the room's size."
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer. The mat's effect changes with the supporting surface. Choice C is incorrect. The test does not show an increase in vibration. Choice D is incorrect. Room size was not varied. Choice A is incorrect. Speed differences are not described.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-07",
+     "number": 7,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Boundaries",
+     "passage": "The Nazca Lines of southern Peru—enormous geoglyphs etched by scraping away dark iron-oxide pebbles to expose pale subsoil ______ were engineered so accurately that straight lines run for kilometers across uneven hills without drifting off course.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "beneath,",
+      "B": "beneath:",
+      "C": "beneath—",
+      "D": "beneath;"
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer. The parenthetical phrase describing the geoglyphs opens with a dash after \"Peru,\" so a matching dash after \"beneath\" is needed to close it before the main verb \"were engineered.\" Choice B is incorrect. The parenthetical phrase opened with a dash must be closed with a matching dash; a colon here also wrongly separates the subject \"The Nazca Lines\" from its verb \"were engineered.\" Choice A is incorrect. Using a comma here fails because a comma cannot close an interrupting element that was opened with a dash; the paired punctuation must match. Choice D is incorrect. Using a semicolon is wrong because a semicolon must join two independent clauses, but here it would separate the subject \"The Nazca Lines\" from its verb \"were engineered,\" and it fails to close the dash-opened parenthetical.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-08",
+     "number": 8,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Boundaries",
+     "passage": "Thermal infrared sensors aboard the Lunar Reconnaissance Orbiter revealed that shaded pits on the Moon—collapsed skylights opening into subterranean lava ______ maintain a remarkably steady temperature near 17°C even as the sunlit surface above swings by more than 250°C between lunar day and night. Planetary engineers regard these thermally buffered caverns as promising shelters for future lunar equipment.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "tubes:",
+      "B": "tubes,",
+      "C": "tubes;",
+      "D": "tubes—"
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer. The phrase \"collapsed skylights opening into subterranean lava tubes\" interrupts the subject \"shaded pits on the Moon\" and its verb \"maintain\"; since it opens with a dash, it must close with a matching dash. Choice A is incorrect. Using a colon is wrong because a colon cannot close a parenthetical opened with a dash, and here it would wrongly separate the subject \"shaded pits\" from its verb \"maintain.\" Choice B is incorrect. Using a comma here fails because a comma cannot close an interrupting phrase that was opened with a dash; the paired punctuation must match. Choice C is incorrect. Using a semicolon is wrong because a semicolon must join two independent clauses, but here it would split the subject \"shaded pits\" from its verb \"maintain\" and leave the dash-opened parenthetical unclosed.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-09",
+     "number": 9,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Boundaries",
+     "passage": "A potter tested a new glaze on several tiles. The potter applied the same quantity of glaze to each tile before placing it on a shelf. The tiles were fired in a small kiln ______ then examined under a bright lamp for changes in color.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "; each tile was",
+      "B": ", each tile was",
+      "C": "; after each was",
+      "D": "and, each was"
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer. A semicolon joins the two related independent clauses. Choice B is incorrect. A comma alone cannot connect independent clauses. Choice D is incorrect. The comma after the conjunction is misplaced. Choice C is incorrect. The semicolon introduces a dependent fragment.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-10",
+     "number": 10,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Form, Structure, and Sense",
+     "passage": "A fabric specialist examined a patterned rug that had been folded and stored for several decades. Unfolded beneath a diffuse light, ______. The specialist then used a camera to document differences in color between the parts of the rug that had been exposed to daylight and those that had been protected by folds.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "the colors of the bands were easier to distinguish",
+      "B": "the rug revealed several bands of different colors",
+      "C": "the specialist observed several bands of different colors",
+      "D": "the examination revealed several different bands"
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer. The rug is the physical item unfolded, so it must immediately follow the introductory phrase. Choice D is incorrect. The examination was not unfolded. Choice C is incorrect. The specialist was not unfolded. Choice A is incorrect. Colors were not physically unfolded.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-11",
+     "number": 11,
+     "type": "mc",
+     "domain": "Expression of Ideas",
+     "skill": "Transitions",
+     "passage": "Many medieval mapmakers drew Jerusalem at the exact geometric center of circular world maps known as <i>mappaemundi</i>, arranging continents schematically to illustrate theological history rather than compass bearings. Coastal navigators sailing the Mediterranean needed far more practical guides for steering between harbors. ______, thirteenth-century Italian cartographers developed portolan charts criss-crossed with rhumb lines and scaled accurately to magnetic compass headings.",
+     "prompt": "Which choice completes the text with the most logical transition?",
+     "choices": {
+      "A": "In other words,",
+      "B": "In response,",
+      "C": "Notwithstanding,",
+      "D": "Regardless,"
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer. The text first notes that coastal navigators \"needed far more practical guides,\" and the next sentence describes Italian cartographers creating compass-scaled portolan charts, an answer to that need, so \"In response\" is the logical transition. Choice A is incorrect. The final sentence does not restate or clarify the navigators' need; it describes a new development that answered that need. Choice C is incorrect. \"Notwithstanding\" signals a contrast or concession, but developing practical charts follows naturally from the navigators' need rather than going against it. Choice D is incorrect. \"Regardless\" implies the cartographers acted without regard to what came before, yet the charts were made precisely because of the navigators' need.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-12",
+     "number": 12,
+     "type": "mc",
+     "domain": "Expression of Ideas",
+     "skill": "Transitions",
+     "passage": "A sports center has a room for indoor cycling. The bicycles can be moved aside to provide a clear area for group exercise classes. The room is frequently used during evening hours. ______ it is available for other activities in the morning, when few cycling classes are scheduled.",
+     "prompt": "Which choice completes the text with the most logical transition?",
+     "choices": {
+      "A": "For instance,",
+      "B": "Consequently,",
+      "C": "Likewise,",
+      "D": "In contrast,"
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer because “In contrast,” fits the context. The contrast is between high evening use and morning availability. Choice A is incorrect. Morning availability is not an example of evening use. Choice C is incorrect. The conditions differ by time. Choice B is incorrect. Evening use does not directly cause morning availability.",
+     "difficulty": "medium"
+    }
+   ]
+  },
+  {
+   "section": "math",
+   "module": 1,
+   "minutes": 16,
+   "questions": [
+    {
+     "id": "math-01",
+     "number": 1,
+     "type": "mc",
+     "domain": "Algebra",
+     "skill": "Linear inequalities in one or two variables",
+     "prompt": "A cart can hold a maximum of 145 kilograms. Its load already has a mass of 37 kilograms. Each additional box has a mass of 9 kilograms. What is the maximum number of additional boxes?",
+     "choices": {
+      "A": "12",
+      "B": "16",
+      "C": "13",
+      "D": "108"
+     },
+     "answer": "A",
+     "explanation": "Choice A is correct. Solve 37+9n≤145, so n≤12. Choice B ignores the existing load. Choice D reports remaining mass rather than the count. Choice C rounds up despite the capacity limit.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "math-02",
+     "number": 2,
+     "type": "mc",
+     "domain": "Algebra",
+     "skill": "Systems of two linear equations in two variables",
+     "prompt": "The equations 5x+2y=31 and 5x−2y=9 are true for the same pair (x,y). What is the value of x+y?",
+     "choices": {
+      "A": "−1.5",
+      "B": "9.5",
+      "C": "5.5",
+      "D": "4"
+     },
+     "answer": "B",
+     "explanation": "Choice B is correct. Adding gives 10x=40, so x=4; then 2y=11 and x+y=9.5. Choice D reports x. Choice A computes x−y. Choice C reports y.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "math-03",
+     "number": 3,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear functions",
+     "prompt": "Which equivalent form of the function <i>f</i>(<i>x</i>) = 2<i>x</i><sup>2</sup> − 12<i>x</i> + 25 displays the coordinates of the vertex of its graph in the <i>xy</i>-plane as constants or coefficients?",
+     "choices": {
+      "A": "<i>f</i>(<i>x</i>) = 2(<i>x</i> − 3)<sup>2</sup> + 7",
+      "B": "<i>f</i>(<i>x</i>) = 2(<i>x</i> − 3)<sup>2</sup> + 16",
+      "C": "<i>f</i>(<i>x</i>) = 2(<i>x</i> − 6)<sup>2</sup> − 47",
+      "D": "<i>f</i>(<i>x</i>) = 2(<i>x</i> + 3)<sup>2</sup> + 7"
+     },
+     "answer": "A",
+     "explanation": "Choice A is correct. Factor 2 from the first two terms: 2(<i>x</i><sup>2</sup> − 6<i>x</i>) + 25. Complete the square inside: 2(<i>x</i><sup>2</sup> − 6<i>x</i> + 9) + 25 − 18 = 2(<i>x</i> − 3)<sup>2</sup> + 7. Choice C forgets to factor 2 out of −12<i>x</i> before taking half of the linear coefficient. Choice D uses the wrong sign inside the squared binomial. Choice B subtracts 9 instead of 2 × 9 = 18 from 25.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "math-04",
+     "number": 4,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Equivalent expressions",
+     "prompt": "A solid cube has edges of length 2x units, where x>0. Its surface area in square units is divided by its volume in cubic units. Which expression represents the quotient?",
+     "choices": {
+      "A": "6/x",
+      "B": "4/x",
+      "C": "3/x",
+      "D": "3x"
+     },
+     "answer": "C",
+     "explanation": "Choice C is correct. The surface area is 6(2x)² and the volume is (2x)³; their ratio simplifies to 3/x. Choice D reverses the power of x in the quotient. Choice A uses an edge length of x instead of 2x. Choice B uses an incorrect number of faces in computing area.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "math-05",
+     "number": 5,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear functions",
+     "prompt": "A reservoir initially contains 500 liters. Each hour, 10% of the amount present at the beginning of that hour is removed. How many liters remain after two hours?",
+     "choices": {
+      "A": "490",
+      "B": "400",
+      "C": "450",
+      "D": "405"
+     },
+     "answer": "D",
+     "explanation": "Choice D is correct. Multiply by 0.9 twice: 500(0.9)²=405. Choice C applies the decrease once. Choice A subtracts 10 liters rather than 10 percent. Choice B subtracts 100 liters linearly.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "math-06",
+     "number": 6,
+     "type": "mc",
+     "domain": "Problem-Solving and Data Analysis",
+     "skill": "Ratios, rates, proportional relationships, and units",
+     "prompt": "An agricultural sprayer applies liquid nutrient at a uniform rate of 4.5 liters per hectare. Given that 1 hectare equals 10,000 square meters and 1 liter equals 1,000 milliliters, how many milliliters of nutrient are applied per square meter?",
+     "choices": {
+      "A": "0.0045",
+      "B": "0.045",
+      "C": "0.225",
+      "D": "0.45"
+     },
+     "answer": "D",
+     "explanation": "Choice D is correct. Convert liters to milliliters: 4.5 liters = 4,500 milliliters. Divide by 10,000 square meters per hectare: 4,500 / 10,000 = 0.45 milliliters per square meter. Choice A divides by 1,000,000 instead of 10,000. Choice B divides by 100,000 instead of 10,000. Choice C halves the correct unit rate.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "math-07",
+     "number": 7,
+     "type": "mc",
+     "domain": "Geometry and Trigonometry",
+     "skill": "Lines, angles, and triangles",
+     "prompt": "An angle measuring 144° is divided by a ray into two adjacent angles, one of which is 18° larger than the other. What is the measure of the smaller angle, in degrees?",
+     "choices": {
+      "A": "126",
+      "B": "63",
+      "C": "81",
+      "D": "72"
+     },
+     "answer": "B",
+     "figure": "<svg role=\"img\" aria-label=\"An angle divided into smaller and larger adjacent angles.\" viewBox=\"0 0 500 310\" style=\"max-width:460px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit;font-size:16px;fill:currentColor\"><line x1=\"250\" y1=\"225\" x2=\"420\" y2=\"225\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"250\" y1=\"225\" x2=\"115\" y2=\"125\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"250\" y1=\"225\" x2=\"265\" y2=\"65\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"320\" y=\"195\" text-anchor=\"middle\" >larger</text><text x=\"195\" y=\"157\" text-anchor=\"middle\" >smaller</text><text x=\"250\" y=\"287\" text-anchor=\"middle\" >Figure not drawn to scale</text></svg>",
+     "explanation": "Choice B is correct. If the smaller is x, then x+x+18=144, so x=63. Choice C reports the larger angle. Choice A subtracts 18 but does not divide by 2. Choice D divides the total by 2 without using the difference.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "math-08",
+     "number": 8,
+     "type": "mc",
+     "domain": "Geometry and Trigonometry",
+     "skill": "Circles",
+     "prompt": "A circle has radius 10 centimeters. A sector of central angle 108° is removed. What is the area, in square centimeters, of the remaining part of the circle?",
+     "choices": {
+      "A": "100π",
+      "B": "30π",
+      "C": "70π",
+      "D": "140π"
+     },
+     "answer": "C",
+     "figure": "<svg role=\"img\" aria-label=\"Circle radius 10; unshaded sector central angle 108 degrees.\" viewBox=\"0 0 500 310\" style=\"max-width:460px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit;font-size:16px;fill:currentColor\"><circle cx=\"250\" cy=\"150\" r=\"110\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M 250,150 L 360,150 A 110,110 0 1 1 216.00813061875579,45.3837832075331 Z\" fill=\"currentColor\" fill-opacity=\".18\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M 250,150 L 360,150 A 110,110 0 0 0 216.00813061875579,45.3837832075331 Z\" fill=\"none\" stroke=\"currentColor\"/><text x=\"286\" y=\"125\" text-anchor=\"middle\" >108°</text><text x=\"305\" y=\"169\" text-anchor=\"middle\" >10</text><text x=\"250\" y=\"290\" text-anchor=\"middle\" >Figure not drawn to scale</text></svg>",
+     "explanation": "Choice C is correct. The remaining fraction is 252/360=0.7, so area=70π. Choice D doubles the remaining area. Choice A reports the full circle. Choice B reports the removed sector.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "math-09",
+     "number": 9,
+     "type": "spr",
+     "domain": "Algebra",
+     "skill": "Linear functions",
+     "prompt": "For a linear function <i>f</i>, <i>f</i>(3) = 11 and <i>f</i>(7) = 27. What is the value of <i>f</i>(12) − <i>f</i>(2)?",
+     "answer": [
+      "40"
+     ],
+     "explanation": "The correct answer is 40. The slope of <i>f</i> is (27 − 11)/(7 − 3) = 16/4 = 4. For any linear function with slope 4, <i>f</i>(12) − <i>f</i>(2) = 4(12 − 2) = 4(10) = 40.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "math-10",
+     "number": 10,
+     "type": "spr",
+     "domain": "Algebra",
+     "skill": "Linear equations in one variable",
+     "prompt": "A workshop cuts a 68-centimeter rod into two pieces. The longer piece is 8 centimeters more than twice the length of the shorter piece. What is the length, in centimeters, of the shorter piece?",
+     "answer": [
+      "20"
+     ],
+     "explanation": "The correct answer is 20. Let s be the shorter length: s+2s+8=68, so s=20.",
+     "difficulty": "medium"
+    }
+   ]
+  }
+ ]
+}
