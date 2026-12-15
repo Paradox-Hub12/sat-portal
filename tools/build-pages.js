@@ -13,7 +13,7 @@ const path = require("path");
 const http = require("http");
 const crypto = require("crypto");
 const { chromium } = require("playwright");
-const { SITE, BRAND, PAGES, LESSONS } = require("./pages.js");
+const { SITE, BRAND, PAGES, LESSONS, CHAPTERS, CHEATSHEETS } = require("./pages.js");
 
 const ROOT = path.resolve(__dirname, "..");
 const SHARE_IMAGE = "/assets/og/sat-share.png";
@@ -102,13 +102,55 @@ function lessonPages() {
     const sk = all[i], areaPage = PAGES.find((p) => p.page === "topic-" + sk.id);
     const data = require(path.join(ROOT, "src/lessons", l.slug + ".js"));
     const nx = all[i + 1] && ["craft", "info", "conv", "expr"].includes(all[i + 1].id) === ["craft", "info", "conv", "expr"].includes(sk.id) ? all[i + 1] : null;
-    const lesson = { ...data, slug: l.slug, name: sk.name,
+    const ch = CHAPTERS.map((c) => [c.slug, require(path.join(ROOT, "src/chapters", c.slug + ".js"))]).find(([, d]) => d.lesson === l.slug);
+    const lesson = { ...data, slug: l.slug, name: sk.name, chapter: ch ? [ch[0], ch[1].h1] : null,
       area: { name: areaPage.area, path: areaPage.path, skills: SKILLS[sk.id].map((s) => [s[0], s[1]]) },
       next: data.next === null ? null : nx ? [nx.slug, nx.name] : null };
     const url = `/lessons/${l.slug}.html`;
     return { path: url, file: url.slice(1), page: "lesson", nav: "study", title: l.title, description: l.description,
       crumbs: [["Study", "/study/"], [areaPage.area, areaPage.path], [sk.name, url]], lesson };
   });
+}
+
+// One page per chapter at /study/chapters/<slug>/, drawn by assets/chapter.js from src/chapters/<slug>.js.
+function chapterPages() {
+  const m = read("assets/sat.js").match(/const CHAPTERS_READY=(\[[^\]]*\]);/);
+  const ready = m ? JSON.parse(m[1]) : [];
+  const want = CHAPTERS.map((c) => c.slug);
+  if (ready.slice().sort().join() !== want.slice().sort().join()) throw new Error(`CHAPTERS_READY in assets/sat.js (${ready}) must match CHAPTERS in tools/pages.js (${want})`);
+  return CHAPTERS.map((c) => {
+    const areaPage = PAGES.find((p) => p.page === "topic-" + c.area);
+    if (!areaPage) throw new Error(`${c.slug}: unknown area ${c.area}`);
+    const data = require(path.join(ROOT, "src/chapters", c.slug + ".js"));
+    const url = `/study/chapters/${c.slug}/`;
+    const chapter = { ...data, slug: c.slug, area: { name: areaPage.area, path: areaPage.path } };
+    return { path: url, page: "chapter", nav: "study", title: c.title, description: c.description,
+      crumbs: [["Study", "/study/"], [areaPage.area, areaPage.path], [data.h1, url]], chapter };
+  });
+}
+
+// One page per cheat sheet at /study/cheat-sheets/<slug>/, drawn by assets/cheatsheet.js.
+function sheetPages() {
+  return CHEATSHEETS.map((c) => {
+    const data = require(path.join(ROOT, "src/cheatsheets", c.slug + ".js"));
+    const url = `/study/cheat-sheets/${c.slug}/`;
+    return { path: url, page: "cheatsheet", nav: "study", title: c.title, description: c.description,
+      crumbs: [["Study", "/study/"], [c.name, url]], sheet: { ...data, slug: c.slug } };
+  });
+}
+
+function sheetLd(p) {
+  return { "@context": "https://schema.org", "@type": "LearningResource", name: p.sheet.h1, description: p.description,
+    url: SITE + p.path, inLanguage: "en-US", isAccessibleForFree: true, learningResourceType: "Reference sheet",
+    educationalLevel: "High school", provider: { "@type": "Organization", name: BRAND, url: "https://myroughpage.com/" } };
+}
+
+function chapterLd(p) {
+  return { "@context": "https://schema.org", "@type": "LearningResource", name: p.chapter.h1, description: p.description,
+    url: SITE + p.path, inLanguage: "en-US", isAccessibleForFree: true, learningResourceType: "Interactive textbook chapter",
+    educationalLevel: "High school", timeRequired: `PT${p.chapter.minutes}M`, teaches: p.chapter.h1,
+    about: { "@type": "Thing", name: "SAT " + p.chapter.area.name },
+    provider: { "@type": "Organization", name: BRAND, url: "https://myroughpage.com/" } };
 }
 
 function lessonLd(p) {
@@ -132,6 +174,16 @@ function renderPage(shell, p, main, extraLd) {
     const data = JSON.stringify(p.lesson).replace(/</g, "\\u003c").replace(/\u2028|\u2029/g, (c) => (c === "\u2028" ? "\\u2028" : "\\u2029"));
     html = html.replace("</head>", () => `<link rel="stylesheet" href="/assets/lesson.css?v=${hash("assets/lesson.css")}">\n</head>`)
       .replace('<script src="/assets/sat.js', () => `<script>window.LESSON=${data};</script>\n<script src="/assets/lesson.js?v=${hash("assets/lesson.js")}" defer></script>\n<script src="/assets/sat.js`);
+  }
+  if (p.chapter) {
+    const data = JSON.stringify(p.chapter).replace(/</g, "\\u003c").replace(/\u2028|\u2029/g, (c) => (c === "\u2028" ? "\\u2028" : "\\u2029"));
+    html = html.replace("</head>", () => `<link rel="stylesheet" href="/assets/lesson.css?v=${hash("assets/lesson.css")}">\n<link rel="stylesheet" href="/assets/chapter.css?v=${hash("assets/chapter.css")}">\n</head>`)
+      .replace('<script src="/assets/sat.js', () => `<script>window.CHAPTER=${data};</script>\n<script src="/assets/chapter.js?v=${hash("assets/chapter.js")}" defer></script>\n<script src="/assets/sat.js`);
+  }
+  if (p.sheet) {
+    const data = JSON.stringify(p.sheet).replace(/</g, "\\u003c").replace(/\u2028|\u2029/g, (c) => (c === "\u2028" ? "\\u2028" : "\\u2029"));
+    html = html.replace("</head>", () => `<link rel="stylesheet" href="/assets/lesson.css?v=${hash("assets/lesson.css")}">\n<link rel="stylesheet" href="/assets/cheatsheet.css?v=${hash("assets/cheatsheet.css")}">\n</head>`)
+      .replace('<script src="/assets/sat.js', () => `<script>window.SHEET=${data};</script>\n<script src="/assets/cheatsheet.js?v=${hash("assets/cheatsheet.js")}" defer></script>\n<script src="/assets/sat.js`);
   }
   if (p.strategy) html = html.replace('<script src="/assets/sat.js', () => `<script src="/assets/strategies.js?v=${hash("assets/strategies.js")}" defer></script>\n<script src="/assets/sat.js`);
   return html;
@@ -168,8 +220,8 @@ function sitemap() {
 
 (async () => {
   const shell = read("src/shell.html");
-  PAGES.push(...lessonPages());
-  const extraFor = (p) => (p.path === "/" ? siteLd() : p.lesson ? [lessonLd(p)] : p.article ? [articleLd(p)] : []);
+  PAGES.push(...lessonPages(), ...chapterPages(), ...sheetPages());
+  const extraFor = (p) => (p.path === "/" ? siteLd() : p.lesson ? [lessonLd(p)] : p.chapter ? [chapterLd(p)] : p.sheet ? [sheetLd(p)] : p.article ? [articleLd(p)] : []);
   // 1. Write every page with an empty main, so the script can render it.
   for (const p of PAGES) write(fileFor(p), renderPage(shell, p, "", extraFor(p)));
 
