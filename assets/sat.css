@@ -970,6 +970,21 @@ details.faq .ans .short{font-weight:600}
 .tlevel .dots{display:inline-flex;gap:3px}
 .tlevel .dots i{width:8px;height:8px;border-radius:50%;border:1.5px solid var(--h);box-sizing:border-box}
 .tlevel .dots i.on{background:var(--h)}
+/* Difficulty colors: green (easy), orange (medium), red (hard). Text is a shade darker than the dots for contrast. */
+.tlevel.lv0{--lv:#16a34a;--lv-t:#166534}
+.tlevel.lv1{--lv:#ea580c;--lv-t:#9a3412}
+.tlevel.lv2{--lv:#dc2626;--lv-t:#991b1b}
+:root[data-theme="dark"] .tlevel.lv0{--lv:#4ade80;--lv-t:#86efac}
+:root[data-theme="dark"] .tlevel.lv1{--lv:#fb923c;--lv-t:#fdba74}
+:root[data-theme="dark"] .tlevel.lv2{--lv:#f87171;--lv-t:#fca5a5}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]) .tlevel.lv0{--lv:#4ade80;--lv-t:#86efac}
+  :root:not([data-theme="light"]) .tlevel.lv1{--lv:#fb923c;--lv-t:#fdba74}
+  :root:not([data-theme="light"]) .tlevel.lv2{--lv:#f87171;--lv-t:#fca5a5}
+}
+.tlevel[class*="lv"]{color:var(--lv-t)}
+.tlevel[class*="lv"] .dots i{border-color:var(--lv)}
+.tlevel[class*="lv"] .dots i.on{background:var(--lv)}
 .tmini{min-height:150px}
 .tgrid .tmore{min-height:150px}
 .tmini h3{font-size:1.2rem}

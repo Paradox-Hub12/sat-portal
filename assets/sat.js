@@ -436,8 +436,8 @@ function testStatus(id){
 const testNum=t=>t.name.match(/\d+$/)[0];
 const testLevel=t=>!t.note?0:/little tougher|Tougher harder/.test(t.note)?1:2;
 const LEVELS=["Standard","Tougher","Hard"];
-const levelTag=t=>{ const l=testLevel(t); return `<span class="tlevel"><span class="dots" aria-hidden="true">${[0,1,2].map(i=>`<i${i<=l?' class="on"':""}></i>`).join("")}</span>${LEVELS[l]}<span class="sr"> difficulty</span></span>`; };
-const miniLevelTag=lv=>{ const l=["easy","medium","hard"].indexOf(lv); return `<span class="tlevel"><span class="dots" aria-hidden="true">${[0,1,2].map(i=>`<i${i<=l?' class="on"':""}></i>`).join("")}</span>${["Easy","Medium","Hard"][l]}<span class="sr"> difficulty</span></span>`; };
+const levelTag=t=>{ const l=testLevel(t); return `<span class="tlevel lv${l}"><span class="dots" aria-hidden="true">${[0,1,2].map(i=>`<i${i<=l?' class="on"':""}></i>`).join("")}</span>${LEVELS[l]}<span class="sr"> difficulty</span></span>`; };
+const miniLevelTag=lv=>{ const l=["easy","medium","hard"].indexOf(lv); return `<span class="tlevel lv${l}"><span class="dots" aria-hidden="true">${[0,1,2].map(i=>`<i${i<=l?' class="on"':""}></i>`).join("")}</span>${["Easy","Medium","Hard"][l]}<span class="sr"> difficulty</span></span>`; };
 const statusTag=id=>{ const st=testStatus(id); return st.k==="avail"?"":`<span class="ttags">${BADGE[st.k]}</span>`; };
 const scoreStamp=b=>`<p class="tscore"><span>Best score</span><b>${b}</b></p>`;
 
