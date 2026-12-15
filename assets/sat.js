@@ -1580,7 +1580,7 @@ function route(){
   else if(pg==="calculator") viewCalculator();
   else if(pg==="intro") viewIntro();
   else if(pg==="404") view404();
-  else if(pg==="lesson") setNav("study");
+  else if(pg==="lesson"||pg==="chapter") setNav("study"); /* chapter pages are drawn by assets/chapter.js */
   else if(pg.startsWith("strat")) setNav("strategies"); /* strategy guides are drawn by assets/strategies.js */ /* lesson pages are drawn by assets/lesson.js */
   else viewHome();
   riseIn();

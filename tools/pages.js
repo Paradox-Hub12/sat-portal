@@ -244,4 +244,12 @@ const LESSONS = [
     description: "A free interactive SAT lesson on circles: arc length, sector area, radians and the equation of a circle, with a circle lab and a 10-question drill." },
 ];
 
-module.exports = { SITE, BRAND, PAGES, LESSONS };
+// Chapters: the long-form "read it properly" companion to each lesson, at /study/chapters/<slug>/.
+// The words live in src/chapters/<slug>.js; `area` is the Study area page id (as in SKILLS in assets/sat.js).
+const CHAPTERS = [
+  { slug: "linear-equations-one-variable", area: "alg",
+    title: "Linear Equations in One Variable, Explained: SAT Chapter | My Rough Page",
+    description: "A full SAT chapter on linear equations in one variable: balancing, clearing fractions, solution counts, word problems and Desmos, with labs and 6 practice questions." },
+];
+
+module.exports = { SITE, BRAND, PAGES, LESSONS, CHAPTERS };

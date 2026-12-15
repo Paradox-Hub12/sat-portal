@@ -13,7 +13,7 @@ const path = require("path");
 const http = require("http");
 const crypto = require("crypto");
 const { chromium } = require("playwright");
-const { SITE, BRAND, PAGES, LESSONS } = require("./pages.js");
+const { SITE, BRAND, PAGES, LESSONS, CHAPTERS } = require("./pages.js");
 
 const ROOT = path.resolve(__dirname, "..");
 const SHARE_IMAGE = "/assets/og/sat-share.png";
@@ -111,6 +111,27 @@ function lessonPages() {
   });
 }
 
+// One page per chapter at /study/chapters/<slug>/, drawn by assets/chapter.js from src/chapters/<slug>.js.
+function chapterPages() {
+  return CHAPTERS.map((c) => {
+    const areaPage = PAGES.find((p) => p.page === "topic-" + c.area);
+    if (!areaPage) throw new Error(`${c.slug}: unknown area ${c.area}`);
+    const data = require(path.join(ROOT, "src/chapters", c.slug + ".js"));
+    const url = `/study/chapters/${c.slug}/`;
+    const chapter = { ...data, slug: c.slug, area: { name: areaPage.area, path: areaPage.path } };
+    return { path: url, page: "chapter", nav: "study", title: c.title, description: c.description,
+      crumbs: [["Study", "/study/"], [areaPage.area, areaPage.path], [data.h1, url]], chapter };
+  });
+}
+
+function chapterLd(p) {
+  return { "@context": "https://schema.org", "@type": "LearningResource", name: p.chapter.h1, description: p.description,
+    url: SITE + p.path, inLanguage: "en-US", isAccessibleForFree: true, learningResourceType: "Interactive textbook chapter",
+    educationalLevel: "High school", timeRequired: `PT${p.chapter.minutes}M`, teaches: p.chapter.h1,
+    about: { "@type": "Thing", name: "SAT " + p.chapter.area.name },
+    provider: { "@type": "Organization", name: BRAND, url: "https://myroughpage.com/" } };
+}
+
 function lessonLd(p) {
   return { "@context": "https://schema.org", "@type": "LearningResource", name: p.lesson.h1, description: p.description,
     url: SITE + p.path, inLanguage: "en-US", isAccessibleForFree: true, learningResourceType: "Interactive lesson",
@@ -132,6 +153,11 @@ function renderPage(shell, p, main, extraLd) {
     const data = JSON.stringify(p.lesson).replace(/</g, "\\u003c").replace(/\u2028|\u2029/g, (c) => (c === "\u2028" ? "\\u2028" : "\\u2029"));
     html = html.replace("</head>", () => `<link rel="stylesheet" href="/assets/lesson.css?v=${hash("assets/lesson.css")}">\n</head>`)
       .replace('<script src="/assets/sat.js', () => `<script>window.LESSON=${data};</script>\n<script src="/assets/lesson.js?v=${hash("assets/lesson.js")}" defer></script>\n<script src="/assets/sat.js`);
+  }
+  if (p.chapter) {
+    const data = JSON.stringify(p.chapter).replace(/</g, "\\u003c").replace(/\u2028|\u2029/g, (c) => (c === "\u2028" ? "\\u2028" : "\\u2029"));
+    html = html.replace("</head>", () => `<link rel="stylesheet" href="/assets/lesson.css?v=${hash("assets/lesson.css")}">\n<link rel="stylesheet" href="/assets/chapter.css?v=${hash("assets/chapter.css")}">\n</head>`)
+      .replace('<script src="/assets/sat.js', () => `<script>window.CHAPTER=${data};</script>\n<script src="/assets/chapter.js?v=${hash("assets/chapter.js")}" defer></script>\n<script src="/assets/sat.js`);
   }
   if (p.strategy) html = html.replace('<script src="/assets/sat.js', () => `<script src="/assets/strategies.js?v=${hash("assets/strategies.js")}" defer></script>\n<script src="/assets/sat.js`);
   return html;
@@ -168,8 +194,8 @@ function sitemap() {
 
 (async () => {
   const shell = read("src/shell.html");
-  PAGES.push(...lessonPages());
-  const extraFor = (p) => (p.path === "/" ? siteLd() : p.lesson ? [lessonLd(p)] : p.article ? [articleLd(p)] : []);
+  PAGES.push(...lessonPages(), ...chapterPages());
+  const extraFor = (p) => (p.path === "/" ? siteLd() : p.lesson ? [lessonLd(p)] : p.chapter ? [chapterLd(p)] : p.article ? [articleLd(p)] : []);
   // 1. Write every page with an empty main, so the script can render it.
   for (const p of PAGES) write(fileFor(p), renderPage(shell, p, "", extraFor(p)));
 

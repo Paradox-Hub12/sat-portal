@@ -49,6 +49,13 @@ The lesson's title and description live in `LESSONS` in `tools/pages.js`.
 SEO checklist for every new page: real address, unique title, a useful description, breadcrumbs,
 links to and from related pages, and a sitemap entry (automatic). No thin or keyword-stuffed pages.
 
+Chapters: the long-form companion to a lesson ("read it properly"), at `/study/chapters/<slug>/`. Each chapter's words
+are a data file in `src/chapters/<slug>.js`; its title, description and Study area live in `CHAPTERS` in `tools/pages.js`.
+`assets/chapter.js` plus `assets/chapter.css` (and the shared question styles in `assets/lesson.css`) draw the page: header,
+"In short", key ideas, numbered sections with labs (balance, steps, slider, compare), worked examples, traps, a
+self-check whose choices are reshuffled with balanced keys on every visit, and a two-sentence takeaway. Write every
+chapter in the site's own words and examples; reference material is for knowledge only.
+
 Strategy guides: `assets/strategies.js` draws the pages under `/strategies/` (pages with `strategy: true` in `tools/pages.js`; `article` adds Article markup).
 
 The link preview image is `assets/og/sat-share.png`, made from `tools/share-image.html` with `node tools/make-share-image.js`.
