@@ -1,0 +1,407 @@
+{
+ "id": "mini-veryhard-2",
+ "title": "Very Hard Mini Test 2",
+ "mini": true,
+ "level": "veryhard",
+ "note": "All questions are original and were written for SAT Portal. Some passages describe hypothetical studies; data labeled hypothetical are invented for practice. Short stories and poems identified as written for this test are original.",
+ "modules": [
+  {
+   "section": "rw",
+   "module": 1,
+   "minutes": 14,
+   "questions": [
+    {
+     "id": "rw-01",
+     "number": 1,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Words in Context",
+     "passage": "In much Baroque ensemble music, the keyboard player read only a bass line with small numerals above it, which indicated the harmonies to be played but not which notes to place where, how to space them, or how to animate them. Musicologist Hanne Lund objects to modern editions that print a single fully written-out keyboard part, as if it were what the composer intended. The harmonies were fixed by the composer, she notes, but their realization was ______ by convention rather than determined by it: rules of voice leading ruled out some choices, yet within those limits, each player's version could differ from the next player's, and even from performance to performance.",
+     "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+     "choices": {
+      "A": "circumscribed",
+      "B": "stipulated",
+      "C": "supplanted",
+      "D": "disregarded"
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer. The text says rules \"ruled out some choices\" but that \"within those limits\" players' versions differed. Convention limited the realization without fixing it, which is what \"circumscribed\" (restricted within bounds) means, and it fits the contrast with \"determined by it.\" Choice B is incorrect because \"stipulated\" means specified as a requirement, which is close to \"determined\" and so cannot be contrasted with it. Choice C is incorrect because \"supplanted\" means replaced; convention did not replace the realization but limited how it could be done. Choice D is incorrect because \"disregarded\" means ignored, but the text says the rules of voice leading actually ruled out some choices."
+    },
+    {
+     "id": "rw-02",
+     "number": 2,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Text Structure and Purpose",
+     "passage": "Visitors to old European churches and houses are often told that the window panes are thicker at the bottom than at the top because glass is a liquid that has slowly flowed downward over the centuries. The explanation persisted for decades, even in some textbooks. Calculations of the viscosity of medieval glass, however, indicate that at room temperature it would take far longer than the age of the universe for such glass to sag noticeably. The unevenness instead reflects how panes were made: spinning molten glass into a broad disk produced sheets that varied in thickness, and glaziers usually, though not always, set the heavier edge at the bottom. Some old panes have been found installed thick edge up.",
+     "prompt": "Which choice best describes the overall structure of the text?",
+     "choices": {
+      "A": "It describes a feature of old objects that was taken as evidence of a physical process, then presents evidence that the feature instead resulted from how the objects were made and installed.",
+      "B": "It presents two competing explanations for the uneven thickness of old window panes, then argues that the available evidence cannot yet decide between them.",
+      "C": "It explains how a method of making window glass was developed, then shows that medieval glaziers improved on that method over the centuries.",
+      "D": "It identifies a flaw in medieval window glass, then describes the steps later glaziers took to prevent the flaw from appearing in their own work."
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer. The text first describes a widely repeated claim that old panes are thicker at the bottom because glass flows. It then gives evidence against that claim (viscosity calculations) and explains the unevenness by how panes were made (spinning molten glass into disks) and installed (usually heavier edge down, though some panes are thick edge up). Choice B is incorrect because the text does not leave the question undecided; it rejects the flowing-glass explanation and supports the manufacturing one. Choice C is incorrect because the text does not trace how the disk method was developed or improved over time. Choice D is incorrect because the text does not describe any steps glaziers took to prevent uneven thickness; it explains where the unevenness came from."
+    },
+    {
+     "id": "rw-03",
+     "number": 3,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Cross-Text Connections",
+     "passage": "Text 1\nSurveys of hundreds of languages have found that languages spoken by very large populations tend to have simpler systems of word endings than languages spoken by small communities, marking fewer distinctions of case, gender, and tense on the word itself. Some linguists conclude that population size itself drives this simplification: the more speakers a language has, the more pressure there is for its grammar to become easy to use.\n\nText 2\nLinguist Sara Odegaard points out that languages spoken by large populations are also, almost always, languages that many people have learned as adults. Adult learners, unlike children, have notorious difficulty mastering complex systems of word endings, and the forms they use can spread to the wider community. When Odegaard compared languages of similar size, those with a long history of absorbing adult learners had markedly simpler word endings than those without such a history.",
+     "prompt": "Based on the texts, how would Odegaard (Text 2) most likely respond to the conclusion drawn by some linguists in Text 1?",
+     "choices": {
+      "A": "By arguing that the pattern described in the surveys does not actually exist once languages of similar size are compared",
+      "B": "By agreeing that population size drives simplification but adding that the effect is strongest among languages learned by children",
+      "C": "By suggesting that a factor closely associated with population size, rather than population size itself, may explain the pattern",
+      "D": "By claiming that languages spoken by small communities tend to become simpler over time as more adults learn them"
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer. Text 1's linguists conclude that population size itself causes simpler word endings. Odegaard notes that large languages almost always have many adult learners and finds that, among languages of similar size, those with more adult learners are simpler. She would therefore argue that the history of adult learning, which goes along with large population size, may be the real cause. Choice A is incorrect because Odegaard does not deny the pattern; her explanation accepts that large languages tend to be simpler. Choice B is incorrect because Odegaard does not agree that population size itself drives simplification, and she links simplification to adult learners, not children. Choice D is incorrect because Odegaard compares languages of similar size and makes no claim about small communities in general becoming simpler over time."
+    },
+    {
+     "id": "rw-04",
+     "number": 4,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Command of Evidence: Textual",
+     "passage": "The following text is from a poem written for this test. In the poem, the speaker watches a heron standing in a river.\n\nThe water hurries past its knees\nas if the bird were stone;\nI took it once for something tired,\na gray coat hung to dry.\nBut every muscle that it owns\nis spent on standing still,\nuntil a silver flicker breaks\nthe surface, and it strikes.",
+     "prompt": "Which choice most effectively uses lines from the poem to illustrate the claim that the speaker has revised an earlier impression of the heron's stillness?",
+     "choices": {
+      "A": "\"The water hurries past its knees / as if the bird were stone;\"",
+      "B": "\"I took it once for something tired, / ... / But every muscle that it owns / is spent on standing still,\"",
+      "C": "\"is spent on standing still, / until a silver flicker breaks / the surface, and it strikes.\"",
+      "D": "\"I took it once for something tired, / a gray coat hung to dry.\""
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer. The claim has two parts: the speaker once had an impression of the heron's stillness and has since revised it. Choice B gives both: the earlier impression (\"I took it once for something tired\") and, introduced by \"But,\" the revised view that the stillness takes \"every muscle that it owns.\" Choice A is incorrect because it describes the heron's stillness but shows no earlier impression or change of mind. Choice C is incorrect because it shows the effort of standing still and the strike that ends it but not the earlier impression the speaker revised. Choice D is incorrect because it gives only the earlier impression, not the revision."
+    },
+    {
+     "id": "rw-05",
+     "number": 5,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Command of Evidence: Quantitative",
+     "passage": "A linguist counted English loanwords in four regional newspapers in a non-English-speaking country, comparing issues from 1900 and 1950. Of the four cities where the papers were published, only one gained a railway link to the capital during that period: the cities of the <i>Coastal Herald</i> and the <i>River Times</i> were already linked by 1900, and the city of the <i>Mountain Gazette</i> was never linked. The linguist hypothesized that a new railway link would be associated with an especially large rise in loanwords. Assuming that the railway reached the city of the <i>Valley Courier</i>, data from the table most strongly support the hypothesis because ______",
+     "prompt": "Which choice most effectively uses data from the table to complete the statement?",
+     "choices": {
+      "A": "the <i>Coastal Herald</i> used more loanwords per 10,000 words than any other newspaper in both 1900 and 1950.",
+      "B": "the <i>Valley Courier</i> used fewer loanwords per 10,000 words in 1900 than any of the other three newspapers did.",
+      "C": "the number of loanwords per 10,000 words rose by less in the <i>Mountain Gazette</i> than in the <i>Coastal Herald</i>.",
+      "D": "the number of loanwords per 10,000 words rose by more in the <i>Valley Courier</i> than in any of the other three newspapers."
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer. The hypothesis links a new railway to an especially large rise in loanwords. The <i>Valley Courier</i>, the only paper whose city gained a link, rose from 18 to 52 per 10,000 words, an increase of 34, compared with 22 for the <i>Coastal Herald</i>, 7 for the <i>Mountain Gazette</i>, and 2 for the <i>River Times</i>. Choice A is incorrect because it is true but concerns the overall level of loanwords, not the size of the rise in the city that gained a railway. Choice B is incorrect because it is true but describes only the starting point in 1900, which says nothing about how much loanword use rose. Choice C is incorrect because it is true but compares two papers whose cities did not gain a railway during the period, so it does not show that the newly linked city had an especially large rise.",
+     "table": {
+      "title": "English Loanwords per 10,000 Words",
+      "headers": [
+       "Newspaper",
+       "1900",
+       "1950"
+      ],
+      "rows": [
+       [
+        "<i>Coastal Herald</i>",
+        "41",
+        "63"
+       ],
+       [
+        "<i>Valley Courier</i>",
+        "18",
+        "52"
+       ],
+       [
+        "<i>Mountain Gazette</i>",
+        "22",
+        "29"
+       ],
+       [
+        "<i>River Times</i>",
+        "35",
+        "37"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "rw-06",
+     "number": 6,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Inferences",
+     "passage": "Most of the giant planets known as hot Jupiters, which orbit very close to their stars, are thought to have formed much farther out and later migrated inward. Two routes have been proposed. In gradual migration, a young planet spirals inward through the disk of gas surrounding its newly formed star, a process expected to leave its orbit nearly circular and closely aligned with the star's equator. In violent migration, gravitational encounters with other planets fling a planet onto a highly elongated, steeply tilted orbit, which tides raised on the star later shrink and round out. Astronomers have found that a substantial fraction of known hot Jupiters orbit at steep angles to their stars' equators, which suggests that ______",
+     "prompt": "Which choice most logically completes the text?",
+     "choices": {
+      "A": "gradual migration through a gas disk cannot by itself account for all hot Jupiters.",
+      "B": "tides raised on a star are capable of tilting the orbits of planets that migrated gradually through a gas disk.",
+      "C": "most hot Jupiters formed close to their stars rather than migrating inward from farther out.",
+      "D": "violent migration produces hot Jupiters with circular orbits that are aligned with their stars' equators."
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer. Gradual migration is expected to leave orbits \"closely aligned with the star's equator,\" yet many hot Jupiters orbit at steep angles to their stars' equators. Those tilted orbits fit violent migration, so gradual migration alone cannot explain every hot Jupiter. Choice B is incorrect because the text says tides \"shrink and round out\" orbits, not that they tilt them. Choice C is incorrect because the tilted orbits are evidence about how the planets migrated, not evidence that they formed in place; the text gives no support for in-place formation. Choice D is incorrect because the text says violent migration produces \"steeply tilted\" orbits, so it would not explain aligned ones."
+    },
+    {
+     "id": "rw-07",
+     "number": 7,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Boundaries",
+     "passage": "The surviving records of the 1838 survey voyage include a logbook kept by the captain, who wrote in a cramped, heavily abbreviated ______ a set of watercolors of coastlines and harbors painted by the ship's artist, Elias Brand; and dozens of letters sent home by the crew, many of them never delivered.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "hand",
+      "B": "hand,",
+      "C": "hand:",
+      "D": "hand;"
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer. The sentence lists three items, and the items themselves contain commas (\"a cramped, heavily abbreviated hand\" and \"Elias Brand\"). In such a list, semicolons separate the items, as the semicolon already placed after \"Brand\" shows. A semicolon after \"hand\" is needed to match it. Choice A is incorrect because without punctuation the first and second items run together, making it seem that the captain wrote \"a set of watercolors.\" Choice B is incorrect because a comma here would not separate the items consistently with the semicolon used later in the same list. Choice C is incorrect because a colon would wrongly suggest that what follows explains the captain's handwriting."
+    },
+    {
+     "id": "rw-08",
+     "number": 8,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Boundaries",
+     "passage": "Many residents of St. Louis distrusted the new bridge across the Mississippi River when it opened in 1874. The Eads Bridge, designed by engineer James Eads and the first major bridge in the world to rely on steel as its primary structural ______ was tested in public, according to a popular account, by leading an elephant across it, on the belief that such an animal would refuse to step onto an unsafe structure.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "material, it",
+      "B": "material; was",
+      "C": "material, was",
+      "D": "material was"
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer. The phrase \"designed by engineer James Eads and the first major bridge ... structural material\" interrupts the subject \"The Eads Bridge\" and its verb \"was tested.\" It begins with a comma after \"Bridge,\" so it must end with a comma before \"was.\" Choice A is incorrect because adding \"it\" gives the sentence a second subject for the same verb and leaves \"The Eads Bridge\" without a verb. Choice B is incorrect because a semicolon cannot separate a subject from its verb. Choice D is incorrect because it omits the comma that must close the interrupting phrase, which was opened by the comma after \"Bridge.\""
+    },
+    {
+     "id": "rw-09",
+     "number": 9,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Form, Structure, and Sense",
+     "passage": "Archaeologists who excavated a waterlogged settlement in the 1960s recovered dozens of wooden posts but, lacking the funds for laboratory testing, reburied most of them when the site was backfilled. Tree-ring dating has since shown that the few posts they kept were cut in a single winter. If the reburied posts ______ dated before the site was backfilled, the excavators would have known whether the whole settlement was built at once.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "were",
+      "B": "would have been",
+      "C": "had been",
+      "D": "have been"
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer. The sentence describes a condition contrary to past fact (the posts were not dated before the site was backfilled) and its imagined result (\"would have known\"). The \"if\" clause of such a sentence takes the past perfect, \"had been.\" Choice A is incorrect because \"were\" is used for conditions contrary to present fact, not past fact. Choice B is incorrect because \"would have been\" belongs in the result clause, not in the \"if\" clause. Choice D is incorrect because the present perfect \"have been\" does not express a condition contrary to past fact and does not fit with \"would have known.\""
+    },
+    {
+     "id": "rw-10",
+     "number": 10,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Form, Structure, and Sense",
+     "passage": "For more than a century, the weather diaries kept by the harbor masters of a Baltic port sat largely unread in the city's municipal archive. Since the archive placed digital copies of the diaries online in 2009, the number of studies that draw on their daily records of wind, ice, and sea level ______ more than tripled, and climate scientists now use them to extend instrument records back into the eighteenth century.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "have",
+      "B": "has",
+      "C": "are",
+      "D": "were"
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer. The subject of the verb is \"the number,\" which is singular; the phrase \"of studies that draw on their daily records of wind, ice, and sea level\" only describes it. The singular \"has\" agrees with \"the number,\" and the present perfect fits a change that began in 2009 and continues to the present. Choice A is incorrect because the plural \"have\" agrees with \"studies\" or \"records,\" not with the singular subject \"the number.\" Choice C is incorrect because \"are\" is plural and does not form a correct verb with \"tripled\" in this sentence. Choice D is incorrect because \"were\" is plural and the passive \"were tripled\" does not fit the sentence."
+    },
+    {
+     "id": "rw-11",
+     "number": 11,
+     "type": "mc",
+     "domain": "Expression of Ideas",
+     "skill": "Transitions",
+     "passage": "When wolves were reintroduced to Yellowstone National Park in 1995, many observers credited them with reviving streamside willow and aspen by frightening elk away from the places where the elk had browsed most heavily. Later studies complicated this account: elk numbers also fell because of hunting and growing numbers of bears, and willows recovered unevenly, flourishing in some valleys but not in others. ______ few researchers dispute that the return of wolves altered where and how elk fed in at least some parts of the park.",
+     "prompt": "Which choice completes the text with the most logical transition?",
+     "choices": {
+      "A": "For instance,",
+      "B": "Indeed,",
+      "C": "Consequently,",
+      "D": "Even so,"
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer. The previous sentence qualifies the claim that wolves revived the willows by naming other causes and uneven recovery. The final sentence then affirms what still holds despite those complications: wolves did change elk feeding. \"Even so\" signals a point that stands in spite of what came before. Choice A is incorrect because the final sentence is not an example of the complications just described. Choice B is incorrect because \"Indeed\" would reinforce the preceding point, but the final sentence pulls in a different direction from it. Choice C is incorrect because researchers' agreement that wolves changed elk behavior does not result from the evidence that other factors mattered."
+    },
+    {
+     "id": "rw-12",
+     "number": 12,
+     "type": "mc",
+     "domain": "Expression of Ideas",
+     "skill": "Rhetorical Synthesis",
+     "passage": "While researching a topic, a student has taken the following notes:\n• Rongorongo is a system of glyphs carved on about two dozen wooden objects from Rapa Nui (Easter Island).\n• The script has never been deciphered.\n• Europeans first reached Rapa Nui in 1722.\n• Some scholars argued that islanders created rongorongo only after seeing European writing, possibly during a Spanish visit in 1770.\n• A 2024 radiocarbon study dated the wood of one rongorongo tablet to the 1400s.\n• Radiocarbon dating shows when the tree was cut, not when the glyphs were carved; the glyphs could have been carved on older wood.\n\nThe student wants to present the 2024 finding as a challenge to an earlier view while acknowledging a limitation of the finding.",
+     "prompt": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+     "choices": {
+      "A": "Some scholars argued that rongorongo arose only after islanders saw European writing in 1770, but a 2024 study dated one tablet to the 1400s, centuries before Europeans reached Rapa Nui.",
+      "B": "Some scholars argued that rongorongo arose only after islanders saw European writing in 1770, but a 2024 study dated one tablet's wood to the 1400s, though the glyphs may have been carved later.",
+      "C": "A 2024 study dated the wood of one rongorongo tablet to the 1400s, but because the glyphs may have been carved on older wood, the date alone cannot show when the script was created.",
+      "D": "Because the wood of one rongorongo tablet dates to the 1400s, a 2024 study showed that the script must have existed before Europeans reached Rapa Nui in 1722."
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer. It states the earlier view (rongorongo arose after islanders saw European writing), presents the 2024 date as evidence against it, and acknowledges the limitation that the glyphs may have been carved later than the wood. Choice A is incorrect because it challenges the earlier view but presents the date as the tablet's age, with no limitation acknowledged. Choice C is incorrect because it acknowledges the limitation but never states the earlier view that the finding challenges. Choice D is incorrect because it treats the date as proof that the script existed before 1722, ignoring the limitation, and it does not mention the earlier view."
+    }
+   ]
+  },
+  {
+   "section": "math",
+   "module": 1,
+   "minutes": 16,
+   "questions": [
+    {
+     "id": "math-01",
+     "number": 1,
+     "type": "mc",
+     "domain": "Algebra",
+     "skill": "Linear functions",
+     "prompt": "For the linear function <i>f</i>, <i>f</i>(3) − <i>f</i>(−1) = 10 and <i>f</i>(<i>f</i>(0)) = 21. What is the value of <i>f</i>(4)?",
+     "choices": {
+      "A": "16",
+      "B": "10",
+      "C": "21",
+      "D": "26"
+     },
+     "answer": "A",
+     "explanation": "Choice A is correct. The slope of <i>f</i> is (<i>f</i>(3) − <i>f</i>(−1))/(3 − (−1)) = 10/4 = 2.5, so <i>f</i>(<i>x</i>) = 2.5<i>x</i> + <i>b</i>, where <i>b</i> = <i>f</i>(0). Then <i>f</i>(<i>f</i>(0)) = <i>f</i>(<i>b</i>) = 2.5<i>b</i> + <i>b</i> = 3.5<i>b</i> = 21, so <i>b</i> = 6. Therefore <i>f</i>(4) = 2.5(4) + 6 = 16. Choice B is incorrect. This is 2.5(4), which leaves out the <i>y</i>-intercept. Choice C is incorrect. This is the value of <i>f</i>(<i>f</i>(0)), not <i>f</i>(4). Choice D is incorrect. This results from dividing 10 by 2 instead of 4 to get a slope of 5, then using <i>b</i> = 6: 5(4) + 6 = 26."
+    },
+    {
+     "id": "math-02",
+     "number": 2,
+     "type": "spr",
+     "domain": "Algebra",
+     "skill": "Linear equations in two variables",
+     "prompt": "In the <i>xy</i>-plane, line ℓ has an <i>x</i>-intercept of (2<i>a</i>, 0) and a <i>y</i>-intercept of (0, <i>a</i> + 3), where <i>a</i> is a nonzero constant. Line ℓ passes through the point (4, 2) and has a positive slope. What is the value of <i>a</i>?",
+     "answer": [
+      "-2"
+     ],
+     "explanation": "The correct answer is −2. A line with <i>x</i>-intercept 2<i>a</i> and <i>y</i>-intercept <i>a</i> + 3 has the equation <i>x</i>/(2<i>a</i>) + <i>y</i>/(<i>a</i> + 3) = 1. Substituting (4, 2) gives 2/<i>a</i> + 2/(<i>a</i> + 3) = 1. Multiplying by <i>a</i>(<i>a</i> + 3) gives 2(<i>a</i> + 3) + 2<i>a</i> = <i>a</i><sup>2</sup> + 3<i>a</i>, so <i>a</i><sup>2</sup> − <i>a</i> − 6 = 0 and <i>a</i> = 3 or <i>a</i> = −2. If <i>a</i> = 3, the intercepts are (6, 0) and (0, 6), so the slope is −1, which is negative. If <i>a</i> = −2, the intercepts are (−4, 0) and (0, 1), so the slope is 1/4, which is positive. Therefore <i>a</i> = −2."
+    },
+    {
+     "id": "math-03",
+     "number": 3,
+     "type": "mc",
+     "domain": "Algebra",
+     "skill": "Linear equations in one variable",
+     "prompt": "<i>k</i>(<i>x</i> − 4) = 3<i>x</i> + 2<i>k</i> − 20<br>In the given equation, <i>k</i> is an integer constant. For some values of <i>k</i>, the equation has exactly one solution, and that solution is a positive integer. What is the greatest possible value of that solution?",
+     "choices": {
+      "A": "5",
+      "B": "8",
+      "C": "7",
+      "D": "6"
+     },
+     "answer": "B",
+     "explanation": "Choice B is correct. Rearranging gives <i>kx</i> − 3<i>x</i> = 6<i>k</i> − 20, so (<i>k</i> − 3)<i>x</i> = 6<i>k</i> − 20. If <i>k</i> = 3, this becomes 0 = −2, which has no solution, so <i>k</i> ≠ 3 and <i>x</i> = (6<i>k</i> − 20)/(<i>k</i> − 3) = 6 − 2/(<i>k</i> − 3). For <i>x</i> to be an integer, <i>k</i> − 3 must divide 2, so <i>k</i> − 3 is 1, 2, −1, or −2, giving <i>x</i> = 4, 5, 8, or 7, all positive. The greatest is 8, when <i>k</i> = 2. Choice A is incorrect. This results from considering only positive values of <i>k</i> − 3, which give <i>x</i> = 4 or 5. Choice C is incorrect. This is the solution when <i>k</i> − 3 = −2, but <i>k</i> − 3 = −1 gives a greater solution. Choice D is incorrect. This is the value that 6 − 2/(<i>k</i> − 3) approaches but never reaches."
+    },
+    {
+     "id": "math-04",
+     "number": 4,
+     "type": "spr",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+     "prompt": "The equation 2<i>x</i><sup>2</sup> − 7<i>x</i> + <i>k</i> = 0, where <i>k</i> is a constant, has two real solutions, and one solution is 3 greater than the other. What is the value of <i>k</i>?",
+     "answer": [
+      "13/8",
+      "1.625"
+     ],
+     "explanation": "The correct answer is 13/8. Let the solutions be <i>r</i> and <i>s</i>, with <i>r</i> − <i>s</i> = 3. The sum of the solutions of 2<i>x</i><sup>2</sup> − 7<i>x</i> + <i>k</i> = 0 is 7/2, so <i>r</i> + <i>s</i> = 3.5. Solving these two equations gives <i>r</i> = 3.25 and <i>s</i> = 0.25. The product of the solutions is <i>k</i>/2, so <i>k</i>/2 = 3.25 × 0.25 = 0.8125 and <i>k</i> = 1.625, or 13/8. Either 13/8 or 1.625 may be entered."
+    },
+    {
+     "id": "math-05",
+     "number": 5,
+     "type": "spr",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear functions",
+     "prompt": "The function <i>f</i> is defined by <i>f</i>(<i>x</i>) = (<i>x</i><sup>2</sup> − 9)/(<i>x</i><sup>2</sup> − <i>x</i> − 6). The equation <i>f</i>(<i>x</i>) = <i>k</i>, where <i>k</i> is a constant, has no real solution for exactly two values of <i>k</i>. What is the sum of these two values of <i>k</i>?",
+     "answer": [
+      "11/5",
+      "2.2"
+     ],
+     "explanation": "The correct answer is 11/5. Factoring gives <i>f</i>(<i>x</i>) = (<i>x</i> − 3)(<i>x</i> + 3)/((<i>x</i> − 3)(<i>x</i> + 2)), which is defined for <i>x</i> ≠ 3 and <i>x</i> ≠ −2. For those values, <i>f</i>(<i>x</i>) = (<i>x</i> + 3)/(<i>x</i> + 2) = 1 + 1/(<i>x</i> + 2). Since 1/(<i>x</i> + 2) is never 0, <i>f</i>(<i>x</i>) is never 1. Also, the only <i>x</i> with (<i>x</i> + 3)/(<i>x</i> + 2) = 6/5 is <i>x</i> = 3, which is excluded, so <i>f</i>(<i>x</i>) is never 6/5. Every other value is reached. The sum is 1 + 6/5 = 11/5, which may be entered as 11/5 or 2.2."
+    },
+    {
+     "id": "math-06",
+     "number": 6,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Equivalent expressions",
+     "prompt": "The polynomial 6<i>x</i><sup>3</sup> + <i>kx</i><sup>2</sup> − 13<i>x</i> + 6, where <i>k</i> is a constant, has 2<i>x</i> − 3 as a factor. What is the value of <i>k</i>?",
+     "choices": {
+      "A": "−43/3",
+      "B": "−3",
+      "C": "−7/3",
+      "D": "2"
+     },
+     "answer": "B",
+     "explanation": "Choice B is correct. If 2<i>x</i> − 3 is a factor, the polynomial equals 0 when <i>x</i> = 3/2: 6(27/8) + <i>k</i>(9/4) − 13(3/2) + 6 = 81/4 + 9<i>k</i>/4 − 78/4 + 24/4 = (27 + 9<i>k</i>)/4. Setting this equal to 0 gives <i>k</i> = −3. (Check: 6<i>x</i><sup>3</sup> − 3<i>x</i><sup>2</sup> − 13<i>x</i> + 6 = (2<i>x</i> − 3)(3<i>x</i><sup>2</sup> + 3<i>x</i> − 2).) Choice A is incorrect. This results from substituting <i>x</i> = 3, as if the factor were <i>x</i> − 3. Choice C is incorrect. This results from substituting <i>x</i> = −3/2, the solution of 2<i>x</i> + 3 = 0. Choice D is incorrect. This results from substituting <i>x</i> = 2/3, the reciprocal of the correct value."
+    },
+    {
+     "id": "math-07",
+     "number": 7,
+     "type": "mc",
+     "domain": "Problem-Solving and Data Analysis",
+     "skill": "Percentages",
+     "prompt": "A store increased the price of a jacket by <i>x</i>%. Later, it decreased the new price by 2<i>x</i>%. The final price was 12% less than the original price. What is the value of <i>x</i>?",
+     "choices": {
+      "A": "6",
+      "B": "20",
+      "C": "12",
+      "D": "10"
+     },
+     "answer": "D",
+     "explanation": "Choice D is correct. Let <i>u</i> = <i>x</i>/100. Then (1 + <i>u</i>)(1 − 2<i>u</i>) = 0.88, so 1 − <i>u</i> − 2<i>u</i><sup>2</sup> = 0.88, or 2<i>u</i><sup>2</sup> + <i>u</i> − 0.12 = 0. The quadratic formula gives <i>u</i> = (−1 + √1.96)/4 = (−1 + 1.4)/4 = 0.1 (the other root is negative). So <i>x</i> = 10. Check: 1.10 × 0.80 = 0.88. Choice A is incorrect. This results from solving 2<i>x</i> = 12 as if the decrease of 2<i>x</i>% alone produced the 12% drop. Choice B is incorrect. This is the percent decrease, 2<i>x</i>, not <i>x</i>. Choice C is incorrect. This results from adding the percents, <i>x</i> − 2<i>x</i> = −12, which ignores that the second change applies to the increased price."
+    },
+    {
+     "id": "math-08",
+     "number": 8,
+     "type": "mc",
+     "domain": "Problem-Solving and Data Analysis",
+     "skill": "One-variable data: distributions and measures of center and spread",
+     "prompt": "A data set consists of 9 numbers with a mean of 40 and a median of 38. Two numbers, 20 and 70, are added to the data set. Which of the following must be true about the new data set of 11 numbers?",
+     "choices": {
+      "A": "The mean is greater than in the original data set, and the median is the same.",
+      "B": "Both the mean and the median are greater than in the original data set.",
+      "C": "The mean and the median are both the same as in the original data set.",
+      "D": "The mean is the same as in the original data set, and the median is greater."
+     },
+     "answer": "A",
+     "explanation": "Choice A is correct. The original sum is 9 × 40 = 360, so the new sum is 360 + 20 + 70 = 450, and the new mean is 450/11 ≈ 40.9, which is greater than 40. In the original set, the median 38 is the 5th of 9 ordered values. The number 20 is less than 38 and the number 70 is greater than 38, so one new value goes below the old median and one goes above it. The old median becomes the 6th of 11 values, which is the new median, so the median is still 38. Choice B is incorrect. The median stays 38 because one added number is below it and one is above it. Choice C is incorrect. The added numbers have a mean of 45, which is greater than 40, so the mean increases. Choice D is incorrect. The mean changes and the median does not, the reverse of this choice."
+    },
+    {
+     "id": "math-09",
+     "number": 9,
+     "type": "mc",
+     "domain": "Geometry and Trigonometry",
+     "skill": "Right triangles and trigonometry",
+     "prompt": "In triangle <i>ABC</i>, angle <i>B</i> is a right angle and tan <i>A</i> = 3/4. Point <i>D</i> lies on <i>AC</i> so that <i>BD</i> is perpendicular to <i>AC</i>. If <i>AD</i> = 9.6, what is the length of <i>BC</i>?",
+     "choices": {
+      "A": "7.2",
+      "B": "12",
+      "C": "9",
+      "D": "15"
+     },
+     "answer": "C",
+     "explanation": "Choice C is correct. Since tan <i>A</i> = <i>BC</i>/<i>AB</i> = 3/4, the sides are <i>BC</i> = 3<i>t</i>, <i>AB</i> = 4<i>t</i>, and <i>AC</i> = 5<i>t</i> for some <i>t</i> &gt; 0. Triangle <i>ADB</i> is similar to triangle <i>ABC</i>, so <i>AD</i>/<i>AB</i> = <i>AB</i>/<i>AC</i>, which gives <i>AD</i> = (4<i>t</i>)<sup>2</sup>/(5<i>t</i>) = 16<i>t</i>/5. Then 16<i>t</i>/5 = 9.6, so <i>t</i> = 3 and <i>BC</i> = 9. Choice A is incorrect. This is the length of <i>BD</i>, (3<i>t</i>)(4<i>t</i>)/(5<i>t</i>) = 7.2. Choice B is incorrect. This is the length of <i>AB</i>. Choice D is incorrect. This is the length of <i>AC</i>."
+    },
+    {
+     "id": "math-10",
+     "number": 10,
+     "type": "mc",
+     "domain": "Geometry and Trigonometry",
+     "skill": "Circles",
+     "prompt": "A sector of a circle has a perimeter of 30 centimeters and an area of 50 square centimeters. The central angle of the sector is less than 180°. What is the radius of the circle, in centimeters?",
+     "choices": {
+      "A": "5",
+      "B": "15",
+      "C": "10",
+      "D": "50"
+     },
+     "answer": "C",
+     "explanation": "Choice C is correct. Let <i>r</i> be the radius and θ the central angle in radians. The perimeter is 2<i>r</i> + <i>r</i>θ = 30, and the area is (1/2)<i>r</i><sup>2</sup>θ = 50, so <i>r</i>θ = 100/<i>r</i>. Substituting gives 2<i>r</i> + 100/<i>r</i> = 30, or <i>r</i><sup>2</sup> − 15<i>r</i> + 50 = 0, so <i>r</i> = 5 or <i>r</i> = 10. If <i>r</i> = 5, then θ = 20/5 = 4 radians, about 229°, which is more than 180°. If <i>r</i> = 10, then θ = 10/10 = 1 radian, about 57°. So the radius is 10. Choice A is incorrect. This radius gives a central angle of 4 radians, which is greater than 180°. Choice B is incorrect. This is the sum of the two solutions of <i>r</i><sup>2</sup> − 15<i>r</i> + 50 = 0. Choice D is incorrect. This is the product of the two solutions, which equals the area, not a radius."
+    }
+   ]
+  }
+ ]
+}

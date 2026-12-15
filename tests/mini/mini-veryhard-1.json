@@ -1,0 +1,377 @@
+{
+ "id": "mini-veryhard-1",
+ "title": "Very Hard Mini Test 1",
+ "mini": true,
+ "level": "veryhard",
+ "note": "All questions are original and were written for SAT Portal. Some passages describe hypothetical studies; data labeled hypothetical are invented for practice. Short stories and poems identified as written for this test are original.",
+ "modules": [
+  {
+   "section": "rw",
+   "module": 1,
+   "minutes": 14,
+   "questions": [
+    {
+     "id": "rw-01",
+     "number": 1,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Words in Context",
+     "passage": "Account books kept by general stores in the rural American South after the Civil War seldom record any interest charged to farmers who bought seed and supplies on credit against the coming harvest. Some historians have taken this silence at face value, concluding that storekeepers extended credit as a neighborly accommodation. Economic historian Lena Marsh disagrees. Comparing the books with the stores' own price lists, she finds that goods sold on credit were routinely marked up 30 to 60 percent above their cash prices. Interest, in Marsh's view, was not absent from these transactions but ______: folded into the price of the goods themselves, where a borrower might never see it named.",
+     "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+     "choices": {
+      "A": "subsumed",
+      "B": "forgone",
+      "C": "deferred",
+      "D": "stipulated"
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer. Marsh says interest \"was not absent\" but was \"folded into the price of the goods themselves, where a borrower might never see it named.\" Something included within a larger whole is \"subsumed,\" which fits interest absorbed into the price of goods. Choice B is incorrect because \"forgone\" means given up, which is the view (no interest was charged) that Marsh rejects when she says interest \"was not absent.\" Choice C is incorrect because \"deferred\" means postponed. Credit purchases were paid later, but the text's point is that the interest was contained in the prices, not that it was charged at a later time. Choice D is incorrect because \"stipulated\" means specified as an explicit term of an agreement, the opposite of a charge that a borrower \"might never see\" named."
+    },
+    {
+     "id": "rw-02",
+     "number": 2,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Text Structure and Purpose",
+     "passage": "The following text is from a short story written for this test. Teodora's family has grown apricots on the same hillside for three generations, and her son has arranged to sell the orchard.\n\nThe buyer's agent walked the rows with a clipboard, calling figures over his shoulder to his assistant: so many trees to the acre, so many acres to the parcel, so many years of bearing left in the oldest stock. Teodora followed a step behind him, as she had once followed her grandfather along the same rows, learning which tree fruited late after a wet spring and which one the frost always found first. <u>Every figure the man called out was accurate, and every one of them, it seemed to her, described an orchard she had never worked in.</u> When he asked at last whether the irrigation pipes would be staying, she said she supposed they would.",
+     "prompt": "Which choice best describes the function of the underlined sentence in the text as a whole?",
+     "choices": {
+      "A": "It suggests that Teodora has come to accept the sale, since the agent's figures confirm that much of the orchard is nearing the end of its bearing years.",
+      "B": "It highlights a contrast between the agent's precise figures and Teodora's vague, partly forgotten memories of the orchard.",
+      "C": "It conveys Teodora's sense that the agent's correct account of the orchard leaves out what the orchard has been to her.",
+      "D": "It reveals Teodora's resentment of her son for reducing the family's orchard to a set of figures that a stranger could read aloud."
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer. The sentence grants that the agent's figures are \"accurate\" yet says they describe \"an orchard she had never worked in.\" Coming right after the details Teodora learned from her grandfather (which tree fruits late, which one the frost finds first), it shows that the agent's correct numbers miss the knowledge and history that make the orchard hers. Choice A is incorrect because nothing suggests Teodora accepts the sale; the sentence sets the agent's figures against her own experience of the orchard rather than agreeing with them. Choice B is incorrect because Teodora's memories are precise (which tree fruits late, which one the frost finds first), not vague or forgotten. Choice D is incorrect because the sentence concerns the agent's account, not her son, and the text expresses no resentment of him; she simply agrees that the pipes will stay."
+    },
+    {
+     "id": "rw-03",
+     "number": 3,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Cross-Text Connections",
+     "passage": "Text 1\nArchaeologists have often read the abrupt appearance of a new pottery style at a site as a sign that a new population arrived there. The reasoning is that the skills involved in forming and firing vessels are usually learned within households over many years of practice, so a sudden change in those skills is unlikely to result from simple imitation.\n\nText 2\nIn a cluster of Bronze Age villages, archaeologist Mirela Dobre found that a new style of drinking vessel appeared within a single generation. Yet the clay still came from the same local beds, and marks inside the vessels show they were built from coils in the same sequence earlier potters had used; only the outer profile and decoration changed. Dobre concludes that what spread was a taste for a certain finished appearance, which local potters could copy, rather than a new group of potters.",
+     "prompt": "Based on the texts, how would Dobre (Text 2) most likely respond to the reasoning presented in Text 1?",
+     "choices": {
+      "A": "She would argue that the skills of forming and firing vessels can in fact be learned quickly by imitating neighbors, so the reasoning rests on a false premise.",
+      "B": "She would reject the reasoning on the grounds that chemical analysis cannot show whether a population has replaced an earlier one.",
+      "C": "She would accept the reasoning and conclude that the villages she studied were settled by newcomers who adopted the local clay beds.",
+      "D": "She would accept the claim that deeply learned skills rarely change through imitation but deny that a new style necessarily reflects a change in those skills."
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer. Text 1 argues that because forming and firing skills are learned slowly, a sudden change in pottery is unlikely to come from imitation and so points to newcomers. Dobre's evidence shows that the slowly learned parts of the craft (the local clay and the coil-building sequence) stayed the same while only the profile and decoration changed. She therefore need not dispute that deep skills resist imitation; she denies that a new style implies those skills changed. Choice A is incorrect because Dobre never claims that forming and firing skills can be learned quickly; her evidence shows that those skills did not change at all. Choice B is incorrect because Dobre relies on chemical analysis of the clay as part of her own argument; she does not question what such analysis can show. Choice C is incorrect because Dobre explicitly concludes that the change was not \"a new group of potters.\""
+    },
+    {
+     "id": "rw-04",
+     "number": 4,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Central Ideas and Details",
+     "passage": "When eighteenth-century European naturalists classified plants, they worked largely from herbarium specimens: plants that had been pressed flat and dried, often months earlier and thousands of miles away. Pressing destroyed color and scent and distorted the arrangement of leaves on the living stem, but it left many features of the flower, such as the number and position of its stamens, easy to count. Historian Ana Ruiz argues that this did more than limit what botanists could see. Because classification schemes were tested against collections of dried specimens, traits that survived pressing came to seem more fundamental than traits that did not, and the preference for such traits, which later botanists defended on theoretical grounds, may have begun as an accommodation to what a dried specimen could preserve.",
+     "prompt": "Which choice best states the main idea of the text?",
+     "choices": {
+      "A": "Ruiz argues that eighteenth-century classification schemes were inaccurate because they ignored the color and scent of living plants.",
+      "B": "Ruiz contends that a practical feature of how specimens were preserved may have shaped which plant traits botanists came to treat as most significant.",
+      "C": "Ruiz suggests that later botanists' theoretical reasons for favoring certain traits were offered mainly to defend the herbarium as a research tool.",
+      "D": "Ruiz claims that pressing and drying specimens made it difficult for naturalists to count the stamens and other parts of a flower accurately."
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer. Ruiz's central claim is that classification was tested against pressed specimens, so traits that survived pressing \"came to seem more fundamental,\" and the preference for them \"may have begun as an accommodation to what a dried specimen could preserve.\" That is, a practical feature of preservation may have shaped which traits seemed important. Choice A is incorrect because Ruiz does not call the schemes inaccurate; she explains why certain traits came to seem fundamental. Choice C is incorrect because the text says later botanists defended the traits \"on theoretical grounds\" but never says those reasons were offered to protect the herbarium. Choice D is incorrect because the text says the opposite: pressing left features such as the number of stamens \"easy to count.\""
+    },
+    {
+     "id": "rw-05",
+     "number": 5,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Command of Evidence: Quantitative",
+     "passage": "Ecologist Tomás Herrera studied two populations of a hypothetical alpine wildflower, one on a south-facing slope and one on a nearby north-facing slope, recording the percentage of plants in flower at six weekly surveys. Herrera hypothesized that the warmer south-facing population would begin flowering earlier but that the two populations would reach their peak at the same time, because peak flowering in the species is triggered by day length rather than temperature. Data from the graph, however, weaken this hypothesis: ______",
+     "prompt": "Which choice most effectively uses data from the graph to complete the statement?",
+     "choices": {
+      "A": "in week 1, about 10 percent of the south-facing plants were in flower, whereas none of the north-facing plants were.",
+      "B": "the highest percentage of north-facing plants in flower was greater than the highest percentage of south-facing plants in flower.",
+      "C": "in week 4, more than half of the plants in each population were in flower.",
+      "D": "the percentage of south-facing plants in flower was highest in week 4, while the percentage of north-facing plants in flower was highest in week 5."
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer. Herrera predicted that the two populations would peak at the same time. The graph shows the south-facing population peaking in week 4 (about 72 percent) and the north-facing population peaking in week 5 (about 76 percent), so the peaks came at different times, which weakens the hypothesis. Choice A is incorrect because an earlier start for the south-facing population is exactly what Herrera predicted, so it supports rather than weakens his hypothesis. Choice B is incorrect because the hypothesis concerns when the populations peak, not how high the peaks are. Choice C is incorrect because both populations having substantial flowering in week 4 does not show that their peaks occurred at different times.",
+     "figure": "<svg viewBox=\"0 0 360 280\" role=\"img\" aria-label=\"Line graph of the percentage of plants in flower in weekly surveys 1 to 6. South-facing slope: week 1, 10; week 2, 35; week 3, 61; week 4, 72; week 5, 55; week 6, 31. North-facing slope: week 1, 0; week 2, 12; week 3, 38; week 4, 58; week 5, 76; week 6, 49.\" style=\"max-width:400px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit\"><line x1=\"52\" y1=\"234.0\" x2=\"346\" y2=\"234.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46\" y=\"237.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">0</text><line x1=\"52\" y1=\"184.0\" x2=\"346\" y2=\"184.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46\" y=\"187.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">20</text><line x1=\"52\" y1=\"134.0\" x2=\"346\" y2=\"134.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46\" y=\"137.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">40</text><line x1=\"52\" y1=\"84.0\" x2=\"346\" y2=\"84.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46\" y=\"87.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">60</text><line x1=\"52\" y1=\"34.0\" x2=\"346\" y2=\"34.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46\" y=\"37.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">80</text><text x=\"62.0\" y=\"249\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"currentColor\">1</text><text x=\"116.8\" y=\"249\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"currentColor\">2</text><text x=\"171.6\" y=\"249\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"currentColor\">3</text><text x=\"226.4\" y=\"249\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"currentColor\">4</text><text x=\"281.2\" y=\"249\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"currentColor\">5</text><text x=\"336.0\" y=\"249\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"currentColor\">6</text><polyline points=\"62.0,209.0 116.8,146.5 171.6,81.5 226.4,54.0 281.2,96.5 336.0,156.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"62.0\" cy=\"209.0\" r=\"3.8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"116.8\" cy=\"146.5\" r=\"3.8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"171.6\" cy=\"81.5\" r=\"3.8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"226.4\" cy=\"54.0\" r=\"3.8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"281.2\" cy=\"96.5\" r=\"3.8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"336.0\" cy=\"156.5\" r=\"3.8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"60\" y1=\"13.5\" x2=\"85\" y2=\"13.5\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"72.5\" cy=\"13.5\" r=\"3.8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"91\" y=\"17.5\" font-size=\"11\" fill=\"currentColor\">South-facing</text><polyline points=\"62.0,234.0 116.8,204.0 171.6,139.0 226.4,89.0 281.2,44.0 336.0,111.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><rect x=\"58.4\" y=\"230.4\" width=\"7.2\" height=\"7.2\" fill=\"currentColor\"/><rect x=\"113.2\" y=\"200.4\" width=\"7.2\" height=\"7.2\" fill=\"currentColor\"/><rect x=\"168.0\" y=\"135.4\" width=\"7.2\" height=\"7.2\" fill=\"currentColor\"/><rect x=\"222.8\" y=\"85.4\" width=\"7.2\" height=\"7.2\" fill=\"currentColor\"/><rect x=\"277.6\" y=\"40.4\" width=\"7.2\" height=\"7.2\" fill=\"currentColor\"/><rect x=\"332.4\" y=\"107.9\" width=\"7.2\" height=\"7.2\" fill=\"currentColor\"/><line x1=\"210\" y1=\"13.5\" x2=\"235\" y2=\"13.5\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><rect x=\"219\" y=\"10\" width=\"7\" height=\"7\" fill=\"currentColor\"/><text x=\"241\" y=\"17.5\" font-size=\"11\" fill=\"currentColor\">North-facing</text><line x1=\"52\" y1=\"234\" x2=\"346\" y2=\"234\" stroke=\"currentColor\" stroke-width=\"1.3\"/><line x1=\"52\" y1=\"34\" x2=\"52\" y2=\"234\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"199.0\" y=\"274\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Survey week</text><text transform=\"translate(13 134.0) rotate(-90)\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Plants in flower (%)</text></svg>"
+    },
+    {
+     "id": "rw-06",
+     "number": 6,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Inferences",
+     "passage": "Male three-spined sticklebacks, small fish that build and guard nests, develop a red throat during the breeding season, and females tend to prefer males with the most intense red. In a hypothetical study, researchers found that males given ample food as juveniles developed more intense red throats as adults than males raised on a restricted diet, even when both groups were fed identically as adults. However, adult throat color did not predict how often a male fanned oxygen-rich water over the eggs in his nest or how many of those eggs hatched. If the study's findings hold for wild populations, then a female's preference for intensely red males most likely ______",
+     "prompt": "Which choice most logically completes the text?",
+     "choices": {
+      "A": "is likely to disappear, since a trait that does not reflect a male's quality as a parent cannot influence mate choice.",
+      "B": "leads her to choose males whose nests produce more hatched eggs than the nests of less colorful males.",
+      "C": "shows that throat color in this species depends mainly on the food a male eats during the breeding season.",
+      "D": "gives her information about the conditions a male experienced while growing up rather than about the care he will give her eggs."
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer. Throat color was linked to a male's juvenile diet (well-fed juveniles became redder adults even with identical adult diets), but it did not predict egg fanning or hatching. So a preference for red males tracks the conditions of a male's early life, not the care he gives eggs. Choice A is incorrect because nothing in the text says a preference must disappear when it does not reflect parental care; the text describes the preference as existing and asks what it indicates. Choice B is incorrect because the study found that throat color did not predict how many eggs hatched. Choice C is incorrect because the study held adult diets equal and still found differences, which points to juvenile diet rather than diet during the breeding season."
+    },
+    {
+     "id": "rw-07",
+     "number": 7,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Boundaries",
+     "passage": "Glass-plate negatives from the 1860s and 1870s are prized by historians of fashion, but they must be used with care. The habit among commercial portrait photographers of retouching their negatives by scratching, penciling, or painting directly onto the coated glass to slim a waist or smooth a ______ makes many of these portraits unreliable as records of how their sitters actually looked.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "complexion—",
+      "B": "complexion,",
+      "C": "complexion",
+      "D": "complexion;"
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer. The long subject of the sentence (\"The habit ... to slim a waist or smooth a complexion\") is followed directly by its verb, \"makes.\" No punctuation belongs between a subject and its verb, however long the subject. Choice A is incorrect because a single dash between the subject and its verb interrupts the main clause; a dash would need a matching dash to set off an interrupting element, and there is none. Choice B is incorrect because a single comma between the subject and the verb \"makes\" separates them without a grammatical reason. Choice D is incorrect because a semicolon must separate two independent clauses, and \"The habit ... complexion\" is not an independent clause."
+    },
+    {
+     "id": "rw-08",
+     "number": 8,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Boundaries",
+     "passage": "Of the roughly 1,500 cuneiform tablets recovered from the private archive of a merchant family in the ancient city of Kanesh, most are letters exchanged with relatives in Assur, hundreds of kilometers ______ a substantial minority are contracts, loan records, and lists of goods carried by donkey caravans across the Anatolian plateau.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "away, however,",
+      "B": "away; however,",
+      "C": "away however,",
+      "D": "away, however"
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer. \"Most are letters ... hundreds of kilometers away\" and \"a substantial minority are contracts ...\" are both independent clauses. A semicolon correctly joins them, and the comma after \"however\" sets the transition off at the start of the second clause. Choice A is incorrect because it joins two independent clauses with only commas, creating a comma splice. Choice C is incorrect because it leaves the two independent clauses joined with no punctuation before \"however,\" creating a run-on sentence. Choice D is incorrect because it joins the two independent clauses with only a comma, creating a comma splice, and leaves \"however\" without the comma that should follow it."
+    },
+    {
+     "id": "rw-09",
+     "number": 9,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Form, Structure, and Sense",
+     "passage": "Plans for the canal were revised at least four times before construction began in 1824. Neither the surveyors' field notebooks, which record elevations at intervals of a few hundred meters, nor the large engraved map that the canal company later published from those ______ the small stream that the finished canal would have to cross on an aqueduct.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "notebooks shows",
+      "B": "notebooks show",
+      "C": "notebooks have shown",
+      "D": "notebooks were showing"
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer. When two subjects are joined by \"neither ... nor,\" the verb agrees with the nearer subject. Here the nearer subject is the singular \"map,\" so the singular verb \"shows\" is correct. Choice B is incorrect because the plural verb \"show\" agrees with \"notebooks,\" which is the farther subject and also the object of \"from those notebooks,\" not the subject of the verb. Choice C is incorrect because the plural \"have shown\" also fails to agree with the singular \"map.\" Choice D is incorrect because the plural \"were showing\" fails to agree with \"map,\" and the progressive form does not fit a statement about what documents record."
+    },
+    {
+     "id": "rw-10",
+     "number": 10,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Form, Structure, and Sense",
+     "passage": "In separate papers published in 1931, two astronomers working at different observatories proposed that a scattered group of faint stars in the southern sky was not a chance alignment but a single cluster of stars moving together through space. ______ estimates of the cluster's distance, however, differed by more than a factor of ten, and neither could explain why the group had not long since dispersed.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "The astronomer's",
+      "B": "The astronomers'",
+      "C": "The astronomers",
+      "D": "The astronomers's"
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer. The estimates belong to the two astronomers, so the plural possessive \"astronomers'\" is needed. Choice A is incorrect because the singular possessive \"astronomer's\" refers to only one astronomer, but the text describes two astronomers whose estimates \"differed.\" Choice C is incorrect because the plural \"astronomers\" without an apostrophe is not possessive, which leaves two nouns side by side with no logical relationship. Choice D is incorrect because \"astronomers's\" is not a standard possessive form of a plural noun ending in s."
+    },
+    {
+     "id": "rw-11",
+     "number": 11,
+     "type": "mc",
+     "domain": "Expression of Ideas",
+     "skill": "Transitions",
+     "passage": "Historians long assumed that medieval scribes copied texts mechanically, changing them only by accident. Studies of the surviving manuscripts of a single thirteenth-century treatise on farming, however, show scribes routinely replacing place names and units of measure with ones their local readers would recognize. ______ these alterations cluster in the treatise's practical chapters on planting and storage and are almost absent from its opening chapters on the duties of landowners, suggesting that scribes judged which parts of a text were open to revision.",
+     "prompt": "Which choice completes the text with the most logical transition?",
+     "choices": {
+      "A": "Moreover,",
+      "B": "Nevertheless,",
+      "C": "As a result,",
+      "D": "Similarly,"
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer. The sentence adds a further finding that develops the previous one: not only did scribes alter texts, but their alterations followed a pattern, which supports the suggestion that they made judgments. \"Moreover\" signals this additional, stronger point. Choice B is incorrect because \"Nevertheless\" signals a contrast, but the clustering of the changes supports rather than qualifies the claim that scribes revised deliberately. Choice C is incorrect because \"As a result\" would mean the clustering was caused by the scribes' replacing names and units, but the text presents it as a separate observation, not a consequence. Choice D is incorrect because \"Similarly\" introduces a comparable but separate case, whereas the sentence describes a further feature of the same alterations."
+    },
+    {
+     "id": "rw-12",
+     "number": 12,
+     "type": "mc",
+     "domain": "Expression of Ideas",
+     "skill": "Rhetorical Synthesis",
+     "passage": "While researching a topic, a student has taken the following notes:\n• Mount Tambora, a volcano on the Indonesian island of Sumbawa, erupted in April 1815.\n• The eruption sent large amounts of sulfur into the stratosphere, where it formed a haze that reflected sunlight.\n• In 1816, parts of New England had frost in every summer month, and crops failed across much of western Europe.\n• 1816 became known as \"the Year Without a Summer.\"\n• Most people in Europe and North America in 1816 did not connect the cold weather with the eruption, which occurred on the other side of the world.\n\nThe student wants to explain how the eruption led to the cold weather of 1816 while noting that this connection was not recognized at the time.",
+     "prompt": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+     "choices": {
+      "A": "In 1816, \"the Year Without a Summer,\" New England had frost in every summer month and crops failed across western Europe, yet most people there did not connect the cold with an eruption on the other side of the world.",
+      "B": "Mount Tambora's 1815 eruption sent sulfur into the stratosphere, forming a haze that reflected sunlight and brought frost to New England in every summer month of 1816.",
+      "C": "Sulfur from the 1815 eruption of Mount Tambora formed a haze in the stratosphere that reflected sunlight, though few people in Europe or North America linked the cold of 1816 to the distant volcano.",
+      "D": "Although Mount Tambora erupted in April 1815, the cold it caused did not reach Europe and North America until 1816, by which time most people there had forgotten the eruption."
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer. The goal has two parts: explaining how the eruption caused the cold and noting that people at the time did not recognize the connection. Choice C gives the mechanism (sulfur formed a haze that reflected sunlight) and adds that few people linked the cold to the volcano. Choice A is incorrect because it notes that people did not connect the cold with the eruption but never explains how the eruption caused the cold. Choice B is incorrect because it explains the mechanism but says nothing about whether people at the time recognized the connection. Choice D is incorrect because it claims that people had forgotten the eruption, which the notes do not say; the notes say people did not connect the cold with an eruption far away, and choice D also omits how the eruption caused the cold."
+    }
+   ]
+  },
+  {
+   "section": "math",
+   "module": 1,
+   "minutes": 16,
+   "questions": [
+    {
+     "id": "math-01",
+     "number": 1,
+     "type": "spr",
+     "domain": "Algebra",
+     "skill": "Systems of two linear equations in two variables",
+     "prompt": "<i>kx</i> + 4<i>y</i> = 8<br>3<i>x</i> + (<i>k</i> + 4)<i>y</i> = 12<br>In the given system of equations, <i>k</i> is a constant. For what value of <i>k</i> does the system have no solution?",
+     "answer": [
+      "-6"
+     ],
+     "explanation": "The correct answer is −6. A system of two linear equations has no solution when the lines are parallel but distinct, that is, when the coefficients of <i>x</i> and <i>y</i> are proportional but the constants are not. The coefficients are proportional when <i>k</i>(<i>k</i> + 4) = 4(3), or <i>k</i><sup>2</sup> + 4<i>k</i> − 12 = 0, so (<i>k</i> + 6)(<i>k</i> − 2) = 0 and <i>k</i> = −6 or <i>k</i> = 2. If <i>k</i> = 2, the equations are 2<i>x</i> + 4<i>y</i> = 8 and 3<i>x</i> + 6<i>y</i> = 12, which both reduce to <i>x</i> + 2<i>y</i> = 4, so the system has infinitely many solutions. If <i>k</i> = −6, the equations are −6<i>x</i> + 4<i>y</i> = 8 and 3<i>x</i> − 2<i>y</i> = 12. Multiplying the second by −2 gives −6<i>x</i> + 4<i>y</i> = −24, which has the same left side as the first equation but a different constant, so the system has no solution. The value 2 is a trap: it makes the coefficients proportional but gives the same line."
+    },
+    {
+     "id": "math-02",
+     "number": 2,
+     "type": "mc",
+     "domain": "Algebra",
+     "skill": "Linear inequalities in one or two variables",
+     "prompt": "A phone company offers three monthly plans. Plan A costs $30 plus $0.10 per minute of calls. Plan B costs $12 plus $0.25 per minute of calls. Plan C costs a flat $45 with unlimited calls. For how many whole numbers of minutes <i>m</i>, where 0 ≤ <i>m</i> ≤ 300, does Plan A cost less than each of the other two plans?",
+     "choices": {
+      "A": "28",
+      "B": "29",
+      "C": "30",
+      "D": "31"
+     },
+     "answer": "B",
+     "explanation": "Choice B is correct. Plan A costs less than Plan B when 30 + 0.10<i>m</i> &lt; 12 + 0.25<i>m</i>, so 18 &lt; 0.15<i>m</i> and <i>m</i> &gt; 120. Plan A costs less than Plan C when 30 + 0.10<i>m</i> &lt; 45, so 0.10<i>m</i> &lt; 15 and <i>m</i> &lt; 150. Plan A is the least expensive for whole numbers from 121 through 149, which is 149 − 121 + 1 = 29 values. (At 120 minutes Plan A and Plan B cost the same, and at 150 minutes Plan A and Plan C cost the same, so neither is counted.) Choice A is incorrect. This results from subtracting the endpoints, 149 − 121, without adding 1. Choice C is incorrect. This results from counting one of the tie values, 120 or 150, as a value at which Plan A is least expensive. Choice D is incorrect. This results from counting both tie values, 120 through 150."
+    },
+    {
+     "id": "math-03",
+     "number": 3,
+     "type": "spr",
+     "domain": "Algebra",
+     "skill": "Systems of two linear equations in two variables",
+     "prompt": "<i>y</i> = <i>kx</i> + 3<br><i>y</i> = −2<i>x</i> + 15<br>In the given system of equations, <i>k</i> is an integer constant. For how many values of <i>k</i> does the system have a solution (<i>x</i>, <i>y</i>) in which <i>x</i> and <i>y</i> are both positive integers?",
+     "answer": [
+      "5"
+     ],
+     "explanation": "The correct answer is 5. Setting the expressions equal gives <i>kx</i> + 3 = −2<i>x</i> + 15, so (<i>k</i> + 2)<i>x</i> = 12 and <i>x</i> = 12/(<i>k</i> + 2). For <i>x</i> to be a positive integer, <i>k</i> + 2 must be a positive divisor of 12, so <i>x</i> is 1, 2, 3, 4, 6, or 12. Then <i>y</i> = 15 − 2<i>x</i> is an integer, and it is positive only when <i>x</i> &lt; 7.5, which rules out <i>x</i> = 12. The remaining values <i>x</i> = 1, 2, 3, 4, and 6 give <i>k</i> = 10, 4, 2, 1, and 0, so there are 5 values of <i>k</i>."
+    },
+    {
+     "id": "math-04",
+     "number": 4,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear functions",
+     "prompt": "The function <i>f</i> is defined by <i>f</i>(<i>x</i>) = <i>x</i><sup>2</sup> − 2<i>kx</i> + <i>k</i><sup>2</sup> + <i>k</i> − 6, where <i>k</i> is an integer constant. For how many values of <i>k</i> does the graph of <i>y</i> = <i>f</i>(<i>x</i>) in the <i>xy</i>-plane have two <i>x</i>-intercepts that are both positive?",
+     "choices": {
+      "A": "3",
+      "B": "2",
+      "C": "4",
+      "D": "5"
+     },
+     "answer": "A",
+     "explanation": "Choice A is correct. Completing the square gives <i>f</i>(<i>x</i>) = (<i>x</i> − <i>k</i>)<sup>2</sup> + <i>k</i> − 6, so the vertex is (<i>k</i>, <i>k</i> − 6). The graph opens upward, so it has two <i>x</i>-intercepts when the vertex is below the <i>x</i>-axis: <i>k</i> − 6 &lt; 0, or <i>k</i> &lt; 6. Both intercepts are positive when the vertex is to the right of the <i>y</i>-axis (<i>k</i> &gt; 0) and the graph crosses the <i>y</i>-axis above the origin: <i>f</i>(0) = <i>k</i><sup>2</sup> + <i>k</i> − 6 = (<i>k</i> + 3)(<i>k</i> − 2) &gt; 0, which for <i>k</i> &gt; 0 means <i>k</i> &gt; 2. So 2 &lt; <i>k</i> &lt; 6, and the integer values are 3, 4, and 5. Choice B is incorrect. This may result from also excluding <i>k</i> = 5, but <i>f</i>(<i>x</i>) = (<i>x</i> − 5)<sup>2</sup> − 1 has intercepts 4 and 6. Choice C is incorrect. This results from including <i>k</i> = 2, for which <i>f</i>(0) = 0, so one intercept is 0, which is not positive. Choice D is incorrect. This results from using only the conditions 0 &lt; <i>k</i> &lt; 6, which also counts <i>k</i> = 1 and <i>k</i> = 2; for <i>k</i> = 1, one intercept is negative."
+    },
+    {
+     "id": "math-05",
+     "number": 5,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear functions",
+     "prompt": "The function <i>P</i>(<i>t</i>) = 800(1.44)<sup><i>t</i>/2</sup> models the number of cells in a culture <i>t</i> hours after an experiment began. According to the model, by approximately what percent does the number of cells increase every 30 minutes?",
+     "choices": {
+      "A": "11%",
+      "B": "10%",
+      "C": "9.5%",
+      "D": "20%"
+     },
+     "answer": "C",
+     "explanation": "Choice C is correct. Every 2 hours the number of cells is multiplied by 1.44. Every 30 minutes, which is 1/4 of 2 hours, it is multiplied by 1.44<sup>1/4</sup>. Since 1.44 = 1.2<sup>2</sup>, 1.44<sup>1/4</sup> = 1.2<sup>1/2</sup> ≈ 1.0954, an increase of about 9.5%. Choice A is incorrect. This results from dividing the 44% growth over 2 hours by 4. Choice B is incorrect. This results from finding the hourly growth of 20% and then dividing it by 2, but percent growth compounds and cannot be split by division. Choice D is incorrect. This is the percent increase every hour, since 1.44<sup>1/2</sup> = 1.2."
+    },
+    {
+     "id": "math-06",
+     "number": 6,
+     "type": "spr",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+     "prompt": "<i>x</i>/(<i>x</i> − 3) − 2/(<i>x</i> + 1) = 12/((<i>x</i> − 3)(<i>x</i> + 1))<br>What is the sum of all solutions to the given equation?",
+     "answer": [
+      "-2"
+     ],
+     "explanation": "The correct answer is −2. Multiplying both sides by (<i>x</i> − 3)(<i>x</i> + 1) gives <i>x</i>(<i>x</i> + 1) − 2(<i>x</i> − 3) = 12, so <i>x</i><sup>2</sup> − <i>x</i> + 6 = 12, or <i>x</i><sup>2</sup> − <i>x</i> − 6 = 0. This factors as (<i>x</i> − 3)(<i>x</i> + 2) = 0, giving <i>x</i> = 3 or <i>x</i> = −2. But <i>x</i> = 3 makes the denominators zero, so it is not a solution of the original equation. The only solution is −2, so the sum of all solutions is −2. A common mistake is to give 1, the sum of both roots of the quadratic, without excluding the extraneous root."
+    },
+    {
+     "id": "math-07",
+     "number": 7,
+     "type": "mc",
+     "domain": "Problem-Solving and Data Analysis",
+     "skill": "One-variable data: distributions and measures of center and spread",
+     "prompt": "The data set 3, 7, 7, 10, <i>x</i>, <i>y</i> consists of six integers, where <i>x</i> &lt; <i>y</i>. The mean of the data set is 8, and the median is 8. What is the value of <i>y</i>?",
+     "choices": {
+      "A": "9",
+      "B": "14",
+      "C": "13",
+      "D": "12"
+     },
+     "answer": "D",
+     "explanation": "Choice D is correct. The sum of the six values is 6 × 8 = 48, so <i>x</i> + <i>y</i> = 48 − 27 = 21. With six values, the median is the mean of the 3rd and 4th values in order, so those two values must add to 16. If <i>x</i> ≤ 7, the 3rd and 4th values in order are both 7 at most, so their sum is at most 14, which is too small. So <i>x</i> &gt; 7, the 3rd value is 7, and the 4th value must be 9. Since 9 is not 10 and <i>x</i> &lt; <i>y</i>, the 4th value is <i>x</i>, so <i>x</i> = 9 and <i>y</i> = 21 − 9 = 12. The data set 3, 7, 7, 9, 10, 12 has mean 8 and median 8. Choice A is incorrect. This is the value of <i>x</i>, not <i>y</i>. Choice B is incorrect. This results from taking <i>x</i> = 7; then the median is 7, not 8. Choice C is incorrect. This results from taking <i>x</i> = 8, as if the median had to be one of the values; then the values in order are 3, 7, 7, 8, 10, 13, and the median is 7.5."
+    },
+    {
+     "id": "math-08",
+     "number": 8,
+     "type": "mc",
+     "domain": "Problem-Solving and Data Analysis",
+     "skill": "Probability and conditional probability",
+     "prompt": "In an experiment, 240 seedlings were divided equally between two fertilizers, X and Y. Of the seedlings given fertilizer X, 72 flowered. If a seedling is selected at random from all the seedlings that flowered, the probability that it was given fertilizer Y is 0.6. How many of the seedlings given fertilizer Y did <b>not</b> flower?",
+     "choices": {
+      "A": "12",
+      "B": "48",
+      "C": "72",
+      "D": "108"
+     },
+     "answer": "A",
+     "explanation": "Choice A is correct. Let <i>f</i> be the number of seedlings given Y that flowered. Then <i>f</i>/(72 + <i>f</i>) = 0.6, so <i>f</i> = 43.2 + 0.6<i>f</i>, 0.4<i>f</i> = 43.2, and <i>f</i> = 108. Since 120 seedlings were given Y, 120 − 108 = 12 did not flower. Choice B is incorrect. This is the number of seedlings given X that did not flower, 120 − 72. Choice C is incorrect. This results from using 0.6 = 72/120 to conclude that Y must match X, then giving the number of Y seedlings that flowered as 72. Choice D is incorrect. This is the number of seedlings given Y that flowered, not the number that did not."
+    },
+    {
+     "id": "math-09",
+     "number": 9,
+     "type": "mc",
+     "domain": "Geometry and Trigonometry",
+     "skill": "Circles",
+     "prompt": "In the <i>xy</i>-plane, the line <i>y</i> = <i>mx</i> + 10, where <i>m</i> is a positive constant, is tangent to the circle <i>x</i><sup>2</sup> + <i>y</i><sup>2</sup> = 25. What is the <i>x</i>-coordinate of the point of tangency?",
+     "choices": {
+      "A": "−5√3",
+      "B": "−5√3/3",
+      "C": "−5√3/2",
+      "D": "−5/2"
+     },
+     "answer": "C",
+     "explanation": "Choice C is correct. The circle has center (0, 0) and radius 5. The line <i>mx</i> − <i>y</i> + 10 = 0 is tangent when its distance from the center equals the radius: 10/√(<i>m</i><sup>2</sup> + 1) = 5, so <i>m</i><sup>2</sup> + 1 = 4 and <i>m</i> = √3. The radius to the point of tangency is perpendicular to the line, so it lies on <i>y</i> = −(1/√3)<i>x</i>. Solving with <i>y</i> = √3<i>x</i> + 10 gives −<i>x</i>/√3 = √3<i>x</i> + 10, so −<i>x</i> = 3<i>x</i> + 10√3 and <i>x</i> = −10√3/4 = −5√3/2. (The point is (−5√3/2, 5/2), which is on the circle.) Choice A is incorrect. This is twice the correct value; it results from not dividing by 4. Choice B is incorrect. This results from using −√3 instead of −1/√3 as the slope of the radius, which gives −√3<i>x</i> = √3<i>x</i> + 10 and <i>x</i> = −5/√3. Choice D is incorrect. This is the <i>y</i>-coordinate of the point of tangency with the wrong sign, not the <i>x</i>-coordinate."
+    },
+    {
+     "id": "math-10",
+     "number": 10,
+     "type": "mc",
+     "domain": "Geometry and Trigonometry",
+     "skill": "Lines, angles, and triangles",
+     "prompt": "In the figure, triangle <i>ABC</i> has a right angle at <i>C</i>, and point <i>D</i> lies on side <i>AC</i>. The measure of angle <i>DBC</i> is equal to the measure of angle <i>BAC</i>. If <i>BC</i> = 6 and <i>AC</i> = 9, what is the area of triangle <i>ABD</i>?",
+     "choices": {
+      "A": "12",
+      "B": "15",
+      "C": "18",
+      "D": "27"
+     },
+     "answer": "B",
+     "explanation": "Choice B is correct. Triangles <i>DBC</i> and <i>BAC</i> each have a right angle at <i>C</i>, and angle <i>DBC</i> equals angle <i>BAC</i>, so the triangles are similar, with <i>DC</i> corresponding to <i>BC</i> and <i>BC</i> corresponding to <i>AC</i>. So <i>DC</i>/<i>BC</i> = <i>BC</i>/<i>AC</i>, which gives <i>DC</i> = 6<sup>2</sup>/9 = 4. Then <i>AD</i> = 9 − 4 = 5. Triangle <i>ABD</i> has base <i>AD</i> = 5 along line <i>AC</i> and height <i>BC</i> = 6, so its area is (1/2)(5)(6) = 15. Choice A is incorrect. This is the area of triangle <i>DBC</i>, (1/2)(4)(6). Choice C is incorrect. This results from taking <i>DC</i> = 3 (half of <i>BC</i>) and using base <i>AD</i> = 6. Choice D is incorrect. This is the area of the whole triangle <i>ABC</i>, (1/2)(9)(6).",
+     "figure": "<svg viewBox=\"0 0 320 220\" role=\"img\" aria-label=\"Right triangle ABC with the right angle at C. Side BC is vertical on the left and side CA is horizontal along the bottom. Point D lies on side CA between C and A, and segment BD is drawn.\" style=\"max-width:330px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit\"><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linejoin=\"round\"><path d=\"M50 190 L275 190 L50 40 Z\"/><path d=\"M50 40 L150 190\"/><path d=\"M50 177 H63 V190\"/></g><g fill=\"currentColor\" font-size=\"14\" font-style=\"italic\"><text x=\"34\" y=\"206\">C</text><text x=\"280\" y=\"206\">A</text><text x=\"36\" y=\"38\">B</text><text x=\"146\" y=\"208\">D</text></g></svg>"
+    }
+   ]
+  }
+ ]
+}

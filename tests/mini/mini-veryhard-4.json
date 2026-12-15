@@ -1,0 +1,376 @@
+{
+ "id": "mini-veryhard-4",
+ "title": "Very Hard Mini Test 4",
+ "mini": true,
+ "level": "veryhard",
+ "note": "All questions are original and were written for SAT Portal. Some passages describe hypothetical studies; data labeled hypothetical are invented for practice. Short stories and poems identified as written for this test are original.",
+ "modules": [
+  {
+   "section": "rw",
+   "module": 1,
+   "minutes": 14,
+   "questions": [
+    {
+     "id": "rw-01",
+     "number": 1,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Words in Context",
+     "passage": "The diary of Hester Lowell, a schoolteacher who lived through the 1871 fire that destroyed much of her town, is one of the most vivid accounts of the disaster, and historian Grace Imbert has drawn on it extensively. Imbert's enthusiasm for the diary as a source is ______ by her knowledge that Lowell revised it in the 1890s, two decades after the fire, adding passages that cannot be checked against the surviving original pages; Imbert therefore quotes the revised passages only when another witness confirms them.",
+     "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+     "choices": {
+      "A": "kindled",
+      "B": "sustained",
+      "C": "vindicated",
+      "D": "tempered"
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer. Imbert values the diary and draws on it \"extensively,\" but because Lowell revised it decades later, Imbert quotes the revised passages only when they are confirmed. Her enthusiasm is therefore moderated by caution, which is what \"tempered\" means. Choice A is incorrect because \"kindled\" means sparked or started, but the revisions limit an enthusiasm that already exists; they do not create it. Choice B is incorrect because \"sustained\" means kept up or supported, but Lowell's later revisions are a reason for caution, not a source of support for Imbert's enthusiasm. Choice C is incorrect because \"vindicated\" means shown to be justified, but the revisions raise doubts rather than justify trust."
+    },
+    {
+     "id": "rw-02",
+     "number": 2,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Text Structure and Purpose",
+     "passage": "Animal behaviorists usually define play as behavior that is repeated, voluntary, and of no immediate use to the animal. In a hypothetical study, young carrion crows kept in an aviary with a snow-covered ramp repeatedly slid down it on their backs, then walked to the top to slide again. Because rolling in snow might help the birds clean their feathers, the researchers also observed the crows on days when the ramp was covered with smooth plastic instead of snow. <u>The crows slid just as often on the plastic, which offered no snow to bathe in, and they slid far less often when they were hungry than when they had recently eaten.</u> The researchers conclude that the sliding meets the usual definition of play.",
+     "prompt": "Which choice best describes the function of the underlined sentence in the text as a whole?",
+     "choices": {
+      "A": "It presents evidence that the crows' sliding serves mainly to clean their feathers, which the researchers had not expected.",
+      "B": "It suggests that hunger, rather than any need to clean their feathers, is what prompts the crows to slide down the ramp.",
+      "C": "It counts against an alternative explanation for the sliding and supports one feature of the researchers' definition of play.",
+      "D": "It shows that the sliding was voluntary but leaves open whether the crows repeated it often enough to count as play."
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer. The text raises the possibility that sliding helps the crows clean their feathers in snow. The underlined sentence reports that the crows slid just as often on plastic, with no snow to bathe in, which counts against that explanation, and that they slid less when hungry, which fits the definition's requirement that play be \"of no immediate use.\" Choice A is incorrect because sliding just as often on plastic, where there is no snow, is evidence against the feather-cleaning explanation, not for it. Choice B is incorrect because the crows slid \"far less often when they were hungry,\" so hunger does not prompt the sliding. Choice D is incorrect because the text has already said the crows \"repeatedly slid,\" and the underlined sentence does not raise doubt about repetition."
+    },
+    {
+     "id": "rw-03",
+     "number": 3,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Cross-Text Connections",
+     "passage": "Text 1\nBetween 2011 and 2013, the star KIC 8462852, observed by NASA's Kepler space telescope, dimmed irregularly, at times by more than 20 percent, far more than an orbiting planet could cause. Some astronomers proposed that a swarm of large, solid bodies, such as the fragments of shattered comets, was passing in front of the star, and a few even raised the possibility of enormous artificial structures.\n\nText 2\nIn 2017, a team of astronomers led by Tabetha Boyajian watched the star with telescopes that measure brightness in several colors of light at once. During new episodes of dimming, the star dimmed considerably more in blue light than in red. Objects large enough to be opaque block all colors of starlight about equally; particles of dust smaller than about one micrometer, in contrast, scatter blue light more strongly than red.",
+     "prompt": "Based on the texts, how would Boyajian's team (Text 2) most likely respond to the proposals described in Text 1?",
+     "choices": {
+      "A": "By arguing that the dimming was caused by a planet larger than any that Kepler had previously detected",
+      "B": "By claiming that the dimming observed by Kepler was smaller than the 20 percent reported in Text 1",
+      "C": "By agreeing that comet fragments caused the dimming but rejecting the idea of artificial structures",
+      "D": "By suggesting that the color pattern of the dimming better fits fine dust than large, solid bodies"
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer. Text 1 describes proposals that large, solid bodies, whether comet fragments or artificial structures, caused the dimming. Text 2 reports that the star dimmed more in blue than in red, and explains that opaque objects dim all colors about equally while fine dust scatters blue light more strongly. The team would therefore say that fine dust explains the observations better than large bodies do. Choice A is incorrect because Text 1 already notes that the dimming was far more than a planet could cause, and Text 2 never proposes a planet. Choice B is incorrect because Text 2 reports observations from 2017 and does not question the size of the dimming Kepler recorded. Choice C is incorrect because comet fragments are large, solid bodies of the kind that would dim all colors equally, so the color evidence counts against them as well."
+    },
+    {
+     "id": "rw-04",
+     "number": 4,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Command of Evidence: Textual",
+     "passage": "In \"The Ferryman's Daughter,\" a short story written for this test, the narrator returns to her father's house by the river after many years away. She observes that her father, a man of few words, shows his affection for her through practical acts rather than through anything he says.",
+     "prompt": "Which quotation from the story most effectively illustrates the narrator's claim?",
+     "choices": {
+      "A": "\"He had rebuilt the dock the summer after I left, and he showed it to every visitor who came down to the river.\"",
+      "B": "\"He said little at supper, but when I mentioned the cold he stared at the stove for a long time.\"",
+      "C": "\"The boat I had learned to row in was pulled up on the bank, freshly caulked and painted, though he had not taken it out in years.\"",
+      "D": "\"'You always did like that boat,' he said, and went back to mending his net.\""
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer. The father has caulked and painted the boat the narrator learned to row in, though he no longer uses it himself. This practical act, done without any words, shows his affection for her. Choice A is incorrect because rebuilding the dock is a practical act, but it is not directed at the narrator, and showing it to every visitor suggests pride rather than affection for her. Choice B is incorrect because it shows the father saying little but describes no practical act. Choice D is incorrect because the father expresses himself in words here, and returning to his net is his ordinary work, not an act done for her."
+    },
+    {
+     "id": "rw-05",
+     "number": 5,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Command of Evidence: Quantitative",
+     "passage": "Ecologist Rafael Ortiz cleared plots of bare rock at three elevations on a mountain and, five years later, measured how much of each plot had been recolonized by two moss species. Ortiz concludes that elevation affected the two species very differently: one species' recolonization depended strongly on elevation, while the other's changed relatively little.",
+     "prompt": "Which choice best describes data from the graph that support Ortiz's conclusion?",
+     "choices": {
+      "A": "At the middle elevation, species A covered a greater percentage of the plots than species B did.",
+      "B": "Both species covered a smaller percentage of the plots at the high elevation than at the low elevation.",
+      "C": "Species A's cover fell from about 62 percent at the low elevation to about 21 percent at the high elevation, while species B's fell only from about 40 percent to about 33 percent.",
+      "D": "At the low elevation, species A covered about 22 percentage points more of the plots than species B did."
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer. Ortiz concludes that one species' recolonization depended strongly on elevation while the other's changed little. Species A's cover dropped by about 41 percentage points from the low to the high elevation, while species B's dropped by only about 7, which shows exactly that difference. Choice A is incorrect because it compares the species at a single elevation and so says nothing about how each responded to changes in elevation. Choice B is incorrect because it describes a way the two species were alike, which does not support the claim that elevation affected them very differently. Choice D is incorrect because it describes only the low elevation and does not show how either species changed with elevation.",
+     "figure": "<svg viewBox=\"0 0 360 270\" role=\"img\" aria-label=\"Grouped bar graph of the percentage of each plot covered by moss five years after clearing, at three elevations. Low elevation: species A, 62 percent; species B, 40 percent. Middle elevation: species A, 48 percent; species B, 38 percent. High elevation: species A, 21 percent; species B, 33 percent.\" style=\"max-width:400px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit\"><line x1=\"52\" y1=\"224.0\" x2=\"346\" y2=\"224.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46\" y=\"227.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">0</text><line x1=\"52\" y1=\"196.3\" x2=\"346\" y2=\"196.3\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46\" y=\"199.8\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">10</text><line x1=\"52\" y1=\"168.6\" x2=\"346\" y2=\"168.6\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46\" y=\"172.1\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">20</text><line x1=\"52\" y1=\"140.9\" x2=\"346\" y2=\"140.9\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46\" y=\"144.4\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">30</text><line x1=\"52\" y1=\"113.1\" x2=\"346\" y2=\"113.1\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46\" y=\"116.6\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">40</text><line x1=\"52\" y1=\"85.4\" x2=\"346\" y2=\"85.4\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46\" y=\"88.9\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">50</text><line x1=\"52\" y1=\"57.7\" x2=\"346\" y2=\"57.7\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46\" y=\"61.2\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">60</text><line x1=\"52\" y1=\"30.0\" x2=\"346\" y2=\"30.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46\" y=\"33.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">70</text><rect x=\"66.7\" y=\"52.2\" width=\"32.3\" height=\"171.8\" fill=\"currentColor\" fill-opacity=\".75\" stroke=\"currentColor\"/><rect x=\"101.0\" y=\"113.1\" width=\"32.3\" height=\"110.9\" fill=\"currentColor\" fill-opacity=\".2\" stroke=\"currentColor\"/><text x=\"101.0\" y=\"239\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">Low</text><rect x=\"164.7\" y=\"91.0\" width=\"32.3\" height=\"133.0\" fill=\"currentColor\" fill-opacity=\".75\" stroke=\"currentColor\"/><rect x=\"199.0\" y=\"118.7\" width=\"32.3\" height=\"105.3\" fill=\"currentColor\" fill-opacity=\".2\" stroke=\"currentColor\"/><text x=\"199.0\" y=\"239\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">Middle</text><rect x=\"262.7\" y=\"165.8\" width=\"32.3\" height=\"58.2\" fill=\"currentColor\" fill-opacity=\".75\" stroke=\"currentColor\"/><rect x=\"297.0\" y=\"132.5\" width=\"32.3\" height=\"91.5\" fill=\"currentColor\" fill-opacity=\".2\" stroke=\"currentColor\"/><text x=\"297.0\" y=\"239\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">High</text><rect x=\"60\" y=\"8\" width=\"12\" height=\"12\" fill=\"currentColor\" fill-opacity=\".75\" stroke=\"currentColor\"/><text x=\"77\" y=\"18\" font-size=\"11\" fill=\"currentColor\">Species A</text><rect x=\"140\" y=\"8\" width=\"12\" height=\"12\" fill=\"currentColor\" fill-opacity=\".2\" stroke=\"currentColor\"/><text x=\"157\" y=\"18\" font-size=\"11\" fill=\"currentColor\">Species B</text><line x1=\"52\" y1=\"224\" x2=\"346\" y2=\"224\" stroke=\"currentColor\" stroke-width=\"1.3\"/><line x1=\"52\" y1=\"30\" x2=\"52\" y2=\"224\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"199.0\" y=\"264\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Elevation</text><text transform=\"translate(13 127.0) rotate(-90)\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Plot covered by moss (%)</text></svg>"
+    },
+    {
+     "id": "rw-06",
+     "number": 6,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Inferences",
+     "passage": "Many books printed in Europe between the 1450s and the 1490s left blank spaces at the beginnings of chapters where a large decorated initial letter would go, often with a tiny printed guide letter in the space to show which letter was meant. In surviving copies, these spaces hold everything from lavish painted letters with gold leaf to plain letters in red ink to nothing at all. Moreover, copies from the same print run are frequently decorated in styles that match the regions where the books were later owned rather than the city where they were printed, and some copies bear decoration in styles that did not come into fashion until decades after the books were printed. These patterns suggest that ______",
+     "prompt": "Which choice most logically completes the text?",
+     "choices": {
+      "A": "printers decorated each copy in the style of the region where they expected that copy to be sold.",
+      "B": "the decoration of a printed book was usually arranged after it left the printer, according to the means and local practices of its owner.",
+      "C": "printers expected owners to arrange for decoration, but most owners chose to leave the spaces empty.",
+      "D": "decorators added the guide letters to the blank spaces so that owners could choose which initials should be painted."
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer. Copies from the same print run vary from lavish to plain to undecorated, their styles match where the books were later owned, and some decoration is in styles that appeared decades after printing. All of this points to decoration added after the books left the printer, by or for each owner. Choice A is incorrect because decoration in styles that did not exist until decades after printing could not have been added by the printer before sale. Choice C is incorrect because many copies were decorated, some lavishly, and the text gives no evidence that most were left empty. Choice D is incorrect because the text says the guide letters were printed, not added by decorators."
+    },
+    {
+     "id": "rw-07",
+     "number": 7,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Boundaries",
+     "passage": "The few pigments available to the painters of the cave at El Castillo in northern ______ red and yellow ochre, black from charcoal or manganese, and white from clay—were applied with fingers, pads of moss, and hollow bones through which pigment could be blown onto the wall.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "Spain—red",
+      "B": "Spain: red",
+      "C": "Spain, red",
+      "D": "Spain red"
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer. The list \"red and yellow ochre, black from charcoal or manganese, and white from clay\" interrupts the subject \"The few pigments ...\" and its verb \"were applied.\" The list ends with a dash, so it must begin with a matching dash. Choice B is incorrect because a colon cannot come between a subject and its verb, and it does not pair with the closing dash. Choice C is incorrect because a comma does not pair with the closing dash, and the commas inside the list would make it unclear where the interruption begins. Choice D is incorrect because it gives no punctuation to open the interruption, which runs \"Spain\" into the list."
+    },
+    {
+     "id": "rw-08",
+     "number": 8,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Boundaries",
+     "passage": "The pattern of tiny pits and scratches on the enamel of the fossil ______ which researchers compared with the wear on the teeth of living primates whose diets are known, suggests that the extinct species regularly ate hard seeds and nuts.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "teeth,",
+      "B": "teeth",
+      "C": "teeth;",
+      "D": "teeth—"
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer. The clause \"which researchers compared ... whose diets are known\" is a nonrestrictive clause that interrupts the subject \"The pattern ... of the fossil teeth\" and its verb \"suggests.\" It ends with a comma before \"suggests,\" so it must begin with a matching comma. Choice B is incorrect because it leaves the clause open at the start but closed with a comma at the end, so the punctuation does not match. Choice C is incorrect because a semicolon cannot separate a subject from the rest of its own clause. Choice D is incorrect because a dash cannot be paired with the comma that closes the clause."
+    },
+    {
+     "id": "rw-09",
+     "number": 9,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Form, Structure, and Sense",
+     "passage": "Each spring, thousands of northern gannets return to the same sea cliffs off the coast of Scotland, and most pairs nest on the very ledge they used the year before. When a storm destroys part of a cliff, the colony as a whole must crowd onto fewer ledges, and it may take two or three seasons before ______ nesting success recovers.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "their",
+      "B": "its",
+      "C": "it's",
+      "D": "they're"
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer. The pronoun refers to \"the colony,\" a singular collective noun treated as a single unit here (\"the colony as a whole\"), so the singular possessive \"its\" is correct. Choice A is incorrect because the plural \"their\" does not agree with the singular antecedent \"the colony.\" Choice C is incorrect because \"it's\" is a contraction of \"it is\" or \"it has,\" not a possessive. Choice D is incorrect because \"they're\" is a contraction of \"they are\" and is plural."
+    },
+    {
+     "id": "rw-10",
+     "number": 10,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Form, Structure, and Sense",
+     "passage": "Many of the earliest surviving recordings of human speech were made on wax cylinders in the 1890s, and most are now too fragile to be played with a stylus. Using high-resolution scans of the grooves, a team of audio engineers ______ able to recover the sound of hundreds of cylinders without touching them, including a song recorded by an Indigenous singer that had been thought lost.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "was",
+      "B": "being",
+      "C": "to be",
+      "D": "have been"
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer. The subject \"a team of audio engineers\" is singular (the head noun is \"team\"), so it takes the singular verb \"was.\" Choice B is incorrect because \"being\" is not a finite verb, so the sentence would lack a main verb. Choice C is incorrect because \"to be\" is an infinitive and also leaves the sentence without a main verb. Choice D is incorrect because the plural \"have been\" agrees with \"engineers,\" which is part of the phrase describing the team, not the subject."
+    },
+    {
+     "id": "rw-11",
+     "number": 11,
+     "type": "mc",
+     "domain": "Expression of Ideas",
+     "skill": "Transitions",
+     "passage": "Archaeologists first dated the stone houses at the site by the style of pottery found on their floors, a method that rests on a simple assumption. ______ houses containing the same style of pottery were taken to have been occupied during the same period. Radiocarbon dates from charred roof beams have since shown that some houses with identical pottery were built more than two centuries apart.",
+     "prompt": "Which choice completes the text with the most logical transition?",
+     "choices": {
+      "A": "Thus,",
+      "B": "That is,",
+      "C": "Even so,",
+      "D": "Likewise,"
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer. The sentence after the blank states what the \"simple assumption\" mentioned at the end of the previous sentence actually was. \"That is\" introduces a restatement or clarification of something just mentioned. Choice A is incorrect because \"Thus\" presents a consequence, but treating same-style houses as contemporary is the assumption itself, not something that follows from it. Choice C is incorrect because \"Even so\" signals a contrast with what came before, but the sentence explains the previous one rather than qualifying it. Choice D is incorrect because \"Likewise\" introduces a similar but separate point."
+    },
+    {
+     "id": "rw-12",
+     "number": 12,
+     "type": "mc",
+     "domain": "Expression of Ideas",
+     "skill": "Rhetorical Synthesis",
+     "passage": "While researching a topic, a student has taken the following notes:\n• Weather radar stations are built to detect rain, but they also detect flying animals such as birds.\n• Researchers from the Cornell Lab of Ornithology and Colorado State University studied the timing of nighttime bird migration across the United States.\n• They used 24 years of data from 143 weather radar stations.\n• They used a machine-learning program to separate the signals of birds from the signals of rain.\n• They found that in regions warming the fastest, spring migration had shifted earlier.\n\nThe student wants to explain how the researchers studied migration and why weather radar could be used for this purpose.",
+     "prompt": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+     "choices": {
+      "A": "Using a machine-learning program to separate birds from rain, the researchers analyzed 24 years of data from 143 weather radar stations.",
+      "B": "Weather radar stations, though built to detect rain, also detect flying animals, so they record the nighttime migration of birds across the United States.",
+      "C": "Analyzing 24 years of data from 143 weather radar stations, the researchers found that spring migration had shifted earlier in the fastest-warming regions.",
+      "D": "Because weather radar detects flying birds as well as rain, the researchers could analyze 24 years of data from 143 stations, using a machine-learning program to separate birds from rain."
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer. The goal has two parts: how the researchers studied migration and why radar could be used. Choice D explains why (radar detects flying birds as well as rain) and how (24 years of data from 143 stations, with a machine-learning program separating birds from rain). Choice A is incorrect because it describes the method but does not explain why weather radar could be used to study birds. Choice B is incorrect because it explains why radar records birds but does not describe what the researchers did. Choice C is incorrect because it mentions the data and the finding but not why radar could be used or how birds were separated from rain."
+    }
+   ]
+  },
+  {
+   "section": "math",
+   "module": 1,
+   "minutes": 16,
+   "questions": [
+    {
+     "id": "math-01",
+     "number": 1,
+     "type": "spr",
+     "domain": "Algebra",
+     "skill": "Linear functions",
+     "prompt": "The function <i>f</i> is linear and increasing, and <i>f</i>(<i>f</i>(<i>x</i>)) = 9<i>x</i> + 8 for all values of <i>x</i>. What is the value of <i>f</i>(2)?",
+     "answer": [
+      "8"
+     ],
+     "explanation": "The correct answer is 8. Let <i>f</i>(<i>x</i>) = <i>ax</i> + <i>b</i>. Then <i>f</i>(<i>f</i>(<i>x</i>)) = <i>a</i>(<i>ax</i> + <i>b</i>) + <i>b</i> = <i>a</i><sup>2</sup><i>x</i> + <i>ab</i> + <i>b</i>. Matching coefficients gives <i>a</i><sup>2</sup> = 9 and <i>ab</i> + <i>b</i> = 8. Since <i>f</i> is increasing, <i>a</i> = 3 (not −3), so 4<i>b</i> = 8 and <i>b</i> = 2. Then <i>f</i>(2) = 3(2) + 2 = 8. (With <i>a</i> = −3, <i>b</i> = −4, but that function is decreasing.)"
+    },
+    {
+     "id": "math-02",
+     "number": 2,
+     "type": "mc",
+     "domain": "Algebra",
+     "skill": "Systems of two linear equations in two variables",
+     "prompt": "(<i>a</i> − 1)<i>x</i> + 2<i>y</i> = <i>b</i><br>3<i>x</i> + <i>ay</i> = 12<br>In the given system of equations, <i>a</i> and <i>b</i> are constants and <i>a</i> &gt; 0. If the system has infinitely many solutions, what is the value of <i>a</i> + <i>b</i>?",
+     "choices": {
+      "A": "11",
+      "B": "3",
+      "C": "8",
+      "D": "−14"
+     },
+     "answer": "A",
+     "explanation": "Choice A is correct. The system has infinitely many solutions when the two equations describe the same line, so the coefficients must be proportional: (<i>a</i> − 1)/3 = 2/<i>a</i>. Then <i>a</i>(<i>a</i> − 1) = 6, so <i>a</i><sup>2</sup> − <i>a</i> − 6 = 0 and <i>a</i> = 3 or <i>a</i> = −2. Since <i>a</i> &gt; 0, <i>a</i> = 3. The equations are 2<i>x</i> + 2<i>y</i> = <i>b</i> and 3<i>x</i> + 3<i>y</i> = 12, or <i>x</i> + <i>y</i> = 4, so <i>b</i> = 8 and <i>a</i> + <i>b</i> = 11. Choice B is incorrect. This is the value of <i>a</i> alone. Choice C is incorrect. This is the value of <i>b</i> alone. Choice D is incorrect. This uses <i>a</i> = −2, which gives −3<i>x</i> + 2<i>y</i> = <i>b</i> and 3<i>x</i> − 2<i>y</i> = 12, so <i>b</i> = −12; but <i>a</i> must be positive."
+    },
+    {
+     "id": "math-03",
+     "number": 3,
+     "type": "spr",
+     "domain": "Algebra",
+     "skill": "Linear inequalities in one or two variables",
+     "prompt": "To earn a certificate, a student must have a mean score of at least 85 on 6 tests, each scored as a whole number from 0 to 100. The student's scores on the first 4 tests were 78, 92, 81, and 88. The student's score on the sixth test will be at most 4 points higher than the score on the fifth test. What is the least score the student can earn on the fifth test and still be able to earn the certificate?",
+     "answer": [
+      "84"
+     ],
+     "explanation": "The correct answer is 84. A mean of at least 85 on 6 tests requires a total of at least 6 × 85 = 510. The first 4 scores total 339, so the fifth and sixth scores, <i>a</i> and <i>b</i>, must satisfy <i>a</i> + <i>b</i> ≥ 171. Since <i>b</i> ≤ <i>a</i> + 4, the greatest possible total is <i>a</i> + (<i>a</i> + 4) = 2<i>a</i> + 4, so the student can earn the certificate only if 2<i>a</i> + 4 ≥ 171, or <i>a</i> ≥ 83.5. Because scores are whole numbers, the least possible fifth score is 84 (with a sixth score of 88, the total is exactly 510)."
+    },
+    {
+     "id": "math-04",
+     "number": 4,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+     "prompt": "<i>y</i> = <i>x</i><sup>2</sup> + 2<br><i>y</i> = <i>mx</i><br>In the given system of equations, <i>m</i> is an integer constant. For how many values of <i>m</i> does the system have no real solution?",
+     "choices": {
+      "A": "2",
+      "B": "4",
+      "C": "5",
+      "D": "6"
+     },
+     "answer": "C",
+     "explanation": "Choice C is correct. Substituting gives <i>x</i><sup>2</sup> − <i>mx</i> + 2 = 0, which has no real solution when its discriminant is negative: <i>m</i><sup>2</sup> − 8 &lt; 0, so −2√2 &lt; <i>m</i> &lt; 2√2, or about −2.83 &lt; <i>m</i> &lt; 2.83. The integers in this interval are −2, −1, 0, 1, and 2, which is 5 values. Choice A is incorrect. This counts only the positive values 1 and 2. Choice B is incorrect. This leaves out <i>m</i> = 0, but the line <i>y</i> = 0 does not meet the parabola, whose least <i>y</i>-value is 2. Choice D is incorrect. This results from rounding 2√2 up to 3 and counting −2 through 3."
+    },
+    {
+     "id": "math-05",
+     "number": 5,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Equivalent expressions",
+     "prompt": "The equation <i>x</i><sup>2</sup> + <i>bx</i> + <i>c</i> = 0, where <i>b</i> and <i>c</i> are constants, has two solutions. Each of its solutions is the reciprocal of a solution of 2<i>x</i><sup>2</sup> − 7<i>x</i> + 3 = 0. What is the value of <i>b</i>?",
+     "choices": {
+      "A": "−7/3",
+      "B": "−7/2",
+      "C": "2/3",
+      "D": "7/3"
+     },
+     "answer": "A",
+     "explanation": "Choice A is correct. Factoring gives 2<i>x</i><sup>2</sup> − 7<i>x</i> + 3 = (2<i>x</i> − 1)(<i>x</i> − 3), so its solutions are 1/2 and 3. Their reciprocals are 2 and 1/3. The equation <i>x</i><sup>2</sup> + <i>bx</i> + <i>c</i> = 0 has these solutions, so their sum, 2 + 1/3 = 7/3, equals −<i>b</i>. So <i>b</i> = −7/3. Choice B is incorrect. This is the opposite of the sum of the original solutions, 1/2 + 3, not of their reciprocals. Choice C is incorrect. This is the value of <i>c</i>, the product of the reciprocals, 2 × 1/3. Choice D is incorrect. This is the sum of the reciprocals, which equals −<i>b</i>, not <i>b</i>."
+    },
+    {
+     "id": "math-06",
+     "number": 6,
+     "type": "spr",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+     "prompt": "The equation <i>x</i><sup>2</sup> − 10<i>x</i> + <i>c</i> = 0, where <i>c</i> is a constant, has two real solutions. The sum of the squares of the two solutions is 52. What is the value of <i>c</i>?",
+     "answer": [
+      "24"
+     ],
+     "explanation": "The correct answer is 24. If the solutions are <i>r</i> and <i>s</i>, then <i>r</i> + <i>s</i> = 10 and <i>rs</i> = <i>c</i>. So <i>r</i><sup>2</sup> + <i>s</i><sup>2</sup> = (<i>r</i> + <i>s</i>)<sup>2</sup> − 2<i>rs</i> = 100 − 2<i>c</i>. Setting 100 − 2<i>c</i> = 52 gives <i>c</i> = 24. Check: <i>x</i><sup>2</sup> − 10<i>x</i> + 24 = 0 has solutions 4 and 6, and 4<sup>2</sup> + 6<sup>2</sup> = 52."
+    },
+    {
+     "id": "math-07",
+     "number": 7,
+     "type": "mc",
+     "domain": "Problem-Solving and Data Analysis",
+     "skill": "Ratios, rates, proportional relationships, and units",
+     "prompt": "On a map, 1 centimeter represents 2.5 kilometers. A rectangular nature reserve appears on the map as a rectangle 3.2 centimeters long and 1.8 centimeters wide. What is the actual area of the reserve, in hectares? (1 hectare = 10,000 square meters)",
+     "choices": {
+      "A": "360",
+      "B": "3,600",
+      "C": "1,440",
+      "D": "36,000"
+     },
+     "answer": "B",
+     "explanation": "Choice B is correct. The reserve is 3.2 × 2.5 = 8 kilometers long and 1.8 × 2.5 = 4.5 kilometers wide, so its area is 36 square kilometers. One square kilometer is 1,000 × 1,000 = 1,000,000 square meters, which is 100 hectares, so 36 square kilometers is 3,600 hectares. Choice A is incorrect. This results from using 10 hectares per square kilometer. Choice C is incorrect. This results from multiplying the map area, 5.76 square centimeters, by 2.5 instead of 2.5<sup>2</sup>, which gives 14.4 square kilometers. Choice D is incorrect. This results from using 1,000 hectares per square kilometer."
+    },
+    {
+     "id": "math-08",
+     "number": 8,
+     "type": "mc",
+     "domain": "Problem-Solving and Data Analysis",
+     "skill": "Probability and conditional probability",
+     "prompt": "At a school with 300 students, 120 students take Spanish. Of the students who take Spanish, 25% also take music. If a student who takes music is selected at random, the probability that the student takes Spanish is 0.3. If a student who does <b>not</b> take Spanish is selected at random, what is the probability that the student takes music?",
+     "choices": {
+      "A": "3/10",
+      "B": "1/3",
+      "C": "7/18",
+      "D": "7/10"
+     },
+     "answer": "C",
+     "explanation": "Choice C is correct. The number of students who take both Spanish and music is 0.25 × 120 = 30. If <i>M</i> students take music, then 30/<i>M</i> = 0.3, so <i>M</i> = 100. Of the 300 − 120 = 180 students who do not take Spanish, 100 − 30 = 70 take music, so the probability is 70/180 = 7/18. Choice A is incorrect. This is the given probability that a music student takes Spanish. Choice B is incorrect. This is the probability that a randomly selected student from the whole school takes music, 100/300. Choice D is incorrect. This is the probability that a music student does not take Spanish, 70/100."
+    },
+    {
+     "id": "math-09",
+     "number": 9,
+     "type": "mc",
+     "domain": "Geometry and Trigonometry",
+     "skill": "Lines, angles, and triangles",
+     "prompt": "In triangle <i>ABC</i>, the bisectors of angle <i>B</i> and angle <i>C</i> intersect at point <i>P</i>. If the measure of angle <i>BPC</i> is 125°, what is the measure, in degrees, of angle <i>A</i>?",
+     "choices": {
+      "A": "55",
+      "B": "70",
+      "C": "62.5",
+      "D": "110"
+     },
+     "answer": "B",
+     "explanation": "Choice B is correct. In triangle <i>BPC</i>, the angles at <i>B</i> and <i>C</i> are half of angles <i>B</i> and <i>C</i> of triangle <i>ABC</i>, so 125 + (<i>B</i> + <i>C</i>)/2 = 180 and <i>B</i> + <i>C</i> = 110. Then angle <i>A</i> = 180 − 110 = 70 degrees. Choice A is incorrect. This is 180 − 125, the sum of the half-angles at <i>B</i> and <i>C</i>, not angle <i>A</i>. Choice C is incorrect. This is half of 125, which does not correspond to any angle in the figure. Choice D is incorrect. This is the sum of angles <i>B</i> and <i>C</i>, not angle <i>A</i>."
+    },
+    {
+     "id": "math-10",
+     "number": 10,
+     "type": "mc",
+     "domain": "Geometry and Trigonometry",
+     "skill": "Circles",
+     "prompt": "In a circle with center <i>O</i> and radius 10, chord <i>AB</i> has length 16. Point <i>C</i> lies on the circle on the major arc <i>AB</i>. What is the value of cos(∠<i>ACB</i>)?",
+     "choices": {
+      "A": "−0.28",
+      "B": "0.8",
+      "C": "0.75",
+      "D": "0.6"
+     },
+     "answer": "D",
+     "explanation": "Choice D is correct. Let <i>M</i> be the midpoint of <i>AB</i>. Then <i>OM</i> is perpendicular to <i>AB</i>, <i>AM</i> = 8, and <i>OM</i> = √(10<sup>2</sup> − 8<sup>2</sup>) = 6. In right triangle <i>AOM</i>, angle <i>AOM</i> is half of central angle <i>AOB</i>, and cos(∠<i>AOM</i>) = <i>OM</i>/<i>OA</i> = 6/10 = 0.6. An inscribed angle on the major arc is half the central angle that intercepts the same arc, so ∠<i>ACB</i> = (1/2)∠<i>AOB</i> = ∠<i>AOM</i>, and cos(∠<i>ACB</i>) = 0.6. Choice A is incorrect. This is cos(∠<i>AOB</i>), the cosine of the central angle, which is twice the inscribed angle. Choice B is incorrect. This is sin(∠<i>ACB</i>) = 8/10, not the cosine. Choice C is incorrect. This is <i>OM</i>/<i>AM</i> = 6/8, the ratio of the two legs of right triangle <i>AOM</i>, rather than the ratio of the adjacent leg to the hypotenuse."
+    }
+   ]
+  }
+ ]
+}
