@@ -1,0 +1,403 @@
+{
+ "id": "mini-medium-2",
+ "title": "Medium Mini Test 2",
+ "mini": true,
+ "level": "medium",
+ "note": "All questions are original. They were first drafted with an AI writing tool and then checked, corrected, and partly rewritten for SAT Portal. Some passages describe hypothetical studies; data labeled hypothetical are invented for practice.",
+ "modules": [
+  {
+   "section": "rw",
+   "module": 1,
+   "minutes": 14,
+   "questions": [
+    {
+     "id": "rw-01",
+     "number": 1,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Words in Context",
+     "passage": "Early twentieth-century bacteriologists assumed that free-living soil microbes could be cataloged simply by culturing samples on nutrient agar in glass dishes. Decades later, DNA sequencing of forest soil revealed thousands of microbial lineages that never grow under standard laboratory conditions. What had once seemed a comprehensive inventory of soil biodiversity turned out to be a ______ sample, skewed heavily toward the small fraction of species able to tolerate rich artificial media.",
+     "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+     "choices": {
+      "A": "unanimous",
+      "B": "complete",
+      "C": "lopsided",
+      "D": "indispensable"
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer. The passage says the agar-based inventory was \"skewed heavily toward the small fraction of species\" that tolerate rich media. \"Lopsided,\" meaning unevenly weighted toward one side, precisely describes such a biased sample. Choice D is incorrect. \"Indispensable\" means essential, but the passage describes the agar sample as flawed and incomplete, not essential. Choice A is incorrect. \"Unanimous\" means in full agreement among people, which makes no sense for a biological sample. Choice B is incorrect. \"Complete\" contradicts the passage's point that the inventory missed \"thousands of microbial lineages\" and only \"seemed\" comprehensive.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-02",
+     "number": 2,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Text Structure and Purpose",
+     "passage": "A team examining stone pavements used photographs taken shortly after rain. Because water remained longer in shallow depressions than on raised surfaces, the wet areas revealed small changes in height that were difficult to see in dry photographs. The team used these images to select areas for more precise measurements rather than treating the photographs as direct measurements of depth.",
+     "prompt": "Which choice best describes the main purpose of the text?",
+     "choices": {
+      "A": "To compare the materials used in two historical pavements",
+      "B": "To explain why precise instruments were replaced by ordinary photographs",
+      "C": "To argue that rain causes the depressions found in stone pavements",
+      "D": "To explain how rainwater guided the choice of sites for measurement"
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer. The wet patterns guide further measurement. Choice C is incorrect. The text discusses detection rather than formation. Choice B is incorrect. The instruments were still needed. Choice A is incorrect. No material comparison is made.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-03",
+     "number": 3,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Text Structure and Purpose",
+     "passage": "The following is an original literary excerpt.\nRavi swept the courtyard before his grandmother came outside. He had arranged her chair in the shade and set a glass of water on the ledge. <u>When she sat down, she moved the chair into the sunlight.</u> Ravi started to move it back, but she smiled and pointed to her hands. “They are cold,” she said. He brought the glass over to her new spot.",
+     "prompt": "Which choice best describes the function of the underlined sentence in the text as a whole?",
+     "choices": {
+      "A": "It reveals that his grandmother is displeased with the water he brought.",
+      "B": "It explains why Ravi decides to sweep a different part of the courtyard.",
+      "C": "It shows that Ravi had placed the chair outside without considering her comfort.",
+      "D": "It shows that Ravi has misunderstood where his grandmother wants to sit."
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer. Her action reveals a preference contrary to Ravi’s expectation. Choice B is incorrect. He does not change where he sweeps. Choice A is incorrect. The water is not the source of the change. Choice C is incorrect. He had considered comfort but guessed incorrectly.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-04",
+     "number": 4,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Command of Evidence: Textual",
+     "passage": "Many desert tortoises excavate deep subterranean burrows that remain markedly cooler and more humid than the sunlit ground above. Physiological ecologists hypothesize that tortoises return to the same established burrows across multiple seasons primarily because maintaining an existing tunnel requires far less metabolic energy than digging a new burrow through compacted caliche soil. An alternative hypothesis proposes that repeated burrow reuse occurs mainly because tortoises follow familiar scent trails that guide them back to sheltered sites regardless of soil hardness.",
+     "prompt": "Which finding, if true, would most directly support the physiological ecologists’ hypothesis over the alternative hypothesis?",
+     "choices": {
+      "A": "Adult tortoises can detect familiar chemical scent trails from neighboring burrows across distances exceeding twenty meters.",
+      "B": "Tortoises dig new burrows each season in loose sand but reuse old ones in compacted caliche.",
+      "C": "Tortoises reuse burrows in compacted caliche more often in years when summer temperatures are highest.",
+      "D": "Juvenile desert tortoises spend significantly more morning hours foraging near burrow entrances than adult tortoises do."
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer. The ecologists credit reuse to the high energy cost of digging through hard caliche, while the alternative says scent trails drive reuse \"regardless of soil hardness.\" If tortoises dig new burrows in loose sand but reuse old ones in compacted caliche, reuse depends on soil hardness, which supports the energy-cost hypothesis. Choice A is incorrect. Tortoises' ability to detect scent trails from far away, if anything, supports the alternative scent-trail hypothesis, and it says nothing about digging effort or soil hardness. Choice D is incorrect. How juveniles and adults divide their foraging time near burrow entrances bears on neither digging cost nor scent trails, so it does not separate the two hypotheses. Choice C is incorrect. A link to temperature does not separate the energy-saving explanation from the scent-trail explanation.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-05",
+     "number": 5,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Command of Evidence: Quantitative",
+     "passage": "A regional transit agency tested whether lowering off-peak commuter rail fares by 30% would shift passengers away from crowded rush-hour trains. After three months, planners concluded that the discount boosted midday ridership on every line, with the largest gain in midday riders occurring on the West Line.",
+     "prompt": "Which choice most effectively uses data from the graph to support the planners’ conclusion?",
+     "choices": {
+      "A": "Before the discount, the North Line carried more midday riders than any other line did after the discount.",
+      "B": "After the discount took effect, the North Line reached 3,100 midday riders per day, making it the busiest commuter corridor overall.",
+      "C": "Midday riders rose on all four lines, led by the West Line’s gain of 1,100 riders (1,800 to 2,900).",
+      "D": "The East Line averaged 1,200 midday riders before the discount and 1,700 riders afterward, representing a daily increase of 500 passengers."
+     },
+     "answer": "C",
+     "figure": "<svg viewBox=\"0 0 360 270\" role=\"img\" aria-label=\"Average Midday Rail Ridership Before vs. After Discount. Before discount: North Line 2400, West Line 1800, South Line 1500, East Line 1200; After discount: North Line 3100, West Line 2900, South Line 2100, East Line 1700\" style=\"max-width:400px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit\"><line x1=\"52\" y1=\"224.0\" x2=\"346\" y2=\"224.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46\" y=\"227.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">0</text><line x1=\"52\" y1=\"196.3\" x2=\"346\" y2=\"196.3\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46\" y=\"199.8\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">500</text><line x1=\"52\" y1=\"168.6\" x2=\"346\" y2=\"168.6\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46\" y=\"172.1\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">1000</text><line x1=\"52\" y1=\"140.9\" x2=\"346\" y2=\"140.9\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46\" y=\"144.4\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">1500</text><line x1=\"52\" y1=\"113.1\" x2=\"346\" y2=\"113.1\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46\" y=\"116.6\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">2000</text><line x1=\"52\" y1=\"85.4\" x2=\"346\" y2=\"85.4\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46\" y=\"88.9\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">2500</text><line x1=\"52\" y1=\"57.7\" x2=\"346\" y2=\"57.7\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46\" y=\"61.2\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">3000</text><line x1=\"52\" y1=\"30.0\" x2=\"346\" y2=\"30.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46\" y=\"33.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">3500</text><rect x=\"63.0\" y=\"91.0\" width=\"23.7\" height=\"133.0\" fill=\"currentColor\" fill-opacity=\".15\" stroke=\"currentColor\"/><rect x=\"88.8\" y=\"52.2\" width=\"23.7\" height=\"171.8\" fill=\"currentColor\" fill-opacity=\".6\" stroke=\"currentColor\"/><text x=\"88.8\" y=\"239\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">North Line</text><rect x=\"136.5\" y=\"124.2\" width=\"23.7\" height=\"99.8\" fill=\"currentColor\" fill-opacity=\".15\" stroke=\"currentColor\"/><rect x=\"162.2\" y=\"63.3\" width=\"23.7\" height=\"160.7\" fill=\"currentColor\" fill-opacity=\".6\" stroke=\"currentColor\"/><text x=\"162.2\" y=\"239\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">West Line</text><rect x=\"210.0\" y=\"140.9\" width=\"23.7\" height=\"83.1\" fill=\"currentColor\" fill-opacity=\".15\" stroke=\"currentColor\"/><rect x=\"235.8\" y=\"107.6\" width=\"23.7\" height=\"116.4\" fill=\"currentColor\" fill-opacity=\".6\" stroke=\"currentColor\"/><text x=\"235.8\" y=\"239\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">South Line</text><rect x=\"283.5\" y=\"157.5\" width=\"23.7\" height=\"66.5\" fill=\"currentColor\" fill-opacity=\".15\" stroke=\"currentColor\"/><rect x=\"309.2\" y=\"129.8\" width=\"23.7\" height=\"94.2\" fill=\"currentColor\" fill-opacity=\".6\" stroke=\"currentColor\"/><text x=\"309.2\" y=\"239\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">East Line</text><rect x=\"60\" y=\"8\" width=\"12\" height=\"12\" fill=\"currentColor\" fill-opacity=\".15\" stroke=\"currentColor\"/><text x=\"77\" y=\"18\" font-size=\"11\" fill=\"currentColor\">Before discount</text><rect x=\"187\" y=\"8\" width=\"12\" height=\"12\" fill=\"currentColor\" fill-opacity=\".6\" stroke=\"currentColor\"/><text x=\"204\" y=\"18\" font-size=\"11\" fill=\"currentColor\">After discount</text><line x1=\"52\" y1=\"224\" x2=\"346\" y2=\"224\" stroke=\"currentColor\" stroke-width=\"1.3\"/><line x1=\"52\" y1=\"30\" x2=\"52\" y2=\"224\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"199.0\" y=\"264\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\"></text><text transform=\"translate(13 127.0) rotate(-90)\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Midday riders per day</text></svg>",
+     "explanation": "Choice C is the best answer. The planners concluded that midday ridership rose on every line and that the West Line gained most. The graph shows increases on all four lines, with the West Line's gain of 1,100 riders (1,800 to 2,900) larger than the North's 700, the South's 600, and the East's 500. Choice D is incorrect. The East Line figures are accurate, but they cover only one line and show its 500-rider gain, the smallest of the four, so they do not support the claim about the West Line's largest gain. Choice B is incorrect. The North Line's total after the discount concerns overall ridership level, not the size of the gain, and the West Line, not the North Line, had the largest increase. Choice A is incorrect. This compares ridership levels but does not show a gain on every line or the size of the West Line's gain; it is also false, since the North Line's 2,400 riders were fewer than its own 3,100 after the discount.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-06",
+     "number": 6,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Inferences",
+     "passage": "Bumblebees detect weak electric fields surrounding flowers using fine sensory hairs on their bodies. Because a flower’s negative electrical charge briefly changes immediately after a bee lands and collects nectar, researchers tested whether foraging bees use that shift to avoid recently emptied blossoms. When scientists presented artificial flowers containing sugar water and applied a brief neutral charge to half of them without removing any nectar, visiting bumblebees bypassed the neutralized flowers at the same high rate as genuinely emptied ones. These results suggest that foraging bumblebees ______.",
+     "prompt": "Which choice most logically completes the text?",
+     "choices": {
+      "A": "avoid flowers with neutral charges only when nectar has actually been removed.",
+      "B": "can detect a flower's electrical charge only after landing on it.",
+      "C": "rely on a flower’s electrical charge to judge nectar availability, even when nectar remains.",
+      "D": "prefer landing on flowers with neutral electrical charges because doing so conserves flight energy."
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer. Bees bypassed artificial flowers that still held sugar water but had a neutralized charge, at \"the same high rate as genuinely emptied ones.\" This suggests they use electrical charge to judge whether nectar is present, even when the nectar is still there. Choice D is incorrect. The bees bypassed the neutralized flowers, which is the opposite of preferring to land on them, and the passage never mentions flight energy. Choice B is incorrect. The bees bypassed neutralized flowers, which suggests they sensed the charge before landing. Choice A is incorrect. The bees avoided neutralized flowers even though no nectar had been removed.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-07",
+     "number": 7,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Boundaries",
+     "passage": "In 1928, Scottish physician Alexander Fleming returned from a summer holiday to find that a stray mold colony had contaminated a Petri dish of <i>Staphylococcus</i> bacteria. Around the mold lay a clear ring free of bacterial ______ the mold was secreting a substance that inhibited bacterial growth.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "growth; clearly,",
+      "B": "growth, clearly,",
+      "C": "growth, clearly",
+      "D": "growth clearly,"
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer. \"Around the mold lay a clear ring free of bacterial growth\" and \"clearly, the mold was secreting a substance...\" are independent clauses. A semicolon correctly joins them, and the comma after \"clearly\" sets off the introductory adverb. Choice B is incorrect. Joining the two independent clauses with only a comma before \"clearly\" creates a comma splice. Choice D is incorrect. With no punctuation after \"growth,\" the independent clauses run together, and \"clearly\" seems to modify the first clause, creating a run-on sentence. Choice C is incorrect. Joining the two independent clauses with only a comma creates a comma splice.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-08",
+     "number": 8,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Boundaries",
+     "passage": "Acoustic guitar luthiers select different tonewoods for each part of an instrument to balance projection and durability. A classic steel-string acoustic combines three distinct ______ spruce for the resonant top soundboard, rosewood or mahogany for the reflective back and sides, and ebony for the wear-resistant fingerboard.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "woods:",
+      "B": "woods;",
+      "C": "woods",
+      "D": "woods."
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer. The clause before the blank (\"...classic steel-string acoustic combines three distinct woods\") is complete, and a colon correctly introduces the list that specifies those three woods. Choice C is incorrect. Omitting punctuation runs the main clause directly into the list, leaving nothing to signal that the items that follow explain the \"three distinct woods.\" Choice D is incorrect. Placing a period after \"woods\" leaves the list \"spruce for the resonant top soundboard, rosewood or mahogany..., and ebony...\" as a sentence fragment with no main verb. Choice B is incorrect. Semicolons must join independent clauses, but the list that follows \"woods\" is only a series of noun phrases, not an independent clause.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-09",
+     "number": 9,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Boundaries",
+     "passage": "The observatory's newest dome, which is mounted on a rotating ______ provides researchers with a way to aim their instruments at different regions of the night sky. A technician can control the position of the dome using a panel in a separate room.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "platform",
+      "B": "platform;",
+      "C": "platform,",
+      "D": "platform:"
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer. The comma closes the nonessential which-clause. Choice B is incorrect. A semicolon cannot separate the main subject from provides. Choice A is incorrect. The opening comma requires a closing comma. Choice D is incorrect. A colon does not close the relative clause.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-10",
+     "number": 10,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Form, Structure, and Sense",
+     "passage": "A detailed analysis of frost rings preserved inside bristlecone pine trunks across three mountain ranges ______ that a massive volcanic eruption cooled Northern Hemisphere summers in 536 CE.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "are indicating",
+      "B": "indicates",
+      "C": "have indicated",
+      "D": "indicate"
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer. The subject of the sentence is the singular noun \"analysis\" (\"of frost rings\" is only a modifying phrase), so the singular verb \"indicates\" is required. Choice A is incorrect. The plural verb phrase \"are indicating\" does not agree with the singular subject \"analysis,\" creating a subject-verb disagreement. Choice D is incorrect. The plural verb \"indicate\" does not agree with the singular subject \"analysis\"; it wrongly agrees with the nearby plural \"rings\" or \"ranges.\" Choice C is incorrect. The plural verb \"have indicated\" does not agree with the singular subject \"analysis,\" creating a subject-verb disagreement.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-11",
+     "number": 11,
+     "type": "mc",
+     "domain": "Expression of Ideas",
+     "skill": "Transitions",
+     "passage": "In 1903, Swedish chemist Svante Arrhenius won the Nobel Prize for explaining how dissolved salts split into electrically charged ions in water. His early doctoral dissertation had nonetheless been met with skepticism by examiners who doubted that stable table salt could dissociate spontaneously. ______, the very concept that nearly cost him academic distinction became a cornerstone of modern electrochemistry.",
+     "prompt": "Which choice completes the text with the most logical transition?",
+     "choices": {
+      "A": "By contrast,",
+      "B": "For example,",
+      "C": "In addition,",
+      "D": "Ultimately,"
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer. The final sentence describes how things turned out in the end: the idea doubted by Arrhenius's examiners later \"became a cornerstone of modern electrochemistry,\" so \"Ultimately\" correctly signals that eventual outcome. Choice B is incorrect. The sentence does not give an example of the examiners' skepticism or of anything stated earlier; it describes the later outcome of Arrhenius's work. Choice A is incorrect. The sentence does not contrast two separate things; it tells what eventually happened to the very concept the examiners doubted. Choice C is incorrect. The sentence does not simply add another, similar point; it presents the eventual result of the skepticism just described.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-12",
+     "number": 12,
+     "type": "mc",
+     "domain": "Expression of Ideas",
+     "skill": "Rhetorical Synthesis",
+     "passage": "While researching a topic, a student has taken these notes:\n• A trial compared two systems for locating tools in a shared cabinet.\n• System K used labels printed on the drawers.\n• System L used a diagram attached to the cabinet door.\n• Both systems let workers locate the tools.\n• Workers using system K could identify a drawer while standing beside it.\n• Workers using system L could view the cabinet layout before opening any drawer.",
+     "prompt": "The student wants to contrast the information available before a worker approaches a particular drawer. Which choice most effectively uses relevant information?",
+     "choices": {
+      "A": "System L shows the cabinet layout in advance; system K provides information at individual drawers.",
+      "B": "System K uses printed drawer labels that workers can read while standing beside the drawers.",
+      "C": "Both cabinet systems let workers find tools by consulting information associated with the cabinet.",
+      "D": "System L uses a cabinet-door diagram that allows workers to locate the stored tools."
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer. It contrasts when the information is available: system L shows the layout before a worker reaches a drawer, while system K gives information only at each drawer. Choice C is incorrect. It describes what the systems have in common rather than contrasting them. Choice B is incorrect. It describes only system K and does not contrast it with system L. Choice D is incorrect. It describes only system L and does not mention when its information is available.",
+     "difficulty": "medium"
+    }
+   ]
+  },
+  {
+   "section": "math",
+   "module": 1,
+   "minutes": 16,
+   "questions": [
+    {
+     "id": "math-01",
+     "number": 1,
+     "type": "mc",
+     "domain": "Algebra",
+     "skill": "Systems of two linear equations in two variables",
+     "prompt": "In the system of equations below, <i>a</i> is a constant.<br><br>(<i>a</i> − 3)<i>x</i> + 8<i>y</i> = 24<br>5<i>x</i> + 10<i>y</i> = 15<br><br>If the system has no solution, what is the value of <i>a</i>?",
+     "choices": {
+      "A": "4",
+      "B": "11",
+      "C": "8",
+      "D": "7"
+     },
+     "answer": "D",
+     "explanation": "Choice D is correct. For two linear equations to have no solution, their slopes must be equal while their <i>y</i>-intercepts differ: (<i>a</i> − 3)/5 = 8/10 ≠ 24/15. Since 8/10 = 4/5, we get <i>a</i> − 3 = 4, so <i>a</i> = 7. Choice A solves for <i>a</i> − 3 = 4 without adding 3. Choice C equates the <i>x</i>-coefficient to the <i>y</i>-coefficient ratio incorrectly. Choice B adds 8 and 3 without scaling by the ratio of the second equation.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "math-02",
+     "number": 2,
+     "type": "mc",
+     "domain": "Algebra",
+     "skill": "Systems of two linear equations in two variables",
+     "prompt": "An exhibit uses panels of two widths, 15 cm and 24 cm. A row consists of 17 panels with no gaps and has total width 318 cm. How many of the panels are 24 cm wide?",
+     "choices": {
+      "A": "9",
+      "B": "13",
+      "C": "7",
+      "D": "10"
+     },
+     "answer": "C",
+     "explanation": "Choice C is correct. Replacing 15 cm panels with 24 cm panels adds 9 cm each. 318−17(15)=63, so 7 replacements. Choice A reports the difference between the two panel widths. Choice D reports the number of narrower panels. Choice B divides the total width by 24 and rounds down.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "math-03",
+     "number": 3,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear functions",
+     "prompt": "A coastal salt marsh covered 320 hectares in 2010, and its area is projected to decrease by 15% every 4 years. Which function <i>A</i>(<i>m</i>) models the marsh’s projected area, in hectares, <i>m</i> months after 2010?",
+     "choices": {
+      "A": "<i>A</i>(<i>m</i>) = 320(0.85)<sup><i>m</i>/48</sup>",
+      "B": "<i>A</i>(<i>m</i>) = 320(0.85)<sup>48<i>m</i></sup>",
+      "C": "<i>A</i>(<i>m</i>) = 320(0.85)<sup><i>m</i>/4</sup>",
+      "D": "<i>A</i>(<i>m</i>) = 320(0.15)<sup><i>m</i>/48</sup>"
+     },
+     "answer": "A",
+     "explanation": "Choice A is correct. A 15% decrease leaves 1 − 0.15 = 0.85 of the area after each 4-year period. Since 4 years = 4 × 12 = 48 months, the number of 4-year intervals in <i>m</i> months is <i>m</i>/48, giving <i>A</i>(<i>m</i>) = 320(0.85)<sup><i>m</i>/48</sup>. Choice B multiplies <i>m</i> by 48 instead of dividing by 48. Choice C treats <i>m</i> as years rather than converting 4 years to 48 months. Choice D uses the percentage decrease 0.15 as the base instead of the remaining factor 1 − 0.15 = 0.85.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "math-04",
+     "number": 4,
+     "type": "mc",
+     "domain": "Problem-Solving and Data Analysis",
+     "skill": "Probability and conditional probability",
+     "prompt": "The table shows how participants selected a type of notebook. Of the participants who selected a lined notebook, what fraction selected a large notebook?",
+     "choices": {
+      "A": "1/2",
+      "B": "3/8",
+      "C": "5/8",
+      "D": "3/10"
+     },
+     "answer": "B",
+     "figure": "<svg role=\"img\" aria-label=\"Size, Lined, Plain; Small, 50, 10; Large, 30, 10\" viewBox=\"0 0 500 134\" style=\"max-width:460px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit;font-size:16px;fill:currentColor\"><rect width=\"500\" height=\"42\" fill=\"currentColor\" fill-opacity=\".1\"/><text x=\"83.33333333333333\" y=\"26\" text-anchor=\"middle\" font-weight=\"bold\">Size</text><text x=\"250.0\" y=\"26\" text-anchor=\"middle\" font-weight=\"bold\">Lined</text><text x=\"416.6666666666667\" y=\"26\" text-anchor=\"middle\" font-weight=\"bold\">Plain</text><line x1=\"0\" y1=\"42\" x2=\"500\" y2=\"42\" stroke=\"currentColor\" stroke-opacity=\".5\" /><text x=\"83.33333333333333\" y=\"68\" text-anchor=\"middle\" >Small</text><text x=\"250.0\" y=\"68\" text-anchor=\"middle\" >50</text><text x=\"416.6666666666667\" y=\"68\" text-anchor=\"middle\" >10</text><line x1=\"0\" y1=\"84\" x2=\"500\" y2=\"84\" stroke=\"currentColor\" stroke-opacity=\".5\" /><text x=\"83.33333333333333\" y=\"110\" text-anchor=\"middle\" >Large</text><text x=\"250.0\" y=\"110\" text-anchor=\"middle\" >30</text><text x=\"416.6666666666667\" y=\"110\" text-anchor=\"middle\" >10</text><line x1=\"0\" y1=\"126\" x2=\"500\" y2=\"126\" stroke=\"currentColor\" stroke-opacity=\".5\" /></svg>",
+     "explanation": "Choice B is correct. There are 30 large lined notebooks among 80 lined notebooks. Choice C uses the small-lined share. Choice D uses all participants as denominator. Choice A uses half the large-notebook group.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "math-05",
+     "number": 5,
+     "type": "mc",
+     "domain": "Problem-Solving and Data Analysis",
+     "skill": "One-variable data: distributions and measures of center and spread",
+     "prompt": "A studio records the number of clay molds used by four artists during a week. Each mold is used by just one artist. How many molds must be transferred from artist M to artist K so that they have equal numbers?",
+     "choices": {
+      "A": "15",
+      "B": "35",
+      "C": "20",
+      "D": "30"
+     },
+     "answer": "A",
+     "figure": "<svg role=\"img\" aria-label=\"Molds used; K: 20, L: 40, M: 50, N: 30\" viewBox=\"0 0 500 310\" style=\"max-width:460px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit;font-size:16px;fill:currentColor\"><text x=\"250\" y=\"17\" text-anchor=\"middle\" >Molds used</text><line x1=\"85\" y1=\"230.0\" x2=\"465\" y2=\"230.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"234.0\" text-anchor=\"end\" >0</text><line x1=\"85\" y1=\"196.66666666666666\" x2=\"465\" y2=\"196.66666666666666\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"200.66666666666666\" text-anchor=\"end\" >10</text><line x1=\"85\" y1=\"163.33333333333331\" x2=\"465\" y2=\"163.33333333333331\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"167.33333333333331\" text-anchor=\"end\" >20</text><line x1=\"85\" y1=\"130.0\" x2=\"465\" y2=\"130.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"134.0\" text-anchor=\"end\" >30</text><line x1=\"85\" y1=\"96.66666666666666\" x2=\"465\" y2=\"96.66666666666666\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"100.66666666666666\" text-anchor=\"end\" >40</text><line x1=\"85\" y1=\"63.33333333333334\" x2=\"465\" y2=\"63.33333333333334\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"67.33333333333334\" text-anchor=\"end\" >50</text><line x1=\"85\" y1=\"30.0\" x2=\"465\" y2=\"30.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"34.0\" text-anchor=\"end\" >60</text><line x1=\"85\" y1=\"30\" x2=\"85\" y2=\"230\" stroke=\"currentColor\" /><line x1=\"85\" y1=\"230\" x2=\"465\" y2=\"230\" stroke=\"currentColor\" /><text x=\"132.5\" y=\"252\" text-anchor=\"middle\" >K</text><text x=\"227.5\" y=\"252\" text-anchor=\"middle\" >L</text><text x=\"322.5\" y=\"252\" text-anchor=\"middle\" >M</text><text x=\"417.5\" y=\"252\" text-anchor=\"middle\" >N</text><rect x=\"110.5\" y=\"163.33333333333331\" width=\"44\" height=\"66.66666666666669\" fill=\"currentColor\"/><rect x=\"205.5\" y=\"96.66666666666666\" width=\"44\" height=\"133.33333333333334\" fill=\"currentColor\"/><rect x=\"300.5\" y=\"63.33333333333334\" width=\"44\" height=\"166.66666666666666\" fill=\"currentColor\"/><rect x=\"395.5\" y=\"130.0\" width=\"44\" height=\"100.0\" fill=\"currentColor\"/></svg>",
+     "explanation": "Choice A is correct. If t molds move from artist M to artist K, then 20 + t = 50 − t, so t = 15. Choice C is the number of molds artist K used at first. Choice B is the number each artist has after the transfer. Choice D is the full difference between the two artists rather than the amount transferred.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "math-06",
+     "number": 6,
+     "type": "mc",
+     "domain": "Geometry and Trigonometry",
+     "skill": "Lines, angles, and triangles",
+     "prompt": "Two angles are supplementary. One angle is 12° less than three times the other angle. What is the measure of the larger angle, in degrees?",
+     "choices": {
+      "A": "48",
+      "B": "144",
+      "C": "135",
+      "D": "132"
+     },
+     "answer": "D",
+     "explanation": "Choice D is correct. Let the smaller angle be x: x+3x−12=180, giving x=48 and larger 132. Choice C ignores the 12° difference. Choice B multiplies the smaller angle by 3 without subtracting 12. Choice A reports the smaller angle.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "math-07",
+     "number": 7,
+     "type": "spr",
+     "domain": "Algebra",
+     "skill": "Linear inequalities in one or two variables",
+     "prompt": "A shop buys 18 meters of ribbon. Some ribbon costs $2.40 per meter and the rest costs $3.80 per meter. If the total cost is $60, how many meters of the more expensive ribbon were bought?",
+     "answer": [
+      "12"
+     ],
+     "explanation": "The correct answer is 12. Let e be the expensive length. 3.8e+2.4(18−e)=60. Then 1.4e=16.8, so e=12.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "math-08",
+     "number": 8,
+     "type": "spr",
+     "domain": "Algebra",
+     "skill": "Linear functions",
+     "prompt": "A museum charges a group price that includes a fixed guide fee and a constant charge per visitor. A group of 9 pays $121, and a group of 14 pays $166. How many visitors are in a group paying $220?",
+     "answer": [
+      "20"
+     ],
+     "explanation": "The correct answer is 20. The per-visitor charge is 45/5=9. The guide fee is 40. Solve 40+9n=220.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "math-09",
+     "number": 9,
+     "type": "spr",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+     "prompt": "If 5/(x−1)=3/4, what is the value of x?",
+     "answer": [
+      "23/3",
+      "7.666",
+      "7.666666666667",
+      "7.667"
+     ],
+     "explanation": "The correct answer is 23/3. Cross-multiply: 20=3(x−1), hence x=23/3.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "math-10",
+     "number": 10,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Equivalent expressions",
+     "prompt": "A quadratic function has roots −4 and 7 and passes through (0,56). What is its value at x=1?",
+     "choices": {
+      "A": "30",
+      "B": "60",
+      "C": "−60",
+      "D": "56"
+     },
+     "answer": "B",
+     "explanation": "Choice B is correct. The function is a(x+4)(x−7); −28a=56, so a=−2. At x=1 the value is 60. Choice D reports the value at zero. Choice C uses positive 2 instead of negative 2 for the leading coefficient. Choice A uses leading coefficient −1 instead of −2.",
+     "difficulty": "hard"
+    }
+   ]
+  }
+ ]
+}

@@ -1,4 +1,4 @@
-// Checks that every question in tests/*.json maps to one of the 30 lessons, and that the
+// Checks that every question in tests/*.json and tests/mini/*.json maps to one of the 30 lessons, and that the
 // lesson sits in the same area as the question's domain. Run: node tools/check-skills.js
 const fs = require("fs"), path = require("path"), vm = require("vm");
 const root = path.join(__dirname, "..");
@@ -10,8 +10,9 @@ vm.runInContext(src.slice(start, end) + ";this.SKILLS=SKILLS;this.SKILL_AREA=SKI
 const AREA = {"Information and Ideas":"info","Craft and Structure":"craft","Standard English Conventions":"conv","Expression of Ideas":"expr",
   "Algebra":"alg","Advanced Math":"adv","Problem-Solving and Data Analysis":"psda","Geometry and Trigonometry":"geo"};
 let bad = 0, n = 0; const used = {};
-for (const f of fs.readdirSync(path.join(root, "tests")).filter(f => f.endsWith(".json"))) {
-  const t = JSON.parse(fs.readFileSync(path.join(root, "tests", f), "utf8"));
+const files = ["tests", "tests/mini"].flatMap(d => fs.readdirSync(path.join(root, d)).filter(f => f.endsWith(".json")).map(f => path.join(d, f)));
+for (const f of files) {
+  const t = JSON.parse(fs.readFileSync(path.join(root, f), "utf8"));
   for (const m of t.modules) for (const q of m.questions) {
     n++; const slug = ctx.skillSlug(q);
     if (!slug) { bad++; console.log(`${f} ${q.id}: no lesson for skill "${q.skill}"`); continue; }

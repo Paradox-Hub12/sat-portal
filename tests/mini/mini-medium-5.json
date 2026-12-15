@@ -1,0 +1,394 @@
+{
+ "id": "mini-medium-5",
+ "title": "Medium Mini Test 5",
+ "mini": true,
+ "level": "medium",
+ "note": "All questions are original. They were first drafted with an AI writing tool and then checked, corrected, and partly rewritten for SAT Portal. Some passages describe hypothetical studies; data labeled hypothetical are invented for practice.",
+ "modules": [
+  {
+   "section": "rw",
+   "module": 1,
+   "minutes": 14,
+   "questions": [
+    {
+     "id": "rw-01",
+     "number": 1,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Words in Context",
+     "passage": "In nineteenth-century Andean textile trade, cochineal crimson remained prized among highland weavers even after synthetic aniline dyes arrived in coastal ports at a fraction of the price. Merchants and weavers quickly noticed a practical divergence: while early aniline reds dulled to pale rose after a few seasons under intense high-altitude ultraviolet light, cochineal held its deep saturation across decades of outdoor wear and repeated washing. Economic historians therefore argue that the persistence of highland cochineal workshops was not merely a nostalgic refusal to adopt industrial chemistry; rather, it was ______ by material durability that imported substitutes could not yet match.",
+     "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+     "choices": {
+      "A": "curtailed",
+      "B": "forestalled",
+      "C": "disguised",
+      "D": "sustained"
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer. The text says cochineal \"held its deep saturation across decades\" while aniline reds faded, so the workshops' persistence was kept going, or \"sustained,\" by that durability rather than by nostalgia. Choice C is incorrect. Nothing in the text suggests the workshops' persistence was hidden or concealed by durability; durability is presented as the open, practical reason they survived. Choice B is incorrect. \"Forestalled\" means prevented or headed off, but the durability of cochineal supported the workshops' persistence rather than preventing it. Choice A is incorrect. \"Curtailed\" means cut short or limited, which contradicts the text's point that cochineal's durability helped the workshops continue.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-02",
+     "number": 2,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Words in Context",
+     "passage": "An artist made a series of prints by pressing patterned fabric into soft clay. She chose fabric with a repeating design but placed it at a different angle on each piece. She also used the same clay and the same firing temperature for each of the pieces. The resulting impressions shared recognizable features without being identical. The method enabled her to create ______ within a unified series.",
+     "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+     "choices": {
+      "A": "symmetry",
+      "B": "precision",
+      "C": "continuity",
+      "D": "variation"
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer because “variation” fits the context. The changed angle produces differences within the series. Choice C is incorrect. Shared features already provide unity; the differences are central. Choice A is incorrect. No symmetrical arrangement is established. Choice B is incorrect. The aim is diversity within the series, not exact alignment.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-03",
+     "number": 3,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Text Structure and Purpose",
+     "passage": "The following is an original literary excerpt.\nThe bread had risen while Sami was out. He lifted the cloth, and there was the familiar dome, almost touching the rim of the bowl. The first time he had tried the recipe, the dough had remained flat all morning. He called his sister into the kitchen, not because he needed help, but because he wanted someone else to see it before he pressed it flat.",
+     "prompt": "Which choice best describes the main purpose of the text?",
+     "choices": {
+      "A": "To illustrate a disagreement about the next stage of baking.",
+      "B": "To describe a character's uncertainty about following a recipe.",
+      "C": "To portray a character's pleasure in a small accomplishment.",
+      "D": "To explain why a character must interrupt a household task."
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer. The character wants someone to witness his successful dough. Choice D is incorrect. He calls his sister to share the sight, not because of an interruption. Choice A is incorrect. No disagreement occurs. Choice B is incorrect. He is pleased rather than unsure.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-04",
+     "number": 4,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Command of Evidence: Textual",
+     "passage": "Beekeepers have observed that honeybee colonies kept near diverse wildflower strips often survive winter at higher rates than colonies foraging exclusively on single-crop fields. Entomologists hypothesize that mixed pollen diets strengthen bee immunity against parasites by supplying a wider balance of essential amino acids. A competing hypothesis proposes that wildflower strips help primarily because they bloom later into autumn, giving bees extra weeks to store total calories before frost regardless of pollen variety.",
+     "prompt": "Which finding, if true, would most directly support the entomologists’ hypothesis over the competing hypothesis?",
+     "choices": {
+      "A": "Wildflower strips planted beside commercial orchards continued producing nectar three weeks after nearby fruit trees finished blooming.",
+      "B": "Colonies fed equal calories over the same span resisted parasites best on five-species pollen.",
+      "C": "Colonies near wildflower strips stored more total honey before frost than colonies near single-crop fields did.",
+      "D": "Early autumn temperatures dropping below freezing reduce daily foraging hours available to honeybee colonies in northern climates."
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer. Because the colonies received equal calories over the same span, extra time to store calories is ruled out, and the fact that they still resisted parasites best on five-species pollen points specifically to pollen diversity strengthening immunity. Choice D is incorrect. Freezing temperatures shortening foraging hours concerns time available to gather food, which relates to the competing calorie hypothesis and says nothing about pollen diversity or immunity. Choice A is incorrect. Wildflower strips blooming weeks later would, if anything, support the competing hypothesis about extra time to store calories, not the pollen-diversity explanation. Choice C is incorrect. More stored honey supports the calorie explanation, not the pollen-variety explanation.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-05",
+     "number": 5,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Command of Evidence: Quantitative",
+     "passage": "Engineers monitored the charge remaining in two battery designs after they were connected to identical devices. Both batteries had the same starting charge. The engineers were particularly interested in whether one battery retained a larger percentage of its starting charge throughout the trial, rather than in a single measurement taken when the devices were disconnected.",
+     "prompt": "Which conclusion is supported by the graph?",
+     "choices": {
+      "A": "Battery P retained more charge than battery Q at each measurement after the start.",
+      "B": "Battery Q retained more charge than battery P during the first two hours.",
+      "C": "Battery P and battery Q retained equal amounts of charge after two hours.",
+      "D": "Battery Q retained more charge at the final measurement despite beginning with less charge."
+     },
+     "answer": "A",
+     "figure": "<svg role=\"img\" aria-label=\"Battery P: 0 = 100, 1 = 90, 2 = 80, 3 = 60; Battery Q: 0 = 100, 1 = 80, 2 = 60, 3 = 40\" viewBox=\"0 0 500 310\" style=\"max-width:460px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit;font-size:16px;fill:currentColor\"><title>Charge remaining</title><rect width=\"500\" height=\"310\" fill=\"none\"/><text x=\"250\" y=\"19\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"600\">Charge remaining</text><path d=\"M68 245.0H480\" stroke=\"currentColor\" stroke-opacity=\".18\"/><text x=\"59\" y=\"249.0\" text-anchor=\"end\" font-size=\"12\">0</text><path d=\"M68 204.0H480\" stroke=\"currentColor\" stroke-opacity=\".18\"/><text x=\"59\" y=\"208.0\" text-anchor=\"end\" font-size=\"12\">20</text><path d=\"M68 163.0H480\" stroke=\"currentColor\" stroke-opacity=\".18\"/><text x=\"59\" y=\"167.0\" text-anchor=\"end\" font-size=\"12\">40</text><path d=\"M68 122.0H480\" stroke=\"currentColor\" stroke-opacity=\".18\"/><text x=\"59\" y=\"126.0\" text-anchor=\"end\" font-size=\"12\">60</text><path d=\"M68 81.0H480\" stroke=\"currentColor\" stroke-opacity=\".18\"/><text x=\"59\" y=\"85.0\" text-anchor=\"end\" font-size=\"12\">80</text><path d=\"M68 40.0H480\" stroke=\"currentColor\" stroke-opacity=\".18\"/><text x=\"59\" y=\"44.0\" text-anchor=\"end\" font-size=\"12\">100</text><path d=\"M68 40V245H480\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.5\"/><text transform=\"translate(15 145) rotate(-90)\" text-anchor=\"middle\" font-size=\"12\">Charge (%)</text><text x=\"68.0\" y=\"263\" font-size=\"12\" text-anchor=\"middle\">0</text><text x=\"205.33333333333334\" y=\"263\" font-size=\"12\" text-anchor=\"middle\">1</text><text x=\"342.6666666666667\" y=\"263\" font-size=\"12\" text-anchor=\"middle\">2</text><text x=\"480.0\" y=\"263\" font-size=\"12\" text-anchor=\"middle\">3</text><text x=\"275\" y=\"284\" text-anchor=\"middle\" font-size=\"12\">Hours</text><polyline fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" points=\"68.0,40.0 205.33333333333334,60.5 342.6666666666667,81.0 480.0,122.0\"/><circle cx=\"68.0\" cy=\"40.0\" r=\"4\" fill=\"currentColor\" fill-opacity=\".85\"/><circle cx=\"205.33333333333334\" cy=\"60.5\" r=\"4\" fill=\"currentColor\" fill-opacity=\".85\"/><circle cx=\"342.6666666666667\" cy=\"81.0\" r=\"4\" fill=\"currentColor\" fill-opacity=\".85\"/><circle cx=\"480.0\" cy=\"122.0\" r=\"4\" fill=\"currentColor\" fill-opacity=\".85\"/><rect x=\"85\" y=\"294\" width=\"12\" height=\"10\" fill=\"currentColor\" fill-opacity=\".85\"/><text x=\"103\" y=\"303\" font-size=\"11\">Battery P</text><polyline fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\" points=\"68.0,40.0 205.33333333333334,81.0 342.6666666666667,122.0 480.0,163.0\"/><circle cx=\"68.0\" cy=\"40.0\" r=\"4\" fill=\"currentColor\" fill-opacity=\".38\"/><circle cx=\"205.33333333333334\" cy=\"81.0\" r=\"4\" fill=\"currentColor\" fill-opacity=\".38\"/><circle cx=\"342.6666666666667\" cy=\"122.0\" r=\"4\" fill=\"currentColor\" fill-opacity=\".38\"/><circle cx=\"480.0\" cy=\"163.0\" r=\"4\" fill=\"currentColor\" fill-opacity=\".38\"/><rect x=\"290\" y=\"294\" width=\"12\" height=\"10\" fill=\"currentColor\" fill-opacity=\".38\"/><text x=\"308\" y=\"303\" font-size=\"11\">Battery Q</text></svg>",
+     "explanation": "Choice A is the best answer. At hours one, two, three, P is 90, 80, 60 versus Q 80, 60, 40. Choice D is incorrect. The initial amounts match and Q finishes lower. Choice B is incorrect. Q is below P at both hours. Choice C is incorrect. At hour two P has 80 and Q has 60.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "rw-06",
+     "number": 6,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Boundaries",
+     "passage": "Glassmakers in sixteenth-century Murano guarded the recipe for <i>cristallo</i>, an unusually transparent soda-lime glass prized by European courts. Achieving that clarity depended on three painstaking ______ washing coastal plant ash repeatedly to remove mineral impurities, adding manganese dioxide to neutralize greenish iron tints, and skimming molten batches for hours.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "steps:",
+      "B": "steps",
+      "C": "steps;",
+      "D": "steps."
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer. The clause \"Achieving that clarity depended on three painstaking steps\" is complete, and a colon properly introduces the list of three gerund phrases that name those steps. Choice D is incorrect. Placing a period after \"steps\" leaves \"washing coastal plant ash..., adding manganese dioxide..., and skimming molten batches for hours\" as a sentence fragment with no main verb. Choice B is incorrect. Omitting punctuation runs the main clause straight into the list, with nothing to signal that the phrases that follow explain the \"three painstaking steps.\" Choice C is incorrect. Using a semicolon is wrong because a semicolon must join two independent clauses, but the list of gerund phrases that follows is not an independent clause.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-07",
+     "number": 7,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Boundaries",
+     "passage": "A model of the human ear contains a movable membrane. The membrane represents a flexible part that moves in response to changes in pressure. When a student presses a lever, the membrane ______ the model's other parts remain still until the lever is released.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "moves while,",
+      "B": "moves; while",
+      "C": "moves, while",
+      "D": "moves, and,"
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer. While introduces a subordinate contrast clause. Choice A is incorrect. The comma after while is misplaced. Choice B is incorrect. A semicolon cannot introduce a dependent while-clause. Choice D is incorrect. The comma after and is misplaced.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-08",
+     "number": 8,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Form, Structure, and Sense",
+     "passage": "Carved directly into rose-red sandstone cliffs in southern Jordan, ______ managed flash-flood runoff through an intricate network of ceramic pipes, cisterns, and concealed rock-cut dams.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "the ancient Nabataean city of Petra",
+      "B": "Nabataean hydraulic engineers in Petra",
+      "C": "historians studying ancient Petra",
+      "D": "water supplies throughout ancient Petra"
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer. The opening modifier \"Carved directly into rose-red sandstone cliffs in southern Jordan\" must describe the noun that immediately follows it, and only \"the ancient Nabataean city of Petra\" was actually carved into those cliffs. Choice D is incorrect. Water supplies were not carved into sandstone cliffs, so placing them after the opening phrase creates a dangling modifier; water supplies also cannot \"manage\" runoff. Choice B is incorrect. The engineers themselves were not carved into the cliffs, so this placement creates a dangling modifier. Choice C is incorrect. Historians were not carved into the cliffs and did not manage ancient flash-flood runoff, so this placement creates a dangling modifier and an illogical sentence.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "rw-09",
+     "number": 9,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Form, Structure, and Sense",
+     "passage": "In preparing a set of specimens for a botany class, an instructor asks students to identify each specimen, record its place of collection, and ______. The completed records will allow students in later classes to compare the specimens with plants collected in the same region in subsequent years.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "describe the condition of its leaves",
+      "B": "describing the condition of its leaves",
+      "C": "a description of its leaf condition",
+      "D": "its leaf condition is described"
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer. The parallel base verbs are identify, record, describe. Choice C is incorrect. A noun phrase does not complete the series of actions. Choice D is incorrect. A finite passive clause is not parallel. Choice B is incorrect. The gerund disrupts parallelism.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-10",
+     "number": 10,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Form, Structure, and Sense",
+     "passage": "A collection of sound recordings includes calls from several species of frogs. The researchers selected recordings with little background noise to make the beginning and end of each call easier to identify. The length of the calls, which researchers measured using digital software, ______ considerably among the species.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "have varied",
+      "B": "vary",
+      "C": "varies",
+      "D": "are varying"
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer. Length takes the singular verb varies. Choice B is incorrect. The head subject length is singular. Choice D is incorrect. The plural auxiliary disagrees with length. Choice A is incorrect. The auxiliary have is plural.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-11",
+     "number": 11,
+     "type": "mc",
+     "domain": "Expression of Ideas",
+     "skill": "Transitions",
+     "passage": "Early mechanical clocks built in medieval European town squares kept time accurately enough to ring hourly bells, yet they had no minute hands. ______, residents rarely needed minute-by-minute precision before railroad timetables standardized daily schedules centuries later.",
+     "prompt": "Which choice completes the text with the most logical transition?",
+     "choices": {
+      "A": "Therefore,",
+      "B": "After all,",
+      "C": "In contrast,",
+      "D": "For instance,"
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer. The second sentence explains why the clocks' lack of minute hands was not a problem: residents \"rarely needed minute-by-minute precision,\" and \"After all\" introduces that supporting reason. Choice A is incorrect. \"Therefore\" presents the residents' lack of need as a result of the clocks having no minute hands, which reverses the logic; the lack of need explains the clocks' design. Choice C is incorrect. The second sentence does not contrast with the first; it gives a reason that fits with clocks having no minute hands. Choice D is incorrect. Residents rarely needing precise timekeeping is not an example of clocks lacking minute hands; it is an explanation of it.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-12",
+     "number": 12,
+     "type": "mc",
+     "domain": "Expression of Ideas",
+     "skill": "Rhetorical Synthesis",
+     "passage": "While researching historic bridges, a student has taken the following notes:\n• The Pont du Gard is a Roman stone aqueduct bridge built in southern France in the first century CE.\n• It spans the Gardon River in three stacked tiers of semicircular arches reaching 49 meters in height.\n• Roman builders shaped limestone blocks weighing up to six metric tons to fit tightly together without mortar.\n• The aqueduct carried roughly 40,000 cubic meters of spring water daily to the Roman city of Nîmes along a gentle downhill gradient.",
+     "prompt": "The student wants to emphasize the engineering technique that enabled the Pont du Gard to stand without mortar. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+     "choices": {
+      "A": "Because the Pont du Gard followed a gentle downhill gradient, Roman builders did not require mortar to carry spring water daily to Nîmes.",
+      "B": "The Pont du Gard spans the Gardon River in southern France in three stacked tiers of semicircular stone arches reaching 49 meters in height.",
+      "C": "Built in the first century CE, the Pont du Gard carried 40,000 m³ of water daily to Nîmes.",
+      "D": "Builders erected the Pont du Gard without mortar by shaping six-ton limestone blocks to fit tightly together."
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer. The goal is to emphasize how the bridge stands without mortar, and this sentence states that builders achieved this \"by shaping six-ton limestone blocks to fit tightly together.\" Choice C is incorrect. This sentence gives the bridge's date and water capacity but never mentions mortar or the block-fitting technique. Choice B is incorrect. This sentence describes the bridge's location, tiers, and height but does not mention mortar or how the blocks were fitted. Choice A is incorrect. The notes never connect the downhill gradient to the absence of mortar; the gradient concerns water flow, while the mortarless construction depended on tightly fitted blocks.",
+     "difficulty": "medium"
+    }
+   ]
+  },
+  {
+   "section": "math",
+   "module": 1,
+   "minutes": 16,
+   "questions": [
+    {
+     "id": "math-01",
+     "number": 1,
+     "type": "mc",
+     "domain": "Algebra",
+     "skill": "Linear equations in two variables",
+     "prompt": "In the <i>xy</i>-plane, line <i>k</i> is perpendicular to the line 5<i>x</i> + 2<i>y</i> = 14 and passes through the point (10, 1). What is the <i>y</i>-intercept of line <i>k</i>?",
+     "choices": {
+      "A": "(0, −24)",
+      "B": "(0, 5)",
+      "C": "(0, 7)",
+      "D": "(0, −3)"
+     },
+     "answer": "D",
+     "explanation": "Choice D is correct. Rewrite 5<i>x</i> + 2<i>y</i> = 14 as <i>y</i> = −(5/2)<i>x</i> + 7, which has slope −5/2. A perpendicular line has slope 2/5. Substituting (10, 1) into <i>y</i> = (2/5)<i>x</i> + <i>b</i> gives 1 = 4 + <i>b</i>, so <i>b</i> = −3, giving <i>y</i>-intercept (0, −3). Choice A uses slope 5/2 instead of 2/5. Choice B uses −2/5 instead of +2/5 as the perpendicular slope. Choice C gives the <i>y</i>-intercept of the original line 5<i>x</i> + 2<i>y</i> = 14.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "math-02",
+     "number": 2,
+     "type": "mc",
+     "domain": "Algebra",
+     "skill": "Linear equations in two variables",
+     "prompt": "In the <i>xy</i>-plane, line <i>p</i> is defined by 4<i>x</i> + 5<i>y</i> = 40. Line <i>q</i> is obtained by translating line <i>p</i> up by 6 units. What is the <i>x</i>-coordinate of the <i>x</i>-intercept of line <i>q</i>?",
+     "choices": {
+      "A": "16",
+      "B": "10",
+      "C": "17.5",
+      "D": "14"
+     },
+     "answer": "C",
+     "explanation": "Choice C is correct. Rewrite line <i>p</i> as <i>y</i> = −(4/5)<i>x</i> + 8. Translating up 6 units gives line <i>q</i>: <i>y</i> = −(4/5)<i>x</i> + 14. Setting <i>y</i> = 0 yields (4/5)<i>x</i> = 14 ⇒ <i>x</i> = 70/4 = 17.5. Choice B gives the <i>x</i>-intercept of the original line <i>p</i> before translation. Choice D gives the <i>y</i>-intercept of line <i>q</i> rather than its <i>x</i>-intercept. Choice A adds 6 directly to the original <i>x</i>-intercept 10 instead of translating vertically.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "math-03",
+     "number": 3,
+     "type": "mc",
+     "domain": "Algebra",
+     "skill": "Systems of two linear equations in two variables",
+     "prompt": "Two types of notebooks have identical covers but different numbers of pages. One copy of each has 144 pages in total. Three copies of the first type contain 52 more pages than two copies of the second type. How many pages are in a copy of the first type?",
+     "choices": {
+      "A": "68",
+      "B": "76",
+      "C": "98",
+      "D": "52"
+     },
+     "answer": "A",
+     "explanation": "Choice A is correct. Let a+b=144 and 3a−2b=52. Substitute b=144−a: 5a=340, so a=68 and b=76. Choice C is incorrect. averages the two given totals instead of solving the system. Choice D uses the difference from the second condition instead of solving the system. Choice B solves for the second notebook rather than the first.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "math-04",
+     "number": 4,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+     "prompt": "A rectangle has length 5 centimeters more than twice its width. Its area is 63 square centimeters. What is its width, in centimeters?",
+     "choices": {
+      "A": "3",
+      "B": "9",
+      "C": "14",
+      "D": "4.5"
+     },
+     "answer": "D",
+     "explanation": "Choice D is correct. Let width w. Then w(2w+5)=63. The equation 2w²+5w−63=0 factors as (2w−9)(w+7)=0. Positive root w=4.5. Choice B stops at twice the width. Choice A uses a factor of 63 but the length condition would give length 11, not 21. Choice C gives the length rather than the width.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "math-05",
+     "number": 5,
+     "type": "mc",
+     "domain": "Geometry and Trigonometry",
+     "skill": "Circles",
+     "prompt": "A circular stencil has radius 9 units. Its unshaded sector has central angle 80°, as shown. What is the area of the shaded part, in square units?",
+     "choices": {
+      "A": "36π",
+      "B": "63π",
+      "C": "18π",
+      "D": "81π"
+     },
+     "answer": "B",
+     "figure": "<svg role=\"img\" aria-label=\"Circle radius 9; unshaded sector central angle 80 degrees.\" viewBox=\"0 0 500 310\" style=\"max-width:460px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit;font-size:16px;fill:currentColor\"><circle cx=\"250\" cy=\"150\" r=\"110\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M 250,150 L 360,150 A 110,110 0 1 1 269.10129954336236,41.671147168657114 Z\" fill=\"currentColor\" fill-opacity=\".18\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M 250,150 L 360,150 A 110,110 0 0 0 269.10129954336236,41.671147168657114 Z\" fill=\"none\" stroke=\"currentColor\"/><text x=\"286\" y=\"125\" text-anchor=\"middle\" >80°</text><text x=\"305\" y=\"169\" text-anchor=\"middle\" >9</text><text x=\"250\" y=\"290\" text-anchor=\"middle\" >Figure not drawn to scale</text></svg>",
+     "explanation": "Choice B is correct. The shaded angle is 280 degrees, so its area is (280/360)·81π. Choice C reports the unshaded area. Choice D reports the full circle area. Choice A uses twice the unshaded area.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "math-06",
+     "number": 6,
+     "type": "spr",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear functions",
+     "prompt": "What is the value of x if x is positive and x^(2/3)=16?",
+     "answer": [
+      "64"
+     ],
+     "explanation": "The correct answer is 64. Raise both sides to power 3/2: x=16^(3/2)=4³=64.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "math-07",
+     "number": 7,
+     "type": "spr",
+     "domain": "Problem-Solving and Data Analysis",
+     "skill": "One-variable data: distributions and measures of center and spread",
+     "prompt": "The graph shows the temperature of two solutions as they are heated. What is the difference, in degrees Celsius per minute, between their average rates of temperature increase during the first 20 minutes?",
+     "answer": [
+      "1/2",
+      "0.5"
+     ],
+     "figure": "<svg role=\"img\" aria-label=\"P: 0 = 20, 10 = 40, 20 = 50, 30 = 60; Q: 0 = 20, 10 = 30, 20 = 40, 30 = 50\" viewBox=\"0 0 500 310\" style=\"max-width:460px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit;font-size:16px;fill:currentColor\"><title>Temperature of two solutions</title><rect width=\"500\" height=\"310\" fill=\"none\"/><text x=\"250\" y=\"19\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"600\">Temperature of two solutions</text><path d=\"M68 245.0H480\" stroke=\"currentColor\" stroke-opacity=\".18\"/><text x=\"59\" y=\"249.0\" text-anchor=\"end\" font-size=\"12\">0</text><path d=\"M68 219.375H480\" stroke=\"currentColor\" stroke-opacity=\".18\"/><text x=\"59\" y=\"223.375\" text-anchor=\"end\" font-size=\"12\">10</text><path d=\"M68 193.75H480\" stroke=\"currentColor\" stroke-opacity=\".18\"/><text x=\"59\" y=\"197.75\" text-anchor=\"end\" font-size=\"12\">20</text><path d=\"M68 168.125H480\" stroke=\"currentColor\" stroke-opacity=\".18\"/><text x=\"59\" y=\"172.125\" text-anchor=\"end\" font-size=\"12\">30</text><path d=\"M68 142.5H480\" stroke=\"currentColor\" stroke-opacity=\".18\"/><text x=\"59\" y=\"146.5\" text-anchor=\"end\" font-size=\"12\">40</text><path d=\"M68 116.875H480\" stroke=\"currentColor\" stroke-opacity=\".18\"/><text x=\"59\" y=\"120.875\" text-anchor=\"end\" font-size=\"12\">50</text><path d=\"M68 91.25H480\" stroke=\"currentColor\" stroke-opacity=\".18\"/><text x=\"59\" y=\"95.25\" text-anchor=\"end\" font-size=\"12\">60</text><path d=\"M68 65.625H480\" stroke=\"currentColor\" stroke-opacity=\".18\"/><text x=\"59\" y=\"69.625\" text-anchor=\"end\" font-size=\"12\">70</text><path d=\"M68 40.0H480\" stroke=\"currentColor\" stroke-opacity=\".18\"/><text x=\"59\" y=\"44.0\" text-anchor=\"end\" font-size=\"12\">80</text><path d=\"M68 40V245H480\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.5\"/><text transform=\"translate(15 145) rotate(-90)\" text-anchor=\"middle\" font-size=\"12\">Temperature (°C)</text><text x=\"68.0\" y=\"263\" font-size=\"12\" text-anchor=\"middle\">0</text><text x=\"205.33333333333334\" y=\"263\" font-size=\"12\" text-anchor=\"middle\">10</text><text x=\"342.6666666666667\" y=\"263\" font-size=\"12\" text-anchor=\"middle\">20</text><text x=\"480.0\" y=\"263\" font-size=\"12\" text-anchor=\"middle\">30</text><text x=\"275\" y=\"284\" text-anchor=\"middle\" font-size=\"12\">Minutes</text><polyline fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" points=\"68.0,193.75 205.33333333333334,142.5 342.6666666666667,116.875 480.0,91.25\"/><circle cx=\"68.0\" cy=\"193.75\" r=\"4\" fill=\"currentColor\" fill-opacity=\".85\"/><circle cx=\"205.33333333333334\" cy=\"142.5\" r=\"4\" fill=\"currentColor\" fill-opacity=\".85\"/><circle cx=\"342.6666666666667\" cy=\"116.875\" r=\"4\" fill=\"currentColor\" fill-opacity=\".85\"/><circle cx=\"480.0\" cy=\"91.25\" r=\"4\" fill=\"currentColor\" fill-opacity=\".85\"/><rect x=\"85\" y=\"294\" width=\"12\" height=\"10\" fill=\"currentColor\" fill-opacity=\".85\"/><text x=\"103\" y=\"303\" font-size=\"11\">P</text><polyline fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\" points=\"68.0,193.75 205.33333333333334,168.125 342.6666666666667,142.5 480.0,116.875\"/><circle cx=\"68.0\" cy=\"193.75\" r=\"4\" fill=\"currentColor\" fill-opacity=\".38\"/><circle cx=\"205.33333333333334\" cy=\"168.125\" r=\"4\" fill=\"currentColor\" fill-opacity=\".38\"/><circle cx=\"342.6666666666667\" cy=\"142.5\" r=\"4\" fill=\"currentColor\" fill-opacity=\".38\"/><circle cx=\"480.0\" cy=\"116.875\" r=\"4\" fill=\"currentColor\" fill-opacity=\".38\"/><rect x=\"290\" y=\"294\" width=\"12\" height=\"10\" fill=\"currentColor\" fill-opacity=\".38\"/><text x=\"308\" y=\"303\" font-size=\"11\">Q</text></svg>",
+     "explanation": "The correct answer is 1/2. From minute 0 to 20, P rises 30°C and Q rises 20°C. Their average rates differ by (30−20)/20=1/2.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "math-08",
+     "number": 8,
+     "type": "spr",
+     "domain": "Problem-Solving and Data Analysis",
+     "skill": "Probability and conditional probability",
+     "prompt": "The table shows the types and sizes of 100 packages. What percent of the large packages are rectangular?",
+     "answer": [
+      "60"
+     ],
+     "figure": "<svg role=\"img\" aria-label=\", Rectangular, Other; Large, 30, 20; Small, 10, 40\" viewBox=\"0 0 500 134\" style=\"max-width:460px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit;font-size:16px;fill:currentColor\"><rect width=\"500\" height=\"42\" fill=\"currentColor\" fill-opacity=\".1\"/><text x=\"83.33333333333333\" y=\"26\" text-anchor=\"middle\" font-weight=\"bold\"></text><text x=\"250.0\" y=\"26\" text-anchor=\"middle\" font-weight=\"bold\">Rectangular</text><text x=\"416.6666666666667\" y=\"26\" text-anchor=\"middle\" font-weight=\"bold\">Other</text><line x1=\"0\" y1=\"42\" x2=\"500\" y2=\"42\" stroke=\"currentColor\" stroke-opacity=\".5\" /><text x=\"83.33333333333333\" y=\"68\" text-anchor=\"middle\" >Large</text><text x=\"250.0\" y=\"68\" text-anchor=\"middle\" >30</text><text x=\"416.6666666666667\" y=\"68\" text-anchor=\"middle\" >20</text><line x1=\"0\" y1=\"84\" x2=\"500\" y2=\"84\" stroke=\"currentColor\" stroke-opacity=\".5\" /><text x=\"83.33333333333333\" y=\"110\" text-anchor=\"middle\" >Small</text><text x=\"250.0\" y=\"110\" text-anchor=\"middle\" >10</text><text x=\"416.6666666666667\" y=\"110\" text-anchor=\"middle\" >40</text><line x1=\"0\" y1=\"126\" x2=\"500\" y2=\"126\" stroke=\"currentColor\" stroke-opacity=\".5\" /></svg>",
+     "explanation": "The correct answer is 60. Of 50 large packages, 30 are rectangular.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "math-09",
+     "number": 9,
+     "type": "spr",
+     "domain": "Geometry and Trigonometry",
+     "skill": "Right triangles and trigonometry",
+     "prompt": "Right triangle <i>PQR</i> has legs of length 9 and 12. Triangle <i>STU</i> is similar to triangle <i>PQR</i> and has a perimeter of 60. What is the length of the hypotenuse of triangle <i>STU</i>?",
+     "answer": [
+      "25"
+     ],
+     "explanation": "The correct answer is 25. By the Pythagorean theorem, the hypotenuse of triangle <i>PQR</i> is √(9<sup>2</sup> + 12<sup>2</sup>) = √225 = 15, so its perimeter is 9 + 12 + 15 = 36. The scale factor to triangle <i>STU</i> is 60/36 = 5/3, making its hypotenuse 15 × (5/3) = 25.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "math-10",
+     "number": 10,
+     "type": "spr",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear functions",
+     "prompt": "For all x, f(x)=3x²+bx+12. If f(4)=f(−2), what is the value of b?",
+     "answer": [
+      "-6"
+     ],
+     "explanation": "The correct answer is −6. 48+4b+12=12−2b+12, giving 6b=−36.",
+     "difficulty": "hard"
+    }
+   ]
+  }
+ ]
+}

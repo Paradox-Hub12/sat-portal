@@ -81,6 +81,12 @@ const PAGES = [
     crumbs: [["Practice tests", "/practice-tests/"]],
   },
   {
+    path: "/mock-tests/", page: "mock", nav: "test",
+    title: "Free SAT Mini Mock Tests: 30-Minute Practice | My Rough Page",
+    description: "Twelve free 30-minute SAT mini mock tests at easy, medium and hard levels: 12 Reading and Writing and 10 Math questions each, timed, with every answer explained.",
+    crumbs: [["Practice tests", "/practice-tests/"], ["Mini mock tests", "/mock-tests/"]],
+  },
+  {
     path: "/practice-tests/results/", page: "results", nav: "test", noindex: true, prerender: false,
     title: "Your SAT Score Report | My Rough Page",
     description: "Your estimated SAT score, section scores and the areas to study next.",

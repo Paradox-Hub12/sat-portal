@@ -1,0 +1,418 @@
+{
+ "id": "mini-easy-5",
+ "title": "Easy Mini Test 5",
+ "mini": true,
+ "level": "easy",
+ "note": "All questions are original. They were first drafted with an AI writing tool and then checked, corrected, and partly rewritten for SAT Portal. Some passages describe hypothetical studies; data labeled hypothetical are invented for practice.",
+ "modules": [
+  {
+   "section": "rw",
+   "module": 1,
+   "minutes": 14,
+   "questions": [
+    {
+     "id": "rw-01",
+     "number": 1,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Words in Context",
+     "passage": "Before portable digital tuners became common, orchestra musicians relied heavily on the principal oboist to sound a steady A note before every concert. Because the oboe’s pitch remains relatively ______ even when stage lights warm the concert hall, other string and wind players could confidently match their instruments to it.",
+     "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+     "choices": {
+      "A": "muted",
+      "B": "stable",
+      "C": "delicate",
+      "D": "resonant"
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer. Musicians tuned to the oboe because its pitch stays the same \"even when stage lights warm the concert hall,\" so \"stable\" matches the idea of a steady, reliable reference note. Choice A is incorrect. \"Muted\" refers to softness of sound, not reliability of pitch, and would not explain why others could \"confidently match their instruments to it.\" Choice C is incorrect. \"Delicate\" suggests something easily disturbed, which contradicts a pitch that holds steady despite warming stage lights. Choice D is incorrect. Other players tune to the oboe because its pitch stays the same, not because it is resonant.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "rw-02",
+     "number": 2,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Words in Context",
+     "passage": "A historian examining a collection of early pharmacy labels noticed that the same medicinal preparation was sometimes given several different names. By comparing the quantities of ingredients printed on the labels, the historian could establish when two differently named products were actually alike. The ingredient lists helped ______ the differences in naming.",
+     "prompt": "Which choice completes the text with the most logical and precise word?",
+     "choices": {
+      "A": "record",
+      "B": "preserve",
+      "C": "justify",
+      "D": "clarify"
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer because “clarify” fits the context. The ingredient comparison helps explain what the name differences do and do not indicate. Choice B is incorrect. “Preserve” means retain the differences, not understand them. Choice C is incorrect. the historian explained the naming differences, not defended them. Choice A is incorrect. the labels already recorded the names; the ingredient lists explained them.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "rw-03",
+     "number": 3,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Words in Context",
+     "passage": "A maker of small brass bells tests their sound before attaching handles. During this stage, each bell is suspended from a thin cord so that the maker can hear its vibrations clearly. The cord is attached at the point intended to support the finished bell. Holding the bell in a hand would ______ the vibrations, making it harder to judge the bell's natural tone.",
+     "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+     "choices": {
+      "A": "extend",
+      "B": "carry",
+      "C": "dampen",
+      "D": "detect"
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer because “dampen” fits the context. “Dampen” means reduce the strength of vibrations. Choice D is incorrect. The maker detects sound; holding changes vibration. Choice B is incorrect. The concern is that contact reduces the sound. Choice A is incorrect. Hand contact does not make vibration last longer.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "rw-04",
+     "number": 4,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Cross-Text Connections",
+     "passage": "Text 1\nUrban forester Rachel Lin recommends planting fast-growing silver maples along newly built suburban streets because they establish broad shade canopies within ten years, quickly cooling sun-baked sidewalks and lowering summer home air-conditioning bills.\n\nText 2\nArborist Carlos Mendez acknowledges that silver maples provide rapid shade, yet he advises cities to favor slower-growing bur oaks instead. Because silver maples develop shallow surface roots that buckle concrete sidewalks and brittle limbs prone to wind damage, Mendez argues that sturdier oaks save municipalities far more in long-term repair costs.",
+     "prompt": "Based on the texts, how would Mendez (Text 2) most likely respond to Lin’s recommendation in Text 1?",
+     "choices": {
+      "A": "By suggesting that fast-growing silver maples require far more water than city irrigation lines can supply.",
+      "B": "By claiming that bur oaks grow faster and establish wider shade canopies than silver maples within ten years.",
+      "C": "By arguing suburban streets gain little cooling from summer shade.",
+      "D": "By noting maples grow fast while arguing their repair costs make sturdier oaks wiser."
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer. Mendez \"acknowledges that silver maples provide rapid shade\" but argues that their sidewalk-buckling roots and brittle limbs mean \"sturdier oaks save municipalities far more in long-term repair costs.\" Choice B is incorrect. Mendez describes bur oaks as \"slower-growing,\" so he would not claim they grow faster or shade more quickly than silver maples. Choice C is incorrect. Mendez accepts that silver maples \"provide rapid shade\" and never disputes the cooling benefit of shade. Choice A is incorrect. Mendez's objections concern shallow roots and brittle limbs, and he never mentions water needs or irrigation lines.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "rw-05",
+     "number": 5,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Central Ideas and Details",
+     "passage": "In mountainous regions of Switzerland, farmers still herd dairy cows up to high alpine meadows each June after winter snowmelt uncovers fresh wildflowers and mountain grasses. Grazing at high elevation gives the valley pastures time to regrow hay for winter feed, while the aromatic alpine herbs impart a distinctive nutty flavor to summer mountain cheeses produced in small wooden chalets.",
+     "prompt": "According to the text, what is one benefit of moving dairy cows to high alpine meadows during the summer?",
+     "choices": {
+      "A": "It gives the cows access to fresh grass that grows only after the valley hay is cut.",
+      "B": "It eliminates the need for small wooden chalets during summer mountain cheese production.",
+      "C": "It allows lower valley pastures to regrow grass for winter hay.",
+      "D": "It allows farmers to produce more cheese in the valley during the summer."
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer. The text states that \"grazing at high elevation gives the valley pastures time to regrow hay for winter feed.\" Choice B is incorrect. The text says the cheeses are \"produced in small wooden chalets\" in the mountains, so alpine grazing does not eliminate the need for those chalets. Choice A is incorrect. The text says the alpine grass is uncovered by snowmelt, not that it depends on cutting valley hay. Choice D is incorrect. The cheeses are made in alpine chalets, and the text does not say more cheese is made in the valley.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "rw-06",
+     "number": 6,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Central Ideas and Details",
+     "passage": "A gardener planted two varieties of radish in adjacent rows. Both rows received the same amount of water. The first variety produced edible roots after five weeks, while the second required seven weeks. The gardener planned to plant the slower variety earlier in the next season so that both could be harvested together.",
+     "prompt": "Why did the gardener plan to plant the second variety earlier?",
+     "choices": {
+      "A": "It grew poorly when planted in a separate row.",
+      "B": "The second variety took longer to develop edible roots.",
+      "C": "It had to be harvested before the first variety.",
+      "D": "It required more water before its roots developed."
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer. The second variety takes two additional weeks. Choice A is incorrect. Both varieties were planted in rows. Choice D is incorrect. Water was held constant. Choice C is incorrect. The intended harvest time is shared.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "rw-07",
+     "number": 7,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Command of Evidence: Quantitative",
+     "passage": "A technician measured the charge remaining in two portable lights after successive hours of operation. Both lights had been fully charged at the start. The technician wanted to identify which light retained more charge near the end of the trial. The lights were operated at their standard brightness settings throughout the experiment, with no additional charging between successive measurements.",
+     "prompt": "Which statement is supported by the graph?",
+     "choices": {
+      "A": "Light K lost more charge from hour 1 to hour 4 than light L.",
+      "B": "Both lights had the same charge remaining at hour 3.",
+      "C": "At the fourth hour, light K retained more charge than light L.",
+      "D": "Light L retained more charge than light K at hour 2."
+     },
+     "answer": "C",
+     "figure": "<svg role=\"img\" aria-label=\"Charge remaining (%); 1, 2, 3, 4. K: 90, 70, 60, 40. L: 80, 60, 40, 20. \" viewBox=\"0 0 500 310\" style=\"max-width:460px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit;font-size:16px;fill:currentColor\"><text x=\"250\" y=\"17\" text-anchor=\"middle\" >Charge remaining (%)</text><line x1=\"85\" y1=\"230.0\" x2=\"465\" y2=\"230.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"234.0\" text-anchor=\"end\" >0</text><line x1=\"85\" y1=\"190.0\" x2=\"465\" y2=\"190.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"194.0\" text-anchor=\"end\" >20</text><line x1=\"85\" y1=\"150.0\" x2=\"465\" y2=\"150.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"154.0\" text-anchor=\"end\" >40</text><line x1=\"85\" y1=\"110.0\" x2=\"465\" y2=\"110.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"114.0\" text-anchor=\"end\" >60</text><line x1=\"85\" y1=\"70.0\" x2=\"465\" y2=\"70.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"74.0\" text-anchor=\"end\" >80</text><line x1=\"85\" y1=\"30.0\" x2=\"465\" y2=\"30.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"34.0\" text-anchor=\"end\" >100</text><line x1=\"85\" y1=\"30\" x2=\"85\" y2=\"230\" stroke=\"currentColor\" /><line x1=\"85\" y1=\"230\" x2=\"465\" y2=\"230\" stroke=\"currentColor\" /><text x=\"132.5\" y=\"252\" text-anchor=\"middle\" >1</text><text x=\"227.5\" y=\"252\" text-anchor=\"middle\" >2</text><text x=\"322.5\" y=\"252\" text-anchor=\"middle\" >3</text><text x=\"417.5\" y=\"252\" text-anchor=\"middle\" >4</text><polyline points=\"132.5,50.0 227.5,90.0 322.5,110.0 417.5,150.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" /><circle cx=\"132.5\" cy=\"50.0\" r=\"4\" fill=\"currentColor\" /><circle cx=\"227.5\" cy=\"90.0\" r=\"4\" fill=\"currentColor\" /><circle cx=\"322.5\" cy=\"110.0\" r=\"4\" fill=\"currentColor\" /><circle cx=\"417.5\" cy=\"150.0\" r=\"4\" fill=\"currentColor\" /><line x1=\"90\" y1=\"277\" x2=\"115\" y2=\"277\" stroke=\"currentColor\" stroke-width=\"3\"/><text x=\"122\" y=\"281\" text-anchor=\"start\" >K</text><polyline points=\"132.5,70.0 227.5,110.0 322.5,150.0 417.5,190.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-dasharray=\"6 3\"/><rect x=\"129.0\" y=\"66.5\" width=\"7\" height=\"7\" fill=\"currentColor\"/><rect x=\"224.0\" y=\"106.5\" width=\"7\" height=\"7\" fill=\"currentColor\"/><rect x=\"319.0\" y=\"146.5\" width=\"7\" height=\"7\" fill=\"currentColor\"/><rect x=\"414.0\" y=\"186.5\" width=\"7\" height=\"7\" fill=\"currentColor\"/><line x1=\"280\" y1=\"277\" x2=\"305\" y2=\"277\" stroke=\"currentColor\" stroke-width=\"3\" stroke-dasharray=\"6 3\"/><text x=\"312\" y=\"281\" text-anchor=\"start\" >L</text></svg>",
+     "explanation": "Choice C is the best answer. At hour 4 K is at 40% and L at 20%. Choice D is incorrect. K is above L at hour 2. Choice A is incorrect. K loses less over that interval. Choice B is incorrect. The plotted values differ.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "rw-08",
+     "number": 8,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Form, Structure, and Sense",
+     "passage": "Each of the photographs in the new exhibition ______ a different stage in the development of a sculpture. The earliest photographs show the artist's preliminary model, and the later ones document the process of enlarging the model and finishing its surface.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "show",
+      "B": "shows",
+      "C": "have shown",
+      "D": "are showing"
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer. Each is singular and takes shows. Choice A is incorrect. “Show” is plural. Choice C is incorrect. “Have shown” is plural. Choice D is incorrect. “Are showing” has a plural auxiliary.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "rw-09",
+     "number": 9,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Form, Structure, and Sense",
+     "passage": "A collection of hand-painted tiles was found in a cupboard during repairs to a building. Each tile ______ a small number on its back, apparently written by the person who arranged the tiles for installation. A drawing of the room from before the tiles were removed shows their positions in a band running around the lower wall.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "are having",
+      "B": "displays",
+      "C": "display",
+      "D": "were having"
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer. The singular subject each tile takes displays. Choice C is incorrect. Each tile is singular. Choice A is incorrect. The auxiliary is plural. Choice D is incorrect. The auxiliary is plural.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "rw-10",
+     "number": 10,
+     "type": "mc",
+     "domain": "Expression of Ideas",
+     "skill": "Transitions",
+     "passage": "Composting kitchen scraps keeps organic waste out of municipal landfills, where buried food decomposes without oxygen and releases methane. ______, finished compost enriches garden soil with slow-release nutrients and improves moisture retention.",
+     "prompt": "Which choice completes the text with the most logical transition?",
+     "choices": {
+      "A": "Moreover,",
+      "B": "Instead,",
+      "C": "However,",
+      "D": "Otherwise,"
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer. The first sentence gives one benefit of composting (keeping waste out of methane-producing landfills), and the second adds another (enriching garden soil), so \"Moreover\" correctly signals an additional point. Choice C is incorrect. \"However\" signals a contrast, but the second sentence adds another benefit that agrees with the first. Choice B is incorrect. \"Instead\" signals a replacement or alternative, but enriching soil is an additional benefit, not a substitute for reducing landfill methane. Choice D is incorrect. \"Otherwise\" signals what would happen under different conditions, but the second sentence simply adds a further benefit of composting.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "rw-11",
+     "number": 11,
+     "type": "mc",
+     "domain": "Expression of Ideas",
+     "skill": "Transitions",
+     "passage": "A group of researchers measured the brightness of a lamp through several types of glass. All samples were the same thickness and were placed the same distance from the lamp. The clear glass transmitted more light than the colored glass. ______ the researchers decided to use clear glass for the instrument's viewing window, where brightness was important.",
+     "prompt": "Which choice completes the text with the most logical transition?",
+     "choices": {
+      "A": "Nevertheless,",
+      "B": "In comparison,",
+      "C": "Meanwhile,",
+      "D": "Accordingly,"
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer because “Accordingly,” fits the context. The measurement motivates the choice. Choice C is incorrect. The logical relationship is cause and response. Choice A is incorrect. The decision follows the result rather than contrasting with it. Choice B is incorrect. The final sentence describes a decision, not another measurement.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "rw-12",
+     "number": 12,
+     "type": "mc",
+     "domain": "Expression of Ideas",
+     "skill": "Rhetorical Synthesis",
+     "passage": "While researching a topic, a student has taken these notes:\n• Method A estimates a fish's length from a photograph.\n• Method B measures a fish directly with a ruler.\n• Method A requires a reference object of known size.\n• Method B requires handling the fish.\n• Both methods were compared with known lengths.\n• Both yielded similar estimates in the trial.\n• The researchers plan to study fish that are sensitive to repeated removal from the water.",
+     "prompt": "The student wants to explain a reason to choose method A in a study that seeks to minimize handling. Which choice most effectively uses relevant information?",
+     "choices": {
+      "A": "Method A can estimate length from a photograph without requiring researchers to handle the fish.",
+      "B": "Both methods yielded similar estimates when researchers compared them with known lengths.",
+      "C": "Method B measures length directly by placing a ruler beside the fish.",
+      "D": "Method A uses a reference object of known size in the photograph."
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer. The photographic method avoids direct handling. Choice C is incorrect. This describes the less suitable method. Choice B is incorrect. This gives no handling-related advantage. Choice D is incorrect. This describes a requirement but not the requested advantage.",
+     "difficulty": "easy"
+    }
+   ]
+  },
+  {
+   "section": "math",
+   "module": 1,
+   "minutes": 16,
+   "questions": [
+    {
+     "id": "math-01",
+     "number": 1,
+     "type": "mc",
+     "domain": "Algebra",
+     "skill": "Linear functions",
+     "prompt": "The table shows three pairs of values for a linear function <i>f</i>.<br><br>Which equation defines <i>f</i>(<i>x</i>)?",
+     "table": {
+      "headers": [
+       "x",
+       "f(x)"
+      ],
+      "rows": [
+       [
+        "1",
+        "4"
+       ],
+       [
+        "3",
+        "14"
+       ],
+       [
+        "5",
+        "24"
+       ]
+      ]
+     },
+     "choices": {
+      "A": "<i>f</i>(<i>x</i>) = 4<i>x</i>",
+      "B": "<i>f</i>(<i>x</i>) = 10<i>x</i> − 6",
+      "C": "<i>f</i>(<i>x</i>) = 5<i>x</i> + 1",
+      "D": "<i>f</i>(<i>x</i>) = 5<i>x</i> − 1"
+     },
+     "answer": "D",
+     "explanation": "Choice D is correct. The rate of change is (14 − 4)/(3 − 1) = 10/2 = 5. Using (1, 4) in <i>f</i>(<i>x</i>) = 5<i>x</i> + <i>b</i> gives 4 = 5 + <i>b</i>, so <i>b</i> = −1 and <i>f</i>(<i>x</i>) = 5<i>x</i> − 1. Choice A matches only <i>x</i> = 1 and fails for <i>x</i> = 3 and <i>x</i> = 5. Choice B uses the vertical jump of 10 without dividing by the horizontal step of 2. Choice C gives <i>f</i>(1) = 6 instead of 4.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "math-02",
+     "number": 2,
+     "type": "mc",
+     "domain": "Algebra",
+     "skill": "Linear equations in one variable",
+     "prompt": "A musician has 72 minutes available for rehearsal. She spends 18 minutes on warm-up exercises and divides the remaining time equally among 6 pieces. How many minutes does she spend on each piece?",
+     "choices": {
+      "A": "12",
+      "B": "15",
+      "C": "3",
+      "D": "9"
+     },
+     "answer": "D",
+     "explanation": "Choice D is correct. Subtract 18 from 72, then divide by 6. Choice B adds warm-up time before dividing by 6. Choice A divides the full rehearsal time by 6. Choice C divides the warm-up time by 6.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "math-03",
+     "number": 3,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear functions",
+     "prompt": "In the <i>xy</i>-plane, the graph of <i>y</i> = (<i>x</i> − 6)(<i>x</i> + 2) is a parabola. What is the <i>x</i>-coordinate of the vertex of this parabola?",
+     "choices": {
+      "A": "8",
+      "B": "2",
+      "C": "6",
+      "D": "4"
+     },
+     "answer": "B",
+     "explanation": "Choice B is correct. The <i>x</i>-intercepts occur where (<i>x</i> − 6)(<i>x</i> + 2) = 0, namely <i>x</i> = 6 and <i>x</i> = −2. By symmetry, the vertex’s <i>x</i>-coordinate is their midpoint: (6 + (−2))/2 = 2. Choice D sums the intercepts without dividing by 2. Choice C gives one of the <i>x</i>-intercepts rather than the vertex. Choice A computes the distance between the two <i>x</i>-intercepts.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "math-04",
+     "number": 4,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Equivalent expressions",
+     "prompt": "If f(x)=2x²−3x+4, what is f(−3)?",
+     "choices": {
+      "A": "31",
+      "B": "22",
+      "C": "13",
+      "D": "−5"
+     },
+     "answer": "A",
+     "explanation": "Choice A is correct. Substitute −3: 18+9+4=31. Choice B omits the linear term. Choice D treats the square of −3 as negative. Choice C uses −9 instead of +9 from −3(−3).",
+     "difficulty": "easy"
+    },
+    {
+     "id": "math-05",
+     "number": 5,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear functions",
+     "prompt": "The number of possible codes for a device is 4³·4². If the number is written as 2^k, what is k?",
+     "choices": {
+      "A": "10",
+      "B": "5",
+      "C": "12",
+      "D": "8"
+     },
+     "answer": "A",
+     "explanation": "Choice A is correct. The expression is 4⁵=(2²)⁵=2¹⁰. Choice C multiplies 3 by 2 before converting the base. Choice D uses four factors of 2 twice instead of five. Choice B adds the powers of 4 without converting the base.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "math-06",
+     "number": 6,
+     "type": "mc",
+     "domain": "Problem-Solving and Data Analysis",
+     "skill": "Ratios, rates, proportional relationships, and units",
+     "prompt": "To estimate the proportion of residents in a town of 18,000 who favor extending public library hours on Sundays, a researcher randomly surveyed 400 residents across all town neighborhoods. Of those surveyed, 62% favored extending hours, with a margin of error of ±4.5 percentage points. Which conclusion is best supported by this survey?",
+     "choices": {
+      "A": "Exactly 62% of all 18,000 residents in the town favor extending library hours.",
+      "B": "It is plausible that between 57.5% and 66.5% of all residents in the town favor extending library hours.",
+      "C": "The margin of error would increase if the researcher randomly surveyed 1,000 town residents instead of 400.",
+      "D": "Between 57.5% and 66.5% of residents across the entire country favor extending library hours."
+     },
+     "answer": "B",
+     "explanation": "Choice B is correct. Because the 400 respondents were selected randomly from the town, the estimate generalizes to all town residents with a plausible interval of 62% − 4.5% = 57.5% to 62% + 4.5% = 66.5%. Choice A ignores sampling variability reflected by the margin of error. Choice C increasing random sample size reduces—not increases—the margin of error. Choice D overgeneralizes beyond the town population that was sampled.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "math-07",
+     "number": 7,
+     "type": "mc",
+     "domain": "Problem-Solving and Data Analysis",
+     "skill": "Ratios, rates, proportional relationships, and units",
+     "prompt": "A commuter train travels at a constant speed of 54 kilometers per hour. What is this speed in meters per second? (1 kilometer = 1,000 meters)",
+     "choices": {
+      "A": "30",
+      "B": "9",
+      "C": "15",
+      "D": "900"
+     },
+     "answer": "C",
+     "explanation": "Choice C is correct. Convert kilometers to meters (54 × 1,000 = 54,000 m) and hours to seconds (1 hour = 3,600 s). Then 54,000 / 3,600 = 15 meters per second. Choice B divides by 6 instead of 3.6. Choice A divides by 1,800 seconds instead of 3,600 seconds. Choice D converts to meters per minute instead of meters per second.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "math-08",
+     "number": 8,
+     "type": "spr",
+     "domain": "Algebra",
+     "skill": "Linear functions",
+     "prompt": "A tank initially holds 36 liters. A pump adds 7 liters per minute. After how many minutes does the tank hold 92 liters?",
+     "answer": [
+      "8"
+     ],
+     "explanation": "The correct answer is 8. Solve 36+7t=92.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "math-09",
+     "number": 9,
+     "type": "spr",
+     "domain": "Advanced Math",
+     "skill": "Equivalent expressions",
+     "prompt": "If 2<sup><i>x</i></sup> · 2<sup>5</sup> = 2<sup>13</sup>, what is the value of <i>x</i>?",
+     "answer": [
+      "8"
+     ],
+     "explanation": "The correct answer is 8. When multiplying powers with the same base, add the exponents: 2<sup><i>x</i> + 5</sup> = 2<sup>13</sup>, so <i>x</i> + 5 = 13 and <i>x</i> = 8.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "math-10",
+     "number": 10,
+     "type": "spr",
+     "domain": "Geometry and Trigonometry",
+     "skill": "Area and volume",
+     "prompt": "A right circular cylinder has a base radius of 6 centimeters and a volume of 180π cubic centimeters. What is the height of the cylinder, in centimeters?",
+     "answer": [
+      "5"
+     ],
+     "explanation": "The correct answer is 5. Use <i>V</i> = π<i>r</i><sup>2</sup><i>h</i>: 180π = π(6<sup>2</sup>)<i>h</i> = 36π<i>h</i>. Dividing both sides by 36π gives <i>h</i> = 5 centimeters.",
+     "difficulty": "easy"
+    }
+   ]
+  }
+ ]
+}
