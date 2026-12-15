@@ -13,7 +13,7 @@ const path = require("path");
 const http = require("http");
 const crypto = require("crypto");
 const { chromium } = require("playwright");
-const { SITE, BRAND, PAGES, LESSONS, CHAPTERS, CHEATSHEETS } = require("./pages.js");
+const { SITE, BRAND, PAGES, LESSONS, CHAPTERS, CHEATSHEETS, CHECKPOINTS } = require("./pages.js");
 
 const ROOT = path.resolve(__dirname, "..");
 const SHARE_IMAGE = "/assets/og/sat-share.png";
@@ -139,10 +139,38 @@ function sheetPages() {
   });
 }
 
+// One checkpoint quiz per area at /study/checkpoints/<area slug>/, drawn by assets/checkpoint.js.
+function checkpointPages() {
+  const m = read("assets/sat.js").match(/const CHECKPOINTS_READY=(\[[^\]]*\]);/);
+  const ready = m ? JSON.parse(m[1]) : [];
+  const want = CHECKPOINTS.map((c) => c.area);
+  if (ready.slice().sort().join() !== want.slice().sort().join()) throw new Error(`CHECKPOINTS_READY in assets/sat.js (${ready}) must match CHECKPOINTS in tools/pages.js (${want})`);
+  const chData = CHAPTERS.map((c) => [c.slug, require(path.join(ROOT, "src/chapters", c.slug + ".js"))]);
+  return CHECKPOINTS.map((c, i) => {
+    const areaPage = PAGES.find((p) => p.page === "topic-" + c.area);
+    const data = require(path.join(ROOT, "src/checkpoints", c.area + ".js"));
+    const url = areaPage.path.replace("/study/", "/study/checkpoints/");
+    const skills = data.skills.map(([slug, name]) => { const ch = chData.find(([, d]) => d.lesson === slug); return [slug, name, ch ? ch[0] : null]; });
+    for (const q of data.items) if (!skills.some((s) => s[0] === q.skill)) throw new Error(`checkpoint ${c.area}: unknown skill ${q.skill}`);
+    const nx = CHECKPOINTS[i + 1] && CHECKPOINTS[i + 1].sec === c.sec ? PAGES.find((p) => p.page === "topic-" + CHECKPOINTS[i + 1].area) : null;
+    const checkpoint = { ...data, skills, area: { id: c.area, name: areaPage.area, path: areaPage.path },
+      next: nx ? [nx.area, nx.path.replace("/study/", "/study/checkpoints/")] : null };
+    return { path: url, page: "checkpoint", nav: "study", title: c.title, description: c.description,
+      crumbs: [["Study", "/study/"], [areaPage.area, areaPage.path], ["Checkpoint", url]], checkpoint };
+  });
+}
+
 function sheetLd(p) {
   return { "@context": "https://schema.org", "@type": "LearningResource", name: p.sheet.h1, description: p.description,
     url: SITE + p.path, inLanguage: "en-US", isAccessibleForFree: true, learningResourceType: "Reference sheet",
     educationalLevel: "High school", provider: { "@type": "Organization", name: BRAND, url: "https://myroughpage.com/" } };
+}
+
+function quizLd(p) {
+  return { "@context": "https://schema.org", "@type": "Quiz", name: p.checkpoint.h1, description: p.description,
+    url: SITE + p.path, inLanguage: "en-US", isAccessibleForFree: true, educationalLevel: "High school",
+    about: { "@type": "Thing", name: "SAT " + p.checkpoint.area.name },
+    provider: { "@type": "Organization", name: BRAND, url: "https://myroughpage.com/" } };
 }
 
 function chapterLd(p) {
@@ -185,6 +213,11 @@ function renderPage(shell, p, main, extraLd) {
     html = html.replace("</head>", () => `<link rel="stylesheet" href="/assets/lesson.css?v=${hash("assets/lesson.css")}">\n<link rel="stylesheet" href="/assets/cheatsheet.css?v=${hash("assets/cheatsheet.css")}">\n</head>`)
       .replace('<script src="/assets/sat.js', () => `<script>window.SHEET=${data};</script>\n<script src="/assets/cheatsheet.js?v=${hash("assets/cheatsheet.js")}" defer></script>\n<script src="/assets/sat.js`);
   }
+  if (p.checkpoint) {
+    const data = JSON.stringify(p.checkpoint).replace(/</g, "\\u003c").replace(/\u2028|\u2029/g, (c) => (c === "\u2028" ? "\\u2028" : "\\u2029"));
+    html = html.replace("</head>", () => `<link rel="stylesheet" href="/assets/lesson.css?v=${hash("assets/lesson.css")}">\n<link rel="stylesheet" href="/assets/chapter.css?v=${hash("assets/chapter.css")}">\n<link rel="stylesheet" href="/assets/checkpoint.css?v=${hash("assets/checkpoint.css")}">\n</head>`)
+      .replace('<script src="/assets/sat.js', () => `<script>window.CHECKPOINT=${data};</script>\n<script src="/assets/checkpoint.js?v=${hash("assets/checkpoint.js")}" defer></script>\n<script src="/assets/sat.js`);
+  }
   if (p.strategy) html = html.replace('<script src="/assets/sat.js', () => `<script src="/assets/strategies.js?v=${hash("assets/strategies.js")}" defer></script>\n<script src="/assets/sat.js`);
   return html;
 }
@@ -220,8 +253,8 @@ function sitemap() {
 
 (async () => {
   const shell = read("src/shell.html");
-  PAGES.push(...lessonPages(), ...chapterPages(), ...sheetPages());
-  const extraFor = (p) => (p.path === "/" ? siteLd() : p.lesson ? [lessonLd(p)] : p.chapter ? [chapterLd(p)] : p.sheet ? [sheetLd(p)] : p.article ? [articleLd(p)] : []);
+  PAGES.push(...lessonPages(), ...chapterPages(), ...sheetPages(), ...checkpointPages());
+  const extraFor = (p) => (p.path === "/" ? siteLd() : p.lesson ? [lessonLd(p)] : p.chapter ? [chapterLd(p)] : p.sheet ? [sheetLd(p)] : p.checkpoint ? [quizLd(p)] : p.article ? [articleLd(p)] : []);
   // 1. Write every page with an empty main, so the script can render it.
   for (const p of PAGES) write(fileFor(p), renderPage(shell, p, "", extraFor(p)));
 
