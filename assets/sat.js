@@ -615,8 +615,8 @@ function viewChapters(){
   app.innerHTML=`<div class="stack">
     <div class="crumbs"><a href="${PATH.study}">Study</a> / Chapters</div>
     <div class="stack" style="gap:10px"><span class="eyebrow">Study · Chapters</span><h1>SAT chapters: every topic, from scratch</h1>
-    <p class="lead">Each chapter is the full read for one topic: why each step works, how the SAT makes it harder, interactive labs and practice questions. Short on time? Each one pairs with a 10-minute lesson.</p></div>
-    <aside class="inshort" aria-label="In short"><b>In short</b><ul><li>${CHAPTER_LIST.length} chapters across the 8 SAT areas, ${CHAPTERS_READY.length} ready now.</li><li>New to it all? Start with the ${basics.length} basics chapters.</li><li>Each chapter ends with SAT-style questions and links to its quick lesson.</li></ul></aside>
+    <p class="lead">Each chapter is the full read for one topic: why each step works, how the SAT makes it harder, interactive labs and practice questions. Short on time? Most pair with a 10-minute lesson.</p></div>
+    <aside class="inshort" aria-label="In short"><b>In short</b><ul><li>${CHAPTER_LIST.length} chapters across the 8 SAT areas, ${CHAPTERS_READY.length} ready now.</li><li>New to it all? Start with the ${basics.length} basics chapters.</li><li>Each chapter ends with SAT-style practice questions.</li></ul></aside>
     <section class="stack" style="gap:12px" id="basics" aria-labelledby="h-basics"><h2 id="h-basics">Start with the basics</h2><p class="note">Pre-SAT skills that every harder question builds on.</p><div class="chlist">${basics.map(item).join("")}</div></section>
     ${["rw","math"].map(sec=>`<section class="stack" style="gap:14px" aria-labelledby="ch-${sec}"><h2 id="ch-${sec}">${SECTION_NAME[sec]}</h2>
       ${AREA_ORDER[sec].map(id=>{ const list=CHAPTER_LIST.filter(c=>c[2]===id&&!c[3]); return `<div class="stack" style="gap:8px"><h3 class="chh"><a href="${areaHref(id)}">${DBY[id].name}</a></h3><div class="chlist">${list.map(item).join("")}</div></div>`; }).join("")}</section>`).join("")}
