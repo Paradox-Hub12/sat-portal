@@ -1130,3 +1130,50 @@ dialog.tp::backdrop{background:rgba(10,12,20,.45)}
 }
 /* "More tests on the way" stays a dashed placeholder in every look */
 html[data-skin] .tcard.tmore{background:none!important;box-shadow:none!important;border:2px dashed var(--course-border)!important}
+
+/* =====================================================================
+   CHAPTERS on the Study pages: "Three ways to study" row (the Chapters
+   card is the animated one), basics box, chapter lists.
+   ===================================================================== */
+.ways{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media (max-width:760px){.ways{grid-template-columns:1fr}}
+.way{position:relative;display:flex;flex-direction:column;gap:6px;padding:18px 20px;border:1.5px solid var(--line);border-radius:var(--course-radius);background:var(--course-surface-raised);color:var(--ink);text-decoration:none;overflow:hidden;isolation:isolate}
+.way b{font-family:var(--f-display);font-size:1.25rem;line-height:1.2}
+.way p{margin:0;color:var(--muted);font-size:.92rem;line-height:1.5}
+.way .go{margin-top:auto;padding-top:6px;color:var(--link);font-weight:600;font-size:.9rem}
+.way-k{font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--course-accent-text)}
+a.way:hover{border-color:var(--course-accent)}
+.way-soon{opacity:.85}
+/* the Chapters card: a slowly turning light around the edge, a soft glow, and a book whose page turns */
+@property --ch-turn{syntax:"<angle>";inherits:false;initial-value:0deg}
+.way-ch{border:2px solid transparent;background:linear-gradient(var(--course-surface-raised),var(--course-surface-raised)) padding-box,conic-gradient(from var(--ch-turn),var(--course-accent),#f59e0b,#ec4899,var(--course-accent)) border-box;animation:ch-turn 6s linear infinite;box-shadow:0 6px 24px -10px color-mix(in srgb,var(--course-accent) 60%,transparent);transition:transform .25s ease,box-shadow .25s ease}
+.way-ch:hover,.way-ch:focus-visible{transform:translateY(-3px);box-shadow:0 14px 34px -12px color-mix(in srgb,var(--course-accent) 75%,transparent)}
+@keyframes ch-turn{to{--ch-turn:360deg}}
+.way-glow{position:absolute;inset:-40% -20% auto auto;width:70%;aspect-ratio:1;border-radius:50%;background:radial-gradient(closest-side,color-mix(in srgb,var(--course-accent) 22%,transparent),transparent);z-index:-1;animation:ch-float 7s ease-in-out infinite alternate}
+@keyframes ch-float{to{transform:translate(-30%,25%)}}
+.way-ch::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 40%,color-mix(in srgb,#fff 35%,transparent) 50%,transparent 60%);transform:translateX(-120%);z-index:-1;pointer-events:none}
+.way-ch:hover::after{transform:translateX(120%);transition:transform .9s ease}
+.ch-book{position:absolute;top:14px;right:16px;width:58px;height:44px;overflow:visible}
+.ch-book .pg{fill:color-mix(in srgb,var(--course-accent) 14%,var(--course-surface-raised));stroke:var(--course-accent);stroke-width:2;stroke-linejoin:round}
+.ch-book .ln{fill:none;stroke:color-mix(in srgb,var(--course-accent) 55%,transparent);stroke-width:1.6;stroke-linecap:round}
+.ch-book .flip{transform-origin:32px 27px;animation:ch-flip 4.5s ease-in-out infinite}
+@keyframes ch-flip{0%,55%{transform:scaleX(1)}75%{transform:scaleX(-1)}100%{transform:scaleX(-1)}}
+@media (prefers-reduced-motion:reduce){.way-ch,.way-glow,.ch-book .flip{animation:none}.way-ch:hover{transform:none}.way-ch:hover::after{transition:none}}
+html[data-skin="pastel"] .way{border:0;border-radius:24px;background:var(--t1)}
+html[data-skin="pastel"] .way-soon{background:var(--t3)}
+html[data-skin="pastel"] .way-ch{border:2px solid transparent;background:linear-gradient(var(--t2),var(--t2)) padding-box,conic-gradient(from var(--ch-turn),var(--course-accent),#f59e0b,#ec4899,var(--course-accent)) border-box}
+html[data-skin="pastel"] .way p{color:var(--course-ink-soft)}
+html[data-skin="arena"] .way-ch{box-shadow:0 0 0 1px color-mix(in srgb,var(--course-accent) 30%,transparent),0 0 28px -6px color-mix(in srgb,var(--course-accent) 70%,transparent)}
+.basics-box{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;padding:14px 18px;border-radius:var(--course-radius);background:var(--course-tint)}
+.basics-box p{margin:2px 0 0;color:var(--muted);font-size:.92rem}
+.h3{font-size:1.2rem}
+/* chapter lists (/study/chapters/ and area pages) */
+.chlist{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:8px}
+.chi{display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px;padding:10px 14px;border:1.5px solid var(--line);border-radius:12px;background:var(--course-surface-raised);color:var(--muted);font-size:.93rem}
+.chi.ready{color:var(--ink);font-weight:600;text-decoration:none;border-color:color-mix(in srgb,var(--course-accent) 45%,var(--line))}
+.chi.ready:hover{border-color:var(--course-accent);background:var(--course-tint)}
+.chi .go{color:var(--course-accent-text);font-weight:700}
+.chi .soon{flex:none;font-size:.72rem;font-weight:600;color:var(--muted);white-space:nowrap}
+.chh{font-size:1.05rem;margin:4px 0 0}
+.chh a{color:var(--ink)}
+.sk .act .chbtn{margin-right:4px}

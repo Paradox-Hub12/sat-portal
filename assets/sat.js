@@ -489,7 +489,34 @@ function lessonState(slug){
   return {k:"",t:"Not started"};
 }
 /* ---- real page addresses (one HTML page per section; see tools/pages.js) ---- */
-const PATH={home:"/",intro:"/sat-guide/",study:"/study/",plan:"/study/plan/",strat:"/strategies/",test:"/practice-tests/",lin:"/practice-tests/non-adaptive/",ada:"/practice-tests/adaptive/",mock:"/mock-tests/",results:"/practice-tests/results/",calculator:"/calculator/"};
+const PATH={home:"/",chapters:"/study/chapters/",intro:"/sat-guide/",study:"/study/",plan:"/study/plan/",strat:"/strategies/",test:"/practice-tests/",lin:"/practice-tests/non-adaptive/",ada:"/practice-tests/adaptive/",mock:"/mock-tests/",results:"/practice-tests/results/",calculator:"/calculator/"};
+/* Chapters: the long-form "read it properly" pages at /study/chapters/<slug>/, by area, basics first.
+   [slug, title, area, basics?, lesson slugs it deepens]. CHAPTERS_READY lists the ones that are written
+   (keep in step with CHAPTERS in tools/pages.js). The rest show as "coming soon" on the chapter list. */
+const CHAPTER_LIST=[
+  ["number-types","Number types","alg",1,[]],["order-of-operations","Order of operations","alg",1,[]],["positive-and-negative-numbers","Positive and negative numbers","alg",1,[]],
+  ["like-terms-and-distributing","Like terms and distributing","alg",1,[]],["fractions-decimals-and-percents","Fractions, decimals and percents","alg",1,[]],["exponent-basics","Exponent basics","alg",1,[]],
+  ["word-problems-into-algebra","Turning word problems into algebra","alg",1,[]],
+  ["linear-equations-one-variable","Linear equations in one variable","alg",0,["linear-equations-one-variable"]],["linear-inequalities","Linear inequalities","alg",0,["linear-inequalities"]],
+  ["slope-and-linear-equations","Slope and linear equations","alg",0,["linear-equations-two-variables","linear-functions"]],["systems-of-equations","Systems of equations and solution counts","alg",0,["systems-of-linear-equations"]],
+  ["polynomials","Polynomials and multiplying binomials","adv",0,["equivalent-expressions"]],["exponent-and-radical-rules","Exponent and radical rules","adv",0,["equivalent-expressions"]],["factoring","Factoring patterns","adv",0,["equivalent-expressions"]],
+  ["quadratic-forms","Quadratic forms: standard, vertex and factored","adv",0,["nonlinear-equations-and-systems","nonlinear-functions"]],["quadratic-formula-and-discriminant","The quadratic formula and the discriminant","adv",0,["nonlinear-equations-and-systems"]],
+  ["exponential-models","Exponential models","adv",0,["nonlinear-functions"]],["nonlinear-systems-and-transformations","Nonlinear systems and transformations","adv",0,["nonlinear-equations-and-systems","nonlinear-functions"]],
+  ["ratios-and-proportions","Ratios and proportions","psda",0,["ratios-rates-and-units"]],["rates-and-unit-conversions","Rates and unit conversions","psda",0,["ratios-rates-and-units"]],["percent-change","Percentages and percent change","psda",0,["percentages"]],
+  ["center-spread-and-outliers","Center, spread and outliers","psda",0,["one-variable-data"]],["scatterplots-and-residuals","Scatterplots, lines of best fit and residuals","psda",0,["two-variable-data"]],
+  ["probability-and-two-way-tables","Probability and two-way tables","psda",0,["probability"]],["sampling-and-study-design","Sampling, margin of error and study design","psda",0,["sample-statistics-and-margin-of-error","studies-and-experiments"]],
+  ["area-volume-and-scaling","Area, volume and scaling","geo",0,["area-and-volume"]],["lines-angles-and-transversals","Lines, angles and parallel lines","geo",0,["lines-angles-and-triangles"]],["triangles-congruence-and-similarity","Triangles, congruence and similarity","geo",0,["lines-angles-and-triangles"]],
+  ["right-triangles-and-special-ratios","Right triangles and special ratios","geo",0,["right-triangles-and-trigonometry"]],["trigonometry","Trigonometry: SOH-CAH-TOA","geo",0,["right-triangles-and-trigonometry"]],["circles","Circles, radians and circle equations","geo",0,["circles"]],
+  ["sentence-building-blocks","Subjects, verbs and sentence parts","conv",1,[]],["sentence-boundaries-and-punctuation","Sentence boundaries and punctuation","conv",0,["boundaries"]],
+  ["subject-verb-agreement-and-tense","Subject-verb agreement and verb tense","conv",0,["form-structure-and-sense"]],["pronouns-modifiers-and-apostrophes","Pronouns, modifiers and apostrophes","conv",0,["form-structure-and-sense"]],
+  ["transitions","Transitions","expr",0,["transitions"]],["rhetorical-synthesis","Rhetorical synthesis","expr",0,["rhetorical-synthesis"]],
+  ["words-in-context","Words in context","craft",0,["words-in-context"]],["text-structure-and-purpose","Text structure and purpose","craft",0,["text-structure-and-purpose"]],["cross-text-connections","Cross-text connections","craft",0,["cross-text-connections"]],
+  ["central-ideas-and-details","Central ideas and details","info",0,["central-ideas-and-details"]],["command-of-evidence","Command of evidence: text and data","info",0,["command-of-evidence-textual","command-of-evidence-quantitative"]],["inferences","Inferences","info",0,["inferences"]]
+];
+const CHAPTERS_READY=["linear-equations-one-variable"];
+const chapterHref=slug=>`/study/chapters/${slug}/`;
+const chReady=c=>CHAPTERS_READY.includes(c[0]);
+const chaptersFor=skill=>CHAPTER_LIST.filter(c=>c[4].includes(skill)&&chReady(c));
 const AREA_SLUG={craft:"craft-and-structure",info:"information-and-ideas",conv:"standard-english-conventions",expr:"expression-of-ideas",alg:"algebra",adv:"advanced-math",psda:"problem-solving-and-data-analysis",geo:"geometry-and-trigonometry"};
 function areaHref(id){ return "/study/"+AREA_SLUG[id]+"/"; }
 
@@ -569,6 +596,32 @@ const AREA_DOODLE={
   psda:'<path d="M6 28V18M16 28V10M26 28V14M36 28V4"/>',
   geo:'<path d="M4 28L22 4l18 24z"/><path d="M10 28v-6h-6"/>'
 };
+/* "Three ways to study" row on /study/: quick lessons, chapters (the animated card), cheat sheets; then the basics box. */
+const BOOK_SVG='<svg class="ch-book" viewBox="0 0 64 48" aria-hidden="true"><path class="pg l" d="M32 10C25 5 14 4 6 6v34c8-2 19-1 26 4z"/><path class="pg r" d="M32 10c7-5 18-6 26-4v34c-8-2-19-1-26 4z"/><path class="pg flip" d="M32 10c7-5 18-6 26-4v34c-8-2-19-1-26 4z"/><path class="ln" d="M12 14c6-1 11 0 15 2M12 20c6-1 11 0 15 2M12 26c6-1 11 0 15 2M37 16c4-2 9-3 15-2M37 22c4-2 9-3 15-2"/></svg>';
+function waysToStudy(){
+  const n=CHAPTER_LIST.length, r=CHAPTERS_READY.length, basics=CHAPTER_LIST.filter(c=>c[3]);
+  return `<section class="stack ways-wrap" style="gap:12px" aria-labelledby="ways"><h2 id="ways" class="h3">Three ways to study</h2><div class="ways">
+    <a class="way" href="#sec-rw"><span class="way-k">10 minutes a skill</span><b>Quick lessons</b><p>30 short, interactive lessons, one for each SAT skill.</p><span class="go">Pick an area below <i aria-hidden="true">↓</i></span></a>
+    <a class="way way-ch" href="${PATH.chapters}"><span class="way-glow" aria-hidden="true"></span>${BOOK_SVG}<span class="way-k">The full read</span><b>Chapters</b><p>Every topic from scratch, with labs, worked examples and practice.</p><span class="go">${r<n?`${r} of ${n} chapters ready`:`All ${n} chapters`} <i aria-hidden="true">→</i></span></a>
+    <div class="way way-soon"><span class="way-k">One page each</span><b>Cheat sheets</b><p>Math formulas and Desmos tips, grammar and reading rules.</p><span class="go">${BADGE.soon}</span></div>
+  </div>
+  <div class="basics-box"><div><b>New to SAT math or grammar? Start with the basics.</b><p>${basics.length} short chapters: number types, signs, fractions, exponents, sentence parts and more.</p></div><a class="btn" href="${PATH.chapters}#basics">See the basics</a></div></section>`;
+}
+/* /study/chapters/: every chapter, by section and area, basics first. */
+function viewChapters(){
+  setNav("study");
+  const item=c=>chReady(c)?`<a class="chi ready" href="${chapterHref(c[0])}"><span class="t">${c[1]}</span><span class="go" aria-hidden="true">→</span></a>`:`<div class="chi"><span class="t">${c[1]}</span><span class="soon">Coming soon</span></div>`;
+  const basics=CHAPTER_LIST.filter(c=>c[3]);
+  app.innerHTML=`<div class="stack">
+    <div class="crumbs"><a href="${PATH.study}">Study</a> / Chapters</div>
+    <div class="stack" style="gap:10px"><span class="eyebrow">Study · Chapters</span><h1>SAT chapters: every topic, from scratch</h1>
+    <p class="lead">Each chapter is the full read for one topic: why each step works, how the SAT makes it harder, interactive labs and practice questions. Short on time? Each one pairs with a 10-minute lesson.</p></div>
+    <aside class="inshort" aria-label="In short"><b>In short</b><ul><li>${CHAPTER_LIST.length} chapters across the 8 SAT areas, ${CHAPTERS_READY.length} ready now.</li><li>New to it all? Start with the ${basics.length} basics chapters.</li><li>Each chapter ends with SAT-style questions and links to its quick lesson.</li></ul></aside>
+    <section class="stack" style="gap:12px" id="basics" aria-labelledby="h-basics"><h2 id="h-basics">Start with the basics</h2><p class="note">Pre-SAT skills that every harder question builds on.</p><div class="chlist">${basics.map(item).join("")}</div></section>
+    ${["rw","math"].map(sec=>`<section class="stack" style="gap:14px" aria-labelledby="ch-${sec}"><h2 id="ch-${sec}">${SECTION_NAME[sec]}</h2>
+      ${AREA_ORDER[sec].map(id=>{ const list=CHAPTER_LIST.filter(c=>c[2]===id&&!c[3]); return `<div class="stack" style="gap:8px"><h3 class="chh"><a href="${areaHref(id)}">${DBY[id].name}</a></h3><div class="chlist">${list.map(item).join("")}</div></div>`; }).join("")}</section>`).join("")}
+  </div>`;
+}
 function viewStudy(){
   setNav("study");
   const areaCard=id=>{ const d=DBY[id], sk=SKILLS[id], done=sk.filter(s=>lessonState(s[0]).k==="gold"||lessonState(s[0]).k==="green").length;
@@ -578,6 +631,7 @@ function viewStudy(){
     <p class="lead">The digital SAT has two sections and eight areas. Pick an area to see its skills, a quick guide and practice questions.</p>
     <a class="next" href="${PATH.plan}" style="max-width:520px"><span class="ic">${ICON.arrow}</span><span><b>Your study plan</b><br><span class="s">The skills to study next, based on your tests and lessons</span></span></a>
     <p class="note">Also see the <a href="${PATH.strat}">strategy guides</a> on pacing, the Desmos calculator and the adaptive format.</p>
+    ${waysToStudy()}
     ${["rw","math"].map(s=>`<section class="stack" style="gap:14px" aria-labelledby="sec-${s}"><h2 id="sec-${s}">${SECTION_NAME[s]}</h2><div class="areas">${AREA_ORDER[s].map(areaCard).join("")}</div></section>`).join("")}
     ${masteryMap()}
   </div>`;
@@ -589,11 +643,13 @@ function viewTopic(id){
   const qs = Q.filter(q=>q.d===id);
   const sib=AREA_ORDER[d.sec], i=sib.indexOf(id), nextA=sib[i+1];
   const skillRow=s=>{ const has=LESSONS.includes(s[0]), st=lessonState(s[0]);
-    return `<div class="sk"><span class="nm">${s[1]}</span><span class="ds">${s[2]}</span><span class="act">${has?`<span class="chip ${reviewDue(s[0])?"due":st.k}">${reviewDue(s[0])?"Review due":st.t}</span><a class="btn sm ${st.k?"ghost":""}" href="/lessons/${s[0]}.html">${st.k?"Continue":"Start"}</a>`:`<span class="soon">Lesson coming soon</span>`}</span></div>`; };
+    const ch=chaptersFor(s[0])[0];
+    return `<div class="sk"><span class="nm">${s[1]}</span><span class="ds">${s[2]}</span><span class="act">${ch?`<a class="btn sm ghost chbtn" href="${chapterHref(ch[0])}" title="Read the full chapter: ${ch[1]}">Chapter</a>`:""}${has?`<span class="chip ${reviewDue(s[0])?"due":st.k}">${reviewDue(s[0])?"Review due":st.t}</span><a class="btn sm ${st.k?"ghost":""}" href="/lessons/${s[0]}.html">${st.k?"Continue":"Start"}</a>`:`<span class="soon">Lesson coming soon</span>`}</span></div>`; };
   app.innerHTML = `<div class="stack">
     <div class="crumbs"><a href="${PATH.study}">Study</a> / ${SECTION_NAME[d.sec]}</div>
     <div class="stack" style="gap:10px"><span class="eyebrow">About ${d.pct}% of the ${SECTION_NAME[d.sec]} section</span><h1>${d.name}</h1><p class="lead">${d.intro}</p></div>
     <section class="stack" style="gap:12px" aria-labelledby="skills"><h2 id="skills" style="font-size:1.3rem">Skills in this area</h2><div class="skills">${SKILLS[id].map(skillRow).join("")}</div></section>
+    ${(()=>{ const list=CHAPTER_LIST.filter(c=>c[2]===id&&chReady(c)); return list.length?`<section class="stack" style="gap:10px" aria-labelledby="chs"><h2 id="chs" style="font-size:1.3rem">Chapters in this area</h2><p class="note" style="margin:0">The full read for each topic. <a href="${PATH.chapters}">See all chapters</a>.</p><div class="chlist">${list.map(c=>`<a class="chi ready" href="${chapterHref(c[0])}"><span class="t">${c[1]}</span><span class="go" aria-hidden="true">→</span></a>`).join("")}</div></section>`:""; })()}
     <div class="tcard review" style="flex-direction:row;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px"><div><h3>${d.name} review test</h3><p>About 15 timed questions that mix every skill in this area.</p></div>${BADGE.soon}</div>
     <details class="guide"><summary>Quick guide: question types, strategies and a worked example</summary>
       <div class="prose">
@@ -1580,6 +1636,7 @@ function route(){
   else if(pg==="calculator") viewCalculator();
   else if(pg==="intro") viewIntro();
   else if(pg==="404") view404();
+  else if(pg==="chapters") viewChapters();
   else if(pg==="lesson"||pg==="chapter") setNav("study"); /* chapter pages are drawn by assets/chapter.js */
   else if(pg.startsWith("strat")) setNav("strategies"); /* strategy guides are drawn by assets/strategies.js */ /* lesson pages are drawn by assets/lesson.js */
   else viewHome();

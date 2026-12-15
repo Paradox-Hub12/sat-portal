@@ -239,3 +239,5 @@
 .ls-dh h3{margin:0;font-family:var(--f-display)}
 .ls-db{padding:8px 18px 18px;max-height:70vh;overflow:auto}
 @media (max-width:880px){.ls-rail{scroll-margin-top:16px}}
+
+.ls-chlink{margin:-6px 0 14px}.ls-chlink a{display:inline-flex;align-items:center;min-height:40px;padding:6px 14px;border-radius:999px;background:var(--course-tint);color:var(--link);font-weight:600;font-size:.92rem;text-decoration:none}.ls-chlink a:hover{text-decoration:underline}

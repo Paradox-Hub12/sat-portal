@@ -55,6 +55,12 @@ const PAGES = [
     description: "SAT grammar made simple: sentence boundaries, punctuation, agreement, verb tense and modifiers, with strategies, a worked example and free practice questions.",
   },
   {
+    path: "/study/chapters/", page: "chapters", nav: "study",
+    title: "SAT Chapters: Every Topic Explained from Scratch | My Rough Page",
+    description: "Free SAT chapters for every Math and Reading and Writing topic, from the basics up: clear explanations, interactive labs, worked examples and practice questions.",
+    crumbs: [["Study", "/study/"], ["Chapters", "/study/chapters/"]],
+  },
+  {
     path: "/study/algebra/", page: "topic-alg", nav: "study", area: "Algebra",
     title: "SAT Algebra: Guide and Practice Questions | My Rough Page",
     description: "Linear equations, inequalities, systems and linear functions on the SAT Math section: strategies, a worked example and free practice questions with explanations.",

@@ -46,7 +46,7 @@ app.innerHTML=`<div class="ls">
  <div class="ls-bar"><a class="ls-back" href="${area.path}">← Back to ${area.name}</a><button class="btn ghost sm" id="lsGloss" type="button">Glossary</button></div>
  <nav class="ls-rail" id="lsRail" aria-label="Lesson steps"></nav>
  <header class="ls-head"><p class="ls-crumb"><a href="/study/">Study</a> › <a href="${area.path}">${area.name}</a> › ${L.name}</p>
-  <h1>${L.h1}</h1><p class="ls-intro">${L.intro}</p>${HASP?'<p class="ls-muted ls-small ls-made">People, places and studies in the practice texts are invented for practice, except well-known historical figures and facts.</p>':""}<h2 id="lsStepTitle">${TITLES[0]}</h2></header>
+  <h1>${L.h1}</h1><p class="ls-intro">${L.intro}</p>${L.chapter?`<p class="ls-chlink"><a href="/study/chapters/${L.chapter[0]}/">Want the full story? Read the full chapter →</a></p>`:""}${HASP?'<p class="ls-muted ls-small ls-made">People, places and studies in the practice texts are invented for practice, except well-known historical figures and facts.</p>':""}<h2 id="lsStepTitle">${TITLES[0]}</h2></header>
  <div id="lsSteps"></div>
  <div class="ls-nav"><button class="btn ghost" id="lsBackBtn" type="button">Back</button><button class="btn" id="lsNextBtn" type="button">Next</button></div>
 </div>

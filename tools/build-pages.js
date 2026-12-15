@@ -102,7 +102,8 @@ function lessonPages() {
     const sk = all[i], areaPage = PAGES.find((p) => p.page === "topic-" + sk.id);
     const data = require(path.join(ROOT, "src/lessons", l.slug + ".js"));
     const nx = all[i + 1] && ["craft", "info", "conv", "expr"].includes(all[i + 1].id) === ["craft", "info", "conv", "expr"].includes(sk.id) ? all[i + 1] : null;
-    const lesson = { ...data, slug: l.slug, name: sk.name,
+    const ch = CHAPTERS.map((c) => [c.slug, require(path.join(ROOT, "src/chapters", c.slug + ".js"))]).find(([, d]) => d.lesson === l.slug);
+    const lesson = { ...data, slug: l.slug, name: sk.name, chapter: ch ? [ch[0], ch[1].h1] : null,
       area: { name: areaPage.area, path: areaPage.path, skills: SKILLS[sk.id].map((s) => [s[0], s[1]]) },
       next: data.next === null ? null : nx ? [nx.slug, nx.name] : null };
     const url = `/lessons/${l.slug}.html`;
@@ -113,6 +114,10 @@ function lessonPages() {
 
 // One page per chapter at /study/chapters/<slug>/, drawn by assets/chapter.js from src/chapters/<slug>.js.
 function chapterPages() {
+  const m = read("assets/sat.js").match(/const CHAPTERS_READY=(\[[^\]]*\]);/);
+  const ready = m ? JSON.parse(m[1]) : [];
+  const want = CHAPTERS.map((c) => c.slug);
+  if (ready.slice().sort().join() !== want.slice().sort().join()) throw new Error(`CHAPTERS_READY in assets/sat.js (${ready}) must match CHAPTERS in tools/pages.js (${want})`);
   return CHAPTERS.map((c) => {
     const areaPage = PAGES.find((p) => p.page === "topic-" + c.area);
     if (!areaPage) throw new Error(`${c.slug}: unknown area ${c.area}`);

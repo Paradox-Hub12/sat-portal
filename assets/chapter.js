@@ -69,7 +69,7 @@ function checkShell(){
 }
 function foot(){
   return `<section class="panel nb ch-end"><h2 class="h3">The whole chapter in two sentences</h2><p>${C.takeaway}</p>
-    <div class="row"><a class="btn" href="${lessonHref}">Practise with the quick lesson</a><a class="btn ghost" href="${C.area.path}">Back to ${C.area.name}</a></div></section>`;
+    <div class="row"><a class="btn" href="${lessonHref}">Practise with the quick lesson</a><a class="btn ghost" href="${C.area.path}">Back to ${C.area.name}</a><a class="btn ghost" href="/study/chapters/">All chapters</a></div></section>`;
 }
 app.innerHTML=`<article class="ch stack">${head()}${C.sections.map(section).join("")}${checkShell()}${foot()}</article>`;
 
