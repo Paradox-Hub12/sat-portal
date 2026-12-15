@@ -1,0 +1,40 @@
+/* Cheat sheet pages (/study/cheat-sheets/<slug>/), drawn by assets/cheatsheet.js. Colors come from theme tokens, so every look and light/dark works. */
+.cs-head h1{font-size:clamp(1.8rem,4.6vw,2.6rem);line-height:1.1;margin:0}
+.cs-head .lead{margin:0}
+.cs-acts{gap:10px;flex-wrap:wrap}
+.cs-toc{display:flex;flex-wrap:wrap;gap:8px}
+.cs-toc a{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:4px 12px 4px 6px;border:1.5px solid var(--line);border-radius:999px;background:var(--course-surface-raised);color:var(--ink);text-decoration:none;font-size:.9rem;font-weight:600}
+.cs-toc a:hover{border-color:var(--course-accent)}
+.cs-toc i{font-style:normal;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:var(--course-tint);color:var(--course-accent-text);font-size:.78rem;font-weight:700}
+.cs-sec{display:flex;flex-direction:column;gap:12px;scroll-margin-top:90px}
+.cs-sec-top{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;border-top:2px solid var(--line);padding-top:16px}
+.cs-sec-top h2{margin:0;font-size:1.35rem}
+.cs-num{font-family:var(--f-display);font-weight:700;color:var(--course-accent-text);font-size:.95rem}
+.cs-area{margin-left:auto;font-size:.88rem;font-weight:600}
+.cs-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:10px}
+.cs-item{border:1.5px solid var(--line);border-radius:12px;background:var(--course-surface-raised);padding:12px 14px;border-top:4px solid var(--course-accent)}
+.cs-item b{display:block;font-family:var(--f-display);font-size:.98rem;margin-bottom:4px}
+.cs-item p{margin:0;font-size:.93rem;line-height:1.5}
+.cs-table{width:100%;border-collapse:collapse;font-size:.93rem;border:1.5px solid var(--line);border-radius:12px;overflow:hidden;background:var(--course-surface-raised)}
+.cs-table th,.cs-table td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+.cs-table thead th{background:var(--course-tint);color:var(--course-accent-text);font-size:.78rem;letter-spacing:.06em;text-transform:uppercase}
+.cs-table tbody th{width:34%;font-weight:700}
+.cs-table tr:last-child>*{border-bottom:0}
+.cs-foot{border-top:2px solid var(--line);padding-top:14px;color:var(--muted)}
+[data-skin="pastel"] .cs-item:nth-child(4n+1){border-top-color:var(--t1)}
+[data-skin="pastel"] .cs-item:nth-child(4n+2){border-top-color:var(--t2)}
+[data-skin="pastel"] .cs-item:nth-child(4n+3){border-top-color:var(--t3)}
+[data-skin="pastel"] .cs-item:nth-child(4n+4){border-top-color:var(--t4)}
+@media (max-width:560px){.cs-table tbody th{width:40%}.cs-area{margin-left:0;width:100%}}
+@media print{
+  .mrp-header,.mrp-footer,.crumbs,.cs-acts,.cs-toc,.cs-area,.cs-foot,dialog.tp{display:none!important}
+  body{background:#fff!important;color:#000!important}
+  #app{max-width:none!important;padding:0!important}
+  .cs-head h1{font-size:20pt}.cs-head .lead,.inshort{font-size:10pt}
+  .cs-sec{break-inside:auto;gap:6px}.cs-sec-top{padding-top:8px}.cs-sec-top h2{font-size:13pt}
+  .cs-grid{grid-template-columns:repeat(3,1fr);gap:6px}
+  .cs-item{break-inside:avoid;padding:6px 8px;border:1px solid #999;border-top:3px solid #333;background:#fff!important}
+  .cs-item b{font-size:9.5pt}.cs-item p{font-size:8.5pt;line-height:1.35}
+  .cs-table{font-size:8.5pt;background:#fff}.cs-table th,.cs-table td{padding:4px 8px}
+  .inshort{background:#fff!important;border-left-color:#333}
+}

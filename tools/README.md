@@ -59,3 +59,9 @@ chapter in the site's own words and examples; reference material is for knowledg
 Strategy guides: `assets/strategies.js` draws the pages under `/strategies/` (pages with `strategy: true` in `tools/pages.js`; `article` adds Article markup).
 
 The link preview image is `assets/og/sat-share.png`, made from `tools/share-image.html` with `node tools/make-share-image.js`.
+
+## Cheat sheets
+
+Two printable one-page sheets at `/study/cheat-sheets/math/` and `/study/cheat-sheets/reading-writing/`.
+Words live in `src/cheatsheets/<slug>.js` (sections of `[term, html]` cards, optional `table`); the list and SEO text are `CHEATSHEETS` in `tools/pages.js`.
+`assets/cheatsheet.js` draws them and `assets/cheatsheet.css` styles them, including print (3 columns, no header or buttons). Rebuild with `node tools/build-pages.js`.

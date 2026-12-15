@@ -1160,7 +1160,7 @@ a.way:hover{border-color:var(--course-accent)}
 @keyframes ch-flip{0%,55%{transform:scaleX(1)}75%{transform:scaleX(-1)}100%{transform:scaleX(-1)}}
 @media (prefers-reduced-motion:reduce){.way-ch,.way-glow,.ch-book .flip{animation:none}.way-ch:hover{transform:none}.way-ch:hover::after{transition:none}}
 html[data-skin="pastel"] .way{border:0;border-radius:24px;background:var(--t1)}
-html[data-skin="pastel"] .way-soon{background:var(--t3)}
+html[data-skin="pastel"] .way-cs{background:var(--t3)}
 html[data-skin="pastel"] .way-ch{border:2px solid transparent;background:linear-gradient(var(--t2),var(--t2)) padding-box,conic-gradient(from var(--ch-turn),var(--course-accent),#f59e0b,#ec4899,var(--course-accent)) border-box}
 html[data-skin="pastel"] .way p{color:var(--course-ink-soft)}
 html[data-skin="arena"] .way-ch{box-shadow:0 0 0 1px color-mix(in srgb,var(--course-accent) 30%,transparent),0 0 28px -6px color-mix(in srgb,var(--course-accent) 70%,transparent)}
@@ -1177,3 +1177,7 @@ html[data-skin="arena"] .way-ch{box-shadow:0 0 0 1px color-mix(in srgb,var(--cou
 .chh{font-size:1.05rem;margin:4px 0 0}
 .chh a{color:var(--ink)}
 .sk .act .chbtn{margin-right:4px}
+/* Cheat sheets card on /study/: two links inside one card. */
+.way .cs-links{display:flex;flex-direction:column;gap:4px}
+.way .cs-links a{display:flex;justify-content:space-between;align-items:center;min-height:36px;padding:4px 10px;border:1.5px solid var(--line);border-radius:10px;background:var(--surface);text-decoration:none}
+.way .cs-links a:hover{border-color:var(--course-accent)}

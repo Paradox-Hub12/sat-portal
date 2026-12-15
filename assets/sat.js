@@ -603,7 +603,7 @@ function waysToStudy(){
   return `<section class="stack ways-wrap" style="gap:12px" aria-labelledby="ways"><h2 id="ways" class="h3">Three ways to study</h2><div class="ways">
     <a class="way" href="#sec-rw"><span class="way-k">10 minutes a skill</span><b>Quick lessons</b><p>30 short, interactive lessons, one for each SAT skill.</p><span class="go">Pick an area below <i aria-hidden="true">↓</i></span></a>
     <a class="way way-ch" href="${PATH.chapters}"><span class="way-glow" aria-hidden="true"></span>${BOOK_SVG}<span class="way-k">The full read</span><b>Chapters</b><p>Every topic from scratch, with labs, worked examples and practice.</p><span class="go">${r<n?`${r} of ${n} chapters ready`:`All ${n} chapters`} <i aria-hidden="true">→</i></span></a>
-    <div class="way way-soon"><span class="way-k">One page each</span><b>Cheat sheets</b><p>Math formulas and Desmos tips, grammar and reading rules.</p><span class="go">${BADGE.soon}</span></div>
+    <div class="way way-cs"><span class="way-k">One page each, printable</span><b>Cheat sheets</b><p>Math rules and Desmos moves, grammar rules and transition words.</p><span class="go cs-links"><a href="/study/cheat-sheets/math/">Math <i aria-hidden="true">→</i></a><a href="/study/cheat-sheets/reading-writing/">Reading and Writing <i aria-hidden="true">→</i></a></span></div>
   </div>
   <div class="basics-box"><div><b>New to SAT math or grammar? Start with the basics.</b><p>${basics.length} short chapters: number types, signs, fractions, exponents, sentence parts and more.</p></div><a class="btn" href="${PATH.chapters}#basics">See the basics</a></div></section>`;
 }
@@ -720,6 +720,7 @@ function viewCalculator(){
   app.innerHTML = `<div class="stack">
     <span class="eyebrow">Math tools</span><h1>Calculator</h1>
     <p class="lead">The same calculator you can open during the Math modules of a practice test. On the real SAT you'll use the Desmos graphing calculator, so practice with it on the <a href="https://www.desmos.com/calculator" target="_blank" rel="noopener">Desmos website</a> too. Our guide shows <a href="/strategies/desmos/">how to use Desmos on the SAT</a>, step by step.</p>
+    <p class="note">Need the rules too? The <a href="/study/cheat-sheets/math/">Math cheat sheet</a> has the formulas that aren't on the reference sheet, plus Desmos moves.</p>
     <div class="pcalc" aria-label="Calculator">
       <div class="row" style="gap:6px"><span class="note">Angles in</span><button class="flag ${PC.deg?"on":""}" id="pdeg">Degrees</button><button class="flag ${PC.deg?"":"on"}" id="prad">Radians</button></div>
       <div class="cline" style="display:flex;gap:8px"><input id="pcin" style="flex:1;min-width:0;font-family:var(--f-mono);font-size:1.05rem;padding:9px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink)" autocomplete="off" spellcheck="false" aria-label="Calculator input" placeholder="Type, e.g. 3*(2+5)^2" value="${esc(PC.expr)}"><button class="btn sm" id="peq" aria-label="Calculate">=</button></div>
@@ -1637,7 +1638,7 @@ function route(){
   else if(pg==="intro") viewIntro();
   else if(pg==="404") view404();
   else if(pg==="chapters") viewChapters();
-  else if(pg==="lesson"||pg==="chapter") setNav("study"); /* chapter pages are drawn by assets/chapter.js */
+  else if(pg==="lesson"||pg==="chapter"||pg==="cheatsheet") setNav("study"); /* drawn by assets/chapter.js and assets/cheatsheet.js */
   else if(pg.startsWith("strat")) setNav("strategies"); /* strategy guides are drawn by assets/strategies.js */ /* lesson pages are drawn by assets/lesson.js */
   else viewHome();
   riseIn();

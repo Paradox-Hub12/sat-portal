@@ -13,7 +13,7 @@ const path = require("path");
 const http = require("http");
 const crypto = require("crypto");
 const { chromium } = require("playwright");
-const { SITE, BRAND, PAGES, LESSONS, CHAPTERS } = require("./pages.js");
+const { SITE, BRAND, PAGES, LESSONS, CHAPTERS, CHEATSHEETS } = require("./pages.js");
 
 const ROOT = path.resolve(__dirname, "..");
 const SHARE_IMAGE = "/assets/og/sat-share.png";
@@ -129,6 +129,22 @@ function chapterPages() {
   });
 }
 
+// One page per cheat sheet at /study/cheat-sheets/<slug>/, drawn by assets/cheatsheet.js.
+function sheetPages() {
+  return CHEATSHEETS.map((c) => {
+    const data = require(path.join(ROOT, "src/cheatsheets", c.slug + ".js"));
+    const url = `/study/cheat-sheets/${c.slug}/`;
+    return { path: url, page: "cheatsheet", nav: "study", title: c.title, description: c.description,
+      crumbs: [["Study", "/study/"], [c.name, url]], sheet: { ...data, slug: c.slug } };
+  });
+}
+
+function sheetLd(p) {
+  return { "@context": "https://schema.org", "@type": "LearningResource", name: p.sheet.h1, description: p.description,
+    url: SITE + p.path, inLanguage: "en-US", isAccessibleForFree: true, learningResourceType: "Reference sheet",
+    educationalLevel: "High school", provider: { "@type": "Organization", name: BRAND, url: "https://myroughpage.com/" } };
+}
+
 function chapterLd(p) {
   return { "@context": "https://schema.org", "@type": "LearningResource", name: p.chapter.h1, description: p.description,
     url: SITE + p.path, inLanguage: "en-US", isAccessibleForFree: true, learningResourceType: "Interactive textbook chapter",
@@ -163,6 +179,11 @@ function renderPage(shell, p, main, extraLd) {
     const data = JSON.stringify(p.chapter).replace(/</g, "\\u003c").replace(/\u2028|\u2029/g, (c) => (c === "\u2028" ? "\\u2028" : "\\u2029"));
     html = html.replace("</head>", () => `<link rel="stylesheet" href="/assets/lesson.css?v=${hash("assets/lesson.css")}">\n<link rel="stylesheet" href="/assets/chapter.css?v=${hash("assets/chapter.css")}">\n</head>`)
       .replace('<script src="/assets/sat.js', () => `<script>window.CHAPTER=${data};</script>\n<script src="/assets/chapter.js?v=${hash("assets/chapter.js")}" defer></script>\n<script src="/assets/sat.js`);
+  }
+  if (p.sheet) {
+    const data = JSON.stringify(p.sheet).replace(/</g, "\\u003c").replace(/\u2028|\u2029/g, (c) => (c === "\u2028" ? "\\u2028" : "\\u2029"));
+    html = html.replace("</head>", () => `<link rel="stylesheet" href="/assets/lesson.css?v=${hash("assets/lesson.css")}">\n<link rel="stylesheet" href="/assets/cheatsheet.css?v=${hash("assets/cheatsheet.css")}">\n</head>`)
+      .replace('<script src="/assets/sat.js', () => `<script>window.SHEET=${data};</script>\n<script src="/assets/cheatsheet.js?v=${hash("assets/cheatsheet.js")}" defer></script>\n<script src="/assets/sat.js`);
   }
   if (p.strategy) html = html.replace('<script src="/assets/sat.js', () => `<script src="/assets/strategies.js?v=${hash("assets/strategies.js")}" defer></script>\n<script src="/assets/sat.js`);
   return html;
@@ -199,8 +220,8 @@ function sitemap() {
 
 (async () => {
   const shell = read("src/shell.html");
-  PAGES.push(...lessonPages(), ...chapterPages());
-  const extraFor = (p) => (p.path === "/" ? siteLd() : p.lesson ? [lessonLd(p)] : p.chapter ? [chapterLd(p)] : p.article ? [articleLd(p)] : []);
+  PAGES.push(...lessonPages(), ...chapterPages(), ...sheetPages());
+  const extraFor = (p) => (p.path === "/" ? siteLd() : p.lesson ? [lessonLd(p)] : p.chapter ? [chapterLd(p)] : p.sheet ? [sheetLd(p)] : p.article ? [articleLd(p)] : []);
   // 1. Write every page with an empty main, so the script can render it.
   for (const p of PAGES) write(fileFor(p), renderPage(shell, p, "", extraFor(p)));
 

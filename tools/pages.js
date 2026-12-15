@@ -252,10 +252,18 @@ const LESSONS = [
 
 // Chapters: the long-form "read it properly" companion to each lesson, at /study/chapters/<slug>/.
 // The words live in src/chapters/<slug>.js; `area` is the Study area page id (as in SKILLS in assets/sat.js).
+// Cheat sheets at /study/cheat-sheets/<slug>/, drawn by assets/cheatsheet.js from src/cheatsheets/<slug>.js.
+const CHEATSHEETS = [
+  { slug: "math", name: "Math cheat sheet", title: "Digital SAT Math Cheat Sheet: Formulas, Rules and Desmos Tips | My Rough Page",
+    description: "A free one-page digital SAT Math cheat sheet: the algebra, quadratic, exponent, percent, statistics, geometry and trig rules that aren't on the reference sheet, plus Desmos moves and common traps. Printable." },
+  { slug: "reading-writing", name: "Reading and Writing cheat sheet", title: "Digital SAT Reading and Writing Cheat Sheet: Grammar, Transitions, Question Types | My Rough Page",
+    description: "A free one-page digital SAT Reading and Writing cheat sheet: punctuation and grammar rules, transition words by meaning, how to answer each question type, common traps and pacing. Printable." }
+];
+
 const CHAPTERS = [
   { slug: "linear-equations-one-variable", area: "alg",
     title: "Linear Equations in One Variable, Explained: SAT Chapter | My Rough Page",
     description: "A full SAT chapter on linear equations in one variable: balancing, clearing fractions, solution counts, word problems and Desmos, with labs and 6 practice questions." },
 ];
 
-module.exports = { SITE, BRAND, PAGES, LESSONS, CHAPTERS };
+module.exports = { SITE, BRAND, PAGES, LESSONS, CHAPTERS, CHEATSHEETS };
