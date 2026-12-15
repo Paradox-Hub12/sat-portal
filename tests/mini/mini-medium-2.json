@@ -367,18 +367,19 @@
     {
      "id": "math-09",
      "number": 9,
-     "type": "spr",
+     "type": "mc",
      "domain": "Advanced Math",
      "skill": "Nonlinear equations in one variable and systems of equations in two variables",
-     "prompt": "If 5/(x−1)=3/4, what is the value of x?",
-     "answer": [
-      "23/3",
-      "7.666",
-      "7.666666666667",
-      "7.667"
-     ],
-     "explanation": "The correct answer is 23/3. Cross-multiply: 20=3(x−1), hence x=23/3.",
-     "difficulty": "medium"
+     "prompt": "For what value of the constant <i>k</i> does the equation below have no solution?<br><br>(2<i>x</i> + <i>k</i>)/(<i>x</i> − 4) − 5/(<i>x</i> − 4) = 3<br><br>",
+     "choices": {
+      "A": "5",
+      "B": "3",
+      "C": "−3",
+      "D": "−5"
+     },
+     "answer": "C",
+     "explanation": "Choice C is correct. Combining the fractions gives (2<i>x</i> + <i>k</i> − 5)/(<i>x</i> − 4) = 3. Multiplying both sides by <i>x</i> − 4 gives 2<i>x</i> + <i>k</i> − 5 = 3<i>x</i> − 12, so <i>x</i> = <i>k</i> + 7. This value is a solution unless it makes the denominator 0, which happens when <i>k</i> + 7 = 4, or <i>k</i> = −3. So when <i>k</i> = −3 the equation has no solution. Choice A is incorrect. When <i>k</i> = 5, <i>x</i> = 12 is a solution. Choice B is incorrect. When <i>k</i> = 3, <i>x</i> = 10 is a solution. Choice D is incorrect. When <i>k</i> = −5, <i>x</i> = 2 is a solution.",
+     "difficulty": "hard"
     },
     {
      "id": "math-10",

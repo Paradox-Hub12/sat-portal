@@ -361,16 +361,16 @@
      "number": 5,
      "type": "mc",
      "domain": "Advanced Math",
-     "skill": "Nonlinear functions",
-     "prompt": "The function h(t)=a·bᵗ satisfies h(1)=48 and h(4)=6, where a and b are positive. What is h(2)?",
+     "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+     "prompt": "In the <i>xy</i>-plane, the graph of <i>y</i> = <i>x</i><sup>2</sup> + <i>a</i><i>x</i> + 9 and the graph of <i>y</i> = 3<i>x</i> + 5 have no points of intersection, where <i>a</i> is a constant. Which of the following CANNOT be the value of <i>a</i>?",
      "choices": {
-      "A": "16",
-      "B": "12",
-      "C": "96",
-      "D": "24"
+      "A": "0",
+      "B": "3",
+      "C": "6",
+      "D": "7"
      },
      "answer": "D",
-     "explanation": "Choice D is correct. Three steps give a factor of 1/8, so b=1/2; h(2)=24. Choice A uses a factor of one-third instead of one-half. Choice B moves two hours forward from t=1 instead of one. Choice C doubles rather than halves.",
+     "explanation": "Choice D is correct. Setting the expressions equal gives <i>x</i><sup>2</sup> + (<i>a</i> − 3)<i>x</i> + 4 = 0. The graphs have no intersection points when this equation has no real solutions, that is, when its discriminant is negative: (<i>a</i> − 3)<sup>2</sup> − 16 &lt; 0, so −1 &lt; <i>a</i> &lt; 7. When <i>a</i> = 7, the discriminant is 0 and the graphs touch at exactly one point, so <i>a</i> cannot be 7. Choices A, B, and C are incorrect because 0, 3, and 6 all lie between −1 and 7, so each of them gives a graph with no intersection points.",
      "difficulty": "hard"
     },
     {
@@ -396,11 +396,11 @@
      "type": "spr",
      "domain": "Advanced Math",
      "skill": "Nonlinear functions",
-     "prompt": "A rectangular display has perimeter 58 centimeters and area 180 square centimeters. What is the positive difference, in centimeters, between its length and width?",
+     "prompt": "The function <i>f</i> is defined by <i>f</i>(<i>x</i>) = 1/((<i>x</i> − 5)<sup>2</sup> + <i>b</i>(<i>x</i> − 5) + 9), where <i>b</i> is an integer constant. If <i>f</i> is defined for all real numbers <i>x</i>, what is the greatest possible value of <i>b</i>?",
      "answer": [
-      "11"
+      "5"
      ],
-     "explanation": "The correct answer is 11. If l+w=29 and lw=180, (l−w)²=29²−4(180)=121, so the difference is 11.",
+     "explanation": "The correct answer is 5. Let <i>u</i> = <i>x</i> − 5. Then <i>f</i> is defined for every real <i>x</i> exactly when <i>u</i><sup>2</sup> + <i>bu</i> + 9 is never 0, that is, when this quadratic has no real roots. Its discriminant must be negative: <i>b</i><sup>2</sup> − 36 &lt; 0, so −6 &lt; <i>b</i> &lt; 6. The greatest integer value is 5. (With <i>b</i> = 6, the denominator is (<i>u</i> + 3)<sup>2</sup>, which is 0 when <i>x</i> = 2.)",
      "difficulty": "hard"
     },
     {

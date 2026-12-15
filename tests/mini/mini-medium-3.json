@@ -308,16 +308,16 @@
      "type": "mc",
      "domain": "Advanced Math",
      "skill": "Nonlinear equations in one variable and systems of equations in two variables",
-     "prompt": "The equation (x−3)²=25 has two real solutions. What is the sum of those two solutions?",
+     "prompt": "What is the product of all solutions to the equation |3<i>x</i> − 9| + |2<i>x</i> − 6| = 25?",
      "choices": {
-      "A": "−2",
-      "B": "10",
-      "C": "8",
-      "D": "6"
+      "A": "16",
+      "B": "−25",
+      "C": "0",
+      "D": "−16"
      },
      "answer": "D",
-     "explanation": "Choice D is correct. The solutions are 3+5 and 3−5, whose sum is 6. Choice A reports the smaller solution. Choice B reports the difference between solutions. Choice C reports the larger solution.",
-     "difficulty": "medium"
+     "explanation": "Choice D is correct. Since |3<i>x</i> − 9| = 3|<i>x</i> − 3| and |2<i>x</i> − 6| = 2|<i>x</i> − 3|, the equation becomes 5|<i>x</i> − 3| = 25, so |<i>x</i> − 3| = 5. Then <i>x</i> = 8 or <i>x</i> = −2, and the product is (8)(−2) = −16. Choice A is incorrect. It ignores the negative sign of the solution −2. Choice B is incorrect. It treats the 25 as the product of the solutions. Choice C is incorrect. The solutions are 8 and −2, and neither is 0.",
+     "difficulty": "hard"
     },
     {
      "id": "math-06",

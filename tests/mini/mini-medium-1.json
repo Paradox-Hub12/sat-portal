@@ -52,17 +52,17 @@
      "type": "mc",
      "domain": "Craft and Structure",
      "skill": "Cross-Text Connections",
-     "passage": "Text 1\n A city museum curator argues that displaying tools beside products made with them helps visitors understand how familiar objects were manufactured. A finished object often conceals the operations that gave it its shape.\n\nText 2\n An exhibit designer argues that showing a tool is helpful but that a short demonstration is often necessary for visitors to understand how the tool was actually used.",
-     "prompt": "How would the author of Text 2 most likely respond to Text 1?",
+     "passage": "Text 1\nEconomic historian Clara Osei argues that Britain's railway mania of the 1840s, though it ruined many investors, ultimately sped up industrial growth. Even the lines that went bankrupt, she notes, left behind standard-gauge track and freight corridors that lowered the cost of hauling goods for decades.\n\nText 2\nEconomist Henrik Lindqvist examined the ledgers of provincial banks from 1845 to 1870. He found that speculative railway investment drew credit away from textile mills that had planned to buy mechanized looms, and regional manufacturing output stayed depressed for nearly fifteen years. Only after that did the lower freight costs begin to benefit the same regions.",
+     "prompt": "Based on the texts, how would Lindqvist (Text 2) most likely respond to Osei’s conclusion (Text 1)?",
      "choices": {
-      "A": "By rejecting the idea that tools should be displayed beside finished products.",
-      "B": "By agreeing that tools are useful exhibits while arguing that they rarely need further explanation.",
-      "C": "By claiming that finished objects show visitors how they were made more clearly than tools do.",
-      "D": "By agreeing that tools are useful exhibits and recommending demonstrations of how they operate."
+      "A": "By arguing that the track and freight corridors Osei describes never lowered the cost of hauling goods.",
+      "B": "By claiming that bankrupt railway lines were torn up before manufacturers could make use of them.",
+      "C": "By insisting that provincial banks should have lent more heavily to railway companies than they did.",
+      "D": "By suggesting that the freight savings Osei describes came only after years of reduced manufacturing output."
      },
      "answer": "D",
-     "explanation": "Choice D is the best answer. Text 2 agrees with the usefulness of tools and adds demonstrations. Choice A is incorrect. the designer says showing a tool is helpful, so the designer does not reject displaying tools. Choice B is incorrect. the designer says a demonstration is often necessary, so the tools do need more explanation. Choice C is incorrect. Text 1 says finished objects conceal how they were made, and Text 2 never disputes this.",
-     "difficulty": "medium"
+     "explanation": "Choice D is the best answer. Lindqvist accepts that lower freight costs eventually helped the regions he studied, but he finds that railway speculation first drained credit from textile mills and depressed output for nearly fifteen years. He would therefore add that Osei's long-term benefit came after a long period of harm. Choice A is incorrect. Lindqvist says the lower freight costs did eventually benefit the regions, so he does not deny the savings. Choice B is incorrect. Neither text says that bankrupt lines were removed. Choice C is incorrect. Lindqvist presents railway lending as the cause of the credit shortage for mills, so he would not call for more of it.",
+     "difficulty": "hard"
     },
     {
      "id": "rw-04",
@@ -89,16 +89,16 @@
      "type": "mc",
      "domain": "Information and Ideas",
      "skill": "Inferences",
-     "passage": "A team studied how a layer of sand affected the cooling of ceramic tiles. Tiles covered by sand cooled more slowly in a windy outdoor location than uncovered tiles. In a sheltered location, covered and uncovered tiles cooled at similar rates. The team noted that the sand might have reduced the effect of wind rather than substantially changing the tiles themselves. Thus ______.",
+     "passage": "During the Dutch “tulip mania” of 1636–1637, prices for rare striped tulip bulbs rose to extraordinary levels before collapsing in February 1637. Yet household probate inventories from the period rarely list tulip bulbs among people’s possessions, even in Amsterdam and Haarlem. Notary records from provincial tavern auctions, by contrast, document hundreds of promissory notes for bulbs traded among professional florists on credit, with no money due until the bulbs were lifted from the ground in spring. Historians comparing the two kinds of records conclude that ______",
      "prompt": "Which choice most logically completes the text?",
      "choices": {
-      "A": "the tiles with sand probably had a different composition from the uncovered tiles.",
-      "B": "the observed cooling difference may depend on exposure to moving air.",
-      "C": "the sand increased the cooling rate in the sheltered location.",
-      "D": "the amount of sand is sufficient to predict cooling in either location."
+      "A": "tulip bulbs were owned by most ordinary households in the Dutch Republic at the height of the mania.",
+      "B": "the trading was concentrated in credit deals among professional florists rather than in broad household ownership.",
+      "C": "tavern auctions set bulb prices that were lower than those recorded in probate inventories.",
+      "D": "probate inventories from Amsterdam and Haarlem overstate how many bulbs wealthy merchants actually owned."
      },
      "answer": "B",
-     "explanation": "Choice B is the best answer. The difference appeared in wind but not shelter. Choice C is incorrect. Rates were similar there. Choice D is incorrect. The location conditions mattered. Choice A is incorrect. Composition differences are not given.",
+     "explanation": "Choice B is the best answer. Bulbs seldom appear in household inventories, while tavern records show many credit contracts among professional florists. Together these records suggest that the speculation took place mainly in credit trading among specialists, not in bulbs held by ordinary households. Choice A is incorrect. The inventories rarely list bulbs, which points away from widespread household ownership. Choice C is incorrect. The text gives no prices from either kind of record, so it offers no basis for comparing them. Choice D is incorrect. The inventories list few bulbs, so the text gives no reason to think they overstate bulb ownership.",
      "difficulty": "medium"
     },
     {
