@@ -489,7 +489,7 @@ function lessonState(slug){
   return {k:"",t:"Not started"};
 }
 /* ---- real page addresses (one HTML page per section; see tools/pages.js) ---- */
-const PATH={home:"/",intro:"/sat-guide/",study:"/study/",plan:"/study/plan/",strat:"/strategies/",test:"/practice-tests/",mock:"/mock-tests/",results:"/practice-tests/results/",calculator:"/calculator/"};
+const PATH={home:"/",intro:"/sat-guide/",study:"/study/",plan:"/study/plan/",strat:"/strategies/",test:"/practice-tests/",lin:"/practice-tests/non-adaptive/",ada:"/practice-tests/adaptive/",mock:"/mock-tests/",results:"/practice-tests/results/",calculator:"/calculator/"};
 const AREA_SLUG={craft:"craft-and-structure",info:"information-and-ideas",conv:"standard-english-conventions",expr:"expression-of-ideas",alg:"algebra",adv:"advanced-math",psda:"problem-solving-and-data-analysis",geo:"geometry-and-trigonometry"};
 function areaHref(id){ return "/study/"+AREA_SLUG[id]+"/"; }
 
@@ -533,7 +533,7 @@ function viewHome(){
     <div class="pcards">
       <a class="pcard c1 rise" style="--i:0" href="${PATH.intro}"><svg class="scribble" aria-hidden="true" viewBox="0 0 64 32" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M2 20c8-14 14-14 18 0s10 14 16 0 12-14 26-4"/></svg><span class="ico">${ICON.info}</span><span class="meta">5 minute read</span><h3>About the SAT</h3><p>What's on the test, how it's scored, and quick answers to common questions.</p><span class="go">Read it <i aria-hidden="true">→</i></span></a>
       <a class="pcard c2 rise" style="--i:1" href="${PATH.study}"><svg class="scribble" aria-hidden="true" viewBox="0 0 64 32" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M4 26l10-18 10 18M8 19h12M34 8v18M34 8h10a5 5 0 010 9H34h12a5 5 0 010 9H34"/></svg><span class="ico">${ICON.book}</span><span class="meta">8 areas · 30 skills</span><h3>Study</h3><p>Every skill on the test, area by area, with practice questions and explanations.</p><span class="go">Start studying <i aria-hidden="true">→</i></span></a>
-      <a class="pcard c3 rise" style="--i:2" href="${PATH.test}"><svg class="scribble" aria-hidden="true" viewBox="0 0 64 32" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M6 16l8 8L30 6M40 22h20M40 12h14"/></svg><span class="ico">${ICON.clock}</span><span class="meta">Full length · timed</span><h3>Practice tests</h3><p>Full-length tests timed like the SAT, with a built-in calculator and a score report.</p><span class="go">See all tests <i aria-hidden="true">→</i></span></a>
+      <a class="pcard c3 rise" style="--i:2" href="${PATH.test}"><svg class="scribble" aria-hidden="true" viewBox="0 0 64 32" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M6 16l8 8L30 6M40 22h20M40 12h14"/></svg><span class="ico">${ICON.clock}</span><span class="meta">${TEST_COUNTS().all} tests · timed</span><h3>Practice tests</h3><p>Full-length tests timed like the SAT, with a score report, plus 30-minute mini tests.</p><span class="go">See all tests <i aria-hidden="true">→</i></span></a>
     </div>
   </section>
   <p class="note" style="margin-top:-28px">Plus <a href="${PATH.mock}">mini mock tests</a> for 30-minute revision, and <a href="${PATH.strat}">strategy guides</a> on pacing, using Desmos, and how the adaptive SAT works.</p>
@@ -546,11 +546,12 @@ function testCards(){
   // Home shows the next test of each kind (one in progress first, then the first not taken), then a link to all tests.
   const next=adaptive=>{ const ts=FULL_TESTS.filter(t=>!!t.adaptive===adaptive);
     return ts.find(t=>testStatus(t.id).k==="progress")||ts.find(t=>testStatus(t.id).k==="avail")||ts[0]; };
-  const nA=FULL_TESTS.filter(t=>t.adaptive).length, nL=FULL_TESTS.length-nA;
+  const C=TEST_COUNTS();
   const card=(t,i)=>{ const st=testStatus(t.id); const go=st.k==="progress"?"Resume":st.k==="retake"?"Retake":"Start";
     return `<a class="tcard ${t.adaptive?"c4":"c1"} rise" style="--i:${i}" href="${PATH.test}?start=${t.id}" aria-label="${go} ${t.name}"><span class="ttags"><span class="tag">${t.adaptive?"Adaptive":"Non-adaptive"}</span>${st.k==="avail"?"":BADGE[st.k]}</span><h3><span class="hl">Test ${testNum(t)}</span></h3>${levelTag(t)}${st.best?scoreStamp(st.best):""}<span class="tgo-link">${go} <i aria-hidden="true">→</i></span></a>`; };
-  return `<p class="note" style="margin-top:-6px">Every test: 98 questions, 2 h 14 min, with a score report.</p><div class="tlist">${card(next(false),0)}${card(next(true),1)}
-    <a class="tcard tall rise" style="--i:2" href="${PATH.test}"><h3><span class="hl">See all ${FULL_TESTS.length} tests</span></h3><p>${nL} non-adaptive · ${nA} adaptive</p><span class="tgo-link">All practice tests <i aria-hidden="true">→</i></span></a>
+  return `<p class="tcounts" style="margin-top:-6px"><b>${C.all} free tests:</b> <a href="${PATH.lin}">${C.lin} non-adaptive</a> · <a href="${PATH.ada}">${C.ada} adaptive</a> · <a href="${PATH.mock}">${C.mini} mini</a></p>
+    <p class="note">Every full-length test: 98 questions, 2 h 14 min, with a score report.</p><div class="tlist">${card(next(false),0)}${card(next(true),1)}
+    <a class="tcard tall rise" style="--i:2" href="${PATH.test}"><h3><span class="hl">See all ${C.all} tests</span></h3><p>${C.lin} non-adaptive · ${C.ada} adaptive · ${C.mini} mini</p><span class="tgo-link">All practice tests <i aria-hidden="true">→</i></span></a>
     </div>
     <p class="note" style="margin-top:10px">Only have 30 minutes? Try one of ${MINI_TESTS.length} <a href="${PATH.mock}">mini mock tests</a>: 22 questions at an easy, medium or hard level.</p>`;
 }
@@ -803,6 +804,13 @@ const MINI_TESTS = [["easy",5],["medium",5],["hard",2]].flatMap(([lv,n])=>Array.
   return {id:`mini-${lv}-${i+1}`, name:`${L} Mini Test ${i+1}`, file:`/tests/mini/mini-${lv}-${i+1}.json`, mini:true, level:lv}; }));
 const testMeta=id=>FULL_TESTS.find(t=>t.id===id)||MINI_TESTS.find(t=>t.id===id);
 const isMini=id=>!!MINI_TESTS.find(t=>t.id===id);
+// Each kind of test has its own page; the practice tests page shows a few of each.
+const testPage=t=>t.mini?PATH.mock:t.adaptive?PATH.ada:PATH.lin;
+const TEST_COUNTS=()=>{ const a=FULL_TESTS.filter(t=>t.adaptive).length; return {all:FULL_TESTS.length+MINI_TESTS.length, lin:FULL_TESTS.length-a, ada:a, mini:MINI_TESTS.length}; };
+// Minis in level order Easy 1, Medium 1, Hard 1, Easy 2, ... so the practice tests page shows a mix of levels.
+const MINI_MIX=()=>{ const by=MINI_LEVELS.map(([lv])=>MINI_TESTS.filter(t=>t.level===lv)), out=[]; for(let i=0;i<Math.max(...by.map(b=>b.length));i++) by.forEach(b=>b[i]&&out.push(b[i])); return out; };
+// The tests a visitor sees first: one in progress, then ones not taken yet, then ones already taken.
+const pickTests=(ts,n)=>{ const k=t=>testStatus(t.id).k; return ["progress","avail","retake"].flatMap(x=>ts.filter(t=>k(t)===x)).slice(0,n); };
 const ROUTE_AT = 0.6;   // share of Module 1 answered correctly that moves a student to the harder Module 2
 const DOMAIN_ID = {"Information and Ideas":"info","Craft and Structure":"craft","Standard English Conventions":"conv","Expression of Ideas":"expr",
   "Algebra":"alg","Advanced Math":"adv","Problem-Solving and Data Analysis":"psda","Geometry and Trigonometry":"geo"};
@@ -969,7 +977,8 @@ function tally(t){
 
 /* ---- test home ---- */
 function viewTestIntro(){
-  const mini=document.body.dataset.page==="mock", LIST=mini?MINI_TESTS:FULL_TESTS;
+  const pg=document.body.dataset.page, mini=pg==="mock", hub=pg==="test", kind=pg==="test-adaptive"?true:pg==="test-linear"?false:null;
+  const LIST=mini?MINI_TESTS:kind===null?FULL_TESTS.concat(MINI_TESTS):FULL_TESTS.filter(t=>!!t.adaptive===kind), C=TEST_COUNTS();
   setNav("test"); clearInterval(tick); if(T&&T.phase!=="done") saveT();
   if(!T){ const saved=store.get("attempt",null); if(saved&&saved.phase!=="done") T=saved; }
   const hist=histList();
@@ -981,7 +990,7 @@ function viewTestIntro(){
     return `<article class="tcard tmini ${t.adaptive?"c4":"c1"} rise" style="--i:${i}" id="t-${t.id}">
       <svg class="scribble" aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">${DOODLE[(+n-1)%DOODLE.length]}</svg>
       ${statusTag(t.id)}
-      <h3><span class="hl">${t.mini?"Mini Test":"Test"} ${n}</span><span class="sr"> (${t.mini?t.level:t.adaptive?"adaptive":"non-adaptive"})</span></h3>
+      <h3><span class="hl">${t.mini?(hub?t.name.replace(" Test",""):"Mini Test "+n):"Test "+n}</span><span class="sr"> (${t.mini?t.level:t.adaptive?"adaptive":"non-adaptive"})</span></h3>
       ${t.mini?miniLevelTag(t.level):levelTag(t)}
       ${mine?`<p class="tprog">${tmodName(T.mi)}, question ${T.qi+1}</p>`:b?scoreStamp(b):""}
       <div class="tgo">${mine
@@ -989,24 +998,34 @@ function viewTestIntro(){
         : `<button class="btn pencil sm" data-start="${t.id}" aria-label="${b?"Retake":"Start"} ${t.name}">${b?"Retake":"Start"}</button>`}</div>
       <div class="confirm" data-ask="${t.id}" hidden><p>${mine?"Start over? Your answers in the test you started will be cleared.":inProgress?`You have ${tname(T.tid)} in progress. Starting this test will clear it.`:""}</p><div class="row"><button class="btn sm" data-yes="${t.id}">${mine?"Yes, start over":"Yes, start"}</button><button class="btn ghost sm" data-no="${t.id}">${mine?"Keep my progress":"Cancel"}</button></div></div>
     </article>`; };
-  const group=(adaptive,id,title,intro)=>{ const ts=FULL_TESTS.filter(t=>!!t.adaptive===adaptive);
+  const avail=n=>`<b>${n} available</b>`;
+  // A "More tests" card that opens the page with every test of that kind.
+  const more=(href,what)=>`<a class="tcard tmore tmore-go" href="${href}"><span class="btn pencil sm">More tests <i aria-hidden="true">→</i></span><span>See all ${what}</span></a>`;
+  const group=(adaptive,id,title,intro,few)=>{ const all=FULL_TESTS.filter(t=>!!t.adaptive===adaptive), ts=few?pickTests(all,4):all;
     return `<section class="stack tgroup" style="gap:12px" aria-labelledby="${id}">
-      <div class="tg-head"><h2 id="${id}">${title}</h2><span class="tg-count">${ts.length} ${ts.length===1?"test":"tests"} · 98 questions · 2 h 14 min each</span></div>
+      <div class="tg-head"><h2 id="${id}">${few?`<a href="${adaptive?PATH.ada:PATH.lin}">${title}</a>`:title}</h2><span class="tg-count">${avail(all.length)} · 98 questions · 2 h 14 min each</span></div>
       <p class="note" style="max-width:68ch">${intro}</p>
-      <div class="tgrid">${ts.map(card).join("")}<div class="tcard tmore" aria-hidden="true"><span>More tests on the way</span></div></div>
+      <div class="tgrid${few?" few":""}">${ts.map(card).join("")}${few?more(adaptive?PATH.ada:PATH.lin,`${all.length} ${adaptive?"adaptive":"non-adaptive"} tests`):`<div class="tcard tmore" aria-hidden="true"><span>More tests on the way</span></div>`}</div>
     </section>`; };
+  const minigroup=()=>`<section class="stack tgroup" style="gap:12px" aria-labelledby="sec-mini">
+      <div class="tg-head"><h2 id="sec-mini"><a href="${PATH.mock}">Mini tests</a></h2><span class="tg-count">${avail(C.mini)} · 22 questions · 30 min each</span></div>
+      <p class="note" style="max-width:68ch">Short timed sets for quick revision, at easy, medium and hard levels. You get your number right and the skills to review, not a 400–1600 score.</p>
+      <div class="tgrid few">${pickTests(MINI_MIX(),4).map(card).join("")}${more(PATH.mock,`${C.mini} mini tests`)}</div>
+    </section>`;
   const mgroup=([lv,L,intro])=>{ const ts=MINI_TESTS.filter(t=>t.level===lv);
     return `<section class="stack tgroup" style="gap:12px" aria-labelledby="sec-${lv}">
-      <div class="tg-head"><h2 id="sec-${lv}">${L}</h2><span class="tg-count">${ts.length} ${ts.length===1?"test":"tests"} · 22 questions · 30 min each</span></div>
+      <div class="tg-head"><h2 id="sec-${lv}">${L}</h2><span class="tg-count">${avail(ts.length)} · 22 questions · 30 min each</span></div>
       <p class="note" style="max-width:68ch">${intro}</p>
       <div class="tgrid">${ts.map(card).join("")}</div>
     </section>`; };
   const mh=miniHist(), other=inProgress&&!LIST.some(t=>t.id===T.tid);
+  const otherNote=()=>{ const t=testMeta(T.tid); return `<p class="panel">You have ${tname(T.tid)} in progress. <a href="${t?testPage(t):PATH.test}">Go to ${t&&t.mini?"mini tests":t&&t.adaptive?"adaptive tests":"non-adaptive tests"}</a> to resume it.</p>`; };
   if(mini){ app.innerHTML = `<div class="stack">
     <span class="eyebrow">Mock tests</span><h1>Mini mock tests</h1>
     <p class="lead">Short timed sets for quick revision: 12 Reading and Writing questions, then 10 Math questions, in about 30 minutes.</p>
+    <p class="tcounts"><b>${C.mini} mini tests:</b> ${MINI_LEVELS.map(([lv,L])=>`${MINI_TESTS.filter(t=>t.level===lv).length} ${L.toLowerCase()}`).join(" · ")}</p>
     <p class="note" style="max-width:70ch">Each mini test covers all eight SAT skill areas, keeps the real test's time per question and explains every answer. You get your number right and the skills to review, not a 400–1600 score: 22 questions are too few for an honest estimate. For a score, take a <a href="${PATH.test}">full-length practice test</a>.</p>
-    ${other?`<p class="panel">You have ${tname(T.tid)} in progress. <a href="${PATH.test}">Go to practice tests</a> to resume it.</p>`:""}
+    ${other?otherNote():""}
     ${MINI_LEVELS.map(mgroup).join("")}
     <section class="panel nb stack" style="gap:12px" aria-labelledby="mplan-h">
       <h2 id="mplan-h" class="h3">How a mini test works</h2>
@@ -1021,12 +1040,16 @@ function viewTestIntro(){
     ${footer()}</div>`; }
   else {
   app.innerHTML = `<div class="stack">
-    <span class="eyebrow">Practice tests</span><h1>Full-length practice tests</h1>
-    <p class="lead">Timed like the digital SAT, with an estimated score and an explanation for every question.</p>
-    <p class="note">Before your first timed test, read the <a href="/strategies/pacing/">pacing guide</a> and <a href="/strategies/adaptive-sat/">how the adaptive SAT works</a>. Short on time? Try a 30-minute <a href="${PATH.mock}">mini mock test</a>.</p>
-    ${other?`<p class="panel">You have ${tname(T.tid)} in progress. <a href="${PATH.mock}">Go to mini mock tests</a> to resume it.</p>`:""}
-    ${group(false,"sec-linear","Non-adaptive tests","Everyone gets the same mix of easy, medium and hard questions. A good place to get your first score.")}
-    ${group(true,"sec-adaptive","Adaptive tests","Like the real SAT: Module 2 gets easier or harder depending on how you did in Module 1.")}
+    ${hub?`<span class="eyebrow">Practice tests</span><h1>Free SAT practice tests</h1>
+    <p class="lead">Full-length tests timed like the digital SAT, with an estimated score, plus short mini tests for quick revision. Every question is explained.</p>
+    <p class="tcounts"><b>${C.all} free tests:</b> <a href="${PATH.lin}">${C.lin} non-adaptive</a> · <a href="${PATH.ada}">${C.ada} adaptive</a> · <a href="${PATH.mock}">${C.mini} mini</a></p>`
+    :`<span class="eyebrow"><a href="${PATH.test}">Practice tests</a></span><h1>${kind?"Adaptive":"Non-adaptive"} practice tests</h1>
+    <p class="lead">${kind?"Full-length tests that adapt like the real SAT, with an estimated score and an explanation for every question.":"Full-length tests where everyone gets the same questions, with an estimated score and an explanation for every question."}</p>`}
+    <p class="note">Before your first timed test, read the <a href="/strategies/pacing/">pacing guide</a> and <a href="/strategies/adaptive-sat/">how the adaptive SAT works</a>.${hub?"":` Also try the <a href="${kind?PATH.lin:PATH.ada}">${kind?"non-adaptive":"adaptive"} tests</a> or a 30-minute <a href="${PATH.mock}">mini test</a>.`}</p>
+    ${other?otherNote():""}
+    ${kind!==true?group(false,"sec-linear","Non-adaptive tests","Everyone gets the same mix of easy, medium and hard questions. A good place to get your first score.",hub):""}
+    ${kind!==false?group(true,"sec-adaptive","Adaptive tests","Like the real SAT: Module 2 gets easier or harder depending on how you did in Module 1.",hub):""}
+    ${hub?minigroup():""}
     <section class="panel nb stack" style="gap:12px" aria-labelledby="plan-h">
       <h2 id="plan-h" class="h3">Every test has the same plan</h2>
       ${dayStrip()}
@@ -1547,10 +1570,11 @@ function view404(){
 function route(){
   if(followLegacy()) return;
   const pg=document.body.dataset.page||"home";
-  if(pg!=="test"&&pg!=="mock"){ clearInterval(tick); if(T&&T.phase!=="done") saveT(); }
+  const testPg=["test","test-linear","test-adaptive","mock"].includes(pg);
+  if(!testPg){ clearInterval(tick); if(T&&T.phase!=="done") saveT(); }
   if(pg==="study") viewStudy();
   else if(pg.startsWith("topic-")) viewTopic(pg.slice(6));
-  else if(pg==="test"||pg==="mock") viewTestIntro();
+  else if(testPg) viewTestIntro();
   else if(pg==="results") viewResults();
   else if(pg==="plan"){ viewPlan(); backfillHist().then(ch=>{ if(ch) viewPlan(); }); }
   else if(pg==="calculator") viewCalculator();
