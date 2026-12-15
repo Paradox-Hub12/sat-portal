@@ -70,17 +70,17 @@
      "type": "mc",
      "domain": "Information and Ideas",
      "skill": "Command of Evidence: Textual",
-     "passage": "Beekeepers have observed that honeybee colonies kept near diverse wildflower strips often survive winter at higher rates than colonies foraging exclusively on single-crop fields. Entomologists hypothesize that mixed pollen diets strengthen bee immunity against parasites by supplying a wider balance of essential amino acids. A competing hypothesis proposes that wildflower strips help primarily because they bloom later into autumn, giving bees extra weeks to store total calories before frost regardless of pollen variety.",
-     "prompt": "Which finding, if true, would most directly support the entomologists’ hypothesis over the competing hypothesis?",
+     "passage": "A long-standing hypothesis holds that warning coloration in toxic frogs could not have evolved gradually. A slightly brighter frog in a population of camouflaged frogs would be easier for predators to spot, and it would likely be eaten before predators learned that bright color signals poison. Biologist Hannah Kang proposes an exception. In species whose young stay clustered near toxic adults, she argues, predators that have learned to avoid the adults may also avoid any bright young frogs nearby, so a conspicuous color could benefit its bearer right away.",
+     "prompt": "Which finding, if true, would most directly support Kang’s proposal?",
      "choices": {
-      "A": "Wildflower strips planted beside commercial orchards continued producing nectar three weeks after nearby fruit trees finished blooming.",
-      "B": "Colonies fed equal calories over the same span resisted parasites best on five-species pollen.",
-      "C": "Colonies near wildflower strips stored more total honey before frost than colonies near single-crop fields did.",
-      "D": "Early autumn temperatures dropping below freezing reduce daily foraging hours available to honeybee colonies in northern climates."
+      "A": "Brightly colored frog species are more common in dense rainforest canopies than in the open grasslands bordering them.",
+      "B": "Bright clay frog models were attacked less than dull ones when placed among toxic adults but more than dull ones when placed alone.",
+      "C": "Birds that tasted a single toxic bright beetle avoided bright beetles afterward, regardless of whether the beetles lived in groups.",
+      "D": "Snakes that hunt frogs at night rely mainly on heat sensing, not color vision, when they search for prey along streams."
      },
      "answer": "B",
-     "explanation": "Choice B is the best answer. Because the colonies received equal calories over the same span, extra time to store calories is ruled out, and the fact that they still resisted parasites best on five-species pollen points specifically to pollen diversity strengthening immunity. Choice D is incorrect. Freezing temperatures shortening foraging hours concerns time available to gather food, which relates to the competing calorie hypothesis and says nothing about pollen diversity or immunity. Choice A is incorrect. Wildflower strips blooming weeks later would, if anything, support the competing hypothesis about extra time to store calories, not the pollen-diversity explanation. Choice C is incorrect. More stored honey supports the calorie explanation, not the pollen-variety explanation.",
-     "difficulty": "medium"
+     "explanation": "Choice B is the best answer. Kang claims that bright coloring helps a frog right away only when the frog is near toxic adults that predators already avoid. If bright models were attacked more than dull ones when alone but less than dull ones when grouped with toxic adults, that is exactly the pattern her proposal predicts. Choice A is incorrect. Where bright species live says nothing about whether being near toxic adults protects bright young frogs. Choice C is incorrect. It shows that birds learn to avoid bright prey, but because grouping made no difference, it does not support Kang’s point about clustering. Choice D is incorrect. If these predators ignore color, the finding cannot show that bright color protects frogs near toxic adults.",
+     "difficulty": "hard"
     },
     {
      "id": "rw-05",
@@ -308,17 +308,16 @@
      "type": "mc",
      "domain": "Geometry and Trigonometry",
      "skill": "Circles",
-     "prompt": "A circular stencil has radius 9 units. Its unshaded sector has central angle 80°, as shown. What is the area of the shaded part, in square units?",
+     "prompt": "In the <i>xy</i>-plane, the vertex of the parabola <i>y</i> = 2(<i>x</i> − 3)<sup>2</sup> − 8 is the center of a circle. The circle passes through both <i>x</i>-intercepts of the parabola. What is the square of the radius of the circle?",
      "choices": {
-      "A": "36π",
-      "B": "63π",
-      "C": "18π",
-      "D": "81π"
+      "A": "64",
+      "B": "68",
+      "C": "4",
+      "D": "16"
      },
      "answer": "B",
-     "figure": "<svg role=\"img\" aria-label=\"Circle radius 9; unshaded sector central angle 80 degrees.\" viewBox=\"0 0 500 310\" style=\"max-width:460px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit;font-size:16px;fill:currentColor\"><circle cx=\"250\" cy=\"150\" r=\"110\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M 250,150 L 360,150 A 110,110 0 1 1 269.10129954336236,41.671147168657114 Z\" fill=\"currentColor\" fill-opacity=\".18\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M 250,150 L 360,150 A 110,110 0 0 0 269.10129954336236,41.671147168657114 Z\" fill=\"none\" stroke=\"currentColor\"/><text x=\"286\" y=\"125\" text-anchor=\"middle\" >80°</text><text x=\"305\" y=\"169\" text-anchor=\"middle\" >9</text><text x=\"250\" y=\"290\" text-anchor=\"middle\" >Figure not drawn to scale</text></svg>",
-     "explanation": "Choice B is correct. The shaded angle is 280 degrees, so its area is (280/360)·81π. Choice C reports the unshaded area. Choice D reports the full circle area. Choice A uses twice the unshaded area.",
-     "difficulty": "medium"
+     "explanation": "Choice B is correct. The vertex, and so the center of the circle, is (3, −8). The <i>x</i>-intercepts satisfy 2(<i>x</i> − 3)<sup>2</sup> = 8, so (<i>x</i> − 3)<sup>2</sup> = 4 and <i>x</i> = 1 or <i>x</i> = 5. The radius is the distance from (3, −8) to (5, 0), so <i>r</i><sup>2</sup> = (5 − 3)<sup>2</sup> + (0 − (−8))<sup>2</sup> = 4 + 64 = 68. Choice A is incorrect. It uses only the vertical distance, 8. Choice C is incorrect. It uses only the horizontal distance, 2. Choice D is incorrect. It is the square of the distance between the two <i>x</i>-intercepts.",
+     "difficulty": "hard"
     },
     {
      "id": "math-06",
