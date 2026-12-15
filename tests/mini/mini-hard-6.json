@@ -1,0 +1,376 @@
+{
+ "id": "mini-hard-6",
+ "title": "Hard Mini Test 6",
+ "mini": true,
+ "level": "hard",
+ "note": "All questions are original and were written for SAT Portal. Some passages describe hypothetical studies; data labeled hypothetical are invented for practice. Short stories and poems identified as written for this test are original.",
+ "modules": [
+  {
+   "section": "rw",
+   "module": 1,
+   "minutes": 14,
+   "questions": [
+    {
+     "id": "rw-01",
+     "number": 1,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Words in Context",
+     "passage": "Popular accounts often describe forests as linked by underground fungal networks through which trees share sugars and send one another warnings. In 2023, ecologists Justine Karst, Melanie Jones, and Jason Hoeksema reviewed the field studies behind such accounts and found that many of the most widely repeated claims rested on small experiments or had been cited in ways that went beyond what the studies showed. The reviewers did not deny that such networks exist; their objection was to claims that had outrun the evidence. Their own conclusion was accordingly ______: fungal links between trees have been documented in some forests, but whether those links move meaningful quantities of resources from one tree to another remains largely untested.",
+     "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+     "choices": {
+      "A": "circumspect",
+      "B": "equivocal",
+      "C": "conciliatory",
+      "D": "perfunctory"
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer. The reviewers \"did not deny that such networks exist\" and objected only to claims that had \"outrun the evidence.\" Their conclusion grants what has been documented and declines to claim more, so it is \"circumspect,\" meaning careful not to go beyond what is known. Choice B is incorrect because \"equivocal\" means ambiguous or noncommittal, but the conclusion states clearly what has and has not been shown. Choice C is incorrect because \"conciliatory\" means intended to make peace with an opponent; acknowledging that networks exist is a matter of evidence, not an attempt to placate the authors of popular accounts. Choice D is incorrect because \"perfunctory\" means done without care or effort, which contradicts a conclusion reached by reviewing the field studies."
+    },
+    {
+     "id": "rw-02",
+     "number": 2,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Text Structure and Purpose",
+     "passage": "The following text is from a short story written for this test. Inés is reading letters her late mother wrote in Portuguese, a language Inés understood as a child but has not spoken in many years.\n\nAt first she read with the dictionary open beside her, stopping at every third word. By the second week she had stopped reaching for it. The words did not come back one at a time, as she had expected, like items found in a drawer. They came back in her mother's voice, already attached to the kitchen where she had first heard them, so that <i>saudade</i> arrived with the smell of coffee on the stove and <i>depressa</i> with a hand tugging her coat closed at the door. She understood now that she had never learned these words at all. She had been given them, and they had waited.",
+     "prompt": "Which choice best states the main purpose of the text?",
+     "choices": {
+      "A": "To show how a character comes to rely on a dictionary as she works through letters written in a language she no longer speaks",
+      "B": "To contrast a character's fluency in a language as a child with her inability, as an adult, to understand letters written in that language",
+      "C": "To describe a character's frustration that the words of a language she once knew are returning far more slowly than she had hoped",
+      "D": "To portray a character's realization that her knowledge of a language is bound up with memories of the person from whom she acquired it"
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer. The text shows the words returning \"in her mother's voice,\" each tied to a scene from childhood (coffee on the stove, a hand closing her coat), and ends with Inés's realization that she \"had been given\" the words. Its main purpose is to portray her recognition that the language is inseparable from her memories of her mother. Choice A is incorrect because the text says Inés \"stopped reaching for\" the dictionary, so the story moves away from her reliance on it. Choice B is incorrect because Inés does come to understand the letters; the text does not show an inability to understand them. Choice C is incorrect because the words return within two weeks and the passage expresses no frustration; it focuses on how the words return, not on their pace."
+    },
+    {
+     "id": "rw-03",
+     "number": 3,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Cross-Text Connections",
+     "passage": "Text 1\nSome historians argue that the seventeenth-century Dutch painter Johannes Vermeer worked with the aid of a camera obscura, a darkened box in which a lens projects an image of a scene onto a surface. They point to optical effects in his paintings, such as soft, glowing highlights on metal and bread and blurred objects near the viewer, which a painter would be unlikely to record, they argue, unless he had seen them in a projected image.\n\nText 2\nArt historian Lotte Brink notes that the effects attributed to the camera obscura in Vermeer's work also appear, if less consistently, in paintings by contemporaries for whom there is no evidence of optical aids. Careful observation and studio conventions for rendering reflected light, she argues, could produce them. Brink does not claim that Vermeer never used a lens, but she cautions that the paintings alone cannot settle the question.",
+     "prompt": "Based on the texts, how would Brink (Text 2) most likely respond to the historians' argument in Text 1?",
+     "choices": {
+      "A": "She would argue that the optical effects in Vermeer's paintings are too inconsistent to have been recorded from a projected image.",
+      "B": "She would claim that Vermeer deliberately avoided optical aids in order to distinguish his paintings from those of his contemporaries.",
+      "C": "She would agree that the effects show Vermeer used a camera obscura but argue that his contemporaries used one as well.",
+      "D": "She would contend that the effects the historians cite do not require a camera obscura and so cannot show that Vermeer used one."
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer. Text 1's historians argue that Vermeer's optical effects are unlikely unless he saw them in a projected image. Brink points out that similar effects appear in works by painters with no known optical aids and could come from observation and studio conventions. She would therefore say that the effects do not require a camera obscura and cannot settle whether Vermeer used one. Choice A is incorrect because Brink describes the contemporaries' effects, not Vermeer's, as less consistent, and she does not argue that the effects are too inconsistent to come from a projection. Choice B is incorrect because Brink explicitly \"does not claim that Vermeer never used a lens.\" Choice C is incorrect because Brink says there is no evidence that those contemporaries used optical aids, and she does not agree that the effects prove Vermeer used one."
+    },
+    {
+     "id": "rw-04",
+     "number": 4,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Central Ideas and Details",
+     "passage": "Studies of community life in the United States have often measured how connected people are to their neighbors by counting memberships in formal groups such as parent-teacher associations, fraternal lodges, and bowling leagues, and these counts declined sharply over the late twentieth century. Sociologist Marisol Vega argues that such measures may overstate the decline. In her fieldwork in several working-class neighborhoods, residents regularly watched one another's children, lent tools, and gathered on porches and sidewalks, ties that never appear on a membership roll. Vega does not dispute that formal groups lost members, but she suggests that part of what looks like a withdrawal from community life may be a shift toward forms of connection that the standard measures were never designed to capture.",
+     "prompt": "Which choice best states the main idea of the text?",
+     "choices": {
+      "A": "Vega argues that common measures misrepresent community life because informal ties have largely replaced formal groups in American neighborhoods.",
+      "B": "Vega contends that earlier studies overstated how sharply membership in formal groups declined over the late twentieth century.",
+      "C": "Vega suggests that an apparent decline in community ties may partly reflect which kinds of connection the common measures count.",
+      "D": "Vega claims that informal ties between neighbors are too varied to be measured reliably and so should be left out of studies of community life."
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer. Vega accepts that formal groups lost members but argues that measures based on memberships miss informal ties such as watching children and lending tools, so \"part of what looks like a withdrawal from community life may be a shift\" toward connections the measures do not capture. Choice A is incorrect because it is too strong: Vega suggests that only \"part\" of the apparent decline may reflect a shift, and her fieldwork covers several neighborhoods, not American neighborhoods in general. Choice B is incorrect because Vega \"does not dispute that formal groups lost members\"; what she says may be overstated is the decline in community ties, not the decline in memberships. Choice D is incorrect because Vega's point is that the standard measures miss informal ties, not that such ties should be excluded from study."
+    },
+    {
+     "id": "rw-05",
+     "number": 5,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Command of Evidence: Textual",
+     "passage": "In autumn, the leaves of some trees turn red as they produce new pigments called anthocyanins, while those of others simply turn yellow as green chlorophyll breaks down. Producing anthocyanins costs the tree energy at a time when it is preparing to drop its leaves. Biologist Ilse Moreau hypothesizes that in a certain maple species, red coloration serves as an honest signal to aphids, which lay their eggs on trees in autumn: the energy a tree spends on red pigment, she proposes, is affordable only to trees that are also well supplied with chemical defenses against aphids.",
+     "prompt": "Which finding, if true, would most directly support Moreau's hypothesis?",
+     "choices": {
+      "A": "In laboratory tests, anthocyanins in maple leaves protected the leaves from damage by strong sunlight during the weeks before they fell.",
+      "B": "Red-leaved trees of the species had higher concentrations of compounds harmful to aphids than did yellow-leaved trees of the same species.",
+      "C": "Aphids were found in greater numbers on maple trees of the species in early autumn than in late summer.",
+      "D": "Yellow-leaved trees of the species dropped their leaves an average of four days earlier in autumn than red-leaved trees did."
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer. Moreau proposes that red color is an honest signal: only trees well supplied with chemical defenses against aphids can afford it. A finding that red-leaved trees contain more compounds harmful to aphids than yellow-leaved trees of the same species would show that red color goes along with stronger defenses, as the hypothesis predicts. Choice A is incorrect because it offers a different function for anthocyanins, protection from sunlight, and says nothing about defenses against aphids. Choice C is incorrect because a seasonal change in aphid numbers does not show any link between leaf color and a tree's defenses. Choice D is incorrect because a difference in when leaves fall says nothing about whether red trees are better defended against aphids."
+    },
+    {
+     "id": "rw-06",
+     "number": 6,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Inferences",
+     "passage": "Seventeenth-century Dutch flower paintings often show, in a single vase, roses, irises, snowdrops, lilies, and other flowers that bloom at different times of year, all at the peak of freshness. The same individual blossom, recognizable by the exact pattern of its petals, sometimes appears in several paintings by the same artist made years apart. Art historians have also found that painters in this tradition kept albums of carefully drawn and painted studies of single flowers. Taken together, these observations suggest that such paintings ______",
+     "prompt": "Which choice most logically completes the text?",
+     "choices": {
+      "A": "were usually painted over several seasons, with the artist adding each flower to the canvas when it bloomed in his own garden.",
+      "B": "were copied from earlier paintings, since the artists rarely had access to the flowers they depicted.",
+      "C": "were valued mainly as scientific records of the flowers that grew in the Netherlands in the seventeenth century.",
+      "D": "were assembled from studies made at different times rather than painted from a single arrangement of flowers."
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer. Flowers that bloom at different times could not all be fresh in one vase at once; the same blossom recurs in paintings made years apart; and painters kept albums of single-flower studies. Together these point to paintings composed from separate studies rather than from a real bouquet. Choice A is incorrect because the same blossom appearing in paintings made years apart is better explained by reusing a study than by painting each flower as it bloomed, and the text never mentions the artists' gardens. Choice B is incorrect because the albums contain the painters' own studies of flowers, which suggests they did have access to the flowers; the text gives no evidence of copying from earlier paintings. Choice C is incorrect because nothing in the text addresses how the paintings were valued or suggests they served as scientific records."
+    },
+    {
+     "id": "rw-07",
+     "number": 7,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Boundaries",
+     "passage": "In 2016 the conservators of a regional fashion museum faced an unusual problem with a 1920s evening gown in their ______ lining, made from one of the earliest synthetic fabrics, had begun to shrink, crack, and give off a sharp smell of vinegar, a sign that the material was breaking down.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "collection its",
+      "B": "collection, its",
+      "C": "collection: its",
+      "D": "collection, being its"
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer. The first part of the sentence (\"In 2016 the conservators ... in their collection\") is an independent clause, and what follows explains what the \"unusual problem\" was. A colon correctly introduces such an explanation. Choice A is incorrect because it joins the two independent clauses with no punctuation, creating a run-on sentence. Choice B is incorrect because it joins two independent clauses with only a comma, creating a comma splice. Choice D is incorrect because \"being its lining ... had begun\" is not grammatical: \"being\" turns the second part into a phrase but leaves the verb \"had begun\" with no proper clause to belong to."
+    },
+    {
+     "id": "rw-08",
+     "number": 8,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Boundaries",
+     "passage": "Labor historian Ruth Abernathy spent six years recording interviews with former textile workers in the Carolina Piedmont before writing anything for publication. Her first ______ drew on more than two hundred of those interviews to reconstruct daily life in a single mill town during the 1920s.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "book <i>The Long Shift</i>,",
+      "B": "book, <i>The Long Shift</i>,",
+      "C": "book, <i>The Long Shift</i>",
+      "D": "book <i>The Long Shift</i>"
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer. Abernathy can have only one first book, so its title adds information that is not needed to identify which book is meant. Such a nonrestrictive appositive must be set off with a pair of commas, one before and one after the title. Choice A is incorrect because it uses only the closing comma, which separates the subject \"Her first book <i>The Long Shift</i>\" from its verb \"drew.\" Choice C is incorrect because it opens the appositive with a comma but does not close it before the verb \"drew.\" Choice D is incorrect because it treats the title as restrictive, as if it were needed to tell this first book apart from other first books, but a person has only one first book."
+    },
+    {
+     "id": "rw-09",
+     "number": 9,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Form, Structure, and Sense",
+     "passage": "A small fragment of papyrus, which scholars identified in 2014 among uncataloged material in a university library and which preserves parts of nineteen lines of a previously unknown Greek poem about a sea voyage, ______ now on display in the library's main reading room.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "being",
+      "B": "is",
+      "C": "to be",
+      "D": "having been"
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer. The subject \"A small fragment of papyrus\" is followed by two long relative clauses, each beginning with \"which.\" The sentence still needs a main verb, and the singular \"is\" supplies one that agrees with \"fragment.\" Choice A is incorrect because \"being\" is not a finite verb, so the sentence would have no main verb. Choice C is incorrect because \"to be\" is an infinitive and cannot serve as the main verb. Choice D is incorrect because \"having been\" is a participle and also leaves the sentence without a main verb."
+    },
+    {
+     "id": "rw-10",
+     "number": 10,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Form, Structure, and Sense",
+     "passage": "Before she took up painting full time, Aurélie Brissette worked for a decade as a surveyor in northern Quebec, mapping rivers and portage routes for the provincial government. Trained to record the angle of every slope and the course of every bend, ______ with a precision that her critics sometimes mistook for coldness.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "Brissette rendered the shapes of the northern terrain in her landscapes",
+      "B": "the shapes of the northern terrain appear in Brissette's landscapes",
+      "C": "Brissette's landscapes render the shapes of the northern terrain",
+      "D": "there is in Brissette's landscapes a rendering of the northern terrain's shapes"
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer. The opening phrase \"Trained to record the angle of every slope and the course of every bend\" describes a person, Brissette. A modifier at the start of a sentence must be followed directly by the noun it describes, so the subject must be \"Brissette.\" Choice B is incorrect because the subject is \"the shapes of the northern terrain,\" which were not trained to record anything. Choice C is incorrect because the subject is \"Brissette's landscapes,\" which makes the paintings, not the painter, the ones that were trained. Choice D is incorrect because it begins with \"there is,\" leaving the opening phrase with no noun to describe."
+    },
+    {
+     "id": "rw-11",
+     "number": 11,
+     "type": "mc",
+     "domain": "Expression of Ideas",
+     "skill": "Transitions",
+     "passage": "In greenhouse experiments, bean plants whose roots had been colonized by a certain soil fungus grew faster than uncolonized plants when water was scarce, apparently because the fungus's threads drew water from soil the roots could not reach. ______ colonized plants grew more slowly than uncolonized ones when water was plentiful, suggesting that the fungus, which feeds on sugars the plant supplies, is worth its cost to the plant only under drought.",
+     "prompt": "Which choice completes the text with the most logical transition?",
+     "choices": {
+      "A": "Conversely,",
+      "B": "Therefore,",
+      "C": "Similarly,",
+      "D": "For instance,"
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer. The first sentence reports that colonized plants grew faster under scarce water; the second reports the opposite result under the opposite condition (slower growth when water was plentiful). \"Conversely\" signals this reversal. Choice B is incorrect because slower growth with plentiful water does not follow from faster growth with scarce water. Choice C is incorrect because \"Similarly\" introduces a parallel result, but slower growth is the reverse of faster growth. Choice D is incorrect because the second sentence is not an example of the first finding but a contrasting one."
+    },
+    {
+     "id": "rw-12",
+     "number": 12,
+     "type": "mc",
+     "domain": "Expression of Ideas",
+     "skill": "Rhetorical Synthesis",
+     "passage": "While researching a topic, a student has taken the following notes:\n• The theremin was invented by Russian physicist Léon Theremin around 1920.\n• It is played without being touched: the player moves their hands near two metal antennas to control pitch and volume.\n• The ondes Martenot was introduced in 1928 by French cellist Maurice Martenot.\n• It is played with a keyboard or by sliding a ring worn on the finger along a wire.\n• Both instruments produce their sound from electrical oscillators built with vacuum tubes.\n\nThe student wants to emphasize a similarity in how the two instruments produce sound while acknowledging a difference in how they are played.",
+     "prompt": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+     "choices": {
+      "A": "The theremin and the ondes Martenot both produce sound from vacuum-tube oscillators, and both were introduced within a decade of each other, around 1920 and in 1928.",
+      "B": "Unlike the theremin, which is played without being touched, the ondes Martenot is played with a keyboard or by sliding a ring along a wire.",
+      "C": "Though the theremin is played without being touched and the ondes Martenot with a keyboard or a ring on a wire, both instruments produce their sound from vacuum-tube oscillators.",
+      "D": "Both invented in the 1920s, the theremin and the ondes Martenot differ in how they are played: one without being touched, the other with a keyboard or a ring on a wire."
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer. It acknowledges the difference in how the instruments are played (without touch versus a keyboard or ring) and, in its main clause, emphasizes the similarity in how they produce sound (vacuum-tube oscillators). Choice A is incorrect because it gives two similarities and does not acknowledge any difference in how the instruments are played. Choice B is incorrect because it states only the difference in playing and never mentions how the instruments produce sound. Choice D is incorrect because the similarity it names is when the instruments were invented, not how they produce sound, and its emphasis falls on the difference."
+    }
+   ]
+  },
+  {
+   "section": "math",
+   "module": 1,
+   "minutes": 16,
+   "questions": [
+    {
+     "id": "math-01",
+     "number": 1,
+     "type": "spr",
+     "domain": "Algebra",
+     "skill": "Systems of two linear equations in two variables",
+     "prompt": "<i>x</i> + <i>y</i> = 7<br>3<i>x</i> − <i>ky</i> = 5<br>In the given system of equations, <i>k</i> is an integer constant. For some values of <i>k</i>, the system has a solution in which <i>x</i> is an integer and <i>y</i> is negative. What is the sum of all such values of <i>k</i>?",
+     "answer": [
+      "-46"
+     ],
+     "explanation": "The correct answer is −46. Substituting <i>x</i> = 7 − <i>y</i> into the second equation gives 21 − 3<i>y</i> − <i>ky</i> = 5, so (<i>k</i> + 3)<i>y</i> = 16 and <i>y</i> = 16/(<i>k</i> + 3) (if <i>k</i> = −3, there is no solution). Since <i>x</i> = 7 − <i>y</i>, <i>x</i> is an integer exactly when <i>y</i> is an integer. So <i>y</i> is a negative integer exactly when <i>k</i> + 3 is a negative divisor of 16: −1, −2, −4, −8, or −16. These give <i>k</i> = −4, −5, −7, −11, and −19, whose sum is −46."
+    },
+    {
+     "id": "math-02",
+     "number": 2,
+     "type": "spr",
+     "domain": "Algebra",
+     "skill": "Linear equations in two variables",
+     "prompt": "In the <i>xy</i>-plane, line ℓ passes through the point (2, 3) and has a negative slope. Line ℓ and the positive <i>x</i>- and <i>y</i>-axes form a triangle with an area of 12. What is the slope of line ℓ?",
+     "answer": [
+      "-3/2",
+      "-1.5"
+     ],
+     "explanation": "The correct answer is −3/2. Let the intercepts of ℓ be (<i>a</i>, 0) and (0, <i>b</i>), with <i>a</i> &gt; 0 and <i>b</i> &gt; 0. The triangle's area is <i>ab</i>/2 = 12, so <i>ab</i> = 24. The line's equation is <i>x</i>/<i>a</i> + <i>y</i>/<i>b</i> = 1, and (2, 3) is on it, so 2/<i>a</i> + 3/<i>b</i> = 1. Multiplying by <i>ab</i> gives 2<i>b</i> + 3<i>a</i> = 24. Substituting <i>b</i> = 24/<i>a</i> gives 48/<i>a</i> + 3<i>a</i> = 24, or <i>a</i><sup>2</sup> − 8<i>a</i> + 16 = 0, so <i>a</i> = 4 and <i>b</i> = 6. The slope is −<i>b</i>/<i>a</i> = −6/4 = −3/2, which may be entered as −3/2 or −1.5."
+    },
+    {
+     "id": "math-03",
+     "number": 3,
+     "type": "mc",
+     "domain": "Algebra",
+     "skill": "Linear inequalities in one or two variables",
+     "prompt": "<i>y</i> ≥ 2<i>x</i> + <i>c</i><br><i>y</i> ≤ −<i>x</i> + 7<br>In the given system of inequalities, <i>c</i> is a constant. What is the greatest value of <i>c</i> for which the system has at least one solution (<i>x</i>, <i>y</i>) with <i>x</i> ≥ 4?",
+     "choices": {
+      "A": "−1",
+      "B": "−5",
+      "C": "3",
+      "D": "5"
+     },
+     "answer": "B",
+     "explanation": "Choice B is correct. A solution with a given <i>x</i> exists exactly when 2<i>x</i> + <i>c</i> ≤ −<i>x</i> + 7, that is, when <i>c</i> ≤ 7 − 3<i>x</i>. For <i>x</i> ≥ 4, the greatest value of 7 − 3<i>x</i> is 7 − 3(4) = −5, at <i>x</i> = 4. So the system has a solution with <i>x</i> ≥ 4 when <i>c</i> ≤ −5, and the greatest such value is −5. Choice A is incorrect. This results from using 7 − 2<i>x</i> at <i>x</i> = 4, which ignores the −<i>x</i> in the second inequality. Choice C is incorrect. This is −<i>x</i> + 7 at <i>x</i> = 4, the greatest possible <i>y</i>-value there, not the greatest value of <i>c</i>. Choice D is incorrect. This results from rearranging the inequality incorrectly as <i>c</i> ≤ 3<i>x</i> − 7, which gives 5 at <i>x</i> = 4."
+    },
+    {
+     "id": "math-04",
+     "number": 4,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+     "prompt": "√<i>x</i> + √(<i>x</i> − 5) = 5<br>What value of <i>x</i> satisfies the given equation?",
+     "choices": {
+      "A": "3",
+      "B": "15",
+      "C": "9",
+      "D": "25"
+     },
+     "answer": "C",
+     "explanation": "Choice C is correct. Isolating a radical gives √(<i>x</i> − 5) = 5 − √<i>x</i>. Squaring both sides gives <i>x</i> − 5 = 25 − 10√<i>x</i> + <i>x</i>, so 10√<i>x</i> = 30, √<i>x</i> = 3, and <i>x</i> = 9. Check: √9 + √4 = 3 + 2 = 5. Choice A is incorrect. This is the value of √<i>x</i>, not <i>x</i>. Choice B is incorrect. This results from squaring each term separately, <i>x</i> + (<i>x</i> − 5) = 25, which is not a valid step. Choice D is incorrect. This is 5<sup>2</sup>; it does not satisfy the equation, since √25 + √20 is greater than 5."
+    },
+    {
+     "id": "math-05",
+     "number": 5,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear functions",
+     "prompt": "The function <i>f</i> is defined by <i>f</i>(<i>x</i>) = (<i>x</i> − 1)(<i>x</i> − 5). For how many integer values of <i>x</i> is <i>f</i>(<i>f</i>(<i>x</i>)) ≤ 0?",
+     "choices": {
+      "A": "2",
+      "B": "0",
+      "C": "4",
+      "D": "7"
+     },
+     "answer": "A",
+     "explanation": "Choice A is correct. Since <i>f</i>(<i>u</i>) ≤ 0 exactly when 1 ≤ <i>u</i> ≤ 5, <i>f</i>(<i>f</i>(<i>x</i>)) ≤ 0 exactly when 1 ≤ <i>f</i>(<i>x</i>) ≤ 5. Here <i>f</i>(<i>x</i>) = <i>x</i><sup>2</sup> − 6<i>x</i> + 5. The condition <i>f</i>(<i>x</i>) ≤ 5 means <i>x</i><sup>2</sup> − 6<i>x</i> ≤ 0, so 0 ≤ <i>x</i> ≤ 6. The condition <i>f</i>(<i>x</i>) ≥ 1 means <i>x</i><sup>2</sup> − 6<i>x</i> + 4 ≥ 0, so <i>x</i> ≤ 3 − √5 ≈ 0.76 or <i>x</i> ≥ 3 + √5 ≈ 5.24. Both hold for 0 ≤ <i>x</i> ≤ 0.76 or 5.24 ≤ <i>x</i> ≤ 6, which contain the integers 0 and 6 only. (Check: <i>f</i>(0) = <i>f</i>(6) = 5 and <i>f</i>(5) = 0.) Choice B is incorrect. This results from using a strict inequality, <i>f</i>(<i>f</i>(<i>x</i>)) &lt; 0, which no integer satisfies. Choice C is incorrect. This results from using <i>f</i>(<i>x</i>) ≥ 0 instead of <i>f</i>(<i>x</i>) ≥ 1, which also counts <i>x</i> = 1 and <i>x</i> = 5. Choice D is incorrect. This counts every integer from 0 to 6, using only the condition <i>f</i>(<i>x</i>) ≤ 5."
+    },
+    {
+     "id": "math-06",
+     "number": 6,
+     "type": "spr",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+     "prompt": "<i>x</i>/(<i>x</i> − 2) = <i>k</i>/(<i>x</i> − 2) + 3<br>In the given equation, <i>k</i> is a constant. If the equation has no solution, what is the value of <i>k</i>?",
+     "answer": [
+      "2"
+     ],
+     "explanation": "The correct answer is 2. Multiplying both sides by <i>x</i> − 2 gives <i>x</i> = <i>k</i> + 3(<i>x</i> − 2), so −2<i>x</i> = <i>k</i> − 6 and <i>x</i> = (6 − <i>k</i>)/2. This value solves the original equation unless it makes the denominator zero, that is, unless (6 − <i>k</i>)/2 = 2. That happens when <i>k</i> = 2, and then the only candidate, <i>x</i> = 2, is excluded, so the equation has no solution."
+    },
+    {
+     "id": "math-07",
+     "number": 7,
+     "type": "mc",
+     "domain": "Problem-Solving and Data Analysis",
+     "skill": "One-variable data: distributions and measures of center and spread",
+     "prompt": "A data set consists of 5 different positive integers. The mean of the data set is 10, and the median is 12. What is the least possible range of the data set?",
+     "choices": {
+      "A": "8",
+      "B": "12",
+      "C": "10",
+      "D": "9"
+     },
+     "answer": "D",
+     "explanation": "Choice D is correct. Write the values in order as <i>a</i> &lt; <i>b</i> &lt; 12 &lt; <i>d</i> &lt; <i>e</i>. Their sum is 5 × 10 = 50, so <i>a</i> + <i>b</i> + <i>d</i> + <i>e</i> = 38. The range is <i>e</i> − <i>a</i>. To make it small, <i>e</i> should be as small as possible and <i>a</i> as large as possible. The least values of <i>d</i> and <i>e</i> are 13 and 14, which leaves <i>a</i> + <i>b</i> = 11. With <i>a</i> &lt; <i>b</i>, the greatest possible <i>a</i> is 5 (<i>b</i> = 6). The data set 5, 6, 12, 13, 14 has range 9. Making <i>d</i> or <i>e</i> larger would only increase <i>e</i> or force <i>a</i> lower. Choice A is incorrect. This results from letting <i>d</i> = <i>e</i> = 13, but the values must be different. Choice B is incorrect. This is the median, not a range. Choice C is incorrect. This range is possible (for example, 4, 7, 12, 13, 14) but is not the least."
+    },
+    {
+     "id": "math-08",
+     "number": 8,
+     "type": "mc",
+     "domain": "Problem-Solving and Data Analysis",
+     "skill": "Probability and conditional probability",
+     "prompt": "A box contains 10 batteries, 4 of which are defective. Two batteries are selected at random, one after the other, without replacement. Given that at least one of the two selected batteries is defective, what is the probability that the second battery selected is defective?",
+     "choices": {
+      "A": "2/5",
+      "B": "1/2",
+      "C": "3/5",
+      "D": "2/3"
+     },
+     "answer": "C",
+     "explanation": "Choice C is correct. The probability that neither battery is defective is (6/10)(5/9) = 1/3, so the probability that at least one is defective is 2/3. If the second battery is defective, then at least one is defective, so the probability of both events together equals the probability that the second is defective, which is 4/10 = 2/5. The conditional probability is (2/5) ÷ (2/3) = 3/5. Choice A is incorrect. This is the probability that the second battery is defective without the given condition. Choice B is incorrect. This may result from assuming the defective battery among the two is equally likely to be first or second, which ignores the case in which both are defective. Choice D is incorrect. This is the probability that at least one battery is defective, which is the given condition, not the requested probability."
+    },
+    {
+     "id": "math-09",
+     "number": 9,
+     "type": "mc",
+     "domain": "Geometry and Trigonometry",
+     "skill": "Area and volume",
+     "prompt": "A closed box shaped like a right rectangular prism has a square base with side length <i>x</i> inches and a height of <i>h</i> inches. The volume of the box is 64 cubic inches, and its total surface area is 96 square inches. What is the value of <i>h</i>?",
+     "choices": {
+      "A": "4",
+      "B": "1",
+      "C": "8",
+      "D": "16"
+     },
+     "answer": "A",
+     "explanation": "Choice A is correct. The volume gives <i>x</i><sup>2</sup><i>h</i> = 64, so <i>h</i> = 64/<i>x</i><sup>2</sup>. The surface area, two square faces and four rectangular faces, is 2<i>x</i><sup>2</sup> + 4<i>xh</i> = 96. Substituting gives 2<i>x</i><sup>2</sup> + 256/<i>x</i> = 96, or <i>x</i><sup>3</sup> − 48<i>x</i> + 128 = 0, which factors as (<i>x</i> − 4)<sup>2</sup>(<i>x</i> + 8) = 0. Since <i>x</i> &gt; 0, <i>x</i> = 4, and <i>h</i> = 64/16 = 4. Choice B is incorrect. This results from counting only one square face, <i>x</i><sup>2</sup> + 4<i>xh</i> = 96, which gives <i>x</i> = 8 and <i>h</i> = 1. Choice C is incorrect. This is the side length that results from counting only one square face, not the height. Choice D is incorrect. This is the area of the base, <i>x</i><sup>2</sup>, not the height."
+    },
+    {
+     "id": "math-10",
+     "number": 10,
+     "type": "mc",
+     "domain": "Geometry and Trigonometry",
+     "skill": "Right triangles and trigonometry",
+     "prompt": "In right triangle <i>ABC</i>, angle <i>C</i> is the right angle, sin <i>A</i> = 2 cos <i>A</i>, and <i>AB</i> = 10. What is the area of triangle <i>ABC</i>?",
+     "choices": {
+      "A": "25",
+      "B": "20",
+      "C": "40",
+      "D": "50"
+     },
+     "answer": "B",
+     "explanation": "Choice B is correct. Since sin <i>A</i> = <i>BC</i>/<i>AB</i> and cos <i>A</i> = <i>AC</i>/<i>AB</i>, the condition sin <i>A</i> = 2 cos <i>A</i> means <i>BC</i> = 2<i>AC</i>. By the Pythagorean theorem, <i>AC</i><sup>2</sup> + (2<i>AC</i>)<sup>2</sup> = 100, so <i>AC</i><sup>2</sup> = 20. The area is (1/2)(<i>AC</i>)(2<i>AC</i>) = <i>AC</i><sup>2</sup> = 20. Choice A is incorrect. This is the area of an isosceles right triangle with hypotenuse 10, which would require sin <i>A</i> = cos <i>A</i>. Choice C is incorrect. This is <i>AC</i> × <i>BC</i>, which leaves out the factor of 1/2. Choice D is incorrect. This is (1/2)(10)(10), which uses the hypotenuse as both the base and the height."
+    }
+   ]
+  }
+ ]
+}
