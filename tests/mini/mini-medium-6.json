@@ -1,0 +1,404 @@
+{
+ "id": "mini-medium-6",
+ "title": "Medium Mini Test 6",
+ "mini": true,
+ "level": "medium",
+ "note": "All questions are original. They were first drafted with an AI writing tool and then checked, corrected, and partly rewritten for SAT Portal. Some passages describe hypothetical studies; data labeled hypothetical are invented for practice.",
+ "modules": [
+  {
+   "section": "rw",
+   "module": 1,
+   "minutes": 14,
+   "questions": [
+    {
+     "id": "rw-01",
+     "number": 1,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Words in Context",
+     "passage": "The reconstruction of an extinct language's stress patterns from verse presents a methodological difficulty: a poet may depart from ordinary pronunciation to satisfy a meter. A recurring discrepancy between the expected stress and a poem's metrical position thus cannot be treated straightforwardly as evidence against the proposed stress system. However, a linguist notes that if the same discrepancy appears at a particular word boundary across poems composed in different meters, the explanation by poetic license becomes less persuasive. Such a pattern would ______ the proposal that the discrepancy originates in a convention of versification, without by itself establishing the precise alternative stress rule.",
+     "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+     "choices": {
+      "A": "undercut",
+      "B": "circumscribe",
+      "C": "supersede",
+      "D": "supplement"
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer. A discrepancy that recurs across poems in different meters makes \"the explanation by poetic license…less persuasive,\" so the pattern would weaken the proposal that the discrepancy comes from a convention of versification. \"Undercut,\" meaning to weaken or undermine, fits, and the closing phrase (\"without by itself establishing the precise alternative stress rule\") confirms that the pattern weakens one account without replacing it. Choice C is incorrect. \"Supersede\" means to replace, but the text says the pattern does not by itself establish an alternative rule, so nothing replaces the proposal. Choice B is incorrect. \"Circumscribe\" means to restrict the scope of; the pattern casts doubt on the versification explanation for this discrepancy rather than limiting where that explanation applies. Choice D is incorrect. \"Supplement\" means to add to or support, the opposite of the weakening effect the text describes.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-02",
+     "number": 2,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Text Structure and Purpose",
+     "passage": "From the ledger, it would appear that Mr. Verin had never forgiven his brother the loan. For twenty years he carried the debt forward in his own small hand, though the figures surrounding it grew increasingly irregular. In the last ledger, the entry stood beneath a sum owed by a customer who had died, and beside that sum Mr. Verin had drawn a neat line. His niece, who took the line for a cancellation, asked why he had not done the same for his brother. He sent her to the cupboard for the oldest book. There, on the page opposite the loan, was the record of a gift from his brother in precisely the same amount. He had carried that forward, too.",
+     "prompt": "Which choice best describes the overall structure of the text?",
+     "choices": {
+      "A": "An assumption about a character’s accounting is confirmed by evidence from an earlier record.",
+      "B": "A dispute over a family obligation is resolved when one character concedes a mistake.",
+      "C": "A recollection of an earlier event explains why a character has changed a longstanding practice.",
+      "D": "An apparently unyielding act is reinterpreted through the discovery of a parallel act."
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer. The text opens with how things \"would appear\": Mr. Verin seemingly \"had never forgiven his brother the loan,\" carrying the debt forward for twenty years. The oldest ledger then reveals \"a gift from his brother in precisely the same amount\" that Mr. Verin \"had carried…forward, too.\" This parallel record recasts the apparently unforgiving entry as one half of a balanced, mutual remembrance. Choice A is incorrect. The earlier record does not confirm the assumption that Mr. Verin never forgave the loan; it undermines that assumption. Choice B is incorrect. The niece asks a question rather than engaging in a dispute, and no character concedes a mistake; Mr. Verin simply shows her the older ledger. Choice C is incorrect. Mr. Verin has not changed his practice; he continues carrying the debt forward, and the gift record explains that practice rather than a change in it.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-03",
+     "number": 3,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Cross-Text Connections",
+     "passage": "Text 1\nIn a hypothetical investigation of regional legal vocabularies, a scholar argues that a term appearing in records from several districts should be considered evidence of shared administrative practice. The probability that different clerks independently selected the same uncommon term, she maintains, is small.\n\nText 2\nA second scholar agrees that unusual verbal correspondences may indicate transmission. However, she observes that clerks often copied model petitions while modifying the procedure described in them to fit local requirements. Even a rare expression could therefore have circulated among offices whose methods of handling petitions differed considerably. Evidence of textual transmission does not establish which parts of the transmitted material were put into effect.",
+     "prompt": "Based on the texts, how would the scholar in Text 2 most likely respond to the argument in Text 1?",
+     "choices": {
+      "A": "The uncommon term is particularly valuable because local adaptation would probably have removed common expressions.",
+      "B": "The verbal match makes common procedures plausible, but a larger sample of similarly uncommon terms is needed to establish that connection.",
+      "C": "The verbal correspondence supports a link among the offices, but its implications for their procedures require separate evidence.",
+      "D": "The argument is persuasive for records written by local clerks rather than for records copied from other districts."
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer. The scholar in Text 2 \"agrees that unusual verbal correspondences may indicate transmission,\" so she accepts that the shared term points to a link among offices. But she adds that clerks copied model petitions \"while modifying the procedure,\" so \"evidence of textual transmission does not establish which parts of the transmitted material were put into effect.\" She would therefore say that conclusions about shared administrative practice need separate evidence. Choice A is incorrect. Text 2 does not claim that local adaptation removed common expressions or that this makes the uncommon term especially valuable; it argues that the term reveals less about procedure than Text 1 assumes. Choice B is incorrect. Text 2's objection is not about sample size; even many shared terms would show textual transmission, not which procedures were adopted. Choice D is incorrect. Text 2 does not distinguish records written by local clerks from records copied from other districts; its point is that copied wording can coexist with locally modified procedures.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-04",
+     "number": 4,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Command of Evidence: Textual",
+     "passage": "A hypothetical ecologist observes that a population of small shore animals occupies a greater range of elevations on rocks after a change in wave exposure. She suggests that the animals could tolerate the conditions at these elevations even before the change, but that a competing species previously restricted their access. A colleague instead proposes that the newly occupied elevations became physically more suitable because wave exposure altered their moisture levels. The ecologist designs a study at sites that retain their original exposure and moisture levels. She argues that an experimental result at these sites could support her explanation without requiring evidence that the animals have evolved a new tolerance.",
+     "prompt": "Which finding, if true, would most directly support the ecologist's explanation?",
+     "choices": {
+      "A": "At unchanged sites, removing the competing species permits occupation of previously unused elevations.",
+      "B": "At sites where wave exposure has changed, animals spend less time in formerly contested areas of rock.",
+      "C": "The competing species occupies a narrower elevation range at sites where wave exposure has changed.",
+      "D": "At sites where wave exposure is unchanged, transplanted animals survive best at their former elevations."
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer. The ecologist claims the animals could already tolerate the higher and lower elevations but a competing species kept them out. At unchanged sites, physical conditions stay the same, so if removing the competitor lets the animals move into new elevations, competition, not moisture, must have been limiting them. Choice B is incorrect. Time spent in contested areas at changed sites does not show that a competitor blocked the newly used elevations. Choice C is incorrect. A narrower range for the competitor at changed sites could also result from the moisture changes the colleague describes. Choice D is incorrect. Animals doing best at their former elevations suggests they cannot thrive elsewhere, which weakens the ecologist's explanation.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-05",
+     "number": 5,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Command of Evidence: Quantitative",
+     "passage": "In a hypothetical experiment, participants learn to distinguish two types of synthetic speech sound. One group practices each type in a separate block; another encounters the two types interleaved throughout practice. A researcher proposes that the interleaved schedule reduces the loss of discrimination accuracy over the following week, even though its initial accuracy is lower. She cautions that simply comparing scores on the final day would not establish whether the groups had experienced different degrees of forgetting, because their performance at the beginning of the retention interval was different. The researcher therefore considers the change in each group's accuracy from its initial measurement to its last measurement.",
+     "prompt": "Which choice most effectively uses data from the graph to support the researcher’s proposal?",
+     "choices": {
+      "A": "The interleaved group loses less than half as many percentage points as the grouped group, despite beginning with lower accuracy.",
+      "B": "The grouped group begins with a larger score, but its loss before day 1 accounts for the whole difference in the groups’ total losses.",
+      "C": "The interleaved group has a smaller advantage over the grouped group on day 1 than it has on day 7.",
+      "D": "The grouped group loses more accuracy between day 1 and day 7 than it loses before day 1, whereas the interleaved group shows the reverse pattern."
+     },
+     "answer": "A",
+     "figure": "<svg role=\"img\" aria-label=\"Estimated retention of a learned distinction; Initial, After 1 day, After 7 days. Grouped: 78, 62, 44. Interleaved: 66, 60, 51.\" viewBox=\"0 0 500 310\" style=\"max-width:460px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit;font-size:16px;fill:currentColor\"><text x=\"280\" y=\"17\" text-anchor=\"middle\">Estimated retention of a learned distinction</text><line x1=\"95\" y1=\"220.0\" x2=\"465\" y2=\"220.0\" stroke=\"currentColor\" stroke-opacity=\".18\"/><text x=\"87\" y=\"225.0\" text-anchor=\"end\">0</text><line x1=\"95\" y1=\"182.0\" x2=\"465\" y2=\"182.0\" stroke=\"currentColor\" stroke-opacity=\".18\"/><text x=\"87\" y=\"187.0\" text-anchor=\"end\">20</text><line x1=\"95\" y1=\"144.0\" x2=\"465\" y2=\"144.0\" stroke=\"currentColor\" stroke-opacity=\".18\"/><text x=\"87\" y=\"149.0\" text-anchor=\"end\">40</text><line x1=\"95\" y1=\"106.0\" x2=\"465\" y2=\"106.0\" stroke=\"currentColor\" stroke-opacity=\".18\"/><text x=\"87\" y=\"111.0\" text-anchor=\"end\">60</text><line x1=\"95\" y1=\"68.0\" x2=\"465\" y2=\"68.0\" stroke=\"currentColor\" stroke-opacity=\".18\"/><text x=\"87\" y=\"73.0\" text-anchor=\"end\">80</text><line x1=\"95\" y1=\"30.0\" x2=\"465\" y2=\"30.0\" stroke=\"currentColor\" stroke-opacity=\".18\"/><text x=\"87\" y=\"35.0\" text-anchor=\"end\">100</text><line x1=\"95\" y1=\"30\" x2=\"95\" y2=\"220\" stroke=\"currentColor\"/><line x1=\"95\" y1=\"220\" x2=\"465\" y2=\"220\" stroke=\"currentColor\"/><text transform=\"rotate(-90)\" x=\"-125\" y=\"22\" text-anchor=\"middle\" font-size=\"14\">Correct classifications (%)</text><text x=\"125.0\" y=\"241\" text-anchor=\"middle\">Initial</text><text x=\"280.0\" y=\"241\" text-anchor=\"middle\">After 1 day</text><text x=\"435.0\" y=\"241\" text-anchor=\"middle\">After 7 days</text><polyline points=\"125.0,71.8 280.0,102.2 435.0,136.4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"/><circle cx=\"125.0\" cy=\"71.8\" r=\"4\" fill=\"currentColor\"/><text x=\"125.0\" y=\"62.8\" text-anchor=\"middle\" font-size=\"13\">78</text><circle cx=\"280.0\" cy=\"102.2\" r=\"4\" fill=\"currentColor\"/><text x=\"280.0\" y=\"93.2\" text-anchor=\"middle\" font-size=\"13\">62</text><circle cx=\"435.0\" cy=\"136.4\" r=\"4\" fill=\"currentColor\"/><text x=\"435.0\" y=\"156.4\" text-anchor=\"middle\" font-size=\"13\">44</text><line x1=\"105\" y1=\"274\" x2=\"130\" y2=\"274\" stroke=\"currentColor\" stroke-width=\"3\"/><text x=\"137\" y=\"278\" text-anchor=\"start\">Grouped</text><polyline points=\"125.0,94.6 280.0,106.0 435.0,123.1\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-dasharray=\"6 3\"/><rect x=\"121.5\" y=\"91.1\" width=\"7\" height=\"7\" fill=\"currentColor\"/><text x=\"125.0\" y=\"114.6\" text-anchor=\"middle\" font-size=\"13\">66</text><rect x=\"276.5\" y=\"102.5\" width=\"7\" height=\"7\" fill=\"currentColor\"/><text x=\"280.0\" y=\"126.0\" text-anchor=\"middle\" font-size=\"13\">60</text><rect x=\"431.5\" y=\"119.6\" width=\"7\" height=\"7\" fill=\"currentColor\"/><text x=\"435.0\" y=\"114.1\" text-anchor=\"middle\" font-size=\"13\">51</text><line x1=\"295\" y1=\"274\" x2=\"320\" y2=\"274\" stroke=\"currentColor\" stroke-width=\"3\" stroke-dasharray=\"6 3\"/><text x=\"327\" y=\"278\" text-anchor=\"start\">Interleaved</text></svg>",
+     "explanation": "Choice A is the best answer. The researcher compares each group's change from its initial to its last measurement. The grouped group falls from 78% to 44%, a loss of 34 points; the interleaved group falls from 66% to 51%, a loss of 15 points. Since 15 is less than half of 34 (17), and the interleaved group started lower, this supports the proposal that interleaving reduces the loss of accuracy. Choice B is incorrect. The grouped group's loss before day 1 is 78 − 62 = 16 points, but the difference in total losses is 34 − 15 = 19 points, so the early loss does not account for the whole difference. Choice C is incorrect. On day 1 the interleaved group (60%) is actually 2 points behind the grouped group (62%), so it has no advantage then; it leads only on day 7 (51% vs. 44%). In any case, final-day comparisons are what the researcher says are insufficient. Choice D is incorrect. Both groups lose more between day 1 and day 7 than before day 1 (grouped: 16 then 18; interleaved: 6 then 9), so the interleaved group does not show the reverse pattern.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-06",
+     "number": 6,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Inferences",
+     "passage": "A hypothetical study finds that assistants at a translation bureau submit fewer requests for terminology clarification after a searchable database of earlier translations is introduced. The director interprets the decline as an improvement in independent problem solving. A researcher, however, notes that the database preserves earlier translators' decisions without indicating whether those decisions were subsequently disputed. She compares two groups of assistants: those assigned documents from a field well represented in the database and those assigned documents from a recently added field. The former submit fewer requests than the latter, yet independent reviewers discover that the former more often reproduce terminology decisions that the bureau has since abandoned. The findings therefore suggest that ______",
+     "prompt": "Which choice most logically completes the text?",
+     "choices": {
+      "A": "assistants who request clarification are less likely to reproduce superseded terminology because reviewers correct their documents more thoroughly.",
+      "B": "the database is more useful in recently added fields because terminology in those fields has undergone fewer revisions.",
+      "C": "a decrease in requests can reflect reliance on accessible precedents rather than a corresponding decrease in unresolved terminology problems.",
+      "D": "the director’s interpretation is justified for established fields provided the assistants consult the database before submitting a request."
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer. Assistants working in a field well represented in the database submit fewer requests yet \"more often reproduce terminology decisions that the bureau has since abandoned.\" Fewer requests therefore do not mean fewer terminology problems; the assistants appear to be relying on precedents in the database, which do not show whether decisions \"were subsequently disputed.\" This undercuts the director's interpretation. Choice A is incorrect. The text says nothing about reviewers correcting some documents more thoroughly than others; the reviewers only identify the reproduced terminology. Choice B is incorrect. The text does not discuss how often terminology in recently added fields was revised, and the problem it identifies concerns the well-represented field, not the usefulness of the database in new fields. Choice D is incorrect. The findings from the established field are precisely what undermine the director's interpretation, since assistants there reproduce abandoned terminology.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-07",
+     "number": 7,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Boundaries",
+     "passage": "A hypothetical cataloguing project assigns a separate identifier to each state of a copperplate engraving, since printers sometimes altered the plate between printings. The researchers do not infer the order of the states from the dates written on individual impressions; a dated inscription may have been added well after the image was printed. Instead, the sequence is inferred from changes that could not easily have been reversed. One feature in particular—a groove that appears narrow in earlier impressions and broad in later ______ the researchers to distinguish two otherwise nearly identical states of the plate.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "ones; allows",
+      "B": "ones allows",
+      "C": "ones, allows",
+      "D": "ones—allows"
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer. The phrase \"a groove that appears narrow in earlier impressions and broad in later ones\" is a supplementary element that begins with a dash after \"One feature in particular.\" It must be closed with a matching dash before the sentence continues with the verb \"allows,\" whose subject is \"One feature.\" Choice A is incorrect. A semicolon must join two independent clauses, but \"One feature in particular\" is not an independent clause, and the semicolon does not match the opening dash. Choice B is incorrect. Without a closing dash, the interrupting phrase is not set off, so \"later ones allows\" reads as if \"ones\" were the subject of \"allows.\" Choice C is incorrect. A supplementary element opened with a dash must be closed with a dash, not a comma.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-08",
+     "number": 8,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Boundaries",
+     "passage": "The authors of a hypothetical analysis of seventeenth-century indexes distinguish the entries that point to individual objects from those that point to groups of objects. A single entry may seem to refer to a group when it actually gives the same location for several separately indexed objects. This ambiguity can usually be resolved by comparing the entries with the manuscript's system of page numbering. The researchers focus, therefore, on a less obvious source of apparent ______ the placement of identical headings above several independently compiled lists. This feature is not explained by the numbering system, but it can reveal how successive compilers organized the material.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "grouping",
+      "B": "grouping:",
+      "C": "grouping.",
+      "D": "grouping;"
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer. The sentence's main clause, \"The researchers focus…on a less obvious source of apparent grouping,\" is followed by a noun phrase that specifies what that source is: \"the placement of identical headings above several independently compiled lists.\" A colon is the conventional way to introduce such an explanation after an independent clause. Choice A is incorrect. Without punctuation, \"apparent grouping the placement…\" runs the noun phrase into the clause and is unclear. Choice C is incorrect. A period would leave \"the placement of identical headings above several independently compiled lists\" as a sentence fragment with no main verb. Choice D is incorrect. A semicolon must join two independent clauses, but the phrase after the blank is not an independent clause.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-09",
+     "number": 9,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Form, Structure, and Sense",
+     "passage": "A hypothetical series of experiments examines the effect of air pressure on the drying of adhesive films. The researchers suspend the films in a chamber and monitor their thickness from the time the chamber is sealed until the rate of change becomes negligible. In their first series of trials, they remove the films while the chamber is still under reduced pressure. For the later series, the researchers allow each film to return to atmospheric pressure before recording its thickness, ______ a measurement that is less sensitive to temporary expansion of the film. The researchers adopt the later procedure when comparing materials whose elastic properties differ.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "and thereby obtains",
+      "B": "thereby obtaining",
+      "C": "thereby obtained",
+      "D": "thereby to obtain"
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer. After the complete main clause \"the researchers allow each film to return to atmospheric pressure before recording its thickness,\" the participial phrase \"thereby obtaining a measurement…\" correctly describes the result of the researchers' action. Choice A is incorrect. \"And thereby obtains\" uses a singular verb that does not agree with the plural subject \"researchers.\" Choice C is incorrect. \"Thereby obtained\" is a past-tense or past-participle form; after the comma it neither forms a grammatical predicate for \"the researchers\" nor correctly expresses the result of their action, and the past tense conflicts with the present-tense \"allow.\" Choice D is incorrect. \"Thereby to obtain\" is an awkward, nonstandard construction; \"thereby\" introduces a result, which is conventionally expressed with a participle, not an infinitive of purpose.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-10",
+     "number": 10,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Form, Structure, and Sense",
+     "passage": "A collection of trading records suggests that two merchants operating in different ports purchased many of the same goods from a common supplier. The order in which the goods appear in each merchant's surviving lists, rather than the prices recorded beside those goods, ______ the historian's conclusion that the merchants may have copied a shared form. An independently compiled list might contain identical goods, but the order of the entries would not necessarily match. The prices varied with location and date, whereas the arrangement of the lists remained unusually consistent.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "have supported",
+      "B": "support",
+      "C": "are supporting",
+      "D": "supports"
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer. The subject of the sentence is \"the order,\" which is singular. The phrases \"in which the goods appear\" and \"rather than the prices recorded beside those goods\" come between the subject and the verb but do not change it. A singular subject needs the singular verb \"supports.\" Choice A is incorrect. \"Have supported\" is a plural verb, so it does not agree with \"order.\" Choice B is incorrect. \"Support\" is a plural verb that would fit \"goods\" or \"prices,\" but neither is the subject. Choice C is incorrect. \"Are supporting\" is also plural and does not agree with \"order.\"",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-11",
+     "number": 11,
+     "type": "mc",
+     "domain": "Expression of Ideas",
+     "skill": "Transitions",
+     "passage": "A hypothetical ceramics laboratory compares two methods of drying newly molded bowls. The first keeps the bowls under a damp cloth for several hours, allowing their surfaces to dry gradually. The second exposes the bowls to a strong current of air, which dries their surfaces rapidly. Rapid drying can cause stresses when the exterior contracts before the interior has lost much water. ______ the slowly dried bowls develop fewer surface cracks.",
+     "prompt": "Which choice completes the text with the most logical transition?",
+     "choices": {
+      "A": "Nevertheless,",
+      "B": "Similarly,",
+      "C": "Consequently,",
+      "D": "For instance,"
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer. The passage explains that rapid drying causes stress because the outside shrinks before the inside dries. It follows from this that bowls dried slowly under a damp cloth would have fewer cracks, so \"Consequently\" correctly signals a result. Choice A is incorrect. \"Nevertheless\" signals an unexpected result, but fewer cracks in slowly dried bowls is exactly what the explanation predicts. Choice B is incorrect. \"Similarly\" signals a parallel point, but the sentence describes an outcome of the cause just given. Choice D is incorrect. The sentence is not an example of a general statement; it is a result of the process described.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-12",
+     "number": 12,
+     "type": "mc",
+     "domain": "Expression of Ideas",
+     "skill": "Transitions",
+     "passage": "A team examining old maps expected that the largest map would contain the most names of small villages. The team counted the names printed on three maps of the same region. The largest map included many decorative illustrations in the spaces between the marked settlements. ______ the smallest map contained the largest number of village names.",
+     "prompt": "Which choice completes the text with the most logical transition?",
+     "choices": {
+      "A": "Consequently,",
+      "B": "Instead,",
+      "C": "In addition,",
+      "D": "Similarly,"
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer. The team expected the largest map to have the most village names. The final sentence reports that the smallest map had the most, which is the opposite of that expectation. \"Instead\" correctly signals a result that replaces what was expected. Choice A is incorrect. \"Consequently\" signals a result of the earlier information, but the expectation does not cause the smallest map to have more names. Choice C is incorrect. \"In addition\" only adds a further point and misses the contrast with the expectation. Choice D is incorrect. \"Similarly\" signals a parallel result, but this finding goes against the expectation.",
+     "difficulty": "medium"
+    }
+   ]
+  },
+  {
+   "section": "math",
+   "module": 1,
+   "minutes": 16,
+   "questions": [
+    {
+     "id": "math-01",
+     "number": 1,
+     "type": "mc",
+     "domain": "Algebra",
+     "skill": "Linear inequalities in one or two variables",
+     "prompt": "The integer point (<i>a</i>, <i>b</i>) lies in the region defined by <i>a</i> ≥ 2, <i>b</i> ≥ 1, 2<i>a</i> + 3<i>b</i> ≤ 22, and <i>a</i> + 2<i>b</i> ≥ 10. What is the greatest possible value of <i>a</i> − <i>b</i>?",
+     "choices": {
+      "A": "9",
+      "B": "8",
+      "C": "7",
+      "D": "11"
+     },
+     "answer": "B",
+     "explanation": "Choice B is correct. Try small values of <i>b</i>, since a larger <i>b</i> lowers <i>a</i> − <i>b</i>. If <i>b</i> = 1, then <i>a</i> + 2 ≥ 10 gives <i>a</i> ≥ 8, and 2<i>a</i> + 3 ≤ 22 gives <i>a</i> ≤ 9.5, so the largest integer is <i>a</i> = 9 and <i>a</i> − <i>b</i> = 8. If <i>b</i> = 2, then <i>a</i> ≤ 8, so <i>a</i> − <i>b</i> ≤ 6, and larger <i>b</i> values give even less. The greatest value is 8. Choice A is incorrect. This is the greatest value of <i>a</i>, not of <i>a</i> − <i>b</i>. Choice C is incorrect. This uses the point (8, 1) and misses that <i>a</i> = 9 also works. Choice D is incorrect. This uses <i>b</i> = 0 and <i>a</i> = 11, but <i>b</i> must be at least 1.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "math-02",
+     "number": 2,
+     "type": "mc",
+     "domain": "Algebra",
+     "skill": "Linear equations in two variables",
+     "prompt": "Line L has positive slope and intersects the axes at (<i>a</i>,0) and (0,<i>b</i>), where <i>a</i> &lt; 0 and <i>b</i> &gt; 0. Line K is obtained by multiplying the <i>x</i>-coordinate of every point of L by 3 and the <i>y</i>-coordinate by 2. If the slope of K is 14/9, what is the slope of L?",
+     "choices": {
+      "A": "7/3",
+      "B": "14/3",
+      "C": "28/27",
+      "D": "7/9"
+     },
+     "answer": "A",
+     "explanation": "Choice A is correct. Slope is vertical change divided by horizontal change. Multiplying every <i>y</i>-coordinate by 2 doubles the vertical change, and multiplying every <i>x</i>-coordinate by 3 triples the horizontal change. So the slope of K is (2/3) times the slope of L. If (2/3)<i>m</i> = 14/9, then <i>m</i> = (3/2)(14/9) = 7/3. Choice B is incorrect. This multiplies 14/9 by 3 and ignores the doubling of the vertical change. Choice C is incorrect. This multiplies 14/9 by 2/3 instead of dividing by it. Choice D is incorrect. This divides 14/9 by 2 and ignores the tripling of the horizontal change.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "math-03",
+     "number": 3,
+     "type": "mc",
+     "domain": "Geometry and Trigonometry",
+     "skill": "Area and volume",
+     "prompt": "Two right circular cylinders have the same volume. The radius of cylinder A is 3/2 times the radius of cylinder B. The height of cylinder A is 12 cm less than the height of cylinder B. What is the height, in centimeters, of cylinder A?",
+     "choices": {
+      "A": "24",
+      "B": "108/5",
+      "C": "48/5",
+      "D": "18"
+     },
+     "answer": "C",
+     "explanation": "Choice C is correct. Let the radius of cylinder B be <i>r</i>, so cylinder A has radius 1.5<i>r</i>. Equal volumes give π(1.5<i>r</i>)²<i>h</i> = π<i>r</i>²(<i>h</i> + 12), where <i>h</i> is the height of A. This simplifies to 2.25<i>h</i> = <i>h</i> + 12, so 1.25<i>h</i> = 12 and <i>h</i> = 48/5. Choice A is incorrect. This uses the radius ratio 3/2 without squaring it: 1.5<i>h</i> = <i>h</i> + 12 gives 24. Choice B is incorrect. This is the height of cylinder B, 48/5 + 12 = 108/5. Choice D is incorrect. This multiplies the height difference 12 by the radius ratio 3/2, which is not based on volume.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "math-04",
+     "number": 4,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear functions",
+     "prompt": "For a function <i>h</i> defined by <i>h</i>(<i>t</i>) = <i>a</i>·<i>b</i><sup><i>t</i></sup> + <i>c</i>, where <i>a</i>, <i>b</i>, and <i>c</i> are constants and <i>b</i> &gt; 1, the values of <i>h</i>(2), <i>h</i>(4), and <i>h</i>(6) are 23, 47, and 119, respectively. What is <i>h</i>(8)?",
+     "choices": {
+      "A": "191",
+      "B": "357",
+      "C": "263",
+      "D": "335"
+     },
+     "answer": "D",
+     "explanation": "Choice D is correct. The differences <i>h</i>(4) − <i>h</i>(2) = 24 and <i>h</i>(6) − <i>h</i>(4) = 72 eliminate <i>c</i>: <i>h</i>(4) − <i>h</i>(2) = <i>a</i><i>b</i><sup>2</sup>(<i>b</i><sup>2</sup> − 1) and <i>h</i>(6) − <i>h</i>(4) = <i>a</i><i>b</i><sup>4</sup>(<i>b</i><sup>2</sup> − 1), so their ratio is <i>b</i><sup>2</sup> = 72/24 = 3. Each successive difference is 3 times the previous one, so <i>h</i>(8) − <i>h</i>(6) = 3(72) = 216 and <i>h</i>(8) = 119 + 216 = 335. (Indeed, <i>a</i> = 4 and <i>c</i> = 11, with <i>b</i> = √3.) Choice A is incorrect. This results from assuming the difference stays 72, as for a linear pattern. Choice B is incorrect. This results from multiplying <i>h</i>(6) by <i>b</i><sup>2</sup> = 3 and ignoring the constant <i>c</i>. Choice C is incorrect. This results from doubling the previous difference (72 × 2 = 144) instead of multiplying it by 3.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "math-05",
+     "number": 5,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear functions",
+     "prompt": "The function <i>f</i> is defined by <i>f</i>(<i>x</i>) = <i>a</i><i>x</i><sup>2</sup> + <i>b</i><i>x</i> + <i>c</i>, where <i>a</i>, <i>b</i>, and <i>c</i> are constants. For each real number <i>x</i>, <i>f</i>(<i>x</i> + 2) − <i>f</i>(<i>x</i>) = 12<i>x</i> − 8. If <i>f</i>(4) = <i>f</i>(<i>k</i>) and <i>k</i> ≠ 4, what is the value of <i>k</i>?",
+     "choices": {
+      "A": "−7/3",
+      "B": "2/3",
+      "C": "5/3",
+      "D": "−2/3"
+     },
+     "answer": "D",
+     "explanation": "Choice D is correct. Expanding, <i>f</i>(<i>x</i> + 2) − <i>f</i>(<i>x</i>) = <i>a</i>(4<i>x</i> + 4) + 2<i>b</i> = 4<i>a</i><i>x</i> + 4<i>a</i> + 2<i>b</i>. Matching with 12<i>x</i> − 8 gives 4<i>a</i> = 12, so <i>a</i> = 3, and 12 + 2<i>b</i> = −8, so <i>b</i> = −10. The axis of symmetry of the parabola is <i>x</i> = −<i>b</i>/(2<i>a</i>) = 10/6 = 5/3. Two different inputs with equal outputs are symmetric about the axis, so <i>k</i> = 2(5/3) − 4 = −2/3. Choice A is incorrect. This results from subtracting 4 from 5/3 instead of reflecting 4 across <i>x</i> = 5/3. Choice B is incorrect. This has the wrong sign; it may result from a sign error when reflecting 4 across the axis of symmetry. Choice C is incorrect. This is the <i>x</i>-coordinate of the vertex, not the second input with the same output as 4.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "math-06",
+     "number": 6,
+     "type": "mc",
+     "domain": "Geometry and Trigonometry",
+     "skill": "Area and volume",
+     "prompt": "In the right triangle shown, the lengths of the perpendicular legs are 24 and 18. A rectangle has one vertex at the right-angle vertex of the triangle, two sides along the legs of the triangle, and its opposite vertex on the hypotenuse. There are exactly two such rectangles with area 96. What is the positive difference between their perimeters?",
+     "choices": {
+      "A": "8",
+      "B": "6",
+      "C": "4",
+      "D": "12"
+     },
+     "answer": "C",
+     "explanation": "Choice C is correct. Let the rectangle's side along the leg of length 24 be <i>x</i>. By similar triangles, the opposite vertex lies on the hypotenuse when the other side is 18 − (3/4)<i>x</i>. Setting the area equal to 96 gives <i>x</i>(18 − (3/4)<i>x</i>) = 96, or <i>x</i><sup>2</sup> − 24<i>x</i> + 128 = 0, so <i>x</i> = 8 or <i>x</i> = 16. The rectangles are 8 by 12 (perimeter 40) and 16 by 6 (perimeter 44). The positive difference is 44 − 40 = 4. Choice A is incorrect. This is the difference between the two widths, 16 − 8. Choice B is incorrect. This is the difference between the two heights, 12 − 6. Choice D is incorrect. This results from doubling the difference in heights while ignoring the change in width.",
+     "figure": "<svg role=\"img\" aria-label=\"Right triangle with a vertical leg labeled 18 and a horizontal leg labeled 24, right angle at the bottom left. A shaded rectangle has one vertex at the right-angle vertex, two sides along the legs, and its opposite vertex on the hypotenuse. Note: Figure not drawn to scale.\" viewBox=\"0 0 500 300\" style=\"max-width:460px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit;font-size:16px;fill:currentColor\"><rect x=\"150\" y=\"96.25\" width=\"95\" height=\"138.75\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M150,25 L150,235 L430,235 Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><path d=\"M150,223 H162 V235\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"128\" y=\"135\" text-anchor=\"middle\">18</text><text x=\"290\" y=\"258\" text-anchor=\"middle\">24</text><text x=\"250\" y=\"290\" text-anchor=\"middle\" font-size=\"14\">Note: Figure not drawn to scale.</text></svg>",
+     "difficulty": "medium"
+    },
+    {
+     "id": "math-07",
+     "number": 7,
+     "type": "mc",
+     "domain": "Algebra",
+     "skill": "Linear inequalities in one or two variables",
+     "prompt": "The system of inequalities below has at least one solution (<i>x</i>, <i>y</i>). For which values of the constant <i>c</i> is the system guaranteed to have no solution with <i>x</i> greater than 4?<br><br><i>y</i> ≥ 3<i>x</i> − 5<br><i>y</i> ≤ −2<i>x</i> + <i>c</i>",
+     "choices": {
+      "A": "<i>c</i> ≤ 15",
+      "B": "<i>c</i> ≤ 25",
+      "C": "<i>c</i> ≥ 15",
+      "D": "<i>c</i> &lt; 15"
+     },
+     "answer": "A",
+     "explanation": "Choice A is correct. A point with a given <i>x</i> satisfies both inequalities exactly when 3<i>x</i> − 5 ≤ −2<i>x</i> + <i>c</i>, that is, when <i>x</i> ≤ (<i>c</i> + 5)/5. So the solutions have <i>x</i>-values up to (<i>c</i> + 5)/5, where the boundary lines intersect. There is no solution with <i>x</i> &gt; 4 exactly when (<i>c</i> + 5)/5 ≤ 4, or <i>c</i> ≤ 15. Choice C is incorrect. This reverses the inequality; for <i>c</i> &gt; 15 there are solutions with <i>x</i> &gt; 4. Choice B is incorrect. This may result from solving (<i>c</i> + 5)/5 ≤ 4 incorrectly as <i>c</i> ≤ 5(4) + 5 = 25; for 15 &lt; <i>c</i> ≤ 25, there are solutions with <i>x</i> &gt; 4. Choice D is incorrect. This excludes <i>c</i> = 15, but when <i>c</i> = 15 the greatest possible <i>x</i>-value is exactly 4, so there is still no solution with <i>x</i> greater than 4.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "math-08",
+     "number": 8,
+     "type": "mc",
+     "domain": "Algebra",
+     "skill": "Linear functions",
+     "prompt": "Two rental plans charge a fixed fee that includes a specified number of hours, plus a constant charge for each additional hour. Plan A costs $50 for up to 4 hours; Plan B costs $20 for up to 1 hour. The two plans cost the same for a 3-hour rental and also for a 10-hour rental. For a 14-hour rental, how many dollars more does Plan A cost than Plan B?",
+     "choices": {
+      "A": "35",
+      "B": "10",
+      "C": "2.5",
+      "D": "30"
+     },
+     "answer": "B",
+     "explanation": "Choice B is correct. A 3-hour rental costs $50 under Plan A (within its 4 included hours). Under Plan B it costs 20 + 2<i>s</i>, where <i>s</i> is B's hourly charge, so 20 + 2<i>s</i> = 50 and <i>s</i> = 15. For 10 hours, Plan B costs 20 + 9(15) = 155, and Plan A costs 50 + 6<i>r</i>, where <i>r</i> is A's hourly charge, so 50 + 6<i>r</i> = 155 and <i>r</i> = 17.5. For 14 hours, Plan A costs 50 + 10(17.5) = 225 and Plan B costs 20 + 13(15) = 215, a difference of $10. Choice A is incorrect. This results from multiplying the difference in hourly charges, $2.50, by all 14 hours. Choice D is incorrect. This is the difference between the fixed fees, $50 − $20. Choice C is incorrect. This is the difference between the hourly charges, $17.50 − $15.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "math-09",
+     "number": 9,
+     "type": "spr",
+     "domain": "Problem-Solving and Data Analysis",
+     "skill": "One-variable data: distributions and measures of center and spread",
+     "prompt": "The graph shows the frequency distribution of 12 measurements. Two positive integer measurements are added. The resulting set of 14 measurements has mean 5 and median 6. What is the greatest possible value of the larger of the two additional measurements?",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Original frequency distribution; Frequency: 1 2, 2 2, 4 2, 6 5, 8 1\" viewBox=\"0 0 460 280\" style=\"max-width:460px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit;font-size:14px;fill:currentColor\"><text x=\"230\" y=\"16\" text-anchor=\"middle\" font-weight=\"bold\">Original frequency distribution</text><line x1=\"64\" y1=\"211.0\" x2=\"432\" y2=\"211.0\" stroke=\"currentColor\" opacity=\".18\"/><text x=\"55\" y=\"215.0\" text-anchor=\"end\">0</text><line x1=\"64\" y1=\"181.5\" x2=\"432\" y2=\"181.5\" stroke=\"currentColor\" opacity=\".18\"/><text x=\"55\" y=\"185.5\" text-anchor=\"end\">1</text><line x1=\"64\" y1=\"152.0\" x2=\"432\" y2=\"152.0\" stroke=\"currentColor\" opacity=\".18\"/><text x=\"55\" y=\"156.0\" text-anchor=\"end\">2</text><line x1=\"64\" y1=\"122.5\" x2=\"432\" y2=\"122.5\" stroke=\"currentColor\" opacity=\".18\"/><text x=\"55\" y=\"126.5\" text-anchor=\"end\">3</text><line x1=\"64\" y1=\"93.0\" x2=\"432\" y2=\"93.0\" stroke=\"currentColor\" opacity=\".18\"/><text x=\"55\" y=\"97.0\" text-anchor=\"end\">4</text><line x1=\"64\" y1=\"63.5\" x2=\"432\" y2=\"63.5\" stroke=\"currentColor\" opacity=\".18\"/><text x=\"55\" y=\"67.5\" text-anchor=\"end\">5</text><line x1=\"64\" y1=\"34.0\" x2=\"432\" y2=\"34.0\" stroke=\"currentColor\" opacity=\".18\"/><text x=\"55\" y=\"38.0\" text-anchor=\"end\">6</text><path d=\"M64 34V211H432\" fill=\"none\" stroke=\"currentColor\"/><text x=\"100.8\" y=\"228\" text-anchor=\"middle\">1</text><text x=\"174.4\" y=\"228\" text-anchor=\"middle\">2</text><text x=\"248.0\" y=\"228\" text-anchor=\"middle\">4</text><text x=\"321.6\" y=\"228\" text-anchor=\"middle\">6</text><text x=\"395.2\" y=\"228\" text-anchor=\"middle\">8</text><rect x=\"79.8\" y=\"152.0\" width=\"42\" height=\"59.0\" fill=\"currentColor\" fill-opacity=\"0.26\" stroke=\"currentColor\"/><rect x=\"153.4\" y=\"152.0\" width=\"42\" height=\"59.0\" fill=\"currentColor\" fill-opacity=\"0.26\" stroke=\"currentColor\"/><rect x=\"227.0\" y=\"152.0\" width=\"42\" height=\"59.0\" fill=\"currentColor\" fill-opacity=\"0.26\" stroke=\"currentColor\"/><rect x=\"300.6\" y=\"63.5\" width=\"42\" height=\"147.5\" fill=\"currentColor\" fill-opacity=\"0.26\" stroke=\"currentColor\"/><rect x=\"374.2\" y=\"181.5\" width=\"42\" height=\"29.5\" fill=\"currentColor\" fill-opacity=\"0.26\" stroke=\"currentColor\"/><text x=\"248.0\" y=\"246\" text-anchor=\"middle\">Measurement</text><text transform=\"translate(15 122.5) rotate(-90)\" text-anchor=\"middle\">Frequency</text></svg>",
+     "answer": [
+      "12"
+     ],
+     "explanation": "The correct answer is 12. From the graph, the original sum is 1(2) + 2(2) + 4(2) + 6(5) + 8(1) = 52. A mean of 5 for 14 values needs a sum of 70, so the two new values add to 18. The median of 14 values is the average of the 7th and 8th values. Six original values are below 6. If a new value were below 6, the 7th value would be below 6 and the 8th at most 6, so the median would be less than 6. So both new values are at least 6, and the larger is at most 18 − 6 = 12. Adding 6 and 12 works.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "math-10",
+     "number": 10,
+     "type": "spr",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear functions",
+     "prompt": "The quadratic functions <i>p</i> and <i>q</i> both have leading coefficient 1. The graph of <i>q</i> is obtained from the graph of <i>p</i> by shifting it 4 units to the right and 6 units upward. If <i>p</i>(1)=<i>q</i>(1), what is the value of <i>p</i>(7)−<i>q</i>(7)?",
+     "answer": [
+      "48"
+     ],
+     "explanation": "The correct answer is 48. Write <i>p</i>(<i>x</i>) = <i>x</i>² + <i>b</i><i>x</i> + <i>c</i>. Shifting 4 right and 6 up gives <i>q</i>(<i>x</i>) = (<i>x</i> − 4)² + <i>b</i>(<i>x</i> − 4) + <i>c</i> + 6. Subtracting, <i>p</i>(<i>x</i>) − <i>q</i>(<i>x</i>) = 8<i>x</i> + 4<i>b</i> − 22, which is linear with slope 8. Since <i>p</i>(1) = <i>q</i>(1), this difference is 0 at <i>x</i> = 1. Moving from <i>x</i> = 1 to <i>x</i> = 7 increases it by 8(6) = 48, so <i>p</i>(7) − <i>q</i>(7) = 48.",
+     "difficulty": "hard"
+    }
+   ]
+  }
+ ]
+}

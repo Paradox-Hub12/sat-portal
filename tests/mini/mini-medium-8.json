@@ -1,0 +1,427 @@
+{
+ "id": "mini-medium-8",
+ "title": "Medium Mini Test 8",
+ "mini": true,
+ "level": "medium",
+ "note": "All questions are original. They were first drafted with an AI writing tool and then checked, corrected, and partly rewritten for SAT Portal. Some passages describe hypothetical studies; data labeled hypothetical are invented for practice.",
+ "modules": [
+  {
+   "section": "rw",
+   "module": 1,
+   "minutes": 14,
+   "questions": [
+    {
+     "id": "rw-01",
+     "number": 1,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Words in Context",
+     "passage": "Two historians examining the same set of shipping manifests disagree about whether a merchant made unusual profits. One compares the prices on the manifests with prices in later years, whereas the other argues that the comparison should account for changes in purchasing power. The second historian does not ______ the figures in the manifests; rather, she disputes the economic interpretation that the first historian has assigned to them.",
+     "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+     "choices": {
+      "A": "omit",
+      "B": "reconcile",
+      "C": "contextualize",
+      "D": "contest"
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer. The sentence contrasts what the second historian does not do with what she does: she \"disputes the economic interpretation\" of the figures. The logical contrast is that she does not \"contest,\" or challenge, the figures themselves. Choice A is incorrect. \"Omit\" means leave out, and the contrast is about disputing the figures versus disputing their meaning, not about leaving them out. Choice B is incorrect. \"Reconcile\" means bring into agreement, but no conflict among the figures is mentioned. Choice C is incorrect. \"Contextualize\" means place in context, and adjusting for purchasing power is exactly what she does, so saying she does not do it makes no sense.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-02",
+     "number": 2,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Words in Context",
+     "passage": "A team estimates the age of a painted sign by comparing its lettering with dated examples. The comparison includes signs whose dates were recorded on business licenses. One unusual letter resembles a form used decades earlier, but the maker may have adopted an old style deliberately. The researchers consequently treat that letter as ______ evidence: it offers a clue about the sign's age but cannot establish a date without supporting information.",
+     "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+     "choices": {
+      "A": "provisional",
+      "B": "definitive",
+      "C": "independent",
+      "D": "inconsequential"
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer. The unusual letter \"offers a clue about the sign's age but cannot establish a date without supporting information.\" Evidence that is useful but tentative and open to revision is \"provisional.\" Choice B is incorrect. \"Definitive\" means final and conclusive, but the letter \"cannot establish a date\" alone. Choice C is incorrect. \"Independent\" would mean the letter can stand on its own, but it needs \"supporting information.\" Choice D is incorrect. \"Inconsequential\" means unimportant, but the letter still \"offers a clue\" about the age.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-03",
+     "number": 3,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Cross-Text Connections",
+     "passage": "Text 1\nA hypothetical exhibition juxtaposes two sculptors whose works share a highly distinctive surface texture. The curator argues that the similarity makes it useful to read the later sculptor's work in light of the earlier sculptor's program, even though no direct influence has been documented.\n\nText 2\nIn discussing comparative criticism, an art historian distinguishes an illuminating analogy from an account of artistic development. A feature common to two works can bring aspects of both into sharper focus. But if a critic argues that the later artist's choices were a response to the earlier program, the existence of the common feature does not by itself justify that stronger historical account.",
+     "prompt": "Which statement would both authors most likely agree with?",
+     "choices": {
+      "A": "A comparison is worthwhile in criticism to the extent that it establishes how an earlier work was received.",
+      "B": "A shared formal feature is sufficient evidence for explaining why a later artist made a particular choice.",
+      "C": "A comparison can yield interpretive insight even when a causal relationship between the works has not been established.",
+      "D": "A critic ought to reserve interpretation of a later work until a documentary link to earlier works is found."
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer. The curator in Text 1 finds it \"useful to read the later sculptor's work in light of the earlier sculptor's program, even though no direct influence has been documented.\" The art historian in Text 2 agrees that a common feature \"can bring aspects of both into sharper focus,\" while denying only that it proves a historical response. Both therefore accept that a comparison can be illuminating without an established causal link. Choice B is incorrect. Text 2 explicitly says that a common feature \"does not by itself justify\" an account of why the later artist made a choice, and Text 1 does not claim influence either. Choice A is incorrect. Neither text discusses how the earlier work was received; both value comparison for interpretive insight. Choice D is incorrect. Text 1's curator interprets the later work without any documented link, and Text 2 endorses illuminating analogies, so neither author would require such a link before interpretation.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-04",
+     "number": 4,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Central Ideas and Details",
+     "passage": "A hypothetical team studying the exchange of handwritten recipes notices that cooks in several households changed the same ingredient in a popular dessert during a period of rising food prices. The team initially interprets the shared substitution as evidence of communication among the households. But a record of local prices shows that the replacement ingredient remained cheap while the original became expensive. The team argues that an economic incentive shared by the households could produce the same modification without direct communication. It proposes looking for shared modifications that confer no obvious practical advantage, such as an unusual but functionally inconsequential arrangement of the instructions.",
+     "prompt": "Which choice best states the main idea of the text?",
+     "choices": {
+      "A": "A shared recipe modification can arise independently, so different evidence is needed to infer transmission.",
+      "B": "Price records establish that households exchanged recipes to reduce the cost of making desserts.",
+      "C": "A common substitution provides stronger evidence of communication than changes to written instructions do.",
+      "D": "Households may have communicated about recipes without realizing the economic benefits of their substitutions."
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer. The team first thinks the shared ingredient change shows that households communicated. Price records show that every household had the same economic reason to make the change, so it could have happened independently. The team therefore proposes looking for shared changes with no practical advantage as better evidence of transmission. Choice B is incorrect. The price records show a shared incentive that could explain the change without any recipe exchange. Choice C is incorrect. The text suggests the opposite: an unusual arrangement of instructions would be stronger evidence than a money-saving substitution. Choice D is incorrect. The text says nothing about whether households realized the economic benefits.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-05",
+     "number": 5,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Central Ideas and Details",
+     "passage": "There was a narrow balcony above the bindery, from which the owner's daughter could watch the apprentices folding sheets. She had been forbidden to interrupt their work, but she could tell from the movement of their hands when a pile was out of order. One afternoon the youngest apprentice began folding the sheets from a new bundle. She saw him turn the first sheet twice, then look furtively at his neighbor's bench. She tore a scrap from her notebook and folded it in the proper sequence. Letting it fall to the floor beside him, she walked away before he looked up. At supper, she listened with satisfaction as her father praised the apprentice for recovering from his mistake.",
+     "prompt": "What does the passage suggest about the owner's daughter?",
+     "choices": {
+      "A": "She hopes to show the apprentice that her father's restriction on interruptions is unreasonable.",
+      "B": "She believes her father should supervise the apprentices more closely during work.",
+      "C": "She wants the apprentices to recognize her skill at folding sheets of paper.",
+      "D": "She helps the apprentice while allowing him to receive credit for the correction."
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer. The daughter sees the apprentice struggling, drops a correctly folded scrap beside him, and \"walked away before he looked up.\" Later she listens \"with satisfaction\" as her father praises the apprentice for fixing his mistake. She helps him quietly and is pleased that he gets the credit. Choice A is incorrect. She follows the rule against interrupting and shows no wish to challenge it. Choice B is incorrect. Nothing suggests she wants her father to watch the apprentices more closely. Choice C is incorrect. She leaves before the apprentice sees her, so she is not seeking recognition for her skill.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-06",
+     "number": 6,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Command of Evidence: Textual",
+     "passage": "A researcher studying the transmission of a hypothetical set of weaving instructions notices that an unusual sequence of operations appears in manuals produced far apart. The sequence is awkward in written form but is efficient on looms fitted with a particular type of lever. She considers two explanations: that the manuals descend from a common written source or that weavers independently described the sequence after encountering similar equipment. She notes that a shared procedural detail would have limited evidential value if the equipment independently elicited it. Her prediction is that evidence of a common written ancestor will be strongest in aspects of the manuals that do not follow from the requirements of the weaving operation.",
+     "prompt": "Which finding, if true, would most directly support the common-written-source explanation?",
+     "choices": {
+      "A": "The manuals prescribe the unusual sequence in districts whose surviving looms have different frames but comparable lever mechanisms.",
+      "B": "The manuals share a misplaced instruction for recording the date, a detail unrelated to the loom or to the sequence of operations.",
+      "C": "Several surviving looms in the districts show wear in the positions associated with the unusual sequence.",
+      "D": "The manuals give different names to the lever while describing the same order of motions."
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer. The researcher predicts that evidence of a common written ancestor \"will be strongest in aspects of the manuals that do not follow from the requirements of the weaving operation.\" A shared misplaced instruction for recording the date has nothing to do with the loom, so similar equipment could not explain it; the most plausible explanation is copying from a common text. Choice A is incorrect. Comparable lever mechanisms across districts would explain the shared sequence through similar equipment, supporting the independent-description explanation instead. Choice C is incorrect. Wear on looms shows that the sequence was actually used on the equipment, which says nothing about whether the manuals share a written source. Choice D is incorrect. Different names for the lever alongside the same motions suggest independent descriptions of the same equipment-driven procedure, which weakens rather than supports a common written source.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-07",
+     "number": 7,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Boundaries",
+     "passage": "A team restoring a historical clock has identified three damaged components: a spring, a lever, and a small ______ the lever had been replaced at least once before, the other components appear to be original to the clock. The team will preserve the replacement lever as evidence of the object's repair history.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "gear. Although",
+      "B": "gear, although",
+      "C": "gear; although,",
+      "D": "gear although"
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer. The first sentence is complete once the list ends with \"a small gear,\" so a period belongs there. The next sentence begins with the dependent clause \"Although the lever had been replaced at least once before,\" which is followed by its main clause, \"the other components appear to be original.\" Choice B is incorrect. A comma here joins the first sentence to a new sentence that has its own main clause, creating a comma splice. Choice C is incorrect. The comma after \"although\" wrongly separates the word from the clause it introduces. Choice D is incorrect. With no punctuation, the two sentences run together.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "rw-08",
+     "number": 8,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Boundaries",
+     "passage": "An archivist has arranged the original letters in separate folders. She writes the date on each ______ she records the names of the sender and recipient in a digital catalogue. The folders are kept in a room separate from the computers used to access the catalogue. Researchers can use either the folders or the catalogue to locate a particular exchange.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "folder,",
+      "B": "folder;",
+      "C": "folder",
+      "D": "folder and,"
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer. \"She writes the date on each folder\" and \"she records the names of the sender and recipient in a digital catalogue\" are both complete sentences. A semicolon correctly joins two complete sentences. Choice A is incorrect. A comma alone cannot join two complete sentences, so this creates a comma splice. Choice C is incorrect. With no punctuation, the two sentences run together. Choice D is incorrect. The comma is wrongly placed after \"and\" instead of before it.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "rw-09",
+     "number": 9,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Form, Structure, and Sense",
+     "passage": "A fictional historian describes two editions of a catalogue prepared by a scientific society. The first edition listed instruments in alphabetical order, without distinguishing those designed by the society from those acquired from elsewhere. The second grouped the instruments by their intended use. By the time the second edition appeared, the society ______ a separate archive of purchase records, so there was no longer a need to identify the origins of instruments in the catalogue itself.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "will establish",
+      "B": "would establish",
+      "C": "had established",
+      "D": "is establishing"
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer. The archive existed \"by the time the second edition appeared,\" which is itself a past event. An action completed before another past event calls for the past perfect tense, \"had established.\" Choice A is incorrect. \"Will establish\" places the action in the future, which conflicts with the past events in the text. Choice B is incorrect. \"Would establish\" suggests the archive came later, but it had to exist already for the catalogue to stop listing origins. Choice D is incorrect. \"Is establishing\" is present tense and does not fit a narrative set in the past.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-10",
+     "number": 10,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Form, Structure, and Sense",
+     "passage": "A fictional restoration team discovered that the original ceiling panels in a theatre had been removed at different times. Some were reused in a later addition, others were stored in a warehouse, and a small number had been altered so substantially that their original shapes were difficult to determine. A surviving plan indicates the positions of the original pieces, but its measurements are not sufficiently detailed to identify them individually. Comparing measurements taken before the panels were removed with ______ after the warehouse was opened, the team identified several pieces that could be returned to their former locations.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "that taken",
+      "B": "those were taken",
+      "C": "them taken",
+      "D": "those taken"
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer. The blank stands for a second set of measurements, so the plural pronoun \"those\" is needed, and \"taken after the warehouse was opened\" describes them. \"Comparing measurements ... with those taken after\" is clear and parallel. Choice A is incorrect. \"That\" is singular, but it refers to the plural \"measurements.\" Choice B is incorrect. \"Those were taken\" creates a full clause where the sentence needs only a noun phrase after \"with.\" Choice C is incorrect. \"Them\" refers back to the earlier measurements themselves, so the sentence would compare the measurements with themselves; \"those\" is needed for a different set.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-11",
+     "number": 11,
+     "type": "mc",
+     "domain": "Expression of Ideas",
+     "skill": "Transitions",
+     "passage": "A hypothetical historian investigates the use of a particular honorific in correspondence between merchants and officials. She finds that merchants use the honorific when writing to officials of quite different rank, so the word cannot reliably be used to identify an individual recipient's office. This finding seems to undermine a colleague's claim that the honorific conveys information about the relationship between writer and recipient. ______ the historian discovers that merchants who use the honorific toward several officials generally omit it when writing to other merchants. The usage could thus encode a distinction between types of relationship without marking the recipient's precise position in an administrative hierarchy.",
+     "prompt": "Which choice completes the text with the most logical transition?",
+     "choices": {
+      "A": "For instance,",
+      "B": "Accordingly,",
+      "C": "However,",
+      "D": "In other words,"
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer. The previous sentence says the first finding \"seems to undermine\" the colleague's claim. The next sentence presents a contrasting finding (merchants omit the honorific with fellow merchants) that instead supports the idea that the word marks a type of relationship. \"However\" correctly signals this shift. Choice A is incorrect. \"For instance\" introduces an example of the preceding point, but the new finding works against, rather than illustrates, the apparent undermining of the colleague's claim. Choice B is incorrect. \"Accordingly\" signals a consequence, but the new discovery does not follow from the previous sentence; it counters it. Choice D is incorrect. \"In other words\" introduces a restatement, but the new finding adds different information rather than rephrasing the previous point.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-12",
+     "number": 12,
+     "type": "mc",
+     "domain": "Expression of Ideas",
+     "skill": "Rhetorical Synthesis",
+     "passage": "While researching a topic, a student has taken the following notes:\n• A hypothetical team reconstructs a musical instrument using descriptions in two inventories.\n• Inventory A gives the width of the instrument's body and the number of strings.\n• Inventory B gives the length of the strings and the distance between the bridge and the lower edge of the body.\n• Neither inventory specifies the material of the strings.\n• The team builds two otherwise identical versions of the instrument, one with gut strings and one with metal strings.\n• Both versions conform to the dimensional information in the inventories.\n• Listeners prefer the tone of the gut-string version in a modern performance space.",
+     "prompt": "The student wants to explain why the listeners’ preference cannot resolve a historical uncertainty about the instrument. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+     "choices": {
+      "A": "The inventories provide complementary information about the instrument’s dimensions, enabling the team to reconstruct versions with gut and metal strings.",
+      "B": "Although the gut-string version was preferred by modern listeners, both versions fit the records, which do not identify the original string material.",
+      "C": "The preferred tone of the gut-string version suggests that the inventories are more accurate about dimensions than about the instrument’s materials.",
+      "D": "The gut-string reconstruction was preferred in a modern venue, whereas the metal-string reconstruction shared its dimensions."
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer. It identifies the historical uncertainty (the records \"do not identify the original string material\") and explains why the preference cannot resolve it: both versions are consistent with the inventories, so a modern listener's preference for gut strings says nothing about which material was originally used. Choice A is incorrect. It describes how the reconstructions were made but does not mention the listeners' preference or explain why it cannot settle the uncertainty. Choice C is incorrect. It treats the preference as evidence about the inventories' accuracy, which the notes do not support, and it does not explain why the preference fails to resolve the uncertainty. Choice D is incorrect. It notes that the versions share dimensions but does not state that the inventories leave the string material unspecified, so it does not explain the uncertainty or why the preference cannot resolve it.",
+     "difficulty": "medium"
+    }
+   ]
+  },
+  {
+   "section": "math",
+   "module": 1,
+   "minutes": 16,
+   "questions": [
+    {
+     "id": "math-01",
+     "number": 1,
+     "type": "mc",
+     "domain": "Geometry and Trigonometry",
+     "skill": "Right triangles and trigonometry",
+     "prompt": "In a right triangle, angle C is acute, the hypotenuse has length 26, and sin C=5/13. What is the perimeter of the triangle?",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Right triangle ABC, right angle B, AC=26, angle C=θ\" viewBox=\"0 0 460 265\" style=\"max-width:460px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit;font-size:14px;fill:currentColor\"><path d=\"M76 210 H375 L76 45 Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M76 190H96V210\" fill=\"none\" stroke=\"currentColor\"/><text x=\"237\" y=\"112\" text-anchor=\"middle\">26</text><text x=\"330\" y=\"199\">θ</text><text x=\"72\" y=\"35\">A</text><text x=\"63\" y=\"226\">B</text><text x=\"382\" y=\"215\">C</text></svg>",
+     "choices": {
+      "A": "60",
+      "B": "36",
+      "C": "50",
+      "D": "52"
+     },
+     "answer": "A",
+     "explanation": "Choice A is correct. The sine of angle C is the opposite leg over the hypotenuse, so the opposite leg is 26(5/13) = 10. By the Pythagorean theorem, the other leg is √(26² − 10²) = √576 = 24. The perimeter is 26 + 10 + 24 = 60. Choice B is incorrect. This adds only the hypotenuse and the leg of length 10 and leaves out the third side. Choice C is incorrect. This adds only the hypotenuse and the leg of length 24 and leaves out the leg of length 10. Choice D is incorrect. This finds the third side as 26 − 10 = 16 instead of using the Pythagorean theorem.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "math-02",
+     "number": 2,
+     "type": "mc",
+     "domain": "Algebra",
+     "skill": "Linear functions",
+     "prompt": "A process starts with a fixed mass and adds material at a constant rate. The total mass is 94 grams after 3 minutes and 171 grams after 10 minutes. The same process is adjusted so that the initial mass is unchanged but the rate of addition is 4 grams per minute smaller. What is the total mass after 12 minutes under the adjusted process?",
+     "choices": {
+      "A": "145",
+      "B": "193",
+      "C": "138",
+      "D": "157"
+     },
+     "answer": "A",
+     "explanation": "Choice A is correct. The original rate is (171 − 94)/(10 − 3) = 77/7 = 11 grams per minute. The initial mass is 94 − 3(11) = 61 grams. The adjusted rate is 11 − 4 = 7 grams per minute, so after 12 minutes the mass is 61 + 7(12) = 145 grams. Choice B is incorrect. This keeps the original rate: 61 + 11(12) = 193. Choice C is incorrect. This uses 11 minutes instead of 12: 61 + 7(11) = 138. Choice D is incorrect. This starts from the mass at minute 3 and adds 9 minutes at the new rate, 94 + 7(9) = 157, but the first 3 minutes used the old rate.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "math-03",
+     "number": 3,
+     "type": "mc",
+     "domain": "Algebra",
+     "skill": "Systems of two linear equations in two variables",
+     "prompt": "A supplier sells two sizes of metal sheets. The small sheet weighs <i>s</i> kilograms and the large sheet weighs <i>l</i> kilograms. A shipment of 5 small and 3 large sheets weighs 66 kilograms. A second shipment, consisting of 2 small and 7 large sheets, weighs 96 kilograms. A third shipment contains 8 small sheets and 9 large sheets. What is its total weight, in kilograms?",
+     "choices": {
+      "A": "168",
+      "B": "132",
+      "C": "156",
+      "D": "150"
+     },
+     "answer": "C",
+     "explanation": "Choice C is correct. Multiply 5<i>s</i> + 3<i>l</i> = 66 by 2 and 2<i>s</i> + 7<i>l</i> = 96 by 5, then subtract: 35<i>l</i> − 6<i>l</i> = 480 − 132, so 29<i>l</i> = 348 and <i>l</i> = 12. Then 5<i>s</i> + 36 = 66, so <i>s</i> = 6. The third shipment weighs 8(6) + 9(12) = 48 + 108 = 156 kilograms. Choice A is incorrect. This counts 10 large sheets instead of 9: 48 + 120 = 168. Choice B is incorrect. This counts 7 large sheets instead of 9: 48 + 84 = 132. Choice D is incorrect. This counts 7 small sheets instead of 8: 42 + 108 = 150.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "math-04",
+     "number": 4,
+     "type": "mc",
+     "domain": "Problem-Solving and Data Analysis",
+     "skill": "Probability and conditional probability",
+     "prompt": "The table shows results from two inspections of manufactured parts. A part is chosen at random from those that passed at least one inspection. What is the probability that the selected part passed exactly one inspection?",
+     "table": {
+      "headers": [
+       "",
+       "Passed second",
+       "Failed second"
+      ],
+      "rows": [
+       [
+        "Passed first",
+        "36",
+        "18"
+       ],
+       [
+        "Failed first",
+        "12",
+        "12"
+       ]
+      ]
+     },
+     "choices": {
+      "A": "5/8",
+      "B": "5/11",
+      "C": "6/11",
+      "D": "5/13"
+     },
+     "answer": "B",
+     "explanation": "Choice B is correct. Parts that passed at least one inspection are those that passed both (36), passed only the first (18), or passed only the second (12), for a total of 66. Parts that passed exactly one inspection number 18 + 12 = 30. The probability is 30/66 = 5/11. Choice A is incorrect. This divides by 48, the parts that passed the second inspection, instead of 66. Choice C is incorrect. This finds the probability of passing both inspections, 36/66. Choice D is incorrect. This divides by all 78 parts, including the 12 that failed both inspections.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "math-05",
+     "number": 5,
+     "type": "mc",
+     "domain": "Algebra",
+     "skill": "Systems of two linear equations in two variables",
+     "prompt": "The system below has a unique solution (<i>x</i>, <i>y</i>) for which <i>y</i> = 2<i>x</i>. The line represented by the second equation also passes through (3, −4). What is the value of 3<i>a</i> − <i>b</i>?<br><br>3<i>x</i> − 2<i>y</i> = −7<br><i>a</i><i>x</i> + <i>b</i><i>y</i> = 35",
+     "choices": {
+      "A": "29",
+      "B": "25",
+      "C": "7",
+      "D": "11"
+     },
+     "answer": "A",
+     "explanation": "Choice A is correct. Substituting <i>y</i> = 2<i>x</i> into the first equation gives 3<i>x</i> − 4<i>x</i> = −7, so <i>x</i> = 7 and <i>y</i> = 14. The point (7, 14) lies on the second line: 7<i>a</i> + 14<i>b</i> = 35, or <i>a</i> + 2<i>b</i> = 5. The point (3, −4) also lies on it: 3<i>a</i> − 4<i>b</i> = 35. From <i>a</i> = 5 − 2<i>b</i>, 3(5 − 2<i>b</i>) − 4<i>b</i> = 35, so −10<i>b</i> = 20 and <i>b</i> = −2; then <i>a</i> = 9. Therefore 3<i>a</i> − <i>b</i> = 27 + 2 = 29. Choice B is incorrect. This is the value of 3<i>a</i> + <i>b</i>. Choice C is incorrect. This is the value of <i>a</i> + <i>b</i>. Choice D is incorrect. This is the value of <i>a</i> − <i>b</i>.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "math-06",
+     "number": 6,
+     "type": "mc",
+     "domain": "Geometry and Trigonometry",
+     "skill": "Right triangles and trigonometry",
+     "prompt": "In right triangle ABC, angle B is a right angle, sin C = 8/17, and the area of the triangle is 135 square units. What is the length of side AC?",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Right triangle ABC, right angle B, BC is the adjacent leg, AB the opposite leg, AC the hypotenuse, angle C=θ\" viewBox=\"0 0 460 265\" style=\"max-width:460px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit;font-size:14px;fill:currentColor\"><path d=\"M76 210 H375 L76 45 Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M76 190H96V210\" fill=\"none\" stroke=\"currentColor\"/><text x=\"226\" y=\"232\" text-anchor=\"middle\">BC</text><text x=\"53\" y=\"130\" text-anchor=\"middle\">AB</text><text x=\"237\" y=\"112\" text-anchor=\"middle\">AC</text><text x=\"330\" y=\"199\">θ</text><text x=\"72\" y=\"35\">A</text><text x=\"63\" y=\"226\">B</text><text x=\"382\" y=\"215\">C</text></svg>",
+     "choices": {
+      "A": "45/2",
+      "B": "34",
+      "C": "17",
+      "D": "51/2"
+     },
+     "answer": "D",
+     "explanation": "Choice D is correct. Since sin C = 8/17, the side opposite angle C is 8<i>t</i> and the hypotenuse AC is 17<i>t</i> for some <i>t</i> &gt; 0. The other leg is √(17² − 8²)<i>t</i> = 15<i>t</i>. The area is (1/2)(8<i>t</i>)(15<i>t</i>) = 60<i>t</i>² = 135, so <i>t</i>² = 9/4 and <i>t</i> = 3/2. Then AC = 17(3/2) = 51/2. Choice A is incorrect. This is the longer leg, 15(3/2), not the hypotenuse. Choice B is incorrect. This uses a scale factor of 2 instead of 3/2. Choice C is incorrect. This uses the ratio 17 without scaling it to match the area.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "math-07",
+     "number": 7,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear functions",
+     "prompt": "An exponential function <i>f</i> is defined by <i>f</i>(<i>t</i>)=<i>a</i>·<i>b</i><sup><i>t</i></sup>, where <i>a</i> and <i>b</i> are positive constants. The function <i>g</i> is defined by <i>g</i>(<i>t</i>)=<i>f</i>(<i>t</i>+2)/<i>f</i>(<i>t</i>−1). If <i>g</i>(4)=64 and <i>f</i>(2)=80, what is <i>f</i>(−1)?",
+     "choices": {
+      "A": "5",
+      "B": "5/4",
+      "C": "20",
+      "D": "1/4"
+     },
+     "answer": "B",
+     "explanation": "Choice B is correct. Here <i>g</i>(<i>t</i>) = <i>a</i><i>b</i><sup><i>t</i>+2</sup>/(<i>a</i><i>b</i><sup><i>t</i>−1</sup>) = <i>b</i>³, so <i>b</i>³ = 64 and <i>b</i> = 4. Then <i>f</i>(2) = <i>a</i>(16) = 80, so <i>a</i> = 5. So <i>f</i>(−1) = 5(4<sup>−1</sup>) = 5/4. Choice A is incorrect. This is the value of <i>a</i>, which is <i>f</i>(0), not <i>f</i>(−1). Choice C is incorrect. This divides 80 by 4 only once, which gives <i>f</i>(1). Choice D is incorrect. This is 4<sup>−1</sup> without multiplying by <i>a</i> = 5.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "math-08",
+     "number": 8,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Equivalent expressions",
+     "prompt": "The polynomial P(<i>x</i>) = <i>x</i>⁴ + <i>a</i><i>x</i>² + <i>b</i> can be expressed as (<i>x</i>² + <i>c</i><i>x</i> + 7)(<i>x</i>² − <i>c</i><i>x</i> + 7) for a positive constant <i>c</i>. If <i>a</i> = −11, what is the value of <i>c</i> + <i>b</i>?",
+     "choices": {
+      "A": "44",
+      "B": "30",
+      "C": "42",
+      "D": "54"
+     },
+     "answer": "D",
+     "explanation": "Choice D is correct. The product has the form (<i>x</i>² + 7 + <i>c</i><i>x</i>)(<i>x</i>² + 7 − <i>c</i><i>x</i>) = (<i>x</i>² + 7)² − <i>c</i>²<i>x</i>² = <i>x</i>⁴ + (14 − <i>c</i>²)<i>x</i>² + 49. So 14 − <i>c</i>² = −11, which gives <i>c</i>² = 25 and <i>c</i> = 5, and <i>b</i> = 49. So <i>c</i> + <i>b</i> = 54. Choice A is incorrect. This finds <i>b</i> − <i>c</i> = 49 − 5 instead of the sum. Choice B is incorrect. This adds <i>c</i>² = 25 to <i>c</i> instead of using <i>b</i> = 49. Choice C is incorrect. This finds 49 − 7 instead of adding <i>c</i> to <i>b</i>.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "math-09",
+     "number": 9,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear functions",
+     "prompt": "The graph of <i>y</i>=<i>f</i>(<i>x</i>) is a parabola with vertex (4, 1). The graph passes through (2, 9). The function <i>g</i> is defined by <i>g</i>(<i>x</i>)=<i>f</i>(<i>x</i>+3)−1. For what positive value of <i>x</i> does <i>g</i>(<i>x</i>)=18?",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Graph of f; data points [(2, 9), (4, 1), (6, 9)]\" viewBox=\"0 0 460 265\" style=\"max-width:460px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit;font-size:14px;fill:currentColor\"><text x=\"235\" y=\"16\" text-anchor=\"middle\" font-weight=\"bold\">Graph of f</text><path d=\"M66 214.0H430\" stroke=\"currentColor\" opacity=\".17\"/><text x=\"58\" y=\"218.0\" text-anchor=\"end\">0</text><path d=\"M66 167.75H430\" stroke=\"currentColor\" opacity=\".17\"/><text x=\"58\" y=\"171.75\" text-anchor=\"end\">10</text><path d=\"M66 121.5H430\" stroke=\"currentColor\" opacity=\".17\"/><text x=\"58\" y=\"125.5\" text-anchor=\"end\">20</text><path d=\"M66 75.25H430\" stroke=\"currentColor\" opacity=\".17\"/><text x=\"58\" y=\"79.25\" text-anchor=\"end\">30</text><path d=\"M66 29.0H430\" stroke=\"currentColor\" opacity=\".17\"/><text x=\"58\" y=\"33.0\" text-anchor=\"end\">40</text><path d=\"M66.0 29V214\" stroke=\"currentColor\" opacity=\".12\"/><text x=\"66.0\" y=\"231\" text-anchor=\"middle\">0</text><path d=\"M111.5 29V214\" stroke=\"currentColor\" opacity=\".12\"/><text x=\"111.5\" y=\"231\" text-anchor=\"middle\">1</text><path d=\"M157.0 29V214\" stroke=\"currentColor\" opacity=\".12\"/><text x=\"157.0\" y=\"231\" text-anchor=\"middle\">2</text><path d=\"M202.5 29V214\" stroke=\"currentColor\" opacity=\".12\"/><text x=\"202.5\" y=\"231\" text-anchor=\"middle\">3</text><path d=\"M248.0 29V214\" stroke=\"currentColor\" opacity=\".12\"/><text x=\"248.0\" y=\"231\" text-anchor=\"middle\">4</text><path d=\"M293.5 29V214\" stroke=\"currentColor\" opacity=\".12\"/><text x=\"293.5\" y=\"231\" text-anchor=\"middle\">5</text><path d=\"M339.0 29V214\" stroke=\"currentColor\" opacity=\".12\"/><text x=\"339.0\" y=\"231\" text-anchor=\"middle\">6</text><path d=\"M384.5 29V214\" stroke=\"currentColor\" opacity=\".12\"/><text x=\"384.5\" y=\"231\" text-anchor=\"middle\">7</text><path d=\"M430.0 29V214\" stroke=\"currentColor\" opacity=\".12\"/><text x=\"430.0\" y=\"231\" text-anchor=\"middle\">8</text><path d=\"M66 29V214H430\" fill=\"none\" stroke=\"currentColor\"/><polyline fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" points=\"66.0,61.4 67.8,64.3 69.6,67.2 71.5,70.1 73.3,73.0 75.1,75.8 76.9,78.6 78.7,81.4 80.6,84.1 82.4,86.8 84.2,89.5 86.0,92.1 87.8,94.8 89.7,97.4 91.5,99.9 93.3,102.4 95.1,104.9 96.9,107.4 98.8,109.9 100.6,112.3 102.4,114.7 104.2,117.0 106.0,119.3 107.9,121.6 109.7,123.9 111.5,126.1 113.3,128.3 115.1,130.5 117.0,132.7 118.8,134.8 120.6,136.9 122.4,138.9 124.2,140.9 126.1,142.9 127.9,144.9 129.7,146.8 131.5,148.8 133.3,150.6 135.2,152.5 137.0,154.3 138.8,156.1 140.6,157.9 142.4,159.6 144.3,161.3 146.1,163.0 147.9,164.6 149.7,166.2 151.5,167.8 153.4,169.4 155.2,170.9 157.0,172.4 158.8,173.8 160.6,175.3 162.5,176.7 164.3,178.1 166.1,179.4 167.9,180.7 169.7,182.0 171.6,183.3 173.4,184.5 175.2,185.7 177.0,186.9 178.8,188.0 180.7,189.1 182.5,190.2 184.3,191.2 186.1,192.3 187.9,193.3 189.8,194.2 191.6,195.2 193.4,196.1 195.2,196.9 197.0,197.8 198.9,198.6 200.7,199.4 202.5,200.1 204.3,200.9 206.1,201.5 208.0,202.2 209.8,202.8 211.6,203.5 213.4,204.0 215.2,204.6 217.1,205.1 218.9,205.6 220.7,206.0 222.5,206.5 224.3,206.9 226.2,207.2 228.0,207.6 229.8,207.9 231.6,208.2 233.4,208.4 235.3,208.6 237.1,208.8 238.9,209.0 240.7,209.1 242.5,209.2 244.4,209.3 246.2,209.4 248.0,209.4 249.8,209.4 251.6,209.3 253.5,209.2 255.3,209.1 257.1,209.0 258.9,208.8 260.7,208.6 262.6,208.4 264.4,208.2 266.2,207.9 268.0,207.6 269.8,207.2 271.7,206.9 273.5,206.5 275.3,206.0 277.1,205.6 278.9,205.1 280.8,204.6 282.6,204.0 284.4,203.5 286.2,202.8 288.0,202.2 289.9,201.5 291.7,200.9 293.5,200.1 295.3,199.4 297.1,198.6 299.0,197.8 300.8,196.9 302.6,196.1 304.4,195.2 306.2,194.2 308.1,193.3 309.9,192.3 311.7,191.2 313.5,190.2 315.3,189.1 317.2,188.0 319.0,186.9 320.8,185.7 322.6,184.5 324.4,183.3 326.3,182.0 328.1,180.7 329.9,179.4 331.7,178.1 333.5,176.7 335.4,175.3 337.2,173.8 339.0,172.4 340.8,170.9 342.6,169.4 344.5,167.8 346.3,166.2 348.1,164.6 349.9,163.0 351.7,161.3 353.6,159.6 355.4,157.9 357.2,156.1 359.0,154.3 360.8,152.5 362.7,150.6 364.5,148.8 366.3,146.8 368.1,144.9 369.9,142.9 371.8,140.9 373.6,138.9 375.4,136.9 377.2,134.8 379.0,132.7 380.9,130.5 382.7,128.3 384.5,126.1 386.3,123.9 388.1,121.6 390.0,119.3 391.8,117.0 393.6,114.7 395.4,112.3 397.2,109.9 399.1,107.4 400.9,104.9 402.7,102.4 404.5,99.9 406.3,97.4 408.2,94.8 410.0,92.1 411.8,89.5 413.6,86.8 415.4,84.1 417.3,81.4 419.1,78.6 420.9,75.8 422.7,73.0 424.5,70.1 426.4,67.2 428.2,64.3 430.0,61.4\"/><circle cx=\"157.0\" cy=\"172.375\" r=\"4\" fill=\"currentColor\"/><circle cx=\"248.0\" cy=\"209.375\" r=\"4\" fill=\"currentColor\"/><circle cx=\"339.0\" cy=\"172.375\" r=\"4\" fill=\"currentColor\"/><text x=\"248\" y=\"249\" text-anchor=\"middle\">x</text><text transform=\"translate(16 122) rotate(-90)\" text-anchor=\"middle\">y</text></svg>",
+     "choices": {
+      "A": "7",
+      "B": "3",
+      "C": "4",
+      "D": "6"
+     },
+     "answer": "C",
+     "explanation": "Choice C is correct. With vertex (4, 1), <i>f</i>(<i>x</i>) = <i>k</i>(<i>x</i> − 4)² + 1. Using (2, 9), 4<i>k</i> + 1 = 9, so <i>k</i> = 2. Then <i>g</i>(<i>x</i>) = <i>f</i>(<i>x</i> + 3) − 1 = 2(<i>x</i> − 1)². Setting 2(<i>x</i> − 1)² = 18 gives (<i>x</i> − 1)² = 9, so <i>x</i> = 4 or <i>x</i> = −2. The positive value is 4. Choice A is incorrect. This solves <i>f</i>(<i>x</i>) = 19 and ignores the shift 3 units to the left. Choice B is incorrect. This is the distance from the axis of symmetry, not the <i>x</i>-value. Choice D is incorrect. This adds the shift of 3 to the distance of 3 instead of placing the axis at <i>x</i> = 1.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "math-10",
+     "number": 10,
+     "type": "spr",
+     "domain": "Algebra",
+     "skill": "Linear inequalities in one or two variables",
+     "prompt": "A warehouse stores rectangular crates in two rows. The number of crates in the first row is <i>x</i> and in the second is <i>y</i>, where <i>x</i> and <i>y</i> are positive integers. The total is at least 19 and at most 22. The second row contains at least twice as many crates as the first, but at most three times as many. How many ordered pairs (<i>x</i>, <i>y</i>) satisfy these conditions?",
+     "answer": [
+      "8"
+     ],
+     "explanation": "The correct answer is 8. Let the total be <i>n</i> = <i>x</i> + <i>y</i>, so <i>y</i> = <i>n</i> − <i>x</i>. The condition 2<i>x</i> ≤ <i>y</i> ≤ 3<i>x</i> becomes 3<i>x</i> ≤ <i>n</i> ≤ 4<i>x</i>, or <i>n</i>/4 ≤ <i>x</i> ≤ <i>n</i>/3. For <i>n</i> = 19, <i>x</i> can be 5 or 6. For <i>n</i> = 20, <i>x</i> can be 5 or 6. For <i>n</i> = 21, <i>x</i> can be 6 or 7. For <i>n</i> = 22, <i>x</i> can be 6 or 7. Each case gives 2 pairs, so there are 8 ordered pairs.",
+     "difficulty": "medium"
+    }
+   ]
+  }
+ ]
+}

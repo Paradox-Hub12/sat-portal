@@ -1,0 +1,426 @@
+{
+ "id": "mini-easy-8",
+ "title": "Easy Mini Test 8",
+ "mini": true,
+ "level": "easy",
+ "note": "All questions are original. They were first drafted with an AI writing tool and then checked, corrected, and partly rewritten for SAT Portal. Some passages describe hypothetical studies; data labeled hypothetical are invented for practice.",
+ "modules": [
+  {
+   "section": "rw",
+   "module": 1,
+   "minutes": 14,
+   "questions": [
+    {
+     "id": "rw-01",
+     "number": 1,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Words in Context",
+     "passage": "A team organizes photographs of a collection of woven baskets by the location where each basket was made. The photographs show the bases and rims as well as the sides of the baskets. Many baskets have similar shapes, so shape alone is not a reliable way to identify a location. The team finds that differences in the weaving pattern help ______ the region where an unlabelled basket was made.",
+     "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+     "choices": {
+      "A": "survey",
+      "B": "characterize",
+      "C": "preserve",
+      "D": "identify"
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer. The text says shape \"alone is not a reliable way to identify a location,\" so the team needs another clue for telling where an unlabelled basket came from. The weaving pattern helps \"identify,\" or figure out, that region. Choice A is incorrect. \"Survey\" means to look over or examine an area, which does not fit the goal of naming the region a basket came from. Choice B is incorrect. \"Characterize\" means to describe the qualities of something, but the team wants to determine which region made the basket, not describe the region. Choice C is incorrect. \"Preserve\" means to protect from damage, and the weaving pattern cannot protect a region.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "rw-02",
+     "number": 2,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Words in Context",
+     "passage": "A hypothetical researcher records the same short speech in several rooms. The speaker maintains the same distance from the microphone during each recording. In rooms with bare walls, the sound persists briefly after the speaker stops. In rooms with thick curtains, it disappears more quickly. The curtains appear to ______ reflections of sound, making successive words easier to hear separately.",
+     "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+     "choices": {
+      "A": "intensify",
+      "B": "prolong",
+      "C": "suppress",
+      "D": "register"
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer. In rooms with thick curtains, the sound \"disappears more quickly,\" which means the curtains reduce sound reflections. \"Suppress,\" meaning to hold back or reduce, fits this effect and explains why the words become easier to hear separately. Choice A is incorrect. \"Intensify\" means to make stronger, but the curtains make the sound fade faster. Choice B is incorrect. \"Prolong\" means to make last longer, which describes the bare-walled rooms, not the curtained ones. Choice D is incorrect. \"Register\" means to detect or record, and the text does not suggest the curtains record anything.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "rw-03",
+     "number": 3,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Text Structure and Purpose",
+     "passage": "A small publishing house distributes its books in cardboard sleeves rather than boxes. The sleeves are thinner and occupy less storage space. The cardboard boxes have a layer of packing material between their sides and the book covers. To check whether the sleeves adequately protect books during delivery, staff mail identical copies in the two kinds of packaging. They compare the condition of the books when they arrive.",
+     "prompt": "Which choice best describes the main purpose of the text?",
+     "choices": {
+      "A": "To show how a distributor selects its delivery routes",
+      "B": "To explain the book printing process",
+      "C": "To describe a test of a packaging method",
+      "D": "To compare the storage needs of books of different sizes"
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer. The text explains that staff want \"to check whether the sleeves adequately protect books during delivery,\" so they mail identical copies in sleeves and in boxes and compare them. The main purpose is to describe this test of a packaging method. Choice A is incorrect. The text never discusses how delivery routes are chosen. Choice B is incorrect. The text is about packaging finished books, not about how books are printed. Choice D is incorrect. The books mailed are identical copies, so the text does not compare books of different sizes.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "rw-04",
+     "number": 4,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Central Ideas and Details",
+     "passage": "Tomas had copied the outlines of the keys in his ledger until he could recognize their shapes without looking at the locks. When the shopkeeper brought him a broken key, however, he found that the ledger was of little use. The ledger recorded the original outlines, but it did not record changes in the thickness of the metal. He laid the pieces on a strip of paper and examined the newly exposed edges, noting where the metal had worn thin.",
+     "prompt": "According to the text, which choice is true?",
+     "choices": {
+      "A": "The shopkeeper tells Tomas to draw the damaged key.",
+      "B": "Tomas adapts his method when the drawings prove insufficient.",
+      "C": "The key breaks in a way that Tomas recognizes from his previous drawings.",
+      "D": "Tomas identifies the broken key by matching it to a drawing in his ledger."
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer. Tomas finds that his ledger \"was of little use\" because it \"did not record changes in the thickness of the metal.\" So he changes his approach: he lays the pieces on paper and examines \"the newly exposed edges.\" Choice A is incorrect. The shopkeeper only brings Tomas the broken key and gives no instruction to draw it. Choice C is incorrect. The text never says Tomas recognizes the way the key broke from his earlier drawings. Choice D is incorrect. Tomas does not match the key to a drawing; the text says the ledger was of little use for this key.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "rw-05",
+     "number": 5,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Command of Evidence: Quantitative",
+     "passage": "A hypothetical study compares two trays designed to collect condensed water from humid air. The trays begin with different amounts of water already inside them. Both trays are left in the same chamber, where temperature and humidity are kept constant. The researcher claims that tray R accumulates more additional water over the six-hour study than tray S does, despite starting with less.",
+     "prompt": "Which choice most effectively uses data from the graph to support the claim?",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Mass of condensed water; Tray R: 0 12, 2 27, 4 43, 6 56; Tray S: 0 15, 2 20, 4 25, 6 31\" viewBox=\"0 0 460 280\" style=\"max-width:460px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit;font-size:14px;fill:currentColor\"><text x=\"230\" y=\"16\" text-anchor=\"middle\" font-weight=\"bold\">Mass of condensed water</text><line x1=\"64\" y1=\"211.0\" x2=\"432\" y2=\"211.0\" stroke=\"currentColor\" opacity=\".18\"/><text x=\"55\" y=\"215.0\" text-anchor=\"end\">0</text><line x1=\"64\" y1=\"181.5\" x2=\"432\" y2=\"181.5\" stroke=\"currentColor\" opacity=\".18\"/><text x=\"55\" y=\"185.5\" text-anchor=\"end\">10</text><line x1=\"64\" y1=\"152.0\" x2=\"432\" y2=\"152.0\" stroke=\"currentColor\" opacity=\".18\"/><text x=\"55\" y=\"156.0\" text-anchor=\"end\">20</text><line x1=\"64\" y1=\"122.5\" x2=\"432\" y2=\"122.5\" stroke=\"currentColor\" opacity=\".18\"/><text x=\"55\" y=\"126.5\" text-anchor=\"end\">30</text><line x1=\"64\" y1=\"93.0\" x2=\"432\" y2=\"93.0\" stroke=\"currentColor\" opacity=\".18\"/><text x=\"55\" y=\"97.0\" text-anchor=\"end\">40</text><line x1=\"64\" y1=\"63.5\" x2=\"432\" y2=\"63.5\" stroke=\"currentColor\" opacity=\".18\"/><text x=\"55\" y=\"67.5\" text-anchor=\"end\">50</text><line x1=\"64\" y1=\"34.0\" x2=\"432\" y2=\"34.0\" stroke=\"currentColor\" opacity=\".18\"/><text x=\"55\" y=\"38.0\" text-anchor=\"end\">60</text><path d=\"M64 34V211H432\" fill=\"none\" stroke=\"currentColor\"/><text x=\"110.0\" y=\"228\" text-anchor=\"middle\">0</text><text x=\"202.0\" y=\"228\" text-anchor=\"middle\">2</text><text x=\"294.0\" y=\"228\" text-anchor=\"middle\">4</text><text x=\"386.0\" y=\"228\" text-anchor=\"middle\">6</text><polyline points=\"110.0,175.6 202.0,131.35 294.0,84.15 386.0,45.80000000000001\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"110.0\" cy=\"175.6\" r=\"3.6\" fill=\"currentColor\"/><circle cx=\"202.0\" cy=\"131.35\" r=\"3.6\" fill=\"currentColor\"/><circle cx=\"294.0\" cy=\"84.15\" r=\"3.6\" fill=\"currentColor\"/><circle cx=\"386.0\" cy=\"45.80000000000001\" r=\"3.6\" fill=\"currentColor\"/><text x=\"64\" y=\"269\" font-size=\"11\">Solid: Tray R</text><polyline points=\"110.0,166.75 202.0,152.0 294.0,137.25 386.0,119.55\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><circle cx=\"110.0\" cy=\"166.75\" r=\"3.6\" fill=\"currentColor\"/><circle cx=\"202.0\" cy=\"152.0\" r=\"3.6\" fill=\"currentColor\"/><circle cx=\"294.0\" cy=\"137.25\" r=\"3.6\" fill=\"currentColor\"/><circle cx=\"386.0\" cy=\"119.55\" r=\"3.6\" fill=\"currentColor\"/><text x=\"239\" y=\"269\" font-size=\"11\">Dashed: Tray S</text><text x=\"248.0\" y=\"246\" text-anchor=\"middle\">Hour</text><text transform=\"translate(15 122.5) rotate(-90)\" text-anchor=\"middle\">Mass (g)</text></svg>",
+     "choices": {
+      "A": "Tray R rises by 44 g, whereas tray S rises by 16 g.",
+      "B": "Tray R initially contains more water than tray S does.",
+      "C": "Tray S gains 31 g of water between hours 0 and 6.",
+      "D": "Tray R gains 29 g of water between hours 0 and 6."
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer. The graph shows tray R going from 12 g to 56 g, a gain of 56 − 12 = 44 g, while tray S goes from 15 g to 31 g, a gain of 31 − 15 = 16 g. Tray R gains more water even though it starts with less, which supports the claim. Choice B is incorrect. Tray R starts with 12 g and tray S with 15 g, so tray R starts with less water, not more. Choice C is incorrect. Tray S ends at 31 g but gains only 16 g; 31 g is its final mass, not its increase. Choice D is incorrect. Tray R gains 44 g, not 29 g, and this choice also says nothing about tray S.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "rw-06",
+     "number": 6,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Inferences",
+     "passage": "A fictional researcher compares two groups of volunteers who learn the names of unfamiliar tools. The groups study the same names for equal periods. One sees photographs of the tools and the other handles replicas. The second group recalls more names a week later, although both groups score equally immediately after studying. This suggests that handling replicas may ______",
+     "prompt": "Which choice most logically completes the text?",
+     "choices": {
+      "A": "reduce the time needed to learn the names of unfamiliar tools.",
+      "B": "help volunteers recognize the tools but not remember their names.",
+      "C": "make immediate recall more accurate than studying photographs does.",
+      "D": "improve retention over time without improving immediate recall."
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer. Both groups \"score equally immediately after studying,\" but the group that handled replicas \"recalls more names a week later.\" This suggests that handling replicas helps people remember over time without changing how well they remember right away. Choice A is incorrect. Both groups studied \"for equal periods,\" so the study gives no evidence about needing less time. Choice B is incorrect. The results show that the replica group remembered more names, not fewer. Choice C is incorrect. Immediate scores were equal, so handling replicas did not make immediate recall more accurate.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "rw-07",
+     "number": 7,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Boundaries",
+     "passage": "The fictional Orlen Museum recently received a box of unmounted photographs. Most show the same courtyard from different ______ a few depict the building's interior. Several photographs have dates written on their backs, although they have not been arranged chronologically. Staff members plan to digitize the photographs in groups so that viewers can compare the viewpoints. The original photographer's name appears on just three of the images.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "angles;",
+      "B": "angles,",
+      "C": "angles",
+      "D": "angles and,"
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer. \"Most show the same courtyard from different angles\" and \"a few depict the building's interior\" are both independent clauses. A semicolon correctly joins two independent clauses without a conjunction. Choice B is incorrect. A comma alone between two independent clauses creates a comma splice. Choice C is incorrect. With no punctuation, the two independent clauses run together as a fused sentence. Choice D is incorrect. The conjunction \"and\" needs a comma before it, not after it, so \"angles and,\" is punctuated incorrectly.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "rw-08",
+     "number": 8,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Boundaries",
+     "passage": "A hypothetical laboratory uses two types of sample labels. One type is printed with ink that fades under ultraviolet ______ the other is engraved on a thin metal strip. The labels remain attached to the samples throughout the experiment rather than to the storage containers. Researchers use the engraved strips when samples must be exposed to light for extended periods, since the engraved identifiers remain legible.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "light,",
+      "B": "light, however,",
+      "C": "light whereas,",
+      "D": "light, whereas"
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer. \"Whereas\" is a conjunction that shows contrast, and it turns \"the other is engraved on a thin metal strip\" into a dependent clause. A comma before \"whereas\" correctly links this clause to the main clause about the ink labels. Choice A is incorrect. A comma alone cannot join two independent clauses, so this creates a comma splice. Choice B is incorrect. \"However\" is not a conjunction, so placing it between commas still leaves a comma splice. Choice C is incorrect. It leaves out the needed comma before \"whereas\" and wrongly puts a comma after it, separating the word from its clause.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "rw-09",
+     "number": 9,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Form, Structure, and Sense",
+     "passage": "A series of portraits by the fictional artist Ines Varo ______ in a narrow gallery overlooking the courtyard. The artist often returned to the same sitters to depict them performing different tasks. Each portrait shows a person at work, and the paintings are grouped by the occupations of the people depicted rather than by the year of creation.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "are hanging",
+      "B": "have hung",
+      "C": "hangs",
+      "D": "hang"
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer. The subject of the sentence is \"series,\" which is singular. The phrase \"of portraits by the fictional artist Ines Varo\" only describes the series, so the verb must be the singular \"hangs.\" Choice A is incorrect. \"Are hanging\" is a plural verb and does not agree with the singular subject \"series.\" Choice B is incorrect. \"Have hung\" is a plural verb and does not agree with \"series.\" Choice D is incorrect. \"Hang\" is a plural verb; it would agree with \"portraits,\" but that word is part of a prepositional phrase, not the subject.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "rw-10",
+     "number": 10,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Form, Structure, and Sense",
+     "passage": "A researcher found three nearly identical notebooks in a collection. Two belonged to a surveyor; the third had been used by the surveyor's sister. The notebooks had no signatures, and their covers bore the same manufacturer’s stamp. To identify ______ author, the researcher compared the handwriting with signed letters from the same period.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "each notebooks'",
+      "B": "each notebook's",
+      "C": "each notebooks",
+      "D": "each notebook"
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer. \"Each\" must be followed by a singular noun, so \"notebook\" is correct. The author belongs to the notebook, so the singular possessive \"notebook's\" is needed. Choice A is incorrect. \"Notebooks'\" is a plural possessive, but \"each\" needs a singular noun. Choice C is incorrect. \"Notebooks\" is plural and not possessive, so it does not agree with \"each\" or show that the author belongs to the notebook. Choice D is incorrect. \"Notebook\" lacks the apostrophe and \"s\" needed to show that the author belongs to the notebook.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "rw-11",
+     "number": 11,
+     "type": "mc",
+     "domain": "Expression of Ideas",
+     "skill": "Transitions",
+     "passage": "A fictional museum reconstructs a damaged musical instrument using measurements of related surviving instruments. It prepares two proposed reconstructions, both consistent with the known dimensions of the damaged object. One reproduces the placement of openings found on instruments from the same region; the other reproduces the placement found on instruments from the same period. The museum has no independent evidence favoring either regional similarity or chronological similarity as a better guide. ______ the reconstructions are presented as alternative hypotheses rather than as successive stages in the restoration of a single design.",
+     "prompt": "Which choice completes the text with the most logical transition?",
+     "choices": {
+      "A": "For this reason,",
+      "B": "For instance,",
+      "C": "On the contrary,",
+      "D": "In the meantime,"
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer. The text says the museum \"has no independent evidence favoring\" either guide. Because of this, the two reconstructions are shown as alternative hypotheses. \"For this reason\" correctly signals that the last sentence is a result of the one before it. Choice B is incorrect. \"For instance\" introduces an example, but the last sentence is a consequence of the lack of evidence, not an example of it. Choice C is incorrect. \"On the contrary\" signals a contradiction, but the last sentence agrees with and follows from the earlier point. Choice D is incorrect. \"In the meantime\" signals something happening at the same time, but the sentence describes a result, not a time relationship.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "rw-12",
+     "number": 12,
+     "type": "mc",
+     "domain": "Expression of Ideas",
+     "skill": "Transitions",
+     "passage": "A fictional city council installs raised markers along a pedestrian route to make the edges of the path easier to detect. The markers are readily felt underfoot, and most remain intact after several months. ______ their effectiveness decreases near the plaza, where loose paving stones create similar sensations and make the markers difficult to distinguish.",
+     "prompt": "Which choice completes the text with the most logical transition?",
+     "choices": {
+      "A": "Accordingly,",
+      "B": "However,",
+      "C": "Similarly,",
+      "D": "Specifically,"
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer. The text first gives good news: the markers \"are readily felt underfoot\" and \"most remain intact.\" The next sentence says their effectiveness \"decreases near the plaza.\" \"However\" correctly signals this contrast between success and a problem. Choice A is incorrect. \"Accordingly\" signals a result, but reduced effectiveness near the plaza does not follow from the markers working well. Choice C is incorrect. \"Similarly\" signals a likeness, but the plaza problem contrasts with the earlier positive results. Choice D is incorrect. \"Specifically\" introduces a more detailed version of the previous point, but the plaza problem is an exception, not a detail of the success.",
+     "difficulty": "easy"
+    }
+   ]
+  },
+  {
+   "section": "math",
+   "module": 1,
+   "minutes": 16,
+   "questions": [
+    {
+     "id": "math-01",
+     "number": 1,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Equivalent expressions",
+     "prompt": "For <i>x</i>&gt;0, what is the value of (<i>x</i><sup>7</sup>/<i>x</i><sup>3</sup>)² when <i>x</i>=2?",
+     "choices": {
+      "A": "256",
+      "B": "64",
+      "C": "128",
+      "D": "16"
+     },
+     "answer": "A",
+     "explanation": "Choice A is correct. When you divide powers with the same base, subtract the exponents: <i>x</i><sup>7</sup>/<i>x</i><sup>3</sup> = <i>x</i><sup>4</sup>. Squaring multiplies the exponent by 2: (<i>x</i><sup>4</sup>)² = <i>x</i><sup>8</sup>. When <i>x</i> = 2, this is 2<sup>8</sup> = 256. Choice B is incorrect. This is 2<sup>6</sup>, which results from adding 2 to the exponent 4 instead of multiplying it by 2. Choice C is incorrect. This is 2<sup>7</sup>, which results from using only the numerator <i>x</i><sup>7</sup> and ignoring the denominator and the square. Choice D is incorrect. This is 2<sup>4</sup>, which results from forgetting to square <i>x</i><sup>4</sup>.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "math-02",
+     "number": 2,
+     "type": "spr",
+     "domain": "Algebra",
+     "skill": "Linear equations in two variables",
+     "prompt": "A point (<i>p</i>, −3) lies on the line defined by 3<i>y</i>−5<i>x</i>=21. What is <i>p</i>?",
+     "answer": [
+      "-6"
+     ],
+     "explanation": "The correct answer is −6. Since the point (<i>p</i>, −3) is on the line, substitute <i>x</i> = <i>p</i> and <i>y</i> = −3 into 3<i>y</i> − 5<i>x</i> = 21. This gives 3(−3) − 5<i>p</i> = 21, or −9 − 5<i>p</i> = 21. Add 9 to both sides: −5<i>p</i> = 30. Divide both sides by −5: <i>p</i> = −6.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "math-03",
+     "number": 3,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+     "prompt": "What is the positive solution to 3(<i>x</i>−2)²=75?",
+     "choices": {
+      "A": "−3",
+      "B": "5",
+      "C": "3",
+      "D": "7"
+     },
+     "answer": "D",
+     "explanation": "Choice D is correct. Divide both sides by 3: (<i>x</i> − 2)² = 25. Take the square root of both sides: <i>x</i> − 2 = 5 or <i>x</i> − 2 = −5. So <i>x</i> = 7 or <i>x</i> = −3. The positive solution is 7. Choice A is incorrect. This is the negative solution, not the positive one. Choice B is incorrect. This is the value of <i>x</i> − 2, found before adding 2 to get <i>x</i>. Choice C is incorrect. This drops the negative sign from the other solution, −3, but 3 does not satisfy the equation.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "math-04",
+     "number": 4,
+     "type": "mc",
+     "domain": "Problem-Solving and Data Analysis",
+     "skill": "Probability and conditional probability",
+     "prompt": "A student chooses a specimen at random from the specimens marked mature in the table. What is the probability that the selected specimen is type J?",
+     "table": {
+      "headers": [
+       "Type",
+       "Mature",
+       "Immature"
+      ],
+      "rows": [
+       [
+        "J",
+        "28",
+        "8"
+       ],
+       [
+        "K",
+        "20",
+        "16"
+       ]
+      ]
+     },
+     "choices": {
+      "A": "7/18",
+      "B": "7/12",
+      "C": "7/9",
+      "D": "5/12"
+     },
+     "answer": "B",
+     "explanation": "Choice B is correct. Only the mature specimens are being chosen from, so the total is 28 + 20 = 48. Of these, 28 are type J. The probability is 28/48 = 7/12. Choice A is incorrect. This is 28/72, which uses all 72 specimens instead of only the mature ones. Choice C is incorrect. This is 28/36, which uses all type J specimens as the total instead of all mature specimens. Choice D is incorrect. This is 20/48, the probability of choosing a mature type K specimen instead of type J.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "math-05",
+     "number": 5,
+     "type": "mc",
+     "domain": "Algebra",
+     "skill": "Linear equations in one variable",
+     "prompt": "A spool holds 85 meters of ribbon. After 7 equal lengths are cut, 29 meters remain. How many meters long is each cut length?",
+     "choices": {
+      "A": "85/7",
+      "B": "29/7",
+      "C": "8",
+      "D": "7"
+     },
+     "answer": "C",
+     "explanation": "Choice C is correct. The amount of ribbon cut off is 85 − 29 = 56 meters. This was cut into 7 equal lengths, so each length is 56 ÷ 7 = 8 meters. Choice A is incorrect. This divides the whole 85 meters by 7 without subtracting the 29 meters that remain. Choice B is incorrect. This divides the 29 meters that remain by 7, instead of the 56 meters that were cut. Choice D is incorrect. This is the number of pieces cut, not the length of each piece.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "math-06",
+     "number": 6,
+     "type": "mc",
+     "domain": "Algebra",
+     "skill": "Systems of two linear equations in two variables",
+     "prompt": "At a workshop, 3 adult passes and 5 youth passes cost $96. An adult pass costs $8 more than a youth pass. What is the cost of a youth pass, in dollars?",
+     "choices": {
+      "A": "15",
+      "B": "12",
+      "C": "9",
+      "D": "8"
+     },
+     "answer": "C",
+     "explanation": "Choice C is correct. Let <i>y</i> be the cost of a youth pass. Then an adult pass costs <i>y</i> + 8. The total cost gives 3(<i>y</i> + 8) + 5<i>y</i> = 96. This becomes 8<i>y</i> + 24 = 96, so 8<i>y</i> = 72 and <i>y</i> = 9. A youth pass costs $9. Choice A is incorrect. This comes from adding 24 to 96 instead of subtracting: 120 ÷ 8 = 15. Choice B is incorrect. This divides 96 by the 8 passes, ignoring that adult passes cost more. Choice D is incorrect. This is the price difference between the passes, not the youth price.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "math-07",
+     "number": 7,
+     "type": "mc",
+     "domain": "Algebra",
+     "skill": "Linear inequalities in one or two variables",
+     "prompt": "A storage box can hold no more than 96 kilograms. It already contains 21 kilograms. Each additional container weighs 8 kilograms. What is the greatest number of additional containers that can be placed in the box?",
+     "choices": {
+      "A": "75/8",
+      "B": "12",
+      "C": "10",
+      "D": "9"
+     },
+     "answer": "D",
+     "explanation": "Choice D is correct. Let <i>n</i> be the number of additional containers. The total weight must be at most 96, so 21 + 8<i>n</i> ≤ 96. Subtract 21: 8<i>n</i> ≤ 75. Divide by 8: <i>n</i> ≤ 9.375. Since <i>n</i> must be a whole number, the greatest value is 9. Choice A is incorrect. This is the solution of the inequality as a fraction, but you cannot add part of a container. Choice B is incorrect. This is 96 ÷ 8, which ignores the 21 kilograms already in the box. Choice C is incorrect. This rounds 9.375 up, but 10 containers would bring the total to 101 kilograms, which is over the limit.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "math-08",
+     "number": 8,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear functions",
+     "prompt": "The graph of the function <i>f</i> is shown. The vertex is (4,2), and the two branches are straight lines with slopes −1 and 1. If <i>g</i>(<i>x</i>)=<i>f</i>(<i>x</i>+2), what is <i>g</i>(5)?",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Graph of f; data points [(4, 2)]\" viewBox=\"0 0 460 265\" style=\"max-width:460px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit;font-size:14px;fill:currentColor\"><text x=\"235\" y=\"16\" text-anchor=\"middle\" font-weight=\"bold\">Graph of f</text><path d=\"M66 214.0H430\" stroke=\"currentColor\" opacity=\".17\"/><text x=\"58\" y=\"218.0\" text-anchor=\"end\">0</text><path d=\"M66 177.0H430\" stroke=\"currentColor\" opacity=\".17\"/><text x=\"58\" y=\"181.0\" text-anchor=\"end\">2</text><path d=\"M66 140.0H430\" stroke=\"currentColor\" opacity=\".17\"/><text x=\"58\" y=\"144.0\" text-anchor=\"end\">4</text><path d=\"M66 103.0H430\" stroke=\"currentColor\" opacity=\".17\"/><text x=\"58\" y=\"107.0\" text-anchor=\"end\">6</text><path d=\"M66 66.0H430\" stroke=\"currentColor\" opacity=\".17\"/><text x=\"58\" y=\"70.0\" text-anchor=\"end\">8</text><path d=\"M66 29.0H430\" stroke=\"currentColor\" opacity=\".17\"/><text x=\"58\" y=\"33.0\" text-anchor=\"end\">10</text><path d=\"M66.0 29V214\" stroke=\"currentColor\" opacity=\".12\"/><text x=\"66.0\" y=\"231\" text-anchor=\"middle\">0</text><path d=\"M138.8 29V214\" stroke=\"currentColor\" opacity=\".12\"/><text x=\"138.8\" y=\"231\" text-anchor=\"middle\">2</text><path d=\"M211.6 29V214\" stroke=\"currentColor\" opacity=\".12\"/><text x=\"211.6\" y=\"231\" text-anchor=\"middle\">4</text><path d=\"M284.4 29V214\" stroke=\"currentColor\" opacity=\".12\"/><text x=\"284.4\" y=\"231\" text-anchor=\"middle\">6</text><path d=\"M357.2 29V214\" stroke=\"currentColor\" opacity=\".12\"/><text x=\"357.2\" y=\"231\" text-anchor=\"middle\">8</text><path d=\"M430.0 29V214\" stroke=\"currentColor\" opacity=\".12\"/><text x=\"430.0\" y=\"231\" text-anchor=\"middle\">10</text><path d=\"M66 29V214H430\" fill=\"none\" stroke=\"currentColor\"/><polyline fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" points=\"66.0,103.0 67.8,103.9 69.6,104.8 71.5,105.8 73.3,106.7 75.1,107.6 76.9,108.5 78.7,109.5 80.6,110.4 82.4,111.3 84.2,112.2 86.0,113.2 87.8,114.1 89.7,115.0 91.5,115.9 93.3,116.9 95.1,117.8 96.9,118.7 98.8,119.6 100.6,120.6 102.4,121.5 104.2,122.4 106.0,123.3 107.9,124.3 109.7,125.2 111.5,126.1 113.3,127.0 115.1,128.0 117.0,128.9 118.8,129.8 120.6,130.8 122.4,131.7 124.2,132.6 126.1,133.5 127.9,134.4 129.7,135.4 131.5,136.3 133.3,137.2 135.2,138.2 137.0,139.1 138.8,140.0 140.6,140.9 142.4,141.8 144.3,142.8 146.1,143.7 147.9,144.6 149.7,145.6 151.5,146.5 153.4,147.4 155.2,148.3 157.0,149.2 158.8,150.2 160.6,151.1 162.5,152.0 164.3,153.0 166.1,153.9 167.9,154.8 169.7,155.7 171.6,156.7 173.4,157.6 175.2,158.5 177.0,159.4 178.8,160.3 180.7,161.3 182.5,162.2 184.3,163.1 186.1,164.1 187.9,165.0 189.8,165.9 191.6,166.8 193.4,167.8 195.2,168.7 197.0,169.6 198.9,170.5 200.7,171.4 202.5,172.4 204.3,173.3 206.1,174.2 208.0,175.2 209.8,176.1 211.6,177.0 213.4,176.1 215.2,175.2 217.1,174.2 218.9,173.3 220.7,172.4 222.5,171.4 224.3,170.5 226.2,169.6 228.0,168.7 229.8,167.8 231.6,166.8 233.4,165.9 235.3,165.0 237.1,164.1 238.9,163.1 240.7,162.2 242.5,161.3 244.4,160.3 246.2,159.4 248.0,158.5 249.8,157.6 251.6,156.7 253.5,155.7 255.3,154.8 257.1,153.9 258.9,153.0 260.7,152.0 262.6,151.1 264.4,150.2 266.2,149.2 268.0,148.3 269.8,147.4 271.7,146.5 273.5,145.6 275.3,144.6 277.1,143.7 278.9,142.8 280.8,141.8 282.6,140.9 284.4,140.0 286.2,139.1 288.0,138.2 289.9,137.2 291.7,136.3 293.5,135.4 295.3,134.4 297.1,133.5 299.0,132.6 300.8,131.7 302.6,130.8 304.4,129.8 306.2,128.9 308.1,128.0 309.9,127.0 311.7,126.1 313.5,125.2 315.3,124.3 317.2,123.3 319.0,122.4 320.8,121.5 322.6,120.6 324.4,119.6 326.3,118.7 328.1,117.8 329.9,116.9 331.7,115.9 333.5,115.0 335.4,114.1 337.2,113.2 339.0,112.2 340.8,111.3 342.6,110.4 344.5,109.5 346.3,108.5 348.1,107.6 349.9,106.7 351.7,105.8 353.6,104.8 355.4,103.9 357.2,103.0 359.0,102.1 360.8,101.2 362.7,100.2 364.5,99.3 366.3,98.4 368.1,97.4 369.9,96.5 371.8,95.6 373.6,94.7 375.4,93.8 377.2,92.8 379.0,91.9 380.9,91.0 382.7,90.1 384.5,89.1 386.3,88.2 388.1,87.3 390.0,86.3 391.8,85.4 393.6,84.5 395.4,83.6 397.2,82.7 399.1,81.7 400.9,80.8 402.7,79.9 404.5,78.9 406.3,78.0 408.2,77.1 410.0,76.2 411.8,75.2 413.6,74.3 415.4,73.4 417.3,72.5 419.1,71.6 420.9,70.6 422.7,69.7 424.5,68.8 426.4,67.8 428.2,66.9 430.0,66.0\"/><circle cx=\"211.6\" cy=\"177.0\" r=\"4\" fill=\"currentColor\"/><text x=\"248\" y=\"249\" text-anchor=\"middle\">x</text><text transform=\"translate(16 122) rotate(-90)\" text-anchor=\"middle\">y</text></svg>",
+     "choices": {
+      "A": "5",
+      "B": "3",
+      "C": "7",
+      "D": "2"
+     },
+     "answer": "A",
+     "explanation": "Choice A is correct. Since <i>g</i>(<i>x</i>) = <i>f</i>(<i>x</i> + 2), <i>g</i>(5) = <i>f</i>(7). The vertex of <i>f</i> is (4, 2), and to the right of the vertex the slope is 1. Moving 3 units right from <i>x</i> = 4 to <i>x</i> = 7 raises <i>y</i> by 3, so <i>f</i>(7) = 2 + 3 = 5. Choice B is incorrect. This is <i>f</i>(5), which forgets to add 2 to the input. Choice C is incorrect. This is <i>f</i>(9), which adds the shift of 2 twice. Choice D is incorrect. This is the <i>y</i>-coordinate of the vertex, <i>f</i>(4).",
+     "difficulty": "easy"
+    },
+    {
+     "id": "math-09",
+     "number": 9,
+     "type": "mc",
+     "domain": "Geometry and Trigonometry",
+     "skill": "Lines, angles, and triangles",
+     "prompt": "Two angles form a straight angle. The larger angle measures 15 degrees more than twice the smaller angle. What is the difference, in degrees, between the two angle measures?",
+     "choices": {
+      "A": "55",
+      "B": "70",
+      "C": "60",
+      "D": "125"
+     },
+     "answer": "B",
+     "explanation": "Choice B is correct. Angles that form a straight angle add up to 180°. Let <i>t</i> be the smaller angle, so the larger is 2<i>t</i> + 15. Then <i>t</i> + 2<i>t</i> + 15 = 180, so 3<i>t</i> = 165 and <i>t</i> = 55. The larger angle is 125. The difference is 125 − 55 = 70 degrees. Choice A is incorrect. This is the smaller angle, not the difference. Choice C is incorrect. This assumes the larger angle is exactly twice the smaller, ignoring the extra 15: then the angles are 60 and 120. Choice D is incorrect. This is the larger angle, not the difference.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "math-10",
+     "number": 10,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+     "prompt": "The positive integers <i>p</i> and <i>q</i> have a product of 144, and <i>p</i> is 7 greater than <i>q</i>. What is <i>p</i>+<i>q</i>?",
+     "choices": {
+      "A": "25",
+      "B": "31",
+      "C": "17",
+      "D": "24"
+     },
+     "answer": "A",
+     "explanation": "Choice A is correct. Since <i>p</i> = <i>q</i> + 7 and <i>pq</i> = 144, substitute to get <i>q</i>(<i>q</i> + 7) = 144, or <i>q</i>² + 7<i>q</i> − 144 = 0. This factors as (<i>q</i> + 16)(<i>q</i> − 9) = 0. Since <i>q</i> is positive, <i>q</i> = 9 and <i>p</i> = 16. So <i>p</i> + <i>q</i> = 25. Choice B is incorrect. This adds 7 to 24, where 24 is the sum 12 + 12 from ignoring the difference. Choice C is incorrect. This subtracts 7 from 24 instead of solving the equation. Choice D is incorrect. This uses 12 and 12, which multiply to 144 but do not differ by 7.",
+     "difficulty": "easy"
+    }
+   ]
+  }
+ ]
+}

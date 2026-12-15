@@ -1,0 +1,407 @@
+{
+ "id": "mini-hard-3",
+ "title": "Hard Mini Test 3",
+ "mini": true,
+ "level": "hard",
+ "note": "All questions are original. They were first drafted with an AI writing tool and then checked, corrected, and partly rewritten for SAT Portal. Some passages describe hypothetical studies; data labeled hypothetical are invented for practice.",
+ "modules": [
+  {
+   "section": "rw",
+   "module": 1,
+   "minutes": 14,
+   "questions": [
+    {
+     "id": "rw-01",
+     "number": 1,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Words in Context",
+     "passage": "A historian examining eighteenth-century cadastral sketches argues that their discrepancies from surviving property deeds need not indicate imprecise surveying. A sketch that compresses the frontage of one plot while preserving its relation to the adjacent plots may be accurate with respect to a different purpose: enabling officials to recognize the order in which parcels were encountered along a road. Indeed, a clerk could reconcile the sketches with the deeds without correcting their geometry. To describe these images as defective versions of the deeds is therefore to treat as ______ a correspondence between the documents that the clerks' actual use of them suggests was merely optional.",
+     "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+     "choices": {
+      "A": "contingent",
+      "B": "requisite",
+      "C": "invariable",
+      "D": "incidental"
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer. The blank is set against the phrase \"merely optional\": calling the sketches defective versions of the deeds treats an exact geometric correspondence with the deeds as required, even though clerks could \"reconcile the sketches with the deeds without correcting their geometry.\" \"Requisite,\" meaning required or necessary, supplies that contrast. Choice A is incorrect. \"Contingent\" means dependent on circumstances, which is close to \"optional\" rather than its opposite, so it does not create the needed contrast. Choice C is incorrect. \"Invariable\" means never changing; the issue is whether the correspondence was required, not whether it was constant, so \"invariable\" does not oppose \"optional\" precisely. Choice D is incorrect. \"Incidental\" means minor or secondary, which agrees with \"merely optional\" instead of describing the mistaken view the historian criticizes.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "rw-02",
+     "number": 2,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Words in Context",
+     "passage": "A theorist of translation objects to the proposition that a translator who preserves the ambiguity of a sentence has refrained from interpreting it. In the source language, the sentence's two possible readings arise from the position of a modifier. A translator might have to choose an entirely different syntactic arrangement in the target language to make both readings available; a mechanically faithful rendering might inadvertently eliminate one of them. The theorist thus sees the preservation of ambiguity not as a suspension of interpretive judgment but as its ______: the translator has made a decision about which features of the original merit protection, even while declining to decide between its possible meanings.",
+     "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+     "choices": {
+      "A": "corollary",
+      "B": "qualification",
+      "C": "exercise",
+      "D": "safeguard"
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer. The sentence contrasts \"a suspension of interpretive judgment\" with its opposite, and the colon explains that \"the translator has made a decision about which features of the original merit protection.\" Preserving ambiguity is therefore an act of using interpretive judgment, that is, its \"exercise.\" Choice A is incorrect. A \"corollary\" is a consequence that follows from something; the text presents preserving ambiguity as the judgment itself in action, not as a result that follows from it. Choice B is incorrect. A \"qualification\" is a limitation or modification; the theorist is not saying that preserving ambiguity limits interpretive judgment but that it involves it. Choice D is incorrect. A \"safeguard\" is a protection; although the translator protects features of the original, preserving ambiguity does not protect interpretive judgment, so \"its safeguard\" does not make sense.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "rw-03",
+     "number": 3,
+     "type": "mc",
+     "domain": "Craft and Structure",
+     "skill": "Text Structure and Purpose",
+     "passage": "A hypothetical study of independent book dealers finds that titles selected for a shop's window tend to sell more copies that week than titles on its shelves. The investigators initially describe the window as a mechanism for shaping demand. A subsequent analysis, however, shows that booksellers are particularly likely to put titles in the window after customers have begun asking about them. <u>When a distributor sent several shops a set of unfamiliar books with instructions to display a randomly assigned subset, those displayed books sold somewhat better than the others, though the difference was much smaller than the one in the observational study.</u> The investigators revise their account of the window accordingly.",
+     "prompt": "Which choice best describes the function of the underlined sentence in the text as a whole?",
+     "choices": {
+      "A": "It demonstrates that the distributor can identify promising books more effectively than the dealers.",
+      "B": "It shows that the effect of display depends on whether titles have already attracted customers’ attention before being selected.",
+      "C": "It introduces a reason to attribute the initial sales difference to selection rather than to display.",
+      "D": "It supplies evidence that separates a genuine display effect from a selection effect in the initial result."
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer. The preceding sentence raises a selection problem: booksellers tend to display titles that customers are already asking about. The underlined sentence describes a test in which unfamiliar books were displayed at random, so selection could not explain any difference. Those books \"sold somewhat better,\" showing a real display effect, but the difference was \"much smaller than the one in the observational study,\" showing that much of the original gap reflected selection. The sentence thus separates the two effects. Choice B is incorrect. The randomized test used \"unfamiliar books\" and did not compare titles that had or had not already attracted attention, so it does not show that the display effect depends on prior interest. Choice C is incorrect. The reason to suspect selection is introduced in the previous sentence; the underlined sentence instead shows that display still has some genuine effect, so it does not attribute the difference to selection alone. Choice A is incorrect. The distributor assigned the displayed books \"randomly\"; the text says nothing about the distributor's skill at identifying promising books.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-04",
+     "number": 4,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Central Ideas and Details",
+     "passage": "A hypothetical survey of seed exchanges among orchard owners shows that participants tend to offer cultivars that are uncommon in the recipient's district. A researcher interprets this as evidence that growers seek to diversify their orchards. Yet the records also show that owners rarely plant the received seeds on their principal holdings; most distribute them to neighboring gardens. The researcher suggests that this finding need not invalidate the diversification account if the relevant unit is the local network rather than the individual property. A grower can gain access to a cultivar through an exchange partner without committing land to cultivating it, so the exchange may redistribute the burden of maintaining diversity rather than increase it on each property.",
+     "prompt": "Which choice best states the main idea of the text?",
+     "choices": {
+      "A": "The exchange records indicate that access to uncommon cultivars matters more to growers than increasing diversity across their districts.",
+      "B": "Exchanges may diversify a local network even when individual growers distribute rather than plant the seeds they receive.",
+      "C": "The researcher uses the planting records to replace a diversification explanation with an explanation based on the distribution of land.",
+      "D": "The distribution of seeds to neighboring gardens suggests that recipients underestimate the value of maintaining uncommon cultivars."
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer. The text presents an apparent problem for the diversification account (owners \"rarely plant the received seeds on their principal holdings\") and then the researcher's response: the account still holds \"if the relevant unit is the local network rather than the individual property,\" since the exchange \"may redistribute the burden of maintaining diversity.\" Choice B captures this central claim. Choice A is incorrect. The text does not rank access above district-wide diversity; it argues that access through partners is a way of maintaining diversity across the network. Choice C is incorrect. The researcher does not replace the diversification explanation; the text says the planting records \"need not invalidate\" it and reframes it at the level of the network. Choice D is incorrect. The text never suggests that recipients undervalue uncommon cultivars; distributing seeds to neighbors is presented as a way of sharing the burden of keeping them.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-05",
+     "number": 5,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Inferences",
+     "passage": "The commission had been to write a history of the theatre, and Edrin supposed that the difficulty would lie in discovering how the theatre had changed. What troubled him instead was discovering that two apparently incompatible accounts of the same opening night were both accurate. The manager's letter reported an audience that sat in rapt silence; the ticket seller remembered a noisy crowd. In the account book, Edrin found that the cheapest section had been closed off before the performance ended, its occupants sent to the lobby while a leaking pipe was repaired. He struck out the paragraph in which he had praised the manager's restraint and another in which he had admired the ticket seller's candor. Then he began again with the plan of the building.",
+     "prompt": "Which choice best describes what Edrin comes to recognize?",
+     "choices": {
+      "A": "The disagreement between the accounts arose from circumstances that his judgments of the witnesses had overlooked.",
+      "B": "The account book establishes that the witnesses deliberately emphasized different aspects of the same experience.",
+      "C": "The accounts can be reconciled by determining which witness observed the audience before the pipe began leaking.",
+      "D": "The manager’s position made his account of the opening night more reliable than the ticket seller’s recollection."
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer. The account book reveals that part of the audience was moved to the lobby during the performance, which explains how the manager could report a silent audience while the ticket seller remembered a noisy crowd. Edrin then strikes out the paragraphs praising \"the manager's restraint\" and \"the ticket seller's candor\" and begins \"with the plan of the building,\" showing that he now sees the difference as a matter of physical circumstances, not of the witnesses' characters. Choice C is incorrect. The accounts are reconciled by where the witnesses were (the hall versus the lobby), not by when each observed the audience relative to the leak. Choice B is incorrect. Nothing suggests the witnesses deliberately emphasized different aspects; each accurately reported a different part of the building. Choice D is incorrect. The text says both accounts \"were both accurate,\" so Edrin does not decide that one witness was more reliable.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "rw-06",
+     "number": 6,
+     "type": "mc",
+     "domain": "Information and Ideas",
+     "skill": "Inferences",
+     "passage": "An experimental archaeologist reconstructing a hypothetical ancient kiln tests two arrangements of its vents. Arrangement A heats a vessel more uniformly than arrangement B when the kiln is empty except for that vessel. She initially regards this as evidence that A was preferable for potters seeking consistent firing. However, when several vessels are stacked together, the flow of air between them depends on their spacing; at the spacings suggested by excavated supports, arrangement B produces the more uniform heating. Neither arrangement is markedly better when the vessels are widely separated. The archaeologist concludes that judging the vent arrangements from a test with one vessel would be especially misleading if the excavated supports ______",
+     "prompt": "Which choice most logically completes the text?",
+     "choices": {
+      "A": "were sometimes removed from the kiln when the potters fired several vessels together.",
+      "B": "were used to hold vessels in a wider range of positions than the archaeologist tested.",
+      "C": "were designed to compensate for the less uniform heating produced by arrangement B in a single-vessel firing.",
+      "D": "reflect the spacing used in routine firings rather than an unusual arrangement of vessels."
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer. At the spacings suggested by the excavated supports, arrangement B heats more uniformly, the reverse of the single-vessel result. If those supports reflect how potters routinely fired their vessels, then normal practice favored B, and a one-vessel test that favors A would misrepresent the conditions that actually mattered, making it \"especially misleading.\" Choice A is incorrect. If the supports were sometimes removed during multi-vessel firings, the spacings they suggest would be less representative of actual practice, which would weaken rather than strengthen the case that the single-vessel test is misleading. Choice B is incorrect. A wider range of untested positions would make the evidence about spacing less certain; it would not show that the single-vessel test is especially misleading. Choice C is incorrect. The text gives no evidence that the supports were designed to compensate for B's single-vessel heating, and it explains B's advantage through air flow at particular spacings, not through compensation.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "rw-07",
+     "number": 7,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Boundaries",
+     "passage": "A hypothetical research library has recovered a series of letters documenting a sculptor's negotiations with bronze casters. The first group consists of correspondence written before the commission was awarded; the second, of correspondence written while the sculpture was being ______ between the two groups is a single letter in which the sculptor announces that the commission has been confirmed. Archivists disagree about whether the letter should be grouped with the preliminary negotiations or with the later production records, since its contents concern both.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "cast, lying",
+      "B": "cast; lying,",
+      "C": "cast. Lying",
+      "D": "cast lying"
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer. The first sentence is complete once it reaches \"while the sculpture was being cast,\" so a period belongs there. The next sentence, \"Lying between the two groups is a single letter,\" is a complete sentence with an inverted order: its subject is \"a single letter.\" Choice A is incorrect. A comma alone cannot join two complete sentences, so this creates a comma splice. Choice B is incorrect. The semicolon is acceptable, but the comma after \"lying\" wrongly separates that word from the phrase \"between the two groups\" that completes it. Choice D is incorrect. With no punctuation, the two complete sentences run together.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-08",
+     "number": 8,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Boundaries",
+     "passage": "Two features of the fictional Malen Theatre survived a renovation: the wooden stage and the painted ______ the balcony, however, was replaced. The renovation plans called for the theater to accommodate more visitors without changing its footprint. Photographs taken before the renovation help historians distinguish the original parts of the building from the newer ones.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "ceiling;",
+      "B": "ceiling however",
+      "C": "ceiling and,",
+      "D": "ceiling,"
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer. \"Two features ... survived a renovation: the wooden stage and the painted ceiling\" is a complete sentence, and \"the balcony, however, was replaced\" is another. A semicolon correctly joins them, and \"however\" is set off by commas inside the second clause. Choice B is incorrect. With no punctuation before \"however,\" the two complete clauses run together. Choice C is incorrect. The comma is wrongly placed after \"and\" instead of before it, and \"and\" does not fit the contrast that \"however\" signals. Choice D is incorrect. A comma alone cannot join two complete sentences, so this creates a comma splice.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-09",
+     "number": 9,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Form, Structure, and Sense",
+     "passage": "A hypothetical linguistics team uses two lists of expressions to study how speakers describe spatial relationships. One list presents the expressions in isolation; the other embeds them in short descriptions of movement. The team finds that speakers are more consistent when judging the embedded expressions, but the researchers suspect that the added words sometimes disclose the intended interpretation. ______ the expressions in the second list, the researchers therefore remove the clauses that explicitly identify the endpoint of a movement, leaving the other contextual information intact. This modification enables the researchers to test whether the remaining context still contributes to the speakers' consistency.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "Before being retested in",
+      "B": "Having been retested in",
+      "C": "To be retested in",
+      "D": "Before retesting"
+     },
+     "answer": "D",
+     "explanation": "Choice D is the best answer. An introductory modifier must describe the subject of the main clause, here \"the researchers.\" \"Before retesting the expressions in the second list\" correctly describes something the researchers do, and the timing is logical: they remove the clauses before they retest. Choice B is incorrect. \"Having been retested in the expressions…\" illogically says that the researchers were retested, and the perfect form suggests the retesting already happened before the modification. Choice C is incorrect. \"To be retested in the expressions…\" also makes the researchers the ones being retested, which is illogical. Choice A is incorrect. \"Before being retested in the expressions…\" is a dangling modifier: it says that the researchers, rather than the participants or the expressions, are retested.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-10",
+     "number": 10,
+     "type": "mc",
+     "domain": "Standard English Conventions",
+     "skill": "Form, Structure, and Sense",
+     "passage": "For a hypothetical study of the circulation of almanacs, a researcher identifies copies bearing inscriptions in several languages. The inscriptions are not always reliable evidence of the location in which a copy was read, because some were entered by later collectors. The sequence of ownership marks on the title pages of the copies whose bindings were replaced in the nineteenth century, rather than the languages of the annotations, ______ the basis of the researcher’s proposed chronology. She favors this evidence because an ownership mark that passes under a replacement binding establishes a relative order of events even when the date of the annotation is uncertain.",
+     "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+     "choices": {
+      "A": "have formed",
+      "B": "forms",
+      "C": "were forming",
+      "D": "form"
+     },
+     "answer": "B",
+     "explanation": "Choice B is the best answer. The subject of the verb is the singular noun \"sequence\" (\"The sequence of ownership marks…\"); the plural nouns in the intervening phrases (\"marks,\" \"pages,\" \"copies,\" \"bindings,\" \"languages,\" \"annotations\") do not change its number. The singular present-tense verb \"forms\" agrees with \"sequence\" and matches the present tense of the surrounding sentences (\"She favors\"). Choice A is incorrect. \"Have formed\" is a plural verb and does not agree with the singular subject \"sequence.\" Choice C is incorrect. \"Were forming\" is plural and also shifts to the past progressive, inconsistent with the present-tense description. Choice D is incorrect. \"Form\" is a plural verb and does not agree with the singular subject \"sequence.\"",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-11",
+     "number": 11,
+     "type": "mc",
+     "domain": "Expression of Ideas",
+     "skill": "Transitions",
+     "passage": "A hypothetical survey of the titles given to short musical pieces reveals that titles changed more frequently than the melodies themselves when the pieces were transferred from one collection to another. A researcher argues that the titles were not stable identifiers of the compositions. That argument concerns the use of titles across collections, but the researcher makes a separate claim about their use within a single collection: a compiler could select titles that organize otherwise unrelated pieces around a common theme. ______ a title that did little to identify a composition across manuscripts could still be quite effective in distinguishing its role in a particular compiler's arrangement.",
+     "prompt": "Which choice completes the text with the most logical transition?",
+     "choices": {
+      "A": "For example,",
+      "B": "Meanwhile,",
+      "C": "In this sense,",
+      "D": "Previously,"
+     },
+     "answer": "C",
+     "explanation": "Choice C is the best answer. The final sentence draws out what the researcher's two claims together imply: because titles could organize pieces within one collection, a title that was unstable across manuscripts could still serve a purpose within a compiler's arrangement. \"In this sense\" signals that the sentence explains the respect in which the preceding claim holds. Choice B is incorrect. \"Meanwhile\" signals a simultaneous or separate development, but the final sentence elaborates on the preceding claim rather than introducing a parallel one. Choice A is incorrect. \"For example\" introduces a specific instance, but the final sentence is a general conclusion, not a particular example of a title. Choice D is incorrect. \"Previously\" signals an earlier time, but the sentence makes no reference to an earlier period.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "rw-12",
+     "number": 12,
+     "type": "mc",
+     "domain": "Expression of Ideas",
+     "skill": "Transitions",
+     "passage": "A hypothetical economist finds that when several local food vendors begin using the same delivery platform, their posted prices become more similar. She cautions that this result does not necessarily show that the vendors now coordinate their prices: the platform displays the vendors' prices together, making it easier for individual vendors to respond to changes in competitors' prices. ______ the observed similarity could emerge from decisions made independently in response to the same newly visible information. Establishing explicit coordination would require evidence about the process by which the vendors set their prices.",
+     "prompt": "Which choice completes the text with the most logical transition?",
+     "choices": {
+      "A": "In other words,",
+      "B": "For example,",
+      "C": "By contrast,",
+      "D": "Nevertheless,"
+     },
+     "answer": "A",
+     "explanation": "Choice A is the best answer. The previous sentence explains that the platform shows all prices together, so each vendor can easily react to competitors. The next sentence restates that idea in terms of what it means for the result: the similar prices \"could emerge from decisions made independently.\" \"In other words\" signals this kind of restatement. Choice B is incorrect. The sentence does not give a specific example; it restates the general point. Choice C is incorrect. The sentence continues the same reasoning rather than contrasting with it. Choice D is incorrect. \"Nevertheless\" signals a result that happens despite what came before, but the sentence follows directly from the previous point.",
+     "difficulty": "medium"
+    }
+   ]
+  },
+  {
+   "section": "math",
+   "module": 1,
+   "minutes": 16,
+   "questions": [
+    {
+     "id": "math-01",
+     "number": 1,
+     "type": "mc",
+     "domain": "Algebra",
+     "skill": "Systems of two linear equations in two variables",
+     "prompt": "A workshop produced some units of item A and some units of item B in January. Each A requires 3 minutes on machine P and 5 minutes on machine Q; each B requires 4 minutes on P and 2 minutes on Q. In January, Q was used 40 minutes longer than P. In February, the workshop made 20% more A units and 25% fewer B units than in January, using 12 fewer minutes on P than it had in January. How many B units were made in January?",
+     "choices": {
+      "A": "12",
+      "B": "120",
+      "C": "60",
+      "D": "0"
+     },
+     "answer": "C",
+     "explanation": "Choice C is correct. Let <i>a</i> and <i>b</i> be the numbers of A and B units made in January. Machine P was used 3<i>a</i> + 4<i>b</i> minutes and Q was used 5<i>a</i> + 2<i>b</i> minutes, so (5<i>a</i> + 2<i>b</i>) − (3<i>a</i> + 4<i>b</i>) = 40, or <i>a</i> = <i>b</i> + 20. In February, P was used 3(1.2<i>a</i>) + 4(0.75<i>b</i>) = 3.6<i>a</i> + 3<i>b</i> minutes, so 3.6<i>a</i> + 3<i>b</i> = 3<i>a</i> + 4<i>b</i> − 12, which simplifies to 0.6<i>a</i> − <i>b</i> = −12. Substituting <i>a</i> = <i>b</i> + 20 gives 12 − 0.4<i>b</i> = −12, so <i>b</i> = 60 (and <i>a</i> = 80). Choice B is incorrect. This may result from an arithmetic error such as solving 0.2<i>b</i> = 24 instead of 0.4<i>b</i> = 24. Choice A is incorrect. This is the decrease in minutes on machine P, not a number of units. Choice D is incorrect. This results from reversing the January relationship, taking P to be used 40 minutes longer than Q (<i>a</i> = <i>b</i> − 20).",
+     "difficulty": "medium"
+    },
+    {
+     "id": "math-02",
+     "number": 2,
+     "type": "mc",
+     "domain": "Problem-Solving and Data Analysis",
+     "skill": "Two-variable data: models and scatterplots",
+     "prompt": "The scatterplot shows four points with integer coordinates and a linear model L, which predicts <i>y</i> = 2<i>x</i> + 5. A researcher proposes a new model with the same slope as L but with an intercept chosen so that the sum of the four residuals is zero. (A residual is the observed <i>y</i>-value minus the predicted <i>y</i>-value.) According to the new model, what is the predicted <i>y</i>-value when <i>x</i> = 11?",
+     "choices": {
+      "A": "25.5",
+      "B": "28.5",
+      "C": "33",
+      "D": "27"
+     },
+     "answer": "B",
+     "explanation": "Choice B is correct. Model L predicts 7, 11, 15, and 19 at <i>x</i> = 1, 3, 5, and 7, so the residuals for (1, 8), (3, 13), (5, 17), and (7, 20) are 1, 2, 2, and 1, with sum 6. Raising the intercept by 6/4 = 1.5 reduces each residual by 1.5 and makes their sum 0, so the new model is <i>y</i> = 2<i>x</i> + 6.5. At <i>x</i> = 11, it predicts 22 + 6.5 = 28.5. Choice A is incorrect. This results from lowering the intercept by 1.5 instead of raising it. Choice C is incorrect. This results from raising the intercept by the total residual, 6, instead of the mean residual, 1.5. Choice D is incorrect. This is the prediction of the original model L, 2(11) + 5.",
+     "figure": "<svg role=\"img\" aria-label=\"Scatterplot titled Observed points and model L. The x-axis runs from 0 to 9 and the y-axis from 0 to 30 in steps of 5. Four points are plotted: (1, 8), (3, 13), (5, 17), and (7, 20). A dashed line for model L, y = 2x + 5, starts at (0, 5) and rises to about (9, 23).\" viewBox=\"0 0 500 300\" style=\"max-width:460px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit;font-size:16px;fill:currentColor\"><text x=\"250\" y=\"20\" text-anchor=\"middle\" font-weight=\"bold\">Observed points and model L</text><line x1=\"70\" y1=\"255\" x2=\"430\" y2=\"255\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.25\"/><line x1=\"70\" y1=\"248\" x2=\"430\" y2=\"248\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.1\"/><line x1=\"70\" y1=\"241\" x2=\"430\" y2=\"241\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.1\"/><line x1=\"70\" y1=\"234\" x2=\"430\" y2=\"234\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.1\"/><line x1=\"70\" y1=\"227\" x2=\"430\" y2=\"227\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.1\"/><line x1=\"70\" y1=\"220\" x2=\"430\" y2=\"220\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.25\"/><line x1=\"70\" y1=\"213\" x2=\"430\" y2=\"213\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.1\"/><line x1=\"70\" y1=\"206\" x2=\"430\" y2=\"206\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.1\"/><line x1=\"70\" y1=\"199\" x2=\"430\" y2=\"199\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.1\"/><line x1=\"70\" y1=\"192\" x2=\"430\" y2=\"192\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.1\"/><line x1=\"70\" y1=\"185\" x2=\"430\" y2=\"185\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.25\"/><line x1=\"70\" y1=\"178\" x2=\"430\" y2=\"178\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.1\"/><line x1=\"70\" y1=\"171\" x2=\"430\" y2=\"171\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.1\"/><line x1=\"70\" y1=\"164\" x2=\"430\" y2=\"164\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.1\"/><line x1=\"70\" y1=\"157\" x2=\"430\" y2=\"157\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.1\"/><line x1=\"70\" y1=\"150\" x2=\"430\" y2=\"150\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.25\"/><line x1=\"70\" y1=\"143\" x2=\"430\" y2=\"143\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.1\"/><line x1=\"70\" y1=\"136\" x2=\"430\" y2=\"136\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.1\"/><line x1=\"70\" y1=\"129\" x2=\"430\" y2=\"129\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.1\"/><line x1=\"70\" y1=\"122\" x2=\"430\" y2=\"122\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.1\"/><line x1=\"70\" y1=\"115\" x2=\"430\" y2=\"115\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.25\"/><line x1=\"70\" y1=\"108\" x2=\"430\" y2=\"108\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.1\"/><line x1=\"70\" y1=\"101\" x2=\"430\" y2=\"101\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.1\"/><line x1=\"70\" y1=\"94\" x2=\"430\" y2=\"94\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.1\"/><line x1=\"70\" y1=\"87\" x2=\"430\" y2=\"87\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.1\"/><line x1=\"70\" y1=\"80\" x2=\"430\" y2=\"80\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.25\"/><line x1=\"70\" y1=\"73\" x2=\"430\" y2=\"73\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.1\"/><line x1=\"70\" y1=\"66\" x2=\"430\" y2=\"66\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.1\"/><line x1=\"70\" y1=\"59\" x2=\"430\" y2=\"59\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.1\"/><line x1=\"70\" y1=\"52\" x2=\"430\" y2=\"52\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.1\"/><line x1=\"70\" y1=\"45\" x2=\"430\" y2=\"45\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.25\"/><line x1=\"70\" y1=\"255\" x2=\"435\" y2=\"255\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"70\" y1=\"255\" x2=\"70\" y2=\"40\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"70\" y1=\"255\" x2=\"70\" y2=\"260\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"70\" y=\"277\" text-anchor=\"middle\" font-size=\"14\">0</text><line x1=\"110\" y1=\"255\" x2=\"110\" y2=\"260\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"110\" y=\"277\" text-anchor=\"middle\" font-size=\"14\">1</text><line x1=\"150\" y1=\"255\" x2=\"150\" y2=\"260\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"150\" y=\"277\" text-anchor=\"middle\" font-size=\"14\">2</text><line x1=\"190\" y1=\"255\" x2=\"190\" y2=\"260\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"190\" y=\"277\" text-anchor=\"middle\" font-size=\"14\">3</text><line x1=\"230\" y1=\"255\" x2=\"230\" y2=\"260\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"230\" y=\"277\" text-anchor=\"middle\" font-size=\"14\">4</text><line x1=\"270\" y1=\"255\" x2=\"270\" y2=\"260\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"270\" y=\"277\" text-anchor=\"middle\" font-size=\"14\">5</text><line x1=\"310\" y1=\"255\" x2=\"310\" y2=\"260\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"310\" y=\"277\" text-anchor=\"middle\" font-size=\"14\">6</text><line x1=\"350\" y1=\"255\" x2=\"350\" y2=\"260\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"350\" y=\"277\" text-anchor=\"middle\" font-size=\"14\">7</text><line x1=\"390\" y1=\"255\" x2=\"390\" y2=\"260\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"390\" y=\"277\" text-anchor=\"middle\" font-size=\"14\">8</text><line x1=\"430\" y1=\"255\" x2=\"430\" y2=\"260\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"430\" y=\"277\" text-anchor=\"middle\" font-size=\"14\">9</text><text x=\"62\" y=\"260\" text-anchor=\"end\" font-size=\"14\">0</text><text x=\"62\" y=\"225\" text-anchor=\"end\" font-size=\"14\">5</text><text x=\"62\" y=\"190\" text-anchor=\"end\" font-size=\"14\">10</text><text x=\"62\" y=\"155\" text-anchor=\"end\" font-size=\"14\">15</text><text x=\"62\" y=\"120\" text-anchor=\"end\" font-size=\"14\">20</text><text x=\"62\" y=\"85\" text-anchor=\"end\" font-size=\"14\">25</text><text x=\"62\" y=\"50\" text-anchor=\"end\" font-size=\"14\">30</text><text x=\"448\" y=\"260\" font-style=\"italic\">x</text><text x=\"82\" y=\"49\" font-style=\"italic\">y</text><line x1=\"70\" y1=\"220\" x2=\"430\" y2=\"94\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-dasharray=\"6 4\"/><circle cx=\"110\" cy=\"199\" r=\"4.5\" fill=\"currentColor\"/><text x=\"114\" y=\"189\" text-anchor=\"middle\" font-size=\"12\">(1, 8)</text><circle cx=\"190\" cy=\"164\" r=\"4.5\" fill=\"currentColor\"/><text x=\"194\" y=\"154\" text-anchor=\"middle\" font-size=\"12\">(3, 13)</text><circle cx=\"270\" cy=\"136\" r=\"4.5\" fill=\"currentColor\"/><text x=\"274\" y=\"126\" text-anchor=\"middle\" font-size=\"12\">(5, 17)</text><circle cx=\"350\" cy=\"115\" r=\"4.5\" fill=\"currentColor\"/><text x=\"354\" y=\"105\" text-anchor=\"middle\" font-size=\"12\">(7, 20)</text></svg>",
+     "difficulty": "medium"
+    },
+    {
+     "id": "math-03",
+     "number": 3,
+     "type": "mc",
+     "domain": "Algebra",
+     "skill": "Linear equations in one variable",
+     "prompt": "For constants <i>p</i> and <i>q</i>, the equation<br><br>(3<i>t</i> − 2)<i>x</i> + <i>p</i><i>t</i> = <i>q</i><i>x</i> + 8<br><br>has <i>x</i> = 4 as a solution for each real value of <i>t</i>. For how many real values of <i>t</i> does the equation have infinitely many solutions for <i>x</i>?",
+     "choices": {
+      "A": "1",
+      "B": "2",
+      "C": "Infinitely many",
+      "D": "0"
+     },
+     "answer": "A",
+     "explanation": "Choice A is correct. Substituting <i>x</i> = 4 gives 4(3<i>t</i> − 2) + <i>p</i><i>t</i> = 4<i>q</i> + 8, or (12 + <i>p</i>)<i>t</i> − 8 = 4<i>q</i> + 8. For this to hold for every <i>t</i>, 12 + <i>p</i> = 0 and −8 = 4<i>q</i> + 8, so <i>p</i> = −12 and <i>q</i> = −4. The equation becomes (3<i>t</i> − 2)<i>x</i> − 12<i>t</i> = −4<i>x</i> + 8, or (3<i>t</i> + 2)<i>x</i> = 4(3<i>t</i> + 2). This has infinitely many solutions exactly when 3<i>t</i> + 2 = 0, that is, only for <i>t</i> = −2/3. So there is 1 such value. Choice D is incorrect. This overlooks that the coefficient 3<i>t</i> + 2 and the constant 4(3<i>t</i> + 2) are both zero when <i>t</i> = −2/3. Choice B is incorrect. Only one value of <i>t</i> makes the coefficient of <i>x</i> zero, because 3<i>t</i> + 2 is linear in <i>t</i>. Choice C is incorrect. This confuses having the solution <i>x</i> = 4 for every <i>t</i> with having infinitely many solutions for <i>x</i>; for <i>t</i> ≠ −2/3, <i>x</i> = 4 is the only solution.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "math-04",
+     "number": 4,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+     "prompt": "For a real constant <i>k</i>, the equation √(2<i>x</i> + <i>k</i>) = <i>x</i> − 1 has exactly two distinct real solutions. Which of the following describes all possible values of <i>k</i>?",
+     "choices": {
+      "A": "<i>k</i> ≤ −2",
+      "B": "<i>k</i> &gt; −3",
+      "C": "−3 &lt; <i>k</i> ≤ −2",
+      "D": "−3 ≤ <i>k</i> &lt; −2"
+     },
+     "answer": "C",
+     "explanation": "Choice C is correct. A solution must satisfy <i>x</i> − 1 ≥ 0 and 2<i>x</i> + <i>k</i> = (<i>x</i> − 1)<sup>2</sup>, which simplifies to <i>x</i><sup>2</sup> − 4<i>x</i> + 1 − <i>k</i> = 0, with roots <i>x</i> = 2 ± √(3 + <i>k</i>). For two distinct roots, 3 + <i>k</i> &gt; 0, so <i>k</i> &gt; −3. For both roots to satisfy <i>x</i> ≥ 1, the smaller root must satisfy 2 − √(3 + <i>k</i>) ≥ 1, so √(3 + <i>k</i>) ≤ 1 and <i>k</i> ≤ −2. Together, −3 &lt; <i>k</i> ≤ −2. (At <i>k</i> = −2 the solutions are <i>x</i> = 1 and <i>x</i> = 3, both valid.) Choice A is incorrect. This keeps only the condition <i>x</i> ≥ 1 and ignores that the quadratic must have two distinct real roots, which fails for <i>k</i> ≤ −3. Choice B is incorrect. This keeps only the discriminant condition and ignores that the smaller root must satisfy <i>x</i> ≥ 1; for <i>k</i> &gt; −2 it is an extraneous solution. Choice D is incorrect. It reverses the endpoints: <i>k</i> = −3 gives only one solution, while <i>k</i> = −2 gives two valid solutions.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "math-05",
+     "number": 5,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+     "prompt": "The graph of the quadratic function <i>f</i> is shown. A line L passes through (−1, −22) and intersects the graph at two points whose <i>x</i>-coordinates are positive. The larger <i>x</i>-coordinate of intersection is twice the smaller one. What is the slope of L?",
+     "choices": {
+      "A": "2",
+      "B": "8",
+      "C": "−4",
+      "D": "6"
+     },
+     "answer": "A",
+     "explanation": "Choice A is correct. The graph has <i>x</i>-intercepts −2 and 6 and vertex (2, −16), so <i>f</i>(<i>x</i>) = (<i>x</i> + 2)(<i>x</i> − 6) = <i>x</i><sup>2</sup> − 4<i>x</i> − 12. A line through (−1, −22) with slope <i>m</i> is <i>y</i> = <i>m</i>(<i>x</i> + 1) − 22. Setting it equal to <i>f</i>(<i>x</i>) gives <i>x</i><sup>2</sup> − (4 + <i>m</i>)<i>x</i> + (10 − <i>m</i>) = 0. If the roots are <i>r</i> and 2<i>r</i>, then 3<i>r</i> = 4 + <i>m</i> and 2<i>r</i><sup>2</sup> = 10 − <i>m</i>. Substituting <i>m</i> = 3<i>r</i> − 4 gives 2<i>r</i><sup>2</sup> + 3<i>r</i> − 14 = 0, so <i>r</i> = 2 or <i>r</i> = −7/2. Since the <i>x</i>-coordinates are positive, <i>r</i> = 2 and <i>m</i> = 3(2) − 4 = 2. The intersections are at <i>x</i> = 2 and <i>x</i> = 4. Choice D is incorrect. This is the sum of the <i>x</i>-coordinates of the intersection points, 2 + 4. Choice B is incorrect. This is the product of the <i>x</i>-coordinates of the intersection points, 2 × 4. Choice C is incorrect. This is the coefficient of <i>x</i> in <i>f</i>(<i>x</i>), not the slope of L.",
+     "figure": "<svg role=\"img\" aria-label=\"Graph of y = f(x) in the xy-plane, with x-axis tick marks from −6 to 7 and y-axis tick marks from −20 to 16 in steps of 4. The graph is an upward-opening parabola with x-intercepts marked at (−2, 0) and (6, 0), vertex marked at (2, −16), and y-intercept at (0, −12). The curve is drawn from about x = −3.4 to x = 7.4.\" viewBox=\"0 0 500 300\" style=\"max-width:460px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit;font-size:16px;fill:currentColor\"><text x=\"250\" y=\"18\" text-anchor=\"middle\" font-weight=\"bold\">Graph of <tspan font-style=\"italic\">y</tspan> = <tspan font-style=\"italic\">f</tspan>(<tspan font-style=\"italic\">x</tspan>)</text><line x1=\"45\" y1=\"40.0\" x2=\"45\" y2=\"265.0\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.12\"/><line x1=\"75\" y1=\"40.0\" x2=\"75\" y2=\"265.0\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.12\"/><line x1=\"105\" y1=\"40.0\" x2=\"105\" y2=\"265.0\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.12\"/><line x1=\"135\" y1=\"40.0\" x2=\"135\" y2=\"265.0\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.12\"/><line x1=\"165\" y1=\"40.0\" x2=\"165\" y2=\"265.0\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.12\"/><line x1=\"195\" y1=\"40.0\" x2=\"195\" y2=\"265.0\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.12\"/><line x1=\"225\" y1=\"40.0\" x2=\"225\" y2=\"265.0\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.12\"/><line x1=\"255\" y1=\"40.0\" x2=\"255\" y2=\"265.0\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.12\"/><line x1=\"285\" y1=\"40.0\" x2=\"285\" y2=\"265.0\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.12\"/><line x1=\"315\" y1=\"40.0\" x2=\"315\" y2=\"265.0\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.12\"/><line x1=\"345\" y1=\"40.0\" x2=\"345\" y2=\"265.0\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.12\"/><line x1=\"375\" y1=\"40.0\" x2=\"375\" y2=\"265.0\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.12\"/><line x1=\"405\" y1=\"40.0\" x2=\"405\" y2=\"265.0\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.12\"/><line x1=\"435\" y1=\"40.0\" x2=\"435\" y2=\"265.0\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.12\"/><line x1=\"45\" y1=\"265.0\" x2=\"435\" y2=\"265.0\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.12\"/><line x1=\"45\" y1=\"240.0\" x2=\"435\" y2=\"240.0\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.12\"/><line x1=\"45\" y1=\"215.0\" x2=\"435\" y2=\"215.0\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.12\"/><line x1=\"45\" y1=\"190.0\" x2=\"435\" y2=\"190.0\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.12\"/><line x1=\"45\" y1=\"165.0\" x2=\"435\" y2=\"165.0\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.12\"/><line x1=\"45\" y1=\"140.0\" x2=\"435\" y2=\"140.0\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.12\"/><line x1=\"45\" y1=\"115.0\" x2=\"435\" y2=\"115.0\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.12\"/><line x1=\"45\" y1=\"90.0\" x2=\"435\" y2=\"90.0\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.12\"/><line x1=\"45\" y1=\"65.0\" x2=\"435\" y2=\"65.0\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.12\"/><line x1=\"45\" y1=\"40.0\" x2=\"435\" y2=\"40.0\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.12\"/><line x1=\"27.0\" y1=\"140.0\" x2=\"453.0\" y2=\"140.0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"225\" y1=\"30.625\" x2=\"225\" y2=\"280.625\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"45\" y1=\"136.0\" x2=\"45\" y2=\"144.0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"45\" y=\"158.0\" text-anchor=\"middle\" font-size=\"12\">−6</text><line x1=\"75\" y1=\"136.0\" x2=\"75\" y2=\"144.0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"75\" y=\"158.0\" text-anchor=\"middle\" font-size=\"12\">−5</text><line x1=\"105\" y1=\"136.0\" x2=\"105\" y2=\"144.0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"105\" y=\"158.0\" text-anchor=\"middle\" font-size=\"12\">−4</text><line x1=\"135\" y1=\"136.0\" x2=\"135\" y2=\"144.0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"135\" y=\"158.0\" text-anchor=\"middle\" font-size=\"12\">−3</text><line x1=\"165\" y1=\"136.0\" x2=\"165\" y2=\"144.0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"165\" y=\"158.0\" text-anchor=\"middle\" font-size=\"12\">−2</text><line x1=\"195\" y1=\"136.0\" x2=\"195\" y2=\"144.0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"195\" y=\"158.0\" text-anchor=\"middle\" font-size=\"12\">−1</text><line x1=\"255\" y1=\"136.0\" x2=\"255\" y2=\"144.0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"255\" y=\"158.0\" text-anchor=\"middle\" font-size=\"12\">1</text><line x1=\"285\" y1=\"136.0\" x2=\"285\" y2=\"144.0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"285\" y=\"158.0\" text-anchor=\"middle\" font-size=\"12\">2</text><line x1=\"315\" y1=\"136.0\" x2=\"315\" y2=\"144.0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"315\" y=\"158.0\" text-anchor=\"middle\" font-size=\"12\">3</text><line x1=\"345\" y1=\"136.0\" x2=\"345\" y2=\"144.0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"345\" y=\"158.0\" text-anchor=\"middle\" font-size=\"12\">4</text><line x1=\"375\" y1=\"136.0\" x2=\"375\" y2=\"144.0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"375\" y=\"158.0\" text-anchor=\"middle\" font-size=\"12\">5</text><line x1=\"405\" y1=\"136.0\" x2=\"405\" y2=\"144.0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"405\" y=\"158.0\" text-anchor=\"middle\" font-size=\"12\">6</text><line x1=\"435\" y1=\"136.0\" x2=\"435\" y2=\"144.0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"435\" y=\"158.0\" text-anchor=\"middle\" font-size=\"12\">7</text><line x1=\"221\" y1=\"265.0\" x2=\"229\" y2=\"265.0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"217\" y=\"269.0\" text-anchor=\"end\" font-size=\"12\">−20</text><line x1=\"221\" y1=\"240.0\" x2=\"229\" y2=\"240.0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"217\" y=\"244.0\" text-anchor=\"end\" font-size=\"12\">−16</text><line x1=\"221\" y1=\"215.0\" x2=\"229\" y2=\"215.0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"217\" y=\"219.0\" text-anchor=\"end\" font-size=\"12\">−12</text><line x1=\"221\" y1=\"190.0\" x2=\"229\" y2=\"190.0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"217\" y=\"194.0\" text-anchor=\"end\" font-size=\"12\">−8</text><line x1=\"221\" y1=\"165.0\" x2=\"229\" y2=\"165.0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"217\" y=\"169.0\" text-anchor=\"end\" font-size=\"12\">−4</text><line x1=\"221\" y1=\"115.0\" x2=\"229\" y2=\"115.0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"217\" y=\"119.0\" text-anchor=\"end\" font-size=\"12\">4</text><line x1=\"221\" y1=\"90.0\" x2=\"229\" y2=\"90.0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"217\" y=\"94.0\" text-anchor=\"end\" font-size=\"12\">8</text><line x1=\"221\" y1=\"65.0\" x2=\"229\" y2=\"65.0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"217\" y=\"69.0\" text-anchor=\"end\" font-size=\"12\">12</text><line x1=\"221\" y1=\"40.0\" x2=\"229\" y2=\"40.0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"217\" y=\"44.0\" text-anchor=\"end\" font-size=\"12\">16</text><text x=\"459.0\" y=\"145.0\" font-style=\"italic\">x</text><text x=\"233\" y=\"38.625\" font-style=\"italic\">y</text><polyline points=\"123.0,57.8 125.7,63.8 128.4,69.7 131.1,75.5 133.8,81.2 136.5,86.9 139.2,92.4 141.9,97.8 144.6,103.1 147.3,108.3 150.0,113.4 152.7,118.4 155.4,123.4 158.1,128.2 160.8,132.9 163.5,137.5 166.2,142.0 168.9,146.4 171.6,150.7 174.3,154.9 177.0,159.0 179.7,163.0 182.4,166.9 185.1,170.7 187.8,174.4 190.5,178.0 193.2,181.5 195.9,184.9 198.6,188.2 201.3,191.3 204.0,194.4 206.7,197.4 209.4,200.3 212.1,203.1 214.8,205.8 217.5,208.4 220.2,210.8 222.9,213.2 225.6,215.5 228.3,217.7 231.0,219.8 233.7,221.7 236.4,223.6 239.1,225.4 241.8,227.0 244.5,228.6 247.2,230.1 249.9,231.4 252.6,232.7 255.3,233.9 258.0,234.9 260.7,235.9 263.4,236.8 266.1,237.5 268.8,238.2 271.5,238.7 274.2,239.2 276.9,239.5 279.6,239.8 282.3,239.9 285.0,240.0 287.7,239.9 290.4,239.8 293.1,239.5 295.8,239.2 298.5,238.7 301.2,238.2 303.9,237.5 306.6,236.8 309.3,235.9 312.0,234.9 314.7,233.9 317.4,232.7 320.1,231.4 322.8,230.1 325.5,228.6 328.2,227.0 330.9,225.4 333.6,223.6 336.3,221.7 339.0,219.8 341.7,217.7 344.4,215.5 347.1,213.2 349.8,210.8 352.5,208.4 355.2,205.8 357.9,203.1 360.6,200.3 363.3,197.4 366.0,194.4 368.7,191.3 371.4,188.2 374.1,184.9 376.8,181.5 379.5,178.0 382.2,174.4 384.9,170.7 387.6,166.9 390.3,163.0 393.0,159.0 395.7,154.9 398.4,150.7 401.1,146.4 403.8,142.0 406.5,137.5 409.2,132.9 411.9,128.2 414.6,123.4 417.3,118.4 420.0,113.4 422.7,108.3 425.4,103.1 428.1,97.8 430.8,92.4 433.5,86.9 436.2,81.2 438.9,75.5 441.6,69.7 444.3,63.8 447.0,57.7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"/><circle cx=\"165\" cy=\"140.0\" r=\"4\" fill=\"currentColor\"/><circle cx=\"405\" cy=\"140.0\" r=\"4\" fill=\"currentColor\"/><circle cx=\"285\" cy=\"240.0\" r=\"4\" fill=\"currentColor\"/></svg>",
+     "difficulty": "hard"
+    },
+    {
+     "id": "math-06",
+     "number": 6,
+     "type": "mc",
+     "domain": "Problem-Solving and Data Analysis",
+     "skill": "One-variable data: distributions and measures of center and spread",
+     "prompt": "A list consists of seven distinct positive integers. The mean is 14, the median is 12, and the range is 36. The third-smallest integer is at least 8. What is the greatest possible value of the largest integer in the list?",
+     "choices": {
+      "A": "48",
+      "B": "41",
+      "C": "42",
+      "D": "40"
+     },
+     "answer": "D",
+     "explanation": "Choice D is correct. Order the list <i>a</i><sub>1</sub> &lt; <i>a</i><sub>2</sub> &lt; … &lt; <i>a</i><sub>7</sub>. The sum is 7(14) = 98, <i>a</i><sub>4</sub> = 12, and <i>a</i><sub>7</sub> = <i>a</i><sub>1</sub> + 36. Substituting, 2<i>a</i><sub>1</sub> + <i>a</i><sub>2</sub> + <i>a</i><sub>3</sub> + <i>a</i><sub>5</sub> + <i>a</i><sub>6</sub> = 50. To maximize <i>a</i><sub>7</sub>, maximize <i>a</i><sub>1</sub> by making the other terms as small as possible: <i>a</i><sub>3</sub> ≥ 8, <i>a</i><sub>5</sub> ≥ 13, <i>a</i><sub>6</sub> ≥ 14, and <i>a</i><sub>2</sub> ≥ <i>a</i><sub>1</sub> + 1. If <i>a</i><sub>1</sub> = 5, the left side is at least 10 + 6 + 8 + 13 + 14 = 51 &gt; 50, which is impossible. If <i>a</i><sub>1</sub> = 4, a valid list exists, such as 4, 5, 8, 12, 13, 16, 40 (sum 98). So the greatest possible largest integer is 4 + 36 = 40. Choice A is incorrect. This is the median plus the range, 12 + 36, which does not satisfy the mean condition. Choice C is incorrect. This results from ignoring that the integers must be distinct (for example, allowing 6, 6, 8, 12, 12, 12, 42). Choice B is incorrect. This results from ignoring the condition that the third-smallest integer is at least 8 (for example, 5, 6, 7, 12, 13, 14, 41).",
+     "difficulty": "hard"
+    },
+    {
+     "id": "math-07",
+     "number": 7,
+     "type": "mc",
+     "domain": "Geometry and Trigonometry",
+     "skill": "Circles",
+     "prompt": "A circle in the <i>x</i><i>y</i>-plane passes through the points (−1, 2), (7, 2), and (5, 8). The line tangent to the circle at (5, 8) intersects the <i>x</i>-axis at (<i>p</i>, 0). What is <i>p</i>?",
+     "choices": {
+      "A": "1",
+      "B": "−11",
+      "C": "9",
+      "D": "21"
+     },
+     "answer": "D",
+     "explanation": "Choice D is correct. The center lies on the perpendicular bisector of the chord from (−1, 2) to (7, 2), which is <i>x</i> = 3. If the center is (3, <i>c</i>), equal distances to (−1, 2) and (5, 8) give 16 + (<i>c</i> − 2)<sup>2</sup> = 4 + (<i>c</i> − 8)<sup>2</sup>, so 12<i>c</i> = 48 and <i>c</i> = 4. The radius to (5, 8) has slope (8 − 4)/(5 − 3) = 2, so the tangent has slope −1/2: <i>y</i> − 8 = −(1/2)(<i>x</i> − 5). Setting <i>y</i> = 0 gives <i>x</i> − 5 = 16, so <i>p</i> = 21. Choice B is incorrect. This results from using slope 1/2 for the tangent line (a sign error). Choice C is incorrect. This results from using slope −2 for the tangent line instead of the negative reciprocal of 2. Choice A is incorrect. This is where the line through the center and (5, 8), with slope 2, meets the <i>x</i>-axis; that line is the radius, not the tangent.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "math-08",
+     "number": 8,
+     "type": "mc",
+     "domain": "Algebra",
+     "skill": "Systems of two linear equations in two variables",
+     "prompt": "For a positive integer <i>k</i>, the system<br><br>3<i>x</i> + 2<i>y</i> = 20<br><i>x</i> + <i>k</i><i>y</i> = 16<br><br>has a unique solution (<i>x</i>, <i>y</i>) with 1 &lt; <i>x</i> &lt; 5. What is the sum of the possible values of <i>k</i>?",
+     "choices": {
+      "A": "9",
+      "B": "14",
+      "C": "7",
+      "D": "10"
+     },
+     "answer": "A",
+     "explanation": "Choice A is correct. From the first equation, <i>y</i> = (20 − 3<i>x</i>)/2. Substituting into the second gives 2<i>x</i> + <i>k</i>(20 − 3<i>x</i>) = 32, so <i>x</i> = (20<i>k</i> − 32)/(3<i>k</i> − 2). (The solution is unique for every positive integer <i>k</i>, since 3<i>k</i> ≠ 2.) Testing: <i>k</i> = 1 gives <i>x</i> = −12; <i>k</i> = 2 gives <i>x</i> = 2; <i>k</i> = 3 gives <i>x</i> = 4; <i>k</i> = 4 gives <i>x</i> = 4.8; <i>k</i> = 5 gives <i>x</i> = 68/13 ≈ 5.23, and <i>x</i> increases toward 20/3 for larger <i>k</i>. So <i>k</i> = 2, 3, 4 and the sum is 9. Choice B is incorrect. This includes <i>k</i> = 5, for which <i>x</i> = 68/13 &gt; 5. Choice C is incorrect. This omits <i>k</i> = 2 (for which <i>x</i> = 2) and keeps only 3 and 4. Choice D is incorrect. This includes <i>k</i> = 1, for which <i>x</i> = −12.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "math-09",
+     "number": 9,
+     "type": "mc",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear functions",
+     "prompt": "The monic quadratic functions <i>f</i> and <i>g</i> (each with leading coefficient 1) have exactly one zero in common, <i>r</i>. The other zero of <i>f</i> + <i>g</i> is 7. If <i>f</i>(0) = 12 and <i>g</i>(0) = 30, what is the value of <i>f</i>(1) − <i>g</i>(1)?",
+     "choices": {
+      "A": "−18",
+      "B": "−12",
+      "C": "−6",
+      "D": "12"
+     },
+     "answer": "B",
+     "explanation": "Choice B is correct. Write <i>f</i>(<i>x</i>) = (<i>x</i> − <i>r</i>)(<i>x</i> − <i>a</i>) and <i>g</i>(<i>x</i>) = (<i>x</i> − <i>r</i>)(<i>x</i> − <i>b</i>) with <i>a</i> ≠ <i>b</i>. Then <i>f</i> + <i>g</i> = (<i>x</i> − <i>r</i>)(2<i>x</i> − <i>a</i> − <i>b</i>), whose other zero is (<i>a</i> + <i>b</i>)/2 = 7, so <i>a</i> + <i>b</i> = 14. Also <i>r</i><i>a</i> = 12 and <i>r</i><i>b</i> = 30, so <i>r</i>(<i>a</i> + <i>b</i>) = 42 and <i>r</i> = 3, <i>a</i> = 4, <i>b</i> = 10. Then <i>f</i>(1) = (−2)(−3) = 6 and <i>g</i>(1) = (−2)(−9) = 18, so <i>f</i>(1) − <i>g</i>(1) = −12. Choice A is incorrect. This is <i>f</i>(0) − <i>g</i>(0), not <i>f</i>(1) − <i>g</i>(1). Choice C is incorrect. This is <i>a</i> − <i>b</i>; it results from writing <i>f</i>(1) − <i>g</i>(1) = (1 − <i>r</i>)(<i>b</i> − <i>a</i>) and dropping the factor 1 − <i>r</i> = −2. Choice D is incorrect. This is <i>g</i>(1) − <i>f</i>(1), the subtraction in the wrong order.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "math-10",
+     "number": 10,
+     "type": "spr",
+     "domain": "Advanced Math",
+     "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+     "prompt": "The function <i>f</i> is defined by <i>f</i>(<i>x</i>) = |(<i>x</i> − <i>h</i>)<sup>2</sup> − <i>k</i>|, where <i>h</i> and <i>k</i> are positive constants. The equation <i>f</i>(<i>x</i>) = <i>k</i> has exactly three distinct real solutions. The sum of the smallest and largest of these solutions is 14, and their product is 31. What is <i>f</i>(0)?",
+     "answer": [
+      "40"
+     ],
+     "explanation": "The correct answer is 40. The equation <i>f</i>(<i>x</i>) = <i>k</i> means (<i>x</i> − <i>h</i>)<sup>2</sup> − <i>k</i> = <i>k</i> or (<i>x</i> − <i>h</i>)<sup>2</sup> − <i>k</i> = −<i>k</i>, so (<i>x</i> − <i>h</i>)<sup>2</sup> = 2<i>k</i> or (<i>x</i> − <i>h</i>)<sup>2</sup> = 0. The three solutions are <i>h</i> − √(2<i>k</i>), <i>h</i>, and <i>h</i> + √(2<i>k</i>). The smallest and largest sum to 2<i>h</i> = 14, so <i>h</i> = 7, and their product is <i>h</i><sup>2</sup> − 2<i>k</i> = 49 − 2<i>k</i> = 31, so <i>k</i> = 9. Then <i>f</i>(0) = |(0 − 7)<sup>2</sup> − 9| = |49 − 9| = 40.",
+     "difficulty": "hard"
+    }
+   ]
+  }
+ ]
+}
