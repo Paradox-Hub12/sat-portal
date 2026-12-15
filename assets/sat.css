@@ -286,6 +286,14 @@
 .mrp-footer p { margin: 0; color: var(--brand-ink-soft); max-width: 68ch; }
 .mrp-footer__contact a { color: var(--brand-ink); font-weight: 600; }
 .mrp-footer__legal { font-size: 13px; }
+/* JustKnow mark (footer-mark.html, kept unchanged): top right, level with the logo; last and left-aligned on phones */
+.mrp-footer__inner { position: relative; }
+.mrp-footer__end {
+  position: absolute; top: 28px; right: max(var(--brand-gutter), env(safe-area-inset-right, 0px));
+  display: flex; align-items: center; min-height: var(--brand-tap);
+}
+.mrp-footer__end > a { min-height: var(--brand-tap); justify-content: center; }
+@media (max-width: 640px) { .mrp-footer__end { position: static; } }
 
 /* ===== SAT course theme: "Calm Focus" =====
    Layout: brand header, one centered column (max 1120px) per view, brand footer. The test runs as a plain two-pane exam screen with the course menu hidden. */
