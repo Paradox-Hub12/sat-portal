@@ -612,6 +612,7 @@ footer.site{border-top:1px solid var(--line);margin-top:24px;padding-top:20px;fo
 .h-facts span{display:inline-flex;align-items:center;gap:6px}
 .h-facts svg{width:16px;height:16px;color:var(--course-accent)}
 .dash{background:var(--surface);border:1px solid var(--line);border-radius:var(--course-radius);padding:22px;display:flex;flex-direction:column;gap:18px;box-shadow:var(--brand-shadow)}
+.dash-note{margin:10px 4px 0;font-size:.82rem;line-height:1.45;color:var(--muted);text-align:center}
 .dash .hd{display:flex;justify-content:space-between;align-items:center;font-size:.86rem;color:var(--muted)}
 .dash .score{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
 .ring{width:128px;height:128px;flex:none;position:relative}

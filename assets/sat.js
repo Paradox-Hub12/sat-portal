@@ -557,7 +557,7 @@ function viewHome(){
       <div class="h-cta"><a class="btn" href="${PATH.intro}">Start here</a><a class="btn ghost" href="${PATH.test}">Take a practice test</a></div>
       <div class="h-facts"><span>${ICON.tick}Free to use</span><span>${ICON.tick}No sign-up needed</span><span>${ICON.tick}All 30 skills on the test</span></div>
     </div>
-    ${dash}
+    <div class="dash-col">${dash}${nm?"":`<p class="dash-note">Saved in this browser, so it stays as long as you use the same browser. <button class="linkbtn" type="button" data-acct-open>Sign in</button> to use it on any device.</p>`}</div>
   </section>
   <section class="h-sec" aria-labelledby="paths">
     <h2 id="paths">Everything for the SAT in one place</h2>
