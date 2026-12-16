@@ -148,6 +148,145 @@ const LABS={
     el.addEventListener("click",ev=>{ const t=ev.target.closest("[data-tab],[data-mode]"); if(!t) return;
       if(t.dataset.tab!==undefined){ tabSel(el,+t.dataset.tab); set=+t.dataset.tab; mode="hand"; } else mode=t.dataset.mode; draw(); });
     draw();
+  },
+  /* ---------- geometry labs (triangles chapter) ---------- */
+  anglesum(el,l){
+    const body=el.querySelector(".ch-lab-body");
+    body.innerHTML=`<div class="ch-slgrid"><div class="ch-sliders">
+      <label>∠B <b data-bv></b><input type="range" min="15" max="120" step="1" data-b></label>
+      <label>∠C <b data-cv></b><input type="range" min="15" max="120" step="1" data-c></label>
+      <div class="ch-seg" role="group" aria-label="Show">${["Parallel line","Exterior angle"].map((t,i)=>`<button type="button" data-show="${i}" aria-pressed="true">${t}</button>`).join("")}</div>
+      <div class="ch-read" data-r aria-live="polite"></div></div><div data-g></div></div>`;
+    const B=body.querySelector("[data-b]"), Cc=body.querySelector("[data-c]"), show=[true,true];
+    function draw(){
+      let b=+B.value, c=+Cc.value; if(b+c>165){ c=165-b; Cc.value=c; } const a=180-b-c;
+      body.querySelector("[data-bv]").textContent=b+"°"; body.querySelector("[data-cv]").textContent=c+"°";
+      const PB=[0,0], PC=[10,0], tb=Math.tan(b*Math.PI/180), tc=Math.tan(c*Math.PI/180);
+      let x; if(b===90) x=0; else if(c===90) x=10; else x=10*tc/(tb+tc); const y=b===90?10*tc:x*tb; const PA=[x,y];
+      const pts=[PB,PC,PA], xs=pts.map(p=>p[0]).concat([PC[0]+4]), ys=pts.map(p=>p[1]);
+      const minx=Math.min(...xs,-1), maxx=Math.max(...xs,11), maxy=Math.max(...ys);
+      const sc=Math.min(260/(maxx-minx),170/Math.max(maxy,1)), X=p=>30+(p[0]-minx)*sc, Y=p=>205-p[1]*sc;
+      const P=p=>`${X(p).toFixed(1)},${Y(p).toFixed(1)}`;
+      const arc=(v,a1,a2,r,cls)=>{ let d=((a2-a1)%(2*Math.PI)+2*Math.PI)%(2*Math.PI); if(d>Math.PI){ const t=a1; a1=a2; a2=t; d=2*Math.PI-d; } const s=[X(v)+r*Math.cos(a1),Y(v)-r*Math.sin(a1)], e=[X(v)+r*Math.cos(a1+d),Y(v)-r*Math.sin(a1+d)]; return `<path d="M ${s[0].toFixed(1)},${s[1].toFixed(1)} A ${r} ${r} 0 0 0 ${e[0].toFixed(1)},${e[1].toFixed(1)}" class="${cls}" fill="none"/>`; };
+      const ang=(p,q)=>Math.atan2(q[1]-p[1],q[0]-p[0]);
+      let g=`<polygon points="${P(PB)} ${P(PC)} ${P(PA)}" class="ch-tri"/>`;
+      g+=arc(PB,0,ang(PB,PA),22,"ch-a1")+arc(PC,ang(PC,PA),Math.PI,22,"ch-a2")+arc(PA,ang(PA,PC),ang(PA,PB),18,"ch-a0");
+      if(show[0]){ const L=[PA[0]-6,PA[1]], R=[PA[0]+6,PA[1]]; g+=`<line x1="${X(L)}" y1="${Y(L)}" x2="${X(R)}" y2="${Y(R)}" class="ch-aux"/>`+arc(PA,Math.PI,ang(PA,PB)+0,14,"ch-a1")+arc(PA,ang(PA,PC),0,14,"ch-a2"); }
+      if(show[1]){ const E=[PC[0]+4,0]; g+=`<line x1="${X(PC)}" y1="${Y(PC)}" x2="${X(E)}" y2="${Y(E)}" class="ch-aux"/>`+arc(PC,0,ang(PC,PA),30,"ch-a3"); }
+      g+=`<text x="${X(PA)-4}" y="${Y(PA)-8}" class="ch-lbl">A</text><text x="${X(PB)-14}" y="${Y(PB)+14}" class="ch-lbl">B</text><text x="${X(PC)+2}" y="${Y(PC)+16}" class="ch-lbl">C</text>`;
+      body.querySelector("[data-g]").innerHTML=`<svg viewBox="0 0 320 225" class="ch-svg ch-geo" role="img" aria-label="Triangle with angles A ${a}°, B ${b}°, C ${c}°">${g}</svg>`;
+      body.querySelector("[data-r]").innerHTML=`<span class="k0">∠A = ${a}°</span><span class="k1">∠B = ${b}°</span><span class="k2">∠C = ${c}°</span><span class="k3">Exterior at C = ${180-c}°</span>
+        <p>Inside: ${a} + ${b} + ${c} = <b>180</b>.${show[0]?" The dashed line through A is parallel to BC: the two small angles at A copy ∠B and ∠C, and with ∠A they make a straight line.":""}${show[1]?` Exterior at C: ${180-c}° = ∠A + ∠B = ${a} + ${b}.`:""}</p>`;
+    }
+    B.value=55; Cc.value=63; B.oninput=Cc.oninput=draw;
+    el.addEventListener("click",ev=>{ const t=ev.target.closest("[data-preset],[data-show]"); if(!t) return;
+      if(t.dataset.show!==undefined){ const i=+t.dataset.show; show[i]=!show[i]; t.setAttribute("aria-pressed",show[i]); }
+      else { const p=l.presets[+t.dataset.preset]; B.value=p[1]; Cc.value=p[2]; } draw(); });
+    draw();
+  },
+  isosceles(el,l){
+    const body=el.querySelector(".ch-lab-body"); let mode=0;
+    body.innerHTML=`<div class="ch-seg" role="group" aria-label="Mode">${["Top angle","Base angle","The 40° trap"].map((t,i)=>`<button type="button" data-mode="${i}" aria-pressed="${i?"false":"true"}">${t}</button>`).join("")}</div>
+      <div class="ch-slgrid"><div class="ch-sliders"><label data-lab>Top angle <b data-v></b><input type="range" min="20" max="150" step="2" data-s></label><div class="ch-read" data-r aria-live="polite"></div></div><div data-g></div></div>`;
+    const S=body.querySelector("[data-s]");
+    function tri(base,ox,w,lab){ // base angle in degrees; returns svg
+      const h=Math.min(w/2*Math.tan(base*Math.PI/180),165), A=[ox,195], C=[ox+w,195], Bp=[ox+w/2,195-h];
+      const tick=(p,q)=>{ const m=[(p[0]+q[0])/2,(p[1]+q[1])/2], d=Math.hypot(q[0]-p[0],q[1]-p[1]), n=[-(q[1]-p[1])/d*6,(q[0]-p[0])/d*6]; return `<line x1="${(m[0]-n[0]).toFixed(1)}" y1="${(m[1]-n[1]).toFixed(1)}" x2="${(m[0]+n[0]).toFixed(1)}" y2="${(m[1]+n[1]).toFixed(1)}" class="ch-tick"/>`; };
+      const top=180-2*base;
+      return `<polygon points="${A} ${C} ${Bp[0]},${Bp[1].toFixed(1)}" class="ch-tri"/>${tick(A,Bp)}${tick(C,Bp)}
+        <text x="${A[0]-4}" y="${A[1]+15}" class="ch-lbl k1">${+base.toFixed(1)}°</text><text x="${C[0]-26}" y="${C[1]+15}" class="ch-lbl k1">${+base.toFixed(1)}°</text>
+        <text x="${Bp[0]-12}" y="${Math.max(Bp[1]+26,Bp[1]+20)}" class="ch-lbl k0">${+top.toFixed(1)}°</text>${lab?`<text x="${ox+w/2-40}" y="232" class="ch-lbl">${lab}</text>`:""}`;
+    }
+    function draw(){
+      const v=+S.value; let svg, txt;
+      body.querySelector("[data-lab]").style.display=mode===2?"none":"";
+      if(mode===0){ body.querySelector("[data-lab]").firstChild.textContent="Top angle "; const base=(180-v)/2; svg=tri(base,60,200); body.querySelector("[data-v]").textContent=v+"°";
+        txt=`<span class="k0">Top = ${v}°</span><span class="k1">Each base = ${+base.toFixed(1)}°</span><p>Base = (180 − ${v}) ÷ 2 = ${+base.toFixed(1)}. Check: ${v} + ${+base.toFixed(1)} + ${+base.toFixed(1)} = 180.</p>`; }
+      else if(mode===1){ body.querySelector("[data-lab]").firstChild.textContent="Base angle "; const base=v/2+10, top=180-2*base; svg=tri(base,60,200); body.querySelector("[data-v]").textContent=base+"°";
+        txt=`<span class="k1">Each base = ${base}°</span><span class="k0">Top = ${top}°</span><p>Top = 180 − 2 × ${base} = ${top}. ${base===60?"All three angles are 60°: equilateral.":base>45?"The top angle is acute.":"The top angle is obtuse."}</p>`; }
+      else { svg=tri(70,10,140,"40° on top")+tri(40,170,140,"40° at the base");
+        txt=`<p>\"An isosceles triangle has a 40° angle\" fits <b>two</b> triangles: 40°, 70°, 70° or 40°, 40°, 100°. If the question doesn't say which angle is 40°, check both, or look for a clue (\"the vertex angle\", \"an obtuse triangle\").</p>`; }
+      body.querySelector("[data-g]").innerHTML=`<svg viewBox="0 0 320 240" class="ch-svg ch-geo" role="img" aria-label="Isosceles triangle with tick marks on the two equal sides">${svg}</svg>`;
+      body.querySelector("[data-r]").innerHTML=txt;
+    }
+    S.value=40; S.oninput=draw;
+    el.addEventListener("click",ev=>{ const t=ev.target.closest("[data-mode]"); if(!t) return; mode=+t.dataset.mode; body.querySelectorAll("[data-mode]").forEach(b=>b.setAttribute("aria-pressed",+b.dataset.mode===mode)); S.value=mode===1?100:40; draw(); });
+    draw();
+  },
+  congruence(el,l){
+    const body=el.querySelector(".ch-lab-body"); let cur=0, alt=false;
+    const K=["SSS","SAS","ASA","AAS","HL","SSA","AAA"];
+    const info={SSS:["yes","All three pairs of sides match. Three lengths can only close into one triangle, so the angles are fixed too."],
+      SAS:["yes","Two sides and the angle between them. The angle fixes how far apart the free ends are, so the third side is forced."],
+      ASA:["yes","Two angles and the side between them. The two angles fix the directions from each end, and the rays meet at one point."],
+      AAS:["yes","Two angles and a side that isn't between them. Two angles force the third (180°), so this becomes ASA."],
+      HL:["yes","Right triangles only: the hypotenuse and one leg. Pythagoras fixes the other leg, so it works like SSS."],
+      SSA:["no","Two sides and an angle that isn't between them. The side across from the angle can swing to two places: tap \"Swing\" to see the second triangle."],
+      AAA:["sim","All three angles match, but the size doesn't. This proves the triangles similar, not congruent. Drag the scale."]};
+    body.innerHTML=`<div class="ch-tabs" role="tablist" aria-label="Criterion">${K.map((k,i)=>`<button type="button" role="tab" data-k="${i}" aria-selected="${i?"false":"true"}">${k}</button>`).join("")}</div>
+      <div data-g></div><label class="ch-sliders" data-kk style="display:none">Scale of the second triangle <b data-kv></b><input type="range" min="0.6" max="1.4" step="0.05" value="1.3" data-scale></label>
+      <button type="button" class="btn ghost ch-small" data-swing style="display:none">Swing the side</button><div class="ch-read" data-r aria-live="polite"></div>`;
+    const tri0=[[20,180],[130,180],[85,90]], right0=[[20,180],[130,180],[130,95]];
+    function shape(base,ox,s){ return base.map(p=>[ox+(p[0]-20)*s,180-(180-p[1])*s]); }
+    function parts(k){ // sides: 0=AB,1=BC,2=CA ; angles at 0,1,2
+      return {SSS:{s:[0,1,2],a:[]},SAS:{s:[0,2],a:[0]},ASA:{s:[0],a:[0,1]},AAS:{s:[1],a:[0,1]},HL:{s:[1,2],a:[],r:1},SSA:{s:[0,2],a:[1]},AAA:{s:[],a:[0,1,2]}}[k]; }
+    function draw(){
+      const k=K[cur], pr=parts(k), [v,txt]=info[k], sc=k==="AAA"?+body.querySelector("[data-scale]").value:1;
+      let g=""; const base=k==="HL"?right0:tri0;
+      const one=(pts,lb,ssa)=>{ let h=`<polygon points="${pts.map(p=>p.map(n=>n.toFixed(1)).join(",")).join(" ")}" class="ch-tri"/>`;
+        pr.s.forEach(i=>{ const p=pts[i], q=pts[(i+1)%3]; h+=`<line x1="${p[0]}" y1="${p[1]}" x2="${q[0]}" y2="${q[1]}" class="ch-hi"/>`; });
+        pr.a.forEach(i=>{ const p=pts[i], q=pts[(i+1)%3], r=pts[(i+2)%3], a1=Math.atan2(-(q[1]-p[1]),q[0]-p[0]), a2=Math.atan2(-(r[1]-p[1]),r[0]-p[0]); let lo=Math.min(a1,a2), hi=Math.max(a1,a2); if(hi-lo>Math.PI){ const t=lo; lo=hi; hi=t+2*Math.PI; }
+          const R=16, s=[p[0]+R*Math.cos(lo),p[1]-R*Math.sin(lo)], e=[p[0]+R*Math.cos(hi),p[1]-R*Math.sin(hi)]; h+=`<path d="M ${s[0].toFixed(1)},${s[1].toFixed(1)} A ${R} ${R} 0 0 0 ${e[0].toFixed(1)},${e[1].toFixed(1)}" class="ch-hia" fill="none"/>`; });
+        if(pr.r){ const p=pts[1]; h+=`<polyline points="${p[0]-10},${p[1]} ${p[0]-10},${p[1]-10} ${p[0]},${p[1]-10}" class="ch-aux"/>`; }
+        h+=lb.map((t,i)=>`<text x="${pts[i][0]+(i===0?-12:i===1?4:-4)}" y="${pts[i][1]+(i===2?-6:14)}" class="ch-lbl">${t}</text>`).join(""); return h; };
+      if(k==="SSA"){ // B at left, ray along base; A above; two places for C
+        const Bv=[30,185], Av=[120,85], L=118, dy=185-85, dx=Math.sqrt(L*L-dy*dy), C1=[120+dx,185], C2=[120-dx,185];
+        g+=`<line x1="30" y1="185" x2="300" y2="185" class="ch-aux"/><line x1="${Av[0]}" y1="${Av[1]}" x2="${(alt?C1:C2)[0].toFixed(1)}" y2="185" class="ch-aux"/>`;
+        const Cn=alt?C2:C1;
+        g+=`<polygon points="${Bv} ${Av} ${Cn}" class="ch-tri"/><line x1="${Av[0]}" y1="${Av[1]}" x2="${Cn[0]}" y2="${Cn[1]}" class="ch-hi"/><line x1="${Bv[0]}" y1="${Bv[1]}" x2="${Av[0]}" y2="${Av[1]}" class="ch-hi"/>`;
+        g+=`<path d="M ${Bv[0]+20},185 A 20 20 0 0 0 ${(Bv[0]+20*Math.cos(Math.atan2(100,90))).toFixed(1)},${(185-20*Math.sin(Math.atan2(100,90))).toFixed(1)}" class="ch-hia" fill="none"/>`;
+        g+=`<circle cx="${C1[0].toFixed(1)}" cy="185" r="4" class="${alt?"ch-ghost":"ch-dot"}"/><circle cx="${C2[0].toFixed(1)}" cy="185" r="4" class="${alt?"ch-dot":"ch-ghost"}"/>`;
+        g+=`<text x="16" y="200" class="ch-lbl">B</text><text x="116" y="76" class="ch-lbl">A</text><text x="${C1[0]-4}" y="202" class="ch-lbl">C₁</text><text x="${C2[0]-4}" y="202" class="ch-lbl">C₂</text>`;
+      } else { g+=one(shape(base,24,1),["A","B","C"])+one(shape(base,178,sc),["D","E","F"]); }
+      body.querySelector("[data-g]").innerHTML=`<svg viewBox="0 0 340 215" class="ch-svg ch-geo" role="img" aria-label="${k}: the given parts are highlighted">${g}</svg>`;
+      body.querySelector("[data-kk]").style.display=k==="AAA"?"":"none"; body.querySelector("[data-kv]").textContent=sc.toFixed(2)+"×";
+      body.querySelector("[data-swing]").style.display=k==="SSA"?"":"none";
+      body.querySelector("[data-r]").innerHTML=`<span class="${v==="yes"?"ok":v==="no"?"bad":"k2"}">${v==="yes"?"Proves congruence":v==="no"?"Does not prove congruence":"Similar only"}</span><p>${txt}</p>`;
+    }
+    body.querySelector("[data-scale]").oninput=draw;
+    el.addEventListener("click",ev=>{ const t=ev.target.closest("[data-k],[data-swing]"); if(!t) return;
+      if(t.hasAttribute("data-swing")) alt=!alt; else { cur=+t.dataset.k; alt=false; body.querySelectorAll("[data-k]").forEach(b=>b.setAttribute("aria-selected",+b.dataset.k===cur)); } draw(); });
+    draw();
+  },
+  similar(el,l){
+    const body=el.querySelector(".ch-lab-body"); let mode=0;
+    body.innerHTML=`<div class="ch-seg" role="group" aria-label="Setup">${["Nested","Bowtie"].map((t,i)=>`<button type="button" data-mode="${i}" aria-pressed="${i?"false":"true"}">${t}</button>`).join("")}</div>
+      <div class="ch-slgrid"><div class="ch-sliders" data-sl></div><div data-g></div></div><div class="ch-read" data-r aria-live="polite"></div>`;
+    const vals=[[4,8,5],[6,9,8]];
+    const labs=[["AD (top piece)","DB (lower piece)","DE (short base)"],["AX","XD","AB"]];
+    function sliders(){ body.querySelector("[data-sl]").innerHTML=labs[mode].map((t,i)=>`<label>${t} <b>${vals[mode][i]}</b><input type="range" min="1" max="12" step="1" value="${vals[mode][i]}" data-i="${i}"></label>`).join("");
+      body.querySelectorAll("[data-i]").forEach(r=>r.oninput=()=>{ vals[mode][+r.dataset.i]=+r.value; r.previousElementSibling.textContent=r.value; draw(); }); }
+    const f=n=>+n.toFixed(2), gcd=(a,b)=>b?gcd(b,a%b):a;
+    function draw(){
+      const [p,q,s]=vals[mode]; let g, txt;
+      if(mode===0){ const AB=p+q, k=p/AB, BC=s/k, wrong=s*q/p, A=[160,20], B=[40,195], C=[280,195], D=[A[0]+(B[0]-A[0])*k,A[1]+(B[1]-A[1])*k], E=[A[0]+(C[0]-A[0])*k,D[1]];
+        g=`<polygon points="${A} ${B} ${C}" class="ch-tri"/><line x1="${D[0]}" y1="${D[1]}" x2="${E[0]}" y2="${E[1]}" class="ch-hi"/><line x1="${B[0]}" y1="${B[1]}" x2="${C[0]}" y2="${C[1]}" class="ch-hi2"/>
+          <text x="155" y="14" class="ch-lbl">A</text><text x="26" y="208" class="ch-lbl">B</text><text x="284" y="208" class="ch-lbl">C</text><text x="${D[0]-16}" y="${D[1]+4}" class="ch-lbl">D</text><text x="${E[0]+6}" y="${E[1]+4}" class="ch-lbl">E</text>
+          <text x="${(A[0]+D[0])/2-22}" y="${(A[1]+D[1])/2}" class="ch-lbl k0">${p}</text><text x="${(D[0]+B[0])/2-20}" y="${(D[1]+B[1])/2}" class="ch-lbl k1">${q}</text><text x="155" y="${D[1]-5}" class="ch-lbl k0">${s}</text><text x="140" y="190" class="ch-lbl k2">BC = ${f(BC)}</text>`;
+        const g1=gcd(p,AB); txt=`<span class="k0">Scale k = AD/AB = ${p}/${AB}${g1>1?` = ${p/g1}/${AB/g1}`:""}</span><span class="k2">BC = ${s} ÷ k = ${f(BC)}</span><span>Area ratio = ${p/g1}² : ${AB/g1}² = ${(p/g1)**2} : ${(AB/g1)**2}</span>
+          <p class="ch-warn"><b>Trap:</b> using the piece DB instead of the whole side gives ${p}/${q} = ${s}/BC, so BC = ${f(wrong)}. That's wrong: the big triangle's side is AB = ${p} + ${q} = ${AB}.</p>`; }
+      else { const r=q/p, CD=s*r, al=0.65, X0=[0,0], A0=[-p*Math.cos(al),p*Math.sin(al)], B0=[A0[0]+s,A0[1]], C0=[-(B0[0])*r,-(B0[1])*r], D0=[-A0[0]*r,-A0[1]*r];
+        const P0=[A0,B0,C0,D0,X0], mnx=Math.min(...P0.map(z=>z[0])), mxx=Math.max(...P0.map(z=>z[0])), mny=Math.min(...P0.map(z=>z[1])), mxy=Math.max(...P0.map(z=>z[1]));
+        const sc=Math.min(250/(mxx-mnx||1),165/(mxy-mny||1)), T=z=>[+(35+(z[0]-mnx)*sc).toFixed(1),+(195-(z[1]-mny)*sc).toFixed(1)];
+        const [A,Bx,Cc,Dd,X]=P0.map(T);
+        g=`<line x1="${A[0]}" y1="${A[1]}" x2="${Dd[0]}" y2="${Dd[1]}" class="ch-tri"/><line x1="${Bx[0]}" y1="${Bx[1]}" x2="${Cc[0]}" y2="${Cc[1]}" class="ch-tri"/><line x1="${A[0]}" y1="${A[1]}" x2="${Bx[0]}" y2="${Bx[1]}" class="ch-hi"/><line x1="${Cc[0]}" y1="${Cc[1]}" x2="${Dd[0]}" y2="${Dd[1]}" class="ch-hi2"/>
+          <text x="${A[0]-14}" y="${A[1]-4}" class="ch-lbl">A</text><text x="${Bx[0]+4}" y="${Bx[1]-4}" class="ch-lbl">B</text><text x="${Cc[0]-14}" y="${Cc[1]+14}" class="ch-lbl">C</text><text x="${Dd[0]+4}" y="${Dd[1]+14}" class="ch-lbl">D</text><text x="${X[0]+8}" y="${X[1]+4}" class="ch-lbl">X</text>`;
+        txt=`<span class="k0">AX = ${p}, XD = ${q}, AB = ${s}</span><span class="k2">CD = AB × XD/AX = ${s} × ${q}/${p} = ${f(CD)}</span><p>The segments AD and BC cross at X, so the angles at X are vertical angles, and AB ∥ CD makes the alternate angles match. Triangle ABX ∼ triangle DCX. Watch the order: A matches D, because both sit at the ends of the same straight segment through X.</p>`; }
+      body.querySelector("[data-g]").innerHTML=`<svg viewBox="0 0 320 215" class="ch-svg ch-geo" role="img" aria-label="${mode?"Bowtie":"Nested"} similar triangles">${g}</svg>`;
+      body.querySelector("[data-r]").innerHTML=txt;
+    }
+    el.addEventListener("click",ev=>{ const t=ev.target.closest("[data-mode]"); if(!t) return; mode=+t.dataset.mode; body.querySelectorAll("[data-mode]").forEach(b=>b.setAttribute("aria-pressed",+b.dataset.mode===mode)); sliders(); draw(); });
+    sliders(); draw();
   }
 };
 function tabSel(el,i){ el.querySelectorAll("[data-tab]").forEach(b=>b.setAttribute("aria-selected",+b.dataset.tab===i?"true":"false")); }

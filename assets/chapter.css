@@ -128,3 +128,25 @@ html[data-skin="pastel"] .ch-key p{color:var(--course-ink-soft)}
 .ch-data tr.ch-total>*{background:var(--surface-2);font-weight:700}
 .ch-wrap{overflow-x:auto}
 @media (max-width:560px){.ch-data th,.ch-data td{padding:7px 9px}.ch-data thead th{font-size:.72rem;letter-spacing:.02em}}
+/* geometry labs (triangles chapter) */
+.ch-geo .ch-tri{fill:color-mix(in srgb,var(--course-accent) 8%,transparent);stroke:var(--ink);stroke-width:2;stroke-linejoin:round}
+.ch-geo .ch-aux{stroke:var(--muted);stroke-width:1.5;stroke-dasharray:5 4;fill:none}
+.ch-geo .ch-hi{stroke:var(--course-accent);stroke-width:4;stroke-linecap:round}
+.ch-geo .ch-hi2{stroke:var(--ls-gold);stroke-width:4;stroke-linecap:round}
+.ch-geo .ch-hia{stroke:var(--course-accent);stroke-width:3}
+.ch-geo .ch-a0{stroke:var(--ink);stroke-width:2}
+.ch-geo .ch-a1{stroke:var(--course-accent);stroke-width:3}
+.ch-geo .ch-a2{stroke:var(--ls-gold);stroke-width:3}
+.ch-geo .ch-a3{stroke:var(--brand-error);stroke-width:2.5}
+.ch-geo .ch-tick{stroke:var(--ink);stroke-width:2}
+.ch-geo .ch-lbl{font-size:12px;fill:var(--ink);font-family:inherit}
+.ch-geo .ch-lbl.k0{font-weight:700}.ch-geo .ch-lbl.k1{fill:var(--course-accent);font-weight:700}.ch-geo .ch-lbl.k2{fill:var(--muted);font-weight:700}
+.ch-geo .ch-dot{fill:var(--course-accent)}.ch-geo .ch-ghost{fill:none;stroke:var(--muted);stroke-width:1.5}
+.ch-read{display:flex;flex-wrap:wrap;gap:6px;align-items:flex-start}
+.ch-read>span{padding:4px 10px;border-radius:99px;border:1.5px solid var(--line);font-weight:700;font-size:.88rem;background:var(--course-surface-raised)}
+.ch-read>span.k1{border-color:var(--course-accent)}.ch-read>span.k2{border-color:var(--ls-gold)}.ch-read>span.k3{border-color:var(--brand-error)}
+.ch-read>span.ok{background:var(--right-soft);color:var(--brand-success);border-color:transparent}.ch-read>span.bad{background:var(--wrong-soft);color:var(--brand-error);border-color:transparent}
+.ch-read p{flex-basis:100%;margin:4px 0 0;font-size:.93rem}
+.ch-read .ch-warn{padding:8px 10px;border-radius:10px;background:var(--wrong-soft)}
+.ch-small{align-self:flex-start}
+.ch-lab[data-lab=congruence] .ch-svg{max-width:560px;align-self:center}
