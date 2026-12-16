@@ -75,11 +75,12 @@ module.exports = {
 <li><b>Never</b> put a period or semicolon in front of a dependent clause. <span class="ch-no">Wrong:</span> <i>The guests ate every bite. Because they were starving.</i></li></ul>
 <p>The SAT's favorite fragment trick is a period or semicolon before <i>which</i>: <i>The town built a new library<b>;</b> which opened in May.</i> The part after the semicolon can't stand alone, so it needs a comma instead.</p>`,
       worked: { title: "Worked example: spot the fragment",
-        stem: "The glacier has retreated almost two kilometers since 1950 ______ scientists measure each summer using drones.",
+        stem: "The glacier has retreated almost two kilometers since ______ scientists measure each summer using drones. (Choices: 1950; a distance that / 1950. A distance that / 1950, a distance that / 1950 a distance, that)",
         steps: [
-          ["Read the left side.", "\"The glacier has retreated almost two kilometers since 1950\" is complete."],
-          ["Read the right side.", "\"scientists measure each summer using drones\" is missing what they measure. It needs a connector."],
-          ["Find the connector.", "A choice like \", a distance that\" turns the right side into extra information about the distance."],
+          ["Read the left side.", "\"The glacier has retreated almost two kilometers since 1950\" is a complete sentence."],
+          ["Read the right side.", "\"a distance that scientists measure each summer using drones\" has no main verb of its own: \"that scientists measure\" only describes the distance. It can't stand alone."],
+          ["Test the semicolon and the period.", "Both need a complete sentence on each side, so \"1950; a distance that\" and \"1950. A distance that\" leave a fragment."],
+          ["Test the last two.", "\"1950 a distance, that\" has no break before the added phrase and puts a comma between \"distance\" and the \"that\" clause it needs. \"1950, a distance that\" adds the phrase as extra information about the distance."],
           ["Answer.", "…since 1950, a distance that scientists measure each summer using drones."]] }
     },
     {
