@@ -218,7 +218,7 @@
      "passage": "A test facility compared two types of insulation by measuring the temperature of a container's exterior at successive times after hot water was added. Each container began at the same exterior temperature. The hotter exterior would indicate greater heat transfer through the insulation under these test conditions. The staff wanted to identify whether the temperature difference between the two exteriors became more pronounced as the trial progressed.",
      "prompt": "Which choice best uses the graph to describe the results?",
      "choices": {
-      "A": "The difference between the two exterior temperatures grew as the trial went on.",
+      "A": "The gap between the exterior temperatures was greater at the end than at the start.",
       "B": "The temperatures of both types declined over the measured interval.",
       "C": "The largest temperature difference occurred at the initial measurement.",
       "D": "The exterior of type B was warmer than the exterior of type A at the final measurement."
