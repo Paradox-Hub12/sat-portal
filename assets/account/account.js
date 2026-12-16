@@ -42,7 +42,7 @@ const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&a
 const isUsername = u => !!(u && u.email && u.email.endsWith("@" + UDOM));
 const userName = u => !u ? "" : isUsername(u) ? u.email.slice(0, -UDOM.length - 1) : (u.displayName || u.email || "Your account");
 // Short friendly name for greetings: Google first name, the username, or the email before the @.
-const firstName = u => { if (!u) return ""; let n = isUsername(u) ? userName(u) : u.displayName ? u.displayName.trim().split(/\s+/)[0] : (u.email || "").split("@")[0]; n = (n || "").slice(0, 24); return n ? n[0].toUpperCase() + n.slice(1) : ""; };
+const firstName = u => { if (!u) return ""; let n = isUsername(u) ? userName(u) : u.displayName ? u.displayName.trim().split(/\s+/)[0] : (u.email || "").split("@")[0]; n = (n || "").slice(0, 16); return n ? n[0].toUpperCase() + n.slice(1) : ""; };
 const userLine = u => !u ? "" : isUsername(u) ? "Username account (no email)" : (u.email || "");
 const google = u => !!(u && u.providerData.some(p => p.providerId === "google.com"));
 
