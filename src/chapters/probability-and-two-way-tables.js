@@ -10,14 +10,16 @@ const TABLE = `<div class="ch-wrap"><table class="ch-data"><thead><tr><th scope=
 module.exports = {
   h1: "Probability and two-way tables",
   unit: "Math · Unit 3: Problem-Solving and Data Analysis · Chapter 6",
-  minutes: 12,
+  minutes: 17,
   lesson: "probability",
   next: ["sampling-and-study-design", "Sampling and study design"],
-  intro: "SAT probability is almost always counting: the part you want over the total you are choosing from. The only hard part is picking the right total, and two-way tables are where that matters most.",
+  intro: "SAT probability is almost always counting: the part you want over the total you are choosing from. The only hard part is picking the right total, and two-way tables are where that matters most. This chapter starts from what a probability means, then covers tables, \"and\" and \"or\", drawing without replacement, and turning a probability into an expected count.",
   inShort: [
     "Probability = favorable outcomes ÷ total outcomes, a number from 0 to 1.",
+    "P(not A) = 1 − P(A).",
     "\"Given\" or \"of those who\" shrinks the total to one row or column.",
-    "For independent events, multiply. For \"A or B\", add and subtract the overlap."
+    "For independent events, multiply. Without replacement, the second fraction changes.",
+    "For \"A or B\", add and subtract the overlap. Expected count = probability × number of trials."
   ],
   keys: [
     { big: "part / whole", t: "Probability", d: "Count what you want over what's possible." },
@@ -26,24 +28,33 @@ module.exports = {
   ],
   sections: [
     {
+      id: "why", title: "What a probability means",
+      short: "The fraction of the time something would happen if you repeated the chance process many times.",
+      body: `<p>A probability is a number from 0 to 1 that says how likely something is. 0 means it can't happen, 1 means it's certain, and ${M("1/2")} means it happens half the time in the long run. Probabilities can be written as fractions, decimals or percents: ${M("1/4 = 0.25 = 25%")}.</p>
+<p>When every outcome is equally likely, such as a fair die or a name drawn from a hat, the probability is a simple count: ${M("P(event) = (number of outcomes you want) / (total number of outcomes)")}. On the SAT, \"selected at random\" is the signal that every person or item is equally likely.</p>
+<p>That makes SAT probability a counting problem with one decision: <b>what is the total</b>? Most wrong answers come from dividing by the wrong total, not from counting the top wrong.</p>`
+    },
+    {
       id: "basics", title: "The basic idea",
       short: "Favorable over total. 0 means impossible, 1 means certain.",
-      body: `<p>A bag has 4 red, 5 blue and 3 green marbles. The chance of drawing blue is ${M("5/12")}. The chance of not blue is ${M("1 − 5/12 = 7/12")}.</p>`
+      body: `<p>A bag has 4 red, 5 blue and 3 green marbles, 12 in all. The chance of drawing blue is ${M("5/12")}. The chance of <b>not</b> blue is ${M("1 − 5/12 = 7/12")}, which is the same as counting the 7 red and green marbles. Using \"1 minus\" is often quicker when the thing you don't want is easier to count.</p>
+<p>Probabilities can also come from data. If 18 of the 60 days last spring had rain, the <b>relative frequency</b> of rain was ${M("18/60 = 0.3")}, and that is a reasonable estimate of the chance of rain on a similar spring day.</p>`
     },
     {
       id: "table", title: "Reading a two-way table",
       short: "Every question names a total. Find it before you divide.",
-      body: `<p>A survey asked 200 people where they live and what pet they have:</p>${TABLE}
-<ul><li>P(cat) uses the grand total: ${M("56/200 = 7/25")}.</li>
-<li>P(cat, given apartment) uses the apartment row: ${M("26/80 = 13/40")}.</li>
-<li>P(apartment, given cat) uses the cat column: ${M("26/56 = 13/28")}.</li></ul>`,
+      body: `<p>A two-way table sorts the same people by two features at once. A survey asked 200 people where they live and what pet they have:</p>${TABLE}
+<p>Each inner cell counts people with both features (48 people live in a house <i>and</i> have a dog). The totals on the right and bottom add each row and column. The phrase in the question tells you which total is the whole:</p>
+<ul><li>\"A person chosen from all 200\": the grand total. P(cat) = ${M("56/200 = 7/25")}.</li>
+<li>\"Given apartment\", \"of the apartment residents\", \"if the person lives in an apartment\": the apartment row. P(cat, given apartment) = ${M("26/80 = 13/40")}.</li>
+<li>\"Given cat\", \"of the cat owners\": the cat column. P(apartment, given cat) = ${M("26/56 = 13/28")}.</li></ul>`,
       trap: { title: "Trap: the wrong total", html: `<p>\"Of the people with a cat, what fraction live in an apartment?\" <span class="ch-no">Wrong:</span> ${M("26/80")} (that's the apartment row). <span class="ch-yes">Right:</span> ${M("26/56")}, because the group is people with a cat.</p>` }
     },
     {
       id: "combine", title: "And, or, and not",
       short: "Independent \"and\": multiply. \"Or\": add, then subtract what you counted twice.",
-      body: `<p>Flip a coin and roll a die. P(heads and a 6) = ${M("1/2 × 1/6 = 1/12")}.</p>
-<p>A card is drawn from cards numbered 1 to 12. P(even or greater than 9): evens are 6 cards, greater than 9 is 3 cards (10, 11, 12), and 10 and 12 are in both. So ${M("(6 + 3 − 2)/12 = 7/12")}.</p>`,
+      body: `<p><b>And, for independent events.</b> Two events are independent when one doesn't change the chances of the other, like a coin flip and a die roll. Then you multiply. P(heads and a 6) = ${M("1/2 × 1/6 = 1/12")}.</p>
+<p><b>Or.</b> Count everything in either group, but don't count the overlap twice. A card is drawn from cards numbered 1 to 12. P(even or greater than 9): evens are 6 cards, greater than 9 is 3 cards (10, 11, 12), and 10 and 12 are in both. So ${M("(6 + 3 − 2)/12 = 7/12")}. In a two-way table, \"house or dog\" is the house row plus the dog column minus the one cell they share.</p>`,
       lab: { type: "steps", title: "Conditional probability walkthrough",
         intro: "Use the pet table above.",
         sets: [
@@ -56,6 +67,33 @@ module.exports = {
             ["Of those, house: 48 + 30 = 78.", "Divide by the group size."],
             ["78 / 118 = 39/59", "Reduce if the choices are reduced."]] }
         ] }
+    },
+    {
+      id: "replace", title: "Without replacement, and expected counts",
+      short: "When an item isn't put back, both the count you want and the total drop by one.",
+      body: `<p>Drawing two cards from a hand, choosing two students for a committee, taking two snacks from a box: none of these put the first one back, so the second draw has one fewer item. From a jar of 6 lemon and 4 cherry candies, P(two lemons in a row) = ${M("6/10 × 5/9 = 30/90 = 1/3")}. With replacement, it would be ${M("6/10 × 6/10 = 9/25")}.</p>
+<p><b>Expected counts.</b> A probability also predicts how many times something will happen. If 30% of a town's voters support a plan, then in a random sample of 250 voters you'd expect about ${M("0.3 × 250 = 75")} supporters. The SAT uses this with survey tables: \"if the results represent all 5,000 residents, about how many…?\" Multiply the table fraction by 5,000.</p>`,
+      worked: { title: "Worked example: from a table to a town",
+        stem: "Using the pet table, suppose the 200 people surveyed represent a neighborhood of 3,000 people. About how many people in the neighborhood live in a house and have no pet?",
+        steps: [
+          ["Find the fraction in the survey.", "House and no pet: 42 of 200."],
+          ["Scale up.", "42/200 × 3,000 = 0.21 × 3,000."],
+          ["Answer.", "About 630 people. (Using 42/120 would answer a different question: the share of house residents only.)"]] }
+    },
+    {
+      id: "sat", title: "How the SAT makes it harder",
+      short: "Totals hidden in the wording, tables with missing cells, and percents instead of counts.",
+      body: `<ul><li><b>Wording that picks the total.</b> \"Given\", \"of those who\", \"if a person is known to\", \"among the\" all shrink the total to one group.</li>
+<li><b>Missing cells.</b> Some tables leave cells blank. Fill them first using the row and column totals.</li>
+<li><b>Percents in the table.</b> If cells are percents of each row, you can't compare across rows without the row sizes.</li>
+<li><b>Overlap in \"or\".</b> Always ask whether some items are in both groups.</li>
+<li><b>Answer form.</b> Choices may be reduced fractions, decimals or percents. Convert your answer to match.</li></ul>`
+    },
+    {
+      id: "timing", title: "Timing and checks",
+      short: "Underline the group in the question, find its total, then count.",
+      body: `<p>Probability questions should take 30 to 60 seconds. Before dividing, underline the phrase that names the group and circle its total in the table. Then find the count inside that group.</p>
+<p>Check that your answer is between 0 and 1, and that a conditional probability uses a total smaller than the grand total. Desmos is only needed to reduce or convert fractions; type ${M("42/120")} to get 0.35.</p>`
     }
   ],
   check: [
@@ -70,7 +108,11 @@ module.exports = {
     { lvl: "Medium", stem: "A spinner has 10 equal sections numbered 1 to 10. What is the probability of spinning a number that is greater than 6 or odd?", choices: ["7/10", "9/10", "1/2", "2/5"], answer: 0,
       why: ["Greater than 6: 7, 8, 9, 10. Odd: 1, 3, 5, 7, 9. Together: 1, 3, 5, 7, 8, 9, 10, which is 7 numbers.", "That counts 7 and 9 twice.", "That's only the odd numbers.", "That's only greater than 6."] },
     { lvl: "Hard", stem: "Using the pet table, a person who lives in an apartment or has no pet (or both) is chosen at random. What is the probability that this person has a cat?", choices: ["13/61", "13/40", "13/81", "28/61"], answer: 0,
-      why: ["The group is 80 + 82 − 40 = 122 people. Only the 26 apartment cat owners are in it, so 26/122 = 13/61.", "That's 26/80, cat given apartment; it leaves out the 42 house residents with no pet.", "That's 26/162: it adds 80 and 82 without taking away the 40 counted twice.", "That's 56/122: it counts all cat owners, but the 30 in houses aren't in the group."] }
+      why: ["The group is 80 + 82 − 40 = 122 people. Only the 26 apartment cat owners are in it, so 26/122 = 13/61.", "That's 26/80, cat given apartment; it leaves out the 42 house residents with no pet.", "That's 26/162: it adds 80 and 82 without taking away the 40 counted twice.", "That's 56/122: it counts all cat owners, but the 30 in houses aren't in the group."] },
+    { lvl: "Medium", stem: "A box holds 5 red pens and 3 blue pens. Two pens are taken from the box at random, one after the other, without replacement. What is the probability that both pens are blue?", choices: ["3/28", "9/64", "1/4", "3/56"], answer: 0,
+      why: ["3/8 × 2/7 = 6/56 = 3/28.", "That's 3/8 × 3/8, as if the first pen were put back.", "That's 2/8, the chance of one pen being blue after removing one.", "That multiplies by 1/7, as if only one blue pen were left."] },
+    { lvl: "Hard", stem: "Using the pet table, suppose the 200 people surveyed represent a town of 15,000 people. Based on the survey, about how many people in the town live in an apartment and have a cat?", num: 1950,
+      exp: "Apartment and cat: 26 of 200, or 0.13. Scaled to the town: 0.13 × 15,000 = 1,950." }
   ],
-  takeaway: "Probability is part over whole. In a two-way table, the words \"given\" or \"of those\" tell you which row or column is the whole. Multiply for independent \"and\", and subtract the overlap for \"or\"."
+  takeaway: "Probability is part over whole. In a two-way table, the words \"given\" or \"of those\" tell you which row or column is the whole. Multiply for independent \"and\" (changing the second fraction without replacement), subtract the overlap for \"or\", and multiply by the population to get an expected count."
 };
