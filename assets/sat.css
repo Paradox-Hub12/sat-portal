@@ -343,6 +343,7 @@ main a:focus-visible,main button:focus-visible,main input:focus-visible,main sum
 nav.main{display:flex;flex-wrap:wrap;gap:2px}
 nav.main a.on{color:var(--course-accent-text);font-weight:600}
 .prefs{display:flex;align-items:center;gap:6px;position:relative;margin-left:6px}
+@media (min-width:881px){ .mrp-header__slot{flex:1 1 auto;justify-content:space-between} .prefs{gap:10px;margin-left:auto} }
 .colorbtn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 10px!important;border-radius:var(--brand-radius-pill)!important;border:1px solid var(--brand-border)!important}
 .colorbtn .dot{width:22px;height:22px;border-radius:50%;background:var(--course-accent)}
 .colorbtn svg{width:14px;height:14px;color:var(--brand-ink-soft)}
