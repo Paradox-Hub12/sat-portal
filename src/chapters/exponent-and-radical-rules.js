@@ -107,7 +107,7 @@ module.exports = {
     { lvl: "Easy", stem: `What is the value of ${M("81^(3/4)")}?`, choices: ["27", "60.75", "729", "3"], answer: 0,
       why: ["The fourth root of 81 is 3, and 3³ = 27.", "This multiplies 81 by 3/4.", "729 is 81^(3/2): the fraction is flipped.", "3 is 81^(1/4); it still needs cubing."] },
     { lvl: "Easy", stem: `Which expression is equivalent to ${M("∛(x²)")}, for ${M("x > 0")}?`, choices: [`${M("x^(2/3)")}`, `${M("x^(3/2)")}`, `${M("x⁶")}`, `${M("x^(−1/3)")}`], answer: 0,
-      why: ["The root (3) goes in the denominator and the power (2) in the numerator.", "This puts the root on top.", "This multiplies 2 and 3 instead of dividing.", "This uses 1 − 2 = −1 on top, or treats the root as a negative power."] },
+      why: ["The root (3) goes in the denominator and the power (2) in the numerator.", "This puts the root on top.", "This multiplies 2 and 3 instead of dividing.", "A negative exponent means a reciprocal, not a root; ∛(x²) has the positive exponent 2/3."] },
     { lvl: "Medium", stem: `Which expression is equivalent to ${M("(3x²y⁻³)² / (3x³y⁻⁵)")}, for nonzero x and y?`, choices: [`${M("3x / y")}`, `${M("3xy")}`, `${M("x / y")}`, `${M("3x / y¹¹")}`], answer: 0,
       why: ["9/3 = 3, x⁴/x³ = x, and y⁻⁶/y⁻⁵ = y⁻¹ = 1/y.", "−6 − (−5) is −1, not +1.", "The 3 inside must be squared too: 3² = 9, and 9/3 = 3.", "This subtracts 5 instead of −5: −6 − 5."] },
     { lvl: "Medium", stem: `If ${M("8ˣ⁺¹ = 16ˣ")}, what is the value of ${M("x")}?`, num: 3,

@@ -80,7 +80,7 @@ module.exports = {
     {
       id: "timing", title: "Timing and checks",
       short: "Test a value like x = 2 in the original and your answer. Equivalent expressions always match.",
-      body: `<p>To check an \"equivalent expression\" answer, plug in a simple value like ${M("x = 2")} into both the original and your choice. If they give different numbers, they aren't equivalent. Avoid 0 and 1, which can make different expressions match by accident.</p>
+      body: `<p>To check an \"equivalent expression\" answer, plug in a simple value like ${M("x = 2")} into both the original and your choice. If they give different numbers, they aren't equivalent. Avoid 0 and 1, which make many expressions look alike, and if your two results match, try a second value: one match can be luck.</p>
 <p>In Desmos, graph the original and a choice; if they're equivalent, the two graphs lie exactly on top of each other.</p>`
     }
   ],

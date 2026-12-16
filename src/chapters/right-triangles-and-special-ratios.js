@@ -38,7 +38,7 @@ module.exports = {
       short: "Legs squared add to the hypotenuse squared. When you know the hypotenuse, subtract.",
       body: `<p>The theorem says ${M("a² + b² = c²")}. Picture a square built on each side of the triangle: the two smaller squares, together, have exactly the area of the big square on the hypotenuse.</p>
 <p>Legs 9 and 40: ${M("81 + 1600 = 1681")}, so the hypotenuse is 41. A leg of 11 with hypotenuse 61: ${M("61² − 11² = 3721 − 121 = 3600")}, so the other leg is 60.</p>
-<p><b>Triples worth knowing.</b> Some right triangles have whole-number sides: 3-4-5, 5-12-13, 8-15-17 and 7-24-25 are the common ones. Any multiple works too: 6-8-10, 15-20-25, 10-24-26. If two sides of a right triangle are 16 and 30, notice it is 2 × (8-15-17), and the hypotenuse is 34 with no squaring at all.</p>
+<p><b>Triples worth knowing.</b> Some right triangles have whole-number sides: 3-4-5, 5-12-13, 8-15-17 and 7-24-25 are the common ones. Any multiple works too: 6-8-10, 15-20-25, 10-24-26. If the two legs of a right triangle are 16 and 30, notice it is 2 × (8-15-17), and the hypotenuse is 34 with no squaring at all.</p>
 <p><b>It works backward.</b> If ${M("a² + b² = c²")} for the three sides, the triangle has a right angle. If ${M("a² + b²")} is bigger than ${M("c²")}, the largest angle is acute; if smaller, it is obtuse.</p>`,
       trap: { title: "Trap: adding when you should subtract", html: `<p>If the hypotenuse is given, the missing side is a leg: ${M("b² = c² − a²")}. <span class="ch-no">Wrong:</span> ${M("11² + 61²")}, which gives a side longer than the hypotenuse.</p>` }
     },

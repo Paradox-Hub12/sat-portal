@@ -28,7 +28,7 @@ module.exports = {
 <li><b>Rational numbers:</b> anything you can write as one integer over another (not over 0). That includes ${M("3/4")}, ${M("−5")} (which is ${M("−5/1")}), ${M("0.25")} and repeating decimals like ${M("0.333…")}.</li>
 <li><b>Irrational numbers:</b> decimals that never end and never repeat, such as ${M("π")} and ${M("√2")}. The square root of any whole number that isn't a perfect square is irrational.</li></ul>
 <p>A quick test for square roots: ${M("√49 = 7")} is rational because 49 is a perfect square. ${M("√50")} is irrational because 50 isn't.</p>`,
-      trap: { title: "Trap: \"looks like a fraction\" isn't the test", html: `<p>${M("√9 / 2")} looks messy but equals ${M("3/2")}, which is rational. ${M("π/1")} looks like a fraction but π isn't an integer, so it is irrational. Simplify first, then decide.</p>` }
+      trap: { title: "Trap: \"looks like a fraction\" isn't the test", html: `<p>${M("√9 / 2")} looks messy but equals ${M("3/2")}, which is rational. ${M("π/1")} looks like a fraction, but π itself is irrational, and dividing by 1 doesn't change that. Simplify first, then decide.</p>` }
     },
     {
       id: "divide", title: "Divisibility shortcuts",

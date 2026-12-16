@@ -12,7 +12,7 @@ module.exports = {
   unit: "Math · Unit 3: Problem-Solving and Data Analysis · Chapter 6",
   minutes: 17,
   lesson: "probability",
-  next: ["sampling-and-study-design", "Sampling and study design"],
+  next: ["sampling-and-study-design", "Sampling, margin of error and study design"],
   intro: "SAT probability is almost always counting: the part you want over the total you are choosing from. The only hard part is picking the right total, and two-way tables are where that matters most. This chapter starts from what a probability means, then covers tables, \"and\" and \"or\", drawing without replacement, and turning a probability into an expected count.",
   inShort: [
     "Probability = favorable outcomes ÷ total outcomes, a number from 0 to 1.",
@@ -109,8 +109,8 @@ module.exports = {
       why: ["Greater than 6: 7, 8, 9, 10. Odd: 1, 3, 5, 7, 9. Together: 1, 3, 5, 7, 8, 9, 10, which is 7 numbers.", "That counts 7 and 9 twice.", "That's only the odd numbers.", "That's only greater than 6."] },
     { lvl: "Hard", stem: "Using the pet table, a person who lives in an apartment or has no pet (or both) is chosen at random. What is the probability that this person has a cat?", choices: ["13/61", "13/40", "13/81", "28/61"], answer: 0,
       why: ["The group is 80 + 82 − 40 = 122 people. Only the 26 apartment cat owners are in it, so 26/122 = 13/61.", "That's 26/80, cat given apartment; it leaves out the 42 house residents with no pet.", "That's 26/162: it adds 80 and 82 without taking away the 40 counted twice.", "That's 56/122: it counts all cat owners, but the 30 in houses aren't in the group."] },
-    { lvl: "Medium", stem: "A box holds 5 red pens and 3 blue pens. Two pens are taken from the box at random, one after the other, without replacement. What is the probability that both pens are blue?", choices: ["3/28", "9/64", "1/4", "3/56"], answer: 0,
-      why: ["3/8 × 2/7 = 6/56 = 3/28.", "That's 3/8 × 3/8, as if the first pen were put back.", "That's 2/8, the chance of one pen being blue after removing one.", "That multiplies by 1/7, as if only one blue pen were left."] },
+    { lvl: "Medium", stem: "A box holds 5 red pens and 3 blue pens. Two pens are taken from the box at random, one after the other, without replacement. What is the probability that both pens are blue?", choices: ["3/28", "9/64", "3/8", "3/56"], answer: 0,
+      why: ["3/8 × 2/7 = 6/56 = 3/28.", "That's 3/8 × 3/8, as if the first pen were put back.", "That's only the first pen's chance of being blue. Both draws have to happen.", "That multiplies by 1/7, as if only one blue pen were left."] },
     { lvl: "Hard", stem: "Using the pet table, suppose the 200 people surveyed represent a town of 15,000 people. Based on the survey, about how many people in the town live in an apartment and have a cat?", num: 1950,
       exp: "Apartment and cat: 26 of 200, or 0.13. Scaled to the town: 0.13 × 15,000 = 1,950." }
   ],

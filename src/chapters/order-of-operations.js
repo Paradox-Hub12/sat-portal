@@ -87,7 +87,7 @@ module.exports = {
       id: "timing", title: "Timing and checks",
       short: "Rewrite one step per line. It's faster than redoing a whole problem.",
       body: `<p>For long expressions, write a new line after each step, as in the lab above. It feels slower but is much faster than discovering a slip at the end and starting over.</p>
-<p>A quick check: estimate. ${M("2(5 − 8)² − 10 ÷ 5")} has a squared part, so it should be positive and fairly large; a negative answer means a sign slipped somewhere.</p>`
+<p>A quick check: estimate. ${M("2(5 − 8)² − 10 ÷ 5")} has a squared part that dominates (2 × 9 = 18) and a small part taken away, so expect a positive answer; a negative one means a sign slipped somewhere.</p>`
     }
   ],
   check: [

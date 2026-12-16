@@ -72,7 +72,8 @@ module.exports = {
     {
       id: "words", title: "Systems from word problems",
       short: "Two unknowns need two facts: usually a count and a total.",
-      body: `<p>Most system word problems give a total number of items and a total cost (or weight, or points). Write one equation for each.</p>`,
+      body: `<p>Most system word problems give a total number of items and a total cost (or weight, or points). Write one equation for each.</p>
+<p>Name each variable for what it counts (\"a = adult tickets\"), not just \"x\", so you know which one the question asks for. Rate problems work the same way: if two machines run for different times, one equation can count the hours and the other the total output. After solving, reread the question: it often asks for the other variable, or for a total built from both.</p>`,
       worked: { title: "Worked example: two kinds of flowers",
         stem: "A florist sold 40 flowers, some roses at $3 each and the rest tulips at $2 each, for a total of $104. How many roses were sold?",
         steps: [

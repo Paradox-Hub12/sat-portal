@@ -43,7 +43,7 @@ module.exports = {
     {
       id: "join", title: "Joining two complete sentences",
       short: "Period, semicolon, comma plus a joining word, or a colon when the second part explains the first.",
-      body: `<p>When both sides of the blank are complete, you have exactly four correct options and several wrong ones:</p>${WAYS}
+      body: `<p>When both sides of the blank are complete, you have four standard options (a single dash can also do a colon's job) and several wrong ones:</p>${WAYS}
 <p>The seven joining words, often remembered as <b>FANBOYS</b> (for, and, nor, but, or, yet, so), are the only words that can join two sentences with just a comma. Everything else that sounds like a joining word (<i>however, therefore, moreover, meanwhile, for example, as a result, then</i>) is really an adverb. It can move around inside a sentence, so it can't hold two sentences together. Between two sentences it needs a semicolon or a period before it, and usually a comma after it.</p>
 <p>A period and a semicolon do the same job between two complete sentences. On the SAT, if two choices differ only by period vs semicolon and both would work, neither is the single right answer, so look for the choice that's different.</p>`,
       lab: { type: "steps", title: "Test the two halves",
@@ -102,7 +102,7 @@ module.exports = {
 <ul><li><b>No single comma between a subject and its verb.</b> <span class="ch-no">Wrong:</span> <i>The students in the back row, laughed.</i></li>
 <li><b>No comma between a verb and its object.</b> <span class="ch-no">Wrong:</span> <i>The survey measured, rainfall and wind speed.</i></li></ul>`,
       lab: { type: "steps", title: "Essential or extra?",
-        intro: "Decide whether the underlined part needs commas.",
+        intro: "Decide whether the middle part needs commas.",
         sets: [
           { name: "Extra", steps: [
             ["My grandmother ___ who taught for forty years ___ still grades my essays.", "Can you lift the middle out?"],

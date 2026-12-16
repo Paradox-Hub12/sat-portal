@@ -7,7 +7,7 @@ module.exports = {
   unit: "Math · Basics · Chapter 7",
   minutes: 14,
   next: ["sentence-building-blocks", "Subjects, verbs and sentence parts"],
-  intro: "About a third of SAT Math is written in words. The math inside is usually simple; the skill is translating the sentence into an equation without flipping anything around. This chapter gives you a phrase dictionary, a five-step method, the common problem types (rates, totals, two unknowns), and the reading habits that stop you answering the wrong question.",
+  intro: "About a third of SAT Math is written in words. The math inside is usually simple; the skill is translating the sentence into an equation without flipping anything around. This chapter gives you a phrase dictionary, a four-step method, the common problem types (rates, totals, two unknowns), and the reading habits that stop you answering the wrong question.",
   inShort: [
     "Name the unknown with a letter and write down what it stands for.",
     "\"Is\" and \"total\" mean =. \"Per\" and \"each\" mean multiply. \"Less than\" flips the order.",
@@ -90,7 +90,7 @@ module.exports = {
 <p>Let s = scones. Then the muffins are ${M("40 − s")}, since together they make 40.</p>
 <p>Value: ${M("5s + 3(40 − s) = 164")}, so ${M("5s + 120 − 3s = 164")}, ${M("2s = 44")}, ${M("s = 22")}.</p>
 <p>Check: 22 scones ($110) and 18 muffins ($54) make $164. ✓</p></div>
-<p>You could also write a system: ${M("t + s = 40")} and ${M("3t + 5s = 164")}. Both routes give the same answer; writing the second amount as \"total minus x\" just saves a step.</p>`
+<p>You could also write a system with m for muffins: ${M("m + s = 40")} and ${M("3m + 5s = 164")}. Both routes give the same answer; writing the second amount as \"total minus x\" just saves a step.</p>`
     },
     {
       id: "rates", title: "Rates, units and per",

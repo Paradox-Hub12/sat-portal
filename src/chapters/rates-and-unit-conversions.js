@@ -105,7 +105,7 @@ module.exports = {
     { lvl: "Medium", stem: "A truck travels 21 miles on each gallon of fuel. How many gallons does it use on a 189-mile trip?", num: 9,
       exp: "189 ÷ 21 = 9 gallons." },
     { lvl: "Medium", stem: "A cyclist rides at 22 feet per second. What is this speed in miles per hour? (1 mile = 5,280 feet)", choices: ["15", "32.3", "1.47", "0.25"], answer: 0,
-      why: ["22 × 3,600 ÷ 5,280 = 15 miles per hour.", "This multiplies by 5,280 and divides by 3,600: the factors are upside down.", "This is 22 ÷ 15, a conversion factor, not the speed.", "This divides 22 by 88."] },
+      why: ["22 × 3,600 ÷ 5,280 = 15 miles per hour.", "This multiplies by 5,280 and divides by 3,600: the factors are upside down.", "This is 22 ÷ 15, a conversion factor, not the speed.", "This divides 22 by 88, as if 88 ft/s were 1 mph; 88 ft/s is actually 60 mph."] },
     { lvl: "Medium", stem: "A whiteboard has an area of 3 square meters. What is its area in square centimeters? (1 meter = 100 centimeters)", choices: ["30,000", "300", "3,000", "300,000"], answer: 0,
       why: ["1 m² = 100 × 100 = 10,000 cm², so 3 m² = 30,000 cm².", "This uses the length factor 100 instead of 100².", "This uses a factor of 1,000.", "This uses a factor of 100,000."] },
     { lvl: "Hard", stem: "Machine A fills 40 bottles per minute and machine B fills 25 bottles per minute. Machine A starts alone, and after 4 minutes machine B joins it. How many more minutes will it take to finish a total of 680 bottles?", num: 8,

@@ -115,7 +115,7 @@ module.exports = {
       why: ["80 × 0.75 = 60.", "This takes $25 off instead of 25%.", "$20 is the discount, not the sale price.", "This adds 25% instead of taking it off."] },
     { lvl: "Hard", stem: "After a price increase of 20%, a ticket costs $54. What was the price before the increase, in dollars?", num: 45,
       exp: "original × 1.2 = 54, so the original is 54 ÷ 1.2 = 45. (Taking 20% off $54 gives $43.20, which is the classic slip.)" },
-    { lvl: "Easy", stem: `Which of the following is the greatest?`, choices: [`${M("4/7")}`, `${M("5/9")}`, `${M("0.55")}`, `${M("54%")}`], answer: 0,
+    { lvl: "Medium", stem: `Which of the following is the greatest?`, choices: [`${M("4/7")}`, `${M("5/9")}`, `${M("0.55")}`, `${M("54%")}`], answer: 0,
       why: ["4/7 ≈ 0.571, the largest of the four.", "5/9 ≈ 0.556, a little less than 4/7.", "0.55 is less than both fractions.", "54% = 0.54, the smallest."] },
     { lvl: "Medium", stem: `If ${M("x/5 + x/2 = 21")}, what is the value of ${M("x")}?`, num: 30,
       exp: "Multiply every term by 10: 2x + 5x = 210, so 7x = 210 and x = 30. Check: 30/5 + 30/2 = 6 + 15 = 21." },

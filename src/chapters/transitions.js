@@ -69,7 +69,7 @@ module.exports = {
           { name: "Contrast", steps: [
             ["Everyone expected the exam to be long and difficult. ___ most students finished it early.", "Step 1: read both ideas."],
             ["Plain words: they expected it to be hard, but most finished early.", "Step 2: \"but\" works, so it's a turn."],
-            ["Turn words: however, by contrast, yet.", "Step 3: cross out therefore and for example."],
+            ["Turn words: however, yet, instead.", "Step 3: cross out therefore and for example."],
             ["However, most students finished it early.", "The second idea goes against what was expected."]] },
           { name: "Example", steps: [
             ["Several cities have turned old rail lines into parks. ___ a disused elevated track in one city now carries gardens and walking paths.", "Step 1: read both ideas."],
@@ -96,7 +96,7 @@ module.exports = {
 <li><b>Similarly vs in contrast.</b> These are opposites, so look at what the two subjects actually do. Same behavior: <i>similarly</i>. Different behavior: <i>in contrast</i>.</li>
 <li><b>Meanwhile.</b> Two things happening at the same time, often in different places: <i>The chefs prepared the meal. <b>Meanwhile,</b> the servers set the tables.</i></li>
 </ul>`,
-      trap: { title: "Trap: the twin choices", html: `<p>If two choices mean the same thing, like <i>therefore</i> and <i>consequently</i>, or <i>however</i> and <i>nevertheless</i> in a plain contrast, they can't both be right, and the test only has one answer. So both are wrong. Cross them out together.</p>` }
+      trap: { title: "Trap: the twin choices", html: `<p>If two choices mean the same thing, like <i>therefore</i> and <i>consequently</i>, or <i>however</i> and <i>by contrast</i> when two things are compared, they can't both be right, and the test only has one answer. So both are wrong. Cross them out together.</p>` }
     },
     {
       id: "traps", title: "How the SAT makes it harder",
@@ -106,7 +106,7 @@ module.exports = {
 <p><b>The hidden turn.</b> Sometimes the turn is quiet. <i>The first study found no effect. A larger study ___ found a clear one.</i> No word like \"but\" appears, yet the second result goes against the first, so a turn word fits.</p>
 <p><b>Timing.</b> These questions are among the fastest on the test. With the method, aim for about 30 to 45 seconds each, and spend the time you save on the longer reading questions.</p>`,
       worked: { title: "Worked example: result or example?",
-        stem: "Honeybees can recognize the faces of individual beekeepers. ______ bees in one study learned to fly toward a photo of a particular person to get a sugar reward.",
+        stem: "Honeybees can learn to recognize individual human faces. ______ bees in one study learned to fly toward a photo of a particular person to get a sugar reward.",
         steps: [
           ["Read both ideas.", "Idea 1: bees can recognize faces. Idea 2: in one study, bees learned to pick out a person's photo."],
           ["Say the link.", "Idea 2 is evidence for idea 1, one case that shows it: \"for example\"."],

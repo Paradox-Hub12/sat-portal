@@ -107,7 +107,7 @@ module.exports = {
       short: "Long gaps between a pronoun and its noun, opening phrases with four plausible endings, and two nouns in one apostrophe blank.",
       body: `<p><b>Distance.</b> The noun a pronoun replaces may be a full sentence back. Trace it carefully, and cross out phrases that put a different noun closer.</p>
 <p><b>Modifier questions with full-clause choices.</b> All four choices are often grammatical sentences. Ignore which one sounds smoothest; only check which noun comes right after the comma.</p>
-<p><b>Singular \"they\".</b> When a sentence refers to one person whose gender isn't given, <i>they</i> is accepted in modern usage. The SAT avoids building questions around it, so don't overthink it.</p>
+<p><b>Singular \"they\".</b> When a sentence refers to one person whose gender isn't given, <i>they</i> is accepted in modern usage. You're unlikely to be tested on it, so don't overthink it.</p>
 <p><b>Timing.</b> Pronoun and apostrophe questions take 20 to 30 seconds once you know the two-step habit. Modifier questions take a little longer because the choices are long.</p>`
     }
   ],

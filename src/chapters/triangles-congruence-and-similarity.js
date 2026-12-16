@@ -67,7 +67,7 @@ module.exports = {
             ["The strip DBCE is the rest: 55/64 of the big triangle.", "Subtract when the question asks about the trapezoid."]] }
         ] },
       trap: { title: "Trap: using the piece instead of the whole side", html: `<p>With AD = 3 and DB = 5, <span class="ch-no">wrong:</span> ${M("3/5 = 6/BC")}. <span class="ch-yes">Right:</span> ${M("3/8 = 6/BC")}, because the big triangle's side is all of AB.</p>` },
-      more: `<p><b>The triangle inside a right triangle.</b> Drop a height from the right angle of a right triangle to the longest side. This makes two smaller right triangles, and all three triangles are similar (each pair shares an angle besides the right angle). A useful result: the height is the geometric mean of the two pieces of the long side. If those pieces are 2 and 8, the height ${M("h")} satisfies ${M("2/h = h/8")}, so ${M("h² = 16")} and ${M("h = 4")}.</p>`
+      more: `<p><b>The triangle inside a right triangle.</b> Drop a height from the right angle of a right triangle to the longest side. This makes two smaller right triangles, and all three triangles are similar (each small triangle shares an acute angle with the big one, and all three have a right angle). A useful result: the height is the geometric mean of the two pieces of the long side. If those pieces are 2 and 8, the height ${M("h")} satisfies ${M("2/h = h/8")}, so ${M("h² = 16")} and ${M("h = 4")}.</p>`
     },
     {
       id: "sat", title: "How the SAT makes it harder",

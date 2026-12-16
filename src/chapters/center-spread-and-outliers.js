@@ -13,8 +13,8 @@ module.exports = {
     "Mean = sum ÷ count. Median = middle value when sorted (average the two middle values if the count is even).",
     "An outlier pulls the mean toward it but barely moves the median.",
     "Range, interquartile range and standard deviation measure spread.",
-    "Adding the same number to every value doesn't change the spread. Multiplying every value by k multiplies the spread by k.",
-    "In data with a long tail to the right, the mean is bigger than the median."
+    "Adding the same number to every value doesn't change the spread. Multiplying every value by a positive k multiplies the spread by k.",
+    "In data with a long tail to the right, the mean is usually bigger than the median."
   ],
   keys: [
     { big: "sum ÷ n", t: "Mean", d: "Total = mean × count. Use it to work backward." },

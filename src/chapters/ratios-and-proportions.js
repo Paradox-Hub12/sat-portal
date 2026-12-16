@@ -88,7 +88,7 @@ module.exports = {
     {
       id: "sat", title: "How the SAT makes it harder",
       short: "Part versus whole, units that don't match, and ratios of ratios.",
-      body: `<ul><li><b>Part : part versus part : whole.</b> \"The ratio of red to blue is 2 : 7\" versus \"2 out of every 7 are red\". The second means red : blue = 2 : 5.</li>
+      body: `<ul><li><b>Part : part versus part : whole.</b> \"The ratio of red to blue is 2 : 7\" versus \"2 out of every 7 are red\". The second means red : blue = 2 : 5 (if every item is red or blue).</li>
 <li><b>Mismatched units.</b> A recipe in cups and a question in tablespoons, or a scale in centimeters and a distance in meters. Convert so each position in the proportion has one unit.</li>
 <li><b>The answer is a different part.</b> You find one part, but the question asks for the total, or the difference between two parts.</li>
 <li><b>Ratio in a table.</b> Two-way tables hide ratios: \"what is the ratio of students who chose art to students who chose music among seniors only?\" Read only the row asked about.</li>

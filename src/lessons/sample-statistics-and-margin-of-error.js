@@ -46,11 +46,11 @@ module.exports = {
       { want: { me: 2.5 }, tol: 0.01, txt: "Now cut that margin in half. How many times bigger is the sample?" }],
     done: "From 400 to 1,600 people: 4 times the sample, half the margin." },
   worked: { stem: "A random sample of 150 of the 2,400 students at a school found that 36 walk to school. Based on this sample, about how many students at the school walk to school?",
-    choices: ["576", "36", "1,824", "240"], answer: 0,
+    choices: ["576", "36", "1,824", "24"], answer: 0,
     steps: [["Find the sample proportion.", M("36 ÷ 150 = 0.24") + ", so 24% of the sample walks."],
       ["Check it can be generalized.", "The sample was random and drawn from this school, so it can estimate this school's students."],
       ["Scale it to the population.", M("0.24 × 2,400 = 576") + ".", "reveal"],
-      ["Why the traps fail.", "36 is just the sample count. 1,824 is the estimate of students who don't walk. 240 uses 10% of 2,400 with no reason.", "eliminate"]] },
+      ["Why the traps fail.", "36 is just the sample count. 1,824 is the estimate of students who don't walk. 24 is the sample percent (36/150 = 24%) used as if it were a count.", "eliminate"]] },
   yourTurnIntro: "Your turn.",
   yourTurn: [
     { type: "fill", stem: "In a random sample of 250 voters, 140 support a new bus line. The margin of error is 4 percentage points.",

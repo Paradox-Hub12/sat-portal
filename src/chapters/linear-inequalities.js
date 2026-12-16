@@ -46,7 +46,7 @@ module.exports = {
             ["4 ≤ 2x < 12", "Divide all three parts by 2 (positive, so no flip)."],
             ["2 ≤ x < 6", "x can be 2, or anything up to but not including 6."]] },
           { name: "From words", steps: [
-            ["A student has 96 points and needs at least 150. Each quiz is worth up to 9 points.", "Let q be the number of quizzes, assuming full marks on each."],
+            ["A student has 96 points and needs at least 150. Each quiz is worth 9 points.", "Let q be the number of quizzes, assuming full marks on each."],
             ["96 + 9q ≥ 150", "\"At least 150\" means ≥ 150."],
             ["9q ≥ 54", "Subtract 96."],
             ["q ≥ 6", "The student needs at least 6 more quizzes."]] }
@@ -105,7 +105,7 @@ module.exports = {
       id: "timing", title: "Timing and Desmos",
       short: "Solve by hand in seconds. For two-variable inequalities, Desmos draws and shades them for you.",
       body: `<p>One-variable inequalities take about as long as equations. After solving, test one value from your answer in the original inequality; it catches a missed flip immediately.</p>
-<p>Desmos graphs inequalities directly: type ${M("y > 2x − 1")} and it draws a dashed line and shades the right side. Type a second inequality and the overlap appears darker. To test a point, type it as ${M("(15, 12)")} and see whether it sits in the overlap.</p>`
+<p>Desmos graphs inequalities directly: type ${M("y > 2x − 1")} and it draws a dashed line and shades the correct side (here, above the line). Type a second inequality and the overlap appears darker. To test a point, type it as ${M("(15, 12)")} and see whether it sits in the overlap.</p>`
     }
   ],
   check: [
