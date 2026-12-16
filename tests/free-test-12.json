@@ -1162,7 +1162,7 @@
       "D": "21"
      },
      "answer": "C",
-     "figure": "<svg role=\"img\" aria-label=\"Right triangle with opposite leg , adjacent leg 21, hypotenuse ?.\" viewBox=\"0 0 500 310\" style=\"max-width:460px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit;font-size:16px;fill:currentColor\"><polygon points=\"85,235 390,235 390,70\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\" /><polygon points=\"372,235 372,217 390,217 390,235\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\" /><text x=\"235\" y=\"256\" text-anchor=\"middle\" >21</text><text x=\"414\" y=\"153\" text-anchor=\"middle\" ></text><text x=\"220\" y=\"135\" text-anchor=\"middle\" >?</text><text x=\"133\" y=\"224\" text-anchor=\"middle\" >θ</text><text x=\"250\" y=\"287\" text-anchor=\"middle\" >Figure not drawn to scale</text></svg>",
+     "figure": "<svg role=\"img\" aria-label=\"Right triangle with angle θ. The leg adjacent to θ is 21, and the hypotenuse is marked with a question mark. Figure not drawn to scale.\" viewBox=\"0 0 500 310\" style=\"max-width:460px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit;font-size:16px;fill:currentColor\"><polygon points=\"85,235 390,235 390,70\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\" /><polygon points=\"372,235 372,217 390,217 390,235\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\" /><text x=\"235\" y=\"256\" text-anchor=\"middle\" >21</text><text x=\"220\" y=\"135\" text-anchor=\"middle\" >?</text><text x=\"133\" y=\"224\" text-anchor=\"middle\" >θ</text><text x=\"250\" y=\"287\" text-anchor=\"middle\" >Figure not drawn to scale</text></svg>",
      "explanation": "Choice C is correct. The opposite leg is 20; the hypotenuse is sqrt(20²+21²)=29. Choice D uses the adjacent leg as the hypotenuse. Choice A adds the legs instead of using Pythagoras. Choice B finds the opposite leg but not the hypotenuse."
     },
     {
@@ -1271,7 +1271,7 @@
      "type": "mc",
      "domain": "Geometry and Trigonometry",
      "skill": "Circles",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "A circle has radius 15. A sector with central angle 72° is removed. What is the area of the remaining region?",
      "choices": {
       "A": "120π",

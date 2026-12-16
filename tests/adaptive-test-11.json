@@ -756,7 +756,7 @@
      "type": "mc",
      "domain": "Information and Ideas",
      "skill": "Command of Evidence: Textual",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "passage": "A teacher suspects that students remember a new set of symbols better when they draw the symbols themselves than when they merely look at them. The teacher assigns two groups the same symbols and the same amount of study time. During study, one group draws each symbol, while the other examines printed versions.",
      "prompt": "Which result would best support the teacher's idea?",
      "choices": {
@@ -1760,7 +1760,7 @@
      "type": "mc",
      "domain": "Geometry and Trigonometry",
      "skill": "Circles",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "A circular disk has a radius of 18 centimeters. A sector has a central angle of 80°. What is the area of the remaining portion, in square centimeters?",
      "choices": {
       "A": "288π",
@@ -1769,7 +1769,7 @@
       "D": "72π"
      },
      "answer": "B",
-     "figure": "<svg role=\"img\" aria-label=\"Circle radius 18; unshaded sector central angle 80 degrees.\" viewBox=\"0 0 500 310\" style=\"max-width:460px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit;font-size:16px;fill:currentColor\"><circle cx=\"250\" cy=\"150\" r=\"110\" fill=\"currentColor\" fill-opacity=\".1\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M 250,150 L 360,150 A 110,110 0 0 0 269.10129954336236,41.671147168657114 Z\" fill=\"none\" stroke=\"currentColor\"/><text x=\"286\" y=\"125\" text-anchor=\"middle\" >80°</text><text x=\"305\" y=\"169\" text-anchor=\"middle\" >18</text><text x=\"250\" y=\"290\" text-anchor=\"middle\" >Figure not drawn to scale</text></svg>",
+     "figure": "<svg role=\"img\" aria-label=\"Circle with radius 18. An unshaded sector has a central angle of 80 degrees; the rest of the circle is shaded.\" viewBox=\"0 0 500 310\" style=\"max-width:460px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit;font-size:16px;fill:currentColor\"><path d=\"M 250,150 L 360,150 A 110,110 0 1 1 269.10129954336236,41.671147168657114 Z\" fill=\"currentColor\" fill-opacity=\".15\" stroke=\"none\"/><circle cx=\"250\" cy=\"150\" r=\"110\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M 250,150 L 360,150 A 110,110 0 0 0 269.10129954336236,41.671147168657114 Z\" fill=\"none\" stroke=\"currentColor\"/><text x=\"286\" y=\"125\" text-anchor=\"middle\" >80°</text><text x=\"305\" y=\"169\" text-anchor=\"middle\" >18</text><text x=\"250\" y=\"290\" text-anchor=\"middle\" >Figure not drawn to scale</text></svg>",
      "explanation": "Choice B is correct. The remaining angle is 280°, so the area is (280/360)·324π=252π. Choice D finds the removed sector's area. Choice C uses the remaining angle as the area coefficient. Choice A subtracts one ninth rather than two ninths of the disk."
     },
     {

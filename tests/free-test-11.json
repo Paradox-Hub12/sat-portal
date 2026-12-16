@@ -377,7 +377,7 @@
      "type": "mc",
      "domain": "Standard English Conventions",
      "skill": "Boundaries",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "passage": "The engraver made a proof of the image before polishing the printing plate. The proof contains a faint line near its border ______ absent from impressions made after polishing. The faint line is thought to mark a guideline used when the engraver positioned the design. This difference allows a conservator to distinguish early impressions from later ones, even if the paper on which they were printed is similar.",
      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
      "choices": {
@@ -691,7 +691,7 @@
      "domain": "Information and Ideas",
      "skill": "Command of Evidence: Quantitative",
      "difficulty": "hard",
-     "passage": "An experimental system uses two membranes to separate a dissolved compound from a solution. Engineers measured the amount recovered from equal samples at four temperatures. They had expected membrane R's advantage over membrane S to increase consistently with temperature, on the assumption that the two materials responded differently to heat. However, a comparison of the plotted measurements led them to reject that prediction. Both membranes recovered more compound at higher temperatures. The engineers emphasized that their conclusion concerned the relative performance of the two membranes over the observed range, rather than the absolute amount recovered by either membrane considered in isolation.",
+     "passage": "An experimental system uses two membranes to separate a dissolved compound from a solution. Engineers measured the amount recovered from equal samples at four temperatures. They had expected membrane R's advantage over membrane S to increase consistently with temperature, on the assumption that the two materials responded differently to heat. However, a comparison of the plotted measurements led them to reject that prediction. Neither membrane recovered less compound at a higher temperature than at a lower one. The engineers emphasized that their conclusion concerned the relative performance of the two membranes over the observed range, rather than the absolute amount recovered by either membrane considered in isolation.",
      "prompt": "Which choice best describes the evidence that contradicts the prediction?",
      "choices": {
       "A": "R recovers less compound at 60°C than it recovers at 40°C.",
@@ -1104,7 +1104,7 @@
      "number": 7,
      "type": "mc",
      "domain": "Advanced Math",
-     "skill": "Equivalent expressions",
+     "skill": "Nonlinear equations in one variable and systems of equations in two variables",
      "difficulty": "medium",
      "prompt": "The area of a rectangle with width x and length x+11 is 60 square units. Which value of x gives the width?",
      "choices": {
@@ -1375,7 +1375,7 @@
      "number": 1,
      "type": "mc",
      "domain": "Algebra",
-     "skill": "Linear inequalities in one or two variables",
+     "skill": "Systems of two linear equations in two variables",
      "difficulty": "medium",
      "prompt": "A company purchases rolls of paper in packages of 5 or 12 rolls. A shipment contains 19 packages and 151 rolls. How many packages contain 12 rolls?",
      "choices": {
@@ -1662,7 +1662,7 @@
      "type": "spr",
      "domain": "Algebra",
      "skill": "Linear equations in one variable",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "A technician compares two sensors. For a true value x, sensor A reports 1.2x−6 and sensor B reports 0.9x+3. Their readings coincide at x=k. At x=2k, by how much does sensor A's reading exceed sensor B's reading?",
      "answer": [
       "9"
@@ -1693,7 +1693,7 @@
      "type": "mc",
      "domain": "Algebra",
      "skill": "Linear equations in one variable",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "A club initially has 40 members, including 16 who are trained volunteers. Exactly 8 additional trained volunteers join, and then some untrained members join. The trained volunteers constitute 40% of the final membership. How many untrained members joined after the trained volunteers?",
      "choices": {
       "A": "8",

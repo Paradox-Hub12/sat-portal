@@ -69,7 +69,7 @@
      "type": "mc",
      "domain": "Craft and Structure",
      "skill": "Words in Context",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "passage": "Some critics argued that the director's lengthy silent scenes interrupted the film's narrative. Others maintained that those scenes ______ the tension of the surrounding dialogue, allowing viewers to reflect on what the characters had left unsaid.",
      "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
      "choices": {
@@ -715,7 +715,7 @@
      "domain": "Information and Ideas",
      "skill": "Command of Evidence",
      "difficulty": "hard",
-     "passage": "The following text is from a short story written for this test. Edric needs to cross a river to reach his brother's house.\n\nBy dusk the river had swallowed the stepping-stones. Edric stood on the bank with a bundle of reeds under his arm, the ones he had cut that afternoon to lay a path across the shallows. Across the water, the lamp in his brother's window flickered once and steadied. He knelt and laid the first reed on the mud, then the next, and the next, though the current lifted each one and carried it downstream before he could set another beside it. Only when his hands closed on nothing did he sit down beside the empty cord.",
+     "passage": "The following text is from a short story written for this test. Edric needs to cross a river to reach his brother's house.\n\nBy dusk the river had swallowed the stepping-stones. Edric stood on the bank with a bundle of reeds, tied with cord, under his arm, the ones he had cut that afternoon to lay a path across the shallows. Across the water, the lamp in his brother's window flickered once and steadied. He knelt and laid the first reed on the mud, then the next, and the next, though the current lifted each one and carried it downstream before he could set another beside it. Only when his hands closed on nothing did he sit down beside the empty cord.",
      "prompt": "Which quotation from the text most effectively illustrates the claim that Edric continues an effort despite clear signs that it is failing?",
      "choices": {
       "A": "“then the next, and the next, though the current lifted each one”",
@@ -1331,7 +1331,7 @@
      "type": "mc",
      "domain": "Advanced Math",
      "skill": "Nonlinear equations in one variable and systems of equations in two variables",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "The product of two consecutive positive odd integers is 323. What is the sum of the two integers?",
      "choices": {
       "A": "34",

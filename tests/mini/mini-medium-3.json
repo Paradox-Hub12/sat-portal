@@ -375,7 +375,7 @@
      "number": 9,
      "type": "spr",
      "domain": "Algebra",
-     "skill": "Linear functions",
+     "skill": "Systems of two linear equations in two variables",
      "prompt": "A technician mixes two liquids. Liquid A contains 12 grams of dissolved material per liter and liquid B contains 28 grams per liter. The mixture contains 20 liters and 368 grams of dissolved material. How many liters of liquid B are used?",
      "answer": [
       "8"

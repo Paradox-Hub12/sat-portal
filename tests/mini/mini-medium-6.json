@@ -343,7 +343,7 @@
      "type": "mc",
      "domain": "Algebra",
      "skill": "Linear inequalities in one or two variables",
-     "prompt": "The system of inequalities below has at least one solution (<i>x</i>, <i>y</i>). For which values of the constant <i>c</i> is the system guaranteed to have no solution with <i>x</i> greater than 4?<br><br><i>y</i> ≥ 3<i>x</i> − 5<br><i>y</i> ≤ −2<i>x</i> + <i>c</i>",
+     "prompt": "The system of inequalities below has at least one solution (<i>x</i>, <i>y</i>). For which values of the constant <i>c</i>, and only those values, is the system guaranteed to have no solution with <i>x</i> greater than 4?<br><br><i>y</i> ≥ 3<i>x</i> − 5<br><i>y</i> ≤ −2<i>x</i> + <i>c</i>",
      "choices": {
       "A": "<i>c</i> ≤ 15",
       "B": "<i>c</i> ≤ 25",

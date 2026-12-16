@@ -197,7 +197,7 @@
      "type": "mc",
      "domain": "Expression of Ideas",
      "skill": "Transitions",
-     "passage": "A fictional bakery introduces two kinds of paper bags for its bread. The thicker bags resist tearing, but they take up more space on the storage shelves. The smaller loaves weigh considerably less and place less strain on a bag. ______ the bakery continues to use thinner bags for smaller loaves, which do not require as much protection.",
+     "passage": "A fictional bakery uses two kinds of paper bags for its bread. The thicker bags resist tearing, but they take up more space on the storage shelves. The smaller loaves weigh considerably less and place less strain on a bag. ______ the bakery continues to use thinner bags for smaller loaves, which do not require as much protection.",
      "prompt": "Which choice completes the text with the most logical transition?",
      "choices": {
       "A": "Therefore,",

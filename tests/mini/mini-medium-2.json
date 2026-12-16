@@ -343,7 +343,7 @@
      "number": 7,
      "type": "spr",
      "domain": "Algebra",
-     "skill": "Linear inequalities in one or two variables",
+     "skill": "Systems of two linear equations in two variables",
      "prompt": "A shop buys 18 meters of ribbon. Some ribbon costs $2.40 per meter and the rest costs $3.80 per meter. If the total cost is $60, how many meters of the more expensive ribbon were bought?",
      "answer": [
       "12"
@@ -386,7 +386,7 @@
      "number": 10,
      "type": "mc",
      "domain": "Advanced Math",
-     "skill": "Equivalent expressions",
+     "skill": "Nonlinear functions",
      "prompt": "A quadratic function has roots −4 and 7 and passes through (0,56). What is its value at x=1?",
      "choices": {
       "A": "30",

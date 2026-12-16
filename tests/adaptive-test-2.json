@@ -1095,7 +1095,7 @@
      "type": "mc",
      "domain": "Expression of Ideas",
      "skill": "Rhetorical Synthesis",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "passage": "While researching a topic, a student has taken the following notes:\n• Jupiter and Saturn are the two largest planets in the solar system.\n• Both are gas giants made mostly of hydrogen and helium.\n• Jupiter is about 318 times as massive as Earth.\n• Saturn is about 95 times as massive as Earth.\n• Saturn has the most visible ring system of any planet.",
      "prompt": "The student wants to emphasize a similarity between Jupiter and Saturn. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
      "choices": {
@@ -2343,7 +2343,7 @@
      "type": "mc",
      "domain": "Advanced Math",
      "skill": "Quadratic functions",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "The function <i>h</i> is defined by <i>h</i>(<i>x</i>) = <i>x</i>² − 10<i>x</i> + 21. For what value of <i>x</i> does <i>h</i> reach its minimum value?",
      "choices": {
       "A": "5",

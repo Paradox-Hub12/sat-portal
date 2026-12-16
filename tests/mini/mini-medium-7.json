@@ -354,6 +354,7 @@
      "prompt": "Line L passes through the intersection of 2<i>x</i>+<i>y</i>=15 and <i>x</i>−2<i>y</i>=−5. Its <i>y</i>-intercept is 1. Line K, parallel to L, has equation 3<i>x</i>−<i>k</i><i>y</i>=6. What is <i>k</i>?",
      "answer": [
       "15/4",
+      "3.75",
       "3.750"
      ],
      "explanation": "The correct answer is 15/4. From <i>x</i> − 2<i>y</i> = −5, <i>x</i> = 2<i>y</i> − 5. Substituting into 2<i>x</i> + <i>y</i> = 15 gives 5<i>y</i> − 10 = 15, so <i>y</i> = 5 and <i>x</i> = 5. Line L passes through (5, 5) and (0, 1), so its slope is (5 − 1)/5 = 4/5. Rewriting 3<i>x</i> − <i>k</i><i>y</i> = 6 as <i>y</i> = (3/<i>k</i>)<i>x</i> − 6/<i>k</i> shows that line K has slope 3/<i>k</i>. Parallel lines have equal slopes, so 3/<i>k</i> = 4/5 and <i>k</i> = 15/4.",

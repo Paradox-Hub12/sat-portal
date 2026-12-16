@@ -256,7 +256,7 @@
      "domain": "Geometry and Trigonometry",
      "skill": "Lines, angles, and triangles",
      "prompt": "Lines <i>p</i> and <i>q</i> in the figure are parallel. The marked angles are alternate interior angles. What is the value of <i>x</i>?",
-     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Parallel lines p and q with transversal t, marked alternate interior angles (5x−7) and (3x+11) degrees.\" viewBox=\"0 0 460 265\" style=\"max-width:460px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit;font-size:14px;fill:currentColor\"><path d=\"M45 65H412 M45 200H412 M110 235L339 30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"420\" y=\"69\">p</text><text x=\"420\" y=\"204\">q</text><text x=\"305\" y=\"50\">t</text><text x=\"310\" y=\"87\">(5x − 7)°</text><text x=\"85\" y=\"183\">(3x + 11)°</text></svg>",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Parallel lines p and q with transversal t, marked alternate interior angles (5x−7) and (3x+11) degrees.\" viewBox=\"0 0 460 265\" style=\"max-width:460px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit;font-size:14px;fill:currentColor\"><path d=\"M45 65H412 M45 200H412 M110 235L339 30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"420\" y=\"69\">p</text><text x=\"420\" y=\"204\">q</text><text x=\"305\" y=\"50\">t</text><text x=\"310\" y=\"87\">(5x − 7)°</text><text x=\"85\" y=\"183\">(3x + 11)°</text><text x=\"230\" y=\"250\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">Figure not drawn to scale</text></svg>",
      "choices": {
       "A": "18",
       "B": "9",

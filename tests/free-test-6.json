@@ -1283,7 +1283,7 @@
      "type": "spr",
      "domain": "Algebra",
      "skill": "Linear equations in one variable",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "(<i>x</i> + 3)/4 − (<i>x</i> − 1)/6 = 2<br><br>What value of <i>x</i> is the solution to the given equation?",
      "answer": [
       "13"
@@ -1394,7 +1394,7 @@
      "type": "spr",
      "domain": "Algebra",
      "skill": "Linear functions",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "In the <i>x</i><i>y</i>-plane, a line passes through the points (2, 7) and (<i>k</i>, 19) and is parallel to the line with equation <i>y</i> = 3<i>x</i> − 4. What is the value of <i>k</i>?",
      "answer": [
       "6"

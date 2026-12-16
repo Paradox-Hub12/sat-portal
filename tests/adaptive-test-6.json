@@ -331,7 +331,7 @@
      "type": "mc",
      "domain": "Standard English Conventions",
      "skill": "Form, Structure, and Sense",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "passage": "Each of the four mosaics uncovered beneath the floor of the Roman villa ______ a different season, personified as a figure carrying the fruits or tools of that time of year.",
      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
      "choices": {
@@ -476,16 +476,16 @@
      "domain": "Expression of Ideas",
      "skill": "Rhetorical Synthesis",
      "difficulty": "easy",
-     "passage": "While researching a topic, a student has taken the following notes:\n• The Great Dismal Swamp lies in Virginia and North Carolina.\n• It covers about 112,000 acres.\n• Lake Drummond is near its center.\n• The swamp is a national wildlife refuge.",
-     "prompt": "The student wants to state the size of the Great Dismal Swamp. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+     "passage": "While researching a topic, a student has taken the following notes:\n• The Great Dismal Swamp lies in Virginia and North Carolina.\n• The national wildlife refuge in the swamp covers about 112,000 acres.\n• Lake Drummond is near its center.\n• Much of the swamp is protected as a national wildlife refuge.",
+     "prompt": "The student wants to state the size of the wildlife refuge in the Great Dismal Swamp. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
      "choices": {
-      "A": "The Great Dismal Swamp is a national wildlife refuge.",
+      "A": "Much of the Great Dismal Swamp is protected as a national wildlife refuge.",
       "B": "The Great Dismal Swamp lies in Virginia and North Carolina.",
-      "C": "The Great Dismal Swamp covers about 112,000 acres.",
+      "C": "The national wildlife refuge in the Great Dismal Swamp covers about 112,000 acres.",
       "D": "Lake Drummond is near the center of the Great Dismal Swamp."
      },
      "answer": "C",
-     "explanation": "Choice C is the best answer because it states the swamp’s size, about 112,000 acres. Choice A is incorrect because it gives the swamp’s status, not its size. Choice D is incorrect because it describes a feature of the swamp. Choice B is incorrect because it gives the swamp’s location."
+     "explanation": "Choice C is the best answer because it states the refuge’s size, about 112,000 acres. Choice A is incorrect because it gives the swamp’s protected status, not the refuge’s size. Choice D is incorrect because it describes a feature of the swamp. Choice B is incorrect because it gives the swamp’s location."
     },
     {
      "id": "rw1-26",
@@ -1007,7 +1007,7 @@
      "domain": "Expression of Ideas",
      "skill": "Transitions",
      "difficulty": "medium",
-     "passage": "Octopuses can change the color of their skin in a fraction of a second. Yet the cells in their eyes can detect only one kind of color-sensitive pigment, which would normally mean they can’t tell colors apart. ______ how octopuses match their surroundings so precisely remains a puzzle for scientists.",
+     "passage": "Octopuses can change the color of their skin in a fraction of a second. Yet the light-sensing cells in their eyes contain only one kind of color-sensitive pigment, which would normally mean they can’t tell colors apart. ______ how octopuses match their surroundings so precisely remains a puzzle for scientists.",
      "prompt": "Which choice completes the text with the most logical transition?",
      "choices": {
       "A": "Meanwhile,",
@@ -1592,13 +1592,13 @@
      "domain": "Expression of Ideas",
      "skill": "Rhetorical Synthesis",
      "difficulty": "hard",
-     "passage": "While researching a topic, a student has taken the following notes:\n• Gunnar Myrdal and Friedrich Hayek shared the 1974 Nobel Memorial Prize in Economic Sciences.\n• Myrdal supported an active role for government in managing the economy.\n• Hayek argued that government planning of the economy would fail.\n• The prize committee cited both for work on the interdependence of economic and social phenomena.",
+     "passage": "While researching a topic, a student has taken the following notes:\n• Gunnar Myrdal and Friedrich Hayek shared the 1974 Nobel Memorial Prize in Economic Sciences.\n• Myrdal supported an active role for government in managing the economy.\n• Hayek argued that government planning of the economy would fail.\n• The prize committee cited both for work on the interdependence of economic, social, and institutional phenomena.",
      "prompt": "The student wants to emphasize that the 1974 prize honored economists with opposing views. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
      "choices": {
       "A": "The 1974 economics prize went to two economists who disagreed sharply: Gunnar Myrdal, who favored an active role for government in the economy, and Friedrich Hayek, who argued that government planning would fail.",
       "B": "Friedrich Hayek, who shared the 1974 economics prize, argued that government planning of the economy would fail.",
       "C": "Gunnar Myrdal and Friedrich Hayek shared the 1974 Nobel Memorial Prize in Economic Sciences.",
-      "D": "In 1974, Gunnar Myrdal and Friedrich Hayek were both cited for work on the interdependence of economic and social phenomena."
+      "D": "In 1974, Gunnar Myrdal and Friedrich Hayek were both cited for work on the interdependence of economic, social, and institutional phenomena."
      },
      "answer": "A",
      "explanation": "Choice A is the best answer because it names both winners and states their opposing views on government’s role in the economy, emphasizing the contrast. Choice D is incorrect because it stresses what the committee saw as common to both economists, not their differences. Choice B is incorrect because it gives only Hayek’s view. Choice C is incorrect because it names the winners without describing their views."

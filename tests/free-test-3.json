@@ -712,7 +712,7 @@
      "type": "mc",
      "domain": "Information and Ideas",
      "skill": "Central Ideas and Details",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "passage": "Between 1405 and 1433, the Chinese admiral Zheng He led seven voyages across the Indian Ocean, reaching as far as the coast of East Africa. His fleets included some of the largest wooden ships ever built and carried tens of thousands of sailors, soldiers, and officials. The voyages were not primarily voyages of conquest or exploration; they were displays of the Ming dynasty’s wealth and power, meant to bring distant rulers into a system in which they sent gifts to the emperor in exchange for trade and recognition. After 1433, however, officials at court, who considered the voyages a costly distraction from threats along China’s northern border, ended them.",
      "prompt": "According to the text, why did the voyages end?",
      "choices": {

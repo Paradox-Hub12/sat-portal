@@ -250,7 +250,7 @@
      "type": "mc",
      "domain": "Information and Ideas",
      "skill": "Command of Evidence: Quantitative",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "passage": "A team investigated whether different wrapping methods affected how quickly cut flowers lost mass during transport. The graph shows average mass remaining as a percentage of initial mass over four days. The team proposed that one method might offer little benefit at the beginning of transport but a substantial advantage during longer journeys. The team considered an advantage substantial if it exceeded ten percentage points.",
      "prompt": "Which statement best supports the proposal?",
      "choices": {
@@ -673,7 +673,7 @@
      "domain": "Information and Ideas",
      "skill": "Central Ideas and Details",
      "difficulty": "medium",
-     "passage": "In a study of early mechanical clocks, an engineer compared variations in the motion of surviving mechanisms with descriptions of the clocks in account books. One account book repeatedly listed the cost of adjusting a clock's pendulum, suggesting that changes to the pendulum were a common response to inaccuracies. The engineer found that a replica of the mechanism also became inaccurate when its frame expanded slightly under changing temperatures. Adjusting the pendulum could compensate for the resulting error without correcting the expansion itself. The researcher therefore cautioned that records identifying components adjusted during maintenance may not identify the components that were initially responsible for the problem.",
+     "passage": "In a study of early mechanical clocks, an engineer compared variations in the motion of surviving mechanisms with descriptions of the clocks in account books. One account book repeatedly listed the cost of adjusting a clock's pendulum, suggesting that changes to the pendulum were a common response to inaccuracies. The engineer found that a replica of the mechanism also became inaccurate when its frame expanded slightly under changing temperatures. Adjusting the pendulum could compensate for the resulting error without correcting the expansion itself. The engineer therefore cautioned that records identifying components adjusted during maintenance may not identify the components that were initially responsible for the problem.",
      "prompt": "Which choice best states the main idea of the text?",
      "choices": {
       "A": "Records of clock repairs can reveal ways of compensating for inaccuracies without identifying their initial causes.",
@@ -945,7 +945,7 @@
      "domain": "Expression of Ideas",
      "skill": "Transitions",
      "difficulty": "medium",
-     "passage": "An historian studying an early illustrated encyclopedia noted that two editions contained nearly identical drawings of several machines. The captions in the later edition, however, attributed the machines to different inventors than did the captions in the earlier edition. The differences in attribution are especially striking because the arrangement of machines on each illustrated page remains the same. The historian found correspondence indicating that the publisher had purchased the rights to reuse the original illustrations but had commissioned new captions from a different writer. ______, the similarity of the illustrations is compatible with a substantial change in the editorial interpretation of the inventions, and should not be taken as evidence that the two editions present the same historical account.",
+     "passage": "A historian studying an early illustrated encyclopedia noted that two editions contained nearly identical drawings of several machines. The captions in the later edition, however, attributed the machines to different inventors than did the captions in the earlier edition. The differences in attribution are especially striking because the arrangement of machines on each illustrated page remains the same. The historian found correspondence indicating that the publisher had purchased the rights to reuse the original illustrations but had commissioned new captions from a different writer. ______, the similarity of the illustrations is compatible with a substantial change in the editorial interpretation of the inventions, and should not be taken as evidence that the two editions present the same historical account.",
      "prompt": "Which choice completes the text with the most logical transition?",
      "choices": {
       "A": "Yet,",
@@ -1227,7 +1227,7 @@
      "type": "spr",
      "domain": "Advanced Math",
      "skill": "Nonlinear functions",
-     "difficulty": "hard",
+     "difficulty": "easy",
      "prompt": "The graph of the quadratic function f is shown. For how many distinct real values of x does f(x)=4?",
      "answer": [
       "2"

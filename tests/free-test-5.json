@@ -984,7 +984,7 @@
      "type": "mc",
      "domain": "Expression of Ideas",
      "skill": "Transitions",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "passage": "Free admission days at museums are often meant to attract people who don’t usually visit. When researchers surveyed visitors at several museums, however, they found that most people attending on free days were regular museumgoers who would likely have come anyway. ______ free days may do less to widen a museum’s audience than their organizers hope.",
      "prompt": "Which choice completes the text with the most logical transition?",
      "choices": {
@@ -1038,7 +1038,7 @@
      "type": "mc",
      "domain": "Expression of Ideas",
      "skill": "Rhetorical Synthesis",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "passage": "While researching a topic, a student has taken the following notes:\n• The Ishango bone is a baboon leg bone found in 1950 near the Semliki River in what is now the Democratic Republic of the Congo.\n• It is roughly 20,000 years old.\n• Its surface is marked with groups of carved notches arranged in columns.\n• Some researchers interpret the notches as a tally, a way of counting.\n• Others have suggested the marks may record phases of the Moon.",
      "prompt": "The student wants to present the debate about the bone’s purpose while emphasizing its age. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
      "choices": {
@@ -1056,7 +1056,7 @@
      "type": "mc",
      "domain": "Expression of Ideas",
      "skill": "Rhetorical Synthesis",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "passage": "While researching a topic, a student has taken the following notes:\n• Fireflies and some deep-sea anglerfish both produce light.\n• Fireflies use their light to attract mates.\n• A firefly makes light through a chemical reaction in special cells of its own abdomen.\n• Female anglerfish use a glowing lure on their heads to attract prey.\n• The anglerfish’s lure gets its light from bacteria that live inside it.",
      "prompt": "The student wants to emphasize a difference in where the light of the two animals comes from. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
      "choices": {

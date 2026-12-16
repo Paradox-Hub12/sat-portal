@@ -280,7 +280,7 @@
      "skill": "Inferences",
      "difficulty": "hard",
      "passage": "A researcher analyzing handwritten annotations in early engineering manuals found that readers frequently added numerical examples to chapters containing abstract formulas. The same readers rarely annotated chapters that already contained worked examples. Although the annotations cannot show whether the readers understood the formulas correctly, their distribution suggests that readers used the margins to supply a particular kind of assistance that the printed material sometimes lacked.",
-     "prompt": "Which choice most logically completes the reasoning?",
+     "prompt": "Which inference is best supported by the text?",
      "choices": {
       "A": "Readers who made annotations were more technically skilled than readers who did not.",
       "B": "Readers generally considered worked examples less useful than abstract formulas.",
@@ -773,7 +773,7 @@
      "number": 15,
      "type": "mc",
      "domain": "Information and Ideas",
-     "skill": "Inferences",
+     "skill": "Command of Evidence: Textual",
      "difficulty": "hard",
      "passage": "A researcher studying a set of embroidered calendar panels noticed that several panels contained patterns representing months that were unusually wet. Written farm records from the same period described those months as difficult for harvesting. The researcher argued that the panels might have served not just as decorations but also as records of conditions relevant to agricultural work.",
      "prompt": "Which finding would most strengthen the argument?",
@@ -882,7 +882,7 @@
      "type": "mc",
      "domain": "Standard English Conventions",
      "skill": "Boundaries",
-     "difficulty": "hard",
+     "difficulty": "easy",
      "passage": "A team designing a small greenhouse placed sensors near the roof and at ground level. The readings from the two locations often differed, even when the air inside the greenhouse was circulating. The team compared the readings from both sets of sensors with readings from ______ sensors installed outdoors to determine whether the internal differences reflected changes in the surrounding weather.",
      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
      "choices": {
@@ -1760,7 +1760,7 @@
      "type": "mc",
      "domain": "Geometry and Trigonometry",
      "skill": "Circles",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "A circular window has a radius of 13 centimeters. A straight chord is 10 centimeters long. What is the shortest distance, in centimeters, from the center of the window to the chord?",
      "choices": {
       "A": "5",
@@ -1778,7 +1778,7 @@
      "type": "mc",
      "domain": "Problem-Solving and Data Analysis",
      "skill": "Two-variable data: models and scatterplots",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "The scatterplot shows the time spent shaping a batch of clay pieces and the number completed. A line of best fit is drawn. According to the line, how many more pieces are predicted for 8 minutes than for 3 minutes?",
      "choices": {
       "A": "5",
@@ -2197,7 +2197,7 @@
      "number": 20,
      "type": "mc",
      "domain": "Algebra",
-     "skill": "Linear inequalities in one or two variables",
+     "skill": "Systems of two linear equations in two variables",
      "difficulty": "hard",
      "prompt": "The lines y=3x+c and y=−x+7 intersect at a point whose x-coordinate is twice its y-coordinate. What is c?",
      "choices": {
@@ -2309,7 +2309,7 @@
       "D": "400−100π"
      },
      "answer": "B",
-     "figure": "<svg role=\"img\" aria-label=\"Square side 20 with an inscribed circle radius 10; four corner regions shaded.\" viewBox=\"0 0 500 310\" style=\"max-width:460px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit;font-size:16px;fill:currentColor\"><rect x=\"130\" y=\"30\" width=\"240\" height=\"240\" fill=\"currentColor\" fill-opacity=\".1\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"250\" cy=\"150\" r=\"120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"250\" y=\"20\" text-anchor=\"middle\" >20</text><text x=\"385\" y=\"150\" text-anchor=\"start\" >20</text><line x1=\"250\" y1=\"150\" x2=\"370\" y2=\"150\" stroke=\"currentColor\" /><text x=\"310\" y=\"143\" text-anchor=\"middle\" >10</text></svg>",
+     "figure": "<svg role=\"img\" aria-label=\"Square side 20 with an inscribed circle radius 10; four corner regions shaded.\" viewBox=\"0 0 500 310\" style=\"max-width:460px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit;font-size:16px;fill:currentColor\"><path d=\"M130,30 H370 V270 H130 Z M370,150 A120,120 0 1 0 130,150 A120,120 0 1 0 370,150 Z\" fill=\"currentColor\" fill-opacity=\".15\" fill-rule=\"evenodd\" stroke=\"none\"/><rect x=\"130\" y=\"30\" width=\"240\" height=\"240\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"250\" cy=\"150\" r=\"120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"250\" y=\"20\" text-anchor=\"middle\" >20</text><text x=\"385\" y=\"150\" text-anchor=\"start\" >20</text><line x1=\"250\" y1=\"150\" x2=\"370\" y2=\"150\" stroke=\"currentColor\" /><text x=\"310\" y=\"143\" text-anchor=\"middle\" >10</text></svg>",
      "explanation": "Choice B is correct. The area outside the disk is 400−100π, and one corner is one quarter of this: 100−25π. Choice A subtracts a quarter of the circumference rather than a quarter of the area. Choice D finds the combined area of all four corners. Choice C treats the quarter-square side as 5 rather than 10."
     },
     {
@@ -2518,7 +2518,7 @@
      "number": 17,
      "type": "mc",
      "domain": "Problem-Solving and Data Analysis",
-     "skill": "One-variable data: distributions and measures of center and spread",
+     "skill": "Ratios, rates, proportional relationships, and units",
      "difficulty": "medium",
      "prompt": "The graph gives the distance a delivery cart traveled from its starting point at successive times. The cart moves along a straight path and does not reverse direction. What is the cart's average speed in meters per second from t=2 to t=8?",
      "choices": {
@@ -2583,7 +2583,7 @@
      "number": 21,
      "type": "spr",
      "domain": "Algebra",
-     "skill": "Linear functions",
+     "skill": "Linear inequalities in one or two variables",
      "difficulty": "hard",
      "prompt": "A real number t satisfies both ∣2t−7∣≤5 and ∣t+2∣≥5. How many integer values of t satisfy both inequalities?",
      "answer": [

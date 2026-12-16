@@ -34,7 +34,7 @@
      "type": "mc",
      "domain": "Craft and Structure",
      "skill": "Words in Context",
-     "passage": "A company that makes paper lanterns tested a new folding method. Lanterns folded using the method took up less room in their shipping boxes, although they opened to the same size as before. The company adopted the method to make its packed products more ______. The shipping manager had measured the depth of a stack of ten folded lanterns rather than comparing single lanterns, whose creases were difficult to align.",
+     "passage": "A company that makes paper lanterns tested a new folding method. Lanterns folded using the method took up less room in their shipping boxes, although they opened to the same size as before. The company adopted the method to make its packed products more ______.",
      "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
      "choices": {
       "A": "compact",

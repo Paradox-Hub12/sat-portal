@@ -344,7 +344,7 @@
      "number": 6,
      "type": "mc",
      "domain": "Problem-Solving and Data Analysis",
-     "skill": "Ratios, rates, proportional relationships, and units",
+     "skill": "Inference from sample statistics and margin of error",
      "prompt": "To estimate the proportion of residents in a town of 18,000 who favor extending public library hours on Sundays, a researcher randomly surveyed 400 residents across all town neighborhoods. Of those surveyed, 62% favored extending hours, with a margin of error of ±4.5 percentage points. Which conclusion is best supported by this survey?",
      "choices": {
       "A": "Exactly 62% of all 18,000 residents in the town favor extending library hours.",
