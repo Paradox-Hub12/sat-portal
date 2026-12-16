@@ -2023,15 +2023,15 @@
      "domain": "Problem-Solving and Data Analysis",
      "skill": "Percentages",
      "difficulty": "easy",
-     "prompt": "What is 30% of 250?",
+     "prompt": "What is 35% of 240?",
      "choices": {
-      "A": "7.5",
-      "B": "25",
-      "C": "75",
-      "D": "175"
+      "A": "8.4",
+      "B": "24",
+      "C": "84",
+      "D": "156"
      },
      "answer": "C",
-     "explanation": "Choice C is correct. 30% of 250 is 0.30(250) = 75. Choice A results from using 0.03 instead of 0.30. Choice B is 10% of 250. Choice D is 70% of 250."
+     "explanation": "Choice C is correct. 35% of 240 is 0.35(240) = 84. Choice A results from using 0.035 instead of 0.35. Choice B is 10% of 240. Choice D is 65% of 240."
     },
     {
      "id": "math2e-03",

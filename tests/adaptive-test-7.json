@@ -1711,15 +1711,15 @@
      "domain": "Advanced Math",
      "skill": "Nonlinear functions",
      "difficulty": "easy",
-     "prompt": "The function <i>f</i> is defined by <i>f</i>(<i>x</i>) = 2<i>x</i>² − 3<i>x</i> + 1. What is the value of <i>f</i>(−2)?",
+     "prompt": "The function <i>f</i> is defined by <i>f</i>(<i>x</i>) = 2<i>x</i>² + 5<i>x</i> − 3. What is the value of <i>f</i>(−4)?",
      "choices": {
-      "A": "−13",
-      "B": "15",
-      "C": "3",
-      "D": "13"
+      "A": "49",
+      "B": "9",
+      "C": "15",
+      "D": "−55"
      },
      "answer": "B",
-     "explanation": "Choice B is correct. Substituting −2 for <i>x</i> gives 2(−2)² − 3(−2) + 1 = 8 + 6 + 1 = 15. Choice C results from treating −3(−2) as −6. Choice A results from treating (−2)² as −4 and −3(−2) as −6. Choice D results from subtracting 1 instead of adding it."
+     "explanation": "Choice B is correct. Substituting −4 for <i>x</i> gives 2(−4)² + 5(−4) − 3 = 32 − 20 − 3 = 9. Choice A results from treating 5(−4) as 20. Choice C results from adding 3 instead of subtracting it. Choice D results from treating (−4)² as −16."
     },
     {
      "id": "math1-04",

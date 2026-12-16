@@ -1129,11 +1129,11 @@
      "domain": "Problem-Solving and Data Analysis",
      "skill": "Ratios, rates, and proportional relationships",
      "difficulty": "easy",
-     "prompt": "A car travels 168 miles using 6 gallons of gasoline. At this rate, how many miles can the car travel using 15 gallons of gasoline?",
+     "prompt": "A printer prints 245 pages in 7 minutes. At this rate, how many pages can the printer print in 18 minutes?",
      "answer": [
-      "420"
+      "630"
      ],
-     "explanation": "The correct answer is 420. The car travels 168/6 = 28 miles per gallon, so with 15 gallons it can travel 28 × 15 = 420 miles."
+     "explanation": "The correct answer is 630. The printer prints 245/7 = 35 pages per minute, so in 18 minutes it prints 35 × 18 = 630 pages."
     },
     {
      "id": "math1-03",
@@ -1291,15 +1291,15 @@
      "domain": "Advanced Math",
      "skill": "Quadratic functions",
      "difficulty": "medium",
-     "prompt": "The function <i>f</i> is defined by <i>f</i>(<i>x</i>) = <i>x</i>² − 6<i>x</i> + 13. What is the minimum value of <i>f</i>(<i>x</i>)?",
+     "prompt": "The function <i>f</i> is defined by <i>f</i>(<i>x</i>) = <i>x</i>² − 10<i>x</i> + 31. What is the minimum value of <i>f</i>(<i>x</i>)?",
      "choices": {
-      "A": "−6",
-      "B": "4",
-      "C": "13",
-      "D": "3"
+      "A": "−10",
+      "B": "6",
+      "C": "31",
+      "D": "5"
      },
      "answer": "B",
-     "explanation": "Choice B is correct. Completing the square gives <i>f</i>(<i>x</i>) = (<i>x</i> − 3)² + 4. Because (<i>x</i> − 3)² is never negative, the minimum value of <i>f</i>(<i>x</i>) is 4, which occurs when <i>x</i> = 3. Choice A is the coefficient of <i>x</i>. Choice D is the <i>x</i>-value where the minimum occurs, not the minimum value. Choice C is <i>f</i>(0)."
+     "explanation": "Choice B is correct. Completing the square gives <i>f</i>(<i>x</i>) = (<i>x</i> − 5)² + 6. Because (<i>x</i> − 5)² is never negative, the minimum value of <i>f</i>(<i>x</i>) is 6, which occurs when <i>x</i> = 5. Choice A is the coefficient of <i>x</i>. Choice D is the <i>x</i>-value where the minimum occurs, not the minimum value. Choice C is <i>f</i>(0)."
     },
     {
      "id": "math1-13",

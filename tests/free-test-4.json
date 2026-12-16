@@ -1127,15 +1127,15 @@
      "domain": "Advanced Math",
      "skill": "Nonlinear functions",
      "difficulty": "easy",
-     "prompt": "The function <i>f</i> is defined by <i>f</i>(<i>x</i>) = 2<i>x</i>² − 3<i>x</i> + 1. What is the value of <i>f</i>(−2)?",
+     "prompt": "The function <i>f</i> is defined by <i>f</i>(<i>x</i>) = 3<i>x</i>² − 2<i>x</i> + 4. What is the value of <i>f</i>(−3)?",
      "choices": {
-      "A": "3",
-      "B": "7",
-      "C": "11",
-      "D": "15"
+      "A": "25",
+      "B": "19",
+      "C": "33",
+      "D": "37"
      },
      "answer": "D",
-     "explanation": "Choice D is correct. Substituting −2 for <i>x</i> gives 2(−2)² − 3(−2) + 1 = 8 + 6 + 1 = 15. Choice A results from treating −3(−2) as −6. Choices B and C may result from calculation errors, such as squaring −2 incorrectly."
+     "explanation": "Choice D is correct. Substituting −3 for <i>x</i> gives 3(−3)² − 2(−3) + 4 = 27 + 6 + 4 = 37. Choice A results from treating −2(−3) as −6. Choice B results from leaving out the coefficient 3 and using (−3)² = 9. Choice C results from leaving out the constant term 4."
     },
     {
      "id": "math1-04",
@@ -1374,11 +1374,11 @@
      "domain": "Geometry and Trigonometry",
      "skill": "Lines, angles, and triangles",
      "difficulty": "hard",
-     "prompt": "In triangle <i>ABC</i>, point <i>D</i> lies on side <i>AB</i> and point <i>E</i> lies on side <i>AC</i> so that segment <i>DE</i> is parallel to side <i>BC</i>. The length of <i>AD</i> is 6 and the length of <i>DB</i> is 9. If the area of triangle <i>ADE</i> is 24, what is the area of quadrilateral <i>DBCE</i>?",
+     "prompt": "In triangle <i>ABC</i>, point <i>D</i> lies on side <i>AB</i> and point <i>E</i> lies on side <i>AC</i> so that segment <i>DE</i> is parallel to side <i>BC</i>. The length of <i>AD</i> is 8 and the length of <i>DB</i> is 4. If the area of triangle <i>ADE</i> is 32, what is the area of quadrilateral <i>DBCE</i>?",
      "answer": [
-      "126"
+      "40"
      ],
-     "explanation": "The correct answer is 126. Since <i>DE</i> is parallel to <i>BC</i>, triangle <i>ADE</i> is similar to triangle <i>ABC</i> with a scale factor of <i>AB</i>/<i>AD</i> = 15/6 = 5/2. Areas scale by the square of this factor, so the area of triangle <i>ABC</i> is 24 · (25/4) = 150. The area of <i>DBCE</i> is 150 − 24 = 126."
+     "explanation": "The correct answer is 40. Since <i>DE</i> is parallel to <i>BC</i>, triangle <i>ADE</i> is similar to triangle <i>ABC</i> with a scale factor of <i>AB</i>/<i>AD</i> = 12/8 = 3/2. Areas scale by the square of this factor, so the area of triangle <i>ABC</i> is 32 · (9/4) = 72. The area of <i>DBCE</i> is 72 − 32 = 40."
     },
     {
      "id": "math1-19",

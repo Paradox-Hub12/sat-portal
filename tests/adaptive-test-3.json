@@ -1813,15 +1813,15 @@
      "domain": "Geometry and Trigonometry",
      "skill": "Circles",
      "difficulty": "medium",
-     "prompt": "A circle has a circumference of 10π centimeters. What is the area, in square centimeters, of the circle?",
+     "prompt": "A circle has a circumference of 14π inches. What is the area, in square inches, of the circle?",
      "choices": {
-      "A": "25π",
-      "B": "10π",
-      "C": "50π",
-      "D": "100π"
+      "A": "49π",
+      "B": "14π",
+      "C": "98π",
+      "D": "196π"
      },
      "answer": "A",
-     "explanation": "Choice A is correct. The circumference is 2π<i>r</i>, so 2π<i>r</i> = 10π and <i>r</i> = 5. The area is π<i>r</i>² = 25π. Choice B is the circumference. Choice C results from computing 2π<i>r</i>² instead of π<i>r</i>². Choice D results from using the diameter, 10, as the radius."
+     "explanation": "Choice A is correct. The circumference is 2π<i>r</i>, so 2π<i>r</i> = 14π and <i>r</i> = 7. The area is π<i>r</i>² = 49π. Choice B is the circumference. Choice C results from computing 2π<i>r</i>² instead of π<i>r</i>². Choice D results from using the diameter, 14, as the radius."
     },
     {
      "id": "math1-12",
