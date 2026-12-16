@@ -192,7 +192,7 @@ function record(ok){
   save(state); bar();
 }
 function drawQ(){
-  const q=Q[cur]; let html=`<p class="ch-lvl"><span class="ls-tag">${q.lvl}</span></p><div class="ls-stem">${q.stem}</div>`;
+  const q=Q[cur]; let html=`<p class="ch-lvl"><span class="ls-tag">${q.lvl}</span></p>${q.passage?`<div class="ls-passage">${q.passage}</div>`:""}<div class="ls-stem">${q.stem}</div>`;
   if(q.choices) html+=`<div class="ls-choices">${orders[cur].map((ci,k)=>`<button type="button" class="ls-choice" data-ci="${ci}"><span class="ls-let">${LET[k]}</span><span class="ls-txt">${q.choices[ci]}</span></button>`).join("")}</div>`;
   else html+=`<form class="ch-num-in"><label>Your answer <input inputmode="decimal" autocomplete="off" aria-label="Your answer"></label><button class="btn" type="submit">Check</button></form>`;
   qEl.innerHTML=html+`<div class="ch-fb" aria-live="polite"></div>`;
