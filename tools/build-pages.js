@@ -14,6 +14,7 @@ const http = require("http");
 const crypto = require("crypto");
 const { chromium } = require("playwright");
 const { SITE, BRAND, PAGES, LESSONS, CHAPTERS, CHEATSHEETS, CHECKPOINTS } = require("./pages.js");
+const { testPages } = require("./test-pages.js");
 
 const ROOT = path.resolve(__dirname, "..");
 const SHARE_IMAGE = "/assets/og/sat-share.png";
@@ -241,6 +242,15 @@ function renderPage(shell, p, main, extraLd) {
   return html;
 }
 
+// A full-length practice test page.
+function testLd(p) {
+  return { "@context": "https://schema.org", "@type": "LearningResource", name: p.testInfo.name, description: p.description,
+    url: SITE + p.path, inLanguage: "en-US", isAccessibleForFree: true, learningResourceType: "Practice test",
+    educationalLevel: "High school", timeRequired: `PT${Math.floor(p.testInfo.minutes / 60)}H${p.testInfo.minutes % 60}M`,
+    assesses: p.testInfo.assesses, about: { "@type": "Thing", name: "SAT" },
+    provider: { "@type": "Organization", name: BRAND, url: "https://myroughpage.com/" } };
+}
+
 // Strategy guides are articles written for this site.
 function articleLd(p) {
   return { "@context": "https://schema.org", "@type": "Article", headline: p.article.headline, description: p.description,
@@ -271,8 +281,8 @@ function sitemap() {
 
 (async () => {
   const shell = read("src/shell.html");
-  PAGES.push(...lessonPages(), ...chapterPages(), ...sheetPages(), ...checkpointPages());
-  const extraFor = (p) => (p.path === "/" ? siteLd() : p.lesson ? [lessonLd(p)] : p.chapter ? [chapterLd(p)] : p.sheet ? [sheetLd(p)] : p.checkpoint ? [quizLd(p)] : p.article ? [articleLd(p)] : []);
+  PAGES.push(...testPages(), ...lessonPages(), ...chapterPages(), ...sheetPages(), ...checkpointPages());
+  const extraFor = (p) => (p.path === "/" ? siteLd() : p.lesson ? [lessonLd(p)] : p.chapter ? [chapterLd(p)] : p.sheet ? [sheetLd(p)] : p.checkpoint ? [quizLd(p)] : p.article ? [articleLd(p)] : p.testInfo ? [testLd(p)] : []);
   // 1. Write every page with an empty main, so the script can render it.
   for (const p of PAGES) write(fileFor(p), renderPage(shell, p, "", extraFor(p)));
 
@@ -283,7 +293,7 @@ function sitemap() {
   const ctx = await browser.newContext({ viewport: { width: 1280, height: 900 }, reducedMotion: "reduce" });
   const errors = [];
   for (const p of PAGES) {
-    let main = "", faq = null;
+    let main = p.html || "", faq = null;
     if (p.prerender !== false) {
       const page = await ctx.newPage();
       page.on("pageerror", (e) => errors.push(`${p.path}: ${e.message}`));
