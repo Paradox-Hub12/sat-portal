@@ -5,13 +5,14 @@ const M = (s) => `<span class="ls-math">${s}</span>`;
 module.exports = {
   h1: "Systems of equations and solution counts",
   unit: "Math · Unit 1: Algebra · Chapter 4",
-  minutes: 13,
+  minutes: 17,
   lesson: "systems-of-linear-equations",
-  intro: "A system is two equations that must both be true at once. This chapter covers the two ways to solve one, how to tell how many solutions it has without solving, and how to set one up from a word problem.",
+  intro: "A system is two equations that must both be true at once. This chapter starts with what a solution means on a graph, then covers the two ways to solve a system, shortcuts for when the question asks for a combination like x + y, how to tell how many solutions there are without solving, and how to set a system up from a word problem.",
   inShort: [
     "The solution is the point where the two lines cross.",
     "Substitute when one variable is already alone. Eliminate when adding or subtracting the equations cancels a variable.",
-    "Same slope, different intercept: no solution. Same line: infinitely many. Different slopes: exactly one."
+    "Same slope, different intercept: no solution. Same line: infinitely many. Different slopes: exactly one.",
+    "If the question asks for x + y or another combination, try adding or subtracting the equations before solving."
   ],
   keys: [
     { big: "(x, y)", t: "One solution", d: "Where the lines cross: it works in both equations." },
@@ -20,11 +21,19 @@ module.exports = {
   ],
   sections: [
     {
+      id: "why", title: "What a solution means",
+      short: "A solution is one (x, y) pair that makes both equations true. On a graph, it's where the lines cross.",
+      body: `<p>One equation with two unknowns, like ${M("x + y = 10")}, has endless solutions: (1, 9), (4, 6), (7.5, 2.5) and so on. Graph them and they form a line. A second equation adds a second line. A <b>solution to the system</b> is a pair that works in both equations at once, and that can only be a point on both lines, where they cross.</p>
+<p>That picture explains everything in this chapter. Two lines with different slopes cross exactly once. Parallel lines never cross, so there is no solution. Two equations for the same line share every point, so there are infinitely many solutions.</p>
+<p>To check a possible solution, plug it into <b>both</b> equations. A point that works in only one is on only one of the lines.</p>`
+    },
+    {
       id: "methods", title: "Substitution and elimination",
       short: "Substitute an expression for one variable, or add the equations so one variable cancels.",
       body: `<p><b>Substitution</b> works best when one equation already says ${M("y = …")} or ${M("x = …")}. Replace that variable in the other equation and solve.</p>
 <p><b>Elimination</b> works best when the same variable has equal or opposite coefficients, or can be made to with one multiplication. Add or subtract the equations to cancel it.</p>
-<p>Often the SAT asks for something like ${M("x + y")}. Adding or subtracting the original equations may give it directly.</p>`,
+<p>Sometimes neither variable lines up. Multiply one or both equations first: in ${M("3x + 2y = 12")} and ${M("5x − 4y = 20")}, doubling the first gives ${M("6x + 4y = 24")}, and adding cancels y: ${M("11x = 44")}, so ${M("x = 4")} and ${M("y = 0")}.</p>
+<p>Often the SAT asks for something like ${M("x + y")}. Adding or subtracting the original equations may give it directly. If ${M("2x + 7y = 30")} and ${M("7x + 2y = 15")}, adding gives ${M("9x + 9y = 45")}, so ${M("x + y = 5")} without finding x or y.</p>`,
       lab: { type: "steps", title: "Solve the system",
         intro: "Step through each method.",
         sets: [
@@ -67,6 +76,21 @@ module.exports = {
           ["Write two equations.", `Count: ${M("r + t = 40")}. Money: ${M("3r + 2t = 104")}.`],
           ["Substitute t = 40 − r.", `${M("3r + 80 − 2r = 104")}, so r = 24.`],
           ["Check and answer.", "24 roses and 16 tulips: 72 + 32 = 104 ✓. 24 roses."]] }
+    },
+    {
+      id: "sat", title: "How the SAT makes it harder",
+      short: "Combinations instead of single values, constants that control the count, and systems hidden in words.",
+      body: `<ul><li><b>Asking for a combination.</b> "What is x − y?" or "What is 2x + 2y?" Look for a quick add or subtract before solving fully.</li>
+<li><b>Constants that set the count.</b> "For what value of k does the system have no solution?" Match the ratios of the x and y coefficients, and make sure the constants don't match.</li>
+<li><b>Fractions and decimals.</b> Multiply an equation by a number that clears them, like 10 or the common denominator, before eliminating.</li>
+<li><b>Word problems with rates.</b> Two machines, two speeds, two prices. One equation counts things; the other counts the total amount, dollars, miles or points.</li>
+<li><b>Answer the question asked.</b> You find x, but the question wants y, or the total cost, or how many more of one than the other.</li></ul>`
+    },
+    {
+      id: "timing", title: "Timing and Desmos",
+      short: "Elimination by hand is usually fastest. Desmos shows the crossing point instantly.",
+      body: `<p>Choose the method that cancels something in one step. If neither does quickly, Desmos is a strong backup: type both equations exactly as written (Desmos accepts ${M("3x + 2y = 12")} without rearranging) and click the crossing point to read the solution.</p>
+<p>Desmos also counts solutions at a glance: one crossing, parallel lines, or a single line drawn twice. For "no solution" questions with a constant, a slider for the constant lets you watch the lines become parallel.</p>`
     }
   ],
   check: [
@@ -81,7 +105,11 @@ module.exports = {
     { lvl: "Medium", stem: "A school store sold 60 items, some notebooks at $4 each and the rest pens at $3 each, for a total of $210. How many notebooks did the store sell?", num: 30,
       exp: "n + p = 60 and 4n + 3p = 210. Substituting p = 60 − n: 4n + 180 − 3n = 210, so n = 30." },
     { lvl: "Hard", stem: `In the system ${M("ax + 6y = 5")} and ${M("2x + 3y = 4")}, ${M("a")} is a constant. For what value of ${M("a")} does the system have no solution?`, choices: ["4", "1", "2", "3"], answer: 0,
-      why: ["The y-coefficients are in ratio 6 : 3 = 2, so a = 2 × 2 = 4. The constants (5 and 2 × 4 = 8) don't match, so the lines are parallel.", "This divides 2 by the ratio instead of multiplying: 2 ÷ 2 = 1.", "2 is the ratio of the y-coefficients, not a. With a = 2 the slopes differ, so there is one solution.", "This copies the y-coefficient 3 from the second equation. With a = 3 the slopes differ, so there is one solution."] }
+      why: ["The y-coefficients are in ratio 6 : 3 = 2, so a = 2 × 2 = 4. The constants (5 and 2 × 4 = 8) don't match, so the lines are parallel.", "This divides 2 by the ratio instead of multiplying: 2 ÷ 2 = 1.", "2 is the ratio of the y-coefficients, not a. With a = 2 the slopes differ, so there is one solution.", "This copies the y-coefficient 3 from the second equation. With a = 3 the slopes differ, so there is one solution."] },
+    { lvl: "Medium", stem: `Which ordered pair ${M("(x, y)")} is a solution to the system ${M("2x − y = 4")} and ${M("x + 3y = 9")}?`, choices: ["(3, 2)", "(2, 0)", "(0, 3)", "(4, 4)"], answer: 0,
+      why: ["6 − 2 = 4 ✓ and 3 + 6 = 9 ✓.", "It works in the first equation but gives 2 in the second, not 9.", "It works in the second equation but gives −3 in the first, not 4.", "It works in the first equation but gives 16 in the second, not 9."] },
+    { lvl: "Hard", stem: `If ${M("3x + 5y = 22")} and ${M("5x + 3y = 18")}, what is the value of ${M("x − y")}?`, num: -2,
+      exp: "Subtract the first equation from the second: 2x − 2y = −4, so x − y = −2. (Solving fully gives x = 1.5 and y = 3.5.)" }
   ],
-  takeaway: "Substitute when a variable is alone, eliminate when coefficients line up, and compare slopes and constants to count solutions without solving. For word problems, write one equation for the count and one for the total."
+  takeaway: "A solution is a point on both lines. Substitute when a variable is alone, eliminate when coefficients line up (multiplying first if needed), and add or subtract the equations when the question asks for a combination. Compare slopes and constants to count solutions without solving. For word problems, write one equation for the count and one for the total."
 };
