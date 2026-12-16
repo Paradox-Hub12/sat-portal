@@ -515,7 +515,7 @@ const CHAPTER_LIST=[
 ];
 /* Area checkpoints at /study/checkpoints/<area slug>/ (assets/checkpoint.js). Must match CHECKPOINTS in tools/pages.js. */
 const CHECKPOINTS_READY=["conv","expr","craft","info","alg","adv","psda","geo"];
-const CHAPTERS_READY=["linear-equations-one-variable","linear-inequalities","slope-and-linear-equations","systems-of-equations","number-types","order-of-operations","positive-and-negative-numbers","like-terms-and-distributing","fractions-decimals-and-percents","exponent-basics","word-problems-into-algebra","sentence-building-blocks"];
+const CHAPTERS_READY=["linear-equations-one-variable","polynomials","exponent-and-radical-rules","factoring","quadratic-forms","quadratic-formula-and-discriminant","exponential-models","nonlinear-systems-and-transformations","linear-inequalities","slope-and-linear-equations","systems-of-equations","number-types","order-of-operations","positive-and-negative-numbers","like-terms-and-distributing","fractions-decimals-and-percents","exponent-basics","word-problems-into-algebra","sentence-building-blocks"];
 const chapterHref=slug=>`/study/chapters/${slug}/`;
 const chReady=c=>CHAPTERS_READY.includes(c[0]);
 const chaptersFor=skill=>CHAPTER_LIST.filter(c=>c[4].includes(skill)&&chReady(c));
