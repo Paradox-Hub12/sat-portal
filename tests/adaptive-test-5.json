@@ -1606,7 +1606,7 @@
      "type": "mc",
      "domain": "Expression of Ideas",
      "skill": "Rhetorical Synthesis",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "passage": "While researching a topic, a student has taken the following notes:\n• Written Japanese uses three scripts.\n• Kanji are characters that came from Chinese; each represents a word or part of a word’s meaning.\n• Hiragana is a set of symbols for syllables; it is often used for grammatical endings.\n• Katakana is another set of symbols for syllables; it is often used for words borrowed from other languages.\n• All three scripts can appear in a single sentence.",
      "prompt": "The student wants to explain how a single Japanese sentence can use all three scripts. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
      "choices": {
@@ -1876,7 +1876,7 @@
      "type": "spr",
      "domain": "Algebra",
      "skill": "Linear equations in one variable",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "(2/3)(<i>x</i> + 6) = (1/2)(<i>x</i> − 4)<br><br>What value of <i>x</i> is the solution to the given equation?",
      "answer": [
       "-36"

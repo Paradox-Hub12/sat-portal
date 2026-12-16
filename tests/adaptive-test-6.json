@@ -1573,7 +1573,7 @@
      "type": "mc",
      "domain": "Expression of Ideas",
      "skill": "Rhetorical Synthesis",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "passage": "While researching a topic, a student has taken the following notes:\n• Sumerian scribes wrote on clay tablets beginning around 3200 BCE.\n• Clay tablets were usually left to dry in the sun and could be soaked and reused.\n• When a library burned, the fire baked its tablets hard.\n• The library of Ashurbanipal at Nineveh was burned in 612 BCE.\n• More than 30,000 tablets and fragments from it survive.",
      "prompt": "The student wants to explain why a destructive event helped preserve the library of Ashurbanipal. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
      "choices": {
@@ -1861,7 +1861,7 @@
      "type": "spr",
      "domain": "Algebra",
      "skill": "Linear equations in one variable",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "(2/3)(<i>x</i> − 6) = <i>x</i>/4 + 1<br><br>What value of <i>x</i> is the solution to the given equation?",
      "answer": [
       "12"

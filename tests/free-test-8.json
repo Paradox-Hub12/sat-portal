@@ -395,7 +395,7 @@
      "type": "mc",
      "domain": "Standard English Conventions",
      "skill": "Form, Structure, and Sense",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "passage": "A maintenance report on a textile mill's looms lists several steps for reducing vibration in the machines: replacing worn bearings, tightening the connections between moving parts, and ______ The report's authors recommend completing all three tasks before the looms are tested at a higher operating speed.",
      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
      "choices": {

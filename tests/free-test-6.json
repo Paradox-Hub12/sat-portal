@@ -513,7 +513,7 @@
      "type": "mc",
      "domain": "Expression of Ideas",
      "skill": "Rhetorical Synthesis",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "passage": "While researching a topic, a student has taken the following notes:\n• Inuit and Yupik peoples of the Arctic built two main kinds of skin-covered boats.\n• The kayak was a narrow boat with a covered deck, usually paddled by one person.\n• Kayaks were used mainly by hunters pursuing seals and other sea mammals.\n• The umiak was a wide, open boat that could carry a dozen or more people.\n• Umiaks were used to move families, supplies, and household goods between camps.",
      "prompt": "The student wants to contrast the purposes of the two kinds of boats. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
      "choices": {

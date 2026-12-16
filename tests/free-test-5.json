@@ -858,7 +858,7 @@
      "type": "mc",
      "domain": "Standard English Conventions",
      "skill": "Form, Structure, and Sense",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "passage": "Having spent years recording the sounds of coral reefs with underwater microphones, ______",
      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
      "choices": {
@@ -876,7 +876,7 @@
      "type": "mc",
      "domain": "Standard English Conventions",
      "skill": "Form, Structure, and Sense",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "passage": "The comet’s orbit was calculated by two astronomers working independently on different continents. Although they used different methods, the two ______ predictions for the comet’s return differed by less than a day.",
      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
      "choices": {
@@ -1337,7 +1337,7 @@
      "type": "mc",
      "domain": "Problem-Solving and Data Analysis",
      "skill": "Inference from sample statistics and margin of error",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "A researcher selected 400 adults at random from the registered voters in a city and asked whether they support a proposed library tax. Of those surveyed, 56% said they support the tax. The margin of error for this estimate is 4 percentage points. Which of the following is the most appropriate conclusion?",
      "choices": {
       "A": "Exactly 56% of the city’s registered voters support the tax.",

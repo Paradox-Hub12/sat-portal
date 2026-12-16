@@ -42,7 +42,7 @@
      "type": "mc",
      "domain": "Craft and Structure",
      "skill": "Words in Context",
-     "difficulty": "easy",
+     "difficulty": "medium",
      "passage": "When compiling a dictionary of a regional dialect, a linguist collected recordings from speakers of several generations. Some terms appeared in the speech of older speakers but not in that of younger ones. The linguist marked these terms as ______ rather than deleting them, since they still formed part of the vocabulary used by living members of the community.",
      "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
      "choices": {

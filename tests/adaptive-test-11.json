@@ -774,7 +774,7 @@
      "type": "mc",
      "domain": "Information and Ideas",
      "skill": "Inferences",
-     "difficulty": "hard",
+     "difficulty": "easy",
      "passage": "A bakery sells small loaves and large loaves made from the same dough. The baker notices that small loaves darken sooner than large loaves when they are baked together. To prevent the small loaves from becoming too dark, she removes them earlier, leaving the large loaves in the oven for longer.",
      "prompt": "Which statement is most strongly supported?",
      "choices": {
@@ -972,7 +972,7 @@
      "type": "mc",
      "domain": "Expression of Ideas",
      "skill": "Transitions",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "passage": "A workshop tested a new method for making a lightweight handle. The method reduced the weight of the handle without reducing its strength during a short test. ______ the workshop planned further testing because it did not yet know how the handle would perform after months of repeated use.",
      "prompt": "Which choice completes the text with the most logical transition?",
      "choices": {
@@ -990,7 +990,7 @@
      "type": "mc",
      "domain": "Expression of Ideas",
      "skill": "Rhetorical Synthesis",
-     "difficulty": "hard",
+     "difficulty": "easy",
      "passage": "While researching a topic, a student has taken these notes:\n• A model bridge was tested with supports at two positions.\n• With supports near the ends, the bridge bent 6 mm.\n• With supports nearer the center, it bent 3 mm.\n• The load was unchanged.\nThe student wants to explain the effect of support position while noting the controlled load.",
      "prompt": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
      "choices": {

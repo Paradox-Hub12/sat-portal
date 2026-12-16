@@ -872,7 +872,7 @@
      "type": "mc",
      "domain": "Standard English Conventions",
      "skill": "Form, Structure, and Sense",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "passage": "Researchers analyzing the acoustic properties of a chamber built for a nineteenth-century musical instrument found that its interior surface had been shaped to redirect sound toward the performer. To establish whether the effect was intentional, they inspected the instrument maker's set of drawings along with records of alterations to the chamber. Each drawing in the set records the date of ______ last revision, and these dates show that some alterations were introduced after the maker had tested the instrument in performance, although the records do not explicitly describe the acoustic goals of the changes.",
      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
      "choices": {
