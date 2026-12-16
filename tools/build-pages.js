@@ -26,9 +26,26 @@ const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/"/g, "&quot;").repl
 const ld = (obj) => `<script type="application/ld+json">${JSON.stringify(obj).replace(/</g, "\\u003c")}</script>`;
 const fileFor = (p) => p.file || (p.path === "/" ? "index.html" : p.path.replace(/^\//, "") + "index.html");
 
+// Each page's "last changed" date, for the sitemap and for dateModified. tools/page-dates.json keeps a
+// fingerprint of each page's words; the date moves to today only when the words change, so Google can
+// trust our dates. Lessons, chapters, cheat sheets and checkpoints shuffle their answers when drawn, so
+// their fingerprint is their data file, not the drawn page.
+const TODAY = new Date().toISOString().slice(0, 10);
+const DATES_FILE = "tools/page-dates.json";
+const DATES = fs.existsSync(path.join(ROOT, DATES_FILE)) ? JSON.parse(read(DATES_FILE)) : {};
+function pageDate(p, main) {
+  const data = p.lesson || p.chapter || p.sheet || p.checkpoint;
+  const words = [p.title, p.description, data ? JSON.stringify(data) : main].join("\n");
+  const h = crypto.createHash("sha1").update(words).digest("hex").slice(0, 12);
+  const old = DATES[p.path];
+  if (old && (!old.h || old.h === h)) { old.h = h; return old.d; }
+  DATES[p.path] = { d: TODAY, h };
+  return TODAY;
+}
+
 // Sets light/dark and the accent color before the page paints, so there is no flash.
 // Keep the colors in step with ACC in assets/sat.js.
-const THEME_BOOT = `(function(){try{var r=document.documentElement,L=localStorage,m=L.getItem("sat-mode"),k=L.getItem("sat-skin"),a=L.getItem("sat-accent"),F={pastel:"Nunito:wght@700;800",arena:"Space+Grotesk:wght@500;600;700",easy:"Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400"},f=function(n){var l=document.createElement("link");l.rel="stylesheet";l.id="font-"+n;l.href="https://fonts.googleapis.com/css2?family="+F[n]+"&display=swap";document.head.appendChild(l)};if(m==="dark"||m==="light")r.setAttribute("data-theme",m);if(k==="pastel"||k==="arena"){r.setAttribute("data-skin",k);f(k)}if(L.getItem("sat-size")==="large")r.setAttribute("data-size","large");if(L.getItem("sat-read")==="easy"){r.setAttribute("data-read","easy");f("easy")}var A={blue:["#1d4ed8","#e7eefd","#8fb0ff","#1b2742"],teal:["#0f766e","#dcf3f0","#5eead4","#13302f"],violet:["#6d28d9","#efe8fd","#b9a4fb","#272044"],green:["#15803d","#e2f4e7","#6ee79a","#15301f"],rose:["#be123c","#fde7ec","#fb8aa0","#391a24"],orange:["#c2410c","#fdeadf","#fda36b","#3a2416"],lime:["#4d7c0f","#ecf6d6","#b8f23a","#25321a"]},c=A[a]||A[{pastel:"violet",arena:"lime"}[k]];if(!c)return;var d=m==="dark"||(m!=="light"&&matchMedia("(prefers-color-scheme: dark)").matches),s=r.style;s.setProperty("--course-accent",d?c[2]:c[0]);s.setProperty("--course-accent-text",d?c[2]:c[0]);s.setProperty("--course-tint",d?c[3]:c[1]);s.setProperty("--course-on-accent",d?"#0b1020":"#ffffff")}catch(e){}})();`;
+const THEME_BOOT = `(function(){try{var r=document.documentElement,L=localStorage,m=L.getItem("sat-mode"),k=L.getItem("sat-skin"),a=L.getItem("sat-accent"),f=function(n){var l=document.createElement("link");l.rel="stylesheet";l.id="font-"+n;l.href="/assets/fonts/"+n+".css";document.head.appendChild(l)};if(m==="dark"||m==="light")r.setAttribute("data-theme",m);if(k==="pastel"||k==="arena"){r.setAttribute("data-skin",k);f(k)}if(L.getItem("sat-size")==="large")r.setAttribute("data-size","large");if(L.getItem("sat-read")==="easy"){r.setAttribute("data-read","easy");f("easy")}var A={blue:["#1d4ed8","#e7eefd","#8fb0ff","#1b2742"],teal:["#0f766e","#dcf3f0","#5eead4","#13302f"],violet:["#6d28d9","#efe8fd","#b9a4fb","#272044"],green:["#15803d","#e2f4e7","#6ee79a","#15301f"],rose:["#be123c","#fde7ec","#fb8aa0","#391a24"],orange:["#c2410c","#fdeadf","#fda36b","#3a2416"],lime:["#4d7c0f","#ecf6d6","#b8f23a","#25321a"]},c=A[a]||A[{pastel:"violet",arena:"lime"}[k]];if(!c)return;var d=m==="dark"||(m!=="light"&&matchMedia("(prefers-color-scheme: dark)").matches),s=r.style;s.setProperty("--course-accent",d?c[2]:c[0]);s.setProperty("--course-accent-text",d?c[2]:c[0]);s.setProperty("--course-tint",d?c[3]:c[1]);s.setProperty("--course-on-accent",d?"#0b1020":"#ffffff")}catch(e){}})();`;
 
 function breadcrumbs(crumbs) {
   if (!crumbs || !crumbs.length) return null;
@@ -193,6 +210,7 @@ function renderPage(shell, p, main, extraLd) {
   let html = shell
     .replace("{{HEAD}}", () => headTags(p, extraLd))
     .replace("{{THEME_BOOT}}", () => THEME_BOOT)
+    .replace("{{FONTS}}", () => read("assets/fonts/core.css").trim())
     .replace("{{V_CSS}}", hash("assets/sat.css"))
     .replace("{{V_JS}}", hash("assets/sat.js"))
     .replace("{{V_ACCT}}", hash("assets/account/account.js"))
@@ -227,7 +245,7 @@ function renderPage(shell, p, main, extraLd) {
 function articleLd(p) {
   return { "@context": "https://schema.org", "@type": "Article", headline: p.article.headline, description: p.description,
     url: SITE + p.path, mainEntityOfPage: SITE + p.path, inLanguage: "en-US", isAccessibleForFree: true,
-    datePublished: "2026-12-04", dateModified: new Date().toISOString().slice(0, 10), image: SITE + SHARE_IMAGE,
+    datePublished: "2026-12-04", dateModified: p.updated || TODAY, image: SITE + SHARE_IMAGE,
     author: { "@type": "Organization", name: BRAND, url: "https://myroughpage.com/" },
     publisher: { "@type": "Organization", name: BRAND, url: "https://myroughpage.com/" } };
 }
@@ -246,10 +264,9 @@ function serve() {
 }
 
 function sitemap() {
-  const today = new Date().toISOString().slice(0, 10);
-  const urls = PAGES.filter((p) => !p.noindex).map((p) => p.path);
-  return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls
-    .map((u) => `  <url><loc>${SITE}${u}</loc><lastmod>${today}</lastmod></url>`).join("\n")}\n</urlset>\n`;
+  const pages = PAGES.filter((p) => !p.noindex);
+  return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${pages
+    .map((p) => `  <url><loc>${SITE}${p.path}</loc><lastmod>${p.updated || TODAY}</lastmod></url>`).join("\n")}\n</urlset>\n`;
 }
 
 (async () => {
@@ -266,7 +283,7 @@ function sitemap() {
   const ctx = await browser.newContext({ viewport: { width: 1280, height: 900 }, reducedMotion: "reduce" });
   const errors = [];
   for (const p of PAGES) {
-    let main = "", extra = extraFor(p);
+    let main = "", faq = null;
     if (p.prerender !== false) {
       const page = await ctx.newPage();
       page.on("pageerror", (e) => errors.push(`${p.path}: ${e.message}`));
@@ -276,9 +293,11 @@ function sitemap() {
         document.querySelectorAll("#app .rise").forEach((el) => el.classList.remove("in", "done"));
         return document.querySelector("#app").innerHTML;
       });
-      if (p.faq) extra = [faqLd(await page.evaluate(() => FAQ))];
+      if (p.faq) faq = faqLd(await page.evaluate(() => FAQ));
       await page.close();
     }
+    p.updated = pageDate(p, main);
+    const extra = faq ? [faq] : extraFor(p);
     write(fileFor(p), renderPage(shell, p, main, extra));
     console.log(`built ${fileFor(p)}`);
   }
@@ -287,6 +306,8 @@ function sitemap() {
 
   // 3. Sitemap.
   write("sitemap.xml", sitemap());
+  for (const k of Object.keys(DATES)) if (!PAGES.some((p) => p.path === k)) delete DATES[k];
+  write(DATES_FILE, JSON.stringify(Object.fromEntries(Object.entries(DATES).sort()), null, 1) + "\n");
   console.log("wrote sitemap.xml");
   if (errors.length) { console.error("Script errors while rendering:\n" + errors.join("\n")); process.exit(1); }
 })();

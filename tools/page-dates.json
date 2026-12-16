@@ -1,0 +1,430 @@
+{
+ "/": {
+  "d": "2026-12-16",
+  "h": "ea7bc0e90d08"
+ },
+ "/404.html": {
+  "d": "2026-12-16",
+  "h": "916ac474ef35"
+ },
+ "/calculator/": {
+  "d": "2026-12-16",
+  "h": "cf63e7675077"
+ },
+ "/lessons/area-and-volume.html": {
+  "d": "2026-12-04",
+  "h": "a57904a747bd"
+ },
+ "/lessons/boundaries.html": {
+  "d": "2026-12-16",
+  "h": "670b81b02017"
+ },
+ "/lessons/central-ideas-and-details.html": {
+  "d": "2026-12-16",
+  "h": "c8a9b63c2c4a"
+ },
+ "/lessons/circles.html": {
+  "d": "2026-12-04",
+  "h": "eb607048795b"
+ },
+ "/lessons/command-of-evidence-quantitative.html": {
+  "d": "2026-12-16",
+  "h": "39ac7bd8510f"
+ },
+ "/lessons/command-of-evidence-textual.html": {
+  "d": "2026-12-16",
+  "h": "a2602d87eb24"
+ },
+ "/lessons/cross-text-connections.html": {
+  "d": "2026-12-16",
+  "h": "43e5af358c10"
+ },
+ "/lessons/equivalent-expressions.html": {
+  "d": "2026-12-16",
+  "h": "110aa3e3c550"
+ },
+ "/lessons/form-structure-and-sense.html": {
+  "d": "2026-12-16",
+  "h": "8b8861312dd8"
+ },
+ "/lessons/inferences.html": {
+  "d": "2026-12-16",
+  "h": "3df3b5cefede"
+ },
+ "/lessons/linear-equations-one-variable.html": {
+  "d": "2026-12-16",
+  "h": "8fd1d36c45d9"
+ },
+ "/lessons/linear-equations-two-variables.html": {
+  "d": "2026-12-16",
+  "h": "06b9a00ac8a2"
+ },
+ "/lessons/linear-functions.html": {
+  "d": "2026-12-16",
+  "h": "5d4517c9704c"
+ },
+ "/lessons/linear-inequalities.html": {
+  "d": "2026-12-16",
+  "h": "441cf38b7159"
+ },
+ "/lessons/lines-angles-and-triangles.html": {
+  "d": "2026-12-16",
+  "h": "193bda7feb69"
+ },
+ "/lessons/nonlinear-equations-and-systems.html": {
+  "d": "2026-12-16",
+  "h": "084c7d912a8b"
+ },
+ "/lessons/nonlinear-functions.html": {
+  "d": "2026-12-16",
+  "h": "ee3a2fa546ad"
+ },
+ "/lessons/one-variable-data.html": {
+  "d": "2026-12-16",
+  "h": "9254b302334b"
+ },
+ "/lessons/percentages.html": {
+  "d": "2026-12-16",
+  "h": "0c45680ecbc6"
+ },
+ "/lessons/probability.html": {
+  "d": "2026-12-16",
+  "h": "76a21fb835bf"
+ },
+ "/lessons/ratios-rates-and-units.html": {
+  "d": "2026-12-16",
+  "h": "ac19fc4ac7a8"
+ },
+ "/lessons/rhetorical-synthesis.html": {
+  "d": "2026-12-16",
+  "h": "7994046162af"
+ },
+ "/lessons/right-triangles-and-trigonometry.html": {
+  "d": "2026-12-04",
+  "h": "3a688bb29803"
+ },
+ "/lessons/sample-statistics-and-margin-of-error.html": {
+  "d": "2026-12-16",
+  "h": "544db80dd41f"
+ },
+ "/lessons/studies-and-experiments.html": {
+  "d": "2026-12-16",
+  "h": "9bc1ee9790c0"
+ },
+ "/lessons/systems-of-linear-equations.html": {
+  "d": "2026-12-16",
+  "h": "90eada86595b"
+ },
+ "/lessons/text-structure-and-purpose.html": {
+  "d": "2026-12-16",
+  "h": "228a70ba7356"
+ },
+ "/lessons/transitions.html": {
+  "d": "2026-12-16",
+  "h": "c5b1ea6877ef"
+ },
+ "/lessons/two-variable-data.html": {
+  "d": "2026-12-16",
+  "h": "61be1e63e673"
+ },
+ "/lessons/words-in-context.html": {
+  "d": "2026-12-16",
+  "h": "256bfce10ca9"
+ },
+ "/mock-tests/": {
+  "d": "2026-12-15",
+  "h": "d781c12a1b59"
+ },
+ "/practice-tests/": {
+  "d": "2026-12-15",
+  "h": "d3315647326e"
+ },
+ "/practice-tests/adaptive/": {
+  "d": "2026-12-15",
+  "h": "97818242fdf8"
+ },
+ "/practice-tests/non-adaptive/": {
+  "d": "2026-12-15",
+  "h": "363d4325564c"
+ },
+ "/practice-tests/results/": {
+  "d": "2026-12-16",
+  "h": "866b14dcc526"
+ },
+ "/sat-guide/": {
+  "d": "2026-12-16",
+  "h": "a95aa6acc465"
+ },
+ "/strategies/": {
+  "d": "2026-12-05",
+  "h": "a89849214daf"
+ },
+ "/strategies/adaptive-sat/": {
+  "d": "2026-12-14",
+  "h": "b01c0e4d47ca"
+ },
+ "/strategies/desmos/": {
+  "d": "2026-12-10",
+  "h": "7e73a7b23dbc"
+ },
+ "/strategies/pacing/": {
+  "d": "2026-12-10",
+  "h": "8ed180ac7fb9"
+ },
+ "/study/": {
+  "d": "2026-12-16",
+  "h": "11f782151c34"
+ },
+ "/study/advanced-math/": {
+  "d": "2026-12-16",
+  "h": "b3672722e873"
+ },
+ "/study/algebra/": {
+  "d": "2026-12-16",
+  "h": "3319d4ba2b37"
+ },
+ "/study/chapters/": {
+  "d": "2026-12-16",
+  "h": "44419e945eaf"
+ },
+ "/study/chapters/area-volume-and-scaling/": {
+  "d": "2026-12-16",
+  "h": "bf81a13966dc"
+ },
+ "/study/chapters/center-spread-and-outliers/": {
+  "d": "2026-12-16",
+  "h": "7b3c6e7ebb38"
+ },
+ "/study/chapters/central-ideas-and-details/": {
+  "d": "2026-12-16",
+  "h": "ccadbd585f4b"
+ },
+ "/study/chapters/circles/": {
+  "d": "2026-12-16",
+  "h": "7f95d7e3f14a"
+ },
+ "/study/chapters/command-of-evidence/": {
+  "d": "2026-12-16",
+  "h": "fab5dd5771c7"
+ },
+ "/study/chapters/cross-text-connections/": {
+  "d": "2026-12-16",
+  "h": "10e0b75bc229"
+ },
+ "/study/chapters/exponent-and-radical-rules/": {
+  "d": "2026-12-16",
+  "h": "c1c10a8b10c9"
+ },
+ "/study/chapters/exponent-basics/": {
+  "d": "2026-12-16",
+  "h": "6cb008f57bea"
+ },
+ "/study/chapters/exponential-models/": {
+  "d": "2026-12-16",
+  "h": "5c34ed1b78e3"
+ },
+ "/study/chapters/factoring/": {
+  "d": "2026-12-16",
+  "h": "c069d0234cc3"
+ },
+ "/study/chapters/fractions-decimals-and-percents/": {
+  "d": "2026-12-16",
+  "h": "a7073273fdc7"
+ },
+ "/study/chapters/inferences/": {
+  "d": "2026-12-16",
+  "h": "e4f2c6386151"
+ },
+ "/study/chapters/like-terms-and-distributing/": {
+  "d": "2026-12-16",
+  "h": "1b6a4b8aa6d5"
+ },
+ "/study/chapters/linear-equations-one-variable/": {
+  "d": "2026-12-16",
+  "h": "b01d7681112b"
+ },
+ "/study/chapters/linear-inequalities/": {
+  "d": "2026-12-16",
+  "h": "fae9112e2082"
+ },
+ "/study/chapters/lines-angles-and-transversals/": {
+  "d": "2026-12-16",
+  "h": "1c90dbbe90c7"
+ },
+ "/study/chapters/nonlinear-systems-and-transformations/": {
+  "d": "2026-12-16",
+  "h": "d0431a2a67be"
+ },
+ "/study/chapters/number-types/": {
+  "d": "2026-12-16",
+  "h": "71681d8f2e09"
+ },
+ "/study/chapters/order-of-operations/": {
+  "d": "2026-12-16",
+  "h": "6fb4a73fc4b2"
+ },
+ "/study/chapters/percent-change/": {
+  "d": "2026-12-16",
+  "h": "1f4610065292"
+ },
+ "/study/chapters/polynomials/": {
+  "d": "2026-12-16",
+  "h": "ad5acf02fb64"
+ },
+ "/study/chapters/positive-and-negative-numbers/": {
+  "d": "2026-12-16",
+  "h": "14a1244ea9ba"
+ },
+ "/study/chapters/probability-and-two-way-tables/": {
+  "d": "2026-12-16",
+  "h": "5f6ec095fa25"
+ },
+ "/study/chapters/pronouns-modifiers-and-apostrophes/": {
+  "d": "2026-12-16",
+  "h": "5f327b9ed076"
+ },
+ "/study/chapters/quadratic-forms/": {
+  "d": "2026-12-16",
+  "h": "e4784ebac008"
+ },
+ "/study/chapters/quadratic-formula-and-discriminant/": {
+  "d": "2026-12-16",
+  "h": "5976b46003f3"
+ },
+ "/study/chapters/rates-and-unit-conversions/": {
+  "d": "2026-12-16",
+  "h": "b01a24ba0d4a"
+ },
+ "/study/chapters/ratios-and-proportions/": {
+  "d": "2026-12-16",
+  "h": "c773d3750cd0"
+ },
+ "/study/chapters/rhetorical-synthesis/": {
+  "d": "2026-12-16",
+  "h": "382b108b9d20"
+ },
+ "/study/chapters/right-triangles-and-special-ratios/": {
+  "d": "2026-12-16",
+  "h": "fca5858d0de9"
+ },
+ "/study/chapters/sampling-and-study-design/": {
+  "d": "2026-12-16",
+  "h": "b3b20933f5f5"
+ },
+ "/study/chapters/scatterplots-and-residuals/": {
+  "d": "2026-12-16",
+  "h": "981192f22290"
+ },
+ "/study/chapters/sentence-boundaries-and-punctuation/": {
+  "d": "2026-12-16",
+  "h": "15398efc24d9"
+ },
+ "/study/chapters/sentence-building-blocks/": {
+  "d": "2026-12-16",
+  "h": "5c288e7128c1"
+ },
+ "/study/chapters/slope-and-linear-equations/": {
+  "d": "2026-12-16",
+  "h": "b2e13b9be6dd"
+ },
+ "/study/chapters/subject-verb-agreement-and-tense/": {
+  "d": "2026-12-16",
+  "h": "c45f85a4a5e5"
+ },
+ "/study/chapters/systems-of-equations/": {
+  "d": "2026-12-16",
+  "h": "2dc584f88d54"
+ },
+ "/study/chapters/text-structure-and-purpose/": {
+  "d": "2026-12-16",
+  "h": "e60ad17759d3"
+ },
+ "/study/chapters/transitions/": {
+  "d": "2026-12-16",
+  "h": "6f8e7165de87"
+ },
+ "/study/chapters/triangles-congruence-and-similarity/": {
+  "d": "2026-12-16",
+  "h": "b7898adb6bd5"
+ },
+ "/study/chapters/trigonometry/": {
+  "d": "2026-12-16",
+  "h": "26397393bbe0"
+ },
+ "/study/chapters/word-problems-into-algebra/": {
+  "d": "2026-12-16",
+  "h": "9dc1939a2d02"
+ },
+ "/study/chapters/words-in-context/": {
+  "d": "2026-12-16",
+  "h": "b80924248fe5"
+ },
+ "/study/cheat-sheets/math/": {
+  "d": "2026-12-16",
+  "h": "4f3b3b79f419"
+ },
+ "/study/cheat-sheets/reading-writing/": {
+  "d": "2026-12-16",
+  "h": "a77423549916"
+ },
+ "/study/checkpoints/advanced-math/": {
+  "d": "2026-12-16",
+  "h": "d5818fa4aef0"
+ },
+ "/study/checkpoints/algebra/": {
+  "d": "2026-12-16",
+  "h": "6bf50e440093"
+ },
+ "/study/checkpoints/craft-and-structure/": {
+  "d": "2026-12-16",
+  "h": "3a876b9748bd"
+ },
+ "/study/checkpoints/expression-of-ideas/": {
+  "d": "2026-12-16",
+  "h": "a7a0b8fbff75"
+ },
+ "/study/checkpoints/geometry-and-trigonometry/": {
+  "d": "2026-12-16",
+  "h": "69dd13daf574"
+ },
+ "/study/checkpoints/information-and-ideas/": {
+  "d": "2026-12-16",
+  "h": "87e7fa78570c"
+ },
+ "/study/checkpoints/problem-solving-and-data-analysis/": {
+  "d": "2026-12-16",
+  "h": "e556f0ce0507"
+ },
+ "/study/checkpoints/standard-english-conventions/": {
+  "d": "2026-12-16",
+  "h": "fea8b1fb82d5"
+ },
+ "/study/craft-and-structure/": {
+  "d": "2026-12-16",
+  "h": "15e6d85902ef"
+ },
+ "/study/expression-of-ideas/": {
+  "d": "2026-12-16",
+  "h": "d1d620c8ec91"
+ },
+ "/study/geometry-and-trigonometry/": {
+  "d": "2026-12-16",
+  "h": "c7487758acc3"
+ },
+ "/study/information-and-ideas/": {
+  "d": "2026-12-16",
+  "h": "12b47e8c85e7"
+ },
+ "/study/plan/": {
+  "d": "2026-12-16",
+  "h": "3e070386601f"
+ },
+ "/study/problem-solving-and-data-analysis/": {
+  "d": "2026-12-16",
+  "h": "881e02c037d5"
+ },
+ "/study/standard-english-conventions/": {
+  "d": "2026-12-16",
+  "h": "20e01d921614"
+ }
+}
