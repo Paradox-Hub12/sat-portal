@@ -81,3 +81,9 @@ end of `assets/sat.js`. The same `account.js` is in the myroughpage-home repo (i
 Database rules: `firestore.rules` in myroughpage-home. `assets/account/firebase.js` is the Firebase SDK, bundled with
 
     npm i firebase esbuild && npx esbuild tools/firebase-entry.js --bundle --format=esm --minify --legal-comments=none --outfile=assets/account/firebase.js
+
+Page dates: `tools/page-dates.json` keeps each page's last-changed date and a fingerprint of its words. The build
+moves a date to today only when that page's words change, and uses the dates for `<lastmod>` in the sitemap and
+`dateModified` in structured data. Commit the file with the pages. Don't edit dates by hand.
+
+Fonts are self-hosted in `assets/fonts/` (see the README there). Don't add Google Fonts links back.

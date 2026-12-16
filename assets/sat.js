@@ -7,7 +7,7 @@ const root=document.documentElement, mq=matchMedia("(prefers-color-scheme: dark)
 // name, light: accent, tint · dark: accent, tint
 const ACC={blue:["Blue","#1d4ed8","#e7eefd","#8fb0ff","#1b2742"],teal:["Teal","#0f766e","#dcf3f0","#5eead4","#13302f"],violet:["Violet","#6d28d9","#efe8fd","#b9a4fb","#272044"],green:["Green","#15803d","#e2f4e7","#6ee79a","#15301f"],rose:["Rose","#be123c","#fde7ec","#fb8aa0","#391a24"],orange:["Orange","#c2410c","#fdeadf","#fda36b","#3a2416"],lime:["Lime","#4d7c0f","#ecf6d6","#b8f23a","#25321a"]};
 const SKIN={notebook:["Notebook","Paper, pencil and highlighter","blue","m-nb"],pastel:["Pastel","Soft colors, rounded tiles","violet","m-pa"],arena:["Arena","Dark, sharp, game-like","lime","m-ar"]};
-const FONT={pastel:"Nunito:wght@700;800",arena:"Space+Grotesk:wght@500;600;700",easy:"Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400"};
+const FONT={pastel:1,arena:1,easy:1}; /* self-hosted: assets/fonts/<key>.css */
 const DEF={skin:"notebook",acc:"blue",mode:"system",size:"normal",read:"standard"};
 const get=k=>{try{return localStorage.getItem(k);}catch(e){return null;}};
 const set=(k,v)=>{try{localStorage.setItem(k,v);}catch(e){}};
@@ -16,7 +16,7 @@ if(!SKIN[S.skin]) S.skin="notebook";
 if(!ACC[S.acc]) S.acc=SKIN[S.skin][2];
 const save=()=>{set("sat-skin",S.skin);set("sat-accent",S.acc);set("sat-mode",S.mode);set("sat-size",S.size);set("sat-read",S.read);};
 const isDark=()=>S.mode==="dark"||(S.mode==="system"&&mq.matches);
-function font(key){ if(!FONT[key]||document.getElementById("font-"+key)) return; const l=document.createElement("link"); l.id="font-"+key; l.rel="stylesheet"; l.href="https://fonts.googleapis.com/css2?family="+FONT[key]+"&display=swap"; document.head.appendChild(l); }
+function font(key){ if(!FONT[key]||document.getElementById("font-"+key)) return; const l=document.createElement("link"); l.id="font-"+key; l.rel="stylesheet"; l.href="/assets/fonts/"+key+".css"; document.head.appendChild(l); }
 const attr=(n,v)=>v?root.setAttribute(n,v):root.removeAttribute(n);
 function apply(){
   attr("data-theme",S.mode==="system"?"":S.mode);
