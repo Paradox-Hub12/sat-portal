@@ -1143,10 +1143,10 @@
      "difficulty": "medium",
      "prompt": "A culture contains 2,000 cells and grows by 50% every 4 hours. Which expression gives the number of cells after t hours?",
      "choices": {
-      "A": "20001.5<sup>t/4</sup>",
-      "B": "20001.5<sup>4t</sup>",
-      "C": "20000.5<sup>t/4</sup>",
-      "D": "20001.5<sup>t</sup>"
+      "A": "2000(1.5)<sup>t/4</sup>",
+      "B": "2000(1.5)<sup>4t</sup>",
+      "C": "2000(0.5)<sup>t/4</sup>",
+      "D": "2000(1.5)<sup>t</sup>"
      },
      "answer": "A",
      "explanation": "Choice A is correct. The growth factor is 1.5 per four-hour period. The number of periods is t/4, so the model is 2000(1.5)^(t/4). Choice C uses the growth percentage as the retention multiplier. Choice B multiplies the number of hours by 4 rather than dividing by 4. Choice D applies 50% growth every hour rather than every four hours."

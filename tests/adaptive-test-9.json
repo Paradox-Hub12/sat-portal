@@ -2644,7 +2644,7 @@
      "domain": "Geometry and Trigonometry",
      "skill": "Circles",
      "difficulty": "medium",
-     "prompt": "A circle has center <i>O</i> and radius 10. From a point <i>P</i> outside the circle, segments <i>PA</i> and <i>PB</i> are tangent to the circle at <i>A</i> and <i>B</i>, and <i>OP</i> = 26. What is the area of quadrilateral {OAPB}?",
+     "prompt": "A circle has center <i>O</i> and radius 10. From a point <i>P</i> outside the circle, segments <i>PA</i> and <i>PB</i> are tangent to the circle at <i>A</i> and <i>B</i>, and <i>OP</i> = 26. What is the area of quadrilateral <i>OAPB</i>?",
      "choices": {
       "A": "260",
       "B": "240",
