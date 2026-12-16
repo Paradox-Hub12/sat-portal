@@ -25,7 +25,7 @@ module.exports = {
     "A singular subject takes a singular verb (the dog barks); a plural subject takes a plural verb (the dogs bark).",
     "Find the true subject by crossing out phrases like of the…, along with… and anything between commas. The noun right before the blank is often a decoy.",
     "Each, every, either, neither and one of are singular. Two subjects joined by and are plural. In a flipped sentence, the subject comes after the verb.",
-    "Let time clues pick the tense. Use had + verb for the earlier of two past actions, and has/have + verb for something that started in the past and continues."
+    "Let time clues pick the tense. Use had + verb for the earlier of two past actions (clearest with \"by the time\"), and has/have + verb for something that started in the past and continues."
   ],
   keys: [
     { big: "Cross out", t: "Find the subject", d: "It's never inside a phrase like of the… or between commas." },
@@ -43,10 +43,11 @@ module.exports = {
     {
       id: "subject", title: "Finding the true subject",
       short: "Cross out prepositional phrases and extra information. What's left is the subject.",
-      body: `<p>Three kinds of phrases hide the subject. None of them can contain it.</p>
+      body: `<p>Four kinds of phrases hide the subject. None of them can contain it.</p>
 <ul><li><b>Prepositional phrases:</b> words starting with <i>of, in, on, from, with, for, near, between, among, by</i>. <i>The box <s>of photographs from the expedition</s> is now in a museum.</i> Subject: box.</li>
 <li><b>Extra information between commas or dashes.</b> <i>The captain, <s>along with two sailors,</s> was rescued.</i> <i>Along with, as well as</i> and <i>together with</i> never make a subject plural.</li>
-<li><b>Clauses starting with that, which or who.</b> <i>The paintings <s>that the gallery bought last year</s> are on loan.</i> Subject: paintings.</li></ul>
+<li><b>Clauses starting with that, which or who.</b> <i>The paintings <s>that the gallery bought last year</s> are on loan.</i> Subject: paintings.</li>
+<li><b>Describing phrases built on -ed or -ing words.</b> <i>The maps <s>drawn by the first surveyors</s> are fragile.</i> Subject: maps.</li></ul>
 <p>After crossing out, read just the subject and the blank: <i>The box … is</i>, <i>The captain … was</i>, <i>The paintings … are</i>. Your ear is reliable again once the decoys are gone.</p>`,
       lab: { type: "steps", title: "Agreement walkthrough",
         intro: "Step through each sentence.",
@@ -80,9 +81,9 @@ module.exports = {
       id: "tense", title: "Choosing the tense",
       short: "Let dates and time words decide. Keep the tense steady unless the time actually changes.",
       body: `<p>Tense questions give you every form of one verb (<i>opens, opened, has opened, will open</i>) and ask which one fits the time. Look for clues:</p>
-<ul><li><b>A date or \"ago\" in the past:</b> simple past. <i>In 1886, the statue <b>arrived</b> in pieces.</i></li>
+<ul><li><b>A date or \"ago\" in the past:</b> simple past. <i>In 1885, the statue <b>arrived</b> in pieces.</i></li>
 <li><b>\"Since\" or \"for\" with an ongoing action:</b> present perfect, has/have + verb. <i>She <b>has coached</b> the team since 2015.</i></li>
-<li><b>\"By the time\", \"before\" or \"after\" with two past events:</b> past perfect, had + verb, for the earlier one. <i>By the time the guests arrived, the cook <b>had finished</b> the soup.</i></li>
+<li><b>\"By the time\" with two past events:</b> past perfect, had + verb, for the earlier one. <i>By the time the guests arrived, the cook <b>had finished</b> the soup.</i> With \"before\" or \"after\" the order is already clear, so the simple past works too (<i>Before the guests arrived, the cook finished the soup</i>). The SAT won't make you choose between those two.</li>
 <li><b>Facts that are always true, or a text's present-tense narration:</b> simple present. <i>Water <b>boils</b> at 100°C at sea level.</i></li></ul>
 <p>When there's no strong clue, match the tense of the other verbs in the passage. A paragraph told in the past stays in the past unless something signals a change.</p>`,
       more: `<p><b>Why tense consistency matters.</b> Tense tells the reader when things happened. If a story about 1920 suddenly says <i>the mayor announces</i>, the reader wonders whether something changed. Writers do switch tense on purpose (a historian might say <i>this letter <b>shows</b> that the mayor <b>knew</b></i>, because the letter still exists today), but the switch always matches a real change in time. On the SAT, look for that reason before choosing a different tense from the rest of the passage.</p>
@@ -92,7 +93,7 @@ module.exports = {
         steps: [
           ["Find the two events.", "The museum reopened (2021), and workers cleaned the windows."],
           ["Which came first?", "The cleaning happened before the reopening."],
-          ["Pick the form.", "The earlier of two past events takes had + verb: had cleaned."],
+          ["Pick the form.", "The earlier of two past events can take had + verb: had cleaned. (Simple past, cleaned, would also be fine after before, but it isn't a choice.)"],
           ["Check the others.", "\"have cleaned\" links to the present; \"clean\" is present; \"will clean\" is future. None fits a 2021 event."]] }
     },
     {
@@ -122,7 +123,7 @@ module.exports = {
       why: ["The subject comes after the verb: a stack and two coins, joined by and, is plural.", "\"Was\" is singular.", "\"Is\" is singular and present.", "\"Has been\" is singular."] },
     { lvl: "Hard", passage: "<p>By the time the rescue team finally reached the mountain hut, the storm ______ for nearly six hours, and snow had buried the trail behind them.</p>", stem: SE, choices: ["had been raging", "has been raging", "is raging", "will have raged"], answer: 0,
       why: ["The storm raged before and up to a past moment (reached), so use had.", "\"Has been\" links to the present, but the story is in the past.", "Present tense breaks from the past-tense story.", "Future tense doesn't fit a past event."] },
-    { lvl: "Easy", passage: "<p>Neither the head chef nor her two assistants ______ ever cooked for a crowd as large as the one expected at Saturday's festival.</p>", stem: SE, choices: ["have", "has", "having", "to have"], answer: 0,
+    { lvl: "Medium", passage: "<p>Neither the head chef nor her two assistants ______ ever cooked for a crowd as large as the one expected at Saturday's festival.</p>", stem: SE, choices: ["have", "has", "having", "to have"], answer: 0,
       why: ["With neither/nor, the verb matches the closer subject, assistants, which is plural.", "\"Has\" would match chef, but assistants is closer to the verb.", "\"Having\" can't be the main verb.", "\"To have\" can't be the main verb."] },
     { lvl: "Medium", passage: "<p>The number of students who sign up for the coding club each fall ______ grown every year since the school first offered the club in 2016.</p>", stem: SE, choices: ["has", "have", "were", "are"], answer: 0,
       why: ["\"The number of\" is singular, and since 2016 calls for has + verb.", "\"Have\" is plural, but the subject is the number.", "\"Were\" is plural and doesn't pair with grown here.", "\"Are\" is plural and doesn't form the right tense with grown."] },

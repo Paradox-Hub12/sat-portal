@@ -27,7 +27,7 @@ module.exports = {
       short: "Area is how many unit squares cover a shape. Volume is how many unit cubes fill it.",
       body: `<p>Area measures how much flat surface a shape covers, counted in unit squares. A rectangle 5 units long and 3 units wide is covered by 3 rows of 5 squares, so its area is ${M("5 × 3 = 15")} square units. That picture explains every area formula: you are always multiplying <b>two lengths</b> that meet at a right angle.</p>
 <p>Volume measures how much space a solid fills, counted in unit cubes. A box 5 by 3 by 2 holds 2 layers of 15 cubes, so its volume is ${M("30")} cubic units. Every volume multiplies <b>three lengths</b>. Keep this \"two lengths versus three lengths\" idea in mind; it is the whole secret of the scaling section later.</p>
-<p>Geometry and trigonometry make up roughly 5 to 7 of the 44 Math questions. At the start of each Math module you can open a <b>reference sheet</b> with the area of a circle, rectangle and triangle, the Pythagorean theorem, the special right triangles, and the volumes of a box, cylinder, sphere, cone and pyramid. The trapezoid is <b>not</b> on it, and neither is surface area, so those two are worth knowing by heart.</p>`
+<p>Geometry and trigonometry make up roughly 5 to 7 of the 44 Math questions. During each Math module you can open a <b>reference sheet</b> at any time with the area of a circle, rectangle and triangle, the Pythagorean theorem, the special right triangles, and the volumes of a box, cylinder, sphere, cone and pyramid. The trapezoid is <b>not</b> on it, and neither is surface area, so those two are worth knowing by heart.</p>`
     },
     {
       id: "area", title: "Area formulas and the height trap",

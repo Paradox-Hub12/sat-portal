@@ -28,6 +28,12 @@ module.exports = {
 <p>${M("xy")} and ${M("yx")} are like terms (order doesn't matter in multiplication). ${M("x²")} and ${M("x")} are not.</p>`
     },
     {
+      id: "why", title: "Why distributing works",
+      short: "Multiplying a sum means multiplying each part. A rectangle split in two shows it.",
+      body: `<p>Picture a rectangle 3 units tall and ${M("(x + 4)")} units wide. Its area is ${M("3(x + 4)")}. Split it into two smaller rectangles, one ${M("3 × x")} and one ${M("3 × 4")}. The total area hasn't changed, so ${M("3(x + 4) = 3x + 12")}.</p>
+<p>That's the <b>distributive property</b>: the outside factor has to reach every part inside. It works in reverse too. Seeing ${M("6x + 15")} as ${M("3(2x + 5)")} is called <b>factoring</b>, and it's the first step for many harder questions.</p>`
+    },
+    {
       id: "distribute", title: "Distributing",
       short: "Multiply the outside term by each term inside. Watch the signs.",
       body: `<p>${M("3(2x − 4) = 6x − 12")}. The 3 multiplies both the 2x and the −4. With a negative outside, every sign inside flips: ${M("−2(x − 5) = −2x + 10")}.</p>
@@ -64,12 +70,6 @@ module.exports = {
           ["Solve.", `${M("3a = 15")}, so a = 5.`]] }
     },
     {
-      id: "why", title: "Why distributing works",
-      short: "Multiplying a sum means multiplying each part. A rectangle split in two shows it.",
-      body: `<p>Picture a rectangle 3 units tall and ${M("(x + 4)")} units wide. Its area is ${M("3(x + 4)")}. Split it into two smaller rectangles, one ${M("3 × x")} and one ${M("3 × 4")}. The total area hasn't changed, so ${M("3(x + 4) = 3x + 12")}.</p>
-<p>That's the <b>distributive property</b>: the outside factor has to reach every part inside. It works in reverse too. Seeing ${M("6x + 15")} as ${M("3(2x + 5)")} is called <b>factoring</b>, and it's the first step for many harder questions.</p>`
-    },
-    {
       id: "sat", title: "How the SAT makes it harder",
       short: "Answer choices built from sign slips, unknown constants, and expressions in context.",
       body: `<ul><li><b>Sign slips in the choices.</b> Expect a choice for each common mistake: forgetting to distribute to the second term, not flipping signs after a minus, adding unlike terms.</li>
@@ -80,7 +80,7 @@ module.exports = {
     {
       id: "timing", title: "Timing and checks",
       short: "Test a value like x = 2 in the original and your answer. Equivalent expressions always match.",
-      body: `<p>To check an \"equivalent expression\" answer, plug in a simple value like ${M("x = 2")} into both the original and your choice. If they give different numbers, they aren't equivalent. Avoid 0 and 1, which can make different expressions match by accident.</p>
+      body: `<p>To check an \"equivalent expression\" answer, plug in a simple value like ${M("x = 2")} into both the original and your choice. If they give different numbers, they aren't equivalent. Avoid 0 and 1, which make many expressions look alike, and if your two results match, try a second value: one match can be luck.</p>
 <p>In Desmos, graph the original and a choice; if they're equivalent, the two graphs lie exactly on top of each other.</p>`
     }
   ],

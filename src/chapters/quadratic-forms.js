@@ -113,7 +113,7 @@ module.exports = {
       exp: "The vertex is halfway between the zeros: (−4 + 10) / 2 = 3." },
     { lvl: "Medium", stem: `${M("p(x) = x² − 8x + 12")}. Which equivalent form shows the x-coordinates of the x-intercepts of the graph as constants?`, choices: [`${M("(x − 2)(x − 6)")}`, `${M("(x − 4)² − 4")}`, `${M("x(x − 8) + 12")}`, `${M("(x + 2)(x + 6)")}`], answer: 0,
       why: ["Factored form shows the zeros 2 and 6.", "This vertex form is equivalent but shows the vertex (4, −4).", "This is equivalent but shows neither the zeros nor the vertex.", "This gives x² + 8x + 12, a different function."] },
-    { lvl: "Hard", stem: `What is the maximum value of ${M("f(x) = −2x² + 16x − 9")}?`, num: 23,
+    { lvl: "Medium", stem: `What is the maximum value of ${M("f(x) = −2x² + 16x − 9")}?`, num: 23,
       exp: "x = −16 / (2 · −2) = 4. f(4) = −32 + 64 − 9 = 23." },
     { lvl: "Medium", stem: "The graph of a quadratic function passes through the points (−1, 7) and (5, 7). What is the x-coordinate of the vertex of the graph?", num: 2,
       exp: "Points at the same height are mirror images across the axis of symmetry, which is halfway between them: (−1 + 5) / 2 = 2." },

@@ -34,7 +34,7 @@ module.exports = {
     },
     {
       id: "add", title: "Adding and subtracting",
-      short: "Same signs: add and keep the sign. Different signs: subtract the sizes and take the sign of the bigger one.",
+      short: "Same signs: add and keep the sign. Different signs: subtract the sizes and take the sign of the number farther from 0.",
       body: `<ul><li><b>Same signs:</b> ${M("−5 + (−8) = −13")}. You owe 5, then owe 8 more.</li>
 <li><b>Different signs:</b> ${M("−5 + 8 = 3")}. Subtract the sizes (8 − 5) and keep the sign of the larger one (8 is positive).</li>
 <li><b>Subtracting:</b> turn it into adding the opposite. ${M("4 − 9 = 4 + (−9) = −5")} and ${M("4 − (−9) = 4 + 9 = 13")}.</li></ul>`,
@@ -102,8 +102,8 @@ module.exports = {
       exp: "2x − 5 = 9 gives x = 7. 2x − 5 = −9 gives x = −2. The sum is 7 + (−2) = 5." },
     { lvl: "Easy", stem: "At 6 a.m. the temperature was −7°F. By noon it was 12°F. By how many degrees did the temperature rise?", num: 19,
       exp: "The change is 12 − (−7) = 12 + 7 = 19 degrees." },
-    { lvl: "Medium", stem: `Which expression is equivalent to ${M("5 − (2x − 9)")}?`, choices: [`${M("14 − 2x")}`, `${M("−4 − 2x")}`, `${M("3x − 4")}`, `${M("−2x − 14")}`], answer: 0,
-      why: ["The minus flips both signs inside: 5 − 2x + 9 = 14 − 2x.", "This flips the sign of 2x but not of −9.", "This combines unlike terms.", "This makes both numbers negative."] },
+    { lvl: "Medium", stem: `Which expression is equivalent to ${M("5 − (2x − 9)")}?`, choices: [`${M("14 − 2x")}`, `${M("−4 − 2x")}`, `${M("14 + 2x")}`, `${M("−2x − 14")}`], answer: 0,
+      why: ["The minus flips both signs inside: 5 − 2x + 9 = 14 − 2x.", "This flips the sign of 2x but not of −9.", "This flips the sign of −9 but forgets to flip the sign of 2x.", "This makes both numbers negative."] },
     { lvl: "Medium", stem: "Which list shows the numbers in order from least to greatest?", choices: [`${M("−3/4, −1/2, −1/3, 1/4")}`, `${M("−1/3, −1/2, −3/4, 1/4")}`, `${M("1/4, −1/3, −1/2, −3/4")}`, `${M("−1/2, −3/4, −1/3, 1/4")}`], answer: 0,
       why: ["−0.75 < −0.5 < −0.33 < 0.25.", "This orders the negatives by size, not by value.", "This is greatest to least.", "−3/4 is less than −1/2, so it should come first."] }
   ],

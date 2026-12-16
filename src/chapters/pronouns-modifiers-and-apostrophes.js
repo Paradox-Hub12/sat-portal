@@ -95,19 +95,19 @@ module.exports = {
 <p>Work in two steps. <b>First, how many owners?</b> Read the sentence for clues: <i>several</i>, <i>all of the</i>, <i>each</i>. <b>Then add the ending:</b> 's for one owner or for a plural that doesn't end in s; just ' for a plural that already ends in s.</p>
 <p>Many SAT apostrophe questions have <b>two</b> nouns in the blank: <i>the ______ fur</i> might be <i>dog's</i> or <i>dogs'</i>, and a second noun might be plural with no apostrophe at all. Handle each noun separately: does it own something right after it? Only owners get an apostrophe.</p>`,
       worked: { title: "Worked example: two nouns in one blank",
-        stem: "The ______ nests were built high in the old oak. (Choices: robins' / robin's / robins / robins's, with \"several\" earlier in the text)",
+        stem: "Each spring, the ______ attract visitors from across the region. (Choices: gardens' tulips / garden's tulips' / gardens tulips' / garden's tulips, where the text is about one garden)",
         steps: [
-          ["How many owners?", "The text says several robins, so plural."],
-          ["Does it own something?", "Yes, the nests belong to the robins."],
-          ["Add the ending.", "Plural ending in s: add only '. robins'."],
-          ["Check the others.", "robin's is one robin; robins has no ownership; robins's isn't standard."]] }
+          ["Take the first noun.", "The text is about one garden, and the garden owns the tulips. One owner: garden's."],
+          ["Take the second noun.", "Do the tulips own anything right after them? No, the next word is attract. So tulips is a plain plural with no apostrophe."],
+          ["Put them together.", "garden's tulips."],
+          ["Check the others.", "gardens' means several gardens; garden's tulips' gives the tulips ownership of nothing; gardens tulips' drops the owner's apostrophe and adds one where nothing is owned."]] }
     },
     {
       id: "sat", title: "How the SAT makes it harder",
       short: "Long gaps between a pronoun and its noun, opening phrases with four plausible endings, and two nouns in one apostrophe blank.",
       body: `<p><b>Distance.</b> The noun a pronoun replaces may be a full sentence back. Trace it carefully, and cross out phrases that put a different noun closer.</p>
 <p><b>Modifier questions with full-clause choices.</b> All four choices are often grammatical sentences. Ignore which one sounds smoothest; only check which noun comes right after the comma.</p>
-<p><b>Singular \"they\".</b> When a sentence refers to one person whose gender isn't given, <i>they</i> is accepted in modern usage. The SAT avoids building questions around it, so don't overthink it.</p>
+<p><b>Singular \"they\".</b> When a sentence refers to one person whose gender isn't given, <i>they</i> is accepted in modern usage. You're unlikely to be tested on it, so don't overthink it.</p>
 <p><b>Timing.</b> Pronoun and apostrophe questions take 20 to 30 seconds once you know the two-step habit. Modifier questions take a little longer because the choices are long.</p>`
     }
   ],

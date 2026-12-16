@@ -73,7 +73,7 @@ module.exports = {
   checks: [
     { ...C("Neither the coach nor the players ___ expected the storm to cancel the championship game."),
       choices: ["had", "has", "was", "is"], answer: 0,
-      why: ["With \"neither ... nor,\" the verb agrees with the nearer subject, \"players,\" which is plural. \"Had expected\" also fits the past event.", "\"Has\" is singular, but the nearer subject is plural.", "\"Was\" is singular.", "\"Is\" is singular and present."] },
+      why: ["With \"neither ... nor,\" the verb agrees with the nearer subject, plural \"players,\" so the singular forms fail. \"Had\" works with either number and fits the past event.", "\"Has\" is singular, but the nearer subject is plural.", "\"Was\" is singular.", "\"Is\" is singular and present."] },
     { ...C("The museum's new wing, which opened in 2019, ___ more than two hundred sculptures from around the world."),
       choices: ["houses", "house", "are housing", "have housed"], answer: 0,
       why: ["The subject is \"wing,\" which is singular, and it still holds the sculptures now.", "\"House\" is the plural verb form.", "\"Are\" is plural.", "\"Have\" is plural."] },

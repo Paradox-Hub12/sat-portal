@@ -38,7 +38,7 @@ module.exports = {
       short: "Legs squared add to the hypotenuse squared. When you know the hypotenuse, subtract.",
       body: `<p>The theorem says ${M("a² + b² = c²")}. Picture a square built on each side of the triangle: the two smaller squares, together, have exactly the area of the big square on the hypotenuse.</p>
 <p>Legs 9 and 40: ${M("81 + 1600 = 1681")}, so the hypotenuse is 41. A leg of 11 with hypotenuse 61: ${M("61² − 11² = 3721 − 121 = 3600")}, so the other leg is 60.</p>
-<p><b>Triples worth knowing.</b> Some right triangles have whole-number sides: 3-4-5, 5-12-13, 8-15-17 and 7-24-25 are the common ones. Any multiple works too: 6-8-10, 15-20-25, 10-24-26. If two sides of a right triangle are 16 and 30, notice it is 2 × (8-15-17), and the hypotenuse is 34 with no squaring at all.</p>
+<p><b>Triples worth knowing.</b> Some right triangles have whole-number sides: 3-4-5, 5-12-13, 8-15-17 and 7-24-25 are the common ones. Any multiple works too: 6-8-10, 15-20-25, 10-24-26. If the two legs of a right triangle are 16 and 30, notice it is 2 × (8-15-17), and the hypotenuse is 34 with no squaring at all.</p>
 <p><b>It works backward.</b> If ${M("a² + b² = c²")} for the three sides, the triangle has a right angle. If ${M("a² + b²")} is bigger than ${M("c²")}, the largest angle is acute; if smaller, it is obtuse.</p>`,
       trap: { title: "Trap: adding when you should subtract", html: `<p>If the hypotenuse is given, the missing side is a leg: ${M("b² = c² − a²")}. <span class="ch-no">Wrong:</span> ${M("11² + 61²")}, which gives a side longer than the hypotenuse.</p>` }
     },
@@ -61,20 +61,20 @@ module.exports = {
             ["Long leg = short leg × √3", "So short leg = 12 / √3."],
             ["12 / √3 = 12√3 / 3 = 4√3", "Short leg 4√3."],
             ["Hypotenuse = 2 × 4√3 = 8√3", "Always go through the short leg."]] }
-        ] }
-    },
-    {
-      id: "distance", title: "Distance in the coordinate plane",
-      short: "Draw the right triangle: horizontal gap and vertical gap are the legs.",
-      body: `<p>Any two points on a grid can be joined by a slanted segment. Drop straight down from one and straight across from the other, and you get a right triangle whose legs are the horizontal gap and the vertical gap. The distance is the hypotenuse.</p>
-<p>From ${M("(1, −3)")} to ${M("(6, 9)")}: the gaps are ${M("6 − 1 = 5")} and ${M("9 − (−3) = 12")}, so the distance is ${M("√(25 + 144) = 13")}. Watch the signs when a coordinate is negative; the gap is always the bigger value minus the smaller one.</p>
-<p>The same idea finds the diagonal of a box. A box 2 by 3 by 6 has a floor diagonal of ${M("√(4 + 9) = √13")}, and the space diagonal from one corner to the far opposite corner is ${M("√(13 + 36) = 7")}. In one step: ${M("√(l² + w² + h²)")}.</p>`,
+        ] },
       worked: { title: "Worked example: equilateral triangle area",
         stem: "An equilateral triangle has sides of length 10. What is its area?",
         steps: [
           ["Drop the height.", "It splits the base into 5 and 5 and makes two 30-60-90 triangles."],
           ["Height.", "The short leg is 5, so the height (long leg) is 5√3."],
           ["Area.", "½ × 10 × 5√3 = 25√3."]] }
+    },
+    {
+      id: "distance", title: "Distance in the coordinate plane",
+      short: "Draw the right triangle: horizontal gap and vertical gap are the legs.",
+      body: `<p>Any two points on a grid can be joined by a slanted segment. Drop straight down from one and straight across from the other, and you get a right triangle whose legs are the horizontal gap and the vertical gap. The distance is the hypotenuse.</p>
+<p>From ${M("(1, −3)")} to ${M("(6, 9)")}: the gaps are ${M("6 − 1 = 5")} and ${M("9 − (−3) = 12")}, so the distance is ${M("√(25 + 144) = 13")}. Watch the signs when a coordinate is negative; the gap is always the bigger value minus the smaller one.</p>
+<p>The same idea finds the diagonal of a box. A box 2 by 3 by 6 has a floor diagonal of ${M("√(4 + 9) = √13")}, and the space diagonal from one corner to the far opposite corner is ${M("√(13 + 36) = 7")}. In one step: ${M("√(l² + w² + h²)")}.</p>`
     },
     {
       id: "sat", title: "How the SAT makes it harder",

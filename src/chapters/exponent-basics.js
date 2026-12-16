@@ -29,6 +29,20 @@ module.exports = {
 <li>${M("(2x)³ = 2³x³ = 8x³")}: the exponent applies to every factor inside the parentheses.</li></ul>`
     },
     {
+      id: "rules", title: "All the rules in one place",
+      short: "Multiply: add exponents. Divide: subtract. Power of a power: multiply. Each one only works with the same base.",
+      body: `<div class="ch-wrap"><table class="ch-data"><thead><tr><th>Rule</th><th>Pattern</th><th>Example</th></tr></thead><tbody>
+<tr><td>Multiply, same base</td><td>${M("xᵃ · xᵇ = xᵃ⁺ᵇ")}</td><td>${M("y² · y⁵ = y⁷")}</td></tr>
+<tr><td>Divide, same base</td><td>${M("xᵃ / xᵇ = xᵃ⁻ᵇ")}</td><td>${M("y⁹ / y⁴ = y⁵")}</td></tr>
+<tr><td>Power of a power</td><td>${M("(xᵃ)ᵇ = xᵃᵇ")}</td><td>${M("(y⁴)³ = y¹²")}</td></tr>
+<tr><td>Power of a product</td><td>${M("(xy)ᵃ = xᵃyᵃ")}</td><td>${M("(5y)² = 25y²")}</td></tr>
+<tr><td>Zero</td><td>${M("x⁰ = 1")}</td><td>${M("(7y)⁰ = 1")}</td></tr>
+<tr><td>Negative</td><td>${M("x⁻ᵃ = 1/xᵃ")}</td><td>${M("y⁻³ = 1/y³")}</td></tr>
+<tr><td>Fraction</td><td>${M("x^(1/n) = ⁿ√x")}</td><td>${M("8^(1/3) = 2")}</td></tr></tbody></table></div>
+<p>Every rule needs the <b>same base</b>. ${M("2³ · 3²")} can't be combined into one power; you just work it out: ${M("8 · 9 = 72")}.</p>
+<p>The bases can also be written to match. ${M("4 = 2²")} and ${M("8 = 2³")}, so ${M("4³ · 8 = 2⁶ · 2³ = 2⁹")}. Spotting that 4, 8, 16 and 32 are all powers of 2 (and 9, 27, 81 powers of 3) unlocks many SAT questions.</p>`
+    },
+    {
       id: "zero-negative", title: "Zero and negative exponents",
       short: "Anything (except 0) to the power 0 is 1. A negative exponent means take the reciprocal.",
       body: `<p>Follow the pattern down: ${M("2³ = 8, 2² = 4, 2¹ = 2")}. Each step divides by 2, so ${M("2⁰ = 1")} and ${M("2⁻¹ = 1/2")}, ${M("2⁻² = 1/4")}.</p>
@@ -44,35 +58,8 @@ module.exports = {
           { name: "Negative", steps: [
             ["2⁻³ × 2⁵", "Same base, so add the exponents: −3 + 5."],
             ["2²", "The negative exponent didn't need its own step."],
-            ["4", "Check: 1/8 × 32 = 4 ✓"]] },
-          { name: "Square root", steps: [
-            ["√72", "Look for the biggest perfect square that divides 72."],
-            ["√(36 · 2)", "36 is a perfect square."],
-            ["√36 · √2", "The root of a product is the product of the roots."],
-            ["6√2", "Simplified radical form."]] }
+            ["4", "Check: 1/8 × 32 = 4 ✓"]] }
         ] }
-    },
-    {
-      id: "roots", title: "Square roots",
-      short: "√x undoes squaring. Simplify a root by pulling out perfect squares.",
-      body: `<p>${M("√49 = 7")} because ${M("7² = 49")}. Learn the perfect squares up to ${M("15² = 225")}: they make roots quick.</p>
-<p>A root is also an exponent: ${M("√x = x^(1/2)")}. So ${M("√x · √x = x")}.</p>
-<p>${M("√(a · b) = √a · √b")}, but ${M("√(a + b)")} is <b>not</b> ${M("√a + √b")}: ${M("√(9 + 16) = √25 = 5")}, not 3 + 4 = 7.</p>`,
-      trap: { title: "Trap: adding exponents when you add", html: `<p>The exponent rules are for multiplying and dividing. ${M("x² + x³")} can't be combined, and ${M("2³ + 2³ = 2 · 2³ = 2⁴")}, not ${M("2⁶")}.</p>` }
-    },
-    {
-      id: "rules", title: "All the rules in one place",
-      short: "Multiply: add exponents. Divide: subtract. Power of a power: multiply. Each one only works with the same base.",
-      body: `<div class="ch-wrap"><table class="ch-data"><thead><tr><th>Rule</th><th>Pattern</th><th>Example</th></tr></thead><tbody>
-<tr><td>Multiply, same base</td><td>${M("xᵃ · xᵇ = xᵃ⁺ᵇ")}</td><td>${M("y² · y⁵ = y⁷")}</td></tr>
-<tr><td>Divide, same base</td><td>${M("xᵃ / xᵇ = xᵃ⁻ᵇ")}</td><td>${M("y⁹ / y⁴ = y⁵")}</td></tr>
-<tr><td>Power of a power</td><td>${M("(xᵃ)ᵇ = xᵃᵇ")}</td><td>${M("(y⁴)³ = y¹²")}</td></tr>
-<tr><td>Power of a product</td><td>${M("(xy)ᵃ = xᵃyᵃ")}</td><td>${M("(5y)² = 25y²")}</td></tr>
-<tr><td>Zero</td><td>${M("x⁰ = 1")}</td><td>${M("(7y)⁰ = 1")}</td></tr>
-<tr><td>Negative</td><td>${M("x⁻ᵃ = 1/xᵃ")}</td><td>${M("y⁻³ = 1/y³")}</td></tr>
-<tr><td>Fraction</td><td>${M("x^(1/n) = ⁿ√x")}</td><td>${M("8^(1/3) = 2")}</td></tr></tbody></table></div>
-<p>Every rule needs the <b>same base</b>. ${M("2³ · 3²")} can't be combined into one power; you just work it out: ${M("8 · 9 = 72")}.</p>
-<p>The bases can also be written to match. ${M("4 = 2²")} and ${M("8 = 2³")}, so ${M("4³ · 8 = 2⁶ · 2³ = 2⁹")}. Spotting that 4, 8, 16 and 32 are all powers of 2 (and 9, 27, 81 powers of 3) unlocks many SAT questions.</p>`
     },
     {
       id: "negative-base", title: "Negative bases and parentheses",
@@ -80,6 +67,23 @@ module.exports = {
       body: `<p>${M("(−3)²")} means ${M("(−3)(−3) = 9")}. But ${M("−3²")} means \"the negative of 3²\", which is ${M("−9")}. The exponent only touches what it is right next to.</p>
 <p>A negative base to an <b>even</b> power is positive; to an <b>odd</b> power it stays negative: ${M("(−2)⁴ = 16")} and ${M("(−2)³ = −8")}.</p>
 <p>This matters most when you substitute. If ${M("x = −4")}, then ${M("x² = (−4)² = 16")}. Always put a substituted negative in parentheses before you square it.</p>`
+    },
+    {
+      id: "roots", title: "Square roots",
+      short: "√x undoes squaring. Simplify a root by pulling out perfect squares.",
+      body: `<p>${M("√49 = 7")} because ${M("7² = 49")}. Learn the perfect squares up to ${M("15² = 225")}: they make roots quick.</p>
+<p>A root is also an exponent: ${M("√x = x^(1/2)")}. So ${M("√x · √x = x")}.</p>
+<p>${M("√(a · b) = √a · √b")}, but ${M("√(a + b)")} is <b>not</b> ${M("√a + √b")}: ${M("√(9 + 16) = √25 = 5")}, not 3 + 4 = 7.</p>`,
+      trap: { title: "Trap: adding exponents when you add", html: `<p>The exponent rules are for multiplying and dividing. ${M("x² + x³")} can't be combined, and ${M("2³ + 2³ = 2 · 2³ = 2⁴")}, not ${M("2⁶")}.</p>` },
+      lab: { type: "steps", title: "Simplify a square root",
+        intro: "Step through it.",
+        sets: [
+          { name: "Square root", steps: [
+            ["√72", "Look for the biggest perfect square that divides 72."],
+            ["√(36 · 2)", "36 is a perfect square."],
+            ["√36 · √2", "The root of a product is the product of the roots."],
+            ["6√2", "Simplified radical form."]] }
+        ] }
     },
     {
       id: "fractional", title: "Fractional exponents",
@@ -104,7 +108,7 @@ module.exports = {
       id: "timing", title: "Timing and Desmos",
       short: "Test a number to check a rewrite. Desmos handles big powers instantly.",
       body: `<p>Not sure two expressions are equivalent? Pick ${M("x = 2")} and evaluate both. If they give different values, they are not equivalent. If they match, try one more number to be safe.</p>
-<p>In Desmos, type the caret for an exponent: ${M("2^10")} gives 1024. For a fractional exponent, put the fraction in parentheses: ${M("27^(2/3)")}. Without them, Desmos reads ${M("27²/3")} and gives 243.</p>
+<p>In Desmos, type the caret for an exponent: ${M("2^10")} gives 1024. For a fractional exponent, put the fraction in parentheses: ${M("27^(2/3)")}. Watch where the cursor is: everything you type while it sits in the exponent becomes part of the power, so press the right arrow to leave the exponent before typing more.</p>
 <p>Learn the small powers by heart (powers of 2 up to 2¹⁰, powers of 3 up to 3⁵, and squares up to 15²). Recognising them is faster than any calculator.</p>`
     }
   ],

@@ -62,7 +62,7 @@ module.exports = {
 <ul><li><b>Positive:</b> two real solutions. The parabola crosses the x-axis twice.</li>
 <li><b>Zero:</b> one real solution (a repeated root). The vertex sits on the x-axis.</li>
 <li><b>Negative:</b> no real solutions. The parabola is entirely above or below the x-axis.</li></ul>
-<p>If the discriminant is a perfect square (like 49 or 100), the solutions are rational, which also means the quadratic factors nicely.</p>
+<p>If the discriminant is a perfect square (like 49 or 100), the solutions are rational, which also means the quadratic factors nicely (when a, b and c are integers).</p>
 <p>The same test counts where a line meets a parabola: set them equal, move everything to one side, and check the discriminant.</p>`
     },
     {

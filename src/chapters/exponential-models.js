@@ -57,20 +57,20 @@ module.exports = {
             ["48/64 = 36/48 = 27/36 = 0.75", "Same ratio each step: exponential."],
             ["y = 64(0.75)ˣ", "A 25% decrease each step."]] }
         ] },
-      trap: { title: "Trap: the rate is not the factor", html: `<p>A 15% decrease is ${M("× 0.85")}. <span class="ch-no">Wrong:</span> ${M("24,000(0.15)ᵗ")}, which would keep only 15% each year.</p>` }
-    },
-    {
-      id: "rewrite", title: "Changing the time unit",
-      short: "Rewrite the exponent to show the rate per month, per half-year or per decade.",
-      body: `<p>The SAT sometimes asks for an equivalent model that shows a different period. ${M("50(1.69)ᵗ")} per year equals ${M("50(1.3)²ᵗ")}, because ${M("1.3² = 1.69")}. That form shows 30% growth every half-year.</p>
-<p>Similarly, ${M("a(1.08)ᵗ")} per year is ${M("a(1.08^(1/12))^(12t)")} per month: about 0.64% a month, not 8/12 %.</p>
-<p>Going the other way, if a model is written per month as ${M("a(1.01)^(12t)")} with ${M("t")} in years, the yearly factor is ${M("1.01¹² ≈ 1.127")}, about 12.7% a year. The exponent rules from earlier make every one of these rewrites possible.</p>`,
+      trap: { title: "Trap: the rate is not the factor", html: `<p>A 15% decrease is ${M("× 0.85")}. <span class="ch-no">Wrong:</span> ${M("24,000(0.15)ᵗ")}, which would keep only 15% each year.</p>` },
       worked: { title: "Worked example: doubling",
         stem: "A culture starts with 200 bacteria and doubles every 5 hours. How many bacteria are there after 20 hours?",
         steps: [
           ["Write the model.", `${M("N = 200 · 2^(t/5)")}.`],
           ["Count doubling periods.", "20/5 = 4."],
           ["Compute.", `${M("200 · 2⁴ = 200 · 16 = 3,200")}.`]] }
+    },
+    {
+      id: "rewrite", title: "Changing the time unit",
+      short: "Rewrite the exponent to show the rate per month, per half-year or per decade.",
+      body: `<p>The SAT sometimes asks for an equivalent model that shows a different period. ${M("50(1.69)ᵗ")} per year equals ${M("50(1.3)²ᵗ")}, because ${M("1.3² = 1.69")}. That form shows 30% growth every half-year.</p>
+<p>Similarly, ${M("a(1.08)ᵗ")} per year is ${M("a(1.08^(1/12))^(12t)")} per month: about 0.64% a month, not 8/12 %.</p>
+<p>Going the other way, if a model is written per month as ${M("a(1.01)^(12t)")} with ${M("t")} in years, the yearly factor is ${M("1.01¹² ≈ 1.127")}, about 12.7% a year. The exponent rules from earlier make every one of these rewrites possible.</p>`
     },
     {
       id: "sat", title: "How the SAT makes it harder",

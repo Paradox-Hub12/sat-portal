@@ -8,7 +8,7 @@ const CLUES = `<div class="ch-wrap"><table class="ch-data"><thead><tr><th scope=
 <tr><th scope="row">Contrast</th><td style="text-align:left">although, but, however, despite, rather than</td><td style="text-align:left">The blank means the opposite of the other idea.</td></tr>
 <tr><th scope="row">Cause / result</th><td style="text-align:left">so … that, because, as a result, therefore</td><td style="text-align:left">The blank must explain or lead to the result.</td></tr>
 <tr><th scope="row">Example</th><td style="text-align:left">for example, such as, including</td><td style="text-align:left">The examples show what the word means.</td></tr>
-<tr><th scope="row">Pairing</th><td style="text-align:left">and, both … and, as well as</td><td style="text-align:left">The blank is similar in tone to its partner.</td></tr>
+<tr><th scope="row">Pairing</th><td style="text-align:left">and, both … and, as well as</td><td style="text-align:left">The blank sits alongside its partner; look for a second clue to pin it down.</td></tr>
 </tbody></table></div>`;
 
 module.exports = {
@@ -106,7 +106,7 @@ module.exports = {
       why: ["Doing more with less weight is efficient.", "Nothing describes decoration.", "Nothing suggests it won't last.", "Nothing mentions disagreement."] },
     { lvl: "Easy", passage: "<p>The documentary presents the arguments of both sides in the long dispute over the dam without ever taking a position of its own; throughout, its tone remains carefully ______.</p>", stem: WQ, choices: ["neutral", "hostile", "nostalgic", "urgent"], answer: 0,
       why: ["Taking no side is neutral.", "Hostile would take a side against something.", "Nothing looks back fondly on the past.", "Nothing suggests pressing alarm."] },
-    { lvl: "Medium", passage: "<p>Critics disagreed sharply about the historian's writing style, which some found dry. Nearly all of them agreed, however, that her central argument was sound: the court records she had gathered supported each of her claims.</p>", stem: "As used in the text, what does the word \"sound\" most nearly mean?", choices: ["valid", "noisy", "healthy", "deep"], answer: 0,
+    { lvl: "Easy", passage: "<p>Critics disagreed sharply about the historian's writing style, which some found dry. Nearly all of them agreed, however, that her central argument was sound: the court records she had gathered supported each of her claims.</p>", stem: "As used in the text, what does the word \"sound\" most nearly mean?", choices: ["valid", "noisy", "healthy", "deep"], answer: 0,
       why: ["The evidence supports the claims, so the argument is valid.", "That's sound as in noise, which doesn't fit an argument.", "That's sound as in a sound body.", "That's sound as in a deep sleep."] },
     { lvl: "Medium", passage: "<p>Early reviews of the play were ______, praising the cast's energetic performances while faulting the script's slow, repetitive second act.</p>", stem: WQ, choices: ["mixed", "glowing", "scathing", "brief"], answer: 0,
       why: ["Praise plus criticism makes the reviews mixed.", "Glowing reviews wouldn't fault the script.", "Scathing reviews wouldn't praise the cast.", "Nothing describes the reviews' length."] },

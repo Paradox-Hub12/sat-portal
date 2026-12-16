@@ -7,7 +7,7 @@ module.exports = {
   unit: "Math · Basics · Chapter 7",
   minutes: 14,
   next: ["sentence-building-blocks", "Subjects, verbs and sentence parts"],
-  intro: "About a third of SAT Math is written in words. The math inside is usually simple; the skill is translating the sentence into an equation without flipping anything around. This chapter gives you a phrase dictionary, a five-step method, the common problem types (rates, totals, two unknowns), and the reading habits that stop you answering the wrong question.",
+  intro: "About a third of SAT Math is written in words. The math inside is usually simple; the skill is translating the sentence into an equation without flipping anything around. This chapter gives you a phrase dictionary, a four-step method, the common problem types (rates, totals, two unknowns), and the reading habits that stop you answering the wrong question.",
   inShort: [
     "Name the unknown with a letter and write down what it stands for.",
     "\"Is\" and \"total\" mean =. \"Per\" and \"each\" mean multiply. \"Less than\" flips the order.",
@@ -19,6 +19,13 @@ module.exports = {
     { big: "start + rate × n", t: "Linear model", d: "A one-time amount plus an amount that repeats." }
   ],
   sections: [
+    {
+      id: "why", title: "Why word problems feel hard",
+      short: "The difficulty is in the reading, not the math. Slow down on the sentence and the algebra is usually one or two steps.",
+      body: `<p>Most students who miss word problems can solve the equation perfectly well. They miss because they wrote the wrong equation, or because they answered a different question from the one asked.</p>
+<p>So the skill splits into three parts: <b>reading</b> (what is unknown, what is given, what is asked), <b>translating</b> (turning phrases into symbols), and <b>checking</b> (does the answer make sense in the story?). The algebra in the middle is the same algebra you already know.</p>
+<p>A useful habit: before writing anything, say in plain words what you are looking for. \"I need the number of hours.\" That one sentence stops a lot of mistakes.</p>`
+    },
     {
       id: "dictionary", title: "The translation dictionary",
       short: "Most word problems are built from a short list of phrases.",
@@ -53,13 +60,7 @@ module.exports = {
             ["Maya = 2L + 4", "Twice Leo's age, then 4 more."],
             ["L + (2L + 4) = 31", "Their ages add to 31."],
             ["3L + 4 = 31, so L = 9", "Leo is 9 and Maya is 22. Check: 9 + 22 = 31 ✓"]] }
-        ] }
-    },
-    {
-      id: "models", title: "Starting value plus rate",
-      short: "In y = mx + b form, b is what you pay or have at the start and m is the change per unit.",
-      body: `<p>A huge share of SAT word problems are linear: something starts at a value and changes by the same amount each time. A bike rental that costs $12 plus $4 per hour is ${M("C = 12 + 4h")}. A 500-liter tank that drains 15 liters a minute holds ${M("500 − 15m")} liters after m minutes.</p>
-<p>When a question asks \"what does 4 represent?\", the answer is a rate (per hour). When it asks about 12, it is a starting or fixed amount.</p>`,
+        ] },
       worked: { title: "Worked example: consecutive numbers",
         stem: "The sum of three consecutive integers is 72. What is the largest of the three?",
         steps: [
@@ -69,11 +70,17 @@ module.exports = {
           ["Answer the question.", "The integers are 23, 24, 25. The largest is 25, not n."]] }
     },
     {
-      id: "why", title: "Why word problems feel hard",
-      short: "The difficulty is in the reading, not the math. Slow down on the sentence and the algebra is usually one or two steps.",
-      body: `<p>Most students who miss word problems can solve the equation perfectly well. They miss because they wrote the wrong equation, or because they answered a different question from the one asked.</p>
-<p>So the skill splits into three parts: <b>reading</b> (what is unknown, what is given, what is asked), <b>translating</b> (turning phrases into symbols), and <b>checking</b> (does the answer make sense in the story?). The algebra in the middle is the same algebra you already know.</p>
-<p>A useful habit: before writing anything, say in plain words what you are looking for. \"I need the number of hours.\" That one sentence stops a lot of mistakes.</p>`
+      id: "models", title: "Starting value plus rate",
+      short: "In y = mx + b form, b is what you pay or have at the start and m is the change per unit.",
+      body: `<p>A huge share of SAT word problems are linear: something starts at a value and changes by the same amount each time. A bike rental that costs $12 plus $4 per hour is ${M("C = 12 + 4h")}. A 500-liter tank that drains 15 liters a minute holds ${M("500 − 15m")} liters after m minutes.</p>
+<p>When a question asks \"what does 4 represent?\", the answer is a rate (per hour). When it asks about 12, it is a starting or fixed amount.</p>`,
+      worked: { title: "Worked example: start plus rate",
+        stem: "A plant is 6 cm tall when it is repotted and grows 1.5 cm each week. Which equation gives its height h, in cm, after w weeks, and how tall is it after 10 weeks?",
+        steps: [
+          ["Find the start.", "At repotting (w = 0) it is 6 cm. That is the fixed part."],
+          ["Find the rate.", "It adds 1.5 cm for every week, so the rate is 1.5 per week, multiplied by w."],
+          ["Write the model.", `${M("h = 6 + 1.5w")}.`],
+          ["Use it.", `After 10 weeks: ${M("6 + 1.5(10) = 21")} cm. In context, 1.5 is the growth per week and 6 is the height at repotting.`]] }
     },
     {
       id: "totals", title: "Totals with two kinds of things",
@@ -83,7 +90,7 @@ module.exports = {
 <p>Let s = scones. Then the muffins are ${M("40 − s")}, since together they make 40.</p>
 <p>Value: ${M("5s + 3(40 − s) = 164")}, so ${M("5s + 120 − 3s = 164")}, ${M("2s = 44")}, ${M("s = 22")}.</p>
 <p>Check: 22 scones ($110) and 18 muffins ($54) make $164. ✓</p></div>
-<p>You could also write a system: ${M("t + s = 40")} and ${M("3t + 5s = 164")}. Both routes give the same answer; writing the second amount as \"total minus x\" just saves a step.</p>`
+<p>You could also write a system with m for muffins: ${M("m + s = 40")} and ${M("3m + 5s = 164")}. Both routes give the same answer; writing the second amount as \"total minus x\" just saves a step.</p>`
     },
     {
       id: "rates", title: "Rates, units and per",

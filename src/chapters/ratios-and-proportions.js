@@ -41,15 +41,7 @@ module.exports = {
           { name: "Parts", steps: [
             ["Boys : girls = 3 : 5, 32 students", "Total parts: 3 + 5 = 8."],
             ["32 ÷ 8 = 4 per part", "One part is 4 students."],
-            ["12 boys, 20 girls", "3 × 4 and 5 × 4. Check: 12 + 20 = 32 ✓"]] },
-          { name: "Proportion", steps: [
-            ["4/7 = x/63", "Cross-multiply."],
-            ["7x = 252", "4 × 63 = 252."],
-            ["x = 36", "Or notice 63 = 7 × 9, so x = 4 × 9."]] },
-          { name: "Map scale", steps: [
-            ["1 cm on a map = 2.5 km. Two towns are 7.2 cm apart.", "Set up map / real with the same units in the same places."],
-            ["1/2.5 = 7.2/d", "cm over km on both sides."],
-            ["d = 18 km", "7.2 × 2.5 = 18."]] }
+            ["12 boys, 20 girls", "3 × 4 and 5 × 4. Check: 12 + 20 = 32 ✓"]] }
         ] }
     },
     {
@@ -59,7 +51,19 @@ module.exports = {
 <p>If 3 liters of blue paint mix with 2 liters of yellow, then for 4.5 liters of blue: ${M("3/2 = 4.5/y")}, so ${M("3y = 9")} and y = 3 liters of yellow. Before cross-multiplying, check that the units line up: blue over yellow on both sides.</p>
 <p><b>Three ways to solve.</b> Cross-multiplying always works. A <b>scale factor</b> is often faster: in ${M("4/7 = x/63")}, 63 is 7 × 9, so x is 4 × 9. A <b>unit rate</b> is best for real-world amounts: if 6 notebooks cost $15, one costs $2.50, so 14 cost $35.</p>
 <p>When two quantities are always in the same ratio, they are <b>proportional</b>: ${M("y = kx")} for a constant ${M("k")}. Doubling one doubles the other, and the graph is a straight line through the origin.</p>`,
-      trap: { title: "Trap: mixing part and whole", html: `<p>If juice and water are mixed 2 : 3, juice is ${M("2/5")} of the drink, not ${M("2/3")}. Use part : part or part : whole consistently.</p>` }
+      trap: { title: "Trap: mixing part and whole", html: `<p>If juice and water are mixed 2 : 3, juice is ${M("2/5")} of the drink, not ${M("2/3")}. Use part : part or part : whole consistently.</p>` },
+      lab: { type: "steps", title: "Proportion walkthrough",
+        intro: "Step through each one.",
+        sets: [
+          { name: "Proportion", steps: [
+            ["4/7 = x/63", "Cross-multiply."],
+            ["7x = 252", "4 × 63 = 252."],
+            ["x = 36", "Or notice 63 = 7 × 9, so x = 4 × 9."]] },
+          { name: "Map scale", steps: [
+            ["1 cm on a map = 2.5 km. Two towns are 7.2 cm apart.", "Set up map / real with the same units in the same places."],
+            ["1/2.5 = 7.2/d", "cm over km on both sides."],
+            ["d = 18 km", "7.2 × 2.5 = 18."]] }
+        ] }
     },
     {
       id: "changing", title: "Ratios that change",
@@ -84,7 +88,7 @@ module.exports = {
     {
       id: "sat", title: "How the SAT makes it harder",
       short: "Part versus whole, units that don't match, and ratios of ratios.",
-      body: `<ul><li><b>Part : part versus part : whole.</b> \"The ratio of red to blue is 2 : 7\" versus \"2 out of every 7 are red\". The second means red : blue = 2 : 5.</li>
+      body: `<ul><li><b>Part : part versus part : whole.</b> \"The ratio of red to blue is 2 : 7\" versus \"2 out of every 7 are red\". The second means red : blue = 2 : 5 (if every item is red or blue).</li>
 <li><b>Mismatched units.</b> A recipe in cups and a question in tablespoons, or a scale in centimeters and a distance in meters. Convert so each position in the proportion has one unit.</li>
 <li><b>The answer is a different part.</b> You find one part, but the question asks for the total, or the difference between two parts.</li>
 <li><b>Ratio in a table.</b> Two-way tables hide ratios: \"what is the ratio of students who chose art to students who chose music among seniors only?\" Read only the row asked about.</li>

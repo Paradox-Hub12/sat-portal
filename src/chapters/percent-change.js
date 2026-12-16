@@ -94,7 +94,7 @@ module.exports = {
           ["Write the multipliers.", "Discount keeps 70%: × 0.7. Tax adds 8%: × 1.08."],
           ["Build the equation.", `${M("original × 0.7 × 1.08 = 75.60")}, so ${M("original × 0.756 = 75.60")}.`],
           ["Divide.", "75.60 ÷ 0.756 = $100."],
-          ["Check.", "$100 → $70 after the discount → $75.60 after tax ✓. Subtracting 30% and adding 8% of $75.60 would give a wrong answer."]] }
+          ["Check.", "$100 → $70 after the discount → $75.60 after tax ✓. Working forward from $75.60 instead (taking off 8%, then adding 30%) gives about $90.39, not $100."]] }
     },
     {
       id: "timing", title: "Timing and checks",

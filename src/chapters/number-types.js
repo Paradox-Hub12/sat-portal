@@ -28,7 +28,20 @@ module.exports = {
 <li><b>Rational numbers:</b> anything you can write as one integer over another (not over 0). That includes ${M("3/4")}, ${M("−5")} (which is ${M("−5/1")}), ${M("0.25")} and repeating decimals like ${M("0.333…")}.</li>
 <li><b>Irrational numbers:</b> decimals that never end and never repeat, such as ${M("π")} and ${M("√2")}. The square root of any whole number that isn't a perfect square is irrational.</li></ul>
 <p>A quick test for square roots: ${M("√49 = 7")} is rational because 49 is a perfect square. ${M("√50")} is irrational because 50 isn't.</p>`,
-      trap: { title: "Trap: \"looks like a fraction\" isn't the test", html: `<p>${M("√9 / 2")} looks messy but equals ${M("3/2")}, which is rational. ${M("π/1")} looks like a fraction but π isn't an integer, so it is irrational. Simplify first, then decide.</p>` }
+      trap: { title: "Trap: \"looks like a fraction\" isn't the test", html: `<p>${M("√9 / 2")} looks messy but equals ${M("3/2")}, which is rational. ${M("π/1")} looks like a fraction, but π itself is irrational, and dividing by 1 doesn't change that. Simplify first, then decide.</p>` }
+    },
+    {
+      id: "divide", title: "Divisibility shortcuts",
+      short: "Quick tests tell you whether a number divides evenly, without long division.",
+      body: `<p>These tests check whether one number is a factor of another in seconds:</p>
+<ul><li><b>2:</b> the last digit is even (0, 2, 4, 6, 8).</li>
+<li><b>3:</b> the digits add to a multiple of 3. For 4,281: ${M("4 + 2 + 8 + 1 = 15")}, so yes.</li>
+<li><b>4:</b> the last two digits form a multiple of 4. 3,716 ends in 16, so yes.</li>
+<li><b>5:</b> the last digit is 0 or 5.</li>
+<li><b>6:</b> it passes the tests for both 2 and 3.</li>
+<li><b>9:</b> the digits add to a multiple of 9.</li>
+<li><b>10:</b> the last digit is 0.</li></ul>
+<p>These help with prime checks, simplifying fractions and remainder questions. They also help in reverse: if a question says a number is divisible by 6, you know it's even and a multiple of 3.</p>`
     },
     {
       id: "even-odd-prime", title: "Even, odd and prime",
@@ -66,19 +79,6 @@ module.exports = {
           ["Break into primes.", `${M("6 = 2 · 3")} and ${M("8 = 2³")}.`],
           ["Take every prime at its highest power.", `${M("2³ · 3 = 24")}.`],
           ["Answer.", "24 seconds. (48 also works, but it isn't the next time. 6 × 8 = 48 is the usual slip.)"]] }
-    },
-    {
-      id: "divide", title: "Divisibility shortcuts",
-      short: "Quick tests tell you whether a number divides evenly, without long division.",
-      body: `<p>These tests check whether one number is a factor of another in seconds:</p>
-<ul><li><b>2:</b> the last digit is even (0, 2, 4, 6, 8).</li>
-<li><b>3:</b> the digits add to a multiple of 3. For 4,281: ${M("4 + 2 + 8 + 1 = 15")}, so yes.</li>
-<li><b>4:</b> the last two digits form a multiple of 4. 3,716 ends in 16, so yes.</li>
-<li><b>5:</b> the last digit is 0 or 5.</li>
-<li><b>6:</b> it passes the tests for both 2 and 3.</li>
-<li><b>9:</b> the digits add to a multiple of 9.</li>
-<li><b>10:</b> the last digit is 0.</li></ul>
-<p>These help with prime checks, simplifying fractions and remainder questions. They also help in reverse: if a question says a number is divisible by 6, you know it's even and a multiple of 3.</p>`
     },
     {
       id: "sat", title: "How these words set limits on the SAT",

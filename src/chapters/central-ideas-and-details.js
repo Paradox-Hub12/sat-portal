@@ -39,7 +39,7 @@ module.exports = {
       id: "turn", title: "Find the turn",
       short: "Many SAT texts set up one idea, then turn with but, however or yet. The main idea usually lives after the turn.",
       body: `<p>Science and history texts on the SAT often follow a pattern: <i>People used to think X. <b>But</b> new research shows Y.</i> The main idea is Y, and how it changes our understanding of X. Background before the turn is there to set up the point, not to be the point.</p>
-<p>Look for turn words: <i>but, however, yet, although, in fact, actually, surprisingly, instead</i>. When you see one, slow down. The sentence after it is the most important one in the text.</p>`,
+<p>Look for turn words: <i>but, however, yet, although, in fact, actually, surprisingly, instead</i>. When you see one, slow down. The sentence after it is usually the most important one in the text.</p>`,
       lab: { type: "steps", title: "Main idea walkthrough",
         intro: "Text: An old iron bridge was built to carry freight trains. When rail service ended, the town turned it into a walking path, and it now draws more visitors each year than it ever did as a rail bridge.",
         sets: [
@@ -55,7 +55,7 @@ module.exports = {
       short: "Wrong choices are built in a few predictable ways. Name the type and cross it out.",
       body: `${WRONG}
 <p>Practice spotting these. When you eliminate a choice, say why in a word (\"narrow\", \"broad\", \"twisted\"). That habit keeps you from switching back to a wrong answer because it sounds good.</p>`,
-      worked: { title: "Worked example: four choices, four types",
+      worked: { title: "Worked example: three traps and the answer",
         stem: "Text: Researchers expected that a lake's frogs would vanish after a fungus arrived in 2010. Instead, a survey in 2022 found frog numbers back near their earlier level, and lab tests showed the surviving frogs' skin now resists the fungus.",
         steps: [
           ["\"Frogs everywhere have become resistant to fungus.\"", "Too broad: the text is about one lake."],

@@ -148,7 +148,7 @@ module.exports = {
     { lvl: "Medium", stem: `If ${M("6x + 9 = 33")}, what is the value of ${M("2x + 3")}?`, num: 11,
       exp: "2x + 3 is one third of 6x + 9, so it equals 33 ÷ 3 = 11. (Solving first also works: x = 4, so 2(4) + 3 = 11.)" },
     { lvl: "Medium", stem: `In the equation ${M("2(5x − k) = 10x + 14")}, ${M("k")} is a constant. The equation has infinitely many solutions. What is the value of ${M("k")}?`, choices: ["−7", "7", "−14", "14"], answer: 0,
-      why: ["The left side is 10x − 2k. For the sides to match, −2k = 14, so k = −7.", "This drops the minus sign: −2k = 14 gives a negative k.", "This forgets to distribute the 2 to k (−k = 14).", "This forgets the 2 and the minus sign."] },
+      why: ["The left side is 10x − 2k. For the sides to match, −2k = 14, so k = −7.", "This solves 2k = 14 instead of −2k = 14, dropping the minus sign in 10x − 2k.", "This forgets to distribute the 2 to k (−k = 14).", "This forgets the 2 and the minus sign."] },
     { lvl: "Hard", stem: `In the equation ${M("3(ax + 2) = 12x + 7")}, ${M("a")} is a constant. For what value of ${M("a")} does the equation have no solution?`, choices: ["4", "12", "−4", "1/4"], answer: 0,
       why: ["The left side is 3ax + 6. No solution needs the same x-coefficient (3a = 12, so a = 4) and different numbers (6 ≠ 7). Both hold.", "12 is the x-coefficient 3a, not a. Divide by 3.", "A negative a gives different x-coefficients, so exactly one solution.", "This divides 3 by 12 instead of 12 by 3."] },
     { lvl: "Hard", stem: "Internet provider A charges a one-time installation fee of $40 plus $15 per month. Provider B charges $23 per month with no installation fee. After how many months will the total amount paid to the two providers be the same?", num: 5,
