@@ -1553,7 +1553,7 @@ function viewPlan(){
     ${g.strong.length?`<details class="guide"><summary>Strong skills (${g.strong.length})</summary><div class="pskills" style="padding:12px 0">${g.strong.map(r=>planCard(r)).join("")}</div></details>`:""}
     <p><a href="${PATH.study}#map">See all 30 skills on your mastery map</a></p>
     <section class="panel stack" style="gap:12px" aria-labelledby="saved"><h2 id="saved">Your saved progress</h2>
-      <p class="note">Your progress is saved only in this browser. Nothing is sent to us. To move it to another device or browser, download it here and load the file there.</p>
+      <p class="note">Your progress is saved in this browser. To keep it on all your devices, <button class="linkbtn" type="button" data-acct-open>sign in</button> (optional). Or download it here and load the file on another device.</p>
       <div class="row"><button class="btn sm ghost" id="pdl">Download my progress</button><label class="btn sm ghost" for="pfile">Load progress</label><input type="file" id="pfile" accept="application/json,.json" hidden><button class="btn sm ghost" id="preset">Reset progress</button></div>
       <p class="note" id="pmsg" aria-live="polite"></p></section>
     <section class="prose stack" style="gap:10px" aria-labelledby="how"><h2 id="how">How your study plan works</h2>
@@ -1586,13 +1586,13 @@ function viewPlan(){
       pending={keys,data:j.data};
       const when=new Date(j.saved), skipped=Object.keys(j.data).filter(k=>/^(satp-|satportal:)/.test(k)).length-keys.length;
       $("#pmsg").innerHTML=`${isNaN(when)?"This is a progress file from this site.":`This file was saved on ${esc(when.toLocaleDateString("en-US",{month:"long",day:"numeric",year:"numeric"}))}.`}${skipped>0?` ${skipped} damaged item${skipped===1?" in it will be":"s in it will be"} skipped.`:""} Loading it replaces the progress in this browser. <button class="btn sm" id="pyes">Replace my progress</button> <button class="btn sm ghost" id="pno">Cancel</button>`;
-      $("#pyes").onclick=()=>{ progressKeys().forEach(k=>localStorage.removeItem(k)); pending.keys.forEach(k=>localStorage.setItem(k,pending.data[k])); viewPlan(); $("#pmsg").textContent="Progress loaded."; };
+      $("#pyes").onclick=()=>{ progressKeys().forEach(k=>localStorage.removeItem(k)); pending.keys.forEach(k=>localStorage.setItem(k,pending.data[k])); if(ACCT&&ACCT.signedIn()) ACCT.push().catch(()=>{}); viewPlan(); $("#pmsg").textContent="Progress loaded."; };
       $("#pno").onclick=()=>{ pending=null; msg(""); };
     }).catch(()=>msg("That file isn't a progress file from this site."));
   };
   $("#preset").onclick=()=>{
-    $("#pmsg").innerHTML=`This erases your test history, lesson scores, streak and plan in this browser. It can't be undone. <button class="btn sm" id="pyes">Erase everything</button> <button class="btn sm ghost" id="pno">Cancel</button>`;
-    $("#pyes").onclick=()=>{ progressKeys().forEach(k=>localStorage.removeItem(k)); viewPlan(); $("#pmsg").textContent="Your progress was reset."; };
+    $("#pmsg").innerHTML=`This erases your test history, lesson scores, streak and plan in this browser${ACCT&&ACCT.signedIn()?" and in your account":""}. It can't be undone. <button class="btn sm" id="pyes">Erase everything</button> <button class="btn sm ghost" id="pno">Cancel</button>`;
+    $("#pyes").onclick=()=>{ progressKeys().forEach(k=>localStorage.removeItem(k)); Object.keys(syncCollect()).forEach(k=>localStorage.removeItem(k)); if(ACCT&&ACCT.signedIn()) ACCT.push().catch(()=>{}); viewPlan(); $("#pmsg").textContent=ACCT&&ACCT.signedIn()?"Your progress was reset here and in your account.":"Your progress was reset."; };
     $("#pno").onclick=()=>msg("");
   };
 }
@@ -1658,3 +1658,50 @@ function route(){
 }
 addEventListener("hashchange",()=>{ followLegacy(); });
 route();
+
+/* ---------------- ACCOUNT: optional sign-in that keeps progress on every device ----------------
+   assets/account/account.js (and the Firebase code it needs) loads only when someone taps Sign in,
+   or when this browser is already signed in ("mrp-acct"). Without it the site works exactly as before.
+   Synced: test and mini test history, score report, practice answers, lesson/chapter/checkpoint results,
+   streak days, takeaways and the study plan. Not synced: looks (theme, colors, text) and a test in progress. */
+const SYNC_KEY=k=>k==="satp-plan"||(/^(satportal:(hist|minihist|last|lastAttempt|prog)|satp-.+|sat-ch-.+|sat-cp-.+)$/.test(k)&&!/-plan$/.test(k));
+const syncCollect=()=>{ const o={}; try{ for(let i=0;i<localStorage.length;i++){ const k=localStorage.key(i); if(SYNC_KEY(k)) o[k]=localStorage.getItem(k); } }catch(e){} return o; };
+function syncApply(m){ const have=syncCollect(); for(const k in have) if(!(k in m)) localStorage.removeItem(k); for(const k in m) if(have[k]!==m[k]&&SYNC_KEY(k)) localStorage.setItem(k,m[k]); }
+// Join two copies of progress without ever losing a result: lists are combined, scores keep the best,
+// "last" values keep the newest. Values that can't be read are dropped from that side.
+function syncMerge(L,R){
+  const P=v=>{ try{ return JSON.parse(v); }catch(e){ return undefined; } }, J=v=>JSON.stringify(v), out={};
+  const newest=x=>Math.max(0,...(P(x["satportal:hist"])||[]).concat(P(x["satportal:minihist"])||[]).map(h=>h&&+h.at||0));
+  const lNew=newest(L), rNew=newest(R);
+  for(const k of new Set([...Object.keys(L),...Object.keys(R)])){
+    if(!SYNC_KEY(k)) continue;
+    const l=k in L?P(L[k]):undefined, r=k in R?P(R[k]):undefined;
+    if(l===undefined||r===undefined){ const v=l===undefined?R[k]:L[k]; if(v!=null&&P(v)!==undefined&&(!/^(satp-|satportal:)/.test(k)||validProgress(k,v))) out[k]=v; continue; }
+    if(L[k]===R[k]){ out[k]=L[k]; continue; }
+    const obj=o=>o&&typeof o==="object"&&!Array.isArray(o);
+    let v;
+    if(k==="satportal:hist"||k==="satportal:minihist"){
+      const seen=new Map(); [].concat(Array.isArray(l)?l:[],Array.isArray(r)?r:[]).forEach(h=>{ if(obj(h)&&h.tid) seen.set(h.tid+"|"+(h.at||0),h); });
+      v=[...seen.values()].sort((a,b)=>(a.at||0)-(b.at||0)).slice(k==="satportal:hist"?-20:-30);
+    }
+    else if(k==="satportal:lastAttempt"||k==="satportal:last") v=rNew>lNew?r:l;
+    else if(k==="satportal:prog"){ v=Object.assign({},obj(r)?r:{}); if(obj(l)) for(const q in l) v[q]=Math.max(+l[q]||0,+v[q]||0); }
+    else if(k==="satp-days"||k==="satp-sheet"){ v=[...new Set([].concat(Array.isArray(l)?l:[],Array.isArray(r)?r:[]))]; if(k==="satp-days") v=v.sort().slice(-400); }
+    else if(/-best$/.test(k)) v=(obj(r)&&(!obj(l)||(+r.score||0)>(+l.score||0)))?r:l;
+    else if(/-last$/.test(k)) v=(obj(r)&&(!obj(l)||(+r.at||0)>(+l.at||0)))?r:l;
+    else if(/-open$/.test(k)) v=Math.max(+l||0,+r||0);
+    else if(/^sat-(ch|cp)-/.test(k)&&obj(l)&&obj(r)){ v=Object.assign({},(+r.when||0)>(+l.when||0)?r:l); const b=Math.max(+l.best||0,+r.best||0); if(b) v.best=b; }
+    else v=l; /* study plan and anything else: this browser's copy wins */
+    out[k]=J(v);
+  }
+  return out;
+}
+const ACCT_SRC=(document.querySelector('meta[name="mrp-acct"]')||{}).content;
+let ACCT=null, acctLoading=null;
+function loadAccount(){
+  if(!ACCT_SRC) return Promise.reject(new Error("no account script"));
+  return acctLoading||(acctLoading=import(ACCT_SRC).then(m=>{ ACCT=m.init({site:"sat",name:"SAT",collect:syncCollect,apply:syncApply,merge:syncMerge,watch:SYNC_KEY,
+    changed(){ const pg=document.body.dataset.page||"home"; if(["home","study","plan","results","chapters"].includes(pg)||pg.startsWith("topic-")) route(); }}); return ACCT; }));
+}
+document.addEventListener("click",e=>{ const b=e.target.closest("[data-acct-open]"); if(!b||ACCT) return; e.preventDefault(); b.setAttribute("aria-busy","true"); loadAccount().then(a=>a.open()).catch(()=>{}).finally(()=>b.removeAttribute("aria-busy")); });
+try{ if(localStorage.getItem("mrp-acct")==="1") (window.requestIdleCallback||setTimeout)(()=>loadAccount().catch(()=>{})); }catch(e){}

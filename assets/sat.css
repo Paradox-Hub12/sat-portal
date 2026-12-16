@@ -359,6 +359,12 @@ nav.main a.on{color:var(--course-accent-text);font-weight:600}
 .sw i{width:26px;height:26px;border-radius:50%;display:block}
 body.exam-mode nav.main,body.exam-mode .mrp-footer{display:none}
 @media (max-width:880px){ .mrp-header__slot{width:100%;justify-content:space-between} .pop{left:0;right:auto} }
+.acctbtn{background:none;cursor:pointer;color:var(--brand-ink)}
+.acctbtn .pic{width:18px!important;height:18px!important;color:var(--brand-ink-soft)}
+.acctbtn .av{display:none;width:24px;height:24px;border-radius:50%;place-items:center;background:var(--course-tint);color:var(--course-accent-text);font-weight:800;font-size:.8rem}
+.acctbtn.in .av{display:grid}.acctbtn.in .pic{display:none}
+.acctbtn[aria-busy="true"]{opacity:.6;cursor:progress}
+.linkbtn{background:none;border:0;padding:0;font:inherit;color:var(--link);text-decoration:underline;cursor:pointer}
 @media (max-width:520px){ .colorbtn .lbl{display:none} nav.main a{padding:0 8px!important} }
 /* Phones and small tablets: the header scrolls away with the page instead of staying pinned
    (it is 3 rows tall here), and the course menu is one row you can swipe sideways. */

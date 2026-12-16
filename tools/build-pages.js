@@ -195,6 +195,7 @@ function renderPage(shell, p, main, extraLd) {
     .replace("{{THEME_BOOT}}", () => THEME_BOOT)
     .replace("{{V_CSS}}", hash("assets/sat.css"))
     .replace("{{V_JS}}", hash("assets/sat.js"))
+    .replace("{{V_ACCT}}", hash("assets/account/account.js"))
     .replace("{{PAGE}}", p.page)
     .replace("{{MAIN}}", () => main);
   if (p.nav) html = html.replace(`data-r="${p.nav}">`, `data-r="${p.nav}" class="on" aria-current="page">`);
