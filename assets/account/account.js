@@ -23,6 +23,7 @@ const CONFIG = {
 };
 const UDOM = "users.myroughpage.com";        // username accounts get a hidden address here; no mail is ever sent to it
 const FLAG = "mrp-acct";                      // "1" while signed in on this site, so the next page knows to load this file
+const NAME = "mrp-name";                      // first name for greetings, so pages can show it before this file loads
 const ACCOUNT_URL = "https://myroughpage.com/account/";
 const PRIVACY_URL = "https://myroughpage.com/privacy.html";
 const PULL_EVERY = 120000;                    // re-read the account copy at most every 2 minutes per tab
@@ -40,6 +41,8 @@ const lsSet = (k, v) => { try { v == null ? localStorage.removeItem(k) : localSt
 const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const isUsername = u => !!(u && u.email && u.email.endsWith("@" + UDOM));
 const userName = u => !u ? "" : isUsername(u) ? u.email.slice(0, -UDOM.length - 1) : (u.displayName || u.email || "Your account");
+// Short friendly name for greetings: Google first name, the username, or the email before the @.
+const firstName = u => { if (!u) return ""; let n = isUsername(u) ? userName(u) : u.displayName ? u.displayName.trim().split(/\s+/)[0] : (u.email || "").split("@")[0]; n = (n || "").slice(0, 24); return n ? n[0].toUpperCase() + n.slice(1) : ""; };
 const userLine = u => !u ? "" : isUsername(u) ? "Username account (no email)" : (u.email || "");
 const google = u => !!(u && u.providerData.some(p => p.providerId === "google.com"));
 
@@ -96,7 +99,10 @@ fb.onAuthStateChanged(auth, u => {
   const was = user && user.uid;
   user = u; ready = true;
   lsSet(FLAG, u ? "1" : null);
+  const nm = firstName(u), oldNm = lsGet(NAME) || "";
+  lsSet(NAME, nm || null);
   paintButtons(); paintPanel();
+  if (nm !== oldNm && A && A.changed) A.changed();
   readyWaits.splice(0).forEach(f => f());
   if (u && A && (was !== u.uid || Date.now() - lastPull() > PULL_EVERY)) sync();
 });
@@ -228,7 +234,7 @@ function paintPanel() { const el = host || (dlg && dlg.open && dlg); if (!el) re
 function paintButtons() {
   document.querySelectorAll("[data-acct-open]").forEach(b => {
     const lbl = b.querySelector(".lbl"), av = b.querySelector(".av");
-    if (lbl) lbl.textContent = user ? "Account" : "Sign in";
+    if (lbl) lbl.textContent = user ? (firstName(user) ? `Hi, ${firstName(user)}` : "Account") : "Sign in";
     if (av) av.textContent = user ? (userName(user)[0] || "?").toUpperCase() : "";
     b.classList.toggle("in", !!user);
     b.setAttribute("aria-label", user ? `Your account: ${userName(user)}` : "Sign in (optional)");
