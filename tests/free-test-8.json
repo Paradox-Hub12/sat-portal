@@ -515,12 +515,12 @@
      "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
      "choices": {
       "A": "provisional",
-      "B": "cumulative",
+      "B": "inadmissible",
       "C": "unrelated",
       "D": "authoritative"
      },
      "answer": "A",
-     "explanation": "Choice A is the best answer because Sen accepts resemblance as evidence only tentatively, useful when supported by other records but not enough alone; “provisional” means accepted for now, pending confirmation. Choice D is incorrect because “authoritative” means conclusive, the opposite of “insufficient on its own”. Choice B is incorrect because “cumulative” means built up by additions, which does not describe evidence that is weak on its own. Choice C is incorrect because Sen still finds resemblance useful alongside other records, so it is not unrelated to continuity."
+     "explanation": "Choice A is the best answer because Sen accepts resemblance as evidence only tentatively, useful when supported by other records but not enough alone; “provisional” means accepted for now, pending confirmation. Choice D is incorrect because “authoritative” means conclusive, the opposite of “insufficient on its own”. Choice B is incorrect because “inadmissible” would mean the evidence cannot be used at all, but Sen treats resemblance as useful alongside records of contact. Choice C is incorrect because Sen still finds resemblance useful alongside other records, so it is not unrelated to continuity."
     },
     {
      "id": "rw2-02",
@@ -792,7 +792,7 @@
       "D": "function, which"
      },
      "answer": "C",
-     "explanation": "Choice C is the best answer because a semicolon correctly joins the two independent clauses about the first and second sets. Choice B is incorrect because it creates a run-on sentence by joining two independent clauses with no punctuation. Choice A is incorrect because it creates a comma splice by joining two independent clauses with only a comma. Choice D is incorrect because “which” would leave the sentence about the second set without a main verb in a grammatical structure."
+     "explanation": "Choice C is the best answer because a semicolon correctly joins the two independent clauses about the first and second sets. Choice B is incorrect because it creates a run-on sentence by joining two independent clauses with no punctuation. Choice A is incorrect because it creates a comma splice by joining two independent clauses with only a comma. Choice D is incorrect because “which” turns the second independent clause into a relative clause that doesn’t fit grammatically (“function, which the second . . . is arranged”), producing an ungrammatical sentence."
     },
     {
      "id": "rw2-17",

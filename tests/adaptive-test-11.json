@@ -233,7 +233,7 @@
      },
      "answer": "A",
      "figure": "<svg role=\"img\" aria-label=\"Final reflectance (%); K: 40, L: 50, M: 80, N: 60\" viewBox=\"0 0 500 310\" style=\"max-width:460px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit;font-size:16px;fill:currentColor\"><text x=\"250\" y=\"17\" text-anchor=\"middle\" >Final reflectance (%)</text><line x1=\"85\" y1=\"230.0\" x2=\"465\" y2=\"230.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"234.0\" text-anchor=\"end\" >0</text><line x1=\"85\" y1=\"210.0\" x2=\"465\" y2=\"210.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"214.0\" text-anchor=\"end\" >10</text><line x1=\"85\" y1=\"190.0\" x2=\"465\" y2=\"190.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"194.0\" text-anchor=\"end\" >20</text><line x1=\"85\" y1=\"170.0\" x2=\"465\" y2=\"170.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"174.0\" text-anchor=\"end\" >30</text><line x1=\"85\" y1=\"150.0\" x2=\"465\" y2=\"150.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"154.0\" text-anchor=\"end\" >40</text><line x1=\"85\" y1=\"130.0\" x2=\"465\" y2=\"130.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"134.0\" text-anchor=\"end\" >50</text><line x1=\"85\" y1=\"110.0\" x2=\"465\" y2=\"110.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"114.0\" text-anchor=\"end\" >60</text><line x1=\"85\" y1=\"90.0\" x2=\"465\" y2=\"90.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"94.0\" text-anchor=\"end\" >70</text><line x1=\"85\" y1=\"70.0\" x2=\"465\" y2=\"70.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"74.0\" text-anchor=\"end\" >80</text><line x1=\"85\" y1=\"50.0\" x2=\"465\" y2=\"50.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"54.0\" text-anchor=\"end\" >90</text><line x1=\"85\" y1=\"30.0\" x2=\"465\" y2=\"30.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"34.0\" text-anchor=\"end\" >100</text><line x1=\"85\" y1=\"30\" x2=\"85\" y2=\"230\" stroke=\"currentColor\" /><line x1=\"85\" y1=\"230\" x2=\"465\" y2=\"230\" stroke=\"currentColor\" /><text x=\"132.5\" y=\"252\" text-anchor=\"middle\" >K</text><text x=\"227.5\" y=\"252\" text-anchor=\"middle\" >L</text><text x=\"322.5\" y=\"252\" text-anchor=\"middle\" >M</text><text x=\"417.5\" y=\"252\" text-anchor=\"middle\" >N</text><rect x=\"110.5\" y=\"150.0\" width=\"44\" height=\"80.0\" fill=\"currentColor\"/><rect x=\"205.5\" y=\"130.0\" width=\"44\" height=\"100.0\" fill=\"currentColor\"/><rect x=\"300.5\" y=\"70.0\" width=\"44\" height=\"160.0\" fill=\"currentColor\"/><rect x=\"395.5\" y=\"110.0\" width=\"44\" height=\"120.0\" fill=\"currentColor\"/></svg>",
-     "explanation": "Choice A is the best answer because method M reached 80%, higher than method L (50%) and method N (60%). Choice C is incorrect. method L reached 50% and method M reached 80%. Choice D is incorrect. method K, at 40%, was the lowest, not method N. Choice B is incorrect. method K reached 40%, less than method N's 60%."
+     "explanation": "Choice A is the best answer because method M reached 80%, higher than method L (50%) and method N (60%). Choice C is incorrect because method L reached 50% and method M reached 80%. Choice D is incorrect because method K, at 40%, was the lowest, not method N. Choice B is incorrect because method K reached 40%, less than method N's 60%."
     },
     {
      "id": "rw1-13",
@@ -288,7 +288,7 @@
       "D": "The original mounting board was exposed to a higher temperature on one side."
      },
      "answer": "A",
-     "explanation": "Choice A is the best answer. The controlled trial supports cloth contact as a possible contributor. Choice B is incorrect. The timing of the original contact is not established. Choice C is incorrect. The measured composition was the same. Choice D is incorrect. No temperature difference was observed."
+     "explanation": "Choice A is the best answer. The controlled trial supports cloth contact as a possible contributor. Choice B is incorrect. The timing of the original contact is not established. Choice C is incorrect. The measured composition was the same. Choice D is incorrect. The text gives no evidence about temperature."
     },
     {
      "id": "rw1-16",
@@ -486,7 +486,7 @@
       "D": "Specifically,"
      },
      "answer": "C",
-     "explanation": "Choice C is the best answer because the model had been confirmed only over a narrow range, so the researchers' refusal to extrapolate follows as a consequence. Choice B is incorrect. the researchers' decision is not a similar case of the confirmation; it is a result of the confirmation's limits. Choice D is incorrect. the sentence does not give a specific detail of the confirmed change. Choice A is incorrect. “Nevertheless” signals a contrast, but declining to extrapolate is exactly what the narrow confirmation would lead researchers to do."
+     "explanation": "Choice C is the best answer because the model had been confirmed only over a narrow range, so the researchers' refusal to extrapolate follows as a consequence. Choice B is incorrect because the researchers' decision is not a similar case of the confirmation; it is a result of the confirmation's limits. Choice D is incorrect because the sentence does not give a specific detail of the confirmed change. Choice A is incorrect. “Nevertheless” signals a contrast, but declining to extrapolate is exactly what the narrow confirmation would lead researchers to do."
     },
     {
      "id": "rw1-27",
@@ -756,7 +756,7 @@
      "type": "mc",
      "domain": "Information and Ideas",
      "skill": "Command of Evidence: Textual",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "passage": "A teacher suspects that students remember a new set of symbols better when they draw the symbols themselves than when they merely look at them. The teacher assigns two groups the same symbols and the same amount of study time. During study, one group draws each symbol, while the other examines printed versions.",
      "prompt": "Which result would best support the teacher's idea?",
      "choices": {
@@ -838,7 +838,7 @@
       "D": "the"
      },
      "answer": "C",
-     "explanation": "Choice C is the best answer. A comma and the conjunction and coordinate the two independent clauses. Choice B is incorrect. “The” comma after and is incorrect. Choice A is incorrect. This produces a comma splice. Choice D is incorrect. Two independent clauses would be joined without punctuation."
+     "explanation": "Choice C is the best answer. A comma and the conjunction and coordinate the two independent clauses. Choice B is incorrect because a semicolon followed by and, with a comma after and, is not a standard way to join these clauses. Choice A is incorrect. This produces a comma splice. Choice D is incorrect. Two independent clauses would be joined without punctuation."
     },
     {
      "id": "rw2e-19",
@@ -1442,7 +1442,7 @@
       "D": "For instance,"
      },
      "answer": "B",
-     "explanation": "Choice B is the best answer because the last sentence restates what the preceding findings mean for the study: the evidence for experience lies in subtle traces rather than in the visible pattern. Choice D is incorrect. the last sentence is an interpretation of the findings, not a specific example of them. Choice A is incorrect. the last sentence reformulates the preceding result rather than contrasting with it. Choice C is incorrect. the last sentence does not describe a second, parallel finding; it restates the conclusion of the same study."
+     "explanation": "Choice B is the best answer because the last sentence restates what the preceding findings mean for the study: the evidence for experience lies in subtle traces rather than in the visible pattern. Choice D is incorrect because the last sentence is an interpretation of the findings, not a specific example of them. Choice A is incorrect because the last sentence reformulates the preceding result rather than contrasting with it. Choice C is incorrect because the last sentence does not describe a second, parallel finding; it restates the conclusion of the same study."
     },
     {
      "id": "rw2h-25",
@@ -1460,7 +1460,7 @@
       "D": "The two methods differed in the properties they measured, with B examining the abundance of trace minerals."
      },
      "answer": "A",
-     "explanation": "Choice A is the best answer. The key acknowledges the initial success of both and explains why B is preferable for fired objects. Choice C is incorrect. This does not explain the stability advantage. Choice D is incorrect. The effect of firing is absent. Choice B is incorrect. This omits the comparison and B's stable measure."
+     "explanation": "Choice A is the best answer. Choice A acknowledges the initial success of both and explains why B is preferable for fired objects. Choice C is incorrect. This does not explain the stability advantage. Choice D is incorrect. The effect of firing is absent. Choice B is incorrect. This omits the comparison and B's stable measure."
     },
     {
      "id": "rw2h-26",
@@ -1621,7 +1621,7 @@
       "D": "12x+10"
      },
      "answer": "C",
-     "explanation": "Choice C is correct. The missing side is 3x+5; perimeter=2(6x+3x+5)=18x+10. Choice D uses the given side twice and adds the constant part of the other side. Choice B doubles the variable term but not the constant. Choice A adds the two side lengths without doubling."
+     "explanation": "Choice C is correct. The missing side is 3x+5; perimeter=2(6x+3x+5)=18x+10. Choice D doubles the given side 6x and the constant 5 but omits the 3x term. Choice B doubles the variable term but not the constant. Choice A adds the two side lengths without doubling."
     },
     {
      "id": "math1-08",
@@ -1760,7 +1760,7 @@
      "type": "mc",
      "domain": "Geometry and Trigonometry",
      "skill": "Circles",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "A circular disk has a radius of 18 centimeters. A sector has a central angle of 80°. What is the area of the remaining portion, in square centimeters?",
      "choices": {
       "A": "288π",
@@ -1769,7 +1769,7 @@
       "D": "72π"
      },
      "answer": "B",
-     "figure": "<svg role=\"img\" aria-label=\"Circle radius 18; unshaded sector central angle 80 degrees.\" viewBox=\"0 0 500 310\" style=\"max-width:460px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit;font-size:16px;fill:currentColor\"><circle cx=\"250\" cy=\"150\" r=\"110\" fill=\"currentColor\" fill-opacity=\".1\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M 250,150 L 360,150 A 110,110 0 0 0 269.10129954336236,41.671147168657114 Z\" fill=\"none\" stroke=\"currentColor\"/><text x=\"286\" y=\"125\" text-anchor=\"middle\" >80°</text><text x=\"305\" y=\"169\" text-anchor=\"middle\" >18</text><text x=\"250\" y=\"290\" text-anchor=\"middle\" >Figure not drawn to scale</text></svg>",
+     "figure": "<svg role=\"img\" aria-label=\"Circle with radius 18. An unshaded sector has a central angle of 80 degrees; the rest of the circle is shaded.\" viewBox=\"0 0 500 310\" style=\"max-width:460px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit;font-size:16px;fill:currentColor\"><path d=\"M 250,150 L 360,150 A 110,110 0 1 1 269.10129954336236,41.671147168657114 Z\" fill=\"currentColor\" fill-opacity=\".15\" stroke=\"none\"/><circle cx=\"250\" cy=\"150\" r=\"110\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M 250,150 L 360,150 A 110,110 0 0 0 269.10129954336236,41.671147168657114 Z\" fill=\"none\" stroke=\"currentColor\"/><text x=\"286\" y=\"125\" text-anchor=\"middle\" >80°</text><text x=\"305\" y=\"169\" text-anchor=\"middle\" >18</text><text x=\"250\" y=\"290\" text-anchor=\"middle\" >Figure not drawn to scale</text></svg>",
      "explanation": "Choice B is correct. The remaining angle is 280°, so the area is (280/360)·324π=252π. Choice D finds the removed sector's area. Choice C uses the remaining angle as the area coefficient. Choice A subtracts one ninth rather than two ninths of the disk."
     },
     {
@@ -1835,7 +1835,7 @@
       "D": "8"
      },
      "answer": "B",
-     "explanation": "Choice B is correct. The first product is 2x²+9x−5; the second is x²−x−6. Their difference is x²+10x+1, so b−c=9. Choice A reports b rather than subtracting c. Choice C adds b and c. Choice D uses the wrong sign for the x term from the second product."
+     "explanation": "Choice B is correct. The first product is 2x²+9x−5; the second is x²−x−6. Their difference is x²+10x+1, so b−c=9. Choice A reports b rather than subtracting c. Choice C adds b and c. Choice D omits the −x term of the second product, which gives x²+9x+1 and b−c=8."
     },
     {
      "id": "math1-21",
@@ -1865,7 +1865,7 @@
       "D": "16"
      },
      "answer": "A",
-     "explanation": "Choice A is correct. The symmetry axis is x=6; 4=16a+20 gives a=−1. Thus f(5)=19. Choice C reports the given function value. Choice B uses a positive coefficient despite the maximum. Choice D uses the value four units from the vertex for a point one unit away."
+     "explanation": "Choice A is correct. The symmetry axis is x=6; 4=16a+20 gives a=−1. Thus f(5)=19. Choice C reports the given function value. Choice B uses a positive coefficient despite the maximum. Choice D uses the value two units from the vertex, f(4)=16, instead of the value one unit away."
     }
    ]
   },
@@ -2073,7 +2073,7 @@
       "D": "14"
      },
      "answer": "C",
-     "explanation": "Choice C is correct. Solve 19+6t≥80, so t≥61/6; the first complete minute is 11. Choice A rounds the threshold down even though 79 liters is insufficient. Choice B ignores the initial 19 liters. Choice D divides the target by the rate and rounds up without accounting for initial volume."
+     "explanation": "Choice C is correct. Solve 19+6t≥80, so t≥61/6; the first complete minute is 11. Choice A rounds the threshold down even though 79 liters is insufficient. Choice B ignores the initial 19 liters and rounds 80/6≈13.3 down. Choice D divides the target by the rate and rounds up without accounting for initial volume."
     },
     {
      "id": "math2e-13",
@@ -2476,7 +2476,7 @@
       "D": "90"
      },
      "answer": "A",
-     "explanation": "Choice A is correct. If n strips are 6 cm wide, 6n+4=8(n−3)+2. Then 2n=26, n=13; width 82. Choice D uses a strip count two larger than the actual count. Choice B subtracts the remainder instead of adding it. Choice C omits the 4 cm left after making the 6-cm strips."
+     "explanation": "Choice A is correct. If n strips are 6 cm wide, 6n+4=8(n−3)+2. Then 2n=26, n=13; width 82. Choice D results from evaluating 8(n−2)+2 with n=13, using two fewer 8-cm strips instead of three fewer. Choice B is incorrect; 76 is 6(12)+4, which uses 12 strips instead of 13. Choice C omits the 4 cm left after making the 6-cm strips."
     },
     {
      "id": "math2h-15",
@@ -2545,7 +2545,7 @@
       "D": "200(0.5)<sup><i>d</i>/4</sup>"
      },
      "answer": "A",
-     "explanation": "Choice A is correct. One day is 24 hours, so t = 24d and M = 200(0.5)^(24d/6) = 200(0.5)^(4d) = 200((0.5)⁴)^d = 200(0.0625)^d. Choice D is incorrect. results from dividing 24 by 6 the wrong way: it uses t = d/4 instead of t = 24d. Choice B is incorrect. uses (0.5)² instead of (0.5)⁴, as if the mass halved every 12 hours. Choice C is incorrect. divides by 24 instead of multiplying, giving the mass after d minutes divided by 24, not after d days."
+     "explanation": "Choice A is correct. One day is 24 hours, so t = 24d and M = 200(0.5)^(24d/6) = 200(0.5)^(4d) = 200((0.5)⁴)^d = 200(0.0625)^d. Choice D is incorrect because it results from dividing 24 by 6 the wrong way: it uses t = d/4 instead of t = 24d. Choice B is incorrect because it uses (0.5)² instead of (0.5)⁴, as if the mass halved every 12 hours. Choice C is incorrect because it uses t = d/24 instead of t = 24d, dividing by 24 instead of multiplying."
     },
     {
      "id": "math2h-19",

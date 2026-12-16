@@ -124,7 +124,7 @@
      "domain": "Craft and Structure",
      "skill": "Cross-Text Connections",
      "difficulty": "hard",
-     "passage": "Text 1\nMany archaeologists have argued that the people who built Stonehenge hauled its largest stones, the sarsens, from the Marlborough Downs, about 25 kilometers to the north. The argument rested on the fact that sarsen boulders are common there and on the assumption that builders would use the nearest large source of suitable stone.\n\nText 2\nIn 2020, geochemist David Nash and colleagues analyzed a core drilled from one of the Stonehenge sarsens and compared its chemistry with samples from sarsen sites across southern England. Most of the monument’s sarsens matched a single area, West Woods, at the southern edge of the Marlborough Downs. Two of the stones, however, matched neither West Woods nor any other site the team sampled.",
+     "passage": "Text 1\nMany archaeologists have argued that the people who built Stonehenge hauled its largest stones, the sarsens, from the Marlborough Downs, about 25 kilometers to the north. The argument rested on the fact that sarsen boulders are common there and on the assumption that builders would use the nearest large source of suitable stone.\n\nText 2\nIn 2020, geochemist David Nash and colleagues measured the chemistry of 52 of the Stonehenge sarsens, including a core drilled from one of them, and compared the results with samples from sarsen sites across southern England. Most of the monument’s sarsens matched a single area, West Woods, at the southern edge of the Marlborough Downs. Two of the stones, however, matched neither West Woods nor any other site the team sampled.",
      "prompt": "Based on the texts, how would Nash and colleagues (Text 2) most likely respond to the argument described in Text 1?",
      "choices": {
       "A": "They would say that it is largely supported by their findings but that it may not account for the origin of every sarsen.",
@@ -945,7 +945,7 @@
      "type": "mc",
      "domain": "Standard English Conventions",
      "skill": "Boundaries",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "passage": "In 1903, physician Willem Einthoven built the first practical electrocardiograph, a device that recorded the electrical activity of the heart. The original machine was enormous: it weighed about 270 ______ two rooms, and required five people to operate it.",
      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
      "choices": {
@@ -1053,7 +1053,7 @@
      "type": "mc",
      "domain": "Expression of Ideas",
      "skill": "Rhetorical Synthesis",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "passage": "While researching a topic, a student has taken the following notes:\n• Eratosthenes (c. 276–194 BCE) was head of the great library at Alexandria, in Egypt.\n• Earlier Greek thinkers had offered figures for Earth’s size, but these were largely unsupported guesses.\n• Eratosthenes learned that at noon on the summer solstice, the Sun shone straight down a well in the city of Syene.\n• At the same moment in Alexandria, an upright stick cast a shadow at an angle of about 7 degrees.\n• Using this angle and the distance between the two cities, he calculated Earth’s circumference.\n• His result was remarkably close to the modern value.",
      "prompt": "The student wants to emphasize how Eratosthenes’s approach differed from that of earlier thinkers. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
      "choices": {
@@ -1127,15 +1127,15 @@
      "domain": "Advanced Math",
      "skill": "Nonlinear functions",
      "difficulty": "easy",
-     "prompt": "The function <i>f</i> is defined by <i>f</i>(<i>x</i>) = 2<i>x</i>² − 3<i>x</i> + 1. What is the value of <i>f</i>(−2)?",
+     "prompt": "The function <i>f</i> is defined by <i>f</i>(<i>x</i>) = 3<i>x</i>² − 2<i>x</i> + 4. What is the value of <i>f</i>(−3)?",
      "choices": {
-      "A": "3",
-      "B": "7",
-      "C": "11",
-      "D": "15"
+      "A": "25",
+      "B": "19",
+      "C": "33",
+      "D": "37"
      },
      "answer": "D",
-     "explanation": "Choice D is correct. Substituting −2 for <i>x</i> gives 2(−2)² − 3(−2) + 1 = 8 + 6 + 1 = 15. Choice A results from treating −3(−2) as −6. Choices B and C may result from calculation errors, such as squaring −2 incorrectly."
+     "explanation": "Choice D is correct. Substituting −3 for <i>x</i> gives 3(−3)² − 2(−3) + 4 = 27 + 6 + 4 = 37. Choice A results from treating −2(−3) as −6. Choice B results from leaving out the coefficient 3 and using (−3)² = 9. Choice C results from leaving out the constant term 4."
     },
     {
      "id": "math1-04",
@@ -1374,11 +1374,11 @@
      "domain": "Geometry and Trigonometry",
      "skill": "Lines, angles, and triangles",
      "difficulty": "hard",
-     "prompt": "In triangle <i>ABC</i>, point <i>D</i> lies on side <i>AB</i> and point <i>E</i> lies on side <i>AC</i> so that segment <i>DE</i> is parallel to side <i>BC</i>. The length of <i>AD</i> is 6 and the length of <i>DB</i> is 9. If the area of triangle <i>ADE</i> is 24, what is the area of quadrilateral <i>DBCE</i>?",
+     "prompt": "In triangle <i>ABC</i>, point <i>D</i> lies on side <i>AB</i> and point <i>E</i> lies on side <i>AC</i> so that segment <i>DE</i> is parallel to side <i>BC</i>. The length of <i>AD</i> is 8 and the length of <i>DB</i> is 4. If the area of triangle <i>ADE</i> is 32, what is the area of quadrilateral <i>DBCE</i>?",
      "answer": [
-      "126"
+      "40"
      ],
-     "explanation": "The correct answer is 126. Since <i>DE</i> is parallel to <i>BC</i>, triangle <i>ADE</i> is similar to triangle <i>ABC</i> with a scale factor of <i>AB</i>/<i>AD</i> = 15/6 = 5/2. Areas scale by the square of this factor, so the area of triangle <i>ABC</i> is 24 · (25/4) = 150. The area of <i>DBCE</i> is 150 − 24 = 126."
+     "explanation": "The correct answer is 40. Since <i>DE</i> is parallel to <i>BC</i>, triangle <i>ADE</i> is similar to triangle <i>ABC</i> with a scale factor of <i>AB</i>/<i>AD</i> = 12/8 = 3/2. Areas scale by the square of this factor, so the area of triangle <i>ABC</i> is 32 · (9/4) = 72. The area of <i>DBCE</i> is 72 − 32 = 40."
     },
     {
      "id": "math1-19",
@@ -1684,7 +1684,7 @@
       "D": "<i>y</i>²/(4<i>x</i><sup>4</sup>)"
      },
      "answer": "D",
-     "explanation": "Choice D is correct. Applying the exponent to each factor: 8<sup>−2/3</sup> = 1/(8<sup>2/3</sup>) = 1/4, (<i>x</i><sup>6</sup>)<sup>−2/3</sup> = <i>x</i><sup>−4</sup>, and (<i>y</i><sup>−3</sup>)<sup>−2/3</sup> = <i>y</i>². The product is <i>y</i>²/(4<i>x</i><sup>4</sup>). Choice A treats 8<sup>−2/3</sup> as 4 instead of 1/4. Choice B treats 8<sup>2/3</sup> as 16. Choice C is the reciprocal of the correct expression."
+     "explanation": "Choice D is correct. Applying the exponent to each factor: 8<sup>−2/3</sup> = 1/(8<sup>2/3</sup>) = 1/4, (<i>x</i><sup>6</sup>)<sup>−2/3</sup> = <i>x</i><sup>−4</sup>, and (<i>y</i><sup>−3</sup>)<sup>−2/3</sup> = <i>y</i>². The product is <i>y</i>²/(4<i>x</i><sup>4</sup>). Choice A treats 8<sup>−2/3</sup> as 4 instead of 1/4. Choice B treats 8<sup>2/3</sup> as 16. Choice C results from applying an exponent of 2/3 instead of −2/3 to <i>x</i><sup>6</sup> and <i>y</i><sup>−3</sup>, giving <i>x</i><sup>4</sup> and <i>y</i><sup>−2</sup>, while still taking 8<sup>−2/3</sup> as 1/4."
     },
     {
      "id": "math2-16",

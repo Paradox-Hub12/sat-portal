@@ -16,6 +16,7 @@
      "type": "mc",
      "domain": "Craft and Structure",
      "skill": "Words in Context",
+     "difficulty": "hard",
      "passage": "In much Baroque ensemble music, the keyboard player read only a bass line with small numerals above it, which indicated the harmonies to be played but not which notes to place where, how to space them, or how to animate them. Musicologist Hanne Lund objects to modern editions that print a single fully written-out keyboard part, as if it were what the composer intended. The harmonies were fixed by the composer, she notes, but their realization was ______ by convention rather than determined by it: rules of voice leading ruled out some choices, yet within those limits, each player's version could differ from the next player's, and even from performance to performance.",
      "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
      "choices": {
@@ -33,6 +34,7 @@
      "type": "mc",
      "domain": "Craft and Structure",
      "skill": "Text Structure and Purpose",
+     "difficulty": "medium",
      "passage": "Visitors to old European churches and houses are often told that the window panes are thicker at the bottom than at the top because glass is a liquid that has slowly flowed downward over the centuries. The explanation persisted for decades, even in some textbooks. Calculations of the viscosity of medieval glass, however, indicate that at room temperature it would take far longer than the age of the universe for such glass to sag noticeably. The unevenness instead reflects how panes were made: spinning molten glass into a broad disk produced sheets that varied in thickness, and glaziers usually, though not always, set the heavier edge at the bottom. Some old panes have been found installed thick edge up.",
      "prompt": "Which choice best describes the overall structure of the text?",
      "choices": {
@@ -50,6 +52,7 @@
      "type": "mc",
      "domain": "Craft and Structure",
      "skill": "Cross-Text Connections",
+     "difficulty": "medium",
      "passage": "Text 1\nSurveys of hundreds of languages have found that languages spoken by very large populations tend to have simpler systems of word endings than languages spoken by small communities, marking fewer distinctions of case, gender, and tense on the word itself. Some linguists conclude that population size itself drives this simplification: the more speakers a language has, the more pressure there is for its grammar to become easy to use.\n\nText 2\nLinguist Sara Odegaard points out that languages spoken by large populations are also, almost always, languages that many people have learned as adults. Adult learners, unlike children, have notorious difficulty mastering complex systems of word endings, and the forms they use can spread to the wider community. When Odegaard compared languages of similar size, those with a long history of absorbing adult learners had markedly simpler word endings than those without such a history.",
      "prompt": "Based on the texts, how would Odegaard (Text 2) most likely respond to the conclusion drawn by some linguists in Text 1?",
      "choices": {
@@ -67,6 +70,7 @@
      "type": "mc",
      "domain": "Information and Ideas",
      "skill": "Command of Evidence: Textual",
+     "difficulty": "medium",
      "passage": "The following text is from a poem written for this test. In the poem, the speaker watches a heron standing in a river.\n\nThe water hurries past its knees\nas if the bird were stone;\nI took it once for something tired,\na gray coat hung to dry.\nBut every muscle that it owns\nis spent on standing still,\nuntil a silver flicker breaks\nthe surface, and it strikes.",
      "prompt": "Which choice most effectively uses lines from the poem to illustrate the claim that the speaker has revised an earlier impression of the heron's stillness?",
      "choices": {
@@ -84,6 +88,7 @@
      "type": "mc",
      "domain": "Information and Ideas",
      "skill": "Command of Evidence: Quantitative",
+     "difficulty": "medium",
      "passage": "A linguist counted English loanwords in four regional newspapers in a non-English-speaking country, comparing issues from 1900 and 1950. Of the four cities where the papers were published, only one gained a railway link to the capital during that period: the cities of the <i>Coastal Herald</i> and the <i>River Times</i> were already linked by 1900, and the city of the <i>Mountain Gazette</i> was never linked. The linguist hypothesized that a new railway link would be associated with an especially large rise in loanwords. Assuming that the railway reached the city of the <i>Valley Courier</i>, data from the table most strongly support the hypothesis because ______",
      "prompt": "Which choice most effectively uses data from the table to complete the statement?",
      "choices": {
@@ -131,6 +136,7 @@
      "type": "mc",
      "domain": "Information and Ideas",
      "skill": "Inferences",
+     "difficulty": "medium",
      "passage": "Most of the giant planets known as hot Jupiters, which orbit very close to their stars, are thought to have formed much farther out and later migrated inward. Two routes have been proposed. In gradual migration, a young planet spirals inward through the disk of gas surrounding its newly formed star, a process expected to leave its orbit nearly circular and closely aligned with the star's equator. In violent migration, gravitational encounters with other planets fling a planet onto a highly elongated, steeply tilted orbit, which tides raised on the star later shrink and round out. Astronomers have found that a substantial fraction of known hot Jupiters orbit at steep angles to their stars' equators, which suggests that ______",
      "prompt": "Which choice most logically completes the text?",
      "choices": {
@@ -148,6 +154,7 @@
      "type": "mc",
      "domain": "Standard English Conventions",
      "skill": "Boundaries",
+     "difficulty": "medium",
      "passage": "The surviving records of the 1838 survey voyage include a logbook kept by the captain, who wrote in a cramped, heavily abbreviated ______ a set of watercolors of coastlines and harbors painted by the ship's artist, Elias Brand; and dozens of letters sent home by the crew, many of them never delivered.",
      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
      "choices": {
@@ -165,6 +172,7 @@
      "type": "mc",
      "domain": "Standard English Conventions",
      "skill": "Boundaries",
+     "difficulty": "medium",
      "passage": "Many residents of St. Louis distrusted the new bridge across the Mississippi River when it opened in 1874. The Eads Bridge, designed by engineer James Eads and the first major bridge in the world to rely on steel as its primary structural ______ was tested in public, according to a popular account, by leading an elephant across it, on the belief that such an animal would refuse to step onto an unsafe structure.",
      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
      "choices": {
@@ -182,6 +190,7 @@
      "type": "mc",
      "domain": "Standard English Conventions",
      "skill": "Form, Structure, and Sense",
+     "difficulty": "hard",
      "passage": "Archaeologists who excavated a waterlogged settlement in the 1960s recovered dozens of wooden posts but, lacking the funds for laboratory testing, reburied most of them when the site was backfilled. Tree-ring dating has since shown that the few posts they kept were cut in a single winter. If the reburied posts ______ dated before the site was backfilled, the excavators would have known whether the whole settlement was built at once.",
      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
      "choices": {
@@ -199,6 +208,7 @@
      "type": "mc",
      "domain": "Standard English Conventions",
      "skill": "Form, Structure, and Sense",
+     "difficulty": "easy",
      "passage": "For more than a century, the weather diaries kept by the harbor masters of a Baltic port sat largely unread in the city's municipal archive. Since the archive placed digital copies of the diaries online in 2009, the number of studies that draw on their daily records of wind, ice, and sea level ______ more than tripled, and climate scientists now use them to extend instrument records back into the eighteenth century.",
      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
      "choices": {
@@ -216,6 +226,7 @@
      "type": "mc",
      "domain": "Expression of Ideas",
      "skill": "Transitions",
+     "difficulty": "medium",
      "passage": "When wolves were reintroduced to Yellowstone National Park in 1995, many observers credited them with reviving streamside willow and aspen by frightening elk away from the places where the elk had browsed most heavily. Later studies complicated this account: elk numbers also fell because of hunting and growing numbers of bears, and willows recovered unevenly, flourishing in some valleys but not in others. ______ few researchers dispute that the return of wolves altered where and how elk fed in at least some parts of the park.",
      "prompt": "Which choice completes the text with the most logical transition?",
      "choices": {
@@ -233,6 +244,7 @@
      "type": "mc",
      "domain": "Expression of Ideas",
      "skill": "Rhetorical Synthesis",
+     "difficulty": "medium",
      "passage": "While researching a topic, a student has taken the following notes:\n• Rongorongo is a system of glyphs carved on about two dozen wooden objects from Rapa Nui (Easter Island).\n• The script has never been deciphered.\n• Europeans first reached Rapa Nui in 1722.\n• Some scholars argued that islanders created rongorongo only after seeing European writing, possibly during a Spanish visit in 1770.\n• A 2024 radiocarbon study dated the wood of one rongorongo tablet to the 1400s.\n• Radiocarbon dating shows when the tree was cut, not when the glyphs were carved; the glyphs could have been carved on older wood.\n\nThe student wants to present the 2024 finding as a challenge to an earlier view while acknowledging a limitation of the finding.",
      "prompt": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
      "choices": {
@@ -257,6 +269,7 @@
      "type": "mc",
      "domain": "Algebra",
      "skill": "Linear functions",
+     "difficulty": "medium",
      "prompt": "For the linear function <i>f</i>, <i>f</i>(3) − <i>f</i>(−1) = 10 and <i>f</i>(<i>f</i>(0)) = 21. What is the value of <i>f</i>(4)?",
      "choices": {
       "A": "16",
@@ -273,6 +286,7 @@
      "type": "spr",
      "domain": "Algebra",
      "skill": "Linear equations in two variables",
+     "difficulty": "hard",
      "prompt": "In the <i>xy</i>-plane, line ℓ has an <i>x</i>-intercept of (2<i>a</i>, 0) and a <i>y</i>-intercept of (0, <i>a</i> + 3), where <i>a</i> is a nonzero constant. Line ℓ passes through the point (4, 2) and has a positive slope. What is the value of <i>a</i>?",
      "answer": [
       "-2"
@@ -285,6 +299,7 @@
      "type": "mc",
      "domain": "Algebra",
      "skill": "Linear equations in one variable",
+     "difficulty": "hard",
      "prompt": "<i>k</i>(<i>x</i> − 4) = 3<i>x</i> + 2<i>k</i> − 20<br>In the given equation, <i>k</i> is an integer constant. For some values of <i>k</i>, the equation has exactly one solution, and that solution is a positive integer. What is the greatest possible value of that solution?",
      "choices": {
       "A": "5",
@@ -301,6 +316,7 @@
      "type": "spr",
      "domain": "Advanced Math",
      "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+     "difficulty": "hard",
      "prompt": "The equation 2<i>x</i><sup>2</sup> − 7<i>x</i> + <i>k</i> = 0, where <i>k</i> is a constant, has two real solutions, and one solution is 3 greater than the other. What is the value of <i>k</i>?",
      "answer": [
       "13/8",
@@ -314,6 +330,7 @@
      "type": "spr",
      "domain": "Advanced Math",
      "skill": "Nonlinear functions",
+     "difficulty": "hard",
      "prompt": "The function <i>f</i> is defined by <i>f</i>(<i>x</i>) = (<i>x</i><sup>2</sup> − 9)/(<i>x</i><sup>2</sup> − <i>x</i> − 6). The equation <i>f</i>(<i>x</i>) = <i>k</i>, where <i>k</i> is a constant, has no real solution for exactly two values of <i>k</i>. What is the sum of these two values of <i>k</i>?",
      "answer": [
       "11/5",
@@ -327,6 +344,7 @@
      "type": "mc",
      "domain": "Advanced Math",
      "skill": "Equivalent expressions",
+     "difficulty": "medium",
      "prompt": "The polynomial 6<i>x</i><sup>3</sup> + <i>kx</i><sup>2</sup> − 13<i>x</i> + 6, where <i>k</i> is a constant, has 2<i>x</i> − 3 as a factor. What is the value of <i>k</i>?",
      "choices": {
       "A": "−43/3",
@@ -343,6 +361,7 @@
      "type": "mc",
      "domain": "Problem-Solving and Data Analysis",
      "skill": "Percentages",
+     "difficulty": "medium",
      "prompt": "A store increased the price of a jacket by <i>x</i>%. Later, it decreased the new price by 2<i>x</i>%. The final price was 12% less than the original price. What is the value of <i>x</i>?",
      "choices": {
       "A": "6",
@@ -359,6 +378,7 @@
      "type": "mc",
      "domain": "Problem-Solving and Data Analysis",
      "skill": "One-variable data: distributions and measures of center and spread",
+     "difficulty": "medium",
      "prompt": "A data set consists of 9 numbers with a mean of 40 and a median of 38. Two numbers, 20 and 70, are added to the data set. Which of the following must be true about the new data set of 11 numbers?",
      "choices": {
       "A": "The mean is greater than in the original data set, and the median is the same.",
@@ -375,6 +395,7 @@
      "type": "mc",
      "domain": "Geometry and Trigonometry",
      "skill": "Right triangles and trigonometry",
+     "difficulty": "medium",
      "prompt": "In triangle <i>ABC</i>, angle <i>B</i> is a right angle and tan <i>A</i> = 3/4. Point <i>D</i> lies on <i>AC</i> so that <i>BD</i> is perpendicular to <i>AC</i>. If <i>AD</i> = 9.6, what is the length of <i>BC</i>?",
      "choices": {
       "A": "7.2",
@@ -391,6 +412,7 @@
      "type": "mc",
      "domain": "Geometry and Trigonometry",
      "skill": "Circles",
+     "difficulty": "hard",
      "prompt": "A sector of a circle has a perimeter of 30 centimeters and an area of 50 square centimeters. The central angle of the sector is less than 180°. What is the radius of the circle, in centimeters?",
      "choices": {
       "A": "5",

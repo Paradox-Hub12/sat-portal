@@ -377,7 +377,7 @@
      "type": "mc",
      "domain": "Standard English Conventions",
      "skill": "Boundaries",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "passage": "The engraver made a proof of the image before polishing the printing plate. The proof contains a faint line near its border ______ absent from impressions made after polishing. The faint line is thought to mark a guideline used when the engraver positioned the design. This difference allows a conservator to distinguish early impressions from later ones, even if the paper on which they were printed is similar.",
      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
      "choices": {
@@ -441,7 +441,7 @@
       "D": "Consequently,"
      },
      "answer": "D",
-     "explanation": "Choice D is the best answer because “Consequently,” fits the context. The joints concealed the difference, so distant images missed it. Choice C is incorrect. The statement describes a consequence rather than illustrating a type of brick. Choice B is incorrect. The relationship is not temporal. Choice A is incorrect. The photographic limitation follows the concealment."
+     "explanation": "Choice D is the best answer because “Consequently,” fits the context. The joints concealed the difference, so distant images missed it. Choice C is incorrect. The photographs' failure to show the repair is a result of the concealment, not an example of it. Choice B is incorrect. The relationship is not temporal. Choice A is incorrect. The photographic limitation follows the concealment."
     },
     {
      "id": "rw1-25",
@@ -459,7 +459,7 @@
       "D": "A rubber roller is used to spread ink over the raised surface of the press."
      },
      "answer": "A",
-     "explanation": "Choice A is the best answer because it contrasts what each roller does: one spreads ink and the other presses paper. Choice D is incorrect. it explains the role of only one roller. Choice B is incorrect. it contrasts the rollers' materials, not their functions. Choice C is incorrect. it identifies parts of the press without comparing what the rollers do."
+     "explanation": "Choice A is the best answer because it contrasts what each roller does: one spreads ink and the other presses paper. Choice D is incorrect because it explains the role of only one roller. Choice B is incorrect because it contrasts the rollers' materials, not their functions. Choice C is incorrect because it identifies parts of the press without comparing what the rollers do."
     },
     {
      "id": "rw1-26",
@@ -538,7 +538,7 @@
       "D": "adapted"
      },
      "answer": "D",
-     "explanation": "Choice D is the best answer because “adapted” fits the context. The description is adapted to the purpose of settling precedence disputes. Choice B is incorrect. The selection serves a purpose rather than being accidental. Choice A is incorrect. The focus is compatible with the purpose. Choice C is incorrect. The focus is central to the administrative use, not subordinate."
+     "explanation": "Choice D is the best answer because “adapted” fits the context. The description is adapted to the purpose of settling precedence disputes. Choice B is incorrect. The selective description fits the administrative function rather than being unrelated to it. Choice A is incorrect. The focus is compatible with the purpose. Choice C is incorrect. The focus is central to the administrative use, not subordinate."
     },
     {
      "id": "rw2-03",
@@ -691,7 +691,7 @@
      "domain": "Information and Ideas",
      "skill": "Command of Evidence: Quantitative",
      "difficulty": "hard",
-     "passage": "An experimental system uses two membranes to separate a dissolved compound from a solution. Engineers measured the amount recovered from equal samples at four temperatures. They had expected membrane R's advantage over membrane S to increase consistently with temperature, on the assumption that the two materials responded differently to heat. However, a comparison of the plotted measurements led them to reject that prediction. Both membranes recovered more compound at higher temperatures. The engineers emphasized that their conclusion concerned the relative performance of the two membranes over the observed range, rather than the absolute amount recovered by either membrane considered in isolation.",
+     "passage": "An experimental system uses two membranes to separate a dissolved compound from a solution. Engineers measured the amount recovered from equal samples at four temperatures. They had expected membrane R's advantage over membrane S to increase consistently with temperature, on the assumption that the two materials responded differently to heat. However, a comparison of the plotted measurements led them to reject that prediction. Neither membrane recovered less compound at a higher temperature than at a lower one. The engineers emphasized that their conclusion concerned the relative performance of the two membranes over the observed range, rather than the absolute amount recovered by either membrane considered in isolation.",
      "prompt": "Which choice best describes the evidence that contradicts the prediction?",
      "choices": {
       "A": "R recovers less compound at 60°C than it recovers at 40°C.",
@@ -720,7 +720,7 @@
      },
      "answer": "D",
      "figure": "<svg role=\"img\" aria-label=\"Intact structures detected; K: 40, L: 70, M: 50, N: 30\" viewBox=\"0 0 500 310\" style=\"max-width:460px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit;font-size:16px;fill:currentColor\"><text x=\"250\" y=\"17\" text-anchor=\"middle\" >Intact structures detected</text><line x1=\"85\" y1=\"230.0\" x2=\"465\" y2=\"230.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"234.0\" text-anchor=\"end\" >0</text><line x1=\"85\" y1=\"205.0\" x2=\"465\" y2=\"205.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"209.0\" text-anchor=\"end\" >10</text><line x1=\"85\" y1=\"180.0\" x2=\"465\" y2=\"180.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"184.0\" text-anchor=\"end\" >20</text><line x1=\"85\" y1=\"155.0\" x2=\"465\" y2=\"155.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"159.0\" text-anchor=\"end\" >30</text><line x1=\"85\" y1=\"130.0\" x2=\"465\" y2=\"130.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"134.0\" text-anchor=\"end\" >40</text><line x1=\"85\" y1=\"105.0\" x2=\"465\" y2=\"105.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"109.0\" text-anchor=\"end\" >50</text><line x1=\"85\" y1=\"80.0\" x2=\"465\" y2=\"80.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"84.0\" text-anchor=\"end\" >60</text><line x1=\"85\" y1=\"55.0\" x2=\"465\" y2=\"55.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"59.0\" text-anchor=\"end\" >70</text><line x1=\"85\" y1=\"30.0\" x2=\"465\" y2=\"30.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"34.0\" text-anchor=\"end\" >80</text><line x1=\"85\" y1=\"30\" x2=\"85\" y2=\"230\" stroke=\"currentColor\" /><line x1=\"85\" y1=\"230\" x2=\"465\" y2=\"230\" stroke=\"currentColor\" /><text x=\"132.5\" y=\"252\" text-anchor=\"middle\" >K</text><text x=\"227.5\" y=\"252\" text-anchor=\"middle\" >L</text><text x=\"322.5\" y=\"252\" text-anchor=\"middle\" >M</text><text x=\"417.5\" y=\"252\" text-anchor=\"middle\" >N</text><rect x=\"110.5\" y=\"130.0\" width=\"44\" height=\"100.0\" fill=\"currentColor\"/><rect x=\"205.5\" y=\"55.0\" width=\"44\" height=\"175.0\" fill=\"currentColor\"/><rect x=\"300.5\" y=\"105.0\" width=\"44\" height=\"125.0\" fill=\"currentColor\"/><rect x=\"395.5\" y=\"155.0\" width=\"44\" height=\"75.0\" fill=\"currentColor\"/></svg>",
-     "explanation": "Choice D is the best answer because procedure N used slow drying yet detected only 30 structures, fewer than procedure K's 40, so slow drying alone was not sufficient to beat procedure K. Choice A is incorrect. procedure L (70) detected far more structures than procedure K (40). Choice C is incorrect. procedure N (30) detected fewer structures than procedure L (70). Choice B is incorrect. procedure M (50) detected more structures than procedure N (30)."
+     "explanation": "Choice D is the best answer because procedure N used slow drying yet detected only 30 structures, fewer than procedure K's 40, so slow drying alone was not sufficient to beat procedure K. Choice A is incorrect because procedure L (70) detected far more structures than procedure K (40). Choice C is incorrect because procedure N (30) detected fewer structures than procedure L (70). Choice B is incorrect because procedure M (50) detected more structures than procedure N (30)."
     },
     {
      "id": "rw2-13",
@@ -810,7 +810,7 @@
       "D": "; in fact;"
      },
      "answer": "C",
-     "explanation": "Choice C is the best answer. A semicolon separates clauses and a comma sets off in fact. Choice A is incorrect. The conjunctive phrase is misplaced between clauses. Choice D is incorrect. “In fact” should be followed by a comma in this position. Choice B is incorrect. A comma alone cannot connect the independent clauses around in fact."
+     "explanation": "Choice C is the best answer. A semicolon separates clauses and a comma sets off in fact. Choice A is incorrect. With no punctuation before “in fact,” the phrase attaches to the first independent clause, and the semicolon then wrongly separates it from the clause it introduces. Choice D is incorrect. “In fact” should be followed by a comma in this position. Choice B is incorrect. A comma alone cannot connect the independent clauses around in fact."
     },
     {
      "id": "rw2-18",
@@ -1079,7 +1079,7 @@
       "D": "9"
      },
      "answer": "B",
-     "explanation": "Choice B is correct. The net decrease is 4 hooks per hour; 38−4h≥10 gives h≤7. Choice A uses a net reduction of 2 rather than 4 and overlooks the limit. Choice C uses a reduction of 6 hooks per hour. Choice D divides all 38 empty hooks by 4."
+     "explanation": "Choice B is correct. The net decrease is 4 hooks per hour; 38−4h≥10 gives h≤7. Choice A adds the 10 required empty hooks to 38 instead of subtracting them, giving (38+10)/4=12. Choice C uses a reduction of 6 hooks per hour. Choice D divides all 38 empty hooks by 4."
     },
     {
      "id": "math1-06",
@@ -1104,7 +1104,7 @@
      "number": 7,
      "type": "mc",
      "domain": "Advanced Math",
-     "skill": "Equivalent expressions",
+     "skill": "Nonlinear equations in one variable and systems of equations in two variables",
      "difficulty": "medium",
      "prompt": "The area of a rectangle with width x and length x+11 is 60 square units. Which value of x gives the width?",
      "choices": {
@@ -1249,7 +1249,7 @@
      },
      "answer": "A",
      "figure": "<svg role=\"img\" aria-label=\"Scatterplot; fitted line y=4x+0; observations [(1, 5), (2, 7), (3, 14), (4, 14), (5, 21), (6, 24), (7, 27), (8, 34), (9, 36)].\" viewBox=\"0 0 500 310\" style=\"max-width:460px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit;font-size:16px;fill:currentColor\"><text x=\"250\" y=\"17\" text-anchor=\"middle\" >Measured output</text><line x1=\"75\" y1=\"30\" x2=\"75\" y2=\"230\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"250\" text-anchor=\"middle\" >0</text><line x1=\"113\" y1=\"30\" x2=\"113\" y2=\"230\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"113\" y=\"250\" text-anchor=\"middle\" >1</text><line x1=\"151\" y1=\"30\" x2=\"151\" y2=\"230\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"151\" y=\"250\" text-anchor=\"middle\" >2</text><line x1=\"189\" y1=\"30\" x2=\"189\" y2=\"230\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"189\" y=\"250\" text-anchor=\"middle\" >3</text><line x1=\"227\" y1=\"30\" x2=\"227\" y2=\"230\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"227\" y=\"250\" text-anchor=\"middle\" >4</text><line x1=\"265\" y1=\"30\" x2=\"265\" y2=\"230\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"265\" y=\"250\" text-anchor=\"middle\" >5</text><line x1=\"303\" y1=\"30\" x2=\"303\" y2=\"230\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"303\" y=\"250\" text-anchor=\"middle\" >6</text><line x1=\"341\" y1=\"30\" x2=\"341\" y2=\"230\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"341\" y=\"250\" text-anchor=\"middle\" >7</text><line x1=\"379\" y1=\"30\" x2=\"379\" y2=\"230\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"379\" y=\"250\" text-anchor=\"middle\" >8</text><line x1=\"417\" y1=\"30\" x2=\"417\" y2=\"230\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"417\" y=\"250\" text-anchor=\"middle\" >9</text><line x1=\"455\" y1=\"30\" x2=\"455\" y2=\"230\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"455\" y=\"250\" text-anchor=\"middle\" >10</text><line x1=\"75\" y1=\"230.0\" x2=\"455\" y2=\"230.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"65\" y=\"234.0\" text-anchor=\"end\" >0</text><line x1=\"75\" y1=\"180.0\" x2=\"455\" y2=\"180.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"65\" y=\"184.0\" text-anchor=\"end\" >10</text><line x1=\"75\" y1=\"130.0\" x2=\"455\" y2=\"130.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"65\" y=\"134.0\" text-anchor=\"end\" >20</text><line x1=\"75\" y1=\"80.0\" x2=\"455\" y2=\"80.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"65\" y=\"84.0\" text-anchor=\"end\" >30</text><line x1=\"75\" y1=\"30.0\" x2=\"455\" y2=\"30.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"65\" y=\"34.0\" text-anchor=\"end\" >40</text><line x1=\"75\" y1=\"30\" x2=\"75\" y2=\"230\" stroke=\"currentColor\" /><line x1=\"75\" y1=\"230\" x2=\"455\" y2=\"230\" stroke=\"currentColor\" /><text x=\"265\" y=\"280\" text-anchor=\"middle\" >Trial setting</text><line x1=\"75\" y1=\"230.0\" x2=\"455\" y2=\"30.0\" stroke=\"currentColor\" stroke-width=\"2.5\"/><circle cx=\"113\" cy=\"205.0\" r=\"4\" fill=\"currentColor\" /><circle cx=\"151\" cy=\"195.0\" r=\"4\" fill=\"currentColor\" /><circle cx=\"189\" cy=\"160.0\" r=\"4\" fill=\"currentColor\" /><circle cx=\"227\" cy=\"160.0\" r=\"4\" fill=\"currentColor\" /><circle cx=\"265\" cy=\"125.0\" r=\"4\" fill=\"currentColor\" /><circle cx=\"303\" cy=\"110.0\" r=\"4\" fill=\"currentColor\" /><circle cx=\"341\" cy=\"95.0\" r=\"4\" fill=\"currentColor\" /><circle cx=\"379\" cy=\"60.0\" r=\"4\" fill=\"currentColor\" /><circle cx=\"417\" cy=\"50.0\" r=\"4\" fill=\"currentColor\" /></svg>",
-     "explanation": "Choice A is correct. The fitted line has slope 4; 4(8−3)=20. Choice D reports the change in x. Choice B uses the slope times 8 rather than the change in x. Choice C reports the prediction at x=3 without the intercept."
+     "explanation": "Choice A is correct. The fitted line has slope 4; 4(8−3)=20. Choice D reports the change in x. Choice B uses the slope times 8 rather than the change in x. Choice C reports the predicted value at x=3, 4(3)=12, rather than the change in the prediction."
     },
     {
      "id": "math1-16",
@@ -1375,7 +1375,7 @@
      "number": 1,
      "type": "mc",
      "domain": "Algebra",
-     "skill": "Linear inequalities in one or two variables",
+     "skill": "Systems of two linear equations in two variables",
      "difficulty": "medium",
      "prompt": "A company purchases rolls of paper in packages of 5 or 12 rolls. A shipment contains 19 packages and 151 rolls. How many packages contain 12 rolls?",
      "choices": {
@@ -1481,7 +1481,7 @@
       "D": "25"
      },
      "answer": "A",
-     "explanation": "Choice A is correct. With k large packets, profit is 7k+4(31−k)=124+3k. Thus k≥17. Choice C rounds the required count down. Choice D divides the entire target by 7. Choice B uses $3 per packet but subtracts 118 rather than 124 from the target."
+     "explanation": "Choice A is correct. With k large packets, profit is 7k+4(31−k)=124+3k. Thus k≥17. Choice C is one less than the minimum; with 16 large packets the profit is 124+3(16)=172, which is less than $175. Choice D divides the entire target by 7. Choice B uses $3 per packet but subtracts 118 rather than 124 from the target."
     },
     {
      "id": "math2-08",
@@ -1662,7 +1662,7 @@
      "type": "spr",
      "domain": "Algebra",
      "skill": "Linear equations in one variable",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "A technician compares two sensors. For a true value x, sensor A reports 1.2x−6 and sensor B reports 0.9x+3. Their readings coincide at x=k. At x=2k, by how much does sensor A's reading exceed sensor B's reading?",
      "answer": [
       "9"
@@ -1693,7 +1693,7 @@
      "type": "mc",
      "domain": "Algebra",
      "skill": "Linear equations in one variable",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "A club initially has 40 members, including 16 who are trained volunteers. Exactly 8 additional trained volunteers join, and then some untrained members join. The trained volunteers constitute 40% of the final membership. How many untrained members joined after the trained volunteers?",
      "choices": {
       "A": "8",

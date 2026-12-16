@@ -89,7 +89,7 @@
      "type": "mc",
      "domain": "Information and Ideas",
      "skill": "Inferences",
-     "passage": "During the Dutch “tulip mania” of 1636–1637, prices for rare striped tulip bulbs rose to extraordinary levels before collapsing in February 1637. Yet household probate inventories from the period rarely list tulip bulbs among people’s possessions, even in Amsterdam and Haarlem. Notary records from provincial tavern auctions, by contrast, document hundreds of promissory notes for bulbs traded among professional florists on credit, with no money due until the bulbs were lifted from the ground in spring. Historians comparing the two kinds of records conclude that ______",
+     "passage": "During the Dutch “tulip mania” of 1636–1637, prices for rare striped tulip bulbs rose to extraordinary levels before collapsing in February 1637. Yet household probate inventories from the period rarely list tulip bulbs among people’s possessions, even in Amsterdam and Haarlem. Notary records from provincial tavern auctions, by contrast, document hundreds of promissory notes for bulbs traded among professional florists on credit, with no money due until the bulbs were lifted from the ground in early summer. Historians comparing the two kinds of records conclude that ______",
      "prompt": "Which choice most logically completes the text?",
      "choices": {
       "A": "tulip bulbs were owned by most ordinary households in the Dutch Republic at the height of the mania.",
@@ -256,7 +256,7 @@
      "number": 2,
      "type": "mc",
      "domain": "Algebra",
-     "skill": "Linear equations in one variable",
+     "skill": "Linear functions",
      "prompt": "A measuring instrument displays 17 when its actual input is 5 and displays 29 when its actual input is 11. The displayed value is a linear function of the actual input. What displayed value corresponds to actual input 0?",
      "choices": {
       "A": "7",

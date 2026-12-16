@@ -414,7 +414,7 @@
       "D": "in the region, and"
      },
      "answer": "A",
-     "explanation": "Choice A is the best answer. A colon introduces a list after a complete clause. Choice C is incorrect. The list is not an independent clause. Choice D is incorrect. The conjunction does not grammatically join the list to the clause. Choice B is incorrect. No punctuation separates the introductory clause from the list."
+     "explanation": "Choice A is the best answer. A colon introduces a list after a complete clause. Choice C is incorrect. The list is not an independent clause. Choice D is incorrect. The conjunction does not grammatically join the list to the clause. Choice B is incorrect. No punctuation separates the complete clause from the list it introduces."
     },
     {
      "id": "rw1-23",
@@ -486,7 +486,7 @@
       "D": "The original telescope has a mirror 0.8 meters wide and is used for studying variable stars."
      },
      "answer": "C",
-     "explanation": "Choice C is the best answer. The choice compares both diameters and specifies the factor of two. Choice B is incorrect. The shared use does not compare mirror size. Choice D is incorrect. Only one diameter is stated. Choice A is incorrect. Dates and research use do not compare diameters."
+     "explanation": "Choice C is the best answer. The choice compares both diameters and specifies the factor of two. Choice B is incorrect. The shared use does not compare mirror size. Choice D is incorrect because it only one diameter is stated. Choice A is incorrect. Dates and research use do not compare diameters."
     },
     {
      "id": "rw1-27",
@@ -620,7 +620,7 @@
       "D": "It compares several collections and identifies their different recording methods."
      },
      "answer": "A",
-     "explanation": "Choice A is the best answer. The metadata enables comparisons and identification. Choice D is incorrect. Only one collection is described. Choice C is incorrect. No theory is introduced or abandoned. Choice B is incorrect. No reduction in collecting is proposed."
+     "explanation": "Choice A is the best answer. The metadata enables comparisons and identification. Choice D is incorrect because it only one collection is described. Choice C is incorrect. No theory is introduced or abandoned. Choice B is incorrect. No reduction in collecting is proposed."
     },
     {
      "id": "rw2e-07",
@@ -630,7 +630,7 @@
      "skill": "Cross-Text Connections",
      "difficulty": "medium",
      "passage": "Text 1\nA design instructor finds that students become more familiar with measuring tools by making small wooden objects by hand. The process exposes errors that are easily overlooked on a computer screen.\n\nText 2\nAnother instructor uses computer models to let students experiment with the dimensions of wooden objects before cutting any material. She finds that making virtual changes encourages students to consider several alternatives.",
-     "prompt": "Based on the texts, both authors would most likely agree with which statement?",
+     "prompt": "Which statement about the two instructors is best supported by the texts?",
      "choices": {
       "A": "Both instructors describe ways to learn about construction and dimensions.",
       "B": "Both argue that students should make objects of identical size.",
@@ -1024,7 +1024,7 @@
       "D": "Plant wax resisted water best, while mineral powder resisted scratches most effectively."
      },
      "answer": "D",
-     "explanation": "Choice D is the best answer. The two distinct advantages explain why the choice depends on intended use. Choice B is incorrect. The recommendation is misstated and no reason is supplied. Choice C is incorrect. Only water resistance is addressed. Choice A is incorrect. Only scratch resistance is addressed."
+     "explanation": "Choice D is the best answer. The two distinct advantages explain why the choice depends on intended use. Choice B is incorrect. The recommendation is misstated and no reason is supplied. Choice C is incorrect because it only water resistance is addressed. Choice A is incorrect because it only scratch resistance is addressed."
     }
    ]
   },
@@ -1310,7 +1310,7 @@
      },
      "answer": "D",
      "figure": "<svg viewBox=\"0 0 340 300\" role=\"img\" aria-label=\"Line graph of oxygen production at four light intensities: Low, Mid, High, Highest. Species A: 18, 39, 52, 52. Species B: 9, 27, 46, 74.\" style=\"max-width:380px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit\"><line x1=\"52.0\" y1=\"14\" x2=\"52.0\" y2=\"254\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"52.0\" y=\"269.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\"></text><line x1=\"109.1\" y1=\"14\" x2=\"109.1\" y2=\"254\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"109.1\" y=\"269.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">Low</text><line x1=\"166.2\" y1=\"14\" x2=\"166.2\" y2=\"254\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"166.2\" y=\"269.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">Mid</text><line x1=\"223.2\" y1=\"14\" x2=\"223.2\" y2=\"254\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"223.2\" y=\"269.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">High</text><line x1=\"280.3\" y1=\"14\" x2=\"280.3\" y2=\"254\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"280.3\" y=\"269.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">Highest</text><line x1=\"52\" y1=\"254.0\" x2=\"326\" y2=\"254.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46.0\" y=\"257.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">0</text><line x1=\"52\" y1=\"224.0\" x2=\"326\" y2=\"224.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46.0\" y=\"227.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">10</text><line x1=\"52\" y1=\"194.0\" x2=\"326\" y2=\"194.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46.0\" y=\"197.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">20</text><line x1=\"52\" y1=\"164.0\" x2=\"326\" y2=\"164.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46.0\" y=\"167.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">30</text><line x1=\"52\" y1=\"134.0\" x2=\"326\" y2=\"134.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46.0\" y=\"137.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">40</text><line x1=\"52\" y1=\"104.0\" x2=\"326\" y2=\"104.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46.0\" y=\"107.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">50</text><line x1=\"52\" y1=\"74.0\" x2=\"326\" y2=\"74.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46.0\" y=\"77.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">60</text><line x1=\"52\" y1=\"44.0\" x2=\"326\" y2=\"44.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46.0\" y=\"47.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">70</text><line x1=\"52\" y1=\"14.0\" x2=\"326\" y2=\"14.0\" stroke=\"currentColor\" stroke-opacity=\".15\"/><text x=\"46.0\" y=\"17.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">80</text><line x1=\"52\" y1=\"254\" x2=\"326\" y2=\"254\" stroke=\"currentColor\" stroke-width=\"1.3\"/><line x1=\"52\" y1=\"14\" x2=\"52\" y2=\"254\" stroke=\"currentColor\" stroke-width=\"1.3\"/><line x1=\"109.1\" y1=\"200.0\" x2=\"166.2\" y2=\"137.0\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"166.2\" y1=\"137.0\" x2=\"223.2\" y2=\"98.0\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"223.2\" y1=\"98.0\" x2=\"280.3\" y2=\"98.0\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"109.1\" y1=\"227.0\" x2=\"166.2\" y2=\"173.0\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"166.2\" y1=\"173.0\" x2=\"223.2\" y2=\"116.0\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"223.2\" y1=\"116.0\" x2=\"280.3\" y2=\"32.0\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"109.1\" cy=\"200.0\" r=\"3.8\" fill=\"currentColor\"/><circle cx=\"166.2\" cy=\"137.0\" r=\"3.8\" fill=\"currentColor\"/><circle cx=\"223.2\" cy=\"98.0\" r=\"3.8\" fill=\"currentColor\"/><circle cx=\"280.3\" cy=\"98.0\" r=\"3.8\" fill=\"currentColor\"/><text x=\"288.3\" y=\"102.0\" font-size=\"11.5\" text-anchor=\"start\" fill=\"currentColor\">A</text><circle cx=\"109.1\" cy=\"227.0\" r=\"3.8\" fill=\"currentColor\"/><circle cx=\"166.2\" cy=\"173.0\" r=\"3.8\" fill=\"currentColor\"/><circle cx=\"223.2\" cy=\"116.0\" r=\"3.8\" fill=\"currentColor\"/><circle cx=\"280.3\" cy=\"32.0\" r=\"3.8\" fill=\"currentColor\"/><text x=\"288.3\" y=\"36.0\" font-size=\"11.5\" text-anchor=\"start\" fill=\"currentColor\">B</text><text x=\"189.0\" y=\"294\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Light intensity</text><text transform=\"translate(13 134.0) rotate(-90)\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Oxygen production (units)</text></svg>",
-     "explanation": "Choice D is the best answer because species A's rate stays at 52 units from High to Highest, so more light no longer helps it, while species B's rate rises from 46 to 74 units, so B has not yet reached that point. Choice C is incorrect because species A has the greater rate at the lowest level (18 versus 9), but species B has the greater rate at the highest level (74 versus 52). Choice B is incorrect because between Mid and Highest, species A increases by 13 units and species B by 47. Choice A is incorrect because the difference is 9 units at the lowest level and 22 at the highest, so it does not shrink steadily."
+     "explanation": "Choice D is the best answer because species A's rate stays at 52 units from High to Highest, so more light no longer helps it, while species B's rate rises from 46 to 74 units, so B has not yet reached that point. Choice C is incorrect because species A has the greater rate at the lowest level (18 versus 9), but species B has the greater rate at the highest level (74 versus 52). Choice B is incorrect because between Mid and Highest, species A increases by 13 units and species B by 47. Choice A is incorrect because species A exceeds species B by 9 units at Low and 12 at Mid, and species B exceeds species A by 22 at Highest, so the difference does not shrink as intensity increases."
     },
     {
      "id": "rw2h-15",
@@ -1735,7 +1735,7 @@
      },
      "answer": "C",
      "explanation": "Choice C is correct. By the Pythagorean theorem, <i>PR</i> = √(29² − 20²) = √441 = 21. The cosine of angle <i>P</i> is the adjacent leg over the hypotenuse, <i>PR</i>/<i>PQ</i> = 21/29. Choice A is sin <i>P</i>, the opposite leg over the hypotenuse. Choice B is tan <i>P</i>, the opposite leg over the adjacent leg. Choice D is the adjacent leg over the opposite leg, the reciprocal of tan <i>P</i>.",
-     "figure": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Right triangle PQR with the right angle at R. Hypotenuse PQ is 29 and leg QR is 20.\" style=\"max-width:330px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit\"><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"><path d=\"M40 170 L280 40 L280 170 Z\"/><path d=\"M267 170 V157 H280\"/></g><g fill=\"currentColor\" font-size=\"13\"><text x=\"24\" y=\"175\">P</text><text x=\"286\" y=\"40\">Q</text><text x=\"286\" y=\"182\">R</text><text x=\"150\" y=\"95\" text-anchor=\"end\">29</text><text x=\"290\" y=\"110\">20</text></g></svg>"
+     "figure": "<svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Right triangle PQR with the right angle at R. Hypotenuse PQ is 29 and leg QR is 20.\" style=\"max-width:330px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit\"><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"><path d=\"M40 170 L280 40 L280 170 Z\"/><path d=\"M267 170 V157 H280\"/></g><g fill=\"currentColor\" font-size=\"13\"><text x=\"24\" y=\"175\">P</text><text x=\"286\" y=\"40\">Q</text><text x=\"286\" y=\"182\">R</text><text x=\"150\" y=\"95\" text-anchor=\"end\">29</text><text x=\"290\" y=\"110\">20</text></g><text x=\"160\" y=\"197\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">Figure not drawn to scale</text></svg>"
     },
     {
      "id": "math1-12",

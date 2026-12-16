@@ -1130,7 +1130,7 @@
       "D": "36"
      },
      "answer": "B",
-     "explanation": "Choice B is correct. Substituting 3 for <i>x</i> gives <i>f</i>(3) = 2(3)² − 5 = 2(9) − 5 = 13. Choice A results from computing 2(3) + 1 instead of squaring 3. Choice C results from squaring 2(3) instead of squaring 3 alone: 6² − 5 = 31. Choice D results from squaring 2(3) and leaving off the −5."
+     "explanation": "Choice B is correct. Substituting 3 for <i>x</i> gives <i>f</i>(3) = 2(3)² − 5 = 2(9) − 5 = 13. Choice A is incorrect; substituting 3 for <i>x</i> correctly gives 13, and 7 doesn’t come from any step of that calculation. Choice C results from squaring 2(3) instead of squaring 3 alone: 6² − 5 = 31. Choice D results from squaring 2(3) and leaving off the −5."
     },
     {
      "id": "math1-04",
@@ -1283,7 +1283,7 @@
      "type": "spr",
      "domain": "Algebra",
      "skill": "Linear equations in one variable",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "(<i>x</i> + 3)/4 − (<i>x</i> − 1)/6 = 2<br><br>What value of <i>x</i> is the solution to the given equation?",
      "answer": [
       "13"
@@ -1394,7 +1394,7 @@
      "type": "spr",
      "domain": "Algebra",
      "skill": "Linear functions",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "prompt": "In the <i>x</i><i>y</i>-plane, a line passes through the points (2, 7) and (<i>k</i>, 19) and is parallel to the line with equation <i>y</i> = 3<i>x</i> − 4. What is the value of <i>k</i>?",
      "answer": [
       "6"
@@ -1786,7 +1786,7 @@
       "D": "6"
      },
      "answer": "B",
-     "explanation": "Choice B is correct. If 2<i>x</i> − 7 = <i>x</i> − 2, then <i>x</i> = 5; check: |3| = 3 = 5 − 2. If 2<i>x</i> − 7 = −(<i>x</i> − 2), then 3<i>x</i> = 9 and <i>x</i> = 3; check: |−1| = 1 = 3 − 2. Both are solutions, so their sum is 8. Choice A is only one solution. Choice C is only the other solution. Choice D may result from an error in the second case, such as solving 2<i>x</i> − 7 = −<i>x</i> − 2."
+     "explanation": "Choice B is correct. If 2<i>x</i> − 7 = <i>x</i> − 2, then <i>x</i> = 5; check: |3| = 3 = 5 − 2. If 2<i>x</i> − 7 = −(<i>x</i> − 2), then 3<i>x</i> = 9 and <i>x</i> = 3; check: |−1| = 1 = 3 − 2. Both are solutions, so their sum is 8. Choice A is only one solution. Choice C is only the other solution. Choice D is incorrect; 6 is not the sum of the two solutions, 5 and 3."
     },
     {
      "id": "math2-22",

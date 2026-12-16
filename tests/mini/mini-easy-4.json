@@ -43,7 +43,7 @@
       "D": "adaptable"
      },
      "answer": "B",
-     "explanation": "Choice B is the best answer because “consistent” fits the context. The template produces similar curves repeatedly. Choice D is incorrect. Suggests the shapes can be modified for different uses, not that they match. Choice C is incorrect. Suggests more detailed curves, which the template does not establish. Choice A is incorrect. Suggests unusual or recognizable features, rather than sameness across chairs.",
+     "explanation": "Choice B is the best answer because “consistent” fits the context. The template produces similar curves repeatedly. Choice D is incorrect because it suggests the shapes can be modified for different uses, not that they match. Choice C is incorrect because it suggests more detailed curves, which the template does not establish. Choice A is incorrect because it suggests unusual or recognizable features, rather than sameness across chairs.",
      "difficulty": "easy"
     },
     {
@@ -79,7 +79,7 @@
       "D": "It identifies a scientific use for the accumulated structures described earlier."
      },
      "answer": "D",
-     "explanation": "Choice D is the best answer. It connects accumulated structures and species preferences to historical temperature reconstruction. Choice C is incorrect. the sentence explains how the structures are used, not why they settle. Choice B is incorrect. The sentence explains a use, not a barrier. Choice A is incorrect. the sentence presents a use of the structures, not a limitation.",
+     "explanation": "Choice D is the best answer. It connects accumulated structures and species preferences to historical temperature reconstruction. Choice C is incorrect. The sentence explains how the structures are used, not why they settle. Choice B is incorrect. The sentence explains a use, not a barrier. Choice A is incorrect. The sentence presents a use of the structures, not a limitation.",
      "difficulty": "easy"
     },
     {
@@ -247,7 +247,7 @@
       "D": "−6"
      },
      "answer": "B",
-     "explanation": "Choice B is correct. Solve for <i>y</i>: −3<i>y</i> = −6<i>x</i> + 18, so <i>y</i> = 2<i>x</i> − 6. The slope is 2. Choice D uses the <i>y</i>-intercept instead of the slope. Choice C drops the negative sign when dividing by −3. Choice A uses the coefficient of <i>x</i> without dividing by 3.",
+     "explanation": "Choice B is correct. Solve for <i>y</i>: −3<i>y</i> = −6<i>x</i> + 18, so <i>y</i> = 2<i>x</i> − 6. The slope is 2. Choice D uses the <i>y</i>-intercept instead of the slope. Choice C results from a sign error when dividing −6<i>x</i> by −3 to isolate <i>y</i>. Choice A uses the coefficient of <i>x</i> without dividing by 3.",
      "difficulty": "easy"
     },
     {
@@ -264,7 +264,7 @@
       "D": "The depth at the beginning of the descent."
      },
      "answer": "D",
-     "explanation": "Choice D is correct. At t=0, d(0)=4. The intercept is the starting depth. Choice B is incorrect. This is the slope, 3. Choice C is incorrect. d(3)=13, not 4. Choice A is incorrect. The intercept is a depth, not elapsed time.",
+     "explanation": "Choice D is correct. At t=0, d(0)=4. The intercept is the starting depth. Choice B is incorrect because the increase in depth each minute is the slope, 3. Choice C is incorrect because d(3)=13, not 4. Choice A is incorrect. The intercept is a depth, not elapsed time.",
      "difficulty": "easy"
     },
     {
@@ -333,7 +333,7 @@
       "D": "850"
      },
      "answer": "A",
-     "explanation": "Choice A is correct. Set up the proportion 350 / 2.1 = <i>x</i> / 5.4. Notice 5.4 / 2.1 = 54 / 21 = 18 / 7, so <i>x</i> = 350 × (18/7) = 50 × 18 = 900 milliliters. Choice B doubles 350 mL as if scaling to 4.2 liters. Choice D approximates the ratio inaccurately. Choice C triples 350 mL as if scaling to 6.3 liters.",
+     "explanation": "Choice A is correct. Set up the proportion 350 / 2.1 = <i>x</i> / 5.4. Notice 5.4 / 2.1 = 54 / 21 = 18 / 7, so <i>x</i> = 350 × (18/7) = 50 × 18 = 900 milliliters. Choice B doubles 350 mL as if scaling to 4.2 liters. Choice D is incorrect; at this ratio, 850 milliliters of concentrate would make only 850 × 2.1 / 350 = 5.1 liters of punch, not 5.4. Choice C triples 350 mL as if scaling to 6.3 liters.",
      "difficulty": "easy"
     },
     {

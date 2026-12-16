@@ -16,6 +16,7 @@
      "type": "mc",
      "domain": "Craft and Structure",
      "skill": "Words in Context",
+     "difficulty": "medium",
      "passage": "The diary of Hester Lowell, a schoolteacher who lived through the 1871 fire that destroyed much of her town, is one of the most vivid accounts of the disaster, and historian Grace Imbert has drawn on it extensively. Imbert's enthusiasm for the diary as a source is ______ by her knowledge that Lowell revised it in the 1890s, two decades after the fire, adding passages that cannot be checked against the surviving original pages; Imbert therefore quotes the revised passages only when another witness confirms them.",
      "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
      "choices": {
@@ -33,6 +34,7 @@
      "type": "mc",
      "domain": "Craft and Structure",
      "skill": "Text Structure and Purpose",
+     "difficulty": "hard",
      "passage": "Animal behaviorists usually define play as behavior that is repeated, voluntary, and of no immediate use to the animal. In a hypothetical study, young carrion crows kept in an aviary with a snow-covered ramp repeatedly slid down it on their backs, then walked to the top to slide again. Because rolling in snow might help the birds clean their feathers, the researchers also observed the crows on days when the ramp was covered with smooth plastic instead of snow. <u>The crows slid just as often on the plastic, which offered no snow to bathe in, and they slid far less often when they were hungry than when they had recently eaten.</u> The researchers conclude that the sliding meets the usual definition of play.",
      "prompt": "Which choice best describes the function of the underlined sentence in the text as a whole?",
      "choices": {
@@ -50,6 +52,7 @@
      "type": "mc",
      "domain": "Craft and Structure",
      "skill": "Cross-Text Connections",
+     "difficulty": "medium",
      "passage": "Text 1\nBetween 2011 and 2013, the star KIC 8462852, observed by NASA's Kepler space telescope, dimmed irregularly, at times by more than 20 percent, far more than an orbiting planet could cause. Some astronomers proposed that a swarm of large, solid bodies, such as the fragments of shattered comets, was passing in front of the star, and a few even raised the possibility of enormous artificial structures.\n\nText 2\nIn 2017, a team of astronomers led by Tabetha Boyajian watched the star with telescopes that measure brightness in several colors of light at once. During new episodes of dimming, the star dimmed considerably more in blue light than in red. Objects large enough to be opaque block all colors of starlight about equally; particles of dust smaller than about one micrometer, in contrast, scatter blue light more strongly than red.",
      "prompt": "Based on the texts, how would Boyajian's team (Text 2) most likely respond to the proposals described in Text 1?",
      "choices": {
@@ -67,6 +70,7 @@
      "type": "mc",
      "domain": "Information and Ideas",
      "skill": "Command of Evidence: Textual",
+     "difficulty": "medium",
      "passage": "In \"The Ferryman's Daughter,\" a short story written for this test, the narrator returns to her father's house by the river after many years away. She observes that her father, a man of few words, shows his affection for her through practical acts rather than through anything he says.",
      "prompt": "Which quotation from the story most effectively illustrates the narrator's claim?",
      "choices": {
@@ -84,6 +88,7 @@
      "type": "mc",
      "domain": "Information and Ideas",
      "skill": "Command of Evidence: Quantitative",
+     "difficulty": "medium",
      "passage": "Ecologist Rafael Ortiz cleared plots of bare rock at three elevations on a mountain and, five years later, measured how much of each plot had been recolonized by two moss species. Ortiz concludes that elevation affected the two species very differently: one species' recolonization depended strongly on elevation, while the other's changed relatively little.",
      "prompt": "Which choice best describes data from the graph that support Ortiz's conclusion?",
      "choices": {
@@ -102,6 +107,7 @@
      "type": "mc",
      "domain": "Information and Ideas",
      "skill": "Inferences",
+     "difficulty": "medium",
      "passage": "Many books printed in Europe between the 1450s and the 1490s left blank spaces at the beginnings of chapters where a large decorated initial letter would go, often with a tiny printed guide letter in the space to show which letter was meant. In surviving copies, these spaces hold everything from lavish painted letters with gold leaf to plain letters in red ink to nothing at all. Moreover, copies from the same print run are frequently decorated in styles that match the regions where the books were later owned rather than the city where they were printed, and some copies bear decoration in styles that did not come into fashion until decades after the books were printed. These patterns suggest that ______",
      "prompt": "Which choice most logically completes the text?",
      "choices": {
@@ -119,6 +125,7 @@
      "type": "mc",
      "domain": "Standard English Conventions",
      "skill": "Boundaries",
+     "difficulty": "medium",
      "passage": "The few pigments available to the painters of the cave at El Castillo in northern ______ red and yellow ochre, black from charcoal or manganese, and white from clay—were applied with fingers, pads of moss, and hollow bones through which pigment could be blown onto the wall.",
      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
      "choices": {
@@ -136,6 +143,7 @@
      "type": "mc",
      "domain": "Standard English Conventions",
      "skill": "Boundaries",
+     "difficulty": "medium",
      "passage": "The pattern of tiny pits and scratches on the enamel of the fossil ______ which researchers compared with the wear on the teeth of living primates whose diets are known, suggests that the extinct species regularly ate hard seeds and nuts.",
      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
      "choices": {
@@ -153,6 +161,7 @@
      "type": "mc",
      "domain": "Standard English Conventions",
      "skill": "Form, Structure, and Sense",
+     "difficulty": "easy",
      "passage": "Each spring, thousands of northern gannets return to the same sea cliffs off the coast of Scotland, and most pairs nest on the very ledge they used the year before. When a storm destroys part of a cliff, the colony as a whole must crowd onto fewer ledges, and it may take two or three seasons before ______ nesting success recovers.",
      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
      "choices": {
@@ -170,6 +179,7 @@
      "type": "mc",
      "domain": "Standard English Conventions",
      "skill": "Form, Structure, and Sense",
+     "difficulty": "easy",
      "passage": "Many of the earliest surviving recordings of human speech were made on wax cylinders in the 1890s, and most are now too fragile to be played with a stylus. Using high-resolution scans of the grooves, a team of audio engineers ______ able to recover the sound of hundreds of cylinders without touching them, including a song recorded by an Indigenous singer that had been thought lost.",
      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
      "choices": {
@@ -187,6 +197,7 @@
      "type": "mc",
      "domain": "Expression of Ideas",
      "skill": "Transitions",
+     "difficulty": "medium",
      "passage": "Archaeologists first dated the stone houses at the site by the style of pottery found on their floors, a method that rests on a simple assumption. ______ houses containing the same style of pottery were taken to have been occupied during the same period. Radiocarbon dates from charred roof beams have since shown that some houses with identical pottery were built more than two centuries apart.",
      "prompt": "Which choice completes the text with the most logical transition?",
      "choices": {
@@ -204,6 +215,7 @@
      "type": "mc",
      "domain": "Expression of Ideas",
      "skill": "Rhetorical Synthesis",
+     "difficulty": "medium",
      "passage": "While researching a topic, a student has taken the following notes:\n• Weather radar stations are built to detect rain, but they also detect flying animals such as birds.\n• Researchers from the Cornell Lab of Ornithology and Colorado State University studied the timing of nighttime bird migration across the United States.\n• They used 24 years of data from 143 weather radar stations.\n• They used a machine-learning program to separate the signals of birds from the signals of rain.\n• They found that in regions warming the fastest, spring migration had shifted earlier.\n\nThe student wants to explain how the researchers studied migration and why weather radar could be used for this purpose.",
      "prompt": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
      "choices": {
@@ -228,6 +240,7 @@
      "type": "spr",
      "domain": "Algebra",
      "skill": "Linear functions",
+     "difficulty": "medium",
      "prompt": "The function <i>f</i> is linear and increasing, and <i>f</i>(<i>f</i>(<i>x</i>)) = 9<i>x</i> + 8 for all values of <i>x</i>. What is the value of <i>f</i>(2)?",
      "answer": [
       "8"
@@ -240,6 +253,7 @@
      "type": "mc",
      "domain": "Algebra",
      "skill": "Systems of two linear equations in two variables",
+     "difficulty": "medium",
      "prompt": "(<i>a</i> − 1)<i>x</i> + 2<i>y</i> = <i>b</i><br>3<i>x</i> + <i>ay</i> = 12<br>In the given system of equations, <i>a</i> and <i>b</i> are constants and <i>a</i> &gt; 0. If the system has infinitely many solutions, what is the value of <i>a</i> + <i>b</i>?",
      "choices": {
       "A": "11",
@@ -256,6 +270,7 @@
      "type": "spr",
      "domain": "Algebra",
      "skill": "Linear inequalities in one or two variables",
+     "difficulty": "medium",
      "prompt": "To earn a certificate, a student must have a mean score of at least 85 on 6 tests, each scored as a whole number from 0 to 100. The student's scores on the first 4 tests were 78, 92, 81, and 88. The student's score on the sixth test will be at most 4 points higher than the score on the fifth test. What is the least score the student can earn on the fifth test and still be able to earn the certificate?",
      "answer": [
       "84"
@@ -268,6 +283,7 @@
      "type": "mc",
      "domain": "Advanced Math",
      "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+     "difficulty": "medium",
      "prompt": "<i>y</i> = <i>x</i><sup>2</sup> + 2<br><i>y</i> = <i>mx</i><br>In the given system of equations, <i>m</i> is an integer constant. For how many values of <i>m</i> does the system have no real solution?",
      "choices": {
       "A": "2",
@@ -284,6 +300,7 @@
      "type": "mc",
      "domain": "Advanced Math",
      "skill": "Equivalent expressions",
+     "difficulty": "medium",
      "prompt": "The equation <i>x</i><sup>2</sup> + <i>bx</i> + <i>c</i> = 0, where <i>b</i> and <i>c</i> are constants, has two solutions. Each of its solutions is the reciprocal of a solution of 2<i>x</i><sup>2</sup> − 7<i>x</i> + 3 = 0. What is the value of <i>b</i>?",
      "choices": {
       "A": "−7/3",
@@ -300,6 +317,7 @@
      "type": "spr",
      "domain": "Advanced Math",
      "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+     "difficulty": "easy",
      "prompt": "The equation <i>x</i><sup>2</sup> − 10<i>x</i> + <i>c</i> = 0, where <i>c</i> is a constant, has two real solutions. The sum of the squares of the two solutions is 52. What is the value of <i>c</i>?",
      "answer": [
       "24"
@@ -312,6 +330,7 @@
      "type": "mc",
      "domain": "Problem-Solving and Data Analysis",
      "skill": "Ratios, rates, proportional relationships, and units",
+     "difficulty": "medium",
      "prompt": "On a map, 1 centimeter represents 2.5 kilometers. A rectangular nature reserve appears on the map as a rectangle 3.2 centimeters long and 1.8 centimeters wide. What is the actual area of the reserve, in hectares? (1 hectare = 10,000 square meters)",
      "choices": {
       "A": "360",
@@ -328,6 +347,7 @@
      "type": "mc",
      "domain": "Problem-Solving and Data Analysis",
      "skill": "Probability and conditional probability",
+     "difficulty": "medium",
      "prompt": "At a school with 300 students, 120 students take Spanish. Of the students who take Spanish, 25% also take music. If a student who takes music is selected at random, the probability that the student takes Spanish is 0.3. If a student who does <b>not</b> take Spanish is selected at random, what is the probability that the student takes music?",
      "choices": {
       "A": "3/10",
@@ -344,6 +364,7 @@
      "type": "mc",
      "domain": "Geometry and Trigonometry",
      "skill": "Lines, angles, and triangles",
+     "difficulty": "medium",
      "prompt": "In triangle <i>ABC</i>, the bisectors of angle <i>B</i> and angle <i>C</i> intersect at point <i>P</i>. If the measure of angle <i>BPC</i> is 125°, what is the measure, in degrees, of angle <i>A</i>?",
      "choices": {
       "A": "55",
@@ -360,6 +381,7 @@
      "type": "mc",
      "domain": "Geometry and Trigonometry",
      "skill": "Circles",
+     "difficulty": "medium",
      "prompt": "In a circle with center <i>O</i> and radius 10, chord <i>AB</i> has length 16. Point <i>C</i> lies on the circle on the major arc <i>AB</i>. What is the value of cos(∠<i>ACB</i>)?",
      "choices": {
       "A": "−0.28",

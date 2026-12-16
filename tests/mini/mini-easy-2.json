@@ -248,7 +248,7 @@
       "D": "$40"
      },
      "answer": "B",
-     "explanation": "Choice B is correct. Substitute <i>m</i> = 14 into the function: <i>C</i>(14) = 2.50(14) + 8 = 35 + 8 = $43. Choice A computes 2.50(14) without adding the $8 base charge. Choice C adds $3 instead of $8 to 2.50(14). Choice D miscalculates 2.50 × 14 + 8.",
+     "explanation": "Choice B is correct. Substitute <i>m</i> = 14 into the function: <i>C</i>(14) = 2.50(14) + 8 = 35 + 8 = $43. Choice A computes 2.50(14) without adding the $8 base charge. Choice C adds $3 instead of $8 to 2.50(14). Choice D is incorrect; 2.50(14) + 8 = 43, and a charge of $40 would correspond to a 12.8-mile trip.",
      "difficulty": "easy"
     },
     {
@@ -282,7 +282,7 @@
       "D": "−19"
      },
      "answer": "B",
-     "explanation": "Choice B is correct. Substitute <i>x</i> = −2: <i>g</i>(−2) = 3(−2)<sup>2</sup> − 4(−2) + 1 = 3(4) + 8 + 1 = 21. Choice D treats (−2)<sup>2</sup> as −4 instead of +4. Choice C subtracts 8 instead of adding 8 for −4(−2). Choice A drops the negative sign on −4(−2) improperly.",
+     "explanation": "Choice B is correct. Substitute <i>x</i> = −2: <i>g</i>(−2) = 3(−2)<sup>2</sup> − 4(−2) + 1 = 3(4) + 8 + 1 = 21. Choice D treats (−2)<sup>2</sup> as −4 and −4(−2) as −8: 3(−4) − 8 + 1 = −19. Choice C subtracts 8 instead of adding 8 for −4(−2). Choice A omits the −4<i>x</i> term: 3(4) + 1 = 13.",
      "difficulty": "easy"
     },
     {
@@ -335,7 +335,7 @@
       "D": "144"
      },
      "answer": "C",
-     "explanation": "Choice C is correct. Let width be <i>w</i> and length be 3<i>w</i>. Perimeter 2(<i>w</i> + 3<i>w</i>) = 8<i>w</i> = 64 gives <i>w</i> = 8 and length = 24. Area = 8 × 24 = 192 square meters. Choice A divides the area by 2. Choice D treats the garden as a square of side 12 instead of a 3:1 rectangle. Choice B squares 16 instead of multiplying 8 and 24.",
+     "explanation": "Choice C is correct. Let width be <i>w</i> and length be 3<i>w</i>. Perimeter 2(<i>w</i> + 3<i>w</i>) = 8<i>w</i> = 64 gives <i>w</i> = 8 and length = 24. Area = 8 × 24 = 192 square meters. Choice A divides the area by 2. Choice D is incorrect; 144 is the area of a 12-by-12 square, but the garden is 8 meters by 24 meters. Choice B squares 16 instead of multiplying 8 and 24.",
      "difficulty": "easy"
     },
     {

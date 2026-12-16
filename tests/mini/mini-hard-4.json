@@ -16,6 +16,7 @@
      "type": "mc",
      "domain": "Craft and Structure",
      "skill": "Words in Context",
+     "difficulty": "hard",
      "passage": "Account books kept by general stores in the rural American South after the Civil War seldom record any interest charged to farmers who bought seed and supplies on credit against the coming harvest. Some historians have taken this silence at face value, concluding that storekeepers extended credit as a neighborly accommodation. Economic historian Lena Marsh disagrees. Comparing the books with the stores' own price lists, she finds that goods sold on credit were routinely marked up 30 to 60 percent above their cash prices. Interest, in Marsh's view, was not absent from these transactions but ______: folded into the price of the goods themselves, where a borrower might never see it named.",
      "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
      "choices": {
@@ -33,6 +34,7 @@
      "type": "mc",
      "domain": "Craft and Structure",
      "skill": "Text Structure and Purpose",
+     "difficulty": "medium",
      "passage": "The following text is from a short story written for this test. Teodora's family has grown apricots on the same hillside for three generations, and her son has arranged to sell the orchard.\n\nThe buyer's agent walked the rows with a clipboard, calling figures over his shoulder to his assistant: so many trees to the acre, so many acres to the parcel, so many years of bearing left in the oldest stock. Teodora followed a step behind him, as she had once followed her grandfather along the same rows, learning which tree fruited late after a wet spring and which one the frost always found first. <u>Every figure the man called out was accurate, and every one of them, it seemed to her, described an orchard she had never worked in.</u> When he asked at last whether the irrigation pipes would be staying, she said she supposed they would.",
      "prompt": "Which choice best describes the function of the underlined sentence in the text as a whole?",
      "choices": {
@@ -50,6 +52,7 @@
      "type": "mc",
      "domain": "Craft and Structure",
      "skill": "Cross-Text Connections",
+     "difficulty": "hard",
      "passage": "Text 1\nArchaeologists have often read the abrupt appearance of a new pottery style at a site as a sign that a new population arrived there. The reasoning is that the skills involved in forming and firing vessels are usually learned within households over many years of practice, so a sudden change in those skills is unlikely to result from simple imitation.\n\nText 2\nIn a cluster of Bronze Age villages, archaeologist Mirela Dobre found that a new style of drinking vessel appeared within a single generation. Yet the clay still came from the same local beds, and marks inside the vessels show they were built from coils in the same sequence earlier potters had used; only the outer profile and decoration changed. Dobre concludes that what spread was a taste for a certain finished appearance, which local potters could copy, rather than a new group of potters.",
      "prompt": "Based on the texts, how would Dobre (Text 2) most likely respond to the reasoning presented in Text 1?",
      "choices": {
@@ -59,7 +62,7 @@
       "D": "She would accept the claim that deeply learned skills rarely change through imitation but deny that a new style necessarily reflects a change in those skills."
      },
      "answer": "D",
-     "explanation": "Choice D is the best answer. Text 1 argues that because forming and firing skills are learned slowly, a sudden change in pottery is unlikely to come from imitation and so points to newcomers. Dobre's evidence shows that the slowly learned parts of the craft (the local clay and the coil-building sequence) stayed the same while only the profile and decoration changed. She therefore need not dispute that deep skills resist imitation; she denies that a new style implies those skills changed. Choice A is incorrect because Dobre never claims that forming and firing skills can be learned quickly; her evidence shows that those skills did not change at all. Choice B is incorrect because Dobre relies on chemical analysis of the clay as part of her own argument; she does not question what such analysis can show. Choice C is incorrect because Dobre explicitly concludes that the change was not \"a new group of potters.\""
+     "explanation": "Choice D is the best answer. Text 1 argues that because forming and firing skills are learned slowly, a sudden change in pottery is unlikely to come from imitation and so points to newcomers. Dobre's evidence shows that the slowly learned parts of the craft (the local clay and the coil-building sequence) stayed the same while only the profile and decoration changed. She therefore need not dispute that deep skills resist imitation; she denies that a new style implies those skills changed. Choice A is incorrect because Dobre never claims that forming and firing skills can be learned quickly; her evidence shows that those skills did not change at all. Choice B is incorrect because Dobre does not discuss what chemical analysis can or cannot show; her evidence is the clay source and the coil-building marks. Choice C is incorrect because Dobre explicitly concludes that the change was not \"a new group of potters.\""
     },
     {
      "id": "rw-04",
@@ -67,6 +70,7 @@
      "type": "mc",
      "domain": "Information and Ideas",
      "skill": "Central Ideas and Details",
+     "difficulty": "medium",
      "passage": "When eighteenth-century European naturalists classified plants, they worked largely from herbarium specimens: plants that had been pressed flat and dried, often months earlier and thousands of miles away. Pressing destroyed color and scent and distorted the arrangement of leaves on the living stem, but it left many features of the flower, such as the number and position of its stamens, easy to count. Historian Ana Ruiz argues that this did more than limit what botanists could see. Because classification schemes were tested against collections of dried specimens, traits that survived pressing came to seem more fundamental than traits that did not, and the preference for such traits, which later botanists defended on theoretical grounds, may have begun as an accommodation to what a dried specimen could preserve.",
      "prompt": "Which choice best states the main idea of the text?",
      "choices": {
@@ -84,6 +88,7 @@
      "type": "mc",
      "domain": "Information and Ideas",
      "skill": "Command of Evidence: Quantitative",
+     "difficulty": "medium",
      "passage": "Ecologist Tomás Herrera studied two populations of a hypothetical alpine wildflower, one on a south-facing slope and one on a nearby north-facing slope, recording the percentage of plants in flower at six weekly surveys. Herrera hypothesized that the warmer south-facing population would begin flowering earlier but that the two populations would reach their peak at the same time, because peak flowering in the species is triggered by day length rather than temperature. Data from the graph, however, weaken this hypothesis: ______",
      "prompt": "Which choice most effectively uses data from the graph to complete the statement?",
      "choices": {
@@ -102,6 +107,7 @@
      "type": "mc",
      "domain": "Information and Ideas",
      "skill": "Inferences",
+     "difficulty": "medium",
      "passage": "Male three-spined sticklebacks, small fish that build and guard nests, develop a red throat during the breeding season, and females tend to prefer males with the most intense red. In a hypothetical study, researchers found that males given ample food as juveniles developed more intense red throats as adults than males raised on a restricted diet, even when both groups were fed identically as adults. However, adult throat color did not predict how often a male fanned oxygen-rich water over the eggs in his nest or how many of those eggs hatched. If the study's findings hold for wild populations, then a female's preference for intensely red males most likely ______",
      "prompt": "Which choice most logically completes the text?",
      "choices": {
@@ -119,6 +125,7 @@
      "type": "mc",
      "domain": "Standard English Conventions",
      "skill": "Boundaries",
+     "difficulty": "medium",
      "passage": "Glass-plate negatives from the 1860s and 1870s are prized by historians of fashion, but they must be used with care. The habit among commercial portrait photographers of retouching their negatives by scratching, penciling, or painting directly onto the coated glass to slim a waist or smooth a ______ makes many of these portraits unreliable as records of how their sitters actually looked.",
      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
      "choices": {
@@ -136,6 +143,7 @@
      "type": "mc",
      "domain": "Standard English Conventions",
      "skill": "Boundaries",
+     "difficulty": "medium",
      "passage": "Of the roughly 1,500 cuneiform tablets recovered from the private archive of a merchant family in the ancient city of Kanesh, most are letters exchanged with relatives in Assur, hundreds of kilometers ______ a substantial minority are contracts, loan records, and lists of goods carried by donkey caravans across the Anatolian plateau.",
      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
      "choices": {
@@ -153,6 +161,7 @@
      "type": "mc",
      "domain": "Standard English Conventions",
      "skill": "Form, Structure, and Sense",
+     "difficulty": "hard",
      "passage": "Plans for the canal were revised at least four times before construction began in 1824. Neither the surveyors' field notebooks, which record elevations at intervals of a few hundred meters, nor the large engraved map that the canal company later published from those ______ the small stream that the finished canal would have to cross on an aqueduct.",
      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
      "choices": {
@@ -170,6 +179,7 @@
      "type": "mc",
      "domain": "Standard English Conventions",
      "skill": "Form, Structure, and Sense",
+     "difficulty": "easy",
      "passage": "In separate papers published in 1931, two astronomers working at different observatories proposed that a scattered group of faint stars in the southern sky was not a chance alignment but a single cluster of stars moving together through space. ______ estimates of the cluster's distance, however, differed by more than a factor of ten, and neither could explain why the group had not long since dispersed.",
      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
      "choices": {
@@ -187,6 +197,7 @@
      "type": "mc",
      "domain": "Expression of Ideas",
      "skill": "Transitions",
+     "difficulty": "medium",
      "passage": "Historians long assumed that medieval scribes copied texts mechanically, changing them only by accident. Studies of the surviving manuscripts of a single thirteenth-century treatise on farming, however, show scribes routinely replacing place names and units of measure with ones their local readers would recognize. ______ these alterations cluster in the treatise's practical chapters on planting and storage and are almost absent from its opening chapters on the duties of landowners, suggesting that scribes judged which parts of a text were open to revision.",
      "prompt": "Which choice completes the text with the most logical transition?",
      "choices": {
@@ -204,6 +215,7 @@
      "type": "mc",
      "domain": "Expression of Ideas",
      "skill": "Rhetorical Synthesis",
+     "difficulty": "medium",
      "passage": "While researching a topic, a student has taken the following notes:\n• Mount Tambora, a volcano on the Indonesian island of Sumbawa, erupted in April 1815.\n• The eruption sent large amounts of sulfur into the stratosphere, where it formed a haze that reflected sunlight.\n• In 1816, parts of New England had frost in every summer month, and crops failed across much of western Europe.\n• 1816 became known as \"the Year Without a Summer.\"\n• Most people in Europe and North America in 1816 did not connect the cold weather with the eruption, which occurred on the other side of the world.\n\nThe student wants to explain how the eruption led to the cold weather of 1816 while noting that this connection was not recognized at the time.",
      "prompt": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
      "choices": {
@@ -228,6 +240,7 @@
      "type": "spr",
      "domain": "Algebra",
      "skill": "Systems of two linear equations in two variables",
+     "difficulty": "medium",
      "prompt": "<i>kx</i> + 4<i>y</i> = 8<br>3<i>x</i> + (<i>k</i> + 4)<i>y</i> = 12<br>In the given system of equations, <i>k</i> is a constant. For what value of <i>k</i> does the system have no solution?",
      "answer": [
       "-6"
@@ -240,6 +253,7 @@
      "type": "mc",
      "domain": "Algebra",
      "skill": "Linear inequalities in one or two variables",
+     "difficulty": "medium",
      "prompt": "A phone company offers three monthly plans. Plan A costs $30 plus $0.10 per minute of calls. Plan B costs $12 plus $0.25 per minute of calls. Plan C costs a flat $45 with unlimited calls. For how many whole numbers of minutes <i>m</i>, where 0 ≤ <i>m</i> ≤ 300, does Plan A cost less than each of the other two plans?",
      "choices": {
       "A": "28",
@@ -256,6 +270,7 @@
      "type": "spr",
      "domain": "Algebra",
      "skill": "Systems of two linear equations in two variables",
+     "difficulty": "hard",
      "prompt": "<i>y</i> = <i>kx</i> + 3<br><i>y</i> = −2<i>x</i> + 15<br>In the given system of equations, <i>k</i> is an integer constant. For how many values of <i>k</i> does the system have a solution (<i>x</i>, <i>y</i>) in which <i>x</i> and <i>y</i> are both positive integers?",
      "answer": [
       "5"
@@ -268,6 +283,7 @@
      "type": "mc",
      "domain": "Advanced Math",
      "skill": "Nonlinear functions",
+     "difficulty": "hard",
      "prompt": "The function <i>f</i> is defined by <i>f</i>(<i>x</i>) = <i>x</i><sup>2</sup> − 2<i>kx</i> + <i>k</i><sup>2</sup> + <i>k</i> − 6, where <i>k</i> is an integer constant. For how many values of <i>k</i> does the graph of <i>y</i> = <i>f</i>(<i>x</i>) in the <i>xy</i>-plane have two <i>x</i>-intercepts that are both positive?",
      "choices": {
       "A": "3",
@@ -284,6 +300,7 @@
      "type": "mc",
      "domain": "Advanced Math",
      "skill": "Nonlinear functions",
+     "difficulty": "medium",
      "prompt": "The function <i>P</i>(<i>t</i>) = 800(1.44)<sup><i>t</i>/2</sup> models the number of cells in a culture <i>t</i> hours after an experiment began. According to the model, by approximately what percent does the number of cells increase every 30 minutes?",
      "choices": {
       "A": "11%",
@@ -300,6 +317,7 @@
      "type": "spr",
      "domain": "Advanced Math",
      "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+     "difficulty": "medium",
      "prompt": "<i>x</i>/(<i>x</i> − 3) − 2/(<i>x</i> + 1) = 12/((<i>x</i> − 3)(<i>x</i> + 1))<br>What is the sum of all solutions to the given equation?",
      "answer": [
       "-2"
@@ -312,6 +330,7 @@
      "type": "mc",
      "domain": "Problem-Solving and Data Analysis",
      "skill": "One-variable data: distributions and measures of center and spread",
+     "difficulty": "medium",
      "prompt": "The data set 3, 7, 7, 10, <i>x</i>, <i>y</i> consists of six integers, where <i>x</i> &lt; <i>y</i>. The mean of the data set is 8, and the median is 8. What is the value of <i>y</i>?",
      "choices": {
       "A": "9",
@@ -328,6 +347,7 @@
      "type": "mc",
      "domain": "Problem-Solving and Data Analysis",
      "skill": "Probability and conditional probability",
+     "difficulty": "medium",
      "prompt": "In an experiment, 240 seedlings were divided equally between two fertilizers, X and Y. Of the seedlings given fertilizer X, 72 flowered. If a seedling is selected at random from all the seedlings that flowered, the probability that it was given fertilizer Y is 0.6. How many of the seedlings given fertilizer Y did <b>not</b> flower?",
      "choices": {
       "A": "12",
@@ -344,6 +364,7 @@
      "type": "mc",
      "domain": "Geometry and Trigonometry",
      "skill": "Circles",
+     "difficulty": "hard",
      "prompt": "In the <i>xy</i>-plane, the line <i>y</i> = <i>mx</i> + 10, where <i>m</i> is a positive constant, is tangent to the circle <i>x</i><sup>2</sup> + <i>y</i><sup>2</sup> = 25. What is the <i>x</i>-coordinate of the point of tangency?",
      "choices": {
       "A": "−5√3",
@@ -352,7 +373,7 @@
       "D": "−5/2"
      },
      "answer": "C",
-     "explanation": "Choice C is correct. The circle has center (0, 0) and radius 5. The line <i>mx</i> − <i>y</i> + 10 = 0 is tangent when its distance from the center equals the radius: 10/√(<i>m</i><sup>2</sup> + 1) = 5, so <i>m</i><sup>2</sup> + 1 = 4 and <i>m</i> = √3. The radius to the point of tangency is perpendicular to the line, so it lies on <i>y</i> = −(1/√3)<i>x</i>. Solving with <i>y</i> = √3<i>x</i> + 10 gives −<i>x</i>/√3 = √3<i>x</i> + 10, so −<i>x</i> = 3<i>x</i> + 10√3 and <i>x</i> = −10√3/4 = −5√3/2. (The point is (−5√3/2, 5/2), which is on the circle.) Choice A is incorrect. This is twice the correct value; it results from not dividing by 4. Choice B is incorrect. This results from using −√3 instead of −1/√3 as the slope of the radius, which gives −√3<i>x</i> = √3<i>x</i> + 10 and <i>x</i> = −5/√3. Choice D is incorrect. This is the <i>y</i>-coordinate of the point of tangency with the wrong sign, not the <i>x</i>-coordinate."
+     "explanation": "Choice C is correct. The circle has center (0, 0) and radius 5. The line <i>mx</i> − <i>y</i> + 10 = 0 is tangent when its distance from the center equals the radius: 10/√(<i>m</i><sup>2</sup> + 1) = 5, so <i>m</i><sup>2</sup> + 1 = 4 and <i>m</i> = √3. The radius to the point of tangency is perpendicular to the line, so it lies on <i>y</i> = −(1/√3)<i>x</i>. Solving with <i>y</i> = √3<i>x</i> + 10 gives −<i>x</i>/√3 = √3<i>x</i> + 10, so −<i>x</i> = 3<i>x</i> + 10√3 and <i>x</i> = −10√3/4 = −5√3/2. (The point is (−5√3/2, 5/2), which is on the circle.) Choice A is incorrect. This is twice the correct value; it results from a sign error when collecting the <i>x</i>-terms, writing 2<i>x</i> = −10√3 instead of 4<i>x</i> = −10√3. Choice B is incorrect. This results from using −√3 instead of −1/√3 as the slope of the radius, which gives −√3<i>x</i> = √3<i>x</i> + 10 and <i>x</i> = −5/√3. Choice D is incorrect. This is the <i>y</i>-coordinate of the point of tangency with the wrong sign, not the <i>x</i>-coordinate."
     },
     {
      "id": "math-10",
@@ -360,6 +381,7 @@
      "type": "mc",
      "domain": "Geometry and Trigonometry",
      "skill": "Lines, angles, and triangles",
+     "difficulty": "medium",
      "prompt": "In the figure, triangle <i>ABC</i> has a right angle at <i>C</i>, and point <i>D</i> lies on side <i>AC</i>. The measure of angle <i>DBC</i> is equal to the measure of angle <i>BAC</i>. If <i>BC</i> = 6 and <i>AC</i> = 9, what is the area of triangle <i>ABD</i>?",
      "choices": {
       "A": "12",

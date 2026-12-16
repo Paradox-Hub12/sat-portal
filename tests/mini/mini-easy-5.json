@@ -43,7 +43,7 @@
       "D": "clarify"
      },
      "answer": "D",
-     "explanation": "Choice D is the best answer because “clarify” fits the context. The ingredient comparison helps explain what the name differences do and do not indicate. Choice B is incorrect. “Preserve” means retain the differences, not understand them. Choice C is incorrect. the historian explained the naming differences, not defended them. Choice A is incorrect. the labels already recorded the names; the ingredient lists explained them.",
+     "explanation": "Choice D is the best answer because “clarify” fits the context. The ingredient comparison helps explain what the name differences do and do not indicate. Choice B is incorrect. “Preserve” means retain the differences, not understand them. Choice C is incorrect. The historian explained the naming differences, not defended them. Choice A is incorrect. The labels already recorded the names; the ingredient lists explained them.",
      "difficulty": "easy"
     },
     {
@@ -336,7 +336,7 @@
       "D": "8"
      },
      "answer": "A",
-     "explanation": "Choice A is correct. The expression is 4⁵=(2²)⁵=2¹⁰. Choice C multiplies 3 by 2 before converting the base. Choice D uses four factors of 2 twice instead of five. Choice B adds the powers of 4 without converting the base.",
+     "explanation": "Choice A is correct. The expression is 4⁵=(2²)⁵=2¹⁰. Choice C multiplies the exponents 3 · 2 = 6 instead of adding them, giving 4⁶ = 2¹². Choice D counts only four factors of 4, since 4⁴ = 2⁸, but 4³·4² has five factors of 4. Choice B adds the powers of 4 without converting the base.",
      "difficulty": "easy"
     },
     {
@@ -344,7 +344,7 @@
      "number": 6,
      "type": "mc",
      "domain": "Problem-Solving and Data Analysis",
-     "skill": "Ratios, rates, proportional relationships, and units",
+     "skill": "Inference from sample statistics and margin of error",
      "prompt": "To estimate the proportion of residents in a town of 18,000 who favor extending public library hours on Sundays, a researcher randomly surveyed 400 residents across all town neighborhoods. Of those surveyed, 62% favored extending hours, with a margin of error of ±4.5 percentage points. Which conclusion is best supported by this survey?",
      "choices": {
       "A": "Exactly 62% of all 18,000 residents in the town favor extending library hours.",

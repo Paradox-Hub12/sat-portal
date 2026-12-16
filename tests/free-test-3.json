@@ -712,7 +712,7 @@
      "type": "mc",
      "domain": "Information and Ideas",
      "skill": "Central Ideas and Details",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "passage": "Between 1405 and 1433, the Chinese admiral Zheng He led seven voyages across the Indian Ocean, reaching as far as the coast of East Africa. His fleets included some of the largest wooden ships ever built and carried tens of thousands of sailors, soldiers, and officials. The voyages were not primarily voyages of conquest or exploration; they were displays of the Ming dynasty’s wealth and power, meant to bring distant rulers into a system in which they sent gifts to the emperor in exchange for trade and recognition. After 1433, however, officials at court, who considered the voyages a costly distraction from threats along China’s northern border, ended them.",
      "prompt": "According to the text, why did the voyages end?",
      "choices": {
@@ -1006,7 +1006,7 @@
       "D": "For example,"
      },
      "answer": "B",
-     "explanation": "Choice B is the best answer because the second sentence presents a contrast to the first: although Hildegard lived her whole life in a religious community, her influence reached well beyond them. “Nevertheless” signals this kind of unexpected contrast. Choice A is incorrect because her far-reaching influence isn’t a result of living in a religious community. Choice D is incorrect because the second sentence doesn’t give an example of the first. Choice C is incorrect because the second sentence contrasts with the first rather than describing something similar."
+     "explanation": "Choice B is the best answer because the second sentence presents a contrast to the first: although Hildegard lived her whole life in a religious community, her influence reached well beyond its walls. “Nevertheless” signals this kind of unexpected contrast. Choice A is incorrect because her far-reaching influence isn’t a result of living in a religious community. Choice D is incorrect because the second sentence doesn’t give an example of the first. Choice C is incorrect because the second sentence contrasts with the first rather than describing something similar."
     },
     {
      "id": "rw2-23",
@@ -1129,11 +1129,11 @@
      "domain": "Problem-Solving and Data Analysis",
      "skill": "Ratios, rates, and proportional relationships",
      "difficulty": "easy",
-     "prompt": "A car travels 168 miles using 6 gallons of gasoline. At this rate, how many miles can the car travel using 15 gallons of gasoline?",
+     "prompt": "A printer prints 245 pages in 7 minutes. At this rate, how many pages can the printer print in 18 minutes?",
      "answer": [
-      "420"
+      "630"
      ],
-     "explanation": "The correct answer is 420. The car travels 168/6 = 28 miles per gallon, so with 15 gallons it can travel 28 × 15 = 420 miles."
+     "explanation": "The correct answer is 630. The printer prints 245/7 = 35 pages per minute, so in 18 minutes it prints 35 × 18 = 630 pages."
     },
     {
      "id": "math1-03",
@@ -1291,15 +1291,15 @@
      "domain": "Advanced Math",
      "skill": "Quadratic functions",
      "difficulty": "medium",
-     "prompt": "The function <i>f</i> is defined by <i>f</i>(<i>x</i>) = <i>x</i>² − 6<i>x</i> + 13. What is the minimum value of <i>f</i>(<i>x</i>)?",
+     "prompt": "The function <i>f</i> is defined by <i>f</i>(<i>x</i>) = <i>x</i>² − 10<i>x</i> + 31. What is the minimum value of <i>f</i>(<i>x</i>)?",
      "choices": {
-      "A": "−6",
-      "B": "4",
-      "C": "13",
-      "D": "3"
+      "A": "−10",
+      "B": "6",
+      "C": "31",
+      "D": "5"
      },
      "answer": "B",
-     "explanation": "Choice B is correct. Completing the square gives <i>f</i>(<i>x</i>) = (<i>x</i> − 3)² + 4. Because (<i>x</i> − 3)² is never negative, the minimum value of <i>f</i>(<i>x</i>) is 4, which occurs when <i>x</i> = 3. Choice A is the coefficient of <i>x</i>. Choice D is the <i>x</i>-value where the minimum occurs, not the minimum value. Choice C is <i>f</i>(0)."
+     "explanation": "Choice B is correct. Completing the square gives <i>f</i>(<i>x</i>) = (<i>x</i> − 5)² + 6. Because (<i>x</i> − 5)² is never negative, the minimum value of <i>f</i>(<i>x</i>) is 6, which occurs when <i>x</i> = 5. Choice A is the coefficient of <i>x</i>. Choice D is the <i>x</i>-value where the minimum occurs, not the minimum value. Choice C is <i>f</i>(0)."
     },
     {
      "id": "math1-13",

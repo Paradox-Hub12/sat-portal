@@ -16,6 +16,7 @@
      "type": "mc",
      "domain": "Craft and Structure",
      "skill": "Words in Context",
+     "difficulty": "hard",
      "passage": "Popular accounts often describe forests as linked by underground fungal networks through which trees share sugars and send one another warnings. In 2023, ecologists Justine Karst, Melanie Jones, and Jason Hoeksema reviewed the field studies behind such accounts and found that many of the most widely repeated claims rested on small experiments or had been cited in ways that went beyond what the studies showed. The reviewers did not deny that such networks exist; their objection was to claims that had outrun the evidence. Their own conclusion was accordingly ______: fungal links between trees have been documented in some forests, but whether those links move meaningful quantities of resources from one tree to another remains largely untested.",
      "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
      "choices": {
@@ -33,6 +34,7 @@
      "type": "mc",
      "domain": "Craft and Structure",
      "skill": "Text Structure and Purpose",
+     "difficulty": "medium",
      "passage": "The following text is from a short story written for this test. Inés is reading letters her late mother wrote in Portuguese, a language Inés understood as a child but has not spoken in many years.\n\nAt first she read with the dictionary open beside her, stopping at every third word. By the second week she had stopped reaching for it. The words did not come back one at a time, as she had expected, like items found in a drawer. They came back in her mother's voice, already attached to the kitchen where she had first heard them, so that <i>saudade</i> arrived with the smell of coffee on the stove and <i>depressa</i> with a hand tugging her coat closed at the door. She understood now that she had never learned these words at all. She had been given them, and they had waited.",
      "prompt": "Which choice best states the main purpose of the text?",
      "choices": {
@@ -50,6 +52,7 @@
      "type": "mc",
      "domain": "Craft and Structure",
      "skill": "Cross-Text Connections",
+     "difficulty": "medium",
      "passage": "Text 1\nSome historians argue that the seventeenth-century Dutch painter Johannes Vermeer worked with the aid of a camera obscura, a darkened box in which a lens projects an image of a scene onto a surface. They point to optical effects in his paintings, such as soft, glowing highlights on metal and bread and blurred objects near the viewer, which a painter would be unlikely to record, they argue, unless he had seen them in a projected image.\n\nText 2\nArt historian Lotte Brink notes that the effects attributed to the camera obscura in Vermeer's work also appear, if less consistently, in paintings by contemporaries for whom there is no evidence of optical aids. Careful observation and studio conventions for rendering reflected light, she argues, could produce them. Brink does not claim that Vermeer never used a lens, but she cautions that the paintings alone cannot settle the question.",
      "prompt": "Based on the texts, how would Brink (Text 2) most likely respond to the historians' argument in Text 1?",
      "choices": {
@@ -67,6 +70,7 @@
      "type": "mc",
      "domain": "Information and Ideas",
      "skill": "Central Ideas and Details",
+     "difficulty": "medium",
      "passage": "Studies of community life in the United States have often measured how connected people are to their neighbors by counting memberships in formal groups such as parent-teacher associations, fraternal lodges, and bowling leagues, and these counts declined sharply over the late twentieth century. Sociologist Marisol Vega argues that such measures may overstate the decline. In her fieldwork in several working-class neighborhoods, residents regularly watched one another's children, lent tools, and gathered on porches and sidewalks, ties that never appear on a membership roll. Vega does not dispute that formal groups lost members, but she suggests that part of what looks like a withdrawal from community life may be a shift toward forms of connection that the standard measures were never designed to capture.",
      "prompt": "Which choice best states the main idea of the text?",
      "choices": {
@@ -84,6 +88,7 @@
      "type": "mc",
      "domain": "Information and Ideas",
      "skill": "Command of Evidence: Textual",
+     "difficulty": "medium",
      "passage": "In autumn, the leaves of some trees turn red as they produce new pigments called anthocyanins, while those of others simply turn yellow as green chlorophyll breaks down. Producing anthocyanins costs the tree energy at a time when it is preparing to drop its leaves. Biologist Ilse Moreau hypothesizes that in a certain maple species, red coloration serves as an honest signal to aphids, which lay their eggs on trees in autumn: the energy a tree spends on red pigment, she proposes, is affordable only to trees that are also well supplied with chemical defenses against aphids.",
      "prompt": "Which finding, if true, would most directly support Moreau's hypothesis?",
      "choices": {
@@ -101,6 +106,7 @@
      "type": "mc",
      "domain": "Information and Ideas",
      "skill": "Inferences",
+     "difficulty": "medium",
      "passage": "Seventeenth-century Dutch flower paintings often show, in a single vase, roses, irises, snowdrops, lilies, and other flowers that bloom at different times of year, all at the peak of freshness. The same individual blossom, recognizable by the exact pattern of its petals, sometimes appears in several paintings by the same artist made years apart. Art historians have also found that painters in this tradition kept albums of carefully drawn and painted studies of single flowers. Taken together, these observations suggest that such paintings ______",
      "prompt": "Which choice most logically completes the text?",
      "choices": {
@@ -118,6 +124,7 @@
      "type": "mc",
      "domain": "Standard English Conventions",
      "skill": "Boundaries",
+     "difficulty": "medium",
      "passage": "In 2016 the conservators of a regional fashion museum faced an unusual problem with a 1920s evening gown in their ______ lining, made from one of the earliest synthetic fabrics, had begun to shrink, crack, and give off a sharp smell of vinegar, a sign that the material was breaking down.",
      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
      "choices": {
@@ -135,6 +142,7 @@
      "type": "mc",
      "domain": "Standard English Conventions",
      "skill": "Boundaries",
+     "difficulty": "medium",
      "passage": "Labor historian Ruth Abernathy spent six years recording interviews with former textile workers in the Carolina Piedmont before writing anything for publication. Her first ______ drew on more than two hundred of those interviews to reconstruct daily life in a single mill town during the 1920s.",
      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
      "choices": {
@@ -152,6 +160,7 @@
      "type": "mc",
      "domain": "Standard English Conventions",
      "skill": "Form, Structure, and Sense",
+     "difficulty": "medium",
      "passage": "A small fragment of papyrus, which scholars identified in 2014 among uncataloged material in a university library and which preserves parts of nineteen lines of a previously unknown Greek poem about a sea voyage, ______ now on display in the library's main reading room.",
      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
      "choices": {
@@ -169,6 +178,7 @@
      "type": "mc",
      "domain": "Standard English Conventions",
      "skill": "Form, Structure, and Sense",
+     "difficulty": "medium",
      "passage": "Before she took up painting full time, Aurélie Brissette worked for a decade as a surveyor in northern Quebec, mapping rivers and portage routes for the provincial government. Trained to record the angle of every slope and the course of every bend, ______ with a precision that her critics sometimes mistook for coldness.",
      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
      "choices": {
@@ -186,6 +196,7 @@
      "type": "mc",
      "domain": "Expression of Ideas",
      "skill": "Transitions",
+     "difficulty": "easy",
      "passage": "In greenhouse experiments, bean plants whose roots had been colonized by a certain soil fungus grew faster than uncolonized plants when water was scarce, apparently because the fungus's threads drew water from soil the roots could not reach. ______ colonized plants grew more slowly than uncolonized ones when water was plentiful, suggesting that the fungus, which feeds on sugars the plant supplies, is worth its cost to the plant only under drought.",
      "prompt": "Which choice completes the text with the most logical transition?",
      "choices": {
@@ -203,6 +214,7 @@
      "type": "mc",
      "domain": "Expression of Ideas",
      "skill": "Rhetorical Synthesis",
+     "difficulty": "medium",
      "passage": "While researching a topic, a student has taken the following notes:\n• The theremin was invented by Russian physicist Léon Theremin around 1920.\n• It is played without being touched: the player moves their hands near two metal antennas to control pitch and volume.\n• The ondes Martenot was introduced in 1928 by French cellist Maurice Martenot.\n• It is played with a keyboard or by sliding a ring worn on the finger along a wire.\n• Both instruments produce their sound from electrical oscillators built with vacuum tubes.\n\nThe student wants to emphasize a similarity in how the two instruments produce sound while acknowledging a difference in how they are played.",
      "prompt": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
      "choices": {
@@ -227,6 +239,7 @@
      "type": "spr",
      "domain": "Algebra",
      "skill": "Systems of two linear equations in two variables",
+     "difficulty": "hard",
      "prompt": "<i>x</i> + <i>y</i> = 7<br>3<i>x</i> − <i>ky</i> = 5<br>In the given system of equations, <i>k</i> is an integer constant. For some values of <i>k</i>, the system has a solution in which <i>x</i> is an integer and <i>y</i> is negative. What is the sum of all such values of <i>k</i>?",
      "answer": [
       "-46"
@@ -239,6 +252,7 @@
      "type": "spr",
      "domain": "Algebra",
      "skill": "Linear equations in two variables",
+     "difficulty": "medium",
      "prompt": "In the <i>xy</i>-plane, line ℓ passes through the point (2, 3) and has a negative slope. Line ℓ and the positive <i>x</i>- and <i>y</i>-axes form a triangle with an area of 12. What is the slope of line ℓ?",
      "answer": [
       "-3/2",
@@ -252,6 +266,7 @@
      "type": "mc",
      "domain": "Algebra",
      "skill": "Linear inequalities in one or two variables",
+     "difficulty": "medium",
      "prompt": "<i>y</i> ≥ 2<i>x</i> + <i>c</i><br><i>y</i> ≤ −<i>x</i> + 7<br>In the given system of inequalities, <i>c</i> is a constant. What is the greatest value of <i>c</i> for which the system has at least one solution (<i>x</i>, <i>y</i>) with <i>x</i> ≥ 4?",
      "choices": {
       "A": "−1",
@@ -268,6 +283,7 @@
      "type": "mc",
      "domain": "Advanced Math",
      "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+     "difficulty": "medium",
      "prompt": "√<i>x</i> + √(<i>x</i> − 5) = 5<br>What value of <i>x</i> satisfies the given equation?",
      "choices": {
       "A": "3",
@@ -284,6 +300,7 @@
      "type": "mc",
      "domain": "Advanced Math",
      "skill": "Nonlinear functions",
+     "difficulty": "hard",
      "prompt": "The function <i>f</i> is defined by <i>f</i>(<i>x</i>) = (<i>x</i> − 1)(<i>x</i> − 5). For how many integer values of <i>x</i> is <i>f</i>(<i>f</i>(<i>x</i>)) ≤ 0?",
      "choices": {
       "A": "2",
@@ -300,6 +317,7 @@
      "type": "spr",
      "domain": "Advanced Math",
      "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+     "difficulty": "medium",
      "prompt": "<i>x</i>/(<i>x</i> − 2) = <i>k</i>/(<i>x</i> − 2) + 3<br>In the given equation, <i>k</i> is a constant. If the equation has no solution, what is the value of <i>k</i>?",
      "answer": [
       "2"
@@ -312,6 +330,7 @@
      "type": "mc",
      "domain": "Problem-Solving and Data Analysis",
      "skill": "One-variable data: distributions and measures of center and spread",
+     "difficulty": "hard",
      "prompt": "A data set consists of 5 different positive integers. The mean of the data set is 10, and the median is 12. What is the least possible range of the data set?",
      "choices": {
       "A": "8",
@@ -328,6 +347,7 @@
      "type": "mc",
      "domain": "Problem-Solving and Data Analysis",
      "skill": "Probability and conditional probability",
+     "difficulty": "hard",
      "prompt": "A box contains 10 batteries, 4 of which are defective. Two batteries are selected at random, one after the other, without replacement. Given that at least one of the two selected batteries is defective, what is the probability that the second battery selected is defective?",
      "choices": {
       "A": "2/5",
@@ -344,6 +364,7 @@
      "type": "mc",
      "domain": "Geometry and Trigonometry",
      "skill": "Area and volume",
+     "difficulty": "medium",
      "prompt": "A closed box shaped like a right rectangular prism has a square base with side length <i>x</i> inches and a height of <i>h</i> inches. The volume of the box is 64 cubic inches, and its total surface area is 96 square inches. What is the value of <i>h</i>?",
      "choices": {
       "A": "4",
@@ -360,6 +381,7 @@
      "type": "mc",
      "domain": "Geometry and Trigonometry",
      "skill": "Right triangles and trigonometry",
+     "difficulty": "medium",
      "prompt": "In right triangle <i>ABC</i>, angle <i>C</i> is the right angle, sin <i>A</i> = 2 cos <i>A</i>, and <i>AB</i> = 10. What is the area of triangle <i>ABC</i>?",
      "choices": {
       "A": "25",
