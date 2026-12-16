@@ -6,7 +6,7 @@ const TRAPS = `<div class="ch-wrap"><table class="ch-data"><thead><tr><th scope=
 <tbody>
 <tr><th scope="row">Too extreme</th><td style="text-align:left">always, never, all, proves, only</td><td style="text-align:left">The text supports a smaller claim.</td></tr>
 <tr><th scope="row">Outside fact</th><td style="text-align:left">Something true in real life but not in the text</td><td style="text-align:left">Only the text counts.</td></tr>
-<tr><th scope="row">Reversed cause</th><td style="text-align:left">B causes A, when the text says A goes with B</td><td style="text-align:left">Flips the direction of the logic.</td></tr>
+<tr><th scope="row">Reversed cause</th><td style="text-align:left">B causes A, when the text says A causes B</td><td style="text-align:left">Flips the direction of the logic. A close cousin: claiming a cause when the text only says A and B go together.</td></tr>
 <tr><th scope="row">One step too far</th><td style="text-align:left">A conclusion that needs another fact</td><td style="text-align:left">The text stops short of it.</td></tr>
 <tr><th scope="row">Half the evidence</th><td style="text-align:left">Fits the first sentence but ignores the last</td><td style="text-align:left">The answer must fit every fact.</td></tr>
 </tbody></table></div>`;

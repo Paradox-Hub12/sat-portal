@@ -46,12 +46,7 @@ module.exports = {
             ["4x + 3y = 10 and 2x − 3y = 14", "The y-terms are opposites: +3y and −3y."],
             ["6x = 24", "Add the equations. y cancels."],
             ["x = 4", "Divide by 6."],
-            ["16 + 3y = 10, so y = −2", "Put x into either equation. Solution (4, −2)."]] },
-          { name: "Count", steps: [
-            ["3x − 6y = 9 and x − 2y = k", "Make the x-terms match: multiply the second by 3."],
-            ["3x − 6y = 3k", "The left sides are now identical."],
-            ["3k ≠ 9: no solution", "Same left side, different right side means parallel lines."],
-            ["3k = 9, k = 3: infinitely many", "Identical equations are the same line."]] }
+            ["16 + 3y = 10, so y = −2", "Put x into either equation. Solution (4, −2)."]] }
         ] }
     },
     {
@@ -63,7 +58,16 @@ module.exports = {
 <div role="row"><span role="cell">Parallel</span><span role="cell"><b>None</b></span><span role="cell">Coefficients in the same ratio, constants not</span></div>
 <div role="row"><span role="cell">Same line</span><span role="cell"><b>Infinitely many</b></span><span role="cell">Everything in the same ratio</span></div></div>
 <p>For ${M("ax + 4y = 10")} and ${M("3x + 2y = 7")}: the y-coefficients have ratio 4 : 2 = 2, so no solution needs ${M("a = 6")} too (and 10 isn't 2 × 7, so the lines don't coincide).</p>`,
-      trap: { title: "Trap: forgetting the constants", html: `<p>Equal ratios of x and y coefficients alone mean the lines are parallel <i>or</i> the same. Check the constants to decide between none and infinitely many.</p>` }
+      trap: { title: "Trap: forgetting the constants", html: `<p>Equal ratios of x and y coefficients alone mean the lines are parallel <i>or</i> the same. Check the constants to decide between none and infinitely many.</p>` },
+      lab: { type: "steps", title: "How many solutions?",
+        intro: "Step through it.",
+        sets: [
+          { name: "Count", steps: [
+            ["3x − 6y = 9 and x − 2y = k", "Make the x-terms match: multiply the second by 3."],
+            ["3x − 6y = 3k", "The left sides are now identical."],
+            ["3k ≠ 9: no solution", "Same left side, different right side means parallel lines."],
+            ["3k = 9, k = 3: infinitely many", "Identical equations are the same line."]] }
+        ] }
     },
     {
       id: "words", title: "Systems from word problems",

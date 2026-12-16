@@ -25,7 +25,7 @@ module.exports = {
       id: "why", title: "What a solution looks like",
       short: "A solution is an (x, y) pair that works in every equation: a point where the graphs cross.",
       body: `<p>A system of equations asks for the points that make <i>every</i> equation true at once. On a graph, each equation is a line or curve, and the solutions are exactly the points where they cross or touch.</p>
-<p>Two straight lines meet once, never (parallel), or everywhere (the same line). Once a curve is involved, there are more possibilities. A line and a parabola can cross twice, touch once (the line is tangent to the curve), or miss entirely. Two parabolas can meet up to four times, but on the SAT it's usually zero, one or two.</p>
+<p>Two straight lines meet once, never (parallel), or everywhere (the same line). Once a curve is involved, there are more possibilities. A line and a parabola can cross twice, touch once (the line is tangent to the curve), or miss entirely. Two parabolas of the form y = ax² + bx + c meet at most twice (unless they are the same parabola), because subtracting one equation from the other leaves at most a quadratic.</p>
 <p>Picturing the graphs first tells you how many answers to expect before you do any algebra.</p>`
     },
     {
@@ -34,20 +34,14 @@ module.exports = {
       body: `<p>When both equations start with \"y =\", set the right sides equal. That removes y and leaves one equation in x. For ${M("y = x² − 2x − 3")} and ${M("y = x + 1")}: set them equal, ${M("x² − 3x − 4 = 0")}, so ${M("(x − 4)(x + 1) = 0")}. The points are (4, 5) and (−1, 0). Always put each x back into the <b>simpler</b> equation (usually the line) to get its y.</p>
 <p>If one equation isn't solved for y, solve it first, or substitute the line into the other equation. For a circle like ${M("x² + y² = 50")} and the line ${M("y = x")}, substitution gives ${M("2x² = 50")}, so ${M("x = ±5")} and the points are (5, 5) and (−5, −5).</p>
 <p>If a question asks only how many solutions, the discriminant of that quadratic answers it. In Desmos, graph both and count the crossings.</p>`,
-      lab: { type: "steps", title: "Solve and transform",
+      lab: { type: "steps", title: "Solve a system",
         intro: "Step through each one.",
         sets: [
           { name: "Line and parabola", steps: [
             ["y = x² − 2x − 3 and y = x + 1", "Set the right sides equal."],
             ["x² − 3x − 4 = 0", "Subtract x + 1 from both sides."],
             ["(x − 4)(x + 1) = 0", "x = 4 or x = −1."],
-            ["(4, 5) and (−1, 0)", "Put each x into y = x + 1."]] },
-          { name: "Shift", steps: [
-            ["f(x) = x², g(x) = f(x − 3) + 2", "Inside: − 3 means right 3. Outside: + 2 means up 2."],
-            ["g(x) = (x − 3)² + 2", "Vertex moves from (0, 0) to (3, 2)."]] },
-          { name: "Reflect", steps: [
-            ["f(x) = x², g(x) = −f(x) + 1", "First flip over the x-axis, then move up 1."],
-            ["g(x) = −x² + 1", "Opens down, with its maximum at (0, 1)."]] }
+            ["(4, 5) and (−1, 0)", "Put each x into y = x + 1."]] }
         ] }
     },
     {
@@ -75,7 +69,17 @@ module.exports = {
 <div role="row"><span role="cell">${M("a · f(x)")}</span><span role="cell">vertical stretch by a factor of |a| (a compression if |a| &lt; 1; a negative a also flips the graph)</span></div></div>
 <p>Why is inside backward? In ${M("g(x) = f(x − 3)")}, g reaches the value f had at 0 only when ${M("x − 3 = 0")}, that is at ${M("x = 3")}. Everything happens 3 units later, so the graph moves right.</p>
 <p>Track a key point, like a vertex: if f has vertex (2, −3), then ${M("f(x − 1) + 4")} has vertex (2 + 1, −3 + 4) = (3, 1).</p>`,
-      trap: { title: "Trap: inside goes the other way", html: `<p>${M("f(x + 4)")} moves the graph <b>left</b> 4, not right. The input x = −4 now does what x = 0 used to do.</p>` }
+      trap: { title: "Trap: inside goes the other way", html: `<p>${M("f(x + 4)")} moves the graph <b>left</b> 4, not right. The input x = −4 now does what x = 0 used to do.</p>` },
+      lab: { type: "steps", title: "Transform a graph",
+        intro: "Step through each one.",
+        sets: [
+          { name: "Shift", steps: [
+            ["f(x) = x², g(x) = f(x − 3) + 2", "Inside: − 3 means right 3. Outside: + 2 means up 2."],
+            ["g(x) = (x − 3)² + 2", "Vertex moves from (0, 0) to (3, 2)."]] },
+          { name: "Reflect", steps: [
+            ["f(x) = x², g(x) = −f(x) + 1", "First flip over the x-axis, then move up 1."],
+            ["g(x) = −x² + 1", "Opens down, with its maximum at (0, 1)."]] }
+        ] }
     },
     {
       id: "sat", title: "How the SAT makes it harder",

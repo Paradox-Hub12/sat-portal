@@ -20,6 +20,13 @@ module.exports = {
   ],
   sections: [
     {
+      id: "why", title: "Why word problems feel hard",
+      short: "The difficulty is in the reading, not the math. Slow down on the sentence and the algebra is usually one or two steps.",
+      body: `<p>Most students who miss word problems can solve the equation perfectly well. They miss because they wrote the wrong equation, or because they answered a different question from the one asked.</p>
+<p>So the skill splits into three parts: <b>reading</b> (what is unknown, what is given, what is asked), <b>translating</b> (turning phrases into symbols), and <b>checking</b> (does the answer make sense in the story?). The algebra in the middle is the same algebra you already know.</p>
+<p>A useful habit: before writing anything, say in plain words what you are looking for. \"I need the number of hours.\" That one sentence stops a lot of mistakes.</p>`
+    },
+    {
       id: "dictionary", title: "The translation dictionary",
       short: "Most word problems are built from a short list of phrases.",
       body: `<div class="ch-table" role="table" aria-label="Words to math">
@@ -67,13 +74,6 @@ module.exports = {
           ["Translate.", `${M("n + (n + 1) + (n + 2) = 72")}.`],
           ["Solve.", `${M("3n + 3 = 72")}, so n = 23.`],
           ["Answer the question.", "The integers are 23, 24, 25. The largest is 25, not n."]] }
-    },
-    {
-      id: "why", title: "Why word problems feel hard",
-      short: "The difficulty is in the reading, not the math. Slow down on the sentence and the algebra is usually one or two steps.",
-      body: `<p>Most students who miss word problems can solve the equation perfectly well. They miss because they wrote the wrong equation, or because they answered a different question from the one asked.</p>
-<p>So the skill splits into three parts: <b>reading</b> (what is unknown, what is given, what is asked), <b>translating</b> (turning phrases into symbols), and <b>checking</b> (does the answer make sense in the story?). The algebra in the middle is the same algebra you already know.</p>
-<p>A useful habit: before writing anything, say in plain words what you are looking for. \"I need the number of hours.\" That one sentence stops a lot of mistakes.</p>`
     },
     {
       id: "totals", title: "Totals with two kinds of things",

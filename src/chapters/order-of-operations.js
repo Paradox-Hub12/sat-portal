@@ -20,6 +20,12 @@ module.exports = {
   ],
   sections: [
     {
+      id: "why", title: "Why the order matters on the SAT",
+      short: "Answer choices are built from the common order mistakes. A calculator follows the order too, so type groups carefully.",
+      body: `<p>Wrong answer choices on the SAT are rarely random. For an expression like ${M("20 − 6 × 2")}, you can expect to see 8 (the right answer) next to 28 (working left to right: ${M("14 × 2")}). Knowing the order means you won't be tempted by the trap.</p>
+<p>Calculators, including Desmos, follow the same order. That's helpful, but only if you type the grouping yourself. To enter ${M("(12 + 3 × 4) / (2³ − 2)")}, type the parentheses; without them, a calculator that reads the line as written works out ${M("12 + 3 × 4 / 2³ − 2")} and gives 11.5 instead of 4. In Desmos, check that the fraction bar covers the whole top and bottom before you trust the answer.</p>`
+    },
+    {
       id: "order", title: "The order",
       short: "Groups, exponents, multiply and divide, add and subtract. Two steps on the same tier go left to right.",
       body: `<ol><li><b>Grouping:</b> anything in parentheses or brackets, the top and bottom of a fraction bar, and what is under a square root.</li>
@@ -50,6 +56,15 @@ module.exports = {
         ] }
     },
     {
+      id: "hidden", title: "Hidden grouping symbols",
+      short: "Fraction bars, square roots and absolute value bars all act like parentheses.",
+      body: `<p>Parentheses are the obvious grouping symbol, but three others work the same way, even though they don't look like it:</p>
+<ul><li><b>A fraction bar</b> groups everything above it and everything below it. ${M("(6 + 9) / 3")} is ${M("15 / 3 = 5")}, not ${M("6 + 3 = 9")}.</li>
+<li><b>A square root sign</b> groups everything under it. ${M("√(16 + 9) = √25 = 5")}, not ${M("4 + 3 = 7")}.</li>
+<li><b>Absolute value bars</b> group what's inside. ${M("|2 − 9| = |−7| = 7")}. Work out the inside first, then take the distance from zero.</li></ul>
+<p>A minus sign in front of a group affects everything in it: ${M("10 − (4 − 1) = 10 − 3 = 7")}, which is the same as ${M("10 − 4 + 1")}. Dropping the parentheses without flipping the inside signs gives the wrong 5.</p>`
+    },
+    {
       id: "negatives", title: "Negatives and exponents",
       short: "An exponent touches only what is right next to it. Parentheses decide whether the minus sign is included.",
       body: `<p>${M("−3²")} means \"the negative of 3²\", so it is ${M("−9")}. ${M("(−3)²")} means \"−3 times −3\", so it is ${M("9")}.</p>
@@ -67,21 +82,6 @@ module.exports = {
           ["Exponent first.", `${M("(−2)² = 4")}, so ${M("3(4) − 4(−2) + 1")}.`],
           ["Multiply.", `${M("12 + 8 + 1")}. Note that ${M("−4(−2) = +8")}.`],
           ["Add.", "21. Writing 3 · (−4) or 12 − 8 are the usual slips."]] }
-    },
-    {
-      id: "hidden", title: "Hidden grouping symbols",
-      short: "Fraction bars, square roots and absolute value bars all act like parentheses.",
-      body: `<p>Parentheses are the obvious grouping symbol, but three others work the same way, even though they don't look like it:</p>
-<ul><li><b>A fraction bar</b> groups everything above it and everything below it. ${M("(6 + 9) / 3")} is ${M("15 / 3 = 5")}, not ${M("6 + 3 = 9")}.</li>
-<li><b>A square root sign</b> groups everything under it. ${M("√(16 + 9) = √25 = 5")}, not ${M("4 + 3 = 7")}.</li>
-<li><b>Absolute value bars</b> group what's inside. ${M("|2 − 9| = |−7| = 7")}. Work out the inside first, then take the distance from zero.</li></ul>
-<p>A minus sign in front of a group affects everything in it: ${M("10 − (4 − 1) = 10 − 3 = 7")}, which is the same as ${M("10 − 4 + 1")}. Dropping the parentheses without flipping the inside signs gives the wrong 5.</p>`
-    },
-    {
-      id: "why", title: "Why the order matters on the SAT",
-      short: "Answer choices are built from the common order mistakes. A calculator follows the order too, so type groups carefully.",
-      body: `<p>Wrong answer choices on the SAT are rarely random. For an expression like ${M("20 − 6 × 2")}, you can expect to see 8 (the right answer) next to 28 (working left to right: ${M("14 × 2")}). Knowing the order means you won't be tempted by the trap.</p>
-<p>Calculators, including Desmos, follow the same order. That's helpful, but only if you type the grouping yourself. To enter ${M("(12 + 3 × 4) / (2³ − 2)")}, type the parentheses; without them, Desmos reads ${M("12 + 3 × 4 / 2³ − 2")} and gives 11.5 instead of 4.</p>`
     },
     {
       id: "timing", title: "Timing and checks",

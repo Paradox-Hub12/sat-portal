@@ -8,7 +8,7 @@ const CLUES = `<div class="ch-wrap"><table class="ch-data"><thead><tr><th scope=
 <tr><th scope="row">Contrast</th><td style="text-align:left">although, but, however, despite, rather than</td><td style="text-align:left">The blank means the opposite of the other idea.</td></tr>
 <tr><th scope="row">Cause / result</th><td style="text-align:left">so … that, because, as a result, therefore</td><td style="text-align:left">The blank must explain or lead to the result.</td></tr>
 <tr><th scope="row">Example</th><td style="text-align:left">for example, such as, including</td><td style="text-align:left">The examples show what the word means.</td></tr>
-<tr><th scope="row">Pairing</th><td style="text-align:left">and, both … and, as well as</td><td style="text-align:left">The blank is similar in tone to its partner.</td></tr>
+<tr><th scope="row">Pairing</th><td style="text-align:left">and, both … and, as well as</td><td style="text-align:left">The blank sits alongside its partner; look for a second clue to pin it down.</td></tr>
 </tbody></table></div>`;
 
 module.exports = {

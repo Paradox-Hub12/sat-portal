@@ -122,12 +122,12 @@ module.exports = {
 <p><b>Twin answers.</b> If two choices would both be correct for the same reason (a period and a semicolon between two complete sentences, say), the test can't have two answers, so the right one is the choice that's different.</p>
 <p><b>Timing.</b> These are quick questions. With practice, aim for 20 to 40 seconds each and bank the time for reading questions.</p>`,
       worked: { title: "Worked example: four look-alike choices",
-        stem: "Kiri Tane grew up on a sheep farm far from the ocean ______ she studies how sea ice forms near Antarctica. (Choices: ocean, now / ocean now / ocean. Now, / ocean, and now,)",
+        stem: "Kiri Tane grew up on a sheep farm far from the ocean ______ she studies how sea ice forms near Antarctica. (Choices: ocean, now / ocean now / ocean. Now, / ocean now,)",
         steps: [
           ["Left side.", "\"Kiri Tane grew up on a sheep farm far from the ocean\" is complete."],
           ["Right side.", "\"now she studies how sea ice forms near Antarctica\" is complete too."],
           ["Rule.", "Two complete sentences need a period, semicolon or comma + joiner."],
-          ["Check the choices.", "\"ocean, now\" is a splice; \"ocean now\" is a run-on; \"ocean, and now,\" adds a stray comma after now. \"ocean. Now,\" is correct."]] }
+          ["Check the choices.", "\"ocean, now\" is a splice; \"ocean now\" and \"ocean now,\" are run-ons, because nothing separates the two sentences. \"ocean. Now,\" is correct. (\"ocean, and now,\" would also work, which is why it isn't a choice.)"]] }
     }
   ],
   check: [
