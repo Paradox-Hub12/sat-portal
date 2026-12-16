@@ -5,14 +5,16 @@ const M = (s) => `<span class="ls-math">${s}</span>`;
 module.exports = {
   h1: "Scatterplots, lines of fit and residuals",
   unit: "Math · Unit 3: Problem-Solving and Data Analysis · Chapter 5",
-  minutes: 12,
+  minutes: 17,
   lesson: "two-variable-data",
   next: ["probability-and-two-way-tables", "Probability and two-way tables"],
-  intro: "A scatterplot shows how two things move together. The SAT asks you to describe that pattern, use a line of fit to predict, read what the slope means, and say how far a real point sits from the line.",
+  intro: "A scatterplot shows how two things move together. The SAT asks you to describe that pattern, use a line of fit to predict, read what the slope and intercept mean in context, say how far a real point sits from the line, and decide whether a linear or exponential model fits. This chapter builds each skill from the ground up.",
   inShort: [
+    "Each point is one individual measured twice: x for one variable, y for the other.",
     "Describe a scatterplot by direction (positive or negative), form (linear or curved) and strength (tight or loose).",
     "A line of fit predicts: plug in x. Its slope is the predicted change in y for each 1-unit increase in x.",
-    "Residual = actual − predicted. A point above the line has a positive residual; below, negative."
+    "Residual = actual − predicted. A point above the line has a positive residual; below, negative.",
+    "Association is not causation. Only a randomized experiment shows cause."
   ],
   keys: [
     { big: "↗ ↘", t: "Direction", d: "Up to the right is positive, down is negative." },
@@ -21,25 +23,38 @@ module.exports = {
   ],
   sections: [
     {
+      id: "why", title: "What a scatterplot shows",
+      short: "One dot per individual. The cloud of dots shows whether the two variables move together.",
+      body: `<p>Imagine measuring 30 students twice: hours of sleep the night before a quiz (${M("x")}) and quiz score (${M("y")}). Each student becomes one dot at ${M("(hours, score)")}. Together, the dots form a cloud, and the shape of the cloud tells you how the two variables are related.</p>
+<p>Always read the axis labels and units first. A question about \"the student who slept 6 hours\" means the dot above 6 on the horizontal axis. Many wrong answers come from reading the wrong axis or misjudging the scale (some axes go up by 2s, 5s or 50s, and some don't start at zero).</p>`
+    },
+    {
       id: "read", title: "Reading a scatterplot",
       short: "Look for direction, form and strength, and spot any point far from the rest.",
-      body: `<p>If the points rise from left to right, the association is <b>positive</b>; if they fall, it is <b>negative</b>. If they hug a straight line, the association is <b>strong and linear</b>; if they form a loose cloud, it is weak. A curve that bends upward faster and faster suggests a nonlinear (often exponential) pattern.</p>
-<p>Association is not cause. Two things can rise together because a third thing drives both.</p>`
+      body: `<p>If the points rise from left to right, the association is <b>positive</b>: bigger x tends to go with bigger y. If they fall, it is <b>negative</b>. If they hug a straight line, the association is <b>strong and linear</b>; if they form a loose cloud, it is weak. A curve that bends upward faster and faster suggests a nonlinear (often exponential) pattern. A flat, shapeless cloud means no association.</p>
+<p>Watch for points far from the overall pattern. An outlier in a scatterplot is a point with an unusual combination of x and y, like a student who slept 9 hours but scored very low.</p>`
+    },
+    {
+      id: "cause", title: "Association is not causation",
+      short: "Two variables can rise together because a third thing drives both.",
+      body: `<p>Ice cream sales and sunburns rise together, but ice cream doesn't cause sunburn; hot sunny weather drives both. A hidden third variable like this is called a <b>confounding variable</b>.</p>
+<p>On the SAT, a scatterplot from an observational study (just measuring what happens) supports statements like \"tends to\" or \"is associated with\". It does not support \"causes\" or \"will increase\". Only a <b>randomized experiment</b>, where the researcher assigns the treatment by chance, can support a cause-and-effect conclusion. The last chapter in this unit covers this in more detail.</p>`
     },
     {
       id: "fit", title: "Lines of fit and what the numbers mean",
       short: "Plug in to predict. Slope is the rate; the y-intercept is the predicted value at x = 0.",
-      body: `<p>Suppose a line of fit for plant height ${M("y")} (cm) after ${M("x")} weeks is ${M("y = 3.2x + 10")}.</p>
+      body: `<p>A <b>line of fit</b> runs through the middle of the cloud, with roughly as many points above it as below. Suppose a line of fit for plant height ${M("y")} (cm) after ${M("x")} weeks is ${M("y = 3.2x + 10")}.</p>
 <ul><li>Prediction at week 6: ${M("3.2(6) + 10 = 29.2")} cm.</li>
 <li>Slope 3.2: each additional week, the plant is predicted to grow about 3.2 cm.</li>
 <li>Intercept 10: the predicted height at week 0.</li></ul>
-<p>Say \"predicted\" or \"about\": a line of fit describes the trend, not every point.</p>`,
+<p>Say \"predicted\" or \"about\": a line of fit describes the trend, not every point. If the line is drawn on a graph but no equation is given, find the slope from two points <i>on the line</i> (not data points), using rise over run.</p>`,
       trap: { title: "Trap: reading too much into the line", html: `<p>Predicting far outside the data (week 60 for data from weeks 1 to 10) is risky, and the slope never means \"every plant grows exactly 3.2 cm\". <span class="ch-no">Wrong:</span> \"the plant grows 3.2 cm per week.\" <span class="ch-yes">Right:</span> \"predicted to grow about 3.2 cm per week.\"</p>` }
     },
     {
       id: "residual", title: "Residuals",
       short: "Residual = actual − predicted. Positive means the point is above the line.",
-      body: `<p>A residual says how far a real point is from the line, measured straight up or down.</p>`,
+      body: `<p>A residual says how far a real point is from the line, measured straight up or down. Use the point's x to get the predicted y from the model, then subtract: actual minus predicted. Points above the line have positive residuals (the model guessed too low), points below have negative residuals (it guessed too high), and points on the line have a residual of 0.</p>
+<p>On a graph, a residual is the vertical gap between the dot and the line. The point with the largest residual in absolute value is the one farthest above or below the line, not the one farthest from the origin.</p>`,
       lab: { type: "steps", title: "Residual walkthrough",
         intro: "Model y = 3.2x + 10. Step through two points.",
         sets: [
@@ -54,13 +69,27 @@ module.exports = {
     {
       id: "model", title: "Linear or exponential?",
       short: "Equal differences mean linear; equal ratios mean exponential.",
-      body: `<p>Check the y-values at equal x-steps. If they go 5, 9, 13, 17, the differences are all 4, so a line fits. If they go 5, 10, 20, 40, each value doubles, so ${M("y = 5(2)ˣ")} fits.</p>`,
+      body: `<p>Check the y-values at equal x-steps. If they go 5, 9, 13, 17, the differences are all 4, so a line fits. If they go 5, 10, 20, 40, each value doubles, so ${M("y = 5(2)ˣ")} fits. On a scatterplot, a straight band suggests linear; a curve that gets steeper and steeper (or flattens toward zero) suggests exponential.</p>`,
       worked: { title: "Worked example: choosing a model",
         stem: "A table shows x = 0, 1, 2, 3 and y = 300, 270, 243, 218.7. Which kind of model fits?",
         steps: [
           ["Differences.", "−30, −27, −24.3: not equal, so not linear."],
           ["Ratios.", "270/300 = 0.9, 243/270 = 0.9, 218.7/243 = 0.9."],
           ["Model.", "Exponential decay: y = 300(0.9)ˣ."]] }
+    },
+    {
+      id: "sat", title: "How the SAT makes it harder",
+      short: "Interpretation in context, matching a graph to an equation, and predictions outside the data.",
+      body: `<ul><li><b>Interpretation choices.</b> Four sentences about the slope or intercept, differing only in units, \"predicted\", or which variable changes. Check that the sentence says \"for each 1-unit increase in x, y is predicted to change by slope\".</li>
+<li><b>Which equation fits the graph?</b> Check the sign of the slope (rising or falling), then the y-intercept (where the line crosses the y-axis), then estimate one point.</li>
+<li><b>Intercepts that don't make sense.</b> An intercept of −300 thousand gallons of water at 0°F isn't real; the model just doesn't apply there.</li>
+<li><b>Counting points.</b> \"How many data points have a positive residual?\" means counting the dots above the line.</li></ul>`
+    },
+    {
+      id: "timing", title: "Timing and Desmos",
+      short: "Read the axes first. Desmos can find a line of fit from a table in seconds.",
+      body: `<p>Start every scatterplot question by reading both axis titles, units and scales. That takes five seconds and prevents most errors.</p>
+<p>If a question gives a table and asks for the line of best fit, Desmos can compute it: add a table, enter the data in ${M("x₁")} and ${M("y₁")}, and type ${M("y₁ ~ mx₁ + b")}. Desmos reports ${M("m")} and ${M("b")}. For exponential data, ${M("y₁ ~ a·bˣ¹")} works the same way. For most questions, though, estimating from the graph is faster.</p>`
     }
   ],
   check: [
@@ -75,7 +104,11 @@ module.exports = {
     { lvl: "Medium", stem: "A data point lies below the line of fit. Which must be true about its residual?", choices: ["It is negative.", "It is positive.", "It is zero.", "It is larger than the slope."], answer: 0,
       why: ["Below the line means actual is less than predicted, so actual − predicted < 0.", "Positive residuals belong to points above the line.", "Only points on the line have a residual of 0.", "The residual and the slope aren't compared this way."] },
     { lvl: "Hard", stem: "For x = 0, 1, 2, 3, 4, the values of y are 64, 96, 144, 216, 324. Which equation fits the data exactly?", choices: ["y = 64(1.5)ˣ", "y = 32x + 64", "y = 64(0.5)ˣ", "y = 96(1.5)ˣ"], answer: 0,
-      why: ["It is 64 at x = 0, and each value is 1.5 times the one before: 96/64 = 144/96 = 1.5.", "That gives 64, 96, 128, ...; the differences here are 32, 48, 72, 108, not equal.", "A factor of 0.5 halves each value. Each value here is 50% more than the one before, so the factor is 1 + 0.5 = 1.5.", "That gives 96 at x = 0, but y is 64 there; 96 is the value at x = 1."] }
+      why: ["It is 64 at x = 0, and each value is 1.5 times the one before: 96/64 = 144/96 = 1.5.", "That gives 64, 96, 128, ...; the differences here are 32, 48, 72, 108, not equal.", "A factor of 0.5 halves each value. Each value here is 50% more than the one before, so the factor is 1 + 0.5 = 1.5.", "That gives 96 at x = 0, but y is 64 there; 96 is the value at x = 1."] },
+    { lvl: "Medium", stem: "A study of 200 cities found a strong positive association between the number of coffee shops and the number of bookstores in each city. Which conclusion is best supported by the study?", choices: ["Cities with more coffee shops tend to have more bookstores.", "Opening more coffee shops in a city will cause more bookstores to open.", "Bookstores in these cities sell coffee to attract more customers.", "Cities that have few coffee shops have no bookstores at all."], answer: 0,
+      why: ["A positive association means the two tend to rise together.", "An observational study can't show cause; city size could drive both.", "The study says nothing about what bookstores sell.", "A tendency doesn't mean every city with few coffee shops has zero bookstores."] },
+    { lvl: "Hard", stem: "The model y = 500(1.2)ˣ predicts the number of users of an app x months after launch. Two months after launch, the app actually had 700 users. What is the residual for this month?", num: -20,
+      exp: "Predicted: 500(1.2)² = 500 × 1.44 = 720. Residual = actual − predicted = 700 − 720 = −20. The app had 20 fewer users than the model predicted." }
   ],
-  takeaway: "Describe a scatterplot by direction, form and strength. Use the line of fit to predict, read its slope as a predicted rate, and find residuals as actual minus predicted. Equal differences mean linear; equal ratios mean exponential."
+  takeaway: "Read the axes, then describe a scatterplot by direction, form and strength. Use the line of fit to predict, read its slope as a predicted rate, and find residuals as actual minus predicted. Equal differences mean linear, equal ratios mean exponential, and an association alone never proves cause."
 };
