@@ -1,0 +1,87 @@
+// Chapter: Systems of equations and solution counts (Math, Unit 1: Algebra, chapter 4). Drawn by assets/chapter.js; built by tools/build-pages.js.
+// All wording and examples are original to this site.
+const M = (s) => `<span class="ls-math">${s}</span>`;
+
+module.exports = {
+  h1: "Systems of equations and solution counts",
+  unit: "Math · Unit 1: Algebra · Chapter 4",
+  minutes: 13,
+  lesson: "systems-of-linear-equations",
+  intro: "A system is two equations that must both be true at once. This chapter covers the two ways to solve one, how to tell how many solutions it has without solving, and how to set one up from a word problem.",
+  inShort: [
+    "The solution is the point where the two lines cross.",
+    "Substitute when one variable is already alone. Eliminate when adding or subtracting the equations cancels a variable.",
+    "Same slope, different intercept: no solution. Same line: infinitely many. Different slopes: exactly one."
+  ],
+  keys: [
+    { big: "(x, y)", t: "One solution", d: "Where the lines cross: it works in both equations." },
+    { big: "Add or swap", t: "Two methods", d: "Elimination or substitution. Pick whichever is shorter." },
+    { big: "0 · 1 · ∞", t: "Solution counts", d: "Compare slopes and intercepts to know without solving." }
+  ],
+  sections: [
+    {
+      id: "methods", title: "Substitution and elimination",
+      short: "Substitute an expression for one variable, or add the equations so one variable cancels.",
+      body: `<p><b>Substitution</b> works best when one equation already says ${M("y = …")} or ${M("x = …")}. Replace that variable in the other equation and solve.</p>
+<p><b>Elimination</b> works best when the same variable has equal or opposite coefficients, or can be made to with one multiplication. Add or subtract the equations to cancel it.</p>
+<p>Often the SAT asks for something like ${M("x + y")}. Adding or subtracting the original equations may give it directly.</p>`,
+      lab: { type: "steps", title: "Solve the system",
+        intro: "Step through each method.",
+        sets: [
+          { name: "Substitution", steps: [
+            ["y = 2x − 1 and 3x + 2y = 19", "y is already alone, so substitute it."],
+            ["3x + 2(2x − 1) = 19", "Replace y in the second equation."],
+            ["7x − 2 = 19, so x = 3", "Distribute and combine."],
+            ["y = 2(3) − 1 = 5", "The solution is (3, 5). Check: 9 + 10 = 19 ✓"]] },
+          { name: "Elimination", steps: [
+            ["4x + 3y = 10 and 2x − 3y = 14", "The y-terms are opposites: +3y and −3y."],
+            ["6x = 24", "Add the equations. y cancels."],
+            ["x = 4", "Divide by 6."],
+            ["16 + 3y = 10, so y = −2", "Put x into either equation. Solution (4, −2)."]] },
+          { name: "Count", steps: [
+            ["3x − 6y = 9 and x − 2y = k", "Make the x-terms match: multiply the second by 3."],
+            ["3x − 6y = 3k", "The left sides are now identical."],
+            ["3k ≠ 9: no solution", "Same left side, different right side means parallel lines."],
+            ["3k = 9, k = 3: infinitely many", "Identical equations are the same line."]] }
+        ] }
+    },
+    {
+      id: "counts", title: "How many solutions?",
+      short: "Write both lines in the same form and compare. Matching left sides with different right sides means no solution.",
+      body: `<div class="ch-table" role="table" aria-label="Solution counts">
+<div role="row" class="ch-th"><span role="columnheader">Lines</span><span role="columnheader">Solutions</span><span role="columnheader">In standard form</span></div>
+<div role="row"><span role="cell">Different slopes</span><span role="cell"><b>Exactly one</b></span><span role="cell">x and y coefficients not in the same ratio</span></div>
+<div role="row"><span role="cell">Parallel</span><span role="cell"><b>None</b></span><span role="cell">Coefficients in the same ratio, constants not</span></div>
+<div role="row"><span role="cell">Same line</span><span role="cell"><b>Infinitely many</b></span><span role="cell">Everything in the same ratio</span></div></div>
+<p>For ${M("ax + 4y = 10")} and ${M("3x + 2y = 7")}: the y-coefficients have ratio 4 : 2 = 2, so no solution needs ${M("a = 6")} too (and 10 isn't 2 × 7, so the lines don't coincide).</p>`,
+      trap: { title: "Trap: forgetting the constants", html: `<p>Equal ratios of x and y coefficients alone mean the lines are parallel <i>or</i> the same. Check the constants to decide between none and infinitely many.</p>` }
+    },
+    {
+      id: "words", title: "Systems from word problems",
+      short: "Two unknowns need two facts: usually a count and a total.",
+      body: `<p>Most system word problems give a total number of items and a total cost (or weight, or points). Write one equation for each.</p>`,
+      worked: { title: "Worked example: two kinds of flowers",
+        stem: "A florist sold 40 flowers, some roses at $3 each and the rest tulips at $2 each, for a total of $104. How many roses were sold?",
+        steps: [
+          ["Name the unknowns.", "r roses and t tulips."],
+          ["Write two equations.", `Count: ${M("r + t = 40")}. Money: ${M("3r + 2t = 104")}.`],
+          ["Substitute t = 40 − r.", `${M("3r + 80 − 2r = 104")}, so r = 24.`],
+          ["Check and answer.", "24 roses and 16 tulips: 72 + 32 = 104 ✓. 24 roses."]] }
+    }
+  ],
+  check: [
+    { lvl: "Easy", stem: `If ${M("x + y = 9")} and ${M("x − y = 3")}, what is the value of ${M("x")}?`, choices: ["6", "3", "9", "12"], answer: 0,
+      why: ["Add the equations: 2x = 12, so x = 6.", "3 is y, not x.", "9 is x + y.", "12 is 2x; divide by 2."] },
+    { lvl: "Easy", stem: `If ${M("y = 3x")} and ${M("2x + y = 25")}, what is the value of ${M("y")}?`, num: 15,
+      exp: "Substitute: 2x + 3x = 25, so x = 5 and y = 15." },
+    { lvl: "Medium", stem: `How many solutions does the system ${M("2x + 3y = 6")} and ${M("4x + 6y = 12")} have?`, choices: ["Infinitely many", "Zero", "Exactly one", "Exactly two"], answer: 0,
+      why: ["The second equation is the first times 2: the same line.", "No solution would need a different constant after scaling.", "Exactly one needs different slopes.", "Two lines can't meet exactly twice."] },
+    { lvl: "Medium", stem: `If ${M("5x + 2y = 16")} and ${M("3x − 2y = 0")}, what is the value of ${M("x + y")}?`, num: 5,
+      exp: "Add: 8x = 16, so x = 2. Then 6 − 2y = 0 gives y = 3. x + y = 5." },
+    { lvl: "Medium", stem: "A school store sold 60 items, some notebooks at $4 each and the rest pens at $3 each, for a total of $210. How many notebooks did the store sell?", num: 30,
+      exp: "n + p = 60 and 4n + 3p = 210. Substituting p = 60 − n: 4n + 180 − 3n = 210, so n = 30." },
+    { lvl: "Hard", stem: `In the system ${M("ax + 4y = 10")} and ${M("3x + 2y = 7")}, ${M("a")} is a constant. For what value of ${M("a")} does the system have no solution?`, choices: ["6", "3", "2", "12"], answer: 0,
+      why: ["The y-coefficients are in ratio 2, so a = 2 × 3 = 6. The constants (10 and 14) don't match, so the lines are parallel.", "a = 3 makes the slopes different: one solution.", "2 is the ratio, not a.", "This doubles 6."] }
+  ],
+  takeaway: "Substitute when a variable is alone, eliminate when coefficients line up, and compare slopes and constants to count solutions without solving. For word problems, write one equation for the count and one for the total."
+};
