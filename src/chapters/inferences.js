@@ -81,7 +81,15 @@ module.exports = {
       id: "literary", title: "Inferences about characters",
       short: "Actions and details reveal feelings. Name the feeling the details point to.",
       body: `<p>Fiction questions ask what you can infer about a character. Writers rarely say \"she was nervous\"; they show it. A character who keeps checking the door and answers questions with one word is probably distracted or worried. Someone who laughs a little too loudly at a boss's joke may want approval.</p>
-<p>List the details, then ask what single feeling or trait explains all of them. Pick the choice that the details support, not one that invents a backstory (\"he is late for an appointment\") the text never mentions.</p>`
+<p>List the details, then ask what single feeling or trait explains all of them. Pick the choice that the details support, not one that invents a backstory (\"he is late for an appointment\") the text never mentions.</p>`,
+      worked: { title: "Worked example: reading a character",
+        stem: "Ines read the acceptance letter twice, folded it into a tiny square and slid it under her phone case. At dinner she said nothing about it, but she kept smiling at nothing and twice forgot to pass the salt. Which choice is best supported by the text?",
+        steps: [
+          ["List the details.", "Reads the letter twice; hides it carefully; says nothing; smiles at nothing; is distracted at dinner."],
+          ["Find one feeling that explains them all.", "Quiet, private happiness: she's thrilled but not ready to share the news."],
+          ["Rule out the invented backstory.", "\"Ines expects her family to disapprove\" might explain the secrecy, but nothing in the text says so, and it doesn't explain the smiling."],
+          ["Rule out the overreach.", "\"Ines has decided to turn the offer down\" goes against the smiling and the careful way she keeps the letter."],
+          ["Answer.", "Ines is delighted by the news but is keeping it to herself for now."]] }
     },
     {
       id: "sat", title: "How the SAT makes it harder",

@@ -60,13 +60,7 @@ module.exports = {
             ["Maya = 2L + 4", "Twice Leo's age, then 4 more."],
             ["L + (2L + 4) = 31", "Their ages add to 31."],
             ["3L + 4 = 31, so L = 9", "Leo is 9 and Maya is 22. Check: 9 + 22 = 31 ✓"]] }
-        ] }
-    },
-    {
-      id: "models", title: "Starting value plus rate",
-      short: "In y = mx + b form, b is what you pay or have at the start and m is the change per unit.",
-      body: `<p>A huge share of SAT word problems are linear: something starts at a value and changes by the same amount each time. A bike rental that costs $12 plus $4 per hour is ${M("C = 12 + 4h")}. A 500-liter tank that drains 15 liters a minute holds ${M("500 − 15m")} liters after m minutes.</p>
-<p>When a question asks \"what does 4 represent?\", the answer is a rate (per hour). When it asks about 12, it is a starting or fixed amount.</p>`,
+        ] },
       worked: { title: "Worked example: consecutive numbers",
         stem: "The sum of three consecutive integers is 72. What is the largest of the three?",
         steps: [
@@ -74,6 +68,19 @@ module.exports = {
           ["Translate.", `${M("n + (n + 1) + (n + 2) = 72")}.`],
           ["Solve.", `${M("3n + 3 = 72")}, so n = 23.`],
           ["Answer the question.", "The integers are 23, 24, 25. The largest is 25, not n."]] }
+    },
+    {
+      id: "models", title: "Starting value plus rate",
+      short: "In y = mx + b form, b is what you pay or have at the start and m is the change per unit.",
+      body: `<p>A huge share of SAT word problems are linear: something starts at a value and changes by the same amount each time. A bike rental that costs $12 plus $4 per hour is ${M("C = 12 + 4h")}. A 500-liter tank that drains 15 liters a minute holds ${M("500 − 15m")} liters after m minutes.</p>
+<p>When a question asks \"what does 4 represent?\", the answer is a rate (per hour). When it asks about 12, it is a starting or fixed amount.</p>`,
+      worked: { title: "Worked example: start plus rate",
+        stem: "A plant is 6 cm tall when it is repotted and grows 1.5 cm each week. Which equation gives its height h, in cm, after w weeks, and how tall is it after 10 weeks?",
+        steps: [
+          ["Find the start.", "At repotting (w = 0) it is 6 cm. That is the fixed part."],
+          ["Find the rate.", "It adds 1.5 cm for every week, so the rate is 1.5 per week, multiplied by w."],
+          ["Write the model.", `${M("h = 6 + 1.5w")}.`],
+          ["Use it.", `After 10 weeks: ${M("6 + 1.5(10) = 21")} cm. In context, 1.5 is the growth per week and 6 is the height at repotting.`]] }
     },
     {
       id: "totals", title: "Totals with two kinds of things",

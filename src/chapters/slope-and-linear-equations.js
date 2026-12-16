@@ -52,21 +52,25 @@ module.exports = {
           { name: "Standard form", steps: [
             ["6x − 2y = 10", "Get y alone to read the slope."],
             ["−2y = −6x + 10", "Subtract 6x from both sides."],
-            ["y = 3x − 5", "Divide every term by −2. Slope 3, y-intercept −5."]] },
+            ["y = 3x − 5", "Divide every term by −2. Slope 3, y-intercept −5."]] }
+        ] }
+    },
+    {
+      id: "parallel", title: "Parallel and perpendicular lines",
+      short: "Parallel lines have the same slope. Perpendicular lines have slopes that are negative reciprocals.",
+      body: `<p><b>Parallel lines</b> never meet, so they rise at exactly the same rate: their slopes are <b>equal</b>. ${M("y = 3x + 1")} and ${M("y = 3x − 5")} are parallel. Only the intercept differs. (If the intercept matched too, they would be the same line.)</p>
+<p><b>Perpendicular lines</b> cross at a right angle. Their slopes are <b>negative reciprocals</b>: flip the fraction and change the sign. A slope of ${M("2")} pairs with ${M("−1/2")}; a slope of ${M("−3/4")} pairs with ${M("4/3")}. A quick check: the two slopes multiply to ${M("−1")}.</p>
+<p><b>Special cases.</b> A horizontal line (slope 0) is perpendicular to a vertical line (undefined slope). Two horizontal lines are parallel, and so are two vertical lines.</p>
+<p>On the SAT, the given line is often in standard form, like ${M("4x − 2y = 7")}. Rewrite it as ${M("y = mx + b")} first, or use the shortcut: the slope of ${M("Ax + By = C")} is ${M("−A/B")}.</p>`,
+      lab: { type: "steps", title: "Build a perpendicular line",
+        intro: "Step through it.",
+        sets: [
           { name: "Perpendicular", steps: [
             ["Perpendicular to y = 2x + 1, through (4, 3)", "A perpendicular slope is the negative reciprocal of 2."],
             ["m = −1/2", "Flip 2 to 1/2 and change the sign."],
             ["3 = −1/2 · 4 + b", "Put in the point."],
             ["b = 5, so y = −1/2 x + 5", "3 = −2 + b gives b = 5."]] }
-        ] }
-    },
-    {
-      id: "context", title: "Slope and intercept in context",
-      short: "The slope is a rate: units of y per unit of x. The y-intercept is the starting value, when x = 0.",
-      body: `<p>If a phone's battery charge, in percent, t hours after unplugging is ${M("B = 90 − 6t")}, then:</p>
-<ul><li><b>90</b> is the charge at the start (t = 0).</li><li><b>−6</b> means the charge drops 6 percentage points each hour.</li><li>The t-intercept, where ${M("B = 0")}, is when the battery runs out: ${M("t = 15")} hours.</li></ul>
-<p>Say the units out loud: \"percent per hour\" tells you it is a rate.</p>`,
-      trap: { title: "Trap: the value after 1 unit", html: `<p>In ${M("B = 90 − 6t")}, 6 is <b>not</b> the charge after 1 hour (that is 84). It is the change per hour.</p>` },
+        ] },
       worked: { title: "Worked example: parallel line",
         stem: `Line k is parallel to ${M("4x − 2y = 7")} and passes through ${M("(0, −3)")}. Which equation defines line k?`,
         steps: [
@@ -74,6 +78,14 @@ module.exports = {
           ["Parallel means the same slope.", "Line k also has slope 2."],
           ["Use the point.", "(0, −3) is the y-intercept, so b = −3."],
           ["Answer.", `${M("y = 2x − 3")}.`]] }
+    },
+    {
+      id: "context", title: "Slope and intercept in context",
+      short: "The slope is a rate: units of y per unit of x. The y-intercept is the starting value, when x = 0.",
+      body: `<p>If a phone's battery charge, in percent, t hours after unplugging is ${M("B = 90 − 6t")}, then:</p>
+<ul><li><b>90</b> is the charge at the start (t = 0).</li><li><b>−6</b> means the charge drops 6 percentage points each hour.</li><li>The t-intercept, where ${M("B = 0")}, is when the battery runs out: ${M("t = 15")} hours.</li></ul>
+<p>Say the units out loud: \"percent per hour\" tells you it is a rate.</p>`,
+      trap: { title: "Trap: the value after 1 unit", html: `<p>In ${M("B = 90 − 6t")}, 6 is <b>not</b> the charge after 1 hour (that is 84). It is the change per hour.</p>` }
     },
     {
       id: "build", title: "Building an equation from a table or graph",
