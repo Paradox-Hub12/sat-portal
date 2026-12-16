@@ -369,7 +369,7 @@
       "D": "completed"
      },
      "answer": "C",
-     "explanation": "Choice C is the best answer. A future time clause with when conventionally uses present tense for a scheduled future event. Choice D is incorrect. “Completed” conflicts with next month. Choice A is incorrect. Previously conflicts with the stated future timing. Choice B is incorrect. “Will complete” is not the standard tense in this future time subordinate clause."
+     "explanation": "Choice C is the best answer. A future time clause with when conventionally uses present tense for a scheduled future event. Choice D is incorrect. “Completed” conflicts with next month. Choice A is incorrect because it previously conflicts with the stated future timing. Choice B is incorrect. “Will complete” is not the standard tense in this future time subordinate clause."
     },
     {
      "id": "rw1-21",
@@ -405,7 +405,7 @@
       "D": "weavers'"
      },
      "answer": "D",
-     "explanation": "Choice D is the best answer because the names belong to several weavers, so the plural possessive “weavers'” is needed. Choice A is incorrect. “weaver's” is singular, but the slides name several weavers. Choice B is incorrect. the plural “weavers” is not possessive, so it cannot show that the names belong to the weavers. Choice C is incorrect. “weavers's” is not the standard form of a plural possessive."
+     "explanation": "Choice D is the best answer because the names belong to several weavers, so the plural possessive “weavers'” is needed. Choice A is incorrect because “weaver's” is singular, but the slides name several weavers. Choice B is incorrect because the plural “weavers” is not possessive, so it cannot show that the names belong to the weavers. Choice C is incorrect because “weavers's” is not the standard form of a plural possessive."
     },
     {
      "id": "rw1-23",
@@ -520,7 +520,7 @@
       "D": "protective"
      },
      "answer": "B",
-     "explanation": "Choice B is the best answer because the historian argues that repeated poses reflect conventions of the trade, so a gesture may be indicative of, or a sign of, the painter's training rather than of the sitter's habits. Choice C is incorrect. “independent of” the painter's training would reverse the historian's point that the poses come from that training. Choice A is incorrect. “critical of” would give the gesture an attitude toward training, which a pose cannot express. Choice D is incorrect. nothing suggests that the gesture shields or guards the painter's training."
+     "explanation": "Choice B is the best answer because the historian argues that repeated poses reflect conventions of the trade, so a gesture may be indicative of, or a sign of, the painter's training rather than of the sitter's habits. Choice C is incorrect because “independent of” the painter's training would reverse the historian's point that the poses come from that training. Choice A is incorrect because “critical of” would give the gesture an attitude toward training, which a pose cannot express. Choice D is incorrect because nothing suggests that the gesture shields or guards the painter's training."
     },
     {
      "id": "rw2-02",
@@ -610,7 +610,7 @@
       "D": "It outlines an unusual observation, proposes a mechanism for it, and explains why earlier studies overlooked that mechanism."
      },
      "answer": "A",
-     "explanation": "Choice A is the best answer. The similar end states create ambiguity; tracking intermediate movement supplies discriminating evidence. Choice D is incorrect. No particular mechanism is proposed or identified as the correct one. Choice B is incorrect. The study distinguishes mechanisms, not confirms a shared prediction. Choice C is incorrect. It favors more detailed direct observation, not abandoning measurement."
+     "explanation": "Choice A is the best answer. The similar end states create ambiguity; tracking intermediate movement supplies discriminating evidence. Choice D is incorrect. No particular mechanism is proposed or identified as the correct one. Choice B is incorrect. The study distinguishes mechanisms, not confirms a shared prediction. Choice C is incorrect. It favors tracking particle movement during evaporation, not abandoning direct measurement."
     },
     {
      "id": "rw2-07",
@@ -882,7 +882,7 @@
       "D": "it's"
      },
      "answer": "A",
-     "explanation": "Choice A is the best answer because the pronoun refers to “each drawing,” which is singular, so the singular possessive “its” is needed. Choice B is incorrect. “their” is plural, but it refers to the singular “each drawing” Choice D is incorrect. “it's” means “it is,” which does not make sense before “last revision” Choice C is incorrect. “they're” means “they are” and is also plural."
+     "explanation": "Choice A is the best answer because the pronoun refers to “each drawing,” which is singular, so the singular possessive “its” is needed. Choice B is incorrect because “their” is plural, but it refers to the singular “each drawing.” Choice D is incorrect because “it's” means “it is,” which does not make sense before “last revision.” Choice C is incorrect because “they're” means “they are” and is also plural."
     },
     {
      "id": "rw2-22",
@@ -1521,7 +1521,7 @@
       "D": "3"
      },
      "answer": "B",
-     "explanation": "Choice B is correct. A(1)/B(1)=2 implies p/q=3. Then A(n)/B(n)=3(2/3)^n=32/81. Dividing by 3 gives (2/3)^n=32/243=(2/3)^5, so n=5. Choice C counts one additional factor of 2/3. Choice D treats 32/81 as a ratio from three time periods rather than accounting for the initial ratio. Choice A counts the four intervals between t=1 and t=5 rather than the final time."
+     "explanation": "Choice B is correct. A(1)/B(1)=2 implies p/q=3. Then A(n)/B(n)=3(2/3)^n=32/81. Dividing by 3 gives (2/3)^n=32/243=(2/3)^5, so n=5. Choice C counts one additional factor of 2/3. Choice D is incorrect; when n=3, A(n)/B(n)=3(2/3)^3=8/9, not 32/81. Choice A counts the four intervals between t=1 and t=5 rather than the final time."
     },
     {
      "id": "math2-10",

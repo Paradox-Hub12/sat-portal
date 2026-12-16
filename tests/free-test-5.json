@@ -850,7 +850,7 @@
       "D": "are laying"
      },
      "answer": "B",
-     "explanation": "Choice B is the best answer because the past perfect “had laid” shows that the laying of the track was finished before another past event, the railroad’s completion in 1869, which “By the time” signals. Choice A is incorrect because “lay” is the present tense of “lay,” not the past perfect. Choice C is incorrect because the future tense doesn’t fit an event in 1869. Choice D is incorrect because the present progressive doesn’t fit a past event."
+     "explanation": "Choice B is the best answer because the past perfect “had laid” shows that the laying of the track was finished before another past event, the railroad’s completion in 1869, which “By the time” signals. Choice A is incorrect because “lay” (the present tense of “lay,” or the past tense of “lie”) doesn’t show an action finished before another past event. Choice C is incorrect because the future tense doesn’t fit an event in 1869. Choice D is incorrect because the present progressive doesn’t fit a past event."
     },
     {
      "id": "rw2-16",
@@ -1312,7 +1312,7 @@
       "D": "<i>N</i>(<i>d</i>) = 500(6)<sup>3<i>d</i></sup>"
      },
      "answer": "A",
-     "explanation": "Choice A is correct. A day has 24 hours, so the culture triples 24/4 = 6 times each day. After <i>d</i> days, it has tripled 6<i>d</i> times, giving <i>N</i>(<i>d</i>) = 500(3)<sup>6<i>d</i></sup>. Choice B results from dividing <i>d</i> by 6 instead of multiplying. Choice C uses the number of hours per tripling as the number of triplings per day. Choice D interchanges the growth factor and the number of triplings per day and uses the wrong exponent."
+     "explanation": "Choice A is correct. A day has 24 hours, so the culture triples 24/4 = 6 times each day. After <i>d</i> days, it has tripled 6<i>d</i> times, giving <i>N</i>(<i>d</i>) = 500(3)<sup>6<i>d</i></sup>. Choice B results from dividing <i>d</i> by 6 instead of multiplying. Choice C uses the number of hours per tripling as the number of triplings per day. Choice D swaps the 3 and the 6, using 6 as the growth factor and 3 as the number of triplings per day."
     },
     {
      "id": "math1-16",
@@ -1594,7 +1594,7 @@
       "D": "15"
      },
      "answer": "D",
-     "explanation": "Choice D is correct. Let <i>n</i> be the number of students in class <i>B</i>. The total of all scores is 20(78) + 85<i>n</i>, and it also equals 81(20 + <i>n</i>). So 1,560 + 85<i>n</i> = 1,620 + 81<i>n</i>, which gives 4<i>n</i> = 60 and <i>n</i> = 15. Choice C results from setting up the equation with class <i>A</i>’s distance from the combined mean as 3 but class <i>B</i>’s as 5, which gives 3(20) = 5<i>n</i>. Choices A and B may result from calculation errors."
+     "explanation": "Choice D is correct. Let <i>n</i> be the number of students in class <i>B</i>. The total of all scores is 20(78) + 85<i>n</i>, and it also equals 81(20 + <i>n</i>). So 1,560 + 85<i>n</i> = 1,620 + 81<i>n</i>, which gives 4<i>n</i> = 60 and <i>n</i> = 15. Choice C results from setting up the equation with class <i>A</i>’s distance from the combined mean as 3 but class <i>B</i>’s as 5, which gives 3(20) = 5<i>n</i>; class <i>B</i>’s distance is actually 85 − 81 = 4, not 5. Choice A is incorrect; with 8 students in class <i>B</i>, the combined mean would be (1,560 + 680)/28 = 80, not 81. Choice B is incorrect; with 10 students in class <i>B</i>, the combined mean would be (1,560 + 850)/30 ≈ 80.3, not 81."
     },
     {
      "id": "math2-11",
@@ -1611,7 +1611,7 @@
       "D": "<i>a</i> ≤ 1 or <i>a</i> > 3"
      },
      "answer": "B",
-     "explanation": "Choice B is correct. Substituting (<i>a</i>, <i>a</i>) into the first inequality gives <i>a</i> > 2<i>a</i> − 3, so <i>a</i> < 3. Substituting into the second gives <i>a</i> ≥ −<i>a</i> + 2, so 2<i>a</i> ≥ 2 and <i>a</i> ≥ 1. Both must be true, so 1 ≤ <i>a</i> < 3. Choice A satisfies only the first inequality. Choice C satisfies only the second inequality. Choice D results from reversing both inequality signs."
+     "explanation": "Choice B is correct. Substituting (<i>a</i>, <i>a</i>) into the first inequality gives <i>a</i> > 2<i>a</i> − 3, so <i>a</i> < 3. Substituting into the second gives <i>a</i> ≥ −<i>a</i> + 2, so 2<i>a</i> ≥ 2 and <i>a</i> ≥ 1. Both must be true, so 1 ≤ <i>a</i> < 3. Choice A satisfies only the first inequality. Choice C satisfies only the second inequality. Choice D results from reversing both inequality signs, which gives <i>a</i> > 3 and <i>a</i> ≤ 1, and then joining the results with “or” instead of “and.”"
     },
     {
      "id": "math2-12",
@@ -1765,7 +1765,7 @@
       "D": "11"
      },
      "answer": "B",
-     "explanation": "Choice B is correct. Let <i>f</i>(<i>t</i>) = <i>a</i><i>t</i> + <i>b</i>. Then <i>f</i>(2<i>x</i> + 1) = <i>a</i>(2<i>x</i> + 1) + <i>b</i> = 2<i>a</i><i>x</i> + <i>a</i> + <i>b</i>. Matching this with 6<i>x</i> + <i>k</i> gives 2<i>a</i> = 6, so <i>a</i> = 3, and <i>a</i> + <i>b</i> = <i>k</i>, so <i>b</i> = <i>k</i> − 3. Then <i>f</i>(0) = <i>k</i> − 3 and <i>f</i>(<i>f</i>(0)) = 3(<i>k</i> − 3) + (<i>k</i> − 3) = 4<i>k</i> − 12. Setting 4<i>k</i> − 12 = 20 gives <i>k</i> = 8. Check: <i>f</i>(<i>t</i>) = 3<i>t</i> + 5, <i>f</i>(0) = 5, and <i>f</i>(5) = 20. Choice A is <i>f</i>(0), not <i>k</i>. Choice C is the value of <i>f</i>(<i>f</i>(0)). Choice D results from treating <i>f</i>(<i>f</i>(0)) as 3<i>k</i> − 4, using only the slope once."
+     "explanation": "Choice B is correct. Let <i>f</i>(<i>t</i>) = <i>a</i><i>t</i> + <i>b</i>. Then <i>f</i>(2<i>x</i> + 1) = <i>a</i>(2<i>x</i> + 1) + <i>b</i> = 2<i>a</i><i>x</i> + <i>a</i> + <i>b</i>. Matching this with 6<i>x</i> + <i>k</i> gives 2<i>a</i> = 6, so <i>a</i> = 3, and <i>a</i> + <i>b</i> = <i>k</i>, so <i>b</i> = <i>k</i> − 3. Then <i>f</i>(0) = <i>k</i> − 3 and <i>f</i>(<i>f</i>(0)) = 3(<i>k</i> − 3) + (<i>k</i> − 3) = 4<i>k</i> − 12. Setting 4<i>k</i> − 12 = 20 gives <i>k</i> = 8. Check: <i>f</i>(<i>t</i>) = 3<i>t</i> + 5, <i>f</i>(0) = 5, and <i>f</i>(5) = 20. Choice A is <i>f</i>(0), not <i>k</i>. Choice C is the value of <i>f</i>(<i>f</i>(0)). Choice D results from finding <i>b</i> = 5 correctly but then computing <i>k</i> = <i>a</i> + <i>b</i> as 6 + 5, using the coefficient 6 from 6<i>x</i> instead of the slope <i>a</i> = 3."
     },
     {
      "id": "math2-22",

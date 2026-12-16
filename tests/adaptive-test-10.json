@@ -52,7 +52,7 @@
       "D": "consistent"
      },
      "answer": "B",
-     "explanation": "Choice B is the best answer because “influential” fits the context. Size exerted a greater effect on choice. Choice D is incorrect. The grain sizes offered varied. Choice A is incorrect. Visibility was not measured. Choice C is incorrect. The experiment concerns selection, not persistence."
+     "explanation": "Choice B is the best answer because “influential” fits the context. Size exerted a greater effect on choice. Choice D is incorrect. The text concerns which characteristic had a greater effect on selection, not which was more consistent. Choice A is incorrect. Visibility was not measured. Choice C is incorrect. The experiment concerns selection, not persistence."
     },
     {
      "id": "rw1-03",
@@ -360,7 +360,7 @@
       "D": "have"
      },
      "answer": "C",
-     "explanation": "Choice C is the best answer. The singular subject distance requires has. Choice D is incorrect. The intervening plural nouns do not determine agreement. Choice A is incorrect. The plural verb disagrees with distance. Choice B is incorrect. The subject is singular."
+     "explanation": "Choice C is the best answer. The singular subject distance requires has. Choice D is incorrect. The prepositional phrase between the subject and the verb does not change the singular subject distance. Choice A is incorrect. The plural verb disagrees with distance. Choice B is incorrect. The subject is singular."
     },
     {
      "id": "rw1-20",
@@ -916,7 +916,7 @@
       "D": "artisans"
      },
      "answer": "C",
-     "explanation": "Choice C is the best answer because the methods belong to two artisans, so the plural possessive “artisans'” is needed. Choice A is incorrect. “artisan's” is singular, but the text refers to two artisans. Choice D is incorrect. the plural “artisans” is not possessive, so it cannot show that the methods belong to the artisans. Choice B is incorrect. “artisans's” is not the standard form of a plural possessive."
+     "explanation": "Choice C is the best answer because the methods belong to two artisans, so the plural possessive “artisans'” is needed. Choice A is incorrect because “artisan's” is singular, but the text refers to two artisans. Choice D is incorrect because the plural “artisans” is not possessive, so it cannot show that the methods belong to the artisans. Choice B is incorrect because “artisans's” is not the standard form of a plural possessive."
     },
     {
      "id": "rw2e-22",
@@ -1050,7 +1050,7 @@
       "D": "replicate"
      },
      "answer": "C",
-     "explanation": "Choice C is the best answer because “adapt” fits the context. The alterations tailor the diagrams to readers with different resources. Choice A is incorrect. the almanacs depart from the textbook in several ways, so they do not make the diagrams uniform. Choice D is incorrect. the almanacs keep some features but change others for a new audience, so they do not simply copy the diagrams. Choice B is incorrect. nothing in the text suggests that the changes show the diagrams to be genuine."
+     "explanation": "Choice C is the best answer because “adapt” fits the context. The alterations tailor the diagrams to readers with different resources. Choice A is incorrect because the almanacs depart from the textbook in several ways, so they do not make the diagrams uniform. Choice D is incorrect because the almanacs keep some features but change others for a new audience, so they do not simply copy the diagrams. Choice B is incorrect because nothing in the text suggests that the changes show the diagrams to be genuine."
     },
     {
      "id": "rw2h-02",
@@ -1394,7 +1394,7 @@
       "D": "replicas'"
      },
      "answer": "D",
-     "explanation": "Choice D is the best answer because the engraved lines belong to several replicas, so the plural possessive “replicas'” is needed. Choice C is incorrect. “replica's” is singular, but the team produced several replicas. Choice B is incorrect. the plural “replicas” is not possessive, so it cannot show that the engraved lines belong to the replicas. Choice A is incorrect. “replicas's” is not the standard form of a plural possessive."
+     "explanation": "Choice D is the best answer because the engraved lines belong to several replicas, so the plural possessive “replicas'” is needed. Choice C is incorrect because “replica's” is singular, but the team produced several replicas. Choice B is incorrect because the plural “replicas” is not possessive, so it cannot show that the engraved lines belong to the replicas. Choice A is incorrect because “replicas's” is not the standard form of a plural possessive."
     },
     {
      "id": "rw2h-21",
@@ -1597,7 +1597,7 @@
       "D": "18π"
      },
      "answer": "C",
-     "explanation": "Choice C is correct. The whole dial has area 81π, so the inner disk has area 81π − 45π = 36π. Then r² = 36 and r = 6, so the inner circumference is 2π(6) = 12π. Choice D is incorrect. is the circumference of the whole dial, whose radius is 9. Choice B is incorrect. results from using πr instead of 2πr for the circumference. Choice A is incorrect. is the area of the inner disk, not its circumference."
+     "explanation": "Choice C is correct. The whole dial has area 81π, so the inner disk has area 81π − 45π = 36π. Then r² = 36 and r = 6, so the inner circumference is 2π(6) = 12π. Choice D is incorrect; 18π is the circumference of the whole dial, whose radius is 9. Choice B is incorrect; 6π results from using πr instead of 2πr for the circumference. Choice A is incorrect; 36π is the area of the inner disk, not its circumference."
     },
     {
      "id": "math1-05",
@@ -1646,7 +1646,7 @@
       "D": "5/2"
      },
      "answer": "D",
-     "explanation": "Choice D is correct. Slope=(−3−9)/6=−2. Thus y=−2x+5, and y=0 at x=5/2. Choice A solves −2x+5=0 with the wrong sign. Choice B uses −3 from the second point as an intercept, ignoring its x-coordinate. Choice C uses the y-intercept as the x-intercept."
+     "explanation": "Choice D is correct. Slope=(−3−9)/6=−2. Thus y=−2x+5, and y=0 at x=5/2. Choice A solves −2x+5=0 with the wrong sign. Choice B divides the y-coordinate of (4, −3) by the slope, (−3)/(−2)=3/2, ignoring the point’s x-coordinate of 4. Choice C uses the y-intercept as the x-intercept."
     },
     {
      "id": "math1-08",
@@ -1715,7 +1715,7 @@
      },
      "answer": "D",
      "figure": "<svg role=\"img\" aria-label=\"Right triangle ABC, right angle at B, base 33, vertical leg 56, hypotenuse 65. Figure not to scale.\" viewBox=\"0 0 410 230\" style=\"max-width:410px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit;font-size:14px;fill:currentColor\"><path d=\"M50 170H345V45Z\" fill=\"currentColor\" fill-opacity=\".1\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M331 170V156H345\" fill=\"none\" stroke=\"currentColor\"/><text x=\"33\" y=\"188\">A</text><text x=\"351\" y=\"188\">B</text><text x=\"350\" y=\"39\">C</text><text x=\"197\" y=\"193\" text-anchor=\"middle\">33</text><text x=\"356\" y=\"111\">56</text><text x=\"188\" y=\"89\">65</text><text x=\"88\" y=\"158\"></text></svg>",
-     "explanation": "Choice D is correct. The hypotenuse is AC = √(33² + 56²) = √4225 = 65. The side adjacent to angle C is BC = 56, so cos C = 56/65. Choice B is incorrect. is tan A, the ratio of the two legs, not cos C. Choice A is incorrect. is sin C, which uses the side opposite angle C. Choice C is incorrect. divides by the sum of the legs, 33 + 56 = 89, instead of by the hypotenuse."
+     "explanation": "Choice D is correct. The hypotenuse is AC = √(33² + 56²) = √4225 = 65. The side adjacent to angle C is BC = 56, so cos C = 56/65. Choice B is incorrect because 33/56 is tan C, the ratio of the opposite leg to the adjacent leg, not cos C. Choice A is incorrect because 33/65 is sin C, which uses the side opposite angle C. Choice C is incorrect because it divides by the sum of the legs, 33 + 56 = 89, instead of by the hypotenuse."
     },
     {
      "id": "math1-12",
@@ -2104,7 +2104,7 @@
       "D": "4x+8"
      },
      "answer": "B",
-     "explanation": "Choice B is correct. Factor out (x + 2): (x + 2)[(x + 5) − (x − 1)] = (x + 2)(6) = 6x + 12. Choice D is incorrect. results from subtracting (x + 1) instead of (x − 1), which gives (x + 2)(4). Choice C is incorrect. multiplies only the x term of x + 2 by 6. Choice A is incorrect. multiplies x + 2 by 6x instead of by 6."
+     "explanation": "Choice B is correct. Factor out (x + 2): (x + 2)[(x + 5) − (x − 1)] = (x + 2)(6) = 6x + 12. Choice D is incorrect; 4x + 8 results from subtracting (x + 1) instead of (x − 1), which gives (x + 2)(4). Choice C is incorrect because it multiplies only the x term of x + 2 by 6. Choice A is incorrect because it multiplies x + 2 by 6x instead of by 6."
     },
     {
      "id": "math2e-13",
@@ -2235,7 +2235,7 @@
       "D": "8"
      },
      "answer": "A",
-     "explanation": "Choice A is correct. Since h(0) = k(3)² = 9k = 18, k = 2. Then h(1) = 2(1 + 3)² = 2(16) = 32. Choice C is incorrect. is (1 + 3)², which leaves out the constant k. Choice B is incorrect. adds k to h(0) instead of evaluating h(1). Choice D is incorrect. results from forgetting to square: 2(1 + 3) = 8."
+     "explanation": "Choice A is correct. Since h(0) = k(3)² = 9k = 18, k = 2. Then h(1) = 2(1 + 3)² = 2(16) = 32. Choice C is incorrect; 16 is (1 + 3)², which leaves out the constant k. Choice B is incorrect because it adds k to h(0) instead of evaluating h(1). Choice D is incorrect; 8 results from forgetting to square: 2(1 + 3) = 8."
     },
     {
      "id": "math2e-21",
@@ -2325,7 +2325,7 @@
      },
      "answer": "A",
      "figure": "<svg role=\"img\" aria-label=\"Bar graph. Horizontal axis: Category. Vertical axis: Specimens. R: 1 10, 2 20, 3 40, 4 30; S: 1 20, 2 30, 3 40, 4 60\" viewBox=\"0 0 510 300\" style=\"max-width:460px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit;font-size:16px;fill:currentColor\"><line x1=\"70\" y1=\"218.0\" x2=\"488\" y2=\"218.0\" stroke=\"currentColor\" stroke-opacity=\".18\"/><text x=\"61\" y=\"222.0\" text-anchor=\"end\">0</text><line x1=\"70\" y1=\"190.0\" x2=\"488\" y2=\"190.0\" stroke=\"currentColor\" stroke-opacity=\".18\"/><text x=\"61\" y=\"194.0\" text-anchor=\"end\">10</text><line x1=\"70\" y1=\"162.0\" x2=\"488\" y2=\"162.0\" stroke=\"currentColor\" stroke-opacity=\".18\"/><text x=\"61\" y=\"166.0\" text-anchor=\"end\">20</text><line x1=\"70\" y1=\"134.0\" x2=\"488\" y2=\"134.0\" stroke=\"currentColor\" stroke-opacity=\".18\"/><text x=\"61\" y=\"138.0\" text-anchor=\"end\">30</text><line x1=\"70\" y1=\"106.0\" x2=\"488\" y2=\"106.0\" stroke=\"currentColor\" stroke-opacity=\".18\"/><text x=\"61\" y=\"110.0\" text-anchor=\"end\">40</text><line x1=\"70\" y1=\"78.0\" x2=\"488\" y2=\"78.0\" stroke=\"currentColor\" stroke-opacity=\".18\"/><text x=\"61\" y=\"82.0\" text-anchor=\"end\">50</text><line x1=\"70\" y1=\"50.0\" x2=\"488\" y2=\"50.0\" stroke=\"currentColor\" stroke-opacity=\".18\"/><text x=\"61\" y=\"54.0\" text-anchor=\"end\">60</text><line x1=\"70\" y1=\"22.0\" x2=\"488\" y2=\"22.0\" stroke=\"currentColor\" stroke-opacity=\".18\"/><text x=\"61\" y=\"26.0\" text-anchor=\"end\">70</text><rect x=\"88.25\" y=\"190.0\" width=\"31\" height=\"28.0\" fill=\"currentColor\" fill-opacity=\".85\"/><rect x=\"192.75\" y=\"162.0\" width=\"31\" height=\"56.0\" fill=\"currentColor\" fill-opacity=\".85\"/><rect x=\"297.25\" y=\"106.0\" width=\"31\" height=\"112.0\" fill=\"currentColor\" fill-opacity=\".85\"/><rect x=\"401.75\" y=\"134.0\" width=\"31\" height=\"84.0\" fill=\"currentColor\" fill-opacity=\".85\"/><rect x=\"122.25\" y=\"162.0\" width=\"31\" height=\"56.0\" fill=\"currentColor\" fill-opacity=\".38\"/><rect x=\"226.75\" y=\"134.0\" width=\"31\" height=\"84.0\" fill=\"currentColor\" fill-opacity=\".38\"/><rect x=\"331.25\" y=\"106.0\" width=\"31\" height=\"112.0\" fill=\"currentColor\" fill-opacity=\".38\"/><rect x=\"435.75\" y=\"50.0\" width=\"31\" height=\"168.0\" fill=\"currentColor\" fill-opacity=\".38\"/><path d=\"M70 22V218H488\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"122.25\" y=\"236\" text-anchor=\"middle\">1</text><text x=\"226.75\" y=\"236\" text-anchor=\"middle\">2</text><text x=\"331.25\" y=\"236\" text-anchor=\"middle\">3</text><text x=\"435.75\" y=\"236\" text-anchor=\"middle\">4</text><text x=\"279.0\" y=\"256\" text-anchor=\"middle\">Category</text><text transform=\"translate(17 120.0) rotate(-90)\" text-anchor=\"middle\">Specimens</text><rect x=\"70\" y=\"267\" width=\"14\" height=\"10\" fill=\"currentColor\" fill-opacity=\".85\"/><text x=\"89\" y=\"277\">R</text><rect x=\"280\" y=\"267\" width=\"14\" height=\"10\" fill=\"currentColor\" fill-opacity=\".38\"/><text x=\"299\" y=\"277\">S</text></svg>",
-     "explanation": "Choice A is correct. R total=100 and S total=150. Category II has 20/100=30/150. The other proportions differ. Choice B selects the largest count in R rather than equal proportions. Choice D counts differ by 10 here, but the totals differ by 50; equal differences do not imply equal proportions. Choice C chooses the largest count in S rather than comparing proportions."
+     "explanation": "Choice A is correct. R total=100 and S total=150. Category 2 has 20/100=30/150. The other proportions differ. Choice B selects the largest count in R rather than equal proportions. Choice D is incorrect because the counts differ by 10 there, but the totals differ by 50; equal differences do not imply equal proportions. Choice C chooses the largest count in S rather than comparing proportions."
     },
     {
      "id": "math2h-04",
@@ -2560,7 +2560,7 @@
       "D": "-7"
      },
      "answer": "D",
-     "explanation": "Choice D is correct. At x=−1, (−3+k)/4=2, so k=11. Solve (3a+11)/(a+5)=5: 3a+11=5a+25, a=−7. Choice C reports the excluded value of the denominator. Choice A loses the negative sign when isolating a. Choice B treats −3+k=8 as k=5, giving (5−25)/2=−10."
+     "explanation": "Choice D is correct. At x=−1, (−3+k)/4=2, so k=11. Solve (3a+11)/(a+5)=5: 3a+11=5a+25, a=−7. Choice C reports the excluded value of the denominator. Choice A loses the negative sign when isolating a. Choice B results from forgetting to multiply by 4, so that −3+k=2 and k=5; then 3a+5=5a+25 gives a=−10."
     },
     {
      "id": "math2h-18",

@@ -1684,7 +1684,7 @@
       "D": "<i>y</i>²/(4<i>x</i><sup>4</sup>)"
      },
      "answer": "D",
-     "explanation": "Choice D is correct. Applying the exponent to each factor: 8<sup>−2/3</sup> = 1/(8<sup>2/3</sup>) = 1/4, (<i>x</i><sup>6</sup>)<sup>−2/3</sup> = <i>x</i><sup>−4</sup>, and (<i>y</i><sup>−3</sup>)<sup>−2/3</sup> = <i>y</i>². The product is <i>y</i>²/(4<i>x</i><sup>4</sup>). Choice A treats 8<sup>−2/3</sup> as 4 instead of 1/4. Choice B treats 8<sup>2/3</sup> as 16. Choice C is the reciprocal of the correct expression."
+     "explanation": "Choice D is correct. Applying the exponent to each factor: 8<sup>−2/3</sup> = 1/(8<sup>2/3</sup>) = 1/4, (<i>x</i><sup>6</sup>)<sup>−2/3</sup> = <i>x</i><sup>−4</sup>, and (<i>y</i><sup>−3</sup>)<sup>−2/3</sup> = <i>y</i>². The product is <i>y</i>²/(4<i>x</i><sup>4</sup>). Choice A treats 8<sup>−2/3</sup> as 4 instead of 1/4. Choice B treats 8<sup>2/3</sup> as 16. Choice C results from applying an exponent of 2/3 instead of −2/3 to <i>x</i><sup>6</sup> and <i>y</i><sup>−3</sup>, giving <i>x</i><sup>4</sup> and <i>y</i><sup>−2</sup>, while still taking 8<sup>−2/3</sup> as 1/4."
     },
     {
      "id": "math2-16",

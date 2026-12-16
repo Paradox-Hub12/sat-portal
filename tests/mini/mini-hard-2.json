@@ -319,7 +319,7 @@
       "D": "Both datasets have the same mean, and Data Set A has a greater standard deviation than Data Set B."
      },
      "answer": "D",
-     "explanation": "Choice D is correct. Both datasets are symmetric around 50, so both have a mean of 50. Because Data Set A has more observations at the farthest extremes (30 and 70) whereas Data Set B clusters more observations near 50, Data Set A has a greater standard deviation. Choice C the means are equal and the spreads differ. Choice A Data Set B concentrates more values near the center (40, 50, 60), giving it a smaller spread. Choice B both symmetric datasets have an identical mean of 50.",
+     "explanation": "Choice D is correct. Both datasets are symmetric around 50, so both have a mean of 50. Because Data Set A has more observations at the farthest extremes (30 and 70) whereas Data Set B clusters more observations near 50, Data Set A has a greater standard deviation. Choice C is incorrect because the means are equal (both 50) and the standard deviations differ. Choice A is incorrect because Data Set B concentrates more values near the center (40, 50, 60), giving it a smaller standard deviation, not a greater one. Choice B is incorrect because both symmetric datasets have an identical mean of 50.",
      "difficulty": "medium"
     },
     {
@@ -353,7 +353,7 @@
       "D": "−12"
      },
      "answer": "C",
-     "explanation": "Choice C is correct. Expand the left side: 3<i>ax</i><sup>2</sup> + (12 − <i>ab</i>)<i>x</i> − 4<i>b</i> = 15<i>x</i><sup>2</sup> + <i>cx</i> − 28. Matching coefficients gives 3<i>a</i> = 15 ⇒ <i>a</i> = 5 and −4<i>b</i> = −28 ⇒ <i>b</i> = 7. Therefore <i>c</i> = 12 − (5)(7) = 12 − 35 = −23. Choice D uses only −4(3) while omitting the −<i>ab</i> product. Choice B reverses the sign of the linear term. Choice A adds 35 and 12 instead of combining −35<i>x</i> and +12<i>x</i>.",
+     "explanation": "Choice C is correct. Expand the left side: 3<i>ax</i><sup>2</sup> + (12 − <i>ab</i>)<i>x</i> − 4<i>b</i> = 15<i>x</i><sup>2</sup> + <i>cx</i> − 28. Matching coefficients gives 3<i>a</i> = 15 ⇒ <i>a</i> = 5 and −4<i>b</i> = −28 ⇒ <i>b</i> = 7. Therefore <i>c</i> = 12 − (5)(7) = 12 − 35 = −23. Choice D results from taking only the cross term 4(3<i>x</i>) = 12<i>x</i> with the wrong sign and omitting the −<i>abx</i> = −35<i>x</i> term. Choice B reverses the sign of the linear term. Choice A adds 35 and 12 instead of combining −35<i>x</i> and +12<i>x</i>.",
      "difficulty": "hard"
     },
     {

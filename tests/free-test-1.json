@@ -1135,7 +1135,7 @@
       "D": "18"
      },
      "answer": "C",
-     "explanation": "Choice C is correct. Subtracting 3<i>x</i> from both sides gives <i>x</i> − 9 = 5. Adding 9 to both sides gives <i>x</i> = 14. Choice A is the result of subtracting 9 from 5 instead of adding. Choice B is the result of subtracting 5 from 9. Choice D is the result of adding 9 to 9."
+     "explanation": "Choice C is correct. Subtracting 3<i>x</i> from both sides gives <i>x</i> − 9 = 5. Adding 9 to both sides gives <i>x</i> = 14. Choice A is the result of subtracting 9 from 5 instead of adding. Choice B is the result of subtracting 5 from 9. Choice D is incorrect; substituting 18 for <i>x</i> gives 4(18) − 9 = 63 and 3(18) + 5 = 59, which aren’t equal."
     },
     {
      "id": "math1-02",
@@ -1204,7 +1204,7 @@
       "D": "28"
      },
      "answer": "B",
-     "explanation": "Choice B is correct. The perimeter of a rectangle is 2(length) + 2(width), so 40 = 2(12) + 2<i>w</i>. This gives 40 = 24 + 2<i>w</i>, so 2<i>w</i> = 16 and <i>w</i> = 8. Choice C is half of 28. Choice D is 40 − 12, which doesn’t account for both lengths and both widths."
+     "explanation": "Choice B is correct. The perimeter of a rectangle is 2(length) + 2(width), so 40 = 2(12) + 2<i>w</i>. This gives 40 = 24 + 2<i>w</i>, so 2<i>w</i> = 16 and <i>w</i> = 8. Choice A results from dividing 16 by 4 instead of by 2. Choice C is half of 28. Choice D is 40 − 12, which doesn’t account for both lengths and both widths."
     },
     {
      "id": "math1-06",
@@ -1845,7 +1845,7 @@
       "D": "10"
      },
      "answer": "B",
-     "explanation": "Choice B is correct. If the zeros are <i>r</i> and <i>s</i>, then <i>p</i>(<i>x</i>) = (<i>x</i> − <i>r</i>)(<i>x</i> − <i>s</i>) = <i>x</i>² − (<i>r</i> + <i>s</i>)<i>x</i> + <i>r</i><i>s</i>, so <i>r</i> + <i>s</i> = 10 and <i>c</i> = <i>r</i><i>s</i>. The pairs of positive integers with a sum of 10 are 1 and 9, 2 and 8, 3 and 7, 4 and 6, and 5 and 5, which give <i>c</i> = 9, 16, 21, 24, and 25. That is 5 different values. Choice A leaves out the pair 5 and 5, but a repeated zero still makes both zeros positive integers. Choice C counts ordered pairs such as (1, 9) and (9, 1) as different, though they give the same value of <i>c</i>. Choice D may result from counting the pairs from 0 and 10 through 10 and 0, which include a zero of 0, which isn’t positive."
+     "explanation": "Choice B is correct. If the zeros are <i>r</i> and <i>s</i>, then <i>p</i>(<i>x</i>) = (<i>x</i> − <i>r</i>)(<i>x</i> − <i>s</i>) = <i>x</i>² − (<i>r</i> + <i>s</i>)<i>x</i> + <i>r</i><i>s</i>, so <i>r</i> + <i>s</i> = 10 and <i>c</i> = <i>r</i><i>s</i>. The pairs of positive integers with a sum of 10 are 1 and 9, 2 and 8, 3 and 7, 4 and 6, and 5 and 5, which give <i>c</i> = 9, 16, 21, 24, and 25. That is 5 different values. Choice A leaves out the pair 5 and 5, but a repeated zero still makes both zeros positive integers. Choice C counts ordered pairs such as (1, 9) and (9, 1) as different, though they give the same value of <i>c</i>. Choice D is incorrect; 10 is the sum of the zeros, <i>r</i> + <i>s</i>, not the number of possible values of <i>c</i>."
     },
     {
      "id": "math2-22",

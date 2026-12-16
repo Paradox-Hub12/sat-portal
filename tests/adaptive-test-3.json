@@ -1945,7 +1945,7 @@
       "D": "67"
      },
      "answer": "C",
-     "explanation": "Choice C is correct. The sum of the 8 scores is 8 × 85 = 680, and the sum of the remaining 7 scores is 7 × 88 = 616. The lowest score is 680 − 616 = 64. Choice B results from subtracting 8 × 3 from 85; removing the lowest score raised the mean of the other 7 scores by 3 each, so the lowest score is 7 × 3 = 21 below 85. Choice D results from subtracting 7 × 3 from 88 instead of from 85. Choice A results from subtracting the difference in means, 3, from 85."
+     "explanation": "Choice C is correct. The sum of the 8 scores is 8 × 85 = 680, and the sum of the remaining 7 scores is 7 × 88 = 616. The lowest score is 680 − 616 = 64. Equivalently, removing the lowest score raised the mean of the other 7 scores by 3 each, so the lowest score is 7 × 3 = 21 below 85. Choice B results from subtracting 8 × 3 from 85 instead of 7 × 3. Choice D results from subtracting 7 × 3 from 88 instead of from 85. Choice A results from subtracting the difference in means, 3, from 85."
     },
     {
      "id": "math1-20",
@@ -1962,7 +1962,7 @@
       "D": "(5, 6)"
      },
      "answer": "D",
-     "explanation": "Choice D is correct. The graph of <i>y</i> = <i>f</i>(<i>x</i> − 3) + 1 is the graph of <i>y</i> = <i>f</i>(<i>x</i>) shifted 3 units right and 1 unit up. Shifting (2, 5) gives (5, 6). To check, when <i>x</i> = 5, <i>y</i> = <i>f</i>(2) + 1 = 5 + 1 = 6. Choice A results from shifting the point left instead of right. Choice B results from shifting the point down instead of up. Choice C results from applying both changes to the <i>y</i>-coordinate."
+     "explanation": "Choice D is correct. The graph of <i>y</i> = <i>f</i>(<i>x</i> − 3) + 1 is the graph of <i>y</i> = <i>f</i>(<i>x</i>) shifted 3 units right and 1 unit up. Shifting (2, 5) gives (5, 6). To check, when <i>x</i> = 5, <i>y</i> = <i>f</i>(2) + 1 = 5 + 1 = 6. Choice A results from shifting the point left instead of right. Choice B results from shifting the point down instead of up. Choice C results from adding the horizontal shift of 3 to the <i>y</i>-coordinate instead of the <i>x</i>-coordinate and leaving out the vertical shift of 1."
     },
     {
      "id": "math1-21",
@@ -2145,7 +2145,7 @@
       "D": "6"
      },
      "answer": "B",
-     "explanation": "Choice B is correct. Setting the expressions for <i>y</i> equal gives 2<i>x</i> + 1 = −<i>x</i> + 7, so 3<i>x</i> = 6 and <i>x</i> = 2. Then <i>y</i> = 2(2) + 1 = 5. Choice C is the value of <i>x</i>, not <i>y</i>. Choice D results from dropping the negative sign in the second equation, which gives 2<i>x</i> + 1 = <i>x</i> + 7 and <i>x</i> = 6. Choice A is the <i>y</i>-intercept of the second equation."
+     "explanation": "Choice B is correct. Setting the expressions for <i>y</i> equal gives 2<i>x</i> + 1 = −<i>x</i> + 7, so 3<i>x</i> = 6 and <i>x</i> = 2. Then <i>y</i> = 2(2) + 1 = 5. Choice C is the value of <i>x</i>, not <i>y</i>. Choice D results from dropping the negative sign in the second equation, which gives 2<i>x</i> + 1 = <i>x</i> + 7 and <i>x</i> = 6, and then reporting this value of <i>x</i> instead of finding <i>y</i>. Choice A is the <i>y</i>-intercept of the second equation."
     },
     {
      "id": "math2e-10",
@@ -2615,7 +2615,7 @@
       "D": "10"
      },
      "answer": "A",
-     "explanation": "Choice A is correct. The sum of the integers is 6 × 5 = 30, and the third and fourth integers in order have a sum of 2 × 4 = 8. Since 3 is the unique mode, it appears at least twice. The third and fourth integers can’t both be 4, because then 4 would appear twice and 3, which could only fill the first two places, would at most tie it. So the third integer is 3 and the fourth is 5. To make the largest integer as great as possible, the others should be as small as possible: the first is 1 and the second is 3. The fifth can’t be 5, because 5 would then tie 3 as a mode, so it is at least 6. The largest integer is then 30 − (1 + 3 + 3 + 5 + 6) = 12, from the list 1, 3, 3, 5, 6, 12. Choice B results from letting the fifth integer be 5, which makes 3 and 5 both modes. Choice C results from ignoring the mode condition, as in the list 1, 1, 3, 5, 5, 15. Choice D results from making the first three integers all 3, which is not necessary."
+     "explanation": "Choice A is correct. The sum of the integers is 6 × 5 = 30, and the third and fourth integers in order have a sum of 2 × 4 = 8. Since 3 is the unique mode, it appears at least twice. The third and fourth integers can’t both be 4, because then 4 would appear twice and 3, which could only fill the first two places, would at most tie it. So the third integer is 3 and the fourth is 5. To make the largest integer as great as possible, the others should be as small as possible: the first is 1 and the second is 3. The fifth can’t be 5, because 5 would then tie 3 as a mode, so it is at least 6. The largest integer is then 30 − (1 + 3 + 3 + 5 + 6) = 12, from the list 1, 3, 3, 5, 6, 12. Choice B results from letting the fifth integer be 5, which makes 3 and 5 both modes. Choice C results from ignoring the mode condition, as in the list 1, 1, 3, 5, 5, 15. Choice D is incorrect; 10 is the largest integer in a list such as 3, 3, 3, 5, 6, 10, which meets the conditions but doesn’t make the first integer as small as possible."
     },
     {
      "id": "math2h-17",
@@ -2632,7 +2632,7 @@
       "D": "225"
      },
      "answer": "A",
-     "explanation": "Choice A is correct. Since (<i>a</i> + <i>b</i>)² = <i>a</i>² + 2<i>a</i><i>b</i> + <i>b</i>², 25 = 17 + 2<i>a</i><i>b</i>, so <i>a</i><i>b</i> = 4. Then <i>a</i>⁴ + <i>b</i>⁴ = (<i>a</i>² + <i>b</i>²)² − 2<i>a</i>²<i>b</i>² = 17² − 2(4²) = 289 − 32 = 257. (The values are 1 and 4: 1 + 256 = 257.) Choice B is (<i>a</i>² + <i>b</i>²)², which includes the extra 2<i>a</i>²<i>b</i>². Choice C adds 2<i>a</i>²<i>b</i>² instead of subtracting it. Choice D results from using <i>a</i><i>b</i> = 8."
+     "explanation": "Choice A is correct. Since (<i>a</i> + <i>b</i>)² = <i>a</i>² + 2<i>a</i><i>b</i> + <i>b</i>², 25 = 17 + 2<i>a</i><i>b</i>, so <i>a</i><i>b</i> = 4. Then <i>a</i>⁴ + <i>b</i>⁴ = (<i>a</i>² + <i>b</i>²)² − 2<i>a</i>²<i>b</i>² = 17² − 2(4²) = 289 − 32 = 257. (The values are 1 and 4: 1 + 256 = 257.) Choice B is (<i>a</i>² + <i>b</i>²)², which includes the extra 2<i>a</i>²<i>b</i>². Choice C results from subtracting <i>a</i>²<i>b</i>² instead of 2<i>a</i>²<i>b</i>², giving 289 − 16. Choice D results from subtracting (2<i>a</i><i>b</i>)² = 64 instead of 2<i>a</i>²<i>b</i>² = 32, giving 289 − 64."
     },
     {
      "id": "math2h-18",

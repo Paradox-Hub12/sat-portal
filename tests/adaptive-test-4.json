@@ -2604,7 +2604,7 @@
       "D": "2"
      },
      "answer": "A",
-     "explanation": "Choice A is correct. The positive integer solutions of <i>x</i> + 2<i>y</i> = 10 are (8, 1), (6, 2), (4, 3), and (2, 4). For each, the second equation gives <i>k</i><i>y</i> = 3<i>x</i> − 6, so <i>k</i> = (3<i>x</i> − 6)/<i>y</i>. This gives <i>k</i> = 18/1 = 18, <i>k</i> = 12/2 = 6, <i>k</i> = 6/3 = 2, and <i>k</i> = 0/4 = 0. All four are integers and all are different, so there are 4 values of <i>k</i>. Choice B also counts (10, 0), but 0 is not a positive integer. Choice C leaves out <i>k</i> = 0, which is an integer even though the second equation becomes 3<i>x</i> = 6. Choice D counts only the solutions in which <i>x</i> is a multiple of 4."
+     "explanation": "Choice A is correct. The positive integer solutions of <i>x</i> + 2<i>y</i> = 10 are (8, 1), (6, 2), (4, 3), and (2, 4). For each, the second equation gives <i>k</i><i>y</i> = 3<i>x</i> − 6, so <i>k</i> = (3<i>x</i> − 6)/<i>y</i>. This gives <i>k</i> = 18/1 = 18, <i>k</i> = 12/2 = 6, <i>k</i> = 6/3 = 2, and <i>k</i> = 0/4 = 0. All four are integers and all are different, so there are 4 values of <i>k</i>. Choice B is incorrect because only four pairs of positive integers satisfy the first equation, so there can be at most 4 values of <i>k</i>. Choice C leaves out <i>k</i> = 0, which is an integer even though the second equation becomes 3<i>x</i> = 6. Choice D counts only the solutions in which <i>x</i> is a multiple of 4."
     },
     {
      "id": "math2h-15",

@@ -2748,7 +2748,7 @@
       "D": "2/3"
      },
      "answer": "A",
-     "explanation": "Choice A is correct. Rearranging gives (<i>a</i> − <i>b</i>)<i>x</i> ≤ 4<i>a</i> + 2<i>b</i>. The solution set is <i>x</i> ≥ −10, so the inequality sign flipped when dividing, meaning <i>a</i> − <i>b</i> < 0, and (4<i>a</i> + 2<i>b</i>)/(<i>a</i> − <i>b</i>) = −10. Then 4<i>a</i> + 2<i>b</i> = −10<i>a</i> + 10<i>b</i>, so 14<i>a</i> = 8<i>b</i> and <i>a</i>/<i>b</i> = 4/7. Check with <i>a</i> = 4 and <i>b</i> = 7: −3<i>x</i> ≤ 30 gives <i>x</i> ≥ −10. Choice C is the reciprocal. Choice D results from a sign error in rearranging. Choice B is greater than 1, but <i>a</i> must be less than <i>b</i>."
+     "explanation": "Choice A is correct. Rearranging gives (<i>a</i> − <i>b</i>)<i>x</i> ≤ 4<i>a</i> + 2<i>b</i>. The solution set is <i>x</i> ≥ −10, so the inequality sign flipped when dividing, meaning <i>a</i> − <i>b</i> < 0, and (4<i>a</i> + 2<i>b</i>)/(<i>a</i> − <i>b</i>) = −10. Then 4<i>a</i> + 2<i>b</i> = −10<i>a</i> + 10<i>b</i>, so 14<i>a</i> = 8<i>b</i> and <i>a</i>/<i>b</i> = 4/7. Check with <i>a</i> = 4 and <i>b</i> = 7: −3<i>x</i> ≤ 30 gives <i>x</i> ≥ −10. Choice C is the reciprocal. Choice D is incorrect; if <i>a</i>/<i>b</i> = 2/3, for example <i>a</i> = 2 and <i>b</i> = 3, the inequality becomes −<i>x</i> ≤ 14, which gives <i>x</i> ≥ −14, not <i>x</i> ≥ −10. Choice B is greater than 1, but <i>a</i> must be less than <i>b</i>."
     },
     {
      "id": "math2h-19",

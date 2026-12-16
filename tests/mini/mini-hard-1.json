@@ -61,7 +61,7 @@
       "D": "Herrera challenges Osei’s findings by showing that dense resin accelerates sectoral vascular dieback."
      },
      "answer": "A",
-     "explanation": "Choice A is the best answer. Osei credits the trees' age to \"resin-saturated heartwood\" that resists rot and insects, while Herrera credits it to sectoral dieback that \"sharply lowers overall water demand.\" Both explain longevity through different traits that can coexist: decay resistance and water economy. Choice B is incorrect. Neither text discusses growth rate or recovery speed; Herrera describes dieback that lowers water demand during drought. Choice D is incorrect. Herrera never mentions resin or Osei's findings, and nothing in Text 2 suggests that resin speeds up dieback; he simply describes a separate water-saving mechanism. Choice C is incorrect. Only Herrera discusses water demand, and he ties it to sectoral dieback, not to resin.",
+     "explanation": "Choice A is the best answer. Osei credits the trees' age to \"resin-saturated heartwood\" that resists rot and insects, while Herrera credits it to sectoral dieback that \"sharply lowers overall water demand.\" Both explain longevity through different traits that can coexist: decay resistance and water economy. Choice B is incorrect. Neither text discusses growth rate or recovery speed; Herrera describes dieback that lowers water demand during drought. Choice D is incorrect. Herrera never mentions resin or Osei's findings, and nothing in Text 2 suggests that resin speeds up dieback; he simply describes a separate water-saving mechanism. Choice C is incorrect because it only Herrera discusses water demand, and he ties it to sectoral dieback, not to resin.",
      "difficulty": "medium"
     },
     {
@@ -188,7 +188,7 @@
       "D": "By contrast,"
      },
      "answer": "A",
-     "explanation": "Choice A is the best answer. The previous sentence reports a general finding: monarchs lose orientation in darkness or under red light. The next sentence gives the more precise mechanism behind that finding, light-sensitive proteins that absorb ultraviolet and blue light, so “More specifically” is the logical transition. Choice B is incorrect. \"Consequently\" presents the eye-protein mechanism as a result of the flight-simulator trials, but the mechanism explains the trial results; it was not caused by them. Choice D is incorrect. \"By contrast\" signals a difference, but the sentence about light-dependent eye proteins agrees with the finding that monarchs lose orientation without suitable light. Choice C is incorrect. \"Nevertheless\" signals that something happens despite the previous point, but the light-dependent mechanism is consistent with the trial results, not in tension with them.",
+     "explanation": "Choice A is the best answer. The previous sentence reports a general finding: monarchs lose orientation in darkness or under red light. The next sentence gives the more precise mechanism behind that finding, light-sensitive proteins that absorb ultraviolet and blue light, so “More specifically” is the logical transition. Choice B is incorrect. \"Consequently\" presents the antennal-protein mechanism as a result of the flight-simulator trials, but the mechanism explains the trial results; it was not caused by them. Choice D is incorrect. \"By contrast\" signals a difference, but the sentence about light-dependent antennal proteins agrees with the finding that monarchs lose orientation without suitable light. Choice C is incorrect. \"Nevertheless\" signals that something happens despite the previous point, but the light-dependent mechanism is consistent with the trial results, not in tension with them.",
      "difficulty": "hard"
     },
     {
@@ -265,7 +265,7 @@
       "D": "27"
      },
      "answer": "B",
-     "explanation": "Choice B is correct. For infinitely many solutions, corresponding coefficients and constants must share the same ratio: <i>k</i>/5 = (−12)/(−15) = 28/<i>c</i>. Since (−12)/(−15) = 4/5, we get <i>k</i> = 4 and 28/<i>c</i> = 4/5 ⇒ <i>c</i> = 35. Thus <i>k</i> + <i>c</i> = 4 + 35 = 39. Choice D multiplies 28 by 4/5 instead of dividing by 4/5. Choice C subtracts <i>k</i> from <i>c</i> instead of adding. Choice A miscalculates <i>k</i> as 8 instead of 4.",
+     "explanation": "Choice B is correct. For infinitely many solutions, corresponding coefficients and constants must share the same ratio: <i>k</i>/5 = (−12)/(−15) = 28/<i>c</i>. Since (−12)/(−15) = 4/5, we get <i>k</i> = 4 and 28/<i>c</i> = 4/5 ⇒ <i>c</i> = 35. Thus <i>k</i> + <i>c</i> = 4 + 35 = 39. Choice D is incorrect; 27 would require <i>c</i> = 23 with <i>k</i> = 4, but 28/<i>c</i> = 4/5 gives <i>c</i> = 35. Choice C subtracts <i>k</i> from <i>c</i> instead of adding. Choice A miscalculates <i>k</i> as 8 instead of 4.",
      "difficulty": "hard"
     },
     {
@@ -317,7 +317,7 @@
       "D": "4.5"
      },
      "answer": "C",
-     "explanation": "Choice C is correct. By similar triangles, the water’s surface radius is 9 × (16/24) = 6 cm. The volume of water is (1/3)π(6<sup>2</sup>)(16) = 192π cm<sup>3</sup>. Pouring this into a cylinder of base area π(8<sup>2</sup>) = 64π cm<sup>2</sup> yields a depth of 192π / 64π = 3 centimeters. Choice D scales the volume linearly by 16/24 instead of cubically by (16/24)<sup>3</sup>. Choice A uses the full cone base radius 9 cm for the water surface instead of 6 cm. Choice B omits the 1/3 factor in the cone volume formula.",
+     "explanation": "Choice C is correct. By similar triangles, the water’s surface radius is 9 × (16/24) = 6 cm. The volume of water is (1/3)π(6<sup>2</sup>)(16) = 192π cm<sup>3</sup>. Pouring this into a cylinder of base area π(8<sup>2</sup>) = 64π cm<sup>2</sup> yields a depth of 192π / 64π = 3 centimeters. Choice D results from using the water surface radius of 6 cm with the full cone height of 24 cm: (1/3)π(6<sup>2</sup>)(24) = 288π, and 288π / 64π = 4.5. Choice A uses the full cone base radius 9 cm for the water surface instead of 6 cm. Choice B omits the 1/3 factor in the cone volume formula.",
      "difficulty": "hard"
     },
     {
@@ -335,7 +335,7 @@
      },
      "answer": "A",
      "figure": "<svg role=\"img\" aria-label=\"A and B are chord endpoints; C lies on one arc and D on the other. Figure not drawn to scale.\" viewBox=\"0 0 500 260\" style=\"max-width:460px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit;font-size:16px;fill:currentColor\"><title>Four points on a circle</title><rect width=\"500\" height=\"260\" fill=\"none\"/><g stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"><circle cx=\"250\" cy=\"128\" r=\"102\" fill=\"currentColor\" fill-opacity=\".1\"/><path d=\"M158 84 L342 84 L250 230 Z M158 84 L250 26 L342 84\"/><g stroke=\"none\" fill=\"currentColor\" font-size=\"15\"><text x=\"140\" y=\"80\">A</text><text x=\"350\" y=\"80\">B</text><text x=\"243\" y=\"248\">C</text><text x=\"245\" y=\"18\">D</text></g></g></svg><p class=\"small muted\" style=\"text-align:center;margin-top:4px\">Figure not drawn to scale.</p>",
-     "explanation": "Choice A is correct. Angles ACB and ADB intercept the two complementary arcs between A and B, so their measures sum to 180°. Angle ADB is 143°. In triangle ADB, angle ABD=180−143−18=19°. Choice C uses 37° as angle ADB instead of its supplementary angle: 180−37−18. Choice B uses angle ACB rather than solving the requested angle. Choice D adds 37° and 18° rather than finding the third angle.",
+     "explanation": "Choice A is correct. Angles ACB and ADB intercept the two arcs determined by chord AB, so their measures sum to 180°. Angle ADB is 143°. In triangle ADB, angle ABD=180−143−18=19°. Choice C uses 37° as angle ADB instead of its supplementary angle: 180−37−18. Choice B uses angle ACB rather than solving the requested angle. Choice D adds 37° and 18° rather than finding the third angle.",
      "difficulty": "hard"
     },
     {
@@ -391,7 +391,7 @@
       "D": "29"
      },
      "answer": "A",
-     "explanation": "Choice A is correct. Tangency at <i>x</i> = 4 means <i>f</i>(<i>x</i>) − (8<i>x</i> − 3) = <i>ax</i><sup>2</sup> + (<i>b</i> − 8)<i>x</i> + 32 equals <i>a</i>(<i>x</i> − 4)<sup>2</sup> = <i>ax</i><sup>2</sup> − 8<i>ax</i> + 16<i>a</i>. Matching constants gives 16<i>a</i> = 32 ⇒ <i>a</i> = 2; matching <i>x</i>-terms gives <i>b</i> − 8 = −16 ⇒ <i>b</i> = −8. Thus <i>f</i>(<i>x</i>) = 2<i>x</i><sup>2</sup> − 8<i>x</i> + 29 = 2(<i>x</i> − 2)<sup>2</sup> + 21, whose minimum value is 21. Choice C uses <i>a</i> = 1 with a shifted vertex. Choice B subtracts 4 from 29 instead of finding the vertex value. Choice D gives <i>f</i>(4) and <i>f</i>(0) rather than the minimum value.",
+     "explanation": "Choice A is correct. Tangency at <i>x</i> = 4 means <i>f</i>(<i>x</i>) − (8<i>x</i> − 3) = <i>ax</i><sup>2</sup> + (<i>b</i> − 8)<i>x</i> + 32 equals <i>a</i>(<i>x</i> − 4)<sup>2</sup> = <i>ax</i><sup>2</sup> − 8<i>ax</i> + 16<i>a</i>. Matching constants gives 16<i>a</i> = 32 ⇒ <i>a</i> = 2; matching <i>x</i>-terms gives <i>b</i> − 8 = −16 ⇒ <i>b</i> = −8. Thus <i>f</i>(<i>x</i>) = 2<i>x</i><sup>2</sup> − 8<i>x</i> + 29 = 2(<i>x</i> − 2)<sup>2</sup> + 21, whose minimum value is 21. Choice C is incorrect; 19 is less than 21, and <i>f</i>(<i>x</i>) = 2(<i>x</i> − 2)<sup>2</sup> + 21 never takes a value below 21. Choice B subtracts 4 from 29 instead of finding the vertex value. Choice D gives <i>f</i>(4) and <i>f</i>(0) rather than the minimum value.",
      "difficulty": "hard"
     }
    ]

@@ -43,7 +43,7 @@
       "D": "It gives a reason for abandoning the original water pump."
      },
      "answer": "C",
-     "explanation": "Choice C is the best answer. The next sentence interprets the force-distance observation. Choice D is incorrect. The original pump's abandonment is not discussed. Choice B is incorrect. The observation comes from a completed test. Choice A is incorrect. The trade-off does not establish unusability.",
+     "explanation": "Choice C is the best answer. The final sentence interprets the force-distance observation. Choice D is incorrect. The original pump's abandonment is not discussed. Choice B is incorrect. The observation comes from a completed test. Choice A is incorrect. The trade-off does not establish unusability.",
      "difficulty": "medium"
     },
     {
@@ -350,7 +350,7 @@
       "D": "150"
      },
      "answer": "D",
-     "explanation": "Choice D is correct. Let <i>p</i> be the original price. A 20% discount multiplies by 0.80, and a 10% tax multiplies by 1.10. Thus (0.80)(1.10)<i>p</i> = 0.88<i>p</i> = 132, so <i>p</i> = 132 / 0.88 = 150. Choice B divides $132 by 1.10 without reversing the 20% discount. Choice C adds 10% instead of reversing the compounded discount and tax. Choice A applies a single net 10% adjustment improperly.",
+     "explanation": "Choice D is correct. Let <i>p</i> be the original price. A 20% discount multiplies by 0.80, and a 10% tax multiplies by 1.10. Thus (0.80)(1.10)<i>p</i> = 0.88<i>p</i> = 132, so <i>p</i> = 132 / 0.88 = 150. Choice B divides $132 by 1.10 without reversing the 20% discount. Choice C is incorrect; a price of $138 would give 138(0.80)(1.10) = $121.44, not $132. Choice A results from adding 10% to the $132 paid, 132(1.10) ≈ 145, instead of dividing by 0.88.",
      "difficulty": "medium"
     },
     {
@@ -367,7 +367,7 @@
       "D": "7"
      },
      "answer": "B",
-     "explanation": "Choice B is correct. Complete the square for both variables: (<i>x</i><sup>2</sup> − 8<i>x</i> + 16) + (<i>y</i><sup>2</sup> + 6<i>y</i> + 9) = 24 + 16 + 9 = 49, or (<i>x</i> − 4)<sup>2</sup> + (<i>y</i> + 3)<sup>2</sup> = 7<sup>2</sup>. Thus the radius is 7 and the diameter is 2(7) = 14. Choice D gives the radius rather than the diameter. Choice A estimates the radius inaccurately. Choice C gives <i>r</i><sup>2</sup> rather than 2<i>r</i>.",
+     "explanation": "Choice B is correct. Complete the square for both variables: (<i>x</i><sup>2</sup> − 8<i>x</i> + 16) + (<i>y</i><sup>2</sup> + 6<i>y</i> + 9) = 24 + 16 + 9 = 49, or (<i>x</i> − 4)<sup>2</sup> + (<i>y</i> + 3)<sup>2</sup> = 7<sup>2</sup>. Thus the radius is 7 and the diameter is 2(7) = 14. Choice D gives the radius rather than the diameter. Choice A results from ignoring the constant 24, which gives a radius of √(16 + 9) = 5 and a diameter of 10. Choice C gives <i>r</i><sup>2</sup> rather than 2<i>r</i>.",
      "difficulty": "medium"
     },
     {

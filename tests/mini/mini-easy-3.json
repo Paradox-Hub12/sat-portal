@@ -25,7 +25,7 @@
       "D": "verify"
      },
      "answer": "D",
-     "explanation": "Choice D is the best answer. The historians checked the hard-to-read totals against a second official source rather than accepting uncertain readings, so they set out to “verify,” or confirm, the totals. Choice C is incorrect. \"Omit\" means leave out, but the historians were consulting other sources precisely to recover the damaged totals, not to discard them. Choice A is incorrect. Historians cross-checked the totals against other records instead of estimating them. Choice B is incorrect. The newspaper reports were used to check the existing totals, not to add to them.",
+     "explanation": "Choice D is the best answer. The historians checked the hard-to-read totals against a second official source rather than accepting uncertain readings, so they set out to “verify,” or confirm, the totals. Choice C is incorrect. \"Omit\" means leave out, but the historians were consulting other sources precisely to recover the damaged totals, not to discard them. Choice A is incorrect. Historians cross-checked the totals against other records instead of estimating them. Choice B is incorrect. The printed budget reports were used to check the existing totals, not to add to them.",
      "difficulty": "easy"
     },
     {
@@ -316,7 +316,7 @@
       "D": "500"
      },
      "answer": "C",
-     "explanation": "Choice C is correct. Each hour multiplies the count by 1.5. After 3 hours: 200 × 1.5 = 300; 300 × 1.5 = 450; 450 × 1.5 = 675 cells. Choice D adds 100 cells per hour linearly instead of compounding by 50%. Choice B multiplies 200 by 3 directly. Choice A miscalculates the compound growth after 3 hours.",
+     "explanation": "Choice C is correct. Each hour multiplies the count by 1.5. After 3 hours: 200 × 1.5 = 300; 300 × 1.5 = 450; 450 × 1.5 = 675 cells. Choice D adds 100 cells per hour linearly instead of compounding by 50%. Choice B multiplies 200 by 3 directly. Choice A multiplies the growth factor by the number of hours instead of raising it to that power: 200 × (1.5 × 3) = 900.",
      "difficulty": "easy"
     },
     {
@@ -333,7 +333,7 @@
       "D": "280"
      },
      "answer": "A",
-     "explanation": "Choice A is correct. Each hour retains 85%. After two hours: 400(0.85)²=289. Choice C applies one hour of decay. Choice D subtracts 15% of the original charge twice: 400(1−0.30). Choice B is incorrect. subtracts 15 units each hour instead of 15 percent of the charge.",
+     "explanation": "Choice A is correct. Each hour retains 85%. After two hours: 400(0.85)²=289. Choice C applies one hour of decay. Choice D subtracts 15% of the original charge twice: 400(1−0.30). Choice B subtracts 15 units each hour instead of 15 percent of the charge.",
      "difficulty": "easy"
     },
     {

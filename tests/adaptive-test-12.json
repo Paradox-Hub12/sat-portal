@@ -52,7 +52,7 @@
       "D": "obsolete"
      },
      "answer": "C",
-     "explanation": "Choice C is the best answer because the terms belong to an older stage of the dialect, heard from older speakers but not younger ones, yet are still used, so they are old-fashioned rather than gone. Choice A is incorrect. nothing suggests that the terms have more than one meaning. Choice B is incorrect. the text does not link the terms to a trade or a special field. Choice D is incorrect. “obsolete” means no longer in use, but living members of the community still use the terms."
+     "explanation": "Choice C is the best answer because the terms belong to an older stage of the dialect, heard from older speakers but not younger ones, yet are still used, so they are old-fashioned rather than gone. Choice A is incorrect because nothing suggests that the terms have more than one meaning. Choice B is incorrect because the text does not link the terms to a trade or a special field. Choice D is incorrect. “Obsolete” means no longer in use, but living members of the community still use the terms."
     },
     {
      "id": "rw1-03",
@@ -106,7 +106,7 @@
       "D": "The sentence explains why her grandmother preferred the original lock."
      },
      "answer": "A",
-     "explanation": "Choice A is the best answer because the old key does nothing the new key cannot do, yet Nera keeps it, so its value lies in its link to her grandmother rather than in its use. Choice D is incorrect. the text says nothing about the grandmother preferring a lock. Choice C is incorrect. the sentence implies the old key still opens the lock. Choice B is incorrect. the sentence presents the two keys as working equally well."
+     "explanation": "Choice A is the best answer because the old key does nothing the new key cannot do, yet Nera keeps it, so its value lies in its link to her grandmother rather than in its use. Choice D is incorrect because the text says nothing about the grandmother preferring a lock. Choice C is incorrect because the sentence implies the old key still opens the lock. Choice B is incorrect because the sentence presents the two keys as working equally well."
     },
     {
      "id": "rw1-06",
@@ -306,7 +306,7 @@
       "D": "have been especially"
      },
      "answer": "C",
-     "explanation": "Choice C is the best answer. The singular subject spacing requires is. Choice A is incorrect. Agrees with clamps rather than spacing. Choice B is incorrect. Uses a plural past verb with spacing. Choice D is incorrect. Uses a plural verb with singular spacing."
+     "explanation": "Choice C is the best answer. The singular subject spacing requires is. Choice A is incorrect. Agrees with clamps rather than spacing. Choice B is incorrect because it uses a plural past verb with spacing. Choice D is incorrect because it uses a plural verb with singular spacing."
     },
     {
      "id": "rw1-17",
@@ -324,7 +324,7 @@
       "D": "can provide"
      },
      "answer": "D",
-     "explanation": "Choice D is the best answer. The modal can is followed by the base form provide; the other choices have singular agreement with plural lines. Choice C is incorrect. Uses singular has with plural lines. Choice A is incorrect. Treats plural lines as singular. Choice B is incorrect. Has singular agreement with plural lines."
+     "explanation": "Choice D is the best answer. The modal can is followed by the base form provide; the other choices have singular agreement with plural lines. Choice C is incorrect because it uses singular has with plural lines. Choice A is incorrect because it treats plural lines as singular. Choice B is incorrect. Has singular agreement with plural lines."
     },
     {
      "id": "rw1-18",
@@ -342,7 +342,7 @@
       "D": "will acquire"
      },
      "answer": "B",
-     "explanation": "Choice B is the best answer. Past perfect marks acquisition completed by the past opening. Choice D is incorrect. Places acquisition after the stated past time. Choice C is incorrect. Uses present tense for a completed past interval. Choice A is incorrect. Describes completion relative to a future time."
+     "explanation": "Choice B is the best answer. Past perfect marks acquisition completed by the past opening. Choice D is incorrect. Places acquisition after the stated past time. Choice C is incorrect because it uses present tense for a completed past interval. Choice A is incorrect because it describes completion relative to a future time."
     },
     {
      "id": "rw1-19",
@@ -378,7 +378,7 @@
       "D": "in order that"
      },
      "answer": "D",
-     "explanation": "Choice D is the best answer. “In order” that introduces the purpose clause. Choice B is incorrect. Requires to before a verb, not readers could. Choice C is incorrect. Requires a noun phrase, not this clause. Choice A is incorrect. Cannot introduce this finite purpose clause."
+     "explanation": "Choice D is the best answer. “In order that” introduces the purpose clause. Choice B is incorrect because “in order” requires to before a verb, not readers could. Choice C is incorrect because “because of” requires a noun phrase, not this clause. Choice A is incorrect because “despite” cannot introduce this finite purpose clause."
     },
     {
      "id": "rw1-21",
@@ -396,7 +396,7 @@
       "D": "argued—"
      },
      "answer": "B",
-     "explanation": "Choice B is the best answer. The parenthetical the researchers argued requires paired commas. Choice D is incorrect. Mismatches the opening comma around the interruption. Choice C is incorrect. Incorrectly separates subject grooves from its predicate. Choice A is incorrect. Leaves the preceding parenthetical construction unfinished."
+     "explanation": "Choice B is the best answer. The parenthetical the researchers argued requires paired commas. Choice D is incorrect. Mismatches the opening comma around the interruption. Choice C is incorrect because it incorrectly separates subject grooves from its predicate. Choice A is incorrect. Leaves the preceding parenthetical construction unfinished."
     },
     {
      "id": "rw1-22",
@@ -468,7 +468,7 @@
       "D": "Repeated photographs of the same star fields enable researchers to measure brightness changes over time."
      },
      "answer": "D",
-     "explanation": "Choice D is the best answer. Repeated observations of the same fields allow temporal measurement. Choice B is incorrect. Does not explain why the collection supports temporal comparison. Choice A is incorrect. States dates and digitization but not the repeated fields' usefulness. Choice C is incorrect. Duration alone does not explain comparable observations."
+     "explanation": "Choice D is the best answer. Repeated observations of the same fields allow temporal measurement. Choice B is incorrect. Does not explain why the collection supports temporal comparison. Choice A is incorrect because it states dates and digitization but not the repeated fields' usefulness. Choice C is incorrect. Duration alone does not explain comparable observations."
     },
     {
      "id": "rw1-26",
@@ -730,7 +730,7 @@
      },
      "answer": "A",
      "figure": "<svg role=\"img\" aria-label=\"Distance (cm); 1 s, 2 s, 3 s. Cart P: 20, 30, 40. Cart Q: 10, 35, 50. \" viewBox=\"0 0 500 310\" style=\"max-width:460px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit;font-size:16px;fill:currentColor\"><text x=\"250\" y=\"17\" text-anchor=\"middle\" >Distance (cm)</text><line x1=\"85\" y1=\"230.0\" x2=\"465\" y2=\"230.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"234.0\" text-anchor=\"end\" >0</text><line x1=\"85\" y1=\"196.66666666666666\" x2=\"465\" y2=\"196.66666666666666\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"200.66666666666666\" text-anchor=\"end\" >10</text><line x1=\"85\" y1=\"163.33333333333331\" x2=\"465\" y2=\"163.33333333333331\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"167.33333333333331\" text-anchor=\"end\" >20</text><line x1=\"85\" y1=\"130.0\" x2=\"465\" y2=\"130.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"134.0\" text-anchor=\"end\" >30</text><line x1=\"85\" y1=\"96.66666666666666\" x2=\"465\" y2=\"96.66666666666666\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"100.66666666666666\" text-anchor=\"end\" >40</text><line x1=\"85\" y1=\"63.33333333333334\" x2=\"465\" y2=\"63.33333333333334\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"67.33333333333334\" text-anchor=\"end\" >50</text><line x1=\"85\" y1=\"30.0\" x2=\"465\" y2=\"30.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"34.0\" text-anchor=\"end\" >60</text><line x1=\"85\" y1=\"30\" x2=\"85\" y2=\"230\" stroke=\"currentColor\" /><line x1=\"85\" y1=\"230\" x2=\"465\" y2=\"230\" stroke=\"currentColor\" /><text x=\"103.0\" y=\"252\" text-anchor=\"middle\" >1 s</text><text x=\"275.0\" y=\"252\" text-anchor=\"middle\" >2 s</text><text x=\"447.0\" y=\"252\" text-anchor=\"middle\" >3 s</text><polyline points=\"103.0,163.33333333333331 275.0,130.0 447.0,96.66666666666666\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" /><circle cx=\"103.0\" cy=\"163.33333333333331\" r=\"4\" fill=\"currentColor\" /><circle cx=\"275.0\" cy=\"130.0\" r=\"4\" fill=\"currentColor\" /><circle cx=\"447.0\" cy=\"96.66666666666666\" r=\"4\" fill=\"currentColor\" /><line x1=\"90\" y1=\"277\" x2=\"115\" y2=\"277\" stroke=\"currentColor\" stroke-width=\"3\"/><text x=\"122\" y=\"281\" text-anchor=\"start\" >Cart P</text><polyline points=\"103.0,196.66666666666666 275.0,113.33333333333333 447.0,63.33333333333334\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-dasharray=\"6 3\"/><rect x=\"99.5\" y=\"193.16666666666666\" width=\"7\" height=\"7\" fill=\"currentColor\"/><rect x=\"271.5\" y=\"109.83333333333333\" width=\"7\" height=\"7\" fill=\"currentColor\"/><rect x=\"443.5\" y=\"59.83333333333334\" width=\"7\" height=\"7\" fill=\"currentColor\"/><line x1=\"280\" y1=\"277\" x2=\"305\" y2=\"277\" stroke=\"currentColor\" stroke-width=\"3\" stroke-dasharray=\"6 3\"/><text x=\"312\" y=\"281\" text-anchor=\"start\" >Cart Q</text></svg>",
-     "explanation": "Choice A is the best answer because at the final recorded time (3 seconds), cart Q had traveled 50 centimeters and cart P only 40. Choice D is incorrect. at the final time the carts had traveled 40 and 50 centimeters, not equal distances. Choice B is incorrect. at the first recorded time cart P had traveled 20 centimeters and cart Q only 10. Choice C is incorrect. cart Q was ahead at 2 seconds and 3 seconds."
+     "explanation": "Choice A is the best answer because at the final recorded time (3 seconds), cart Q had traveled 50 centimeters and cart P only 40. Choice D is incorrect because at the final time the carts had traveled 40 and 50 centimeters, not equal distances. Choice B is incorrect because at the first recorded time cart P had traveled 20 centimeters and cart Q only 10. Choice C is incorrect because cart Q was ahead at 2 seconds and 3 seconds."
     },
     {
      "id": "rw2e-13",
@@ -874,7 +874,7 @@
       "D": "To be adjusted"
      },
      "answer": "A",
-     "explanation": "Choice A is the best answer. The technician actively adjusts the valve. Choice D is incorrect. The subject would be receiving the adjustment. Choice B is incorrect. Incorrectly makes the technician the thing adjusted. Choice C is incorrect. Would describe the technician as the object being adjusted."
+     "explanation": "Choice A is the best answer. The technician actively adjusts the valve. Choice D is incorrect. The subject would be receiving the adjustment. Choice B is incorrect because it incorrectly makes the technician the thing adjusted. Choice C is incorrect. Would describe the technician as the object being adjusted."
     },
     {
      "id": "rw2e-21",
@@ -964,7 +964,7 @@
       "D": "The wider blades in set S were installed on the same turbine base as the narrow blades in set R."
      },
      "answer": "C",
-     "explanation": "Choice C is the best answer. Both measured advantages are contrasted. Choice A is incorrect. Describes the setup rather than contrasting advantages. Choice B is incorrect. Describes only one advantage. Choice D is incorrect. Compares physical design but omits performance."
+     "explanation": "Choice C is the best answer. Both measured advantages are contrasted. Choice A is incorrect because it describes the setup rather than contrasting advantages. Choice B is incorrect because it describes only one advantage. Choice D is incorrect. Compares physical design but omits performance."
     },
     {
      "id": "rw2e-26",
@@ -1000,7 +1000,7 @@
       "D": "High-resolution images let researchers study surveyors' handwritten corrections without unfolding the original maps."
      },
      "answer": "D",
-     "explanation": "Choice D is the best answer. The images enable examination without unfolding originals. Choice B is incorrect. Does not state how corrections can be examined. Choice A is incorrect. Describes the corrections, not access to them. Choice C is incorrect. Identifies content without explaining the digitization benefit."
+     "explanation": "Choice D is the best answer. The images enable examination without unfolding originals. Choice B is incorrect. Does not state how corrections can be examined. Choice A is incorrect because it describes the corrections, not access to them. Choice C is incorrect. Identifies content without explaining the digitization benefit."
     }
    ]
   },
@@ -1170,7 +1170,7 @@
       "D": "The effects of individually beneficial amendments may change when the amendments interact chemically."
      },
      "answer": "D",
-     "explanation": "Choice D is the best answer. The interaction causes the combination to underperform despite both individual benefits. Choice C is incorrect. The passage explicitly says separate trials used identical conditions. Choice A is incorrect. Only young plants are discussed; age is not compared. Choice B is incorrect. Reduced nutrient availability is presented as a harmful consequence."
+     "explanation": "Choice D is the best answer. The interaction causes the combination to underperform despite both individual benefits. Choice C is incorrect. The text attributes the weaker result to a chemical interaction, not to differing growing conditions. Choice A is incorrect because it only young plants are discussed; age is not compared. Choice B is incorrect. Reduced nutrient availability is presented as a harmful consequence."
     },
     {
      "id": "rw2h-10",
@@ -1298,7 +1298,7 @@
       "D": "suggests"
      },
      "answer": "A",
-     "explanation": "Choice A is the best answer. The subject is plural pieces, not evidence. Choice B is incorrect. Singular auxiliary conflicts with pieces. Choice D is incorrect. Treats plural pieces as singular. Choice C is incorrect. Singular auxiliary conflicts with pieces."
+     "explanation": "Choice A is the best answer. The subject is plural pieces, not evidence. Choice B is incorrect. Singular auxiliary conflicts with pieces. Choice D is incorrect because it treats plural pieces as singular. Choice C is incorrect. Singular auxiliary conflicts with pieces."
     },
     {
      "id": "rw2h-17",
@@ -1316,7 +1316,7 @@
       "D": "has led"
      },
      "answer": "D",
-     "explanation": "Choice D is the best answer. Led is a finite past verb agreeing with the subject recurrence. Choice B is incorrect. The singular subject recurrence requires singular agreement. Choice A is incorrect. The singular subject cannot take were. Choice C is incorrect. Leaves the main clause without a finite verb."
+     "explanation": "Choice D is the best answer. “Has led” is a finite singular verb agreeing with the subject “recurrence.” Choice B is incorrect. The singular subject recurrence requires singular agreement, not “have led.” Choice A is incorrect. The singular subject cannot take were. Choice C is incorrect because “leading” leaves the main clause without a finite verb."
     },
     {
      "id": "rw2h-18",
@@ -1352,7 +1352,7 @@
       "D": "Having been located in the archive,"
      },
      "answer": "B",
-     "explanation": "Choice B is the best answer. The historian uses the table; the opening modifier must describe that action. Choice C is incorrect. Incorrectly describes the historian as the located object. Choice D is incorrect. Makes the historian the thing located. Choice A is incorrect. Would make the historian the object consulted."
+     "explanation": "Choice B is the best answer. The historian uses the table; the opening modifier must describe that action. Choice C is incorrect because it incorrectly describes the historian as the located object. Choice D is incorrect. Makes the historian the thing located. Choice A is incorrect. Would make the historian the object consulted."
     },
     {
      "id": "rw2h-20",
@@ -1406,7 +1406,7 @@
       "D": "; and,"
      },
      "answer": "B",
-     "explanation": "Choice B is the best answer. Comma plus coordinating conjunction joins the independent clauses. Choice A is incorrect. A comma alone joins two independent clauses. Choice C is incorrect. Incorrectly inserts a comma between conjunction and subject. Choice D is incorrect. The comma after and is unnecessary and breaks the clause."
+     "explanation": "Choice B is the best answer. Comma plus coordinating conjunction joins the independent clauses. Choice A is incorrect. A comma alone joins two independent clauses. Choice C is incorrect because it incorrectly inserts a comma between conjunction and subject. Choice D is incorrect. The comma after and is unnecessary and breaks the clause."
     },
     {
      "id": "rw2h-23",
@@ -1496,7 +1496,7 @@
       "D": "An inland calibration overestimated coastal beam ages, but a coastal calibration reduced the error, supporting region-specific reference samples."
      },
      "answer": "D",
-     "explanation": "Choice D is the best answer. The contrast in model errors directly supports region-specific reference samples. Choice C is incorrect. Describes the method but not the evidence supporting regional calibration. Choice B is incorrect. Provides relevant context but omits the demonstrated estimation errors. Choice A is incorrect. Describes a possibility rather than the observed improvement."
+     "explanation": "Choice D is the best answer. The contrast in model errors directly supports region-specific reference samples. Choice C is incorrect because it describes the method but not the evidence supporting regional calibration. Choice B is incorrect. Provides relevant context but omits the demonstrated estimation errors. Choice A is incorrect because it describes a possibility rather than the observed improvement."
     }
    ]
   },
@@ -1521,7 +1521,7 @@
       "D": "12"
      },
      "answer": "B",
-     "explanation": "Choice B is correct. Subtract the setup fee and divide: (81−18)/7=9. Choice A reports the unit cost instead of the quantity. Choice D rounds the total divided by 7 upward. Choice C divides the total by the per-tile cost and rounds."
+     "explanation": "Choice B is correct. Subtract the setup fee and divide: (81−18)/7=9. Choice A reports the unit cost instead of the quantity. Choice D ignores the setup fee and rounds 81/7≈11.6 up to 12. Choice C ignores the setup fee and truncates 81/7≈11.6 to 11."
     },
     {
      "id": "math1-02",
@@ -1687,7 +1687,7 @@
       "D": "−3"
      },
      "answer": "A",
-     "explanation": "Choice A is correct. The symmetry axis is x=5. The given x=3 is 2 units to the left, so the other input is 7. Choice D reflects the given input across the y-axis rather than the vertex axis. Choice B uses the vertex x-coordinate rather than the reflected point. Choice C adds the original x-coordinate and twice the distance from the axis incorrectly."
+     "explanation": "Choice A is correct. The symmetry axis is x=5. The given x=3 is 2 units to the left, so the other input is 7. Choice D reflects the given input across the y-axis rather than the vertex axis. Choice B uses the vertex x-coordinate rather than the reflected point. Choice C is incorrect; 11 is the sum of the vertex coordinates 5 and 6, and f(11)=78, not 14."
     },
     {
      "id": "math1-12",
@@ -1890,7 +1890,7 @@
       "D": "10"
      },
      "answer": "B",
-     "explanation": "Choice B is correct. 3n+4=37, so n=11. Choice A adds the setup instead of subtracting it. Choice C rounds 37/3 down without setup. Choice D subtracts the setup amount twice, then rounds the quotient."
+     "explanation": "Choice B is correct. 3n+4=37, so n=11. Choice A adds the setup instead of subtracting it, then truncates 41/3≈13.7 to 13. Choice C rounds 37/3 down without setup. Choice D subtracts the setup amount twice, then rounds the quotient."
     },
     {
      "id": "math2e-02",
@@ -2103,7 +2103,7 @@
       "D": "The volume drained per minute"
      },
      "answer": "B",
-     "explanation": "Choice B is correct. At t=0, V=155. Choice C is incorrect. That is V, not the constant. Choice D is incorrect. That is 9. Choice A is incorrect. That is 155/9."
+     "explanation": "Choice B is correct. At t=0, V=155. Choice C is incorrect because the volume after t minutes is V itself, not the constant 155. Choice D is incorrect because the volume drained per minute is 9, not 155. Choice A is incorrect because the number of minutes until empty is 155/9, not 155."
     },
     {
      "id": "math2e-15",
@@ -2340,7 +2340,7 @@
       "D": "16"
      },
      "answer": "C",
-     "explanation": "Choice C is correct. With q grams Q, M=90+4q≥154 gives q≥16; N=240−6q≤120 gives q≥20. Minimum q is 20. Choice A reports the maximum P allowed by the M constraint. Choice B rounds a lower bound incorrectly or subtracts one from the limiting integer. Choice D uses the M constraint without the N constraint."
+     "explanation": "Choice C is correct. With q grams Q, M=90+4q≥154 gives q≥16; N=240−6q≤120 gives q≥20. Minimum q is 20. Choice A reports the maximum P allowed by the M constraint. Choice B is incorrect; 19 is one less than the binding bound q≥20, and with q=19 the blend contains 240−114=126 mg of N, more than 120. Choice D uses the M constraint without the N constraint."
     },
     {
      "id": "math2h-07",
@@ -2546,7 +2546,7 @@
       "D": "12"
      },
      "answer": "D",
-     "explanation": "Choice D is correct. Equating the values gives (k+12)/4=(5k+12)/8, so k=4. The expression then equals 4 at every x except −3. There are 13 integers from −6 to 6, with one excluded. Choice B counts the excluded x-value −3. Choice A is incorrect. Incorrectly excludes both −6 and −3 instead of just −3. Choice C counts the two specified values of x but not the other valid values."
+     "explanation": "Choice D is correct. Equating the values gives (k+12)/4=(5k+12)/8, so k=4. The expression then equals 4 at every x except −3. There are 13 integers from −6 to 6, with one excluded. Choice B counts the excluded x-value −3. Choice A is incorrect because it excludes both −6 and −3 instead of just −3. Choice C counts the two specified values of x but not the other valid values."
     },
     {
      "id": "math2h-19",

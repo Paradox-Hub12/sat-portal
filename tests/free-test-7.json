@@ -357,7 +357,7 @@
       "D": "route:"
      },
      "answer": "B",
-     "explanation": "Choice B is the best answer because the comma closes the nonessential clause “which were placed along the old mountain “route,”” which began with a comma after “markers.” Choice C is incorrect because without a closing comma, the nonessential clause is left unclosed. Choice A is incorrect because a semicolon can't separate the subject “A series of stone markers” from its verb “helped.” Choice D is incorrect because a colon can't separate the subject from its verb “helped.”"
+     "explanation": "Choice B is the best answer because the comma closes the nonessential clause “which were placed along the old mountain route,” which began with a comma after “markers.” Choice C is incorrect because without a closing comma, the nonessential clause is left unclosed. Choice A is incorrect because a semicolon can't separate the subject “A series of stone markers” from its verb “helped.” Choice D is incorrect because a colon can't separate the subject from its verb “helped.”"
     },
     {
      "id": "rw1-19",
@@ -889,7 +889,7 @@
       "D": "is"
      },
      "answer": "D",
-     "explanation": "Choice D is the best answer because the whole clause “Whether the variations … originated with the author or with subsequent copyists” is the subject, and a clause used as a subject takes a singular verb. Choice C is incorrect because “are” agrees with “variations” or “manuscripts,” which “are” inside the clause and “are” not the subject. Choice A is incorrect because “have been” is plural and doesn't agree with the singular clause subject. Choice B is incorrect because “were” is plural and doesn't agree with the singular clause subject."
+     "explanation": "Choice D is the best answer because the whole clause “Whether the variations … originated with the author or with subsequent copyists” is the subject, and a clause used as a subject takes a singular verb. Choice C is incorrect because “are” agrees with “variations” or “manuscripts,” which are inside the clause and are not the subject. Choice A is incorrect because “have been” is plural and doesn't agree with the singular clause subject. Choice B is incorrect because “were” is plural and doesn't agree with the singular clause subject."
     },
     {
      "id": "rw2-20",
@@ -1057,7 +1057,7 @@
       "D": "8"
      },
      "answer": "A",
-     "explanation": "Choice A is correct. Subtracting <i>x</i>/3 from both sides and adding 1 gives 8 = <i>x</i>/2 − <i>x</i>/3 = <i>x</i>/6, so <i>x</i> = 48. Choice D is the value of <i>x</i>/6, not <i>x</i>. Choice C results from subtracting 1 instead of adding it, which gives <i>x</i>/6 = 6. Choice B results from subtracting <i>x</i>/2 instead of <i>x</i>/3, which reverses the sign."
+     "explanation": "Choice A is correct. Subtracting <i>x</i>/3 from both sides and adding 1 gives 8 = <i>x</i>/2 − <i>x</i>/3 = <i>x</i>/6, so <i>x</i> = 48. Choice D is the value of <i>x</i>/6, not <i>x</i>. Choice C results from subtracting 1 instead of adding it, which gives <i>x</i>/6 = 6. Choice B results from a sign error, such as writing <i>x</i>/3 − <i>x</i>/2 = 8 instead of −8, which gives −<i>x</i>/6 = 8."
     },
     {
      "id": "math1-02",

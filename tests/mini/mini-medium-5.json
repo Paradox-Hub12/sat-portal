@@ -282,7 +282,7 @@
       "D": "52"
      },
      "answer": "A",
-     "explanation": "Choice A is correct. Let a+b=144 and 3a−2b=52. Substitute b=144−a: 5a=340, so a=68 and b=76. Choice C is incorrect. averages the two given totals instead of solving the system. Choice D uses the difference from the second condition instead of solving the system. Choice B solves for the second notebook rather than the first.",
+     "explanation": "Choice A is correct. Let a+b=144 and 3a−2b=52. Substitute b=144−a: 5a=340, so a=68 and b=76. Choice C is incorrect. It averages the two given totals, (144 + 52)/2 = 98, instead of solving the system. Choice D uses the difference from the second condition instead of solving the system. Choice B solves for the second notebook rather than the first.",
      "difficulty": "medium"
     },
     {

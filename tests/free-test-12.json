@@ -43,7 +43,7 @@
       "D": "intense"
      },
      "answer": "B",
-     "explanation": "Choice B is the best answer because “uniform” fits the context. Nearly equal drying rates across positions indicate uniform results. Choice D is incorrect. The cabinet results are more consistent, not necessarily stronger. Choice C is incorrect. The issue is variation in drying, not visibility. Choice A is incorrect. The rate of drying relative to open racks is not specified."
+     "explanation": "Choice B is the best answer because “uniform” fits the context. Nearly equal drying rates across positions indicate uniform results. Choice D is incorrect. The cabinet results are more consistent, not necessarily stronger. Choice C is incorrect. The issue is variation in drying, not visibility. Choice A is incorrect. The text describes evenness across positions, not gradual change over time."
     },
     {
      "id": "rw1-03",
@@ -206,7 +206,7 @@
      },
      "answer": "D",
      "figure": "<svg role=\"img\" aria-label=\"Visitors reaching exhibition; K: 20, L: 30, M: 50\" viewBox=\"0 0 500 310\" style=\"max-width:460px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit;font-size:16px;fill:currentColor\"><text x=\"250\" y=\"17\" text-anchor=\"middle\" >Visitors reaching exhibition</text><line x1=\"85\" y1=\"230.0\" x2=\"465\" y2=\"230.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"234.0\" text-anchor=\"end\" >0</text><line x1=\"85\" y1=\"196.66666666666666\" x2=\"465\" y2=\"196.66666666666666\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"200.66666666666666\" text-anchor=\"end\" >10</text><line x1=\"85\" y1=\"163.33333333333331\" x2=\"465\" y2=\"163.33333333333331\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"167.33333333333331\" text-anchor=\"end\" >20</text><line x1=\"85\" y1=\"130.0\" x2=\"465\" y2=\"130.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"134.0\" text-anchor=\"end\" >30</text><line x1=\"85\" y1=\"96.66666666666666\" x2=\"465\" y2=\"96.66666666666666\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"100.66666666666666\" text-anchor=\"end\" >40</text><line x1=\"85\" y1=\"63.33333333333334\" x2=\"465\" y2=\"63.33333333333334\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"67.33333333333334\" text-anchor=\"end\" >50</text><line x1=\"85\" y1=\"30.0\" x2=\"465\" y2=\"30.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"34.0\" text-anchor=\"end\" >60</text><line x1=\"85\" y1=\"30\" x2=\"85\" y2=\"230\" stroke=\"currentColor\" /><line x1=\"85\" y1=\"230\" x2=\"465\" y2=\"230\" stroke=\"currentColor\" /><text x=\"148.33333333333334\" y=\"252\" text-anchor=\"middle\" >K</text><text x=\"275.0\" y=\"252\" text-anchor=\"middle\" >L</text><text x=\"401.6666666666667\" y=\"252\" text-anchor=\"middle\" >M</text><rect x=\"126.33333333333334\" y=\"163.33333333333331\" width=\"44\" height=\"66.66666666666669\" fill=\"currentColor\"/><rect x=\"253.0\" y=\"130.0\" width=\"44\" height=\"100.0\" fill=\"currentColor\"/><rect x=\"379.6666666666667\" y=\"63.33333333333334\" width=\"44\" height=\"166.66666666666666\" fill=\"currentColor\"/></svg>",
-     "explanation": "Choice D is the best answer because placement M had 50 successful visitors, more than placement K (20) or placement L (30). Choice A is incorrect. placement K had 20 successful visitors and placement L had 30. Choice C is incorrect. placement K's 20 is less than the 80 for placements L and M combined. Choice B is incorrect. placement L had 20 fewer successful visitors than placement M, not 10 more."
+     "explanation": "Choice D is the best answer because placement M had 50 successful visitors, more than placement K (20) or placement L (30). Choice A is incorrect because placement K had 20 successful visitors and placement L had 30. Choice C is incorrect because placement K's 20 is less than the 80 for placements L and M combined. Choice B is incorrect because placement L had 20 fewer successful visitors than placement M, not 10 more."
     },
     {
      "id": "rw1-12",
@@ -369,7 +369,7 @@
       "D": ", the"
      },
      "answer": "B",
-     "explanation": "Choice B is the best answer. A comma and and coordinate two independent clauses in the list. Choice A is incorrect. The comma after and improperly interrupts the clause. Choice C is incorrect. The punctuation improperly separates and from its clause. Choice D is incorrect. The second noun phrase duplicates the existing subject."
+     "explanation": "Choice B is the best answer. A comma and and coordinate two independent clauses in the list. Choice A is incorrect. The comma after and improperly interrupts the clause. Choice C is incorrect. The punctuation improperly separates and from its clause. Choice D is incorrect. A comma alone cannot join two independent clauses."
     },
     {
      "id": "rw1-21",
@@ -592,7 +592,7 @@
       "D": "It suggests that Leena has discovered the year when the exhibition began."
      },
      "answer": "C",
-     "explanation": "Choice C is the best answer. The sentence distinguishes a formal date from a sequence of traces of lived experience. Choice A is incorrect. The tin's contents provide the richer chronology. Choice D is incorrect. The chronology concerns family life, not the exhibition. Choice B is incorrect. The date is less important than the accumulated family records."
+     "explanation": "Choice C is the best answer. The sentence distinguishes a formal date from a sequence of traces of lived experience. Choice A is incorrect. The tin's contents provide the richer chronology. Choice D is incorrect. The chronology concerns family life, not the exhibition. Choice B is incorrect. The sentence says nothing about the tin's manufacturer; it contrasts the missing date with the chronology in its contents."
     },
     {
      "id": "rw2-06",
@@ -720,7 +720,7 @@
      },
      "answer": "C",
      "figure": "<svg role=\"img\" aria-label=\"Incorrect assignments; Low: 10, Moderate: 20, High: 20, Severe: 40\" viewBox=\"0 0 500 310\" style=\"max-width:460px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit;font-size:16px;fill:currentColor\"><text x=\"250\" y=\"17\" text-anchor=\"middle\" >Incorrect assignments</text><line x1=\"85\" y1=\"230.0\" x2=\"465\" y2=\"230.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"234.0\" text-anchor=\"end\" >0</text><line x1=\"85\" y1=\"190.0\" x2=\"465\" y2=\"190.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"194.0\" text-anchor=\"end\" >10</text><line x1=\"85\" y1=\"150.0\" x2=\"465\" y2=\"150.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"154.0\" text-anchor=\"end\" >20</text><line x1=\"85\" y1=\"110.0\" x2=\"465\" y2=\"110.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"114.0\" text-anchor=\"end\" >30</text><line x1=\"85\" y1=\"70.0\" x2=\"465\" y2=\"70.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"74.0\" text-anchor=\"end\" >40</text><line x1=\"85\" y1=\"30.0\" x2=\"465\" y2=\"30.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"34.0\" text-anchor=\"end\" >50</text><line x1=\"85\" y1=\"30\" x2=\"85\" y2=\"230\" stroke=\"currentColor\" /><line x1=\"85\" y1=\"230\" x2=\"465\" y2=\"230\" stroke=\"currentColor\" /><text x=\"132.5\" y=\"252\" text-anchor=\"middle\" >Low</text><text x=\"227.5\" y=\"252\" text-anchor=\"middle\" >Moderate</text><text x=\"322.5\" y=\"252\" text-anchor=\"middle\" >High</text><text x=\"417.5\" y=\"252\" text-anchor=\"middle\" >Severe</text><rect x=\"110.5\" y=\"190.0\" width=\"44\" height=\"40.0\" fill=\"currentColor\"/><rect x=\"205.5\" y=\"150.0\" width=\"44\" height=\"80.0\" fill=\"currentColor\"/><rect x=\"300.5\" y=\"150.0\" width=\"44\" height=\"80.0\" fill=\"currentColor\"/><rect x=\"395.5\" y=\"70.0\" width=\"44\" height=\"160.0\" fill=\"currentColor\"/></svg>",
-     "explanation": "Choice C is the best answer. The new counts are below 30 in three samples and above 30 in the severe-wear sample. Choice D is incorrect. The old count is fixed at 30. Choice B is incorrect. Neither moderate sample has 30 errors. Choice A is incorrect. The most worn sample has more than 30 errors."
+     "explanation": "Choice C is the best answer. The new counts are below 30 in three samples and above 30 in the severe-wear sample. Choice D is incorrect. The old count is fixed at 30. Choice B is incorrect. At moderate wear the new procedure makes 20 errors versus 30 for the old. Choice A is incorrect. The most worn sample has more than 30 errors."
     },
     {
      "id": "rw2-13",
@@ -972,7 +972,7 @@
       "D": "Still,"
      },
      "answer": "A",
-     "explanation": "Choice A is the best answer because “For that reason,” fits the context. Thus introduces the conclusion supported by the separate payment records. Choice C is incorrect. The statement is an inference, not an example. Choice B is incorrect. The conclusion follows from the additional evidence rather than opposing it. Choice D is incorrect. The relation is logical rather than temporal."
+     "explanation": "Choice A is the best answer because “For that reason,” fits the context. For that reason introduces the conclusion supported by the separate payment records. Choice C is incorrect. The statement is an inference, not an example. Choice B is incorrect. The conclusion follows from the additional evidence rather than opposing it. Choice D is incorrect. The conclusion follows from the new evidence rather than conceding a point against it."
     },
     {
      "id": "rw2-27",
@@ -1014,7 +1014,7 @@
       "D": "216"
      },
      "answer": "B",
-     "explanation": "Choice B is correct. Add 18(7) and 24(5) to obtain 246. Choice A uses 24 per minute throughout. Choice C reverses the durations: 18(5)+24(7). Choice D uses 18 per minute throughout."
+     "explanation": "Choice B is correct. Add 18(7) and 24(5) to obtain 246. Choice A uses 24 per minute throughout. Choice C averages the two rates and applies 21 labels per minute for all 12 minutes: 21(12)=252. Choice D uses 18 per minute throughout."
     },
     {
      "id": "math1-02",
@@ -1031,7 +1031,7 @@
       "D": "3x−6"
      },
      "answer": "B",
-     "explanation": "Choice B is correct. Expand to 6x−24+6−3x=3x−18. Choice C subtracts 6 rather than adding 6. Choice D fails to distribute 6 to the constant term correctly. Choice A adds 3x instead of subtracting it."
+     "explanation": "Choice B is correct. Expand to 6x−24+6−3x=3x−18. Choice C subtracts 6 rather than adding 6. Choice D is incorrect; 3x−6 would require the first product to contribute −12, but 6(−4)=−24. Choice A adds 3x instead of subtracting it."
     },
     {
      "id": "math1-03",
@@ -1114,7 +1114,7 @@
       "D": "4"
      },
      "answer": "D",
-     "explanation": "Choice D is correct. The left exponent is 2k+3, so 2k+3=11 and k=4. Choice C adds the 3 to 11 before solving. Choice B finds 11−3 but omits division by 2. Choice A subtracts 4 rather than 3 from the exponent."
+     "explanation": "Choice D is correct. The left exponent is 2k+3, so 2k+3=11 and k=4. Choice C adds 3 to 11 instead of subtracting and also omits division by 2, giving 14. Choice B finds 11−3 but omits division by 2. Choice A adds 3 to 11 instead of subtracting, giving 2k=14 and k=7."
     },
     {
      "id": "math1-08",
@@ -1263,7 +1263,7 @@
       "D": "−21"
      },
      "answer": "D",
-     "explanation": "Choice D is correct. The midpoint of the roots is 3, so they are −1 and 7. Their product is −7=c/3. Choice A uses 8 as the distance from the vertex to each root. Choice C uses the constant for a double root at x=3. Choice B drops the sign of the product."
+     "explanation": "Choice D is correct. The midpoint of the roots is 3, so they are −1 and 7. Their product is −7=c/3. Choice A centers the roots at 0 instead of at 3, taking them as −4 and 4, so c/3=−16 and c=−48. Choice C uses the constant for a double root at x=3. Choice B drops the sign of the product."
     },
     {
      "id": "math1-17",
@@ -1281,7 +1281,7 @@
      },
      "answer": "B",
      "figure": "<svg role=\"img\" aria-label=\"Circle radius 15; unshaded sector central angle 72 degrees.\" viewBox=\"0 0 500 310\" style=\"max-width:460px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit;font-size:16px;fill:currentColor\"><circle cx=\"250\" cy=\"150\" r=\"110\" fill=\"currentColor\" fill-opacity=\".1\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M 250,150 L 360,150 A 110,110 0 0 0 283.9918693812442,45.383783207533114 Z\" fill=\"none\" stroke=\"currentColor\"/><text x=\"286\" y=\"125\" text-anchor=\"middle\" >72°</text><text x=\"305\" y=\"169\" text-anchor=\"middle\" >15</text><text x=\"250\" y=\"290\" text-anchor=\"middle\" >Figure not drawn to scale</text></svg>",
-     "explanation": "Choice B is correct. Remaining fraction is 288/360=4/5, times 225π. Choice A treats 72° as one-third of a circle. Choice D computes the removed sector area. Choice C computes the original circle area."
+     "explanation": "Choice B is correct. Remaining fraction is 288/360=4/5, times 225π. Choice A is incorrect; 120π is 8/15 of the circle's area, but removing a 72° sector leaves 4/5 of the area. Choice D computes the removed sector area. Choice C computes the original circle area."
     },
     {
      "id": "math1-18",
@@ -1574,7 +1574,7 @@
       "D": "−25"
      },
      "answer": "D",
-     "explanation": "Choice D is correct. Completing the square gives (x − 5)² + (y + 2)² = k + 29, so the center is (5, −2). A circle tangent to the x-axis has radius equal to the distance from its center to that axis, 2, so k + 29 = 4 and k = −25. Choice C is incorrect. makes k + 29 = 0, which gives a single point, not a circle tangent to the x-axis. Choice A is incorrect. uses a radius of 5, the distance from the center to the y-axis, so k + 29 = 25. Choice B is incorrect. is the radius squared, k + 29, not the value of k."
+     "explanation": "Choice D is correct. Completing the square gives (x − 5)² + (y + 2)² = k + 29, so the center is (5, −2). A circle tangent to the x-axis has radius equal to the distance from its center to that axis, 2, so k + 29 = 4 and k = −25. Choice C is incorrect because it makes k + 29 = 0, which gives a single point, not a circle tangent to the x-axis. Choice A is incorrect because it uses a radius of 5, the distance from the center to the y-axis, so k + 29 = 25. Choice B is incorrect because it is the radius squared, k + 29, not the value of k."
     },
     {
      "id": "math2-14",
@@ -1621,7 +1621,7 @@
       "D": "4"
      },
      "answer": "D",
-     "explanation": "Choice D is correct. The sum of the solutions is r + s = 7/2 and the product is rs = c/2. Then r² + s² = (r + s)² − 2rs = 49/4 − c. Setting 49/4 − c = 33/4 gives c = 4. Choice C is incorrect. uses r + s = 7/2 in place of (r + s)², solving 7/2 − c = 33/4. Choice A is incorrect. uses rs = c instead of c/2, solving 49/4 − 2c = 33/4. Choice B is incorrect. subtracts rs instead of 2rs, solving 49/4 − c/2 = 33/4."
+     "explanation": "Choice D is correct. The sum of the solutions is r + s = 7/2 and the product is rs = c/2. Then r² + s² = (r + s)² − 2rs = 49/4 − c. Setting 49/4 − c = 33/4 gives c = 4. Choice C is incorrect because it uses r + s = 7/2 in place of (r + s)², solving 7/2 − c = 33/4. Choice A is incorrect because it uses rs = c instead of c/2, solving 49/4 − 2c = 33/4. Choice B is incorrect because it subtracts rs instead of 2rs, solving 49/4 − c/2 = 33/4."
     },
     {
      "id": "math2-17",
@@ -1686,7 +1686,7 @@
       "D": "3"
      },
      "answer": "B",
-     "explanation": "Choice B is correct. Setting kx − 1 = x² + 3 gives x² − kx + 4 = 0. The graphs do not intersect when this equation has no real solutions, so k² − 16 < 0, or −4 < k < 4. The integers −3, −2, −1, 0, 1, 2, and 3 work, so there are 7 values. Choice D is incorrect. counts only the positive integers 1, 2, and 3. Choice A is incorrect. counts only the nonnegative integers 0 through 3. Choice C is incorrect. includes k = −4 and k = 4, for which the line is tangent to the parabola and does intersect it."
+     "explanation": "Choice B is correct. Setting kx − 1 = x² + 3 gives x² − kx + 4 = 0. The graphs do not intersect when this equation has no real solutions, so k² − 16 < 0, or −4 < k < 4. The integers −3, −2, −1, 0, 1, 2, and 3 work, so there are 7 values. Choice D is incorrect because it counts only the positive integers 1, 2, and 3. Choice A is incorrect because it counts only the nonnegative integers 0 through 3. Choice C is incorrect because it includes k = −4 and k = 4, for which the line is tangent to the parabola and does intersect it."
     },
     {
      "id": "math2-21",

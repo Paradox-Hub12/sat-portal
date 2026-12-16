@@ -2393,7 +2393,7 @@
       "D": "3"
      },
      "answer": "A",
-     "explanation": "Choice A is correct. The right side equals 2<i>x</i> − 2<i>b</i>. For the equation to have infinitely many solutions, the two sides must be identical, so <i>a</i> = 2 and 3 = −2<i>b</i>, which gives <i>b</i> = −3/2. Then <i>ab</i> = 2(−3/2) = −3. Choice B is the value of <i>b</i>. Choice C results from solving 3 = 2<i>b</i>. Choice D results from a sign error in finding <i>b</i>."
+     "explanation": "Choice A is correct. The right side equals 2<i>x</i> − 2<i>b</i>. For the equation to have infinitely many solutions, the two sides must be identical, so <i>a</i> = 2 and 3 = −2<i>b</i>, which gives <i>b</i> = −3/2. Then <i>ab</i> = 2(−3/2) = −3. Choice B is the value of <i>b</i>. Choice C is the value of <i>b</i> that results from solving 3 = 2<i>b</i>, not the value of <i>ab</i>. Choice D results from a sign error in finding <i>b</i>."
     },
     {
      "id": "math2h-03",
@@ -2611,7 +2611,7 @@
       "D": "18"
      },
      "answer": "D",
-     "explanation": "Choice D is correct. In <i>f</i>(<i>x</i>) + <i>f</i>(−<i>x</i>), the terms with odd powers cancel: <i>x</i>³ + (−<i>x</i>)³ = 0 and −5<i>x</i> − 5(−<i>x</i>) = 0. The remaining terms give <i>g</i>(<i>x</i>) = 2(2<i>x</i>²) + 2(1) = 4<i>x</i>² + 2. So <i>g</i>(2) = 4(4) + 2 = 18. (Directly: <i>f</i>(2) = 11 and <i>f</i>(−2) = 7.) Choice A is half of the correct value. Choice B is twice the correct value. Choice C is the constant term of <i>g</i>, which is <i>g</i>(0)."
+     "explanation": "Choice D is correct. In <i>f</i>(<i>x</i>) + <i>f</i>(−<i>x</i>), the terms with odd powers cancel: <i>x</i>³ + (−<i>x</i>)³ = 0 and −5<i>x</i> − 5(−<i>x</i>) = 0. The remaining terms give <i>g</i>(<i>x</i>) = 2(2<i>x</i>²) + 2(1) = 4<i>x</i>² + 2. So <i>g</i>(2) = 4(4) + 2 = 18. (Directly: <i>f</i>(2) = 7 and <i>f</i>(−2) = 11.) Choice A is half of the correct value. Choice B is twice the correct value. Choice C is the constant term of <i>g</i>, which is <i>g</i>(0)."
     },
     {
      "id": "math2h-17",

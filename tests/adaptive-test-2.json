@@ -1420,7 +1420,7 @@
       "D": "rarely used the prayer book at all."
      },
      "answer": "A",
-     "explanation": "Choice A is the best answer because the text explains that grime is left by the fingers of the people who handled the pages. If the plague prayer pages were much dirtier than other pages, it follows that those pages were handled, and likely read, more often. Choice C is incorrect because grime from handling don’t indicate who made the parchment. Choice D is incorrect because the grime shows that at least some pages were handled heavily. Choice B is incorrect because the amount of handling doesn’t indicate when a prayer was added."
+     "explanation": "Choice A is the best answer because the text explains that grime is left by the fingers of the people who handled the pages. If the plague prayer pages were much dirtier than other pages, it follows that those pages were handled, and likely read, more often. Choice C is incorrect because grime from handling doesn’t indicate who made the parchment. Choice D is incorrect because the grime shows that at least some pages were handled heavily. Choice B is incorrect because the amount of handling doesn’t indicate when a prayer was added."
     },
     {
      "id": "rw2h-15",
@@ -2160,7 +2160,7 @@
       "D": "5<i>x</i>² − 13<i>x</i>"
      },
      "answer": "C",
-     "explanation": "Choice C is correct. Distributing 5 gives 5<i>x</i>² − 10<i>x</i>, and adding 3<i>x</i> gives 5<i>x</i>² − 7<i>x</i>. Choice B results from multiplying only the first term by 5, giving 5<i>x</i>² − 2<i>x</i> + 3<i>x</i>. Choice A may result from a sign error. Choice D results from subtracting 3<i>x</i> instead of adding it."
+     "explanation": "Choice C is correct. Distributing 5 gives 5<i>x</i>² − 10<i>x</i>, and adding 3<i>x</i> gives 5<i>x</i>² − 7<i>x</i>. Choice B results from multiplying only the first term by 5, giving 5<i>x</i>² − 2<i>x</i> + 3<i>x</i>. Choice A is incorrect because combining −10<i>x</i> and 3<i>x</i> gives −7<i>x</i>, not −<i>x</i>. Choice D results from subtracting 3<i>x</i> instead of adding it."
     },
     {
      "id": "math2e-08",
@@ -2614,7 +2614,7 @@
       "D": "16"
      },
      "answer": "B",
-     "explanation": "Choice B is correct. If the <i>x</i>-intercepts are the integers <i>r</i> and <i>s</i>, then <i>f</i>(<i>x</i>) = (<i>x</i> − <i>r</i>)(<i>x</i> − <i>s</i>), so <i>r</i> + <i>s</i> = 8 and <i>r</i><i>s</i> = <i>c</i>. Since <i>c</i> &gt; 0, <i>r</i> and <i>s</i> have the same sign, and since their sum is positive, both are positive. The pairs of different positive integers with a sum of 8 are 1 and 7, 2 and 6, and 3 and 5, giving <i>c</i> = 7, 12, and 15. So there are 3 possible values. Choice A also counts 4 and 4, which gives <i>c</i> = 16 but only one <i>x</i>-intercept. Choice C counts ordered pairs such as (1, 7) and (7, 1) separately. Choice D is the greatest value of <i>c</i> for which the graph touches the <i>x</i>-axis."
+     "explanation": "Choice B is correct. If the <i>x</i>-intercepts are the integers <i>r</i> and <i>s</i>, then <i>f</i>(<i>x</i>) = (<i>x</i> − <i>r</i>)(<i>x</i> − <i>s</i>), so <i>r</i> + <i>s</i> = 8 and <i>r</i><i>s</i> = <i>c</i>. Since <i>c</i> &gt; 0, <i>r</i> and <i>s</i> have the same sign, and since their sum is positive, both are positive. The pairs of different positive integers with a sum of 8 are 1 and 7, 2 and 6, and 3 and 5, giving <i>c</i> = 7, 12, and 15. So there are 3 possible values. Choice A also counts 4 and 4, which gives <i>c</i> = 16 but only one <i>x</i>-intercept. Choice C counts ordered pairs (<i>r</i>, <i>s</i>) with <i>r</i> + <i>s</i> = 8, including (4, 4), so that pairs such as (1, 7) and (7, 1) are counted separately. Choice D is the greatest value of <i>c</i> for which the graph touches the <i>x</i>-axis."
     },
     {
      "id": "math2h-14",
@@ -2631,7 +2631,7 @@
       "D": "12"
      },
      "answer": "A",
-     "explanation": "Choice A is correct. Since <i>y</i> ≤ <i>x</i>, the first inequality gives 3<i>y</i> ≤ <i>x</i> + 2<i>y</i> ≤ 10, so <i>y</i> ≤ 3. If <i>y</i> = 1, then <i>x</i> ≤ 8 and <i>x</i> ≥ 1: 8 pairs. If <i>y</i> = 2, then <i>x</i> ≤ 6 and <i>x</i> ≥ 2: 5 pairs. If <i>y</i> = 3, then <i>x</i> ≤ 4 and <i>x</i> ≥ 3: 2 pairs. The total is 8 + 5 + 2 = 15. Choice B ignores the inequality <i>y</i> ≤ <i>x</i>. Choice C leaves out the pairs with <i>y</i> = 3. Choice D uses strict inequalities, which leave out the pairs on the boundary lines."
+     "explanation": "Choice A is correct. Since <i>y</i> ≤ <i>x</i>, the first inequality gives 3<i>y</i> ≤ <i>x</i> + 2<i>y</i> ≤ 10, so <i>y</i> ≤ 3. If <i>y</i> = 1, then <i>x</i> ≤ 8 and <i>x</i> ≥ 1: 8 pairs. If <i>y</i> = 2, then <i>x</i> ≤ 6 and <i>x</i> ≥ 2: 5 pairs. If <i>y</i> = 3, then <i>x</i> ≤ 4 and <i>x</i> ≥ 3: 2 pairs. The total is 8 + 5 + 2 = 15. Choice B ignores the inequality <i>y</i> ≤ <i>x</i>. Choice C leaves out the pairs with <i>y</i> = 3. Choice D results from treating one of the inequalities as strict, which leaves out the pairs on that boundary line; for example, using <i>y</i> &lt; <i>x</i> gives 7 + 4 + 1 = 12."
     },
     {
      "id": "math2h-15",

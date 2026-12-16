@@ -2561,7 +2561,7 @@
       "D": "3"
      },
      "answer": "D",
-     "explanation": "Choice D is correct. Setting the expressions equal gives <i>x</i>² − 4<i>x</i> + 7 = 2<i>x</i> + <i>c</i>, or <i>x</i>² − 6<i>x</i> + (7 − <i>c</i>) = 0. The graphs intersect at exactly one point when this equation has exactly one solution, a repeated root. A quadratic <i>x</i>² + <i>b</i><i>x</i> + <i>c</i> with a repeated root has that root at −<i>b</i>/2, so the root is −(−6)/2 = 3. (This happens when <i>c</i> = −2, since then the equation is (<i>x</i> − 3)² = 0.) Choice A is the <i>x</i>-coordinate of the vertex of the parabola, not of the point of tangency. Choice B is the coefficient 6 itself. Choice C is the value of <i>c</i>."
+     "explanation": "Choice D is correct. Setting the expressions equal gives <i>x</i>² − 4<i>x</i> + 7 = 2<i>x</i> + <i>c</i>, or <i>x</i>² − 6<i>x</i> + (7 − <i>c</i>) = 0. The graphs intersect at exactly one point when this equation has exactly one solution, a repeated root. A quadratic <i>x</i>² + <i>p</i><i>x</i> + <i>q</i> with a repeated root has that root at −<i>p</i>/2, so the root is −(−6)/2 = 3. (This happens when <i>c</i> = −2, since then the equation is (<i>x</i> − 3)² = 0.) Choice A is the <i>x</i>-coordinate of the vertex of the parabola, not of the point of tangency. Choice B is the coefficient 6 itself. Choice C is the value of <i>c</i>."
     },
     {
      "id": "math2h-15",
@@ -2676,7 +2676,7 @@
       "D": "4"
      },
      "answer": "C",
-     "explanation": "Choice C is correct. The <i>y</i>-intercept occurs at <i>x</i> = 0: <i>g</i>(0) = <i>f</i>(2) − 5 = 2² − 5 = −1. Choice A results from treating <i>f</i>(2) as 0. Choice B results from computing 2(1) − 5, multiplying instead of raising 2 to a power. Choice D is the value of <i>f</i>(2), not <i>g</i>(0)."
+     "explanation": "Choice C is correct. The <i>y</i>-intercept occurs at <i>x</i> = 0: <i>g</i>(0) = <i>f</i>(2) − 5 = 2² − 5 = −1. Choice A results from treating <i>f</i>(2) as 0. Choice B results from computing 2<sup>1</sup> − 5, using an exponent of 1 instead of 2. Choice D is the value of <i>f</i>(2), not <i>g</i>(0)."
     },
     {
      "id": "math2h-22",
