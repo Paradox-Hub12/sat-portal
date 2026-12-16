@@ -120,3 +120,11 @@ html[data-skin="pastel"] .ch-key p{color:var(--course-ink-soft)}
 .ch-qnav{justify-content:space-between}
 .ch-end p{margin:0;line-height:1.6}
 .ch-end .row{gap:8px}
+.ch-data{border-collapse:separate;border-spacing:0;border:1.5px solid var(--line);border-radius:12px;overflow:hidden;margin:8px 0 6px;font-size:.93rem;font-variant-numeric:tabular-nums;max-width:100%}
+.ch-data th,.ch-data td{padding:8px 14px;text-align:center;border-bottom:1px solid var(--line)}
+.ch-data tr:last-child>*{border-bottom:0}
+.ch-data thead th{background:var(--surface-2);font-size:.8rem;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.ch-data tbody th{text-align:left;font-weight:700}
+.ch-data tbody tr:last-child>*{background:var(--surface-2);font-weight:700}
+.ch-wrap{overflow-x:auto}
+@media (max-width:560px){.ch-data th,.ch-data td{padding:7px 9px}.ch-data thead th{font-size:.72rem;letter-spacing:.02em}}
