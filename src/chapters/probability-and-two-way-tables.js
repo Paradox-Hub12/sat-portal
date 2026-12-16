@@ -5,7 +5,7 @@ const M = (s) => `<span class="ls-math">${s}</span>`;
 const TABLE = `<div class="ch-wrap"><table class="ch-data"><thead><tr><th scope="col"></th><th scope="col">Dog</th><th scope="col">Cat</th><th scope="col">No pet</th><th scope="col">Total</th></tr></thead>
 <tbody><tr><th scope="row">House</th><td>48</td><td>30</td><td>42</td><td>120</td></tr>
 <tr><th scope="row">Apartment</th><td>14</td><td>26</td><td>40</td><td>80</td></tr>
-<tr><th scope="row">Total</th><td>62</td><td>56</td><td>82</td><td>200</td></tr></tbody></table></div>`;
+<tr class="ch-total"><th scope="row">Total</th><td>62</td><td>56</td><td>82</td><td>200</td></tr></tbody></table></div>`;
 
 module.exports = {
   h1: "Probability and two-way tables",
