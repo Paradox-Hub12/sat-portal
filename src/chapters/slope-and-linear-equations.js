@@ -5,14 +5,15 @@ const M = (s) => `<span class="ls-math">${s}</span>`;
 module.exports = {
   h1: "Slope and linear equations",
   unit: "Math · Unit 1: Algebra · Chapter 3",
-  minutes: 13,
+  minutes: 17,
   lesson: "linear-functions",
   next: ["systems-of-equations", "Systems of equations and solution counts"],
-  intro: "Lines are the most common graph on SAT Math. This chapter covers slope, the three ways to write a line, how to move between them, and what slope and intercept mean in a real situation.",
+  intro: "Lines are the most common graph on SAT Math. This chapter starts with what makes a relationship linear, then covers slope, the three ways to write a line, how to build an equation from a table or a graph, what slope and intercept mean in a real situation, and how parallel and perpendicular lines are related.",
   inShort: [
     "Slope is rise over run: (y₂ − y₁) / (x₂ − x₁). It is the change in y for each 1 added to x.",
     "In y = mx + b, m is the slope and b is the y-intercept (the value when x = 0).",
-    "Parallel lines have equal slopes; perpendicular slopes are negative reciprocals, like 2 and −1/2."
+    "Parallel lines have equal slopes; perpendicular slopes are negative reciprocals, like 2 and −1/2.",
+    "From a table: the slope is the change in y over the change in x; the y-intercept is the y-value when x = 0."
   ],
   keys: [
     { big: "m = Δy / Δx", t: "Slope", d: "How much y changes for each step of 1 in x." },
@@ -21,11 +22,18 @@ module.exports = {
   ],
   sections: [
     {
+      id: "why", title: "What makes a relationship linear",
+      short: "A linear relationship changes by the same amount for every equal step. Its graph is a straight line.",
+      body: `<p>A taxi charges $3 to start and $2 for every mile. The cost goes 3, 5, 7, 9, … for 0, 1, 2, 3 miles. Each extra mile adds exactly $2, every time. That steady, constant rate of change is what makes a relationship <b>linear</b>, and it's why the graph is a straight line: every step to the right climbs the same amount.</p>
+<p>Two numbers describe the whole situation: the <b>rate</b> (2 dollars per mile) and the <b>starting value</b> (3 dollars at 0 miles). In the equation ${M("C = 2m + 3")}, those are the slope and the y-intercept. Nearly every SAT question about lines is really asking about one of those two numbers.</p>`
+    },
+    {
       id: "slope", title: "Slope",
       short: "Rise over run between any two points. Positive slopes go up to the right, negative slopes go down.",
       body: `<p>Between ${M("(1, 2)")} and ${M("(4, 11)")}, y rises 9 while x runs 3, so the slope is ${M("9 / 3 = 3")}. Subtract in the same order on top and bottom.</p>
 <ul><li>A horizontal line has slope 0. A vertical line has no defined slope.</li>
-<li>In a table, the slope is the change in y divided by the change in x between any two rows. If that ratio isn't the same everywhere, the table isn't linear.</li></ul>`
+<li>In a table, the slope is the change in y divided by the change in x between any two rows. If that ratio isn't the same everywhere, the table isn't linear.</li></ul>
+<p>The size of the slope tells you steepness. A slope of 5 is steeper than a slope of 1; a slope of ${M("−5")} is just as steep as 5 but goes down. A slope of ${M("1/4")} is gentle: up 1 for every 4 across.</p>`
     },
     {
       id: "forms", title: "Three ways to write a line",
@@ -66,6 +74,28 @@ module.exports = {
           ["Parallel means the same slope.", "Line k also has slope 2."],
           ["Use the point.", "(0, −3) is the y-intercept, so b = −3."],
           ["Answer.", `${M("y = 2x − 3")}.`]] }
+    },
+    {
+      id: "build", title: "Building an equation from a table or graph",
+      short: "Find the rate, then find the value at x = 0. Those two numbers are the whole equation.",
+      body: `<p><b>From a table.</b> Pick two rows and find the slope. Then use one row to find b. For the table x: 1, 4, 7 and y: 2, 11, 20, the slope is ${M("9/3 = 3")}, and ${M("2 = 3(1) + b")} gives ${M("b = −1")}, so ${M("y = 3x − 1")}. If the table includes ${M("x = 0")}, that row's y-value is b straight away.</p>
+<p><b>From a graph.</b> Read where the line crosses the y-axis for b. Then pick two points where the line crosses grid corners exactly, and count rise over run. Check the scale on each axis; one square may stand for 2 or 5 units.</p>
+<p><b>Function notation.</b> If ${M("f")} is linear, ${M("f(4) = 10")} just means the point ${M("(4, 10)")} is on the line. Two such facts give you two points, and from there the slope and the equation.</p>`
+    },
+    {
+      id: "sat", title: "How the SAT makes it harder",
+      short: "Standard form in disguise, slopes in context, and unknown constants in points.",
+      body: `<ul><li><b>Equations not in y = mx + b.</b> ${M("5x + 2y = 18")} has slope ${M("−5/2")}. Solve for y, or use ${M("−A/B")}.</li>
+<li><b>Interpretation.</b> "What does 2.5 represent?" The slope is always a change per one unit of x, with units like "dollars per month". The intercept is the value when x is 0.</li>
+<li><b>Unknown constants.</b> A line through ${M("(k, 5)")} and ${M("(4, k)")} with a given slope: set up the slope formula and solve for k.</li>
+<li><b>Parallel and perpendicular in standard form.</b> Convert both lines to slopes first.</li>
+<li><b>No solution or infinitely many.</b> Lines with the same slope and different intercepts never meet. That idea leads straight into the next chapter.</li></ul>`
+    },
+    {
+      id: "timing", title: "Timing and Desmos",
+      short: "Read slope and intercept by eye; use Desmos to check a line through given points.",
+      body: `<p>Most line questions take under a minute. Write the slope first, because nearly every follow-up step uses it.</p>
+<p>In Desmos, type the points, such as ${M("(−1, 4)")} and ${M("(3, −8)")}, then type a candidate equation and see whether the line passes through both. For data in a table, ${M("y₁ ~ mx₁ + b")} gives the slope and intercept directly.</p>`
     }
   ],
   check: [
@@ -80,7 +110,11 @@ module.exports = {
     { lvl: "Medium", stem: `A line has slope −2 and passes through ${M("(2, 7)")}. What is the x-coordinate of its x-intercept?`, num: 5.5,
       exp: "y − 7 = −2(x − 2) gives y = −2x + 11. Set y = 0: x = 5.5." },
     { lvl: "Hard", stem: `Line ℓ is perpendicular to ${M("y = (3/4)x + 2")} and passes through ${M("(6, 1)")}. What is the y-coordinate of the y-intercept of line ℓ?`, num: 9,
-      exp: "The perpendicular slope is −4/3. Then 1 = (−4/3)(6) + b = −8 + b, so b = 9." }
+      exp: "The perpendicular slope is −4/3. Then 1 = (−4/3)(6) + b = −8 + b, so b = 9." },
+    { lvl: "Medium", stem: "For a linear relationship, the table shows x-values of 2, 5 and 8 with y-values of 11, 20 and 29. Which equation fits the table?", choices: [`${M("y = 3x + 5")}`, `${M("y = 9x − 7")}`, `${M("y = 3x + 11")}`, `${M("y = (1/3)x + 5")}`], answer: 0,
+      why: ["Slope (20 − 11)/(5 − 2) = 3. Then 11 = 3(2) + b, so b = 5.", "This works for x = 2 but gives 38 at x = 5.", "11 is the y-value at x = 2, not at x = 0.", "The slope is upside down: run over rise."] },
+    { lvl: "Hard", stem: `A line with slope −2 passes through the points ${M("(k, 5)")} and ${M("(4, k)")}. What is the value of ${M("k")}?`, num: 3,
+      exp: "Slope = (k − 5)/(4 − k) = −2, so k − 5 = −8 + 2k and k = 3. Check: (3, 5) and (4, 3) have slope (3 − 5)/(4 − 3) = −2 ✓." }
   ],
-  takeaway: "Find slope as rise over run, rearrange to y = mx + b to read slope and intercept, and treat slope as a rate in context. Parallel lines share a slope; perpendicular slopes are negative reciprocals."
+  takeaway: "A linear relationship has a constant rate. Find slope as rise over run, rearrange to y = mx + b to read slope and intercept, build equations from tables and graphs by finding the rate and the value at x = 0, and treat slope as a rate in context. Parallel lines share a slope; perpendicular slopes are negative reciprocals."
 };

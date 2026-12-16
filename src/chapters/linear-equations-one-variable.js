@@ -139,6 +139,8 @@ module.exports = {
     }
   ],
   check: [
+    { lvl: "Easy", stem: `If ${M("7 − 3x = 22")}, what is the value of ${M("x")}?`, num: -5,
+      exp: "Subtract 7: −3x = 15. Divide by −3: x = −5. Check: 7 − 3(−5) = 7 + 15 = 22 ✓" },
     { lvl: "Easy", stem: `If ${M("5(x + 4) = 2x − 7")}, what is the value of ${M("x")}?`, choices: ["−9", "−11/3", "13/3", "9"], answer: 0,
       why: ["5x + 20 = 2x − 7. Subtract 2x: 3x + 20 = −7. Subtract 20: 3x = −27, so x = −9.", "This forgets to multiply the 4 by 5 (5x + 4 = 2x − 7).", "This adds 20 to −7 instead of subtracting it: 3x = 13.", "The steps are right but the sign is lost at the end. Check: 5(9 + 4) = 65, but 2(9) − 7 = 11."] },
     { lvl: "Medium", stem: `If ${M("(2x − 1)/3 = (x + 4)/2")}, what is the value of ${M("x")}?`, choices: ["14", "6", "5", "11/4"], answer: 0,
@@ -150,7 +152,9 @@ module.exports = {
     { lvl: "Hard", stem: `In the equation ${M("3(ax + 2) = 12x + 7")}, ${M("a")} is a constant. For what value of ${M("a")} does the equation have no solution?`, choices: ["4", "12", "−4", "1/4"], answer: 0,
       why: ["The left side is 3ax + 6. No solution needs the same x-coefficient (3a = 12, so a = 4) and different numbers (6 ≠ 7). Both hold.", "12 is the x-coefficient 3a, not a. Divide by 3.", "A negative a gives different x-coefficients, so exactly one solution.", "This divides 3 by 12 instead of 12 by 3."] },
     { lvl: "Hard", stem: "Internet provider A charges a one-time installation fee of $40 plus $15 per month. Provider B charges $23 per month with no installation fee. After how many months will the total amount paid to the two providers be the same?", num: 5,
-      exp: "Provider A after m months: 40 + 15m. Provider B: 23m. Set them equal: 40 + 15m = 23m, so 40 = 8m and m = 5. Check: 40 + 75 = 115 and 23 × 5 = 115 ✓" }
+      exp: "Provider A after m months: 40 + 15m. Provider B: 23m. Set them equal: 40 + 15m = 23m, so 40 = 8m and m = 5. Check: 40 + 75 = 115 and 23 × 5 = 115 ✓" },
+    { lvl: "Medium", stem: "The sum of three consecutive integers is 147. What is the largest of the three integers?", num: 50,
+      exp: "Call them n, n + 1 and n + 2. Then 3n + 3 = 147, so n = 48, and the integers are 48, 49 and 50. The largest is 50 (48 is the tempting wrong answer)." }
   ],
   takeaway: "Clean up each side, gather x-terms, then undo operations in reverse order, doing every move to both sides. Then reread the question: it may want an expression, a constant, or the number of solutions."
 };
