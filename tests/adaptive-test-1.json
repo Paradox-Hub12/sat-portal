@@ -1092,7 +1092,7 @@
      "type": "mc",
      "domain": "Expression of Ideas",
      "skill": "Rhetorical Synthesis",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "passage": "While researching a topic, a student has taken the following notes:\n• Hedy Lamarr was a film actor in the 1930s and 1940s.\n• During World War II, she and composer George Antheil designed a system called frequency hopping.\n• Frequency hopping allowed radio signals guiding torpedoes to switch rapidly among frequencies so enemies couldn’t jam them.\n• They received a patent in 1942.\n• Frequency hopping later became a key technique in wireless technologies such as Bluetooth.",
      "prompt": "The student wants to emphasize the lasting importance of Lamarr and Antheil’s invention. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
      "choices": {

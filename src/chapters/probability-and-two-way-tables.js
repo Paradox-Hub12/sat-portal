@@ -35,8 +35,8 @@ module.exports = {
 <p>That makes SAT probability a counting problem with one decision: <b>what is the total</b>? Most wrong answers come from dividing by the wrong total, not from counting the top wrong.</p>`
     },
     {
-      id: "basics", title: "The basic idea",
-      short: "Favorable over total. 0 means impossible, 1 means certain.",
+      id: "basics", title: "\"Not\" and chances from data",
+      short: "Use 1 minus when the unwanted outcomes are easier to count, and estimate chances from real counts.",
       body: `<p>A bag has 4 red, 5 blue and 3 green marbles, 12 in all. The chance of drawing blue is ${M("5/12")}. The chance of <b>not</b> blue is ${M("1 − 5/12 = 7/12")}, which is the same as counting the 7 red and green marbles. Using \"1 minus\" is often quicker when the thing you don't want is easier to count.</p>
 <p>Probabilities can also come from data. If 18 of the 60 days last spring had rain, the <b>relative frequency</b> of rain was ${M("18/60 = 0.3")}, and that is a reasonable estimate of the chance of rain on a similar spring day.</p>`
     },

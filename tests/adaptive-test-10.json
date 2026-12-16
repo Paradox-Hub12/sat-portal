@@ -121,7 +121,7 @@
       "A": "It explains why short samples were more likely to develop faults than complete cables.",
       "B": "It describes a change in practice that illustrates the historian’s claim about rare defects.",
       "C": "It presents evidence that pressure testing was abandoned after early failures.",
-      "D": "It identifies a manufacturing technique that made defective insulation less frequent."
+      "D": "It identifies a manufacturing technique that made defective insulation less frequent in long cables."
      },
      "answer": "B",
      "explanation": "Choice B is the best answer. Whole-length inspection addresses risks missed by sample testing. Choice D is incorrect. Testing detects defects; it does not describe manufacture. Choice C is incorrect. Inspection changed in scale, not necessarily in method. Choice A is incorrect. The preceding contrast indicates the reverse risk."
@@ -282,7 +282,7 @@
      "passage": "A researcher compares inscriptions on bronze objects from two workshops. Both workshops used the same short formula for identifying makers, but the shapes of several letters differ. Objects from the second workshop that were found near the first workshop use letter shapes associated with both sites. Chemical analysis indicates that the bronze in these objects came from the second workshop’s usual source. The researcher considers two explanations: craftspeople may have traveled between the workshops, or the second workshop may have copied finished objects from the first. The two explanations predict different patterns of tool use.",
      "prompt": "Which finding would most directly strengthen the traveling-craftsperson explanation over the possibility that a finished object was copied?",
      "choices": {
-      "A": "A damaged tool left matching marks on objects made at both workshops during the same period.",
+      "A": "A damaged tool left matching marks on objects from both workshops in the same period.",
       "B": "The second workshop produced more objects bearing inscriptions than the first workshop did.",
       "C": "The mixed letter shapes also occur on an object purchased by a collector many years later.",
       "D": "Objects from the two workshops bear the same formula but differ in their metal composition."

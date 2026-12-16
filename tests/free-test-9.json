@@ -165,7 +165,7 @@
      "choices": {
       "A": "Sandgrouse chicks gradually develop feathers that absorb more water as they grow.",
       "B": "Male sandgrouse locate watering sites by observing birds that carry water in their beaks.",
-      "C": "The sandgrouse's method of feeding its chicks reduces the need for specialized feathers.",
+      "C": "The sandgrouse's method of feeding its chicks reduces the need for specialized feathers on adults.",
       "D": "A specialized feature of sandgrouse feathers helps the birds transport water to their young."
      },
      "answer": "D",
@@ -491,7 +491,7 @@
      "choices": {
       "A": "Venn found that one ash layer contained coarse particles and was deposited roughly three centuries earlier than the other.",
       "B": "The two ash layers Venn studied on an island contained particles of noticeably different sizes and ages.",
-      "C": "After distinguishing the ash layers by mineral composition, Venn concluded that they came from different volcanic sources.",
+      "C": "After telling the layers apart by mineral composition, Venn concluded they came from different volcanoes.",
       "D": "Venn examined volcanic ash that had been deposited hundreds of years before she began her geological research."
      },
      "answer": "C",
@@ -640,7 +640,7 @@
      "passage": "Text 1\n A researcher investigating how people interpret scientific diagrams argues that a diagram's simplifications are often advantageous. Removing details that are not relevant to a particular relationship can allow a reader to recognize that relationship more quickly than in a photograph of the same system.\n\nText 2\n A researcher who studies the use of diagrams in advanced science courses notes that students sometimes mistake the omission of a feature for evidence that the feature is absent in the actual system. She recommends that instructors explain which features have been omitted and why, even when the omitted features have no direct bearing on the relationship under discussion.",
      "prompt": "On which point would both authors most likely agree?",
      "choices": {
-      "A": "A diagram may deliberately exclude features of a system that are unnecessary for representing a particular relationship.",
+      "A": "A diagram may deliberately leave out features that are not needed to show a particular relationship.",
       "B": "Readers generally interpret photographs of scientific systems more accurately than simplified diagrams of those systems.",
       "C": "The omission of physical details is primarily a problem for students taking advanced science courses.",
       "D": "Diagrams are most useful for instruction when their simplified relationships have already been explained in words."
@@ -694,7 +694,7 @@
      "passage": "At first I thought the letter had been written in haste, for the sentences ended abruptly and the margins widened toward the bottom of the sheet. But when I placed it beside the letters that had arrived in the preceding months, I saw that each had the same curious emptiness in its lower corner. My brother, who had written them, used to crowd the final lines of his letters against the paper's edges so that no space was wasted. I took up my pen to ask him about the change. Then I put it down again. In the widening blank I could imagine his careful effort to leave something unsaid, and I could not bring myself to demand that he fill it.",
      "prompt": "Which choice best describes the change in the narrator's interpretation of the letters?",
      "choices": {
-      "A": "The narrator comes to regard a recurring physical feature as a possible sign of deliberate restraint.",
+      "A": "The narrator comes to see a recurring physical feature as a possible sign of deliberate restraint.",
       "B": "The narrator realizes that an unusual writing habit reflects the brother's desire to save paper.",
       "C": "The narrator concludes that the brother expects a reply to a specific question he has raised.",
       "D": "The narrator becomes convinced that the brother lacks sufficient time to complete his correspondence."
@@ -769,7 +769,7 @@
      "prompt": "Which inference is most consistent with the historian's reasoning?",
      "choices": {
       "A": "The convention was likely devised for internal accounting before inspectors began requiring it in submitted statements.",
-      "B": "Comparing records from businesses of similar sizes could help determine whether document purpose accounts for the chronological difference.",
+      "B": "Comparing records from businesses of similar size could show whether document purpose explains the time difference.",
       "C": "Government inspectors probably required smaller businesses to use the convention earlier than larger businesses did.",
       "D": "The scarcity of records from large businesses makes it possible to establish when small businesses first adopted the convention."
      },
@@ -872,7 +872,7 @@
      "type": "mc",
      "domain": "Standard English Conventions",
      "skill": "Form, Structure, and Sense",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "passage": "Researchers analyzing the acoustic properties of a chamber built for a nineteenth-century musical instrument found that its interior surface had been shaped to redirect sound toward the performer. To establish whether the effect was intentional, they inspected the instrument maker's set of drawings along with records of alterations to the chamber. Each drawing in the set records the date of ______ last revision, and these dates show that some alterations were introduced after the maker had tested the instrument in performance, although the records do not explicitly describe the acoustic goals of the changes.",
      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
      "choices": {

@@ -240,7 +240,7 @@
      "domain": "Geometry and Trigonometry",
      "skill": "Right triangles and trigonometry",
      "prompt": "In a right triangle, angle C is acute, the hypotenuse has length 26, and sin C=5/13. What is the perimeter of the triangle?",
-     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Right triangle ABC, right angle B, AC=26, angle C=θ\" viewBox=\"0 0 460 265\" style=\"max-width:460px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit;font-size:14px;fill:currentColor\"><path d=\"M76 210 H375 L76 45 Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M76 190H96V210\" fill=\"none\" stroke=\"currentColor\"/><text x=\"237\" y=\"112\" text-anchor=\"middle\">26</text><text x=\"330\" y=\"199\">θ</text><text x=\"72\" y=\"35\">A</text><text x=\"63\" y=\"226\">B</text><text x=\"382\" y=\"215\">C</text></svg>",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Right triangle ABC, right angle B, AC=26, angle C=θ\" viewBox=\"0 0 460 265\" style=\"max-width:460px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit;font-size:14px;fill:currentColor\"><path d=\"M70 200 H382 L70 70 Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M70 180H90V200\" fill=\"none\" stroke=\"currentColor\"/><text x=\"240\" y=\"124\" text-anchor=\"middle\">26</text><text x=\"338\" y=\"192\">θ</text><text x=\"66\" y=\"60\">A</text><text x=\"57\" y=\"216\">B</text><text x=\"389\" y=\"205\">C</text></svg>",
      "choices": {
       "A": "60",
       "B": "36",

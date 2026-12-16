@@ -103,7 +103,7 @@
       "A": "It emphasizes the limitation of an image for assessing movement.",
       "B": "It explains why the photograph was difficult to obtain.",
       "C": "It suggests that Salma has damaged the pictured mechanism.",
-      "D": "It illustrates the brother's greater knowledge of watch repair."
+      "D": "It illustrates the brother's greater knowledge of how a watch is repaired."
      },
      "answer": "A",
      "explanation": "Choice A is the best answer. The static picture cannot reveal the motion on which Salma relies. Choice C is incorrect. A photograph has no moving mechanism to damage. Choice D is incorrect. He is not shown to have more practical knowledge. Choice B is incorrect. Nothing concerns obtaining it."
@@ -229,7 +229,7 @@
       "A": "Method M produced a higher reflectance than either method L or method N.",
       "B": "Method K produced a higher reflectance than method N.",
       "C": "Method L produced the same reflectance as method M.",
-      "D": "Method N produced the lowest reflectance of the four methods."
+      "D": "Method N produced the lowest reflectance of the four methods that were tested."
      },
      "answer": "A",
      "figure": "<svg role=\"img\" aria-label=\"Final reflectance (%); K: 40, L: 50, M: 80, N: 60\" viewBox=\"0 0 500 310\" style=\"max-width:460px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit;font-size:16px;fill:currentColor\"><text x=\"250\" y=\"17\" text-anchor=\"middle\" >Final reflectance (%)</text><line x1=\"85\" y1=\"230.0\" x2=\"465\" y2=\"230.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"234.0\" text-anchor=\"end\" >0</text><line x1=\"85\" y1=\"210.0\" x2=\"465\" y2=\"210.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"214.0\" text-anchor=\"end\" >10</text><line x1=\"85\" y1=\"190.0\" x2=\"465\" y2=\"190.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"194.0\" text-anchor=\"end\" >20</text><line x1=\"85\" y1=\"170.0\" x2=\"465\" y2=\"170.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"174.0\" text-anchor=\"end\" >30</text><line x1=\"85\" y1=\"150.0\" x2=\"465\" y2=\"150.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"154.0\" text-anchor=\"end\" >40</text><line x1=\"85\" y1=\"130.0\" x2=\"465\" y2=\"130.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"134.0\" text-anchor=\"end\" >50</text><line x1=\"85\" y1=\"110.0\" x2=\"465\" y2=\"110.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"114.0\" text-anchor=\"end\" >60</text><line x1=\"85\" y1=\"90.0\" x2=\"465\" y2=\"90.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"94.0\" text-anchor=\"end\" >70</text><line x1=\"85\" y1=\"70.0\" x2=\"465\" y2=\"70.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"74.0\" text-anchor=\"end\" >80</text><line x1=\"85\" y1=\"50.0\" x2=\"465\" y2=\"50.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"54.0\" text-anchor=\"end\" >90</text><line x1=\"85\" y1=\"30.0\" x2=\"465\" y2=\"30.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"34.0\" text-anchor=\"end\" >100</text><line x1=\"85\" y1=\"30\" x2=\"85\" y2=\"230\" stroke=\"currentColor\" /><line x1=\"85\" y1=\"230\" x2=\"465\" y2=\"230\" stroke=\"currentColor\" /><text x=\"132.5\" y=\"252\" text-anchor=\"middle\" >K</text><text x=\"227.5\" y=\"252\" text-anchor=\"middle\" >L</text><text x=\"322.5\" y=\"252\" text-anchor=\"middle\" >M</text><text x=\"417.5\" y=\"252\" text-anchor=\"middle\" >N</text><rect x=\"110.5\" y=\"150.0\" width=\"44\" height=\"80.0\" fill=\"currentColor\"/><rect x=\"205.5\" y=\"130.0\" width=\"44\" height=\"100.0\" fill=\"currentColor\"/><rect x=\"300.5\" y=\"70.0\" width=\"44\" height=\"160.0\" fill=\"currentColor\"/><rect x=\"395.5\" y=\"110.0\" width=\"44\" height=\"120.0\" fill=\"currentColor\"/></svg>",
@@ -774,7 +774,7 @@
      "type": "mc",
      "domain": "Information and Ideas",
      "skill": "Inferences",
-     "difficulty": "hard",
+     "difficulty": "easy",
      "passage": "A bakery sells small loaves and large loaves made from the same dough. The baker notices that small loaves darken sooner than large loaves when they are baked together. To prevent the small loaves from becoming too dark, she removes them earlier, leaving the large loaves in the oven for longer.",
      "prompt": "Which statement is most strongly supported?",
      "choices": {
@@ -972,7 +972,7 @@
      "type": "mc",
      "domain": "Expression of Ideas",
      "skill": "Transitions",
-     "difficulty": "hard",
+     "difficulty": "medium",
      "passage": "A workshop tested a new method for making a lightweight handle. The method reduced the weight of the handle without reducing its strength during a short test. ______ the workshop planned further testing because it did not yet know how the handle would perform after months of repeated use.",
      "prompt": "Which choice completes the text with the most logical transition?",
      "choices": {
@@ -990,7 +990,7 @@
      "type": "mc",
      "domain": "Expression of Ideas",
      "skill": "Rhetorical Synthesis",
-     "difficulty": "hard",
+     "difficulty": "easy",
      "passage": "While researching a topic, a student has taken these notes:\n• A model bridge was tested with supports at two positions.\n• With supports near the ends, the bridge bent 6 mm.\n• With supports nearer the center, it bent 3 mm.\n• The load was unchanged.\nThe student wants to explain the effect of support position while noting the controlled load.",
      "prompt": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
      "choices": {
@@ -1166,7 +1166,7 @@
      "choices": {
       "A": "The gallery arranged by sound production was more successful at communicating chronology.",
       "B": "Visitors to the chronological gallery understood principles of sound production more accurately.",
-      "C": "Different arrangements of the instruments helped visitors recognize different kinds of relationships.",
+      "C": "Each way of grouping the instruments made certain connections easier for visitors to notice.",
       "D": "The museum found that visitors preferred replicas to original historical instruments."
      },
      "answer": "C",
@@ -1185,7 +1185,7 @@
       "A": "The unit appears frequently in contracts for buildings that required large quantities of timber.",
       "B": "Commercial records in the three towns rarely use the unusual unit, even for valuable goods.",
       "C": "The oldest surviving contract in each town uses a unit that later became less frequent.",
-      "D": "Contracts prepared by connected surveyors use the unit, including contracts involving stone rather than timber."
+      "D": "Contracts drawn up by connected surveyors use the unit even for stone buildings."
      },
      "answer": "D",
      "explanation": "Choice D is the best answer. Use follows the surveyor network even where the proposed timber-specific advantage is absent. Choice C is incorrect. This gives no evidence about surveyor connections. Choice A is incorrect. This is compatible with the timber-convenience explanation. Choice B is incorrect. This distinguishes commercial from building records, not network from convenience."
@@ -1275,7 +1275,7 @@
      "prompt": "What conclusion is most strongly supported by the later interviews?",
      "choices": {
       "A": "The two communities differ in kinship emphasis regardless of the audiences present.",
-      "B": "The initial difference in narrative structure may partly reflect differences in audience familiarity.",
+      "B": "The initial difference may partly reflect how familiar the listeners were with the characters.",
       "C": "The second community's storytellers include family descriptions primarily to shorten narratives.",
       "D": "The first community's storytellers learned their narrative sequence from the second community."
      },

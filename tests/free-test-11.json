@@ -184,7 +184,7 @@
       "A": "Preserving marked copies helps libraries reconstruct missing portions of the printed text.",
       "B": "Researchers can establish the identity of a reader by examining the reader's annotations.",
       "C": "Annotations can make a book especially useful for investigating historical reading practices.",
-      "D": "A clean copy provides a more complete record of how a book circulated among readers."
+      "D": "A clean copy provides a more complete record of how a book circulated among its many different readers."
      },
      "answer": "C",
      "explanation": "Choice C is the best answer. The passage explains why marked copies provide distinctive evidence. Choice D is incorrect. The text emphasizes the value of markings. Choice B is incorrect. Identification is not claimed. Choice A is incorrect. The annotations may obscure text; reconstruction is not discussed."
@@ -218,10 +218,10 @@
      "passage": "A test facility compared two types of insulation by measuring the temperature of a container's exterior at successive times after hot water was added. Each container began at the same exterior temperature. The hotter exterior would indicate greater heat transfer through the insulation under these test conditions. The staff wanted to identify whether the temperature difference between the two exteriors became more pronounced as the trial progressed.",
      "prompt": "Which choice best uses the graph to describe the results?",
      "choices": {
-      "A": "The temperature difference between the two exteriors increased over the measured interval.",
+      "A": "The gap between the exterior temperatures was greater at the end than at the start.",
       "B": "The temperatures of both types declined over the measured interval.",
       "C": "The largest temperature difference occurred at the initial measurement.",
-      "D": "The exterior of type B was warmer than type A at the final measurement."
+      "D": "The exterior of type B was warmer than the exterior of type A at the final measurement."
      },
      "answer": "A",
      "figure": "<svg role=\"img\" aria-label=\"Exterior temperature (°C); 0 min, 5 min, 10 min, 15 min. A: 20, 30, 40, 45. B: 20, 25, 25, 30. \" viewBox=\"0 0 500 310\" style=\"max-width:460px;width:100%;display:block;margin:auto;color:inherit;font-family:inherit;font-size:16px;fill:currentColor\"><text x=\"250\" y=\"17\" text-anchor=\"middle\" >Exterior temperature (°C)</text><line x1=\"85\" y1=\"230.0\" x2=\"465\" y2=\"230.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"234.0\" text-anchor=\"end\" >0</text><line x1=\"85\" y1=\"190.0\" x2=\"465\" y2=\"190.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"194.0\" text-anchor=\"end\" >10</text><line x1=\"85\" y1=\"150.0\" x2=\"465\" y2=\"150.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"154.0\" text-anchor=\"end\" >20</text><line x1=\"85\" y1=\"110.0\" x2=\"465\" y2=\"110.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"114.0\" text-anchor=\"end\" >30</text><line x1=\"85\" y1=\"70.0\" x2=\"465\" y2=\"70.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"74.0\" text-anchor=\"end\" >40</text><line x1=\"85\" y1=\"30.0\" x2=\"465\" y2=\"30.0\" stroke=\"currentColor\" stroke-opacity=\".18\" /><text x=\"75\" y=\"34.0\" text-anchor=\"end\" >50</text><line x1=\"85\" y1=\"30\" x2=\"85\" y2=\"230\" stroke=\"currentColor\" /><line x1=\"85\" y1=\"230\" x2=\"465\" y2=\"230\" stroke=\"currentColor\" /><text x=\"103.0\" y=\"252\" text-anchor=\"middle\" >0 min</text><text x=\"217.66666666666669\" y=\"252\" text-anchor=\"middle\" >5 min</text><text x=\"332.33333333333337\" y=\"252\" text-anchor=\"middle\" >10 min</text><text x=\"447.0\" y=\"252\" text-anchor=\"middle\" >15 min</text><polyline points=\"103.0,150.0 217.66666666666669,110.0 332.33333333333337,70.0 447.0,50.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" /><circle cx=\"103.0\" cy=\"150.0\" r=\"4\" fill=\"currentColor\" /><circle cx=\"217.66666666666669\" cy=\"110.0\" r=\"4\" fill=\"currentColor\" /><circle cx=\"332.33333333333337\" cy=\"70.0\" r=\"4\" fill=\"currentColor\" /><circle cx=\"447.0\" cy=\"50.0\" r=\"4\" fill=\"currentColor\" /><line x1=\"90\" y1=\"277\" x2=\"115\" y2=\"277\" stroke=\"currentColor\" stroke-width=\"3\"/><text x=\"122\" y=\"281\" text-anchor=\"start\" >A</text><polyline points=\"103.0,150.0 217.66666666666669,130.0 332.33333333333337,130.0 447.0,110.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-dasharray=\"6 3\"/><rect x=\"99.5\" y=\"146.5\" width=\"7\" height=\"7\" fill=\"currentColor\"/><rect x=\"214.16666666666669\" y=\"126.5\" width=\"7\" height=\"7\" fill=\"currentColor\"/><rect x=\"328.83333333333337\" y=\"126.5\" width=\"7\" height=\"7\" fill=\"currentColor\"/><rect x=\"443.5\" y=\"106.5\" width=\"7\" height=\"7\" fill=\"currentColor\"/><line x1=\"280\" y1=\"277\" x2=\"305\" y2=\"277\" stroke=\"currentColor\" stroke-width=\"3\" stroke-dasharray=\"6 3\"/><text x=\"312\" y=\"281\" text-anchor=\"start\" >B</text></svg>",
@@ -255,10 +255,10 @@
      "passage": "A researcher compared paintings made on untreated linen with paintings made on linen coated with a thin preparatory layer. After aging both groups, she found that cracking was more extensive in the untreated group. However, when the untreated linen was stretched less tightly before painting, cracking decreased substantially. Both groups of paintings had received the same paint from a single prepared batch. The researcher therefore cautioned against attributing the original difference entirely to the chemical properties of the preparatory layer.",
      "prompt": "Which choice most logically completes the implied conclusion?",
      "choices": {
-      "A": "Mechanical tension in the linen may contribute to the cracking difference between the two groups.",
+      "A": "Tension in the linen may help explain the cracking difference between the two groups.",
       "B": "The preparatory layer probably prevented the linen from absorbing paint during application.",
       "C": "The untreated paintings would have cracked less if their paint had contained a different pigment.",
-      "D": "Cracking reveals the composition of the coating."
+      "D": "Cracking patterns reveal the chemical composition of the preparatory coating on each painting."
      },
      "answer": "A",
      "explanation": "Choice A is the best answer. Reducing tension changes cracking without changing the coating. Choice B is incorrect. Absorption was not measured. Choice C is incorrect. Pigment was not varied. Choice D is incorrect. The results do not establish composition identification."
@@ -491,7 +491,7 @@
      "choices": {
       "A": "Team B used chemical analysis, which requires instruments not needed for grouping by color.",
       "B": "Grouping by chemical composition can distinguish pigments that look alike but differ chemically.",
-      "C": "Both teams recorded the dimensions of the fragments.",
+      "C": "Both teams recorded the dimensions of every fragment, so their catalogs can be compared with each other.",
       "D": "Team A sorted fragments according to their appearance rather than their dimensions."
      },
      "answer": "B",
