@@ -526,8 +526,10 @@ function viewHome(){
   setNav("home");
   const hist=histList(), h=hist[hist.length-1];
   const C=326.7;
-  const dash = h ? `<div class="dash" aria-label="Your progress">
-      <div class="hd"><span>Your progress</span><span class="tag">Latest test</span></div>
+  let nm=""; try{ if(localStorage.getItem("mrp-acct")==="1") nm=localStorage.getItem("mrp-name")||""; }catch(e){}
+  const who = nm ? `${esc(nm)}'s progress` : "Your progress";
+  const dash = h ? `<div class="dash" aria-label="${who}">
+      <div class="hd"><span>${who}</span><span class="tag">Latest test</span></div>
       <div class="score">
         <div class="ring"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="52" fill="none" stroke="var(--course-tint)" stroke-width="12"/><circle cx="60" cy="60" r="52" fill="none" stroke="var(--course-accent)" stroke-width="12" stroke-linecap="round" stroke-dasharray="${C}" stroke-dashoffset="${(C*(1-(h.total-400)/1200)).toFixed(1)}"/></svg><div class="v">${h.total}<small>Estimated score</small></div></div>
         <div class="dsecs">
@@ -538,8 +540,8 @@ function viewHome(){
       <a class="next" href="${PATH.results}"><span class="ic">${ICON.arrow}</span><span><b>See your score report</b><br><span class="s">Your lowest areas and skills</span></span></a>
       <a class="next" href="${PATH.plan}"><span class="ic">${ICON.book}</span><span><b>Open your study plan</b><br><span class="s">${streak()>1?`${streak()}-day study streak · `:""}What to study next</span></span></a>
     </div>`
-  : `<div class="dash" aria-label="Your progress">
-      <div class="hd"><span>Your progress</span></div>
+  : `<div class="dash" aria-label="${who}">
+      <div class="hd"><span>${who}</span></div>
       <div class="score">
         <div class="ring"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="52" fill="none" stroke="var(--course-tint)" stroke-width="12"/></svg><div class="v">—<small>No score yet</small></div></div>
         <p class="note" style="flex:1;min-width:160px">Take a practice test and your estimated score, section scores and weakest areas show up here.</p>
@@ -549,7 +551,7 @@ function viewHome(){
   app.innerHTML = `<div class="stack" style="gap:48px">
   <section class="h-hero">
     <div>
-      <span class="eyebrow">Free SAT course</span>
+      <span class="eyebrow">${nm?`Welcome back, ${esc(nm)}`:"Free SAT course"}</span>
       <h1>Prepare for the SAT, <em>one step at a time.</em></h1>
       <p class="lead">Lessons that explain every skill on the digital SAT simply, practice questions with feedback, and full-length practice tests with a score report.</p>
       <div class="h-cta"><a class="btn" href="${PATH.intro}">Start here</a><a class="btn ghost" href="${PATH.test}">Take a practice test</a></div>
