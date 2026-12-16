@@ -64,15 +64,15 @@ module.exports = {
     }
   ],
   check: [
-    { lvl: "Easy", stem: `Which expression is equivalent to ${M("(4x² − 3x + 2) − (x² + 5x − 6)")}?`, choices: [`${M("3x² − 8x + 8")}`, `${M("3x² + 2x − 4")}`, `${M("3x² − 8x − 4")}`, `${M("5x² + 2x − 4")}`], answer: 0,
-      why: ["Flip every sign in the second polynomial: 4x² − x² − 3x − 5x + 2 + 6.", "This subtracts only the x² term and adds the rest.", "This doesn't flip the sign of −6.", "This adds the polynomials instead of subtracting."] },
+    { lvl: "Easy", stem: `Which expression is equivalent to ${M("(5x² − 2x + 7) − (2x² + 4x − 3)")}?`, choices: [`${M("3x² − 6x + 10")}`, `${M("3x² + 2x + 4")}`, `${M("3x² − 6x + 4")}`, `${M("7x² + 2x + 4")}`], answer: 0,
+      why: ["Flip every sign in the second polynomial: 5x² − 2x² − 2x − 4x + 7 + 3.", "This subtracts only the x² term and adds the rest.", "This doesn't flip the sign of −3.", "This adds the polynomials instead of subtracting."] },
     { lvl: "Easy", stem: `When ${M("(2x + 3)(x − 7)")} is written as ${M("ax² + bx + c")}, what is the value of b?`, num: -11,
       exp: "2x · (−7) = −14x and 3 · x = 3x, so b = −14 + 3 = −11. (The full product is 2x² − 11x − 21.)" },
     { lvl: "Medium", stem: `Which expression is equivalent to ${M("(5x − 3)²")}?`, choices: [`${M("25x² − 30x + 9")}`, `${M("25x² + 9")}`, `${M("25x² − 15x + 9")}`, `${M("10x² − 30x + 9")}`], answer: 0,
       why: ["(5x)² − 2(5x)(3) + 3² = 25x² − 30x + 9.", "This squares each term and loses the middle term.", "The middle term is 2 · 5x · 3 = 30x.", "(5x)² is 25x², not 10x²."] },
-    { lvl: "Medium", stem: `Which expression is equivalent to ${M("(6x³ − 9x² + 12x) / (3x)")}, for ${M("x ≠ 0")}?`, choices: [`${M("2x² − 3x + 4")}`, `${M("2x³ − 3x² + 4x")}`, `${M("2x² − 9x + 12")}`, `${M("3x² − 6x + 9")}`], answer: 0,
-      why: ["Divide each term by 3x: 2x², −3x, 4.", "This divides the coefficients but not the x's.", "This divides only the first term.", "This subtracts 3 instead of dividing by 3x."] },
-    { lvl: "Hard", stem: `If ${M("(x + a)(x + 6) = x² + 2x − 24")} for all values of ${M("x")}, what is the value of ${M("a")}?`, num: -4,
+    { lvl: "Medium", stem: `Which expression is equivalent to ${M("(8x³ + 12x² − 4x) / (4x)")}, for ${M("x ≠ 0")}?`, choices: [`${M("2x² + 3x − 1")}`, `${M("2x³ + 3x² − x")}`, `${M("2x² + 12x − 4")}`, `${M("8x² + 12x − 4")}`], answer: 0,
+      why: ["Divide each term by 4x: 2x², 3x, −1.", "This divides the coefficients but not the x's.", "This divides only the first term.", "This divides by x but not by 4."] },
+    { lvl: "Medium", stem: `If ${M("(x + a)(x + 6) = x² + 2x − 24")} for all values of ${M("x")}, what is the value of ${M("a")}?`, num: -4,
       exp: "The x-coefficient is a + 6 = 2, so a = −4. Check the constant: 6(−4) = −24 ✓." },
     { lvl: "Hard", stem: `If ${M("(ax + 3)(2x − b) = 6x² − 9x − 15")} for all values of ${M("x")}, where ${M("a")} and ${M("b")} are constants, what is the value of ${M("a + b")}?`, num: 8,
       exp: "x² terms: 2a = 6, so a = 3. Constants: −3b = −15, so b = 5. Check x-terms: −ab + 6 = −15 + 6 = −9 ✓. a + b = 8." }

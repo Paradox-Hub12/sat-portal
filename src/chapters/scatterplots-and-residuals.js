@@ -23,7 +23,7 @@ module.exports = {
     {
       id: "read", title: "Reading a scatterplot",
       short: "Look for direction, form and strength, and spot any point far from the rest.",
-      body: `<p>If the points rise from left to right, the association is <b>positive</b>; if they fall, it is <b>negative</b>. If they hug a straight line, the association is <b>strong and linear</b>; if they form a loose cloud, it is weak. A curve that bends upward faster and faster suggests an exponential pattern.</p>
+      body: `<p>If the points rise from left to right, the association is <b>positive</b>; if they fall, it is <b>negative</b>. If they hug a straight line, the association is <b>strong and linear</b>; if they form a loose cloud, it is weak. A curve that bends upward faster and faster suggests a nonlinear (often exponential) pattern.</p>
 <p>Association is not cause. Two things can rise together because a third thing drives both.</p>`
     },
     {
@@ -70,12 +70,12 @@ module.exports = {
       why: ["Falling to the right is negative, and points close to a line make it strong.", "Positive would rise to the right.", "The points lie close to the line, so it is strong.", "There is a clear pattern."] },
     { lvl: "Medium", stem: "A line of fit is y = 1.5x + 4. One data point is (10, 21). What is the residual for this point?", num: 2,
       exp: "Predicted: 1.5(10) + 4 = 19. Residual: 21 − 19 = 2." },
-    { lvl: "Medium", stem: "A model for a town's monthly water use y (thousand gallons) based on average temperature x (°F) is y = 12.5x − 300. What does 12.5 mean?", choices: ["For each 1°F increase, predicted monthly water use increases by about 12.5 thousand gallons.", "Monthly water use is 12.5 thousand gallons when the temperature is 0°F.", "Each degree causes exactly 12.5 thousand more gallons to be used.", "The temperature rises 12.5°F for every thousand gallons used."], answer: 0,
+    { lvl: "Medium", stem: "A model for a town's monthly water use y (thousand gallons) based on average temperature x (°F) is y = 12.5x − 300. What does 12.5 mean?", choices: ["For each 1°F increase, predicted monthly water use increases by about 12.5 thousand gallons.", "When the average temperature is 0°F, the predicted monthly water use is about 12.5 thousand gallons.", "Each degree causes exactly 12.5 thousand more gallons to be used.", "For each 1,000-gallon increase in monthly water use, the predicted average temperature increases by about 12.5°F."], answer: 0,
       why: ["The slope is the predicted change in y per 1-unit change in x.", "That would be the y-intercept, which here is −300.", "A model predicts; it doesn't say every month changes exactly that much.", "That swaps the two variables."] },
     { lvl: "Medium", stem: "A data point lies below the line of fit. Which must be true about its residual?", choices: ["It is negative.", "It is positive.", "It is zero.", "It is larger than the slope."], answer: 0,
       why: ["Below the line means actual is less than predicted, so actual − predicted < 0.", "Positive residuals belong to points above the line.", "Only points on the line have a residual of 0.", "The residual and the slope aren't compared this way."] },
-    { lvl: "Hard", stem: "For x = 0, 1, 2, 3, 4, the values of y are 3, 6, 12, 24, 48. Which equation fits the data exactly?", choices: ["y = 3(2)ˣ", "y = 3x + 3", "y = 2(3)ˣ", "y = 6x"], answer: 0,
-      why: ["It starts at 3 and doubles each step.", "That gives 3, 6, 9, ...; the differences here are not equal.", "That starts at 2, not 3.", "That gives 0 at x = 0."] }
+    { lvl: "Hard", stem: "For x = 0, 1, 2, 3, 4, the values of y are 64, 96, 144, 216, 324. Which equation fits the data exactly?", choices: ["y = 64(1.5)ˣ", "y = 32x + 64", "y = 64(0.5)ˣ", "y = 96(1.5)ˣ"], answer: 0,
+      why: ["It is 64 at x = 0, and each value is 1.5 times the one before: 96/64 = 144/96 = 1.5.", "That gives 64, 96, 128, ...; the differences here are 32, 48, 72, 108, not equal.", "A factor of 0.5 halves each value. Each value here is 50% more than the one before, so the factor is 1 + 0.5 = 1.5.", "That gives 96 at x = 0, but y is 64 there; 96 is the value at x = 1."] }
   ],
   takeaway: "Describe a scatterplot by direction, form and strength. Use the line of fit to predict, read its slope as a predicted rate, and find residuals as actual minus predicted. Equal differences mean linear; equal ratios mean exponential."
 };

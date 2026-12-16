@@ -76,8 +76,8 @@ module.exports = {
       exp: "−2² = −4 (the square happens first) and (−2)² = 4, so the sum is 0." },
     { lvl: "Medium", stem: `If ${M("x = −3")}, what is the value of ${M("2x² − x")}?`, choices: ["21", "39", "−15", "15"], answer: 0,
       why: ["2(−3)² − (−3) = 2(9) + 3 = 21.", "This squares 2x instead of only x: (−6)² + 3.", "This makes (−3)² negative: 2(−9) + 3.", "This forgets that subtracting −3 adds 3: 18 − 3."] },
-    { lvl: "Medium", stem: `What is the value of ${M("(12 + 3 × 4) / (2³ − 2)")}?`, num: 4,
-      exp: "Top: 12 + 12 = 24. Bottom: 8 − 2 = 6. 24 ÷ 6 = 4." },
+    { lvl: "Medium", stem: `What is the value of ${M("(18 − 2 × 3) / (3² − 5)")}?`, num: 3,
+      exp: "The fraction bar groups the top and the bottom. Top: 2 × 3 = 6 first, then 18 − 6 = 12. Bottom: 3² = 9 first, then 9 − 5 = 4. 12 ÷ 4 = 3." },
     { lvl: "Hard", stem: `If ${M("a = 4")} and ${M("b = −2")}, what is the value of ${M("(a − 3b)² ÷ (a + b)")}?`, choices: ["50", "2", "5", "200"], answer: 0,
       why: ["a − 3b = 4 − 3(−2) = 10, so 10² = 100. a + b = 2. 100 ÷ 2 = 50.", "This uses 4 − 6 = −2 for a − 3b, losing the sign: (−2)² ÷ 2.", "This forgets to square: 10 ÷ 2.", "This multiplies by (a + b) instead of dividing."] }
   ],

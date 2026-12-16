@@ -50,7 +50,7 @@ module.exports = {
       ["Use it.", "425 miles ÷ 25 miles per gallon = 17 gallons."],
       ["Or set up a proportion.", M("150/6 = 425/g") + ", so 150g = 2,550 and g = 17. Miles on top both times."],
       ["The car uses 17 gallons.", "Check: 17 × 25 = 425 ✓", "reveal"],
-      ["Why the traps fail.", "70.8 is 425 ÷ 6, which mixes trips. 25 is the miles per gallon, not gallons. 2.1 flips the proportion (6 × 150 ÷ 425).", "eliminate"]] },
+      ["Why the traps fail.", "70.8 is 425 ÷ 6, which mixes trips. 25 is the miles per gallon, not gallons. 2.1 pairs the numbers wrongly (150/g = 425/6, so g = 6 × 150 ÷ 425).", "eliminate"]] },
   yourTurnIntro: "Your turn.",
   yourTurn: [
     { type: "fill", stem: "A printer prints 42 pages in 3 minutes.",
@@ -63,7 +63,7 @@ module.exports = {
   ],
   checks: [
     { stem: "A train travels at 72 kilometers per hour. What is its speed in meters per second?", choices: ["20", "259.2", "1.2", "72,000"], answer: 0,
-      why: ["72 × 1,000 ÷ 3,600 = 20 m/s.", "This multiplies by 3.6 instead of dividing.", "This divides by 60, treating an hour as 60 seconds.", "That's meters per hour; you still need to divide by 3,600."] },
+      why: ["72 × 1,000 ÷ 3,600 = 20 m/s.", "This multiplies by 3.6 instead of dividing.", "This divides 72 by 60, which gives kilometers per minute. It skips converting km to m and uses minutes instead of seconds.", "That's meters per hour; you still need to divide by 3,600."] },
     { stem: "Lena reads 45 pages in 1.5 hours. At this rate, how many pages will she read in 4 hours?", choices: ["120", "67.5", "180", "30"], answer: 0,
       why: ["45 ÷ 1.5 = 30 pages per hour, and 30 × 4 = 120.", "This multiplies 45 by 1.5 instead of finding the hourly rate.", "This multiplies 45 by 4, as if she read 45 pages each hour.", "30 is the pages per hour, not the answer."] },
     { stem: "On a map, 2 centimeters represent 15 kilometers. Two towns are 7 centimeters apart on the map. How far apart are they in kilometers?", choices: ["52.5", "105", "20", "3.5"], answer: 0,
@@ -73,7 +73,7 @@ module.exports = {
     { skill: "Unit rate", lvl: "Easy", stem: "Five notebooks cost $8.75. At the same price per notebook, what is the cost, in dollars, of one notebook?", answer: 1.75, exp: "8.75 ÷ 5 = 1.75." },
     { skill: "Ratio", lvl: "Easy", stem: "A bag has red and blue marbles in a ratio of 3 : 7. There are 50 marbles. How many are red?", choices: ["15", "35", "30", "10"], answer: 0, exp: "Each group of 10 has 3 red. 50 ÷ 10 = 5 groups, so 5 × 3 = 15 red. (35 is the number of blue.)" },
     { skill: "Conversion", lvl: "Easy", stem: "One inch is 2.54 centimeters. About how many inches are in 30 centimeters?", choices: ["11.8", "76.2", "27.5", "32.5"], answer: 0, exp: "30 cm × (1 in / 2.54 cm) ≈ 11.8 inches. Inches are bigger, so the number should be smaller." },
-    { skill: "Scale", lvl: "Medium", stem: "On a map, 1 centimeter represents 4 kilometers. Two lakes are 6.5 centimeters apart on the map. How many kilometers apart are they?", answer: 26, exp: "6.5 × 4 = 26 km." },
+    { skill: "Scale", lvl: "Easy", stem: "On a map, 1 centimeter represents 4 kilometers. Two lakes are 6.5 centimeters apart on the map. How many kilometers apart are they?", answer: 26, exp: "6.5 × 4 = 26 km." },
     { skill: "Proportion", lvl: "Medium", stem: "A pump fills a 600-gallon tank in 40 minutes. At the same rate, how many minutes will it take to fill a 900-gallon tank?", choices: ["60", "22.5", "26.7", "1.5"], answer: 0, exp: "Rate: 600 ÷ 40 = 15 gallons per minute. 900 ÷ 15 = 60 minutes." },
     { skill: "Rate", lvl: "Medium", stem: "A bus travels at an average speed of 48 miles per hour for 3 hours and 15 minutes. How many miles does it travel?", choices: ["156", "151.2", "144", "195"], answer: 0, exp: "15 minutes is 0.25 hour, so 3.25 × 48 = 156. (151.2 treats 3 h 15 min as 3.15 hours.)" },
     { skill: "Density", lvl: "Medium", stem: "A block of metal has a mass of 270 grams and a volume of 100 cubic centimeters. What is the mass, in grams, of a block of the same metal with a volume of 40 cubic centimeters?", answer: 108, exp: "Density = 270 ÷ 100 = 2.7 g per cm³. 2.7 × 40 = 108 grams." },

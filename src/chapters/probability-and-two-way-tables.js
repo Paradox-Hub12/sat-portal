@@ -59,18 +59,18 @@ module.exports = {
     }
   ],
   check: [
-    { lvl: "Easy", stem: "Using the pet table, what is the probability that a person chosen at random from all 200 has a cat?", choices: ["7/25", "13/40", "13/28", "3/10"], answer: 0,
-      why: ["56 out of 200 = 7/25.", "That's cat given apartment, 26/80.", "That's apartment given cat, 26/56.", "That's 60/200, not a total in the table."] },
+    { lvl: "Easy", stem: "Using the pet table, what is the probability that a person chosen at random from all 200 has no pet?", choices: ["41/100", "7/20", "1/2", "59/100"], answer: 0,
+      why: ["82 out of 200 = 41/100.", "That's no pet given house, 42/120.", "That's no pet given apartment, 40/80.", "That's 118/200, the people who do have a pet."] },
     { lvl: "Easy", stem: "A coin is flipped and a fair six-sided die is rolled. What is the probability of heads and a 6?", choices: ["1/12", "1/8", "2/3", "1/6"], answer: 0,
       why: ["Independent events: 1/2 × 1/6 = 1/12.", "That would add the denominators.", "That adds the chances instead of multiplying.", "That's only the die."] },
-    { lvl: "Medium", stem: "Using the pet table, a person who lives in a house is chosen at random. What is the probability that this person has no pet?", choices: ["7/20", "21/100", "21/41", "1/2"], answer: 0,
-      why: ["42 of the 120 house residents: 42/120 = 7/20.", "That's 42/200, which uses the grand total.", "That's 42/82, which is house given no pet.", "That's 40/80 for apartments."] },
+    { lvl: "Medium", stem: "Using the pet table, a person with no pet is chosen at random. What is the probability that this person lives in an apartment?", choices: ["20/41", "1/2", "1/5", "21/41"], answer: 0,
+      why: ["40 of the 82 people with no pet: 40/82 = 20/41.", "That's 40/80, no pet given apartment.", "That's 40/200, which uses the grand total.", "That's 42/82, house given no pet."] },
     { lvl: "Medium", stem: "Using the pet table, a dog owner is chosen at random. What is the probability that this person lives in an apartment?", choices: ["7/31", "7/40", "7/100", "24/31"], answer: 0,
       why: ["14 of the 62 dog owners: 14/62 = 7/31.", "That's 14/80, dog given apartment.", "That's 14/200, the grand total.", "That's house given dog, 48/62."] },
     { lvl: "Medium", stem: "A spinner has 10 equal sections numbered 1 to 10. What is the probability of spinning a number that is greater than 6 or odd?", choices: ["7/10", "9/10", "1/2", "2/5"], answer: 0,
       why: ["Greater than 6: 7, 8, 9, 10. Odd: 1, 3, 5, 7, 9. Together: 1, 3, 5, 7, 8, 9, 10, which is 7 numbers.", "That counts 7 and 9 twice.", "That's only the odd numbers.", "That's only greater than 6."] },
-    { lvl: "Hard", stem: "Using the pet table, a person who owns a dog or a cat is chosen at random. What is the probability that this person lives in a house?", choices: ["39/59", "39/100", "39/41", "3/5"], answer: 0,
-      why: ["78 house residents among 118 pet owners: 78/118 = 39/59.", "That divides by 200.", "That divides by 82, the no-pet total.", "That's 120/200, all house residents."] }
+    { lvl: "Hard", stem: "Using the pet table, a person who lives in an apartment or has no pet (or both) is chosen at random. What is the probability that this person has a cat?", choices: ["13/61", "13/40", "13/81", "28/61"], answer: 0,
+      why: ["The group is 80 + 82 − 40 = 122 people. Only the 26 apartment cat owners are in it, so 26/122 = 13/61.", "That's 26/80, cat given apartment; it leaves out the 42 house residents with no pet.", "That's 26/162: it adds 80 and 82 without taking away the 40 counted twice.", "That's 56/122: it counts all cat owners, but the 30 in houses aren't in the group."] }
   ],
   takeaway: "Probability is part over whole. In a two-way table, the words \"given\" or \"of those\" tell you which row or column is the whole. Multiply for independent \"and\", and subtract the overlap for \"or\"."
 };

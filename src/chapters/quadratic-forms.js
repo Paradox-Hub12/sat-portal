@@ -46,8 +46,8 @@ module.exports = {
           { name: "From factored", steps: [
             ["3(x + 1)(x − 5)", "The zeros are −1 and 5."],
             ["x = (−1 + 5) / 2 = 2", "The vertex is halfway between the zeros."],
-            ["3(2 + 1)(2 − 5) = 3(3)(−3) = −9", "Put x = 2 back in."],
-            ["Vertex (2, −9)", "a = 3 is positive, so this is a minimum."]] },
+            ["3(2 + 1)(2 − 5) = 3(3)(−3) = −27", "Put x = 2 back in."],
+            ["Vertex (2, −27)", "a = 3 is positive, so this is a minimum."]] },
           { name: "To standard", steps: [
             ["2(x − 1)² + 3", "Expand the square first."],
             ["2(x² − 2x + 1) + 3", "(x − 1)² = x² − 2x + 1."],

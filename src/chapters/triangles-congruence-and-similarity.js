@@ -62,7 +62,7 @@ module.exports = {
       why: ["The exterior angle equals the sum of the two far angles: 138 − 61 = 77.", "That's 180 − 138, the interior angle next to the exterior angle.", "That's the exterior angle itself.", "That's the angle you were given."] },
     { lvl: "Medium", stem: "Two sides of a triangle have lengths 6 and 11. Which could be the length of the third side?", choices: ["9", "4", "5", "17"], answer: 0,
       why: ["9 is between 5 and 17.", "4 is less than 11 − 6 = 5.", "With 5, the sides 5 + 6 = 11 would lie flat.", "With 17, the sides 6 + 11 = 17 would lie flat."] },
-    { lvl: "Medium", stem: "Which information is NOT enough to show that two triangles are congruent?", choices: ["Two pairs of matching sides and a matching angle that is not between them", "Three pairs of matching sides", "Two pairs of matching sides and the matching angle between them", "Two pairs of matching angles and a matching side"], answer: 0,
+    { lvl: "Medium", stem: "Which information is NOT enough to show that two triangles are congruent?", choices: ["Two pairs of matching sides and a matching angle not between them", "Three pairs of matching sides, with each pair equal in length", "Two pairs of matching sides and the matching angle formed between them", "Two pairs of matching angles and a matching side in any position"], answer: 0,
       why: ["That's SSA, which can fit two different triangles.", "SSS proves congruence.", "SAS proves congruence.", "ASA or AAS proves congruence."] },
     { lvl: "Medium", stem: "In triangle ABC, point D is on AB and point E is on AC, with DE parallel to BC. If AD = 6, AB = 10 and DE = 9, what is BC?", num: 15,
       exp: "Triangle ADE is similar to ABC with ratio 6/10 = 3/5, so BC = 9 × 5/3 = 15." },

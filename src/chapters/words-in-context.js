@@ -40,7 +40,7 @@ module.exports = {
     {
       id: "meanings", title: "Familiar words, unusual meanings",
       short: "When asked what a word \"most nearly means\", the common meaning is often the trap.",
-      body: `<p>A <i>sound</i> plan is a valid one. To <i>check</i> a fire's spread is to stop it. Ideas that <i>appreciate</i> can grow in value. Always test the choice back in the sentence.</p>`,
+      body: `<p>A <i>sound</i> plan is a valid one. To <i>check</i> a fire's spread is to stop it. Homes or stocks that <i>appreciate</i> grow in value. Always test the choice back in the sentence.</p>`,
       trap: { title: "Trap: the fancy word", html: `<p>A hard-sounding word is not more likely to be right. If a plain word matches your prediction, choose it.</p>` }
     }
   ],

@@ -11,13 +11,13 @@ module.exports = {
   intro: "Boundary questions are the most common grammar questions on the SAT. Nearly all of them come down to one test: can the words on each side of the blank stand alone as a sentence?",
   inShort: [
     "Two complete sentences can be joined by a period, a semicolon, or a comma plus and, but, or, nor, for, so or yet. A comma alone is an error.",
-    "A colon or a dash must follow a complete sentence. Never put one right after a verb or after such as or including.",
+    "A colon or a single dash must follow a complete sentence. Never put one right after a verb or after such as or including.",
     "Extra information needs matching marks on both sides: two commas, two dashes or two parentheses."
   ],
   keys: [
     { big: ". or ;", t: "Full stop", d: "Both sides must be complete sentences." },
     { big: ", + and/but/so", t: "Comma + joiner", d: "A comma alone can't join two sentences." },
-    { big: ": or —", t: "Explain or list", d: "Needs a complete sentence before it." }
+    { big: ": or —", t: "Explain or list", d: "A colon or single dash needs a complete sentence before it." }
   ],
   sections: [
     {
@@ -61,8 +61,8 @@ module.exports = {
   check: [
     { lvl: "Easy", passage: "<p>The trail climbs steeply for the first two ______ the final stretch to the summit is nearly flat.</p>", stem: SE, choices: ["miles, but", "miles, but,", "miles", "miles,"], answer: 0,
       why: ["A comma plus but correctly joins two complete sentences.", "No comma belongs after but here.", "With nothing between them, the two sentences run together.", "A comma alone between two sentences is a comma splice."] },
-    { lvl: "Easy", passage: "<p>After months of training, the relay team had just one ______ to finish the race in under four minutes.</p>", stem: SE, choices: ["goal:", "goal;", "goal,", "goal, and"], answer: 0,
-      why: ["A complete sentence comes before the colon, and what follows explains the goal.", "A semicolon needs a complete sentence after it.", "A comma doesn't introduce an explanation like this.", "\"And to finish\" doesn't connect to the sentence."] },
+    { lvl: "Easy", passage: "<p>After months of training, the relay team had just one ______ to finish the race in under four minutes.</p>", stem: SE, choices: ["goal:", "goal;", "goal, which", "goal, and"], answer: 0,
+      why: ["A complete sentence comes before the colon, and what follows explains the goal.", "A semicolon needs a complete sentence after it.", "\"Which to finish the race\" has no verb, so the clause doesn't work.", "\"And to finish\" doesn't connect to the sentence."] },
     { lvl: "Medium", passage: "<p>The museum's oldest artifact—a bone flute carved roughly 40,000 years ______ was found in a cave in southern Germany.</p>", stem: SE, choices: ["ago—", "ago,", "ago", "ago;"], answer: 0,
       why: ["The extra information opened with a dash, so it must close with one.", "A comma can't close information that opened with a dash.", "Without a closing mark, the extra information never ends.", "A semicolon can't close extra information."] },
     { lvl: "Medium", passage: "<p>Most spiders catch their food by spinning sticky webs and waiting for insects to fly ______ wolf spiders chase down their prey on the ground, relying on speed and sharp eyesight.</p>", stem: SE, choices: ["in; however,", "in, however,", "in however", "in, however"], answer: 0,

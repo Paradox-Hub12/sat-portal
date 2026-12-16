@@ -69,8 +69,8 @@ module.exports = {
       why: ["½ × 6 × (7 + 13) = 60.", "This forgets the ½.", "That's 13 × 6, a rectangle on the longer side.", "That's 7 × 6, a rectangle on the shorter side."] },
     { lvl: "Medium", stem: "Two similar solids have corresponding lengths in the ratio 3 : 4. The smaller solid has a volume of 54 cubic units. What is the volume of the larger solid?", num: 128,
       exp: "The volume ratio is 3³ : 4³ = 27 : 64, so 54 × 64/27 = 128." },
-    { lvl: "Hard", stem: "A sphere has a volume of 36π cubic units. What is its diameter?", num: 6,
-      exp: "⁴⁄₃πr³ = 36π gives r³ = 27, so r = 3 and the diameter is 6." }
+    { lvl: "Hard", stem: "A sphere has a volume of 36π cubic units. A cylinder has the same radius as the sphere and the same volume. What is the height of the cylinder?", num: 4,
+      exp: "⁴⁄₃πr³ = 36π gives r³ = 27, so r = 3. The cylinder's volume is π · 3² · h = 9πh, and 9πh = 36π gives h = 4." }
   ],
   takeaway: "Use the perpendicular height, split odd shapes into simple ones, and remember lengths × k, areas × k², volumes × k³. When only some lengths change, multiply just the parts of the formula they touch."
 };

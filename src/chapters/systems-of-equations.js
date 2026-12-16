@@ -74,14 +74,14 @@ module.exports = {
       why: ["Add the equations: 2x = 12, so x = 6.", "3 is y, not x.", "9 is x + y.", "12 is 2x; divide by 2."] },
     { lvl: "Easy", stem: `If ${M("y = 3x")} and ${M("2x + y = 25")}, what is the value of ${M("y")}?`, num: 15,
       exp: "Substitute: 2x + 3x = 25, so x = 5 and y = 15." },
-    { lvl: "Medium", stem: `How many solutions does the system ${M("2x + 3y = 6")} and ${M("4x + 6y = 12")} have?`, choices: ["Infinitely many", "Zero", "Exactly one", "Exactly two"], answer: 0,
-      why: ["The second equation is the first times 2: the same line.", "No solution would need a different constant after scaling.", "Exactly one needs different slopes.", "Two lines can't meet exactly twice."] },
+    { lvl: "Medium", stem: `How many solutions does the system ${M("2x + 3y = 6")} and ${M("4x + 6y = 12")} have?`, choices: ["Infinitely many", "Zero", "Exactly one", "Exactly one, at (3, 0)"], answer: 0,
+      why: ["The second equation is the first times 2: the same line.", "No solution would need a different constant after scaling.", "Exactly one needs different slopes.", "(3, 0) does work in both, since 2(3) + 3(0) = 6, but so does every other point on the shared line."] },
     { lvl: "Medium", stem: `If ${M("5x + 2y = 16")} and ${M("3x − 2y = 0")}, what is the value of ${M("x + y")}?`, num: 5,
       exp: "Add: 8x = 16, so x = 2. Then 6 − 2y = 0 gives y = 3. x + y = 5." },
     { lvl: "Medium", stem: "A school store sold 60 items, some notebooks at $4 each and the rest pens at $3 each, for a total of $210. How many notebooks did the store sell?", num: 30,
       exp: "n + p = 60 and 4n + 3p = 210. Substituting p = 60 − n: 4n + 180 − 3n = 210, so n = 30." },
-    { lvl: "Hard", stem: `In the system ${M("ax + 4y = 10")} and ${M("3x + 2y = 7")}, ${M("a")} is a constant. For what value of ${M("a")} does the system have no solution?`, choices: ["6", "3", "2", "12"], answer: 0,
-      why: ["The y-coefficients are in ratio 2, so a = 2 × 3 = 6. The constants (10 and 14) don't match, so the lines are parallel.", "a = 3 makes the slopes different: one solution.", "2 is the ratio, not a.", "This doubles 6."] }
+    { lvl: "Hard", stem: `In the system ${M("ax + 6y = 5")} and ${M("2x + 3y = 4")}, ${M("a")} is a constant. For what value of ${M("a")} does the system have no solution?`, choices: ["4", "1", "2", "3"], answer: 0,
+      why: ["The y-coefficients are in ratio 6 : 3 = 2, so a = 2 × 2 = 4. The constants (5 and 2 × 4 = 8) don't match, so the lines are parallel.", "This divides 2 by the ratio instead of multiplying: 2 ÷ 2 = 1.", "2 is the ratio of the y-coefficients, not a. With a = 2 the slopes differ, so there is one solution.", "This copies the y-coefficient 3 from the second equation. With a = 3 the slopes differ, so there is one solution."] }
   ],
   takeaway: "Substitute when a variable is alone, eliminate when coefficients line up, and compare slopes and constants to count solutions without solving. For word problems, write one equation for the count and one for the total."
 };

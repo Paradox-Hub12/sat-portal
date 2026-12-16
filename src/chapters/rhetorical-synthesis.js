@@ -27,7 +27,7 @@ module.exports = {
   keys: [
     { big: "goal first", t: "Start at the end", d: "The goal decides everything." },
     { big: "all parts", t: "Check each part", d: "Both items? The right relationship?" },
-    { big: "skip notes", t: "Notes are true", d: "You rarely need to read them closely." }
+    { big: "skip notes", t: "Notes are true", d: "Read the notes for what the goal needs, not for detail." }
   ],
   sections: [
     {

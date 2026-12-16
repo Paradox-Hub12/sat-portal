@@ -44,7 +44,7 @@ module.exports = {
       short: "Range is max − min. Standard deviation is roughly the typical distance from the mean.",
       body: `<ul><li>Data bunched close to the mean has a <b>small</b> standard deviation; spread-out data has a <b>large</b> one.</li>
 <li>Adding the same number to every value shifts the mean and median but leaves the range and standard deviation unchanged.</li>
-<li>Multiplying every value by k multiplies the mean, median, range and standard deviation by k.</li></ul>
+<li>Multiplying every value by a positive number k multiplies the mean, median, range and standard deviation by k.</li></ul>
 <p>On a dot plot or histogram, compare spreads by eye: which set has more values far from its center?</p>`,
       trap: { title: "Trap: same mean, same data?", html: `<p>Two classes can both average 78 while one has scores from 70 to 86 and the other from 55 to 98. Same center, very different spread.</p>` }
     },
@@ -67,8 +67,8 @@ module.exports = {
       why: ["Every value moves the same amount, so the distances between them don't change.", "The mean increases by 5, but the spread doesn't.", "That would happen if every value were multiplied by 5.", "Spread can't shrink when values all move together."] },
     { lvl: "Medium", stem: "A data set has values 1, 2, 3 and 4 with frequencies 2, 6, 7 and 5. What is the mean?", num: 2.75,
       exp: "There are 20 values with sum 2 + 12 + 21 + 20 = 55. 55 ÷ 20 = 2.75." },
-    { lvl: "Medium", stem: "Two classes both have a mean test score of 78. Class A's scores range from 70 to 86, and class B's from 55 to 98. Which statement is best supported?", choices: ["Class B's scores likely have a larger standard deviation.", "Class A's scores likely have a larger standard deviation.", "The classes have the same median score.", "Class B has more students than class A."], answer: 0,
-      why: ["Class B's scores are spread over a much wider range.", "Class A's scores are packed into a narrower range.", "Equal means don't make the medians equal.", "Nothing tells us the class sizes."] },
+    { lvl: "Medium", stem: "Two bakeries both sell a mean of 120 loaves a day. Over one month, bakery A's daily sales range from 112 to 131 loaves, and bakery B's from 85 to 160. Which statement is best supported?", choices: ["Bakery B's daily sales likely have a larger standard deviation.", "Bakery A's daily sales likely have a larger standard deviation.", "The bakeries have the same median daily sales.", "Bakery B was open on more days than bakery A."], answer: 0,
+      why: ["Bakery B's sales are spread over a much wider range.", "Bakery A's sales are packed into a narrower range.", "Equal means don't make the medians equal.", "Nothing tells us how many days each bakery was open."] },
     { lvl: "Medium", stem: "Data set: 22, 25, 25, 28, 30, 110. If 110 is removed, which statement is true?", choices: ["The mean decreases more than the median.", "The median decreases more than the mean.", "Neither the mean nor the median changes.", "The mean increases."], answer: 0,
       why: ["Mean goes from 40 to 26; median from 26.5 to 25.", "The median barely moves.", "Removing a value that far from the rest changes the mean.", "Removing the largest value can only lower the mean."] },
     { lvl: "Hard", stem: "The mean of 7 numbers is 15. When one number is removed, the mean of the remaining 6 numbers is 13. What number was removed?", num: 27,

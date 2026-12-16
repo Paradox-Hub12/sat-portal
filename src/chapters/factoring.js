@@ -52,7 +52,7 @@ module.exports = {
             ["(2x)² − 9²", "4x² = (2x)² and 81 = 9²."],
             ["(2x + 9)(2x − 9)", "a² − b² = (a + b)(a − b)."]] }
         ] },
-      trap: { title: "Trap: a² + b² doesn't factor", html: `<p>${M("x² + 25")} is not ${M("(x + 5)(x − 5)")}, which equals ${M("x² − 25")}. A sum of two squares has no real factors.</p>` }
+      trap: { title: "Trap: a² + b² doesn't factor", html: `<p>${M("x² + 25")} is not ${M("(x + 5)(x − 5)")}, which equals ${M("x² − 25")}. A sum of two squares like x² + 25 can't be factored into real linear factors.</p>` }
     },
     {
       id: "use", title: "Using factoring",
@@ -70,8 +70,8 @@ module.exports = {
   check: [
     { lvl: "Easy", stem: `Which expression is equivalent to ${M("x² + 9x + 14")}?`, choices: [`${M("(x + 2)(x + 7)")}`, `${M("(x + 1)(x + 14)")}`, `${M("(x − 2)(x − 7)")}`, `${M("(x + 2)(x − 7)")}`], answer: 0,
       why: ["2 × 7 = 14 and 2 + 7 = 9.", "1 × 14 = 14, but 1 + 14 = 15.", "This gives x² − 9x + 14.", "This gives x² − 5x − 14."] },
-    { lvl: "Easy", stem: `What is the fully factored form of ${M("12x³ − 18x²")}?`, choices: [`${M("6x²(2x − 3)")}`, `${M("6x(2x² − 3)")}`, `${M("6x²(2x + 3)")}`, `${M("12x²(x − 18)")}`], answer: 0,
-      why: ["6x² is the greatest common factor, and 12x³ ÷ 6x² = 2x, 18x² ÷ 6x² = 3.", "This distributes to 12x³ − 18x, not 18x².", "The sign inside should be minus.", "This doesn't divide 18 by 12."] },
+    { lvl: "Easy", stem: `What is the fully factored form of ${M("15x³ − 25x²")}?`, choices: [`${M("5x²(3x − 5)")}`, `${M("5x(3x² − 5)")}`, `${M("5x²(3x + 5)")}`, `${M("15x²(x − 25)")}`], answer: 0,
+      why: ["5x² is the greatest common factor, and 15x³ ÷ 5x² = 3x, 25x² ÷ 5x² = 5.", "This distributes to 15x³ − 25x, not 25x².", "The sign inside should be minus.", "This takes out 15x² but leaves 25 undivided, so it distributes to 15x³ − 375x²."] },
     { lvl: "Medium", stem: `Which expression is equivalent to ${M("9x² − 25")}?`, choices: [`${M("(3x + 5)(3x − 5)")}`, `${M("(3x − 5)²")}`, `${M("(9x − 5)(x + 5)")}`, `${M("(3x − 25)(3x + 1)")}`], answer: 0,
       why: ["Difference of squares: (3x)² − 5².", "This gives 9x² − 30x + 25.", "This gives 9x² + 40x − 25.", "This gives 9x² − 72x − 25."] },
     { lvl: "Medium", stem: `For ${M("x ≠ −5")}, which expression is equivalent to ${M("(x² + 2x − 15) / (x + 5)")}?`, choices: [`${M("x − 3")}`, `${M("x + 3")}`, `${M("x + 5")}`, `${M("x − 15")}`], answer: 0,

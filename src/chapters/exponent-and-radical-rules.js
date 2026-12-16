@@ -69,15 +69,15 @@ module.exports = {
     { lvl: "Easy", stem: `What is the value of ${M("81^(3/4)")}?`, choices: ["27", "60.75", "729", "3"], answer: 0,
       why: ["The fourth root of 81 is 3, and 3³ = 27.", "This multiplies 81 by 3/4.", "729 is 81^(3/2): the fraction is flipped.", "3 is 81^(1/4); it still needs cubing."] },
     { lvl: "Easy", stem: `Which expression is equivalent to ${M("∛(x²)")}, for ${M("x > 0")}?`, choices: [`${M("x^(2/3)")}`, `${M("x^(3/2)")}`, `${M("x⁶")}`, `${M("x^(−1/3)")}`], answer: 0,
-      why: ["The root (3) goes in the denominator and the power (2) in the numerator.", "This puts the root on top.", "This multiplies 2 and 3 instead of dividing.", "This subtracts 3 from 2."] },
-    { lvl: "Medium", stem: `Which expression is equivalent to ${M("(2x³y⁻²)³ / (4x⁵y⁻⁴)")}, for nonzero x and y?`, choices: [`${M("2x⁴ / y²")}`, `${M("2x⁴y²")}`, `${M("4x⁴ / y²")}`, `${M("2x⁴ / y¹⁰")}`], answer: 0,
-      why: ["8/4 = 2, x⁹/x⁵ = x⁴, and y⁻⁶/y⁻⁴ = y⁻² = 1/y².", "−6 − (−4) is −2, not +2.", "2³ = 8, and 8/4 = 2.", "This subtracts 4 instead of −4: −6 − 4."] },
-    { lvl: "Medium", stem: `If ${M("4ˣ⁺¹ = 8ˣ")}, what is the value of ${M("x")}?`, num: 2,
-      exp: "2²ˣ⁺² = 2³ˣ, so 2x + 2 = 3x and x = 2. Check: 4³ = 64 = 8² ✓." },
-    { lvl: "Medium", stem: `For ${M("x ≥ 0")}, which expression is equivalent to ${M("√(50x³)")}?`, choices: [`${M("5x√(2x)")}`, `${M("25x√(2x)")}`, `${M("5x√(2x³)")}`, `${M("2x√(5x)")}`], answer: 0,
-      why: ["50x³ = 25x² · 2x, and √(25x²) = 5x.", "This takes 25 out without its square root.", "This takes x out but leaves x³ inside: that is 5x²√(2x).", "2x√(5x) = √(20x³)."] },
-    { lvl: "Hard", stem: `For ${M("x > 0")}, ${M("x^(3/2) = 64")}. What is the value of ${M("x")}?`, num: 16,
-      exp: "Raise both sides to the 2/3 power: x = 64^(2/3) = (∛64)² = 4² = 16. Check: 16^(3/2) = 4³ = 64 ✓." }
+      why: ["The root (3) goes in the denominator and the power (2) in the numerator.", "This puts the root on top.", "This multiplies 2 and 3 instead of dividing.", "This uses 1 − 2 = −1 on top, or treats the root as a negative power."] },
+    { lvl: "Medium", stem: `Which expression is equivalent to ${M("(3x²y⁻³)² / (3x³y⁻⁵)")}, for nonzero x and y?`, choices: [`${M("3x / y")}`, `${M("3xy")}`, `${M("x / y")}`, `${M("3x / y¹¹")}`], answer: 0,
+      why: ["9/3 = 3, x⁴/x³ = x, and y⁻⁶/y⁻⁵ = y⁻¹ = 1/y.", "−6 − (−5) is −1, not +1.", "The 3 inside must be squared too: 3² = 9, and 9/3 = 3.", "This subtracts 5 instead of −5: −6 − 5."] },
+    { lvl: "Medium", stem: `If ${M("8ˣ⁺¹ = 16ˣ")}, what is the value of ${M("x")}?`, num: 3,
+      exp: "8 = 2³ and 16 = 2⁴, so 2³ˣ⁺³ = 2⁴ˣ. Then 3x + 3 = 4x and x = 3. Check: 8⁴ = 4,096 = 16³ ✓." },
+    { lvl: "Medium", stem: `For ${M("x ≥ 0")}, which expression is equivalent to ${M("√(72x³)")}?`, choices: [`${M("6x√(2x)")}`, `${M("36x√(2x)")}`, `${M("6x√(2x³)")}`, `${M("2x√(6x)")}`], answer: 0,
+      why: ["72x³ = 36x² · 2x, and √(36x²) = 6x.", "This takes 36 out without its square root.", "This takes x out but leaves x³ inside: that is 6x²√(2x).", "2x√(6x) = √(24x³)."] },
+    { lvl: "Hard", stem: `For ${M("x > 0")}, ${M("4x^(−3/2) = 1/2")}. What is the value of ${M("x")}?`, num: 4,
+      exp: "Divide by 4: x^(−3/2) = 1/8. Take reciprocals: x^(3/2) = 8. Raise both sides to the 2/3 power: x = 8^(2/3) = (∛8)² = 2² = 4. Check: 4^(3/2) = 8, and 4 · (1/8) = 1/2 ✓." }
   ],
   takeaway: "Read x^(m/n) as root n, power m, and rewrite radicals as exponents so the usual rules apply. When the unknown is in the exponent, rewrite both sides with a common base and set the exponents equal."
 };

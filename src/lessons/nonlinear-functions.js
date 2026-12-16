@@ -55,7 +55,7 @@ module.exports = {
   yourTurnIntro: "Your turn: build two exponential models, then pick one from a description.",
   yourTurn: [
     { type: "explore", scene: "exponential", alt: "Graph of your exponential model", start: { a: 2, r: 0 }, stem: "Set the starting value and the percent change per step.",
-      targets: [{ set: { a: 3, r: -20 }, txt: "A colony of 3 thousand bees shrinks by 20% each year." }, { set: { a: 5, r: 10 }, txt: "A savings account starts at 5 hundred dollars and grows 10% each year." }],
+      targets: [{ set: { a: 3, r: -20 }, txt: "A colony of 3 thousand bees shrinks by 20% each year." }, { set: { a: 5, r: 10 }, txt: "A savings account starts at $500 (a = 5, in hundreds of dollars) and grows 10% each year." }],
       done: "Starting value in front, (1 ± rate) as the base." },
     { type: "mc", stem: "Now from a description.", q: { stem: `A culture of 400 bacteria doubles every 3 hours. Which function gives the number of bacteria after ${M("t")} hours?`,
       choices: [M("400(2)<sup>t/3</sup>"), M("400(2)<sup>3t</sup>"), M("400(3)<sup>t/2</sup>"), M("400 + 2(3t)")], answer: 0,

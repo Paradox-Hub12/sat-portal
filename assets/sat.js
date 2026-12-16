@@ -95,7 +95,7 @@ const DOMAINS = [
    ["Text Structure and Purpose","Describe the main purpose of a text or how its parts relate.","Label each sentence with its job: claim, example, contrast, conclusion. The structure answer must match that sequence in order."],
    ["Cross-Text Connections","Explain how the author of one text would respond to another.","Find each author's main claim. Then ask whether author 2 would agree, disagree or add a qualification to author 1."]
   ],
-  strategies:["Watch for contrast words (however, yet, rather than, although). They flip the meaning of the blank.","For purpose questions, focus on verbs in the choices: argue, describe, challenge, explain.","In paired texts, the right answer usually reflects a limitation or qualification, not total agreement or total rejection."],
+  strategies:["Watch for contrast words (however, yet, rather than, although). They flip the meaning of the blank.","For purpose questions, focus on verbs in the choices: argue, describe, challenge, explain.","In paired texts, the right answer often reflects a limitation or qualification. Check whether the author of Text 2 agrees, disagrees, or qualifies."],
   example:{p:"<p>Although the novel was a commercial failure when it was first published, critics today regard it as ______ work that shaped the genre for decades.</p>",q:"Which choice completes the text?",a:"an influential",why:"\"Although\" sets up a contrast with \"commercial failure,\" and \"shaped the genre\" confirms a positive, high-impact word."}
  },
  {id:"expr", sec:"rw", name:"Expression of Ideas", pct:20, short:"Combine notes to meet a goal and pick the most logical transition.",
@@ -104,7 +104,7 @@ const DOMAINS = [
    ["Rhetorical Synthesis","Use bulleted notes to write a sentence that accomplishes a specific goal.","Read the goal at the end first. Ignore whether choices are true; only ask which one does exactly what the goal says."],
    ["Transitions","Choose the word or phrase that connects two ideas logically.","Decide the relationship before looking: contrast, cause and effect, addition, example, or sequence. Then pick the transition from that family."]
   ],
-  strategies:["Contrast: however, nevertheless, nonetheless, in contrast. Cause: therefore, thus, as a result. Addition: moreover, furthermore, similarly. Example: for example, for instance.","If two choices mean the same thing, neither is likely correct.","For synthesis questions, the goal often names an audience (\"an audience unfamiliar with...\") which means the sentence must explain context."],
+  strategies:["Contrast: however, nevertheless, nonetheless, in contrast. Cause: therefore, thus, as a result. Addition: moreover, furthermore. Similarity: similarly, likewise. Example: for example, for instance.","If two choices mean the same thing, neither is likely correct.","For synthesis questions, the goal often names an audience (\"an audience unfamiliar with...\") which means the sentence must explain context."],
   example:{p:"<p>The new vaccine was effective in early trials. ______, regulators asked for a larger study before approving it.</p>",q:"Which transition fits?",a:"Even so",why:"Success in trials might suggest approval, but regulators wanted more data. That is a contrast, so a contrast transition fits."}
  },
  {id:"conv", sec:"rw", name:"Standard English Conventions", pct:26, short:"Apply rules of punctuation, sentence boundaries, agreement and modifiers.",
@@ -281,7 +281,7 @@ const Q = [
   e:"The follow-up removed the basil plant and kept only its scent, and aphids still stayed away. That points to the scent itself. Choice B can't explain the follow-up, since no basil was there for aphids to prefer."},
  {t:2,id:"s10",d:"conv",sk:"Boundaries",p:"<p>Scientists have long debated the purpose of the stegosaurus's back <span class='blank'></span> some argue that they helped regulate body temperature, while others believe they were used for display.</p>",
   q:"Which choice completes the text so that it conforms to the conventions of Standard English?",c:["plates,","plates","plates;","plates, which"],a:2,
-  e:"Both sides of the blank are complete sentences, so a semicolon fits. A comma alone makes a comma splice, no punctuation makes a run-on, and \"which\" leaves \"they\" with no verb structure that works."},
+  e:"Both sides of the blank are complete sentences, so a semicolon fits. A comma alone makes a comma splice, no punctuation makes a run-on, and \"which\" turns the second part into a clause that doesn't fit with \"some argue that they,\" so the sentence breaks."},
  {t:2,id:"s11",d:"conv",sk:"Form, Structure, and Sense",p:"<p>Each of the paintings in the museum's new exhibition <span class='blank'></span> a different season in the artist's hometown.</p>",
   q:"Which choice completes the text so that it conforms to the conventions of Standard English?",c:["depict","depicts","are depicting","have depicted"],a:1,
   e:"The subject is \"Each,\" which is singular. \"Of the paintings in the museum's new exhibition\" is a phrase between the subject and the verb. A singular subject takes \"depicts.\""},
@@ -603,7 +603,7 @@ const BOOK_SVG='<svg class="ch-book" viewBox="0 0 64 48" aria-hidden="true"><pat
 function waysToStudy(){
   const n=CHAPTER_LIST.length, r=CHAPTERS_READY.length, basics=CHAPTER_LIST.filter(c=>c[3]);
   return `<section class="stack ways-wrap" style="gap:12px" aria-labelledby="ways"><h2 id="ways" class="h3">Three ways to study</h2><div class="ways">
-    <a class="way" href="#sec-rw"><span class="way-k">10 minutes a skill</span><b>Quick lessons</b><p>30 short, interactive lessons, one for each SAT skill.</p><span class="go">Pick an area below <i aria-hidden="true">↓</i></span></a>
+    <a class="way" href="#sec-rw"><span class="way-k">About 30 minutes a skill</span><b>Quick lessons</b><p>30 short, interactive lessons, one for each SAT skill.</p><span class="go">Pick an area below <i aria-hidden="true">↓</i></span></a>
     <a class="way way-ch" href="${PATH.chapters}"><span class="way-glow" aria-hidden="true"></span>${BOOK_SVG}<span class="way-k">The full read</span><b>Chapters</b><p>Every topic from scratch, with labs, worked examples and practice.</p><span class="go">${r<n?`${r} of ${n} chapters ready`:`All ${n} chapters`} <i aria-hidden="true">→</i></span></a>
     <div class="way way-cs"><span class="way-k">One page each, printable</span><b>Cheat sheets</b><p>Math rules and Desmos moves, grammar rules and transition words.</p><span class="go cs-links"><a href="/study/cheat-sheets/math/">Math <i aria-hidden="true">→</i></a><a href="/study/cheat-sheets/reading-writing/">Reading and Writing <i aria-hidden="true">→</i></a></span></div>
   </div>
@@ -617,7 +617,7 @@ function viewChapters(){
   app.innerHTML=`<div class="stack">
     <div class="crumbs"><a href="${PATH.study}">Study</a> / Chapters</div>
     <div class="stack" style="gap:10px"><span class="eyebrow">Study · Chapters</span><h1>SAT chapters: every topic, from scratch</h1>
-    <p class="lead">Each chapter is the full read for one topic: why each step works, how the SAT makes it harder, interactive labs and practice questions. Short on time? Most pair with a 10-minute lesson.</p></div>
+    <p class="lead">Each chapter is the full read for one topic: why each step works, how the SAT makes it harder, interactive labs and practice questions. Short on time? Most pair with a shorter interactive lesson.</p></div>
     <aside class="inshort" aria-label="In short"><b>In short</b><ul><li>${CHAPTER_LIST.length} chapters across the 8 SAT areas${CHAPTERS_READY.length<CHAPTER_LIST.length?`, ${CHAPTERS_READY.length} ready now`:", all ready to read"}.</li><li>New to it all? Start with the ${basics.length} basics chapters.</li><li>Each chapter ends with SAT-style practice questions.</li></ul></aside>
     <section class="stack" style="gap:12px" id="basics" aria-labelledby="h-basics"><h2 id="h-basics">Start with the basics</h2><p class="note">Pre-SAT skills that every harder question builds on.</p><div class="chlist">${basics.map(item).join("")}</div></section>
     ${["rw","math"].map(sec=>`<section class="stack" style="gap:14px" aria-labelledby="ch-${sec}"><h2 id="ch-${sec}">${SECTION_NAME[sec]}</h2>
@@ -765,9 +765,9 @@ const FAQ = [
  {g:1,q:"How does the adaptive format work?",a:"How you do on the first module of a section decides whether the second module is easier or harder.",more:"The top scores are only reachable through the harder second module, so accuracy early on matters.",link:["How the adaptive SAT works","/strategies/adaptive-sat/"]},
  {g:2,q:"How is it scored?",a:"200 to 800 per section, so 400 to 1600 in total.",more:"Wrong answers cost nothing, so answer every question."},
  {g:2,q:"What's a good score?",a:"One at or above the middle 50% range of the colleges you're aiming for.",more:"The average total score is roughly 1000 to 1050."},
- {g:2,q:"When do scores come out?",a:"Usually within a few days to two weeks.",more:"Many colleges \"superscore\": they combine your best section scores from different test dates."},
- {g:3,q:"When can I take it?",a:"Several times a year. In the US, usually March, May, June, August, October, November and December.",more:"International dates are slightly fewer. Many students first take it in spring of junior year."},
- {g:3,q:"How do I register?",a:"Make a free College Board account, pick a date and test center, and pay the fee.",more:"Register a few weeks early because seats fill up. Fee waivers are available for eligible students in the US."},
+ {g:2,q:"When do scores come out?",a:"Usually about two weeks after test day (College Board says 2 to 4 weeks).",more:"Many colleges \"superscore\": they combine your best section scores from different test dates."},
+ {g:3,q:"When can I take it?",a:"Seven or eight weekend dates a year: usually March, May, June, August, September, October, November and December.",more:"The same dates apply in the US and internationally. Many students first take it in spring of junior year."},
+ {g:3,q:"How do I register?",a:"Make a free College Board account, pick a date and test center, and pay the fee.",more:"Register a few weeks early because seats fill up. Fee waivers are available for eligible low-income 11th and 12th graders in the US and US territories, and for US citizens living abroad."},
  {g:3,q:"Are the practice tests on this site free?",a:"Yes. Every lesson and full-length practice test here is free, with no sign-up.",more:"The tests follow the digital SAT format and give an estimated score. The College Board's Bluebook app also has free official practice tests.",link:["See all practice tests",PATH.test]}
 ];
 // The 5 parts of test day, sized by time. Used on About the SAT and Practice tests.
@@ -1381,7 +1381,7 @@ function viewResults(){
     ${ft.meta.adaptive?`<div class="panel"><h3>Your path through the test</h3>
       ${["rw","math"].map(k=>{ const m1=taken.find(m=>m.key===k&&m.tier==="routing"), hard=r[k].tier==="harder";
         return `<p style="margin:10px 0 0"><b>${k==="rw"?"Reading and Writing":"Math"}:</b> ${(A.routeC||{})[k]??"?"} of ${m1.ids.length} correct in Module 1, so you took the <b>${hard?"harder":"easier"} Module 2</b>.</p>`; }).join("")}
-      <p class="note" style="margin-top:10px">Answering ${Math.round(ROUTE_AT*100)}% or more of Module 1 correctly leads to the harder Module 2. On the easier path a section score tops out at about 600 to 650; the harder path opens the full range up to 800.</p></div>`:""}
+      <p class="note" style="margin-top:10px">Answering ${Math.round(ROUTE_AT*100)}% or more of Module 1 correctly leads to the harder Module 2. On the easier path this site's estimate tops out at about 600 to 650 for the section; the harder path opens the full range up to 800.</p></div>`:""}
     ${mini?`<p class="note">A mini test is too short for an honest 400–1600 estimate, so it shows how many you got right and which skills to review. For a score, take a <a href="${PATH.test}">full-length practice test</a>.</p>`:`<p class="note">This is an estimate. Like the real SAT, it looks at which questions you got right, not just how many: missing an easy question costs more than missing a hard one. It is matched to the College Board's official score tables. Official SAT scores come from the College Board and can differ.</p>`}
     <div class="panel"><h3>By skill area</h3>
       ${dom.map(x=>`<div class="domrow"><a href="${areaHref(x.d.id)}">${x.d.name}</a><span class="bar"><i style="width:${x.t?x.c/x.t*100:0}%;background:${col(x.c/x.t)}"></i></span><span class="v">${x.c}/${x.t}</span></div>`).join("")}
@@ -1434,7 +1434,7 @@ function testSkillStats(){
   hist.forEach((h,i)=>{ const w=Math.pow(0.6,i);
     Object.entries(h.sk).forEach(([s,v])=>{ if(!SKILL_NAME[s]||!Array.isArray(v)) return; const c=+v[0], t=+v[1]; if(!(t>0&&c>=0&&c<=t)) return;
       const o=out[s]=out[s]||{c:0,t:0,wc:0,wt:0}; o.c+=c; o.t+=t; o.wc+=w*c; o.wt+=w*t; }); });
-  return {stats:out, tests:hist.length, taken:all.length};
+  return {stats:out, tests:hist.length, taken:all.length, old:all.filter(h=>!(h.sk&&typeof h.sk==="object")).length};
 }
 // Saved test history, keeping only well-formed entries (a hand-edited progress file can hold anything).
 function histList(){ const h=store.get("hist",[]); return Array.isArray(h)?h.filter(x=>x&&typeof x==="object"&&x.tid):[]; }
@@ -1462,8 +1462,8 @@ function planRows(){
 function planGroups(rows){
   const strong=rows.filter(r=>(r.acc!=null&&r.acc>=.85&&r.tier!=="notyet")||(r.tier==="gold"&&(r.acc==null||r.acc>=.7)));
   const isStrong=r=>strong.includes(r);
-  const quick=rows.filter(r=>!isStrong(r)&&r.acc!=null&&r.acc>=.7&&r.acc<.85&&r.t>=4).sort((a,b)=>b.w-a.w||b.acc-a.acc).slice(0,3);
-  const next=rows.filter(r=>!isStrong(r)&&!quick.includes(r)).sort((a,b)=>b.pr-a.pr||b.w-a.w).slice(0,5);
+  const quick=rows.filter(r=>!isStrong(r)&&!r.due&&r.acc!=null&&r.acc>=.7&&r.acc<.85&&r.t>=4).sort((a,b)=>b.w-a.w||b.acc-a.acc).slice(0,3);
+  const next=rows.filter(r=>!isStrong(r)&&!r.due&&!quick.includes(r)).sort((a,b)=>b.pr-a.pr||b.w-a.w).slice(0,5);
   return {due:rows.filter(r=>r.due), next, quick, strong};
 }
 function planCard(r,why){
@@ -1475,35 +1475,42 @@ function planCard(r,why){
     <a class="btn sm ${ls.k?"ghost":""}" href="${lessonHref(r.slug)}">${go}</a></div>`;
 }
 function fmtDay(d){ return d.toLocaleDateString("en-US",{month:"short",day:"numeric"}); }
-// Spread the skills that still need work over the weeks before the test date: one lesson per
-// study day, a full-length test every second week, and the last week kept for light review.
+// Spread the skills that still need work over the weeks before the test date: at most one lesson
+// per study day, a full-length test every second week, and the 7 days before the test kept for review.
+function addDays(d,n){ const x=new Date(d); x.setDate(x.getDate()+n); return x; }
 function weekPlan(rows,cfg){
   const today=new Date(); today.setHours(0,0,0,0);
   const end=new Date(cfg.date+"T00:00:00"), left=Math.round((end-today)/DAY);
   if(!cfg.date||!(left>0)) return `<p class="note">Pick a test date in the future to see your weeks.</p>`;
-  // All the weeks before the test (the last one is kept for review), but only the next 16 are shown.
-  const total=Math.ceil(left/7), weeks=Math.min(total,16), studyWeeks=total>=2?total-1:1;
-  const queue=rows.filter(r=>r.tier!=="gold"&&!(r.acc!=null&&r.acc>=.85&&r.tier==="green")).sort((a,b)=>b.pr-a.pr||b.w-a.w);
-  // One lesson per study day at most, and never more lessons than days left when the test is under a week away.
-  const per=Math.min(Math.ceil(queue.length/studyWeeks)||0,cfg.days,total===1?left:cfg.days);
-  const fits=per*studyWeeks, testsLeft=FULL_TESTS.filter(t=>testStatus(t.id).k==="avail");
-  let ti=0, html="";
-  for(let w=0;w<weeks;w++){
-    const from=new Date(today.getTime()+w*7*DAY), to=new Date(Math.min(from.getTime()+6*DAY,end.getTime()-DAY));
-    const last=w===total-1&&total>=2, items=[];
-    if(!last){ queue.slice(w*per,(w+1)*per).forEach(r=>items.push(`<li><a href="${lessonHref(r.slug)}">${r.name}</a> <span class="note">${r.tier?"retake the drill":"full lesson"}</span></li>`)); }
+  // Study weeks run from today up to 8 days before the test; the 7 days before the test are the
+  // review week, so it is always a full week. With a week or less to go there is one short week.
+  const studyDays=left>7?left-7:left;
+  // A leftover of 1 to 3 study days joins the week before it instead of making a tiny week.
+  let studyWeeks=Math.ceil(studyDays/7); if(studyWeeks>1&&studyDays%7>0&&studyDays%7<4) studyWeeks--;
+  const total=left>7?studyWeeks+1:1, weeks=total>16?15:total;
+  const strong=planGroups(rows).strong;
+  const queue=rows.filter(r=>!strong.includes(r)).sort((a,b)=>b.pr-a.pr||b.w-a.w);
+  const per=Math.min(Math.ceil(queue.length/studyWeeks)||0,cfg.days);
+  const testsLeft=FULL_TESTS.filter(t=>testStatus(t.id).k==="avail");
+  let ti=0, qi=0, html="";
+  for(let w=0;w<total;w++){
+    const last=total>=2&&w===total-1;
+    const from=last?addDays(end,-7):addDays(today,w*7), to=last?addDays(end,-1):addDays(today,w===studyWeeks-1?studyDays-1:w*7+6);
+    const n=last?0:Math.min(per,Math.round((to-from)/DAY)+1), items=[];
+    queue.slice(qi,qi+n).forEach(r=>items.push(`<li><a href="${lessonHref(r.slug)}">${r.name}</a> <span class="note">${r.tier?"retake the drill":"full lesson"}</span></li>`)); qi+=n;
+    if(w>=weeks&&!last) continue;
     if(w>=1&&!last) items.push(`<li>Review: retake one drill you finished last week, without looking at notes</li>`);
     if(w%2===1&&!last){ const t=testsLeft[ti++]; items.push(`<li><b>Full-length practice test</b>${t?`: <a href="${PATH.test}?start=${t.id}">${t.name}</a>`:""}, timed, in one sitting</li>`); }
     if(last){ const t=testsLeft[ti++]; items.push(`<li><b>Early in the week:</b> one last full-length test${t?` (<a href="${PATH.test}?start=${t.id}">${t.name}</a>)`:""}</li>`,`<li>Go over its missed questions and your saved takeaways</li>`,`<li>No new lessons. Rest the day before the test</li>`); }
     if(!items.length) items.push(`<li>Catch up on anything you missed, or retake a drill</li>`);
     const span=dayKey(from)===dayKey(to)?fmtDay(from):`${fmtDay(from)} – ${fmtDay(to)}`;
-    html+=`<div class="pweek"><div class="wh"><b>Week ${w+1}</b><span class="note">${span}</span></div><ul>${items.join("")}</ul></div>`;
+    if(w<weeks||last) html+=`<div class="pweek"><div class="wh"><b>${last?"Review week":`Week ${w+1}`}</b><span class="note">${span}</span></div><ul>${items.join("")}</ul></div>`;
   }
-  const over=queue.length-fits;
-  return `<p class="note">${left} day${left===1?"":"s"} to go · ${queue.length} skill${queue.length===1?"":"s"} to work on · ${total===1?`${per} lesson${per===1?"":"s"} before the test`:`about ${per} lesson${per===1?"":"s"} a week`}${total>16?" · showing the next 16 weeks":""}</p>
+  const over=queue.length-qi;
+  return `<p class="note">${left} day${left===1?"":"s"} to go · ${queue.length} skill${queue.length===1?"":"s"} to work on · ${total===1?`${qi} lesson${qi===1?"":"s"} before the test`:`about ${per} lesson${per===1?"":"s"} a week`}${total>16?" · showing the next 15 weeks and the review week":""}</p>
     ${over>0?`<p class="pwarn">${over} skill${over===1?" doesn't":"s don't"} fit before your test${total===1?"":` at ${cfg.days} study days a week. Add a day, or`}${total===1?". Focus":" focus"} on the skills at the top.</p>`:""}
     <div class="pweeks">${html}</div>
-    ${total>16?`<p class="note">Your test is ${total} weeks away. Later weeks keep the same pattern, and the week before your test is kept for review and one last full-length test.</p>`:""}`;
+    ${total>16?`<p class="note">Your test is ${total} weeks away. The weeks not shown keep the same pattern.</p>`:""}`;
 }
 // A saved value is loaded only if it is JSON of the shape this site writes for that key.
 function validProgress(k,v){
@@ -1519,7 +1526,7 @@ function progressKeys(){ const ks=[]; try{ for(let i=0;i<localStorage.length;i++
 
 function viewPlan(){
   setNav("study");
-  const rows=planRows(), g=planGroups(rows), {tests,taken}=testSkillStats(), mastered=masteredCount(), st=streak();
+  const rows=planRows(), g=planGroups(rows), {tests,taken,old}=testSkillStats(), mastered=masteredCount(), st=streak();
   const started=taken||rows.some(r=>r.tier);
   const pc=lsGet("satp-plan",{})||{}, cfg={date:/^\d{4}-\d\d-\d\d$/.test(pc.date)?pc.date:"", days:[2,3,4,5,6,7].includes(+pc.days)?+pc.days:5};
   const hist=histList(), latest=hist[hist.length-1];
@@ -1533,10 +1540,10 @@ function viewPlan(){
       <div><span class="eyebrow">Study streak</span><b>${st}<small> day${st===1?"":"s"}</small></b></div>
       <div><span class="eyebrow">Latest score</span><b>${latest&&latest.total?latest.total:"—"}</b></div>
     </div>
-    ${started?"":`<div class="panel nb pstart"><h2>Start with one full-length test</h2><p>Your plan gets personal once it has results. A full-length test shows how you do on every skill at once. You can also start with any lesson: its 10-question drill counts too.</p><div class="row"><a class="btn" href="${PATH.test}">Take a practice test</a><a class="btn ghost" href="${lessonHref(LESSONS[0])}">Start the first lesson</a></div></div>`}
+    ${started?"":`<div class="panel nb pstart"><h2>Start with one full-length test</h2><p>Your plan gets personal once it has results. A full-length test shows how you do on every skill at once. You can also start with any lesson: its 10-question drill counts too.</p><div class="row"><a class="btn" href="${PATH.test}">Take a practice test</a><a class="btn ghost" href="${lessonHref(g.next[0]?g.next[0].slug:LESSONS[0])}">Start the first lesson</a></div></div>`}
     ${g.due.length?`<section class="stack" style="gap:12px" aria-labelledby="due"><h2 id="due">Reviews due (${g.due.length})</h2><p class="note">Skills you mastered a while ago. Retake the drill to keep them fresh.</p><div class="pskills">${g.due.map(r=>planCard(r)).join("")}</div></section>`:""}
     <section class="stack" style="gap:12px" aria-labelledby="next"><h2 id="next">Study next</h2>
-      <p class="note">${tests?`Ranked by how often each skill shows up on the SAT and how many questions you're missing${taken>tests?`. ${taken-tests} older test${taken-tests===1?" was":"s were"} taken before results were saved by skill, so ${taken-tests===1?"it isn't":"they aren't"} counted here`:""}.`:taken?"Your earlier tests were taken before this site saved results by skill, so for now this list follows how often each skill shows up on the SAT. Your next full-length test makes it personal.":"Until you take a test, this list follows how often each skill shows up on the SAT."}</p>
+      <p class="note">${tests?`Ranked by how often each skill shows up on the SAT and how many questions you're missing${old>0?`. ${old} older test${old===1?" was":"s were"} taken before results were saved by skill, so ${old===1?"it isn't":"they aren't"} counted here`:""}.`:taken?"Your earlier tests were taken before this site saved results by skill, so for now this list follows how often each skill shows up on the SAT. Your next full-length test makes it personal.":"Until you take a test, this list follows how often each skill shows up on the SAT."}</p>
       <div class="pskills">${g.next.map(r=>planCard(r)).join("")}</div></section>
     ${g.quick.length?`<section class="stack" style="gap:12px" aria-labelledby="quick"><h2 id="quick">Quick wins</h2><p class="note">You get most of these right already. A little work turns them into sure points.</p><div class="pskills">${g.quick.map(r=>planCard(r)).join("")}</div></section>`:""}
     <section class="panel nb stack" style="gap:14px" aria-labelledby="weeks"><h2 id="weeks">Your weekly plan</h2>
@@ -1553,11 +1560,11 @@ function viewPlan(){
       <p>The plan looks at two things: your results on full-length practice tests and your scores on each lesson's 10-question drill. Every test question belongs to one of the 30 skills on the digital SAT, so after a test the plan knows how many questions you got right in each skill.</p>
       <h3>How skills are ranked</h3>
       <p>Each skill gets a priority from three parts. First, how much of the SAT it covers: the eight content areas take up different shares of their section, and that share is split across their skills. Second, how many questions you are missing in that skill, with your newest test counting most and up to five tests used. Third, your lesson drill: a Gold drill (10 out of 10) lowers a skill's priority, a Mastered drill (8 or 9) lowers it a little, and a drill below 8 raises it.</p>
-      <p>Skills you already get right at least 85% of the time move to Strong skills. Skills between 70% and 85% are Quick wins: you already know most of the idea, so a short lesson often turns them into reliable points.</p>
+      <p>Skills you already get right at least 85% of the time move to Strong skills. Skills between 70% and 85% are Quick wins (up to three, once you have answered at least 4 test questions in the skill): you already know most of the idea, so a short lesson often turns them into reliable points.</p>
       <h3>Why mastered skills come back</h3>
       <p>Memory fades without practice. Spacing your reviews out, rather than studying a skill once, is one of the best-supported ways to make learning stick. So a Mastered skill shows "Review due" after 7 days and a Gold skill after 14. Retaking the drill resets the clock.</p>
       <h3>How the weekly plan is built</h3>
-      <p>Pick your test date and how many days a week you can study. The plan gives each study day one lesson, starting with your highest-priority skills, adds a full-length practice test every second week, and keeps the last week for light review and one final test. A lesson with its drill takes about 30 to 45 minutes, and a full-length test takes 2 hours and 14 minutes.</p>
+      <p>Pick your test date and how many days a week you can study. The plan spreads the skills that still need work evenly over the weeks, at most one lesson per study day, starting with your highest-priority skills. It adds a full-length practice test every second week and keeps the 7 days before your test for light review and one final test. A lesson with its drill takes about 30 to 45 minutes, and a full-length test takes 2 hours and 14 minutes.</p>
       <p>Your plan updates itself: take another test or finish another drill and the list changes the next time you open this page. To learn the test's timing and tools, read <a href="${PATH.intro}">About the SAT</a>.</p>
     </section>
   </div>`;

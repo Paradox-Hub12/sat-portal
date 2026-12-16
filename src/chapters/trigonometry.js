@@ -8,7 +8,7 @@ module.exports = {
   minutes: 11,
   lesson: "right-triangles-and-trigonometry",
   next: ["circles", "Circles, radians and circle equations"],
-  intro: "SAT trigonometry stays inside right triangles. You need three ratios, the habit of labeling sides from the angle you're using, and one identity that connects sine and cosine.",
+  intro: "Most SAT trigonometry stays inside right triangles (the rest, radians and arcs, is in the Circles chapter). You need three ratios, the habit of labeling sides from the angle you're using, and one identity that connects sine and cosine.",
   inShort: [
     "sin = opposite / hypotenuse, cos = adjacent / hypotenuse, tan = opposite / adjacent (SOH-CAH-TOA).",
     "Label opposite and adjacent from the angle in the question; they swap for the other acute angle.",
