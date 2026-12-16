@@ -5,14 +5,16 @@ const M = (s) => `<span class="ls-math">${s}</span>`;
 module.exports = {
   h1: "Exponential models",
   unit: "Math · Unit 2: Advanced Math · Chapter 6",
-  minutes: 12,
+  minutes: 17,
   lesson: "nonlinear-functions",
   next: ["nonlinear-systems-and-transformations", "Nonlinear systems and transformations"],
-  intro: "Populations, savings, medicine in the bloodstream and car values all change by a percent, not a fixed amount. This chapter shows how to spot exponential change, write the model, and read what each number means.",
+  intro: "Populations, savings, medicine in the bloodstream and car values all change by a percent, not a fixed amount. This chapter explains why that makes them exponential, shows how to spot exponential change in a table or graph, how to write the model, and how to read what each number in it means.",
   inShort: [
     "Linear change adds the same amount each step; exponential change multiplies by the same factor.",
     "Growth: a(1 + r)ᵗ. Decay: a(1 − r)ᵗ. A 15% drop uses 0.85.",
-    "Doubling every d years is a · 2^(t/d); halving every d hours is a · (1/2)^(t/d)."
+    "a is the starting value (the y-intercept); b is the factor for each step.",
+    "Doubling every d years is a · 2^(t/d); halving every d hours is a · (1/2)^(t/d).",
+    "Exponential growth always overtakes linear growth eventually."
   ],
   keys: [
     { big: "a · bᵗ", t: "The model", d: "a is the start, b is the factor each step." },
@@ -21,15 +23,22 @@ module.exports = {
   ],
   sections: [
     {
+      id: "why", title: "Adding versus multiplying",
+      short: "If each step adds the same amount, it's linear. If each step multiplies by the same factor, it's exponential.",
+      body: `<p>Two friends each start with $100. One adds $10 every month: 100, 110, 120, 130. The other's money grows 10% every month: 100, 110, 121, 133.10. At first they look almost the same. But the second friend's 10% is taken on a bigger amount each time, so the gains grow: after 2 years, the first has $340 and the second has about $985.</p>
+<p>That is the difference between <b>linear</b> and <b>exponential</b> change. Linear change adds a fixed amount each step. Exponential change multiplies by a fixed <b>factor</b> each step. Anything that changes by a percent, such as interest, population growth or depreciation, is exponential, because a percent of a changing amount is a multiplication.</p>`
+    },
+    {
       id: "spot", title: "Linear or exponential?",
       short: "Look at how the outputs change for equal steps in x: the same difference means linear, the same ratio means exponential.",
       body: `<p>In the table 5, 15, 45, 135, each value is 3 times the one before, so it is exponential: ${M("y = 5 · 3ˣ")}. In 5, 15, 25, 35, each value is 10 more, so it is linear: ${M("y = 5 + 10x")}.</p>
-<p>Exponential growth starts slowly and then outpaces any linear model eventually.</p>`
+<p>On a graph, linear change is a straight line. Exponential growth is a curve that starts flat and then rises faster and faster; exponential decay drops quickly at first and then levels off toward zero without ever reaching it. Exponential growth starts slowly and then outpaces any linear model eventually.</p>`
     },
     {
       id: "write", title: "Writing and reading the model",
       short: "Start value times (1 ± rate) to the power of the number of periods.",
-      body: `<p>In ${M("V(t) = 1,200(0.9)ᵗ")}, 1,200 is the value at ${M("t = 0")} and 0.9 means each year's value is 90% of the year before, a 10% decrease.</p>
+      body: `<p>Every exponential model has the shape ${M("y = a · bᵗ")}. When ${M("t = 0")}, ${M("b⁰ = 1")}, so ${M("y = a")}: <b>a is the starting value</b>, which is also the y-intercept of the graph. <b>b is the growth factor</b>, what you multiply by each period. If ${M("b > 1")}, the amount grows by ${M("(b − 1)")} as a percent; if ${M("b < 1")}, it shrinks by ${M("(1 − b)")}.</p>
+<p>In ${M("V(t) = 1,200(0.9)ᵗ")}, 1,200 is the value at ${M("t = 0")} and 0.9 means each year's value is 90% of the year before, a 10% decrease.</p>
 <p>When the period isn't 1 unit, put it in the exponent: a medicine with a half-life of 6 hours follows ${M("A = 80(1/2)^(t/6)")}.</p>`,
       lab: { type: "steps", title: "Build the model",
         intro: "Step through each situation.",
@@ -54,13 +63,36 @@ module.exports = {
       id: "rewrite", title: "Changing the time unit",
       short: "Rewrite the exponent to show the rate per month, per half-year or per decade.",
       body: `<p>The SAT sometimes asks for an equivalent model that shows a different period. ${M("50(1.69)ᵗ")} per year equals ${M("50(1.3)²ᵗ")}, because ${M("1.3² = 1.69")}. That form shows 30% growth every half-year.</p>
-<p>Similarly, ${M("a(1.08)ᵗ")} per year is ${M("a(1.08^(1/12))^(12t)")} per month: about 0.64% a month, not 8/12 %.</p>`,
+<p>Similarly, ${M("a(1.08)ᵗ")} per year is ${M("a(1.08^(1/12))^(12t)")} per month: about 0.64% a month, not 8/12 %.</p>
+<p>Going the other way, if a model is written per month as ${M("a(1.01)^(12t)")} with ${M("t")} in years, the yearly factor is ${M("1.01¹² ≈ 1.127")}, about 12.7% a year. The exponent rules from earlier make every one of these rewrites possible.</p>`,
       worked: { title: "Worked example: doubling",
         stem: "A culture starts with 200 bacteria and doubles every 5 hours. How many bacteria are there after 20 hours?",
         steps: [
           ["Write the model.", `${M("N = 200 · 2^(t/5)")}.`],
           ["Count doubling periods.", "20/5 = 4."],
           ["Compute.", `${M("200 · 2⁴ = 200 · 16 = 3,200")}.`]] }
+    },
+    {
+      id: "sat", title: "How the SAT makes it harder",
+      short: "Interpretation questions, rate versus factor, and models with unusual periods.",
+      body: `<ul><li><b>\"What does this number represent?\"</b> The number in front is the starting amount. The base is the factor per period; subtract it from 1 (or 1 from it) to get the percent.</li>
+<li><b>Factor versus rate.</b> Choices like ${M("(0.06)ᵗ")}, ${M("(1.6)ᵗ")} and ${M("(1.06)ᵗ")} for 6% growth. Only ${M("1.06")} is right.</li>
+<li><b>Odd periods.</b> \"Increases by 3% every 4 months, t in years\" means ${M("(1.03)^(3t)")}, since there are 3 four-month periods in a year.</li>
+<li><b>Linear versus exponential comparisons.</b> A table with two columns, and a question about which grows by a percent and which by an amount.</li>
+<li><b>Decay that never reaches zero.</b> A half-life model halves forever; it gets close to 0 but never gets there.</li></ul>`,
+      worked: { title: "Worked example: an unusual period",
+        stem: "A town's population was 9,000 at the start of 2020 and has grown by 2% every 6 months since then. Which expression gives the population t years after the start of 2020?",
+        steps: [
+          ["Find the factor per period.", "2% growth means × 1.02 each 6-month period."],
+          ["Count periods in t years.", "There are 2 six-month periods in a year, so 2t periods in t years."],
+          ["Write the model.", `${M("9,000(1.02)^(2t)")}.`],
+          ["Check with t = 1.", "Two periods: 9,000 × 1.02 × 1.02 = 9,363.6. A common wrong choice, 9,000(1.02)^(t/2), would give only half a period of growth in a whole year."]] }
+    },
+    {
+      id: "timing", title: "Timing and Desmos",
+      short: "Interpretation questions take seconds. Use Desmos for \"when does it reach…\" and \"which is bigger\".",
+      body: `<p>Questions that ask what a number means need no calculation, just the model's anatomy. Questions that ask for a value at a time are one calculation; use parentheses in the calculator: ${M("24000(0.85)^2")}.</p>
+<p>For \"after how many years will it first exceed…\", graph the model and the target line in Desmos and read the crossing, or make a table with whole-number t values. The same works for comparing a linear and an exponential model.</p>`
     }
   ],
   check: [
@@ -75,7 +107,11 @@ module.exports = {
     { lvl: "Medium", stem: `The value, in dollars, of a delivery van ${M("t")} years after purchase is ${M("V(t) = 2,500(0.8)ᵗ")}. Which statement is true?`, choices: ["The value decreases by 20% each year.", "The value decreases by 80% each year.", "The value decreases by $500 each year.", "The value increases by 20% each year."], answer: 0,
       why: ["0.8 keeps 80% each year: a 20% decrease.", "That would be a factor of 0.2.", "$500 is only the first year's drop; later drops are smaller.", "A factor below 1 means a decrease."] },
     { lvl: "Hard", stem: `A model is ${M("P(t) = 40(1.44)ᵗ")}, where t is in years. Which equivalent model shows the growth rate per half-year?`, choices: [`${M("40(1.2)²ᵗ")}`, `${M("40(1.22)²ᵗ")}`, `${M("40(1.44)^(t/2)")}`, `${M("40(1.12)²ᵗ")}`], answer: 0,
-      why: ["1.2² = 1.44, so this is equal, and it shows 20% growth each half-year.", "1.22² ≈ 1.488, not 1.44: halving the rate doesn't work.", "This is not equivalent; it grows more slowly.", "1.12² ≈ 1.254, not 1.44."] }
+      why: ["1.2² = 1.44, so this is equal, and it shows 20% growth each half-year.", "1.22² ≈ 1.488, not 1.44: halving the rate doesn't work.", "This is not equivalent; it grows more slowly.", "1.12² ≈ 1.254, not 1.44."] },
+    { lvl: "Medium", stem: `The balance, in dollars, of a savings account ${M("t")} years after it was opened is ${M("B(t) = 1,800(1.05)ᵗ")}. What is the best interpretation of 1,800 in this context?`, choices: ["The balance when the account was opened", "The amount the balance grows each year", "The balance after one year in the account", "The percent the balance grows each year"], answer: 0,
+      why: ["At t = 0 the model gives 1,800, the starting balance.", "The yearly growth changes; it's 5% of the current balance.", "After one year the balance is 1,800 × 1.05 = 1,890.", "The percent comes from 1.05, not 1,800."] },
+    { lvl: "Hard", stem: "Plan A starts at 500 and increases by 60 each year. Plan B starts at 500 and increases by 10% each year. After how many whole years will plan B's value first be greater than plan A's?", num: 5,
+      exp: "Plan A: 500 + 60t. Plan B: 500(1.1)ᵗ. Year 4: A = 740, B ≈ 732.05. Year 5: A = 800, B ≈ 805.26. Plan B first pulls ahead after 5 years." }
   ],
-  takeaway: "Equal ratios mean exponential. Write start × factor^(periods), with the factor 1 + r or 1 − r, and put the period length in the exponent. To show another time unit, rewrite the factor so the model stays equal."
+  takeaway: "Adding the same amount is linear; multiplying by the same factor is exponential. Write start × factor^(periods), with the factor 1 + r or 1 − r, and put the period length in the exponent. To show another time unit, rewrite the factor so the model stays equal."
 };
