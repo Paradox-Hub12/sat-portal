@@ -369,7 +369,7 @@
       "D": "completed"
      },
      "answer": "C",
-     "explanation": "Choice C is the best answer. A future time clause with when conventionally uses present tense for a scheduled future event. Choice D is incorrect. “Completed” conflicts with next month. Choice A is incorrect because it previously conflicts with the stated future timing. Choice B is incorrect. “Will complete” is not the standard tense in this future time subordinate clause."
+     "explanation": "Choice C is the best answer. A future time clause with when conventionally uses present tense for a scheduled future event. Choice D is incorrect. “Completed” conflicts with next month. Choice A is incorrect because “previously” conflicts with the stated future timing. Choice B is incorrect. “Will complete” is not the standard tense in this future time subordinate clause."
     },
     {
      "id": "rw1-21",
@@ -1486,7 +1486,7 @@
       "D": "x ≤ −2"
      },
      "answer": "B",
-     "explanation": "Choice B is correct. Write f(x)=a(x+4), g(x)=2a(x−2) with a>0. Divide the comparison by a: x+4≥2x−4, so x≤8. Choice D combines the zeros without incorporating the slope ratio. Choice C uses the solution set of g(x)≥0 instead of comparing the two functions. Choice A reverses the comparison direction after dividing by a negative coefficient."
+     "explanation": "Choice B is correct. Write f(x)=a(x+4), g(x)=2a(x−2) with a>0. Divide the comparison by a: x+4≥2x−4, so x≤8. Choice D ignores the slope ratio; comparing a(x + 4) with 2a(x − 2) gives x ≤ 8, not x ≤ −2. Choice C uses the solution set of g(x)≥0 instead of comparing the two functions. Choice A reverses the comparison direction after dividing by a negative coefficient."
     },
     {
      "id": "math2-08",

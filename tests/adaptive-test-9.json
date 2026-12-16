@@ -486,7 +486,7 @@
       "D": "The original telescope has a mirror 0.8 meters wide and is used for studying variable stars."
      },
      "answer": "C",
-     "explanation": "Choice C is the best answer. The choice compares both diameters and specifies the factor of two. Choice B is incorrect. The shared use does not compare mirror size. Choice D is incorrect because it only one diameter is stated. Choice A is incorrect. Dates and research use do not compare diameters."
+     "explanation": "Choice C is the best answer. The choice compares both diameters and specifies the factor of two. Choice B is incorrect. The shared use does not compare mirror size. Choice D is incorrect because only one diameter is stated. Choice A is incorrect. Dates and research use do not compare diameters."
     },
     {
      "id": "rw1-27",
@@ -620,7 +620,7 @@
       "D": "It compares several collections and identifies their different recording methods."
      },
      "answer": "A",
-     "explanation": "Choice A is the best answer. The metadata enables comparisons and identification. Choice D is incorrect because it only one collection is described. Choice C is incorrect. No theory is introduced or abandoned. Choice B is incorrect. No reduction in collecting is proposed."
+     "explanation": "Choice A is the best answer. The metadata enables comparisons and identification. Choice D is incorrect because only one collection is described. Choice C is incorrect. No theory is introduced or abandoned. Choice B is incorrect. No reduction in collecting is proposed."
     },
     {
      "id": "rw2e-07",
@@ -1024,7 +1024,7 @@
       "D": "Plant wax resisted water best, while mineral powder resisted scratches most effectively."
      },
      "answer": "D",
-     "explanation": "Choice D is the best answer. The two distinct advantages explain why the choice depends on intended use. Choice B is incorrect. The recommendation is misstated and no reason is supplied. Choice C is incorrect because it only water resistance is addressed. Choice A is incorrect because it only scratch resistance is addressed."
+     "explanation": "Choice D is the best answer. The two distinct advantages explain why the choice depends on intended use. Choice B is incorrect. The recommendation is misstated and no reason is supplied. Choice C is incorrect because only water resistance is addressed. Choice A is incorrect because only scratch resistance is addressed."
     }
    ]
   },

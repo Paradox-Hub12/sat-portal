@@ -2545,7 +2545,7 @@
       "D": "200(0.5)<sup><i>d</i>/4</sup>"
      },
      "answer": "A",
-     "explanation": "Choice A is correct. One day is 24 hours, so t = 24d and M = 200(0.5)^(24d/6) = 200(0.5)^(4d) = 200((0.5)⁴)^d = 200(0.0625)^d. Choice D is incorrect because it results from dividing 24 by 6 the wrong way: it uses t = d/4 instead of t = 24d. Choice B is incorrect because it uses (0.5)² instead of (0.5)⁴, as if the mass halved every 12 hours. Choice C is incorrect because it uses t = d/24 instead of t = 24d, dividing by 24 instead of multiplying."
+     "explanation": "Choice A is correct. One day is 24 hours, so t = 24d and M = 200(0.5)^(24d/6) = 200(0.5)^(4d) = 200((0.5)⁴)^d = 200(0.0625)^d. Choice D is incorrect because it divides the wrong way, using 6/24 instead of 24/6, which gives the exponent d/4 instead of 4d. Choice B is incorrect because it uses (0.5)² instead of (0.5)⁴, as if the mass halved every 12 hours. Choice C is incorrect because it uses t = d/24 instead of t = 24d, dividing by 24 instead of multiplying."
     },
     {
      "id": "math2h-19",

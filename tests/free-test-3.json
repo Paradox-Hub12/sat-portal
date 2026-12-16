@@ -92,8 +92,8 @@
      "prompt": "Which choice best describes the function of the second sentence in the overall structure of the text?",
      "choices": {
       "A": "It introduces the explanation that astronomers eventually accepted for the signal.",
-      "B": "It suggests that the research team doubted the accuracy of Bell Burnell’s data.",
-      "C": "It conveys how unusual the signal seemed by describing the team’s half-serious first label for it.",
+      "B": "It suggests that the research team doubted the accuracy of the data Bell Burnell had collected.",
+      "C": "It conveys how strange the signal seemed by noting the team’s joking label for it.",
       "D": "It explains why Bell Burnell had helped build the radio telescope."
      },
      "answer": "C",
@@ -110,7 +110,7 @@
      "prompt": "Which choice best describes the function of the underlined sentence in the text as a whole?",
      "choices": {
       "A": "It explains that the uncle is dissatisfied with Amaru’s work on the boat.",
-      "B": "It reveals that Amaru has come to understand his uncle’s habit in a new way.",
+      "B": "It reveals that Amaru now sees his uncle’s habit differently.",
       "C": "It suggests that Amaru is impatient to put the boat in the water.",
       "D": "It indicates that the uncle plans to sell the boat after forty years."
      },
@@ -128,12 +128,12 @@
      "prompt": "Based on the texts, how would the author of Text 2 most likely respond to the conclusion in Text 1?",
      "choices": {
       "A": "By agreeing that opt-out systems always increase the number of transplants",
-      "B": "By suggesting that higher registration rates may not by themselves increase transplants, since other factors also matter",
-      "C": "By claiming that families should not be consulted about organ donation",
+      "B": "By suggesting that higher registration rates alone may not increase transplants",
+      "C": "By claiming that doctors should stop asking families for permission before removing organs",
       "D": "By arguing that opt-out systems lower registration rates"
      },
      "answer": "B",
-     "explanation": "Choice B is the best answer because Text 2 notes that transplants didn’t always rise after switching to opt-out systems, explains that families’ reluctance still affects donations, and says the largest gains came with staff training and coordination. The author would likely say that higher registration alone isn’t enough. Choice D is incorrect because Text 2 doesn’t dispute that opt-out systems raise registration rates. Choice C is incorrect because Text 2 describes families being consulted without arguing that they shouldn’t be. Choice A is incorrect because Text 2 says transplants “did not always rise.”"
+     "explanation": "Choice B is the best answer because Text 2 notes that transplants didn’t always rise after switching to opt-out systems, explains that families’ reluctance still affects donations, and says the largest gains came with staff training and coordination. The author would likely say that higher registration alone isn’t enough. Choice D is incorrect because Text 2 doesn’t dispute that opt-out systems raise registration rates. Choice C is incorrect because Text 2 describes doctors asking families for permission without arguing that they should stop. Choice A is incorrect because Text 2 says transplants “did not always rise.”"
     },
     {
      "id": "rw1-08",
@@ -148,7 +148,7 @@
       "A": "Bowerbirds have begun to prefer plastic objects over natural ones.",
       "B": "Female bowerbirds help males gather objects to decorate their bowers.",
       "C": "Bowerbirds use their bowers as safe places to raise their young.",
-      "D": "Male bowerbirds build and decorate structures whose purpose is to attract mates."
+      "D": "Male bowerbirds build decorated bowers solely to attract mates."
      },
      "answer": "D",
      "explanation": "Choice D is the best answer because the text explains that males build decorated bowers whose “only function is to attract females.” Choice C is incorrect because the text says the bowers “serve no purpose for raising young.” Choice B is incorrect because the text says females visit bowers, not that they help build them. Choice A is incorrect because plastic is mentioned as one of many decorations, and the text doesn’t say the birds prefer it."
@@ -166,7 +166,7 @@
       "A": "Odile finds the office work easier than baking.",
       "B": "Odile struggles to remember which tasks belong to her new position.",
       "C": "Odile regrets accepting the promotion and plans to return to her old job.",
-      "D": "Odile takes on her new duties without giving up the work she has always valued."
+      "D": "Odile takes on her new role without giving up the work she values."
      },
      "answer": "D",
      "explanation": "Choice D is the best answer because Odile hesitates between the kitchen and the office, then kneads the first batch of dough before turning to the order sheets, showing that she accepts her new role while holding on to the baking she has always done. Choice C is incorrect because nothing suggests she regrets the promotion; she does sit down with the orders. Choice B is incorrect because her pause in the doorway reflects a choice about priorities, not confusion about her duties; she remembers that she is “supposed to be in the office.” Choice A is incorrect because the text doesn’t compare how easy the two kinds of work are."
@@ -200,9 +200,9 @@
      "prompt": "Which finding, if true, would most effectively address the skeptics’ objection?",
      "choices": {
       "A": "Most students say that they prefer rereading to taking practice tests.",
-      "B": "Highly motivated students tend to spend more total time studying than other students do.",
-      "C": "Students who reported taking many practice tests earned higher grades than students who reported taking few.",
-      "D": "When the same students studied some topics by testing and others by rereading, they later remembered more of the topics they had studied by testing."
+      "B": "Highly motivated students tend to spend more total time studying, including time spent rereading, than other students do.",
+      "C": "Students who reported taking many practice tests earned higher final grades than students who reported taking few or none.",
+      "D": "When the same students used testing for some topics and rereading for others, they remembered more of the tested topics."
      },
      "answer": "D",
      "explanation": "Choice D is the best answer because comparing the same students across two study methods holds motivation constant. If those students still remembered more of what they studied by testing, motivation can’t explain the difference. Choice C is incorrect because it compares different students, which is exactly the comparison the skeptics criticize. Choice A is incorrect because students’ preferences don’t show which method works better. Choice B is incorrect because it supports the skeptics’ point that motivated students differ in other ways, rather than addressing it."
@@ -316,10 +316,10 @@
       "A": "the microbes that build stromatolites first evolved in very salty lagoons.",
       "B": "stromatolites were less common in the distant past than they are today.",
       "C": "salty water causes microbes to form stromatolites more quickly than ordinary seawater does.",
-      "D": "grazing animals may have caused the decline of stromatolites, which now survive mainly where such animals are scarce."
+      "D": "grazing animals may have contributed to the sharp decline of stromatolites."
      },
      "answer": "D",
-     "explanation": "Choice D is the best answer because stromatolites declined when grazing animals that eat microbial mats became widespread, and today they survive mainly in salty lagoons where few animals live. Together, these facts suggest that grazers caused the decline and that stromatolites persist where grazers are scarce. Choice C is incorrect because the text gives no information about how fast stromatolites form in different waters. Choice B is incorrect because the text says stromatolites were once common worldwide and are now limited to a few places. Choice A is incorrect because the text doesn’t say where the microbes first evolved."
+     "explanation": "Choice D is the best answer because stromatolites declined when grazing animals that eat microbial mats became widespread, and today they survive mainly in salty lagoons where few animals live. Together, these facts suggest that grazers contributed to the decline. Choice C is incorrect because the text gives no information about how fast stromatolites form in different waters. Choice B is incorrect because the text says stromatolites were once common worldwide and are now limited to a few places. Choice A is incorrect because the text doesn’t say where the microbes first evolved."
     },
     {
      "id": "rw1-15",
@@ -512,9 +512,9 @@
      "prompt": "The student wants to emphasize the significance of Wu’s experiment. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
      "choices": {
       "A": "The 1957 Nobel Prize went to two theorists rather than to Chien-Shiung Wu.",
-      "B": "In 1956, Chien-Shiung Wu designed and carried out an experiment testing a principle called parity.",
+      "B": "In 1956, Chien-Shiung Wu designed and carried out an experiment testing parity, a principle concerning whether nature distinguishes left from right.",
       "C": "Chien-Shiung Wu, an experimental physicist, lived from 1912 to 1997.",
-      "D": "Chien-Shiung Wu’s 1956 experiment overturned a principle most physicists had assumed was always true, showing that nature can distinguish left from right."
+      "D": "Chien-Shiung Wu’s 1956 experiment overturned a principle that most physicists had assumed was always true."
      },
      "answer": "D",
      "explanation": "Choice D is the best answer because it emphasizes the experiment’s significance by stating that it overturned a widely held assumption. Choice C is incorrect because it gives only Wu’s dates. Choice B is incorrect because it describes the experiment without saying what it showed. Choice A is incorrect because it focuses on who received the Nobel Prize rather than on the importance of the experiment."
@@ -548,12 +548,12 @@
      "prompt": "The student wants to present Banneker’s scientific work to an audience unfamiliar with him. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
      "choices": {
       "A": "Benjamin Banneker, a free Black man, lived in Maryland from 1731 to 1806.",
-      "B": "Self-taught astronomer and mathematician Benjamin Banneker (1731–1806) published almanacs of his own astronomical calculations and helped survey the land for the new national capital.",
+      "B": "Self-taught astronomer and mathematician Benjamin Banneker (1731–1806) published almanacs of his own astronomical calculations.",
       "C": "From 1792 to 1797, Banneker published almanacs that contained his own calculations.",
-      "D": "In addition to building a wooden clock, Banneker helped survey the land for the new national capital in 1791."
+      "D": "In addition to building a wooden clock that kept accurate time for decades, Banneker helped survey the land for the new national capital in 1791."
      },
      "answer": "B",
-     "explanation": "Choice B is the best answer because it introduces Banneker by full name, dates, and field for an unfamiliar audience and then describes two examples of his scientific work. Choice A is incorrect because it introduces Banneker without describing his scientific work. Choice C is incorrect because it uses only his last name and doesn’t explain who he was, which an unfamiliar audience would need. Choice D is incorrect because it also uses only his last name and doesn’t identify him as an astronomer and mathematician."
+     "explanation": "Choice B is the best answer because it introduces Banneker by full name, dates, and field for an unfamiliar audience and then describes an example of his scientific work, his almanacs of astronomical calculations. Choice A is incorrect because it introduces Banneker without describing his scientific work. Choice C is incorrect because it uses only his last name and doesn’t explain who he was, which an unfamiliar audience would need. Choice D is incorrect because it also uses only his last name and doesn’t identify him as an astronomer and mathematician."
     }
    ]
   },
@@ -663,7 +663,7 @@
      "prompt": "Which choice best states the main purpose of the text?",
      "choices": {
       "A": "To show how a remembered piece of advice helps Nadia overcome a moment of fear",
-      "B": "To explain why Nadia chose to perform a sonata at her recital",
+      "B": "To explain why Nadia chose to perform a sonata rather than a shorter piece at her recital",
       "C": "To suggest that Nadia has not practiced enough to perform well",
       "D": "To describe the audience that has come to hear Nadia’s recital"
      },
@@ -683,7 +683,7 @@
       "A": "By arguing that humans arrived in most regions only after the large animals had already disappeared",
       "B": "By suggesting that the extinctions happened too gradually to have had any single cause",
       "C": "By claiming that climate change, not hunting, was responsible for the extinctions in every region",
-      "D": "By agreeing that humans played a role in the extinctions but questioning whether hunting alone can account for them in every region"
+      "D": "By agreeing that humans played a role but doubting that hunting alone explains every extinction"
      },
      "answer": "D",
      "explanation": "Choice D is the best answer because Text 2 accepts that hunting “likely pushed populations . . . past the point of recovery” but says that “no single cause fits every case,” noting that climate change also put animals under strain. The author would likely agree that humans played a role while doubting that hunting alone explains every extinction. Choice A is incorrect because Text 2 acknowledges that in some regions extinctions “followed the arrival of humans.” Choice C is incorrect because Text 2 gives hunting a role and says no single cause fits every case. Choice B is incorrect because Text 2 doesn’t discuss how quickly the extinctions happened."
@@ -698,7 +698,7 @@
      "passage": "Northern elephant seals spend months at sea, where sharks and killer whales hunt them near the surface. Using sensors that recorded brain activity, researchers found that the seals sleep only about two hours a day while at sea, in naps lasting several minutes each. Strikingly, the seals take these naps during deep dives, sometimes spiraling slowly downward hundreds of meters below the surface, far from the depths where predators are most common. On land, by contrast, the seals often sleep for more than ten hours a day.",
      "prompt": "Which choice best states the main idea of the text?",
      "choices": {
-      "A": "While at sea, elephant seals sleep very little and appear to nap during dives that keep them away from predators.",
+      "A": "At sea, elephant seals sleep little, napping during deep dives away from predators.",
       "B": "Elephant seals sleep more while at sea than they do on land.",
       "C": "Researchers have only recently found a way to record the brain activity of marine mammals.",
       "D": "Sharks and killer whales are the main reason elephant seals spend months at sea."
@@ -719,7 +719,7 @@
       "A": "The fleets failed to reach the distant regions they had been sent to visit.",
       "B": "Zheng He decided that further voyages of conquest were unlikely to succeed.",
       "C": "Distant rulers refused to send gifts to the Ming emperor.",
-      "D": "Officials at court believed the voyages cost too much and drew attention away from dangers on the northern border."
+      "D": "Court officials viewed them as a costly distraction."
      },
      "answer": "D",
      "explanation": "Choice D is the best answer because the text states that court officials “considered the voyages a costly distraction from threats along China’s northern border” and ended them. Choice A is incorrect because the text says the fleets reached as far as East Africa. Choice C is incorrect because the text doesn’t say that rulers refused to send gifts. Choice B is incorrect because the text says the voyages weren’t mainly voyages of conquest, and it attributes the decision to end them to court officials, not to Zheng He."
@@ -734,13 +734,13 @@
      "passage": "Glass frogs, which live in the forests of Central and South America, have nearly see-through skin and muscles, but their bright red blood should make them easy for predators to spot. Biologist Carlos Taboada and colleagues hypothesized that while the frogs sleep during the day, they hide nearly all of their red blood cells in a single organ, the liver, whose mirrorlike covering conceals what is inside.",
      "prompt": "Which finding, if true, would most directly support the researchers’ hypothesis?",
      "choices": {
-      "A": "Glass frogs sleep on the undersides of leaves, where their green color blends in with the leaf.",
-      "B": "The livers of glass frogs are larger, relative to body size, than the livers of most other frogs.",
-      "C": "Glass frogs that are awake and active at night are much less transparent than sleeping frogs, and the amount of red blood cells in their livers is far lower.",
+      "A": "Glass frogs sleep on the undersides of leaves during the day, where their green color blends in with the leaf.",
+      "B": "The livers of glass frogs are larger, relative to body size, than those of most other frogs, including other transparent species.",
+      "C": "Frogs active at night are far less transparent than sleeping frogs and have far fewer red blood cells in their livers.",
       "D": "Predators of glass frogs hunt mainly by sight rather than by smell."
      },
      "answer": "C",
-     "explanation": "Choice C is the best answer because it links the frogs’ transparency to the location of their red blood cells: sleeping frogs are more transparent, and active frogs, which are less transparent, have far fewer red blood cells in their livers. This suggests that the cells are moved into the liver during sleep, as the hypothesis states. Choice A is incorrect because it explains how the frogs blend in but says nothing about where their blood cells go. Choice D is incorrect because it explains why hiding red blood would help the frogs without showing that the frogs actually hide it in the liver. Choice B is incorrect because a large liver alone doesn’t show that the liver stores red blood cells during sleep."
+     "explanation": "Choice C is the best answer because it links the frogs’ transparency to the location of their red blood cells: sleeping frogs are more transparent, and frogs active at night, which are less transparent, have far fewer red blood cells in their livers. This suggests that the cells are moved into the liver during sleep, as the hypothesis states. Choice A is incorrect because it explains how the frogs blend in but says nothing about where their blood cells go. Choice D is incorrect because it explains why hiding red blood would help the frogs without showing that the frogs actually hide it in the liver. Choice B is incorrect because a large liver alone doesn’t show that the liver stores red blood cells during sleep."
     },
     {
      "id": "rw2-11",
@@ -796,8 +796,8 @@
      "prompt": "Which choice most effectively uses data from the table to support the agronomist’s claim?",
      "choices": {
       "A": "In drought years, variety Z yielded 3.0 metric tons per hectare, compared with 2.3 for variety Y.",
-      "B": "Variety Z had the lowest average yield of the three in normal-rainfall years (4.2 metric tons per hectare) but the highest in drought years (3.0).",
-      "C": "Variety Y yielded more than variety X in drought years but less than variety X in normal-rainfall years.",
+      "B": "Variety Z had the lowest yield of the three in normal-rainfall years (4.2) but the highest in drought years (3.0).",
+      "C": "Variety Y yielded more than variety X in drought years (2.3 vs. 1.9) but less than variety X in normal-rainfall years (4.8 vs. 5.1).",
       "D": "All three varieties yielded less in drought years than in normal-rainfall years."
      },
      "answer": "B",
@@ -859,7 +859,7 @@
       "A": "adults made the figurines, which children later handled and played with.",
       "B": "the figurines were made over a much shorter period than archaeologists had previously assumed.",
       "C": "ridge spacing cannot reliably distinguish the prints of adolescents from those of adults.",
-      "D": "many of the figurines were probably made by children or adolescents rather than by adults."
+      "D": "many of the figurines were probably made by children or adolescents."
      },
      "answer": "D",
      "explanation": "Choice D is the best answer because closely spaced ridges indicate that the people who left the prints were not yet adults, and the prints were made while the clay was soft, on surfaces touched only during shaping, so those people were the ones shaping the figurines. Choice A is incorrect because the prints were left during shaping, not by later handling of the finished, hardened figurines. Choice B is incorrect because the text gives no information about how long the figurines took to make. Choice C is incorrect because the text says ridge spacing changes until adulthood, which is what allows the prints to be distinguished from adults’ prints."
@@ -1054,10 +1054,10 @@
      "passage": "While researching a topic, a student has taken the following notes:\n• Akira Kurosawa (1910–1998) was a Japanese film director.\n• His 1950 film <i>Rashomon</i> tells the story of a crime from the conflicting points of view of four witnesses.\n• The film won the top prize at the Venice Film Festival in 1951.\n• It introduced many Western audiences to Japanese cinema.\n• The term “Rashomon effect” is now used to describe situations in which people give contradictory accounts of the same event.",
      "prompt": "The student wants to emphasize the film’s lasting influence beyond cinema. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
      "choices": {
-      "A": "Kurosawa’s <i>Rashomon</i> gave its name to the “Rashomon effect,” a term now used for any situation in which people give contradictory accounts of the same event.",
+      "A": "<i>Rashomon</i> gave its name to the “Rashomon effect,” a term now used for contradictory accounts of the same event.",
       "B": "<i>Rashomon</i> introduced many Western audiences to Japanese cinema in the early 1950s.",
       "C": "Akira Kurosawa’s <i>Rashomon</i> won the top prize at the Venice Film Festival in 1951.",
-      "D": "Kurosawa’s 1950 film <i>Rashomon</i> tells the story of a crime from the points of view of four witnesses."
+      "D": "Kurosawa’s 1950 film <i>Rashomon</i> tells the story of a single crime from the conflicting points of view of four witnesses."
      },
      "answer": "A",
      "explanation": "Choice A is the best answer because it shows that the film’s title has become a general term used to describe situations having nothing to do with movies, which emphasizes the film’s lasting influence beyond cinema. Choice C is incorrect because it describes an award the film won, not its influence beyond cinema. Choice D is incorrect because it summarizes the film’s story without discussing its influence. Choice B is incorrect because introducing audiences to Japanese cinema is an influence within cinema, and it describes the early 1950s rather than a lasting effect."
@@ -1074,11 +1074,11 @@
      "choices": {
       "A": "Ederle’s swim across the English Channel took 14 hours and 39 minutes, nearly two hours faster than any man had done it.",
       "B": "More than a million people attended a parade in New York City to honor Gertrude Ederle.",
-      "C": "In 1926, American swimmer Gertrude Ederle became the first woman to swim across the English Channel, finishing nearly two hours faster than any man had.",
+      "C": "In 1926, American swimmer Gertrude Ederle became the first woman to swim the English Channel, beating the men’s record.",
       "D": "On August 6, 1926, Gertrude Ederle swam across the English Channel from France to England."
      },
      "answer": "C",
-     "explanation": "Choice C is the best answer because it identifies Ederle for an unfamiliar audience (an American swimmer) and explains why her swim mattered: she was the first woman to complete it, and she beat every man’s time. Choice A is incorrect because it doesn’t say who Ederle was and leaves out that she was the first woman to make the swim. Choice B is incorrect because it describes how she was honored but doesn’t say what she did. Choice D is incorrect because it describes the swim without explaining its significance."
+     "explanation": "Choice C is the best answer because it identifies Ederle for an unfamiliar audience (an American swimmer) and explains why her swim mattered: she was the first woman to complete it, and she beat the men’s record. Choice A is incorrect because it doesn’t say who Ederle was and leaves out that she was the first woman to make the swim. Choice B is incorrect because it describes how she was honored but doesn’t say what she did. Choice D is incorrect because it describes the swim without explaining its significance."
     },
     {
      "id": "rw2-27",
@@ -1091,7 +1091,7 @@
      "prompt": "The student wants to challenge the common claim that Bingham “discovered” Machu Picchu. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
      "choices": {
       "A": "Machu Picchu, built around 1450 for the Inca emperor Pachacuti, was abandoned about a century later.",
-      "B": "Although Hiram Bingham is often said to have discovered Machu Picchu, local farmers, some of whom lived there, guided him to the site in 1911.",
+      "B": "Although Bingham is often said to have discovered Machu Picchu, local farmers, some living there, guided him to it in 1911.",
       "C": "Hiram Bingham, an American explorer, was guided to Machu Picchu in 1911, more than three centuries after the city was abandoned.",
       "D": "In 1911, the American explorer Hiram Bingham brought Machu Picchu, a stone city in the Andes, to international attention."
      },

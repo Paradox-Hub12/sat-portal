@@ -91,10 +91,10 @@
      "passage": "Slime molds have no brain or nervous system; they are single-celled organisms that spread across the forest floor in search of food. Yet in laboratory experiments, a slime mold placed at the entrance of a maze with food at the exit will extend itself through every passage and then withdraw from the dead ends, leaving a single strand along the shortest route. Researchers are now studying how such a simple organism solves problems that seem to require planning.",
      "prompt": "Which choice best describes the function of the second sentence in the overall structure of the text?",
      "choices": {
-      "A": "It offers a criticism of the researchers mentioned in the third sentence.",
-      "B": "It provides an example of how slime molds harm forest ecosystems.",
-      "C": "It describes an observation that seems surprising given the information in the first sentence.",
-      "D": "It explains why slime molds have no brain or nervous system."
+      "A": "It offers a criticism of the experiments conducted by the researchers mentioned in the third sentence.",
+      "B": "It provides an example of how slime molds harm the forest ecosystems they spread across.",
+      "C": "It describes an observation that seems surprising given the first sentence.",
+      "D": "It explains why slime molds, as single-celled organisms, have no brain or nervous system."
      },
      "answer": "C",
      "explanation": "Choice C is the best answer because the first sentence establishes that slime molds have no brain or nervous system, and the second sentence, beginning with “Yet,” describes a slime mold finding the shortest route through a maze, which is surprising for such a simple organism. Choice D is incorrect because the second sentence doesn’t explain why slime molds lack a brain. Choice A is incorrect because the second sentence describes an experiment, not a criticism of researchers. Choice B is incorrect because the text doesn’t discuss harm to forests."
@@ -109,10 +109,10 @@
      "passage": "The following text is from a short story written for this test. Ines has just taken over her grandfather’s watch-repair shop.\n\nThe customers still asked for him. Ines had stopped explaining; she simply took the watches, wrote the tickets in her grandfather’s careful style, and said they would be ready Thursday. <u>On the bench, his loupe still sat where he had left it, and she had not yet been able to bring herself to use her own.</u> By Thursday, the watches were always ready.",
      "prompt": "Which choice best describes the function of the underlined sentence in the text as a whole?",
      "choices": {
-      "A": "It indicates that Ines plans to sell the shop soon.",
-      "B": "It reveals that Ines lacks the tools she needs to repair watches.",
-      "C": "It suggests that Ines’s attachment to her grandfather shapes how she works, even in small habits.",
-      "D": "It explains why customers continue to ask for Ines’s grandfather."
+      "A": "It indicates that Ines plans to sell the shop once the remaining repairs are done.",
+      "B": "It reveals that Ines lacks the tools she needs to repair watches on her own.",
+      "C": "It suggests that Ines’s attachment to her grandfather shapes even her small habits.",
+      "D": "It explains why customers continue to ask for Ines’s grandfather instead of for Ines."
      },
      "answer": "C",
      "explanation": "Choice C is the best answer because the underlined sentence shows that Ines has left her grandfather’s loupe where he left it and can’t yet bring herself to use her own. Along with her copying his “careful style” on the tickets, this detail suggests that her attachment to him shapes her daily work. Choice B is incorrect because the sentence says she has her own loupe, so she isn’t missing tools. Choice D is incorrect because the sentence doesn’t explain the customers’ behavior; they ask for him because he ran the shop. Choice A is incorrect because nothing suggests Ines plans to sell the shop; the watches are always ready on time."
@@ -127,13 +127,13 @@
      "passage": "Text 1\nOffice workers who switch to standing desks report feeling more alert, and some companies now provide the desks to all employees. Advocates point to research linking long periods of sitting with health problems and argue that standing for part of the day is an easy way to reduce those risks.\n\nText 2\nStanding still for long periods carries its own risks, including leg pain and swelling in the veins, and studies have found that workers given standing desks tend to return to sitting within a few months. The health problems linked to sitting appear to stem mainly from a lack of movement, not from sitting itself, so a desk that lets workers stand in one place may do little to address them.",
      "prompt": "Based on the texts, how would the author of Text 2 most likely respond to the advocates’ argument in Text 1?",
      "choices": {
-      "A": "By agreeing that standing desks are the most effective way to improve workers’ health",
-      "B": "By claiming that workers feel less alert when they use standing desks",
-      "C": "By recommending that companies stop providing chairs to their employees",
-      "D": "By arguing that the problem with sitting is mostly the lack of movement, which standing in place doesn’t solve"
+      "A": "By agreeing that standing desks are the most effective way for companies to improve their workers’ health",
+      "B": "By claiming that workers actually feel less alert, not more, when they use standing desks",
+      "C": "By recommending that companies remove chairs so that employees must stand throughout the day",
+      "D": "By arguing that standing in place doesn’t fix sitting’s main problem, a lack of movement"
      },
      "answer": "D",
-     "explanation": "Choice D is the best answer because Text 2 states that the health problems linked to sitting “appear to stem mainly from a lack of movement, not from sitting itself,” so standing in one place may not help. The author would likely respond that the advocates misidentify the cause of the problem. Choice A is incorrect because Text 2 questions the benefits of standing desks. Choice B is incorrect because Text 2 doesn’t dispute the reports that workers feel more alert. Choice C is incorrect because Text 2 doesn’t recommend removing chairs."
+     "explanation": "Choice D is the best answer because Text 2 states that the health problems linked to sitting “appear to stem mainly from a lack of movement, not from sitting itself,” so standing in one place may not help. The author would likely respond that the advocates misidentify the cause of the problem. Choice A is incorrect because Text 2 questions the benefits of standing desks. Choice B is incorrect because Text 2 doesn’t dispute the reports that workers feel more alert. Choice C is incorrect because Text 2 doesn’t recommend removing chairs or making employees stand."
     },
     {
      "id": "rw1-08",
@@ -147,8 +147,8 @@
      "choices": {
       "A": "Community fridges were created mainly to cut down on the food that shops throw away.",
       "B": "Volunteers check community fridges every day to remove spoiled food and keep them clean.",
-      "C": "Organizers worry that community fridges may be misused because no forms are required.",
-      "D": "Community fridges let people share food freely, which organizers say reduces waste and helps those in need."
+      "C": "Organizers worry that community fridges may be misused because no forms or questions are required of users.",
+      "D": "Community fridges, which anyone can stock or use, aim to reduce waste and help those in need."
      },
      "answer": "D",
      "explanation": "Choice D is the best answer because the text explains that anyone can leave or take food from community fridges and that organizers say the fridges reduce waste and help people who are struggling. Choice B is incorrect because the daily checks are a supporting detail, not the main idea. Choice A is incorrect because the text presents reducing waste as only one of two goals, and it mentions waste in general, not specifically shops’ waste. Choice C is incorrect because the text presents the lack of forms as a feature, and it never says that organizers worry about misuse."
@@ -163,13 +163,13 @@
      "passage": "The following text is from a poem written for this test.\n\nMy mother’s garden never had a plan:\nthe beans climbed where they wanted, the squash spilled\nover the path, the sunflowers leaned on the fence\nlike tired neighbors. Visitors frowned at the mess.\nBut every August, baskets left our gate\nfor half the street, and no one frowned then.",
      "prompt": "Which choice best states the main idea of the text?",
      "choices": {
-      "A": "The speaker’s mother gave up gardening because visitors disapproved of it.",
-      "B": "The speaker’s mother planned her garden more carefully than her neighbors did.",
-      "C": "The mother’s untidy garden, though criticized for its appearance, proved generous and valuable to the neighborhood.",
-      "D": "The speaker wishes that the garden had included more flowers."
+      "A": "The speaker’s mother gave up gardening because visitors frowned at the mess her plants made.",
+      "B": "The speaker’s mother planned where each plant would grow more carefully than her neighbors did.",
+      "C": "The mother’s messy garden, though criticized, proved generous to the neighborhood.",
+      "D": "The speaker wishes that the garden had included more sunflowers like those leaning on the fence."
      },
      "answer": "C",
-     "explanation": "Choice C is the best answer because the poem describes a garden without a plan that visitors “frowned at,” but each August it produced baskets of food for “half the street,” and then “no one frowned.” The main idea is that the untidy garden proved generous and valued. Choice B is incorrect because the poem says the garden “never had a plan.” Choice A is incorrect because the poem doesn’t say the mother gave up gardening. Choice D is incorrect because the speaker doesn’t express a wish for more flowers."
+     "explanation": "Choice C is the best answer because the poem describes a garden without a plan that visitors “frowned at,” but each August it produced baskets of food for “half the street,” and then “no one frowned.” The main idea is that the messy garden, though criticized, proved generous to the neighborhood. Choice B is incorrect because the poem says the garden “never had a plan.” Choice A is incorrect because the poem doesn’t say the mother gave up gardening. Choice D is incorrect because the speaker doesn’t express a wish for more sunflowers or any other flowers."
     },
     {
      "id": "rw1-10",
@@ -199,10 +199,10 @@
      "passage": "Historian Kofi Mensah argues that a series of stone forts along a West African river were built mainly to control trade along the river rather than to defend the surrounding farmland from raids.",
      "prompt": "Which finding, if true, would most directly weaken Mensah’s argument?",
      "choices": {
-      "A": "The forts were built at bends in the river where boats had to slow down.",
-      "B": "Records from the period list taxes collected on goods carried past the forts.",
-      "C": "Many of the goods traded along the river came from regions far from the forts.",
-      "D": "The forts’ gates and lookout towers faced inland toward the fields, and the walls on the river side were low and lightly built."
+      "A": "The forts were built at bends in the river where boats carrying goods had to slow down to navigate.",
+      "B": "Records from the period list taxes collected on goods carried by boat past the forts each year.",
+      "C": "Many of the goods traded along the river came from regions far from the forts, including distant coastal towns.",
+      "D": "The forts’ gates and towers faced inland toward the fields, and their river-side walls were low and thin."
      },
      "answer": "D",
      "explanation": "Choice D is the best answer because forts designed to control river trade would be expected to focus on the river. Gates and towers facing the fields, with weak walls on the river side, suggest the forts were built to watch and defend the farmland, which weakens Mensah’s argument. Choice A is incorrect because placing forts where boats slow down would help control trade, supporting the argument. Choice B is incorrect because taxes on goods passing the forts support the claim that the forts controlled trade. Choice C is incorrect because where goods came from doesn’t indicate the forts’ purpose."
@@ -509,13 +509,13 @@
      "passage": "While researching a topic, a student has taken the following notes:\n• Katherine Johnson was a mathematician at NASA.\n• She calculated flight paths for early American space missions.\n• In 1962, astronaut John Glenn asked that Johnson personally check the computer’s calculations before his orbital flight.\n• She received the Presidential Medal of Freedom in 2015.",
      "prompt": "The student wants to emphasize how much John Glenn trusted Johnson’s work. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
      "choices": {
-      "A": "Katherine Johnson calculated flight paths for early American space missions.",
-      "B": "Katherine Johnson, a NASA mathematician, received the Presidential Medal of Freedom in 2015.",
+      "A": "Katherine Johnson, a mathematician at NASA, calculated flight paths for early American space missions.",
+      "B": "Katherine Johnson, a NASA mathematician who calculated flight paths, received the Presidential Medal of Freedom in 2015.",
       "C": "Katherine Johnson worked at NASA as a mathematician.",
-      "D": "Before his 1962 orbital flight, John Glenn asked that Katherine Johnson personally check the computer’s calculations."
+      "D": "Before his 1962 orbital flight, John Glenn asked that Johnson personally check the computer’s calculations."
      },
      "answer": "D",
-     "explanation": "Choice D is the best answer because it shows that Glenn wanted Johnson herself to check the computer’s results before risking his life on the flight, which emphasizes his trust in her work. Choice B is incorrect because it mentions an award, not Glenn’s trust. Choice A is incorrect because it describes her work without mentioning Glenn. Choice C is incorrect because it only identifies her job."
+     "explanation": "Choice D is the best answer because it shows that Glenn wanted Johnson herself to check the computer’s results before risking his life on the flight, which emphasizes his trust in her work. Choice B is incorrect because it mentions an award, not Glenn’s trust. Choice A is incorrect because it describes her job and work without mentioning Glenn. Choice C is incorrect because it only identifies her job."
     },
     {
      "id": "rw1-26",
@@ -527,13 +527,13 @@
      "passage": "While researching a topic, a student has taken the following notes:\n• The Svalbard Global Seed Vault is on an island in the Arctic Ocean.\n• It stores more than a million samples of crop seeds from around the world.\n• The seeds are kept at about −18°C.\n• In 2015, researchers withdrew seeds from the vault to replace collections lost in Syria during the war there.",
      "prompt": "The student wants to explain the vault’s purpose using a specific example. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
      "choices": {
-      "A": "The Svalbard Global Seed Vault stores backup copies of crop seeds so collections can be restored; in 2015, for example, researchers used it to replace seeds lost in Syria during the war there.",
+      "A": "The Svalbard Global Seed Vault backs up crop seeds so lost collections can be restored, as in 2015, when seeds lost in Syria’s war were replaced.",
       "B": "Researchers withdrew seeds from a vault in 2015.",
-      "C": "More than a million samples of crop seeds are stored in the Svalbard Global Seed Vault.",
-      "D": "The Svalbard Global Seed Vault, on an island in the Arctic Ocean, keeps seeds at about −18°C."
+      "C": "More than a million samples of crop seeds from around the world are stored in the Svalbard Global Seed Vault.",
+      "D": "The Svalbard Global Seed Vault, on an island in the Arctic Ocean, keeps more than a million samples of crop seeds from around the world at about −18°C."
      },
      "answer": "A",
-     "explanation": "Choice A is the best answer because it states the vault’s purpose (storing seeds so lost collections can be restored) and supports it with the specific 2015 example from Syria. Choice D is incorrect because it gives the location and temperature without explaining the purpose. Choice C is incorrect because it gives the size of the collection without explaining the purpose or giving an example. Choice B is incorrect because it gives an example without naming the vault or explaining its purpose."
+     "explanation": "Choice A is the best answer because it states the vault’s purpose (storing seeds so lost collections can be restored) and supports it with the specific 2015 example of replacing seeds lost in Syria. Choice D is incorrect because it gives the location, size, and temperature without explaining the purpose. Choice C is incorrect because it gives the size of the collection without explaining the purpose or giving an example. Choice B is incorrect because it gives an example without naming the vault or explaining its purpose."
     },
     {
      "id": "rw1-27",
@@ -545,13 +545,13 @@
      "passage": "While researching a topic, a student has taken the following notes:\n• In 1956, engineer Wilson Greatbatch was building a device to record the sound of a heartbeat.\n• He reached into a box for a resistor and installed one with the wrong value.\n• Instead of recording sound, the circuit began giving off short, regular electrical pulses.\n• Greatbatch recognized that the pulses resembled the rhythm of a human heart.\n• His work led to one of the first implantable pacemakers, first placed in a patient in 1960.",
      "prompt": "The student wants to emphasize that Greatbatch’s invention came from a mistake. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
      "choices": {
-      "A": "One of the first implantable pacemakers, which grew out of Wilson Greatbatch’s work, was placed in a patient in 1960.",
-      "B": "When Wilson Greatbatch accidentally installed the wrong resistor in a heartbeat recorder, the circuit produced regular pulses like a heart’s, an error that led to an early implantable pacemaker.",
+      "A": "One of the first implantable pacemakers, which grew out of engineer Wilson Greatbatch’s 1956 work on a heartbeat recorder, was placed in a patient in 1960.",
+      "B": "Wilson Greatbatch’s mistake—installing the wrong resistor in a heartbeat recorder—produced heart-like pulses that led to an early implantable pacemaker.",
       "C": "In 1956, Wilson Greatbatch was building a device that would record the sound of a heartbeat.",
       "D": "Greatbatch’s circuit gave off short, regular electrical pulses rather than recording sound."
      },
      "answer": "B",
-     "explanation": "Choice B is the best answer because it states that Greatbatch “accidentally installed the wrong resistor” and then shows that this error led to an early implantable pacemaker, emphasizing that the invention came from a mistake. Choice A is incorrect because it describes the pacemaker’s first use without mentioning the mistake. Choice C is incorrect because it gives only Greatbatch’s original goal. Choice D is incorrect because it describes the unexpected pulses without saying that they came from an error or that they led to the pacemaker."
+     "explanation": "Choice B is the best answer because it identifies Greatbatch’s “mistake—installing the wrong resistor” and then shows that this error produced heart-like pulses that led to an early implantable pacemaker, emphasizing that the invention came from a mistake. Choice A is incorrect because it describes Greatbatch’s project and the pacemaker’s first use without mentioning the mistake. Choice C is incorrect because it gives only Greatbatch’s original goal. Choice D is incorrect because it describes the unexpected pulses without saying that they came from an error or that they led to the pacemaker."
     }
    ]
   },
@@ -642,10 +642,10 @@
      "passage": "A lichen growing on a rock may look like a single plant, but it is actually a partnership between two very different organisms. A fungus forms the lichen’s body and anchors it to the rock, while algae living among the fungal threads use sunlight to make food that both partners share. Together, they can survive on bare stone, tree bark, and frozen tundra, places where neither could live alone.",
      "prompt": "Which choice best describes the overall structure of the text?",
      "choices": {
-      "A": "It explains how lichens damage rocks and tree bark and then suggests ways to remove them.",
-      "B": "It compares several types of lichens and then explains which type is most common on rocks.",
-      "C": "It describes a common misunderstanding about lichens, explains what lichens really are, and then notes an advantage of their structure.",
-      "D": "It presents a debate among scientists about how lichens should be classified and then offers a resolution."
+      "A": "It explains how lichens damage rocks and tree bark over time and then suggests several ways to remove them.",
+      "B": "It compares several types of lichens and then explains which type is most common on rocks and tree bark.",
+      "C": "It addresses a misconception about lichens, explains what they are, and notes a benefit of their structure.",
+      "D": "It presents a debate among scientists about how lichens should be classified and then offers a possible resolution."
      },
      "answer": "C",
      "explanation": "Choice C is the best answer because the text first notes that a lichen “may look like a single plant,” then explains that it is a partnership between a fungus and algae, and finally states that this partnership lets lichens survive where neither organism could alone. Choice B is incorrect because the text discusses lichens in general rather than comparing types. Choice D is incorrect because the text doesn’t describe a scientific debate. Choice A is incorrect because the text doesn’t say that lichens damage surfaces or discuss removing them."
@@ -661,7 +661,7 @@
      "prompt": "Which choice best describes the function of the underlined sentence in the text as a whole?",
      "choices": {
       "A": "It explains why other scholars were at first unwilling to accept Proskouriakoff’s conclusion.",
-      "B": "It emphasizes that Proskouriakoff’s major discovery emerged from a seemingly modest task undertaken by someone outside the field of linguistics.",
+      "B": "It shows that Proskouriakoff’s major discovery began with a modest task undertaken by someone outside linguistics.",
       "C": "It provides the main evidence that the Maya inscriptions recorded the lives of rulers.",
       "D": "It suggests that architectural training is more useful than linguistic training for interpreting ancient inscriptions."
      },
@@ -679,12 +679,12 @@
      "prompt": "Based on the texts, how would the author of Text 2 most likely respond to the supporters’ argument in Text 1?",
      "choices": {
       "A": "By agreeing that rooftop farms could supply most of a city’s food if enough of them were built",
-      "B": "By arguing that rooftop farms should be replaced by farms outside the city",
-      "C": "By disputing that rooftop farms could supply much of a city’s food while suggesting that the farms have other benefits",
-      "D": "By claiming that rooftop farms damage the buildings they are built on"
+      "B": "By arguing that rooftop farms should be replaced by larger farms on open land just outside the city",
+      "C": "By doubting that rooftop farms could supply much of a city’s food but noting their other benefits",
+      "D": "By claiming that rooftop farms damage the buildings they are built on by trapping rainwater"
      },
      "answer": "C",
-     "explanation": "Choice C is the best answer because Text 2 states that even if every suitable roof were planted, the farms would supply “only a small fraction” of a city’s food, which disputes the supporters’ claim. Text 2 then lists other benefits, such as cooling buildings and absorbing rainwater. Choice A is incorrect because Text 2 directly challenges the idea that rooftop farms could supply most of a city’s food. Choice B is incorrect because Text 2 argues that rooftop farms may be worth building, not that they should be replaced. Choice D is incorrect because Text 2 says the farms cool buildings, which is a benefit, not damage."
+     "explanation": "Choice C is the best answer because Text 2 states that even if every suitable roof were planted, the farms would supply “only a small fraction” of a city’s food, which disputes the supporters’ claim. Text 2 then lists other benefits, such as cooling buildings and absorbing rainwater. Choice A is incorrect because Text 2 directly challenges the idea that rooftop farms could supply most of a city’s food. Choice B is incorrect because Text 2 argues that rooftop farms may be worth building, not that they should be replaced. Choice D is incorrect because Text 2 says the farms cool buildings and absorb rainwater that would otherwise overwhelm drains, which are benefits, not damage."
     },
     {
      "id": "rw2-08",
@@ -714,10 +714,10 @@
      "passage": "The following text is from a short story written for this test. Hana is a first-year teacher.\n\nHana had planned every minute of the lesson, down to the jokes. By ten o’clock, none of it had gone as planned: the projector had failed, two students had argued about whose turn it was to read, and the fire alarm had emptied the room for twenty minutes. Yet when the bell rang, a quiet boy in the back row stayed behind to ask where he could find more books by the poet they had read, and Hana realized that she was smiling.",
      "prompt": "Which choice best states the main idea of the text?",
      "choices": {
-      "A": "Hana regrets choosing to become a teacher after a difficult morning.",
+      "A": "Hana regrets choosing to become a teacher after a morning in which nothing went as planned.",
       "B": "Hana is frustrated that a student stayed after class instead of leaving with the others.",
-      "C": "Hana learns that careful planning is the key to a successful lesson.",
-      "D": "Despite a chaotic morning, Hana finds satisfaction in a student’s interest in what she taught."
+      "C": "Hana learns that careful planning, down to the jokes, is the key to a successful lesson.",
+      "D": "Despite a chaotic morning, Hana is pleased by a student’s interest in what she taught."
      },
      "answer": "D",
      "explanation": "Choice D is the best answer because the text describes a morning in which “none of it had gone as planned” but ends with a student asking for more books by the poet they read, which makes Hana smile. Choice A is incorrect because Hana ends the morning smiling, not regretting her career. Choice C is incorrect because her careful plans fell apart, yet the lesson still reached a student, so the text doesn’t suggest that planning is the key. Choice B is incorrect because Hana is pleased, not frustrated, by the student’s question."
@@ -752,7 +752,7 @@
      "choices": {
       "A": "Some species of city birds sing at the same pitch as members of their species in the countryside.",
       "B": "Birds in the countryside sing at a lower pitch than city birds throughout the year.",
-      "C": "In one city, birds sang at noticeably lower pitches during a period when traffic nearly stopped, even though the buildings around them were unchanged.",
+      "C": "In one city, birds sang at lower pitches when traffic nearly stopped, though the surrounding buildings were unchanged.",
       "D": "City birds sing at a higher pitch in neighborhoods with many tall buildings than in neighborhoods with few tall buildings."
      },
      "answer": "C",
@@ -871,7 +871,7 @@
      "choices": {
       "A": "earthquakes of magnitude 2 or greater are less common at this volcano than at most others.",
       "B": "the older seismometers may have recorded some earthquakes that never actually occurred.",
-      "C": "the rise may simply reflect the detection of small earthquakes that were occurring before 2015 but went unrecorded.",
+      "C": "the rise may reflect small earthquakes that occurred before 2015 but went undetected.",
       "D": "earthquakes smaller than magnitude 2 are rarely felt by people living near the volcano."
      },
      "answer": "C",
@@ -1067,13 +1067,13 @@
      "passage": "While researching a topic, a student has taken the following notes:\n• Pangolins are mammals covered in hard, overlapping scales.\n• The scales are made of keratin, the same material as human fingernails.\n• When threatened, a pangolin rolls into a tight ball.\n• Pangolins live in parts of Africa and Asia.",
      "prompt": "The student wants to explain how pangolins protect themselves. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
      "choices": {
-      "A": "When threatened, a pangolin rolls into a tight ball, protected by its hard, overlapping scales.",
-      "B": "Pangolins live in parts of Africa and Asia.",
+      "A": "When threatened, a pangolin rolls into a tight ball, shielded by its hard scales.",
+      "B": "Pangolins, which are mammals covered in scales, live in parts of Africa and Asia.",
       "C": "Pangolins are mammals that live in Africa and Asia.",
-      "D": "The scales of pangolins are made of keratin."
+      "D": "The hard, overlapping scales of pangolins are made of keratin, the same material as human fingernails."
      },
      "answer": "A",
-     "explanation": "Choice A is the best answer because it explains the pangolin’s defense: rolling into a ball protected by hard scales. Choice B is incorrect because it gives only where pangolins live. Choice D is incorrect because it describes what the scales are made of without explaining how they protect the animal. Choice C is incorrect because it identifies pangolins and their range without mentioning protection."
+     "explanation": "Choice A is the best answer because it explains the pangolin’s defense: rolling into a ball protected by hard scales. Choice B is incorrect because it identifies pangolins and where they live without explaining how they protect themselves. Choice D is incorrect because it describes what the scales are made of without explaining how they protect the animal. Choice C is incorrect because it identifies pangolins and their range without mentioning protection."
     },
     {
      "id": "rw2-26",
@@ -1087,8 +1087,8 @@
      "choices": {
       "A": "Silk was carried along the trade routes that connected China with the Mediterranean.",
       "B": "The Silk Road was a network of trade routes that connected China with the Mediterranean.",
-      "C": "Few merchants traveled the entire Silk Road; instead, goods usually passed from one trader to another.",
-      "D": "Along with silk, the Silk Road carried spices, paper, glass, and horses, as well as ideas such as religions, music, and methods of papermaking."
+      "C": "Few merchants traveled the entire Silk Road from China to the Mediterranean; instead, goods usually passed from one trader to another.",
+      "D": "Besides silk, the Silk Road carried spices, paper, glass, and horses, as well as ideas such as religions and music."
      },
      "answer": "D",
      "explanation": "Choice D is the best answer because it lists the many goods and ideas besides silk that traveled the routes, emphasizing that the Silk Road carried far more than silk. Choice B is incorrect because it describes where the routes went without mentioning what they carried. Choice C is incorrect because it explains how goods moved, not what they were. Choice A is incorrect because it mentions only silk, which is the opposite of the student’s goal."
@@ -1821,7 +1821,7 @@
       "D": "15"
      },
      "answer": "D",
-     "explanation": "Choice D is correct. The vertex is at <i>x</i> = 8/2 = 4, where <i>y</i> = 16 − 32 + <i>c</i> = <i>c</i> − 16. The vertex is below the <i>x</i>-axis when <i>c</i> − 16 &lt; 0, or <i>c</i> &lt; 16. The <i>y</i>-intercept is (0, <i>c</i>), which is above the <i>x</i>-axis when <i>c</i> &gt; 0. The integers with 0 &lt; <i>c</i> &lt; 16 are 1 through 15, which is 15 values. Choice A leaves out one endpoint value. Choice B includes <i>c</i> = 16, which puts the vertex on the <i>x</i>-axis, or <i>c</i> = 0, which puts the <i>y</i>-intercept at the origin. Choice C uses the <i>x</i>-coordinate of the vertex instead of its <i>y</i>-coordinate."
+     "explanation": "Choice D is correct. The vertex is at <i>x</i> = 8/2 = 4, where <i>y</i> = 16 − 32 + <i>c</i> = <i>c</i> − 16. The vertex is below the <i>x</i>-axis when <i>c</i> − 16 &lt; 0, or <i>c</i> &lt; 16. The <i>y</i>-intercept is (0, <i>c</i>), which is above the <i>x</i>-axis when <i>c</i> &gt; 0. The integers with 0 &lt; <i>c</i> &lt; 16 are 1 through 15, which is 15 values. Choice A leaves out one endpoint value. Choice B includes <i>c</i> = 16, which puts the vertex on the <i>x</i>-axis, or <i>c</i> = 0, which puts the <i>y</i>-intercept at the origin. Choice C uses the 8 from the coefficient of x instead of finding the values of c between 0 and 16."
     },
     {
      "id": "math2-19",

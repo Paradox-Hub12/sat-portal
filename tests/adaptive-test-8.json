@@ -2129,13 +2129,13 @@
      "difficulty": "easy",
      "prompt": "A monthly service costs $19 plus $4 per additional user. The total charge is $43. How many additional users are included?",
      "choices": {
-      "A": "61/4",
+      "A": "31/2",
       "B": "24",
       "C": "43/4",
       "D": "6"
      },
      "answer": "D",
-     "explanation": "Choice D is correct. 19+4<i>x</i>=43; subtract 19 and divide 24 by 4 to get 6. Choice A is incorrect because it adds the booking fee instead of subtracting it. Choice C is incorrect because it divides the entire charge by the per-user price. Choice B is incorrect because it gives the additional charge instead of user count."
+     "explanation": "Choice D is correct. 19+4<i>x</i>=43; subtract 19 and divide 24 by 4 to get 6. Choice A is incorrect because it adds the $19 fee to $43 instead of subtracting it: 62/4 = 31/2. Choice C is incorrect because it divides the entire charge by the per-user price. Choice B is incorrect because it gives the additional charge instead of user count."
     },
     {
      "id": "math2e-06",

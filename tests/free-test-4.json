@@ -92,7 +92,7 @@
      "prompt": "Which choice best describes the overall structure of the text?",
      "choices": {
       "A": "It compares the farming methods of leafcutter ants with those of other insects, then explains why leafcutter ants are more successful.",
-      "B": "It presents a long-held assumption about how leafcutter ants protect their fungus gardens, then describes a finding that shows the assumption was incomplete.",
+      "B": "It presents a long-held assumption about how the ants protect their gardens, then describes a finding showing it was incomplete.",
       "C": "It explains how harmful molds spread through ant colonies, then describes several unsuccessful methods researchers used to stop them.",
       "D": "It describes how leafcutter ants grow fungus, then argues that the bacteria on their bodies are more important than the fungus itself."
      },
@@ -109,7 +109,7 @@
      "passage": "When the first public lending libraries opened in many nineteenth-century towns, critics worried that working people would borrow nothing but sensational novels and would neglect the “improving” books that reformers hoped they would read. A historian who examined the surviving borrowing registers of one such library found that fiction did dominate loans. Yet the same registers showed that many patrons who borrowed mostly novels also borrowed, every few months, a volume of history, travel, or science, and that these patrons were more likely than others to keep their library membership for years.",
      "prompt": "Which choice best describes the function of the last sentence in the overall structure of the text?",
      "choices": {
-      "A": "It argues that libraries should have stocked fewer novels in order to attract longtime members.",
+      "A": "It argues that libraries should have stocked fewer novels and more works of history and science in order to attract longtime members.",
       "B": "It explains why the libraries’ records are an unreliable source of information about readers’ habits.",
       "C": "It introduces evidence that complicates the critics’ concern without denying the pattern that the previous sentence describes.",
       "D": "It confirms the critics’ prediction by showing that most patrons borrowed only novels."
@@ -127,7 +127,7 @@
      "passage": "Text 1\nMany archaeologists have argued that the people who built Stonehenge hauled its largest stones, the sarsens, from the Marlborough Downs, about 25 kilometers to the north. The argument rested on the fact that sarsen boulders are common there and on the assumption that builders would use the nearest large source of suitable stone.\n\nText 2\nIn 2020, geochemist David Nash and colleagues measured the chemistry of 52 of the Stonehenge sarsens, including a core drilled from one of them, and compared the results with samples from sarsen sites across southern England. Most of the monument’s sarsens matched a single area, West Woods, at the southern edge of the Marlborough Downs. Two of the stones, however, matched neither West Woods nor any other site the team sampled.",
      "prompt": "Based on the texts, how would Nash and colleagues (Text 2) most likely respond to the argument described in Text 1?",
      "choices": {
-      "A": "They would say that it is largely supported by their findings but that it may not account for the origin of every sarsen.",
+      "A": "They would say their findings largely support it, though it may not explain the origin of every sarsen.",
       "B": "They would reject it, since their analysis showed that the sarsens came from many sites spread across southern England.",
       "C": "They would argue that it cannot be tested, since sarsen boulders from different sites are chemically identical.",
       "D": "They would say that it relies on an assumption that their analysis shows to be false for every stone in the monument."
@@ -199,13 +199,13 @@
      "passage": "Some scholars have argued that the geometric patterns on traditional Mapuche textiles are not merely decorative but function as a written language that records information about lineage and status. To test a claim like this, researchers might look at whether particular patterns appear consistently with particular kinds of information.",
      "prompt": "Which finding, if true, would most strongly support the scholars’ argument?",
      "choices": {
-      "A": "In a large collection of textiles with documented owners, specific patterns appear only on garments worn by people of a particular family line or rank.",
+      "A": "In textiles with documented owners, specific patterns appear only on garments of people of a particular family line or rank.",
       "B": "Some Mapuche textiles combine geometric patterns with images of animals and plants.",
       "C": "Mapuche weavers today use many of the same geometric patterns that appear on textiles more than a century old.",
-      "D": "The patterns on Mapuche textiles are more complex than those found on textiles made by several neighboring peoples."
+      "D": "The patterns on Mapuche textiles are more complex and varied than those found on textiles made by several neighboring peoples."
      },
      "answer": "A",
-     "explanation": "Choice A is the best answer because it shows that specific patterns correspond consistently to specific information about lineage and rank, which is what the scholars claim the patterns record. Choice C is incorrect because the persistence of patterns over time shows they are traditional, not that they encode information. Choice B is incorrect because combining geometric patterns with other images doesn’t show that the patterns carry meaning. Choice D is incorrect because complexity alone doesn’t show that patterns function as a written record; decorative patterns can be complex too."
+     "explanation": "Choice A is the best answer because it shows that specific patterns correspond consistently to specific information about lineage and rank, which is what the scholars claim the patterns record. Choice C is incorrect because the persistence of patterns over time shows they are traditional, not that they encode information. Choice B is incorrect because combining geometric patterns with other images doesn’t show that the patterns carry meaning. Choice D is incorrect because complexity and variety alone don’t show that patterns function as a written record; decorative patterns can be complex too."
     },
     {
      "id": "rw1-12",
@@ -290,10 +290,10 @@
      },
      "prompt": "Which choice best describes data from the table that support the grower’s conclusion?",
      "choices": {
-      "A": "Variety S produced its first ripe fruit in 58 days, faster than every variety except R, which produced less than half as much fruit per plant as S.",
+      "A": "Variety S produced its first ripe fruit in 58 days, faster than all but R, which yielded less than half as much per plant as S.",
       "B": "Variety Q produced the most fruit per plant, 8.9 kilograms, but took longer than any other variety to ripen.",
       "C": "Variety R produced its first ripe fruit in 55 days, sooner than any other variety in the trial.",
-      "D": "Variety S produced 5.9 kilograms of fruit per plant, less than both Variety P and Variety Q."
+      "D": "Variety S produced 5.9 kilograms of fruit per plant, less than both Variety P and Variety Q, the two highest-yielding varieties."
      },
      "answer": "A",
      "explanation": "Choice A is the best answer because it explains why the grower chose S over the faster variety: S ripened sooner than P and Q, and the only faster variety, R, gave a yield (2.1 kg) less than half that of S (5.9 kg). That makes S a reasonable trade of some yield for an early harvest. Choice D is incorrect because it mentions only S’s lower yield, which is a reason against choosing it, and says nothing about ripening speed. Choice C is incorrect because it shows that R ripened sooner, which by itself would favor R, not S. Choice B is incorrect because it describes Q without explaining why S is the best fit."
@@ -309,7 +309,7 @@
      "prompt": "Which choice most logically completes the text?",
      "choices": {
       "A": "provides no useful information about the atmosphere of the past.",
-      "B": "is younger than the ice that surrounds it, sometimes by centuries.",
+      "B": "is younger than the ice around it, sometimes by centuries.",
       "C": "is older than the ice that surrounds it, since the snow fell later than the air was trapped.",
       "D": "contains less carbon dioxide than the air at the time the snow fell."
      },
@@ -642,7 +642,7 @@
       "A": "To criticize the singer for performing in a language that the audience could not understand",
       "B": "To explain why operas in New York at the time were performed in Italian rather than in the language of the original text",
       "C": "To show that Archer is more sophisticated than other members of the audience because he understands the opera’s language",
-      "D": "To suggest, through an absurd example, that Archer accepts the customs of his social world without examining whether they make sense"
+      "D": "To suggest, through an absurd example, that Archer accepts the customs of his social world without questioning them"
      },
      "answer": "D",
      "explanation": "Choice D is the best answer because the narrator describes, in mock-serious terms, an illogical rule (translating a German text of a French opera, sung by Swedes, into Italian “for the clearer understanding of English-speaking audiences”) and then notes that this “seemed as natural” to Archer as rules about hairbrushes and buttonhole flowers. The irony shows that Archer accepts conventions without questioning them. Choice B is incorrect because the text treats the custom as absurd rather than explaining a reason for it. Choice C is incorrect because nothing suggests Archer understands the opera better than others; the point is that he doesn’t question the custom. Choice A is incorrect because the irony targets the conventions and those who accept them, not the singer."
@@ -657,9 +657,9 @@
      "passage": "On June 30, 1908, an explosion flattened about 2,000 square kilometers of forest near the Tunguska River in Siberia. For decades, the event puzzled scientists because no impact crater was ever found, and some writers took the missing crater as evidence for exotic explanations. Most researchers now think that a stony asteroid or a fragment of a comet exploded several kilometers above the ground. The blast wave flattened the trees, but the object itself never struck the surface, which is why there is no crater.",
      "prompt": "Which choice best describes the overall structure of the text?",
      "choices": {
-      "A": "It presents a widely accepted theory about an event, then describes evidence that has caused researchers to abandon that theory.",
+      "A": "It presents a widely accepted theory about an event, then describes newer evidence that has caused most researchers to abandon that theory.",
       "B": "It describes the damage caused by an event, then argues that a comet fragment, rather than an asteroid, was responsible for it.",
-      "C": "It identifies a puzzling feature of an event, notes that the feature was used to support unusual explanations, and then presents an account that explains the feature.",
+      "C": "It identifies a puzzling feature of an event and the unusual explanations it inspired, then presents an account that explains it.",
       "D": "It describes an event that scientists once found puzzling, then explains why the cause of the event is likely to remain unknown."
      },
      "answer": "C",
@@ -677,8 +677,8 @@
      "choices": {
       "A": "By rejecting the evidence that driving increases when roads are widened",
       "B": "By claiming that the conclusion applies only to cities outside the United States",
-      "C": "By suggesting that the conclusion is accurate but that it is not the only measure by which new roads should be judged",
-      "D": "By arguing that widening roads does, in fact, reduce congestion over the long term"
+      "C": "By accepting the conclusion but suggesting that congestion is not the only measure of a new road’s value",
+      "D": "By arguing that widening roads does, in fact, reduce congestion over the long term, once drivers adjust their habits"
      },
      "answer": "C",
      "explanation": "Choice C is the best answer because the author of Text 2 accepts that “induced demand is real,” so new roads don’t cure congestion, but argues that roads that fill up still allow valuable trips. That is, failing to reduce congestion doesn’t mean a road has failed. Choice A is incorrect because Text 2 accepts that driving increases with new roads. Choice D is incorrect because Text 2 doesn’t claim that widening reduces congestion; it argues that congestion isn’t the only measure of success. Choice B is incorrect because Text 2 doesn’t mention any limits on where the findings apply."
@@ -711,10 +711,10 @@
      "passage": "The Indian mathematician Srinivasa Ramanujan had little formal training, and many of the results he recorded in his notebooks appeared without proofs. Some mathematicians dismissed his work at first. Others, most notably G. H. Hardy at the University of Cambridge, recognized that many of the formulas were both correct and unlike anything they had seen. Long after Ramanujan’s death in 1920, mathematicians were still proving results from his notebooks, and some of his ideas have found uses in fields he could not have anticipated.",
      "prompt": "Which choice best states the main idea of the text?",
      "choices": {
-      "A": "Ramanujan’s work, though unconventional in form, proved to be both original and lasting in its influence.",
-      "B": "Ramanujan learned to write proofs only after he began working with G. H. Hardy.",
-      "C": "Most mathematicians of Ramanujan’s time considered his results to be incorrect.",
-      "D": "Ramanujan’s notebooks were lost for many years after his death."
+      "A": "Ramanujan’s unconventional work proved both original and lasting in its influence.",
+      "B": "Ramanujan learned to write formal proofs only after he began working with G. H. Hardy at Cambridge.",
+      "C": "Most mathematicians of Ramanujan’s time considered his results to be incorrect and refused to study them.",
+      "D": "Ramanujan’s notebooks were lost for many years after his death, delaying further work on his results."
      },
      "answer": "A",
      "explanation": "Choice A is the best answer because the text notes that Ramanujan’s results often lacked proofs but were “correct and unlike anything” Hardy had seen, and that mathematicians were still proving and applying them long after his death. Choice B is incorrect because the text doesn’t discuss whether Ramanujan learned to write proofs. Choice C is incorrect because the text says only that “some” mathematicians dismissed his work at first. Choice D is incorrect because the text doesn’t say the notebooks were lost."
@@ -748,7 +748,7 @@
      "prompt": "Which finding, if true, would most directly support the hypothesis?",
      "choices": {
       "A": "Adult turtles fitted with tracking devices traveled thousands of kilometers between feeding areas and nesting beaches.",
-      "B": "Along a stretch of coast, nesting turtles concentrated in areas where the magnetic signatures of neighboring beaches had drifted closer together, and became less common where they had drifted apart.",
+      "B": "Nesting turtles clustered where neighboring beaches’ magnetic signatures had drifted together and thinned out where they had drifted apart.",
       "C": "Hatchlings exposed to an artificial magnetic field in a laboratory tank swam in different directions than hatchlings in the natural field did.",
       "D": "Turtles that hatched on beaches with lighter-colored sand returned to beaches with similar sand."
      },
@@ -787,7 +787,7 @@
      "choices": {
       "A": "Without reminders, patients under 40 missed 18% of their appointments, twice the rate of patients 65 and older.",
       "B": "With text reminders, patients under 40 missed 7% of their appointments, and patients 65 and older missed 8%.",
-      "C": "For patients under 40, the share of missed appointments fell from 18% without reminders to 7% with them, while for patients 65 and older it fell only from 9% to 8%.",
+      "C": "For patients under 40, missed appointments fell from 18% to 7% with reminders; for patients 65 and older, only from 9% to 8%.",
       "D": "Patients in both age groups missed a smaller share of their appointments when they received text reminders than when they did not."
      },
      "answer": "C",
@@ -824,9 +824,9 @@
      "prompt": "Which choice most effectively uses data from the table to complete the statement?",
      "choices": {
       "A": "School 1’s average score rose from 61 to 74 over the course of the year.",
-      "B": "School 1’s average score at the start of the year, 61, was already higher than School 2’s, 58.",
+      "B": "School 1’s average score at the start of the year, 61, was already higher than School 2’s starting average of 58.",
       "C": "School 1’s average score at the end of the year, 74, was higher than School 2’s average score, 70.",
-      "D": "School 2’s average score rose by 12 points without the program, nearly as much as School 1’s rose by 13 points with it."
+      "D": "School 2’s average score rose by 12 points without the program, nearly matching School 1’s 13-point gain."
      },
      "answer": "D",
      "explanation": "Choice D is the best answer because it shows that students without the program improved almost as much (12 points) as students with it (13 points), suggesting that most of School 1’s gain would have happened anyway. Choice C is incorrect because a higher final score for School 1 would seem to support the program, not challenge it. Choice B is incorrect because a difference in starting scores alone doesn’t address whether the program caused School 1’s improvement. Choice A is incorrect because it describes School 1’s gain without comparing it to School 2, so it can’t show that the program didn’t cause it."
@@ -843,7 +843,7 @@
      "choices": {
       "A": "compare the plants of Surtsey with those that grew on the island before the 1963 eruption.",
       "B": "predict which plant species will eventually become most common on islands near Iceland.",
-      "C": "study how life arrives and spreads on new land through natural processes, without the influence of human activity.",
+      "C": "study how life colonizes new land without human influence.",
       "D": "show that wind is the most important way in which plants reach new islands."
      },
      "answer": "C",
@@ -1060,10 +1060,10 @@
       "A": "Eratosthenes learned that at noon on the summer solstice, the Sun shone straight down a well in the city of Syene.",
       "B": "Eratosthenes, head of the library at Alexandria, calculated Earth’s circumference, and his result was remarkably close to the modern value.",
       "C": "Like earlier Greek thinkers, Eratosthenes offered a figure for Earth’s size, and his result was close to the modern value.",
-      "D": "Whereas earlier Greek thinkers had offered largely unsupported guesses about Earth’s size, Eratosthenes calculated its circumference from a measured shadow angle and the distance between two cities."
+      "D": "Whereas earlier Greek thinkers had offered largely unsupported guesses about Earth’s size, Eratosthenes calculated it from measurements."
      },
      "answer": "D",
-     "explanation": "Choice D is the best answer because it contrasts the earlier thinkers’ unsupported guesses with Eratosthenes’s method of calculating from measurements, which is the difference in approach. Choice A is incorrect because it gives one observation Eratosthenes used without comparing his approach to anyone else’s. Choice B is incorrect because it describes his result but not how his method differed from earlier ones. Choice C is incorrect because it stresses a similarity to earlier thinkers rather than a difference."
+     "explanation": "Choice D is the best answer because it contrasts the earlier thinkers’ unsupported guesses with Eratosthenes’s method of calculating Earth’s size from measurements, which is the difference in approach. Choice A is incorrect because it gives one observation Eratosthenes used without comparing his approach to anyone else’s. Choice B is incorrect because it describes his result but not how his method differed from earlier ones. Choice C is incorrect because it stresses a similarity to earlier thinkers rather than a difference."
     },
     {
      "id": "rw2-27",

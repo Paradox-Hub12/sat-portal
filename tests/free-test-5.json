@@ -91,7 +91,7 @@
      "passage": "When the Apollo 11 astronauts left the Moon in 1969, they left behind a panel of one hundred small mirrors angled to reflect light straight back toward its source. More than fifty years later, observatories on Earth still aim pulses of laser light at the panel and time how long each pulse takes to return. Because light travels at a known speed, these timings reveal the distance to the Moon to within a few millimeters, and they have shown that the Moon is slowly drifting away from Earth, by about 3.8 centimeters each year.",
      "prompt": "Which choice best states the main purpose of the text?",
      "choices": {
-      "A": "To describe how equipment left on the Moon decades ago continues to allow scientists to make precise measurements",
+      "A": "To describe how decades-old equipment on the Moon still enables precise measurements",
       "B": "To compare the accuracy of laser measurements with that of other methods for finding the distance to the Moon",
       "C": "To explain why the Moon is moving away from Earth at a rate of about 3.8 centimeters per year",
       "D": "To argue that future missions to the Moon should leave behind more scientific equipment than Apollo 11 did"
@@ -110,7 +110,7 @@
      "prompt": "Which choice best describes the function of the last sentence in the text as a whole?",
      "choices": {
       "A": "It reveals that Oak behaved worse on the days when his friends and critics were angry with him.",
-      "B": "It suggests, humorously, that the neighbors’ verdicts on Oak depended more on their own moods than on anything he did.",
+      "B": "It suggests, humorously, that the neighbors judged Oak by their own moods rather than by his conduct.",
       "C": "It summarizes the earlier contrast by showing that Oak was considered good on working days and bad on Sundays.",
       "D": "It shows that Oak’s neighbors eventually agreed that his character was a mixture of good and bad qualities."
      },
@@ -127,7 +127,7 @@
      "passage": "Text 1\nA widely retold account holds that the people of Rapa Nui (Easter Island) cut down the island’s palm forests, partly to move their giant stone statues, and that the resulting loss of trees caused famine, warfare, and a collapse of the population before Europeans first arrived in 1722.\n\nText 2\nArchaeologists who have reexamined radiocarbon dates and settlement remains from Rapa Nui agree that the palm forests disappeared, though they note that rats brought by the first settlers ate many of the palms’ seeds. But they find no clear evidence of a population crash before 1722. Instead, the population seems to have stayed fairly stable until after European contact, when introduced diseases and raids by slave traders killed a large share of the islanders.",
      "prompt": "Based on the texts, how would the archaeologists in Text 2 most likely respond to the account in Text 1?",
      "choices": {
-      "A": "By agreeing that the forests disappeared but arguing that the account places the population’s collapse too early and blames the wrong causes for it",
+      "A": "By agreeing that the forests disappeared but disputing when and why the population declined",
       "B": "By accepting the account’s description of a collapse before 1722 but adding that rats, rather than people, were mainly to blame",
       "C": "By rejecting the account because it fails to explain how the islanders were able to move such large statues",
       "D": "By arguing that the account is mistaken in claiming that Rapa Nui ever had large palm forests"
@@ -146,7 +146,7 @@
      "prompt": "Which choice best states the main idea of the text?",
      "choices": {
       "A": "Sand dollar larvae grow more slowly in the ocean than they do in laboratory tanks.",
-      "B": "Sand dollar larvae that detect signs of predators may clone themselves, which seems to trade slower growth for a lower chance of being seen.",
+      "B": "Sand dollar larvae that sense predators may clone themselves, becoming harder to see but slower to grow.",
       "C": "Fish that eat sand dollar larvae locate their prey mainly by detecting chemicals that the larvae release.",
       "D": "Most sand dollar larvae split into clones during the weeks they spend drifting in the open ocean."
      },
@@ -166,7 +166,7 @@
       "A": "The crane on Cologne Cathedral’s south tower was more famous than the cathedral itself during the centuries before the building was finished.",
       "B": "Cologne Cathedral took more than six centuries to complete because its builders ran out of money soon after construction began.",
       "C": "Medieval builders rarely expected their cathedrals to be completed within their own lifetimes.",
-      "D": "Although Cologne Cathedral took centuries to complete, the long delay is better understood as part of the building’s ordinary use than as evidence of failure."
+      "D": "Cologne Cathedral’s centuries-long construction is better seen as part of the building’s ordinary use than as a failure."
      },
      "answer": "D",
      "explanation": "Choice D is the best answer because the text grants that the cathedral took centuries to finish but argues against seeing this as failure: the completed part was used for worship for centuries, the crane became a familiar part of the city, and residents saw “a working church that happened to be incomplete.” Choice B is incorrect because the text doesn’t explain the cause of the delay. Choice A is incorrect because the crane is offered as one detail supporting the main idea, and the text never says it was more famous than the cathedral. Choice C is incorrect because the text discusses one cathedral and doesn’t describe what medieval builders generally expected."
@@ -184,7 +184,7 @@
       "A": "Heavy seeds and light seeds from city plants sprouted at similar rates when planted in a laboratory.",
       "B": "City plants produced more seeds in total than countryside plants did.",
       "C": "The patches of soil where the plant grows in the city were smaller than the patches where it grows in the countryside.",
-      "D": "When city plants and countryside plants were grown side by side under identical greenhouse conditions, the city plants produced a higher proportion of heavy seeds."
+      "D": "In identical greenhouse conditions, city plants produced a higher share of heavy seeds than countryside plants did."
      },
      "answer": "D",
      "explanation": "Choice D is the best answer because growing both populations under identical conditions rules out the possibility that the city environment alone caused the difference. If city plants still produce a higher share of heavy seeds, that difference is likely inherited, which supports the idea that city populations have evolved. Choice B is incorrect because the hypothesis concerns the proportion of heavy seeds, not the total number of seeds. Choice A is incorrect because similar sprouting rates say nothing about whether city plants produce more heavy seeds. Choice C is incorrect because smaller soil patches help explain why heavy seeds might be favored, but they don’t show that the plants have actually changed."
@@ -249,7 +249,7 @@
      "choices": {
       "A": "Cuttlefish that had recently eaten changed their skin patterns less often than cuttlefish that had not eaten.",
       "B": "Cuttlefish changed their patterns more quickly in tanks with bright lighting than in tanks with dim lighting.",
-      "C": "Cuttlefish resting on a smooth glass floor displayed a mottled pattern when a black-and-white checkerboard image was placed beneath the glass.",
+      "C": "Cuttlefish on a smooth glass floor turned mottled when a checkerboard image was placed under the glass.",
       "D": "Cuttlefish placed on rough, rocky surfaces usually displayed mottled patterns, while those on smooth sand displayed more uniform patterns."
      },
      "answer": "C",
@@ -268,7 +268,7 @@
       "A": "Southern Mesopotamian cities, which watered their fields with river water, were less affected by the drought than northern cities were.",
       "B": "Sediment cores show that the dry period continued for roughly three centuries after it began.",
       "C": "Some northern settlements abandoned during the dry period were reoccupied centuries later, after rainfall increased.",
-      "D": "Records show that rival rulers had taken control of several northern grain-producing cities, which had stopped sending grain to the imperial capital, decades before the drying began."
+      "D": "Rival rulers had seized several northern grain cities and cut off their shipments to the capital decades before the drying began."
      },
      "answer": "D",
      "explanation": "Choice D is the best answer because if the empire had already lost its northern grain supply to rivals decades before the drought, the drought could not have caused that loss, which undermines the argument that drought ruined the empire’s grain base and caused the collapse. Choice B is incorrect because a long drought is consistent with, and may even strengthen, the argument. Choice A is incorrect because the argument concerns rain-fed northern farms, so the south being less affected fits the argument. Choice C is incorrect because later reoccupation after rainfall returned suggests that the dry climate did drive people away, which is consistent with the argument."
@@ -283,7 +283,7 @@
      "passage": "Ancient Greek astronomers reasoned that if Earth traveled around the Sun, nearby stars should appear to shift slightly against more distant ones over the course of a year, just as a nearby object seems to shift when viewed first with one eye and then the other. Because they could detect no such shift, many concluded that Earth does not move. The shift, called stellar parallax, was first measured in 1838, when the astronomer Friedrich Bessel found that the star 61 Cygni shifts by less than a third of an arcsecond, an angle far too small to detect without a telescope. The ancient astronomers’ reasoning was therefore ______",
      "prompt": "Which choice most logically completes the text?",
      "choices": {
-      "A": "correct in predicting that a moving Earth would produce a shift, but their conclusion failed because stars are far more distant than they assumed.",
+      "A": "sound in predicting a shift, but the stars proved too distant for that shift to be visible to them.",
       "B": "confirmed by Bessel’s measurement, which showed that the shift they expected was too small to matter.",
       "C": "flawed from the start, since stars do not actually shift position when Earth moves around the Sun.",
       "D": "based on observations of 61 Cygni that were less accurate than the ones Bessel made in 1838."
@@ -482,9 +482,9 @@
      "prompt": "The student wants to emphasize the lake’s elevation. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
      "choices": {
       "A": "Lake Titicaca lies on the border between Peru and Bolivia.",
-      "B": "The Uros people live on floating islands made from reeds that grow in Lake Titicaca.",
+      "B": "The Uros people live on floating islands that they build from totora reeds growing in Lake Titicaca.",
       "C": "Lake Titicaca, which lies between Peru and Bolivia, is home to the Uros people.",
-      "D": "At about 3,812 meters above sea level, Lake Titicaca is often called the highest navigable lake in the world."
+      "D": "Lake Titicaca, at about 3,812 meters, is often called the world’s highest navigable lake."
      },
      "answer": "D",
      "explanation": "Choice D is the best answer because it gives the lake’s height above sea level and notes that it is often called the highest navigable lake in the world, emphasizing its elevation. Choice A is incorrect because it gives the lake’s location, not its elevation. Choice B is incorrect because it describes the Uros people’s islands. Choice C is incorrect because it gives the lake’s location and mentions the Uros people but says nothing about elevation."
@@ -616,7 +616,7 @@
      "choices": {
       "A": "A man asks the universe for help, and the universe explains why it is unable to give it.",
       "B": "The speaker describes the universe’s indifference and then reports a man’s angry reaction to it.",
-      "C": "A man makes a proud declaration, and the reply calmly deflates the importance he seems to attach to it.",
+      "C": "A man proudly declares his existence, and the reply calmly deflates his sense of importance.",
       "D": "Two speakers disagree about whether the man exists, and the man ultimately persuades the universe."
      },
      "answer": "C",
@@ -652,7 +652,7 @@
      "choices": {
       "A": "By agreeing that the sequence is universal but arguing that it is explained by language contact rather than by human perception",
       "B": "By claiming that humans in different cultures perceive colors in fundamentally different ways",
-      "C": "By questioning whether the proposed sequence applies to all languages, given how the original evidence was gathered and how some languages describe objects",
+      "C": "By doubting the sequence’s universality, citing both possible bias in the evidence and languages that don’t fit it",
       "D": "By arguing that the proposed sequence is correct but that Berlin and Kay listed the color words in the wrong order"
      },
      "answer": "C",
@@ -668,7 +668,7 @@
      "passage": "Dutch painters of the seventeenth century produced hundreds of winter scenes crowded with skaters on frozen canals, and these pictures are often cited as evidence of the Little Ice Age, a period of cooler temperatures in Europe. Some art historians urge caution. Painters worked largely in their studios, from memory and from sketches, and often reused figures and compositions from one picture to the next. The popularity of winter scenes also rose and fell with buyers’ tastes, not simply with the severity of the winters. The paintings, these historians argue, document what buyers wanted to see at least as much as what winters were actually like.",
      "prompt": "Which choice best states the main idea of the text?",
      "choices": {
-      "A": "Some art historians argue that Dutch winter paintings are unreliable as climate records because they were shaped by studio practices and by buyers’ demand.",
+      "A": "Some art historians argue that studio practices and buyers’ tastes make Dutch winter paintings unreliable climate evidence.",
       "B": "Seventeenth-century Dutch winter scenes show that the Little Ice Age was less severe than climate scientists have claimed.",
       "C": "Art historians have discovered that many seventeenth-century Dutch winter scenes were copied from the work of earlier painters.",
       "D": "Dutch painters of the seventeenth century preferred painting winter scenes to painting other subjects because winter scenes sold for higher prices."
@@ -737,7 +737,7 @@
       "A": "The 15-meter boats had an average daily catch of 205 kilograms, more than the 140 kilograms of the 8-meter boats.",
       "B": "The 8-meter boats had the smallest average daily catch of the four boat lengths, at 140 kilograms.",
       "C": "There were fewer 15-meter boats in the harbor than boats of any other length.",
-      "D": "The 10-meter boats had an average daily catch of 210 kilograms, more than both the 12-meter boats and the 15-meter boats."
+      "D": "The 10-meter boats’ average daily catch, 210 kilograms, exceeded that of both the 12-meter and 15-meter boats."
      },
      "answer": "D",
      "explanation": "Choice D is the best answer because the 10-meter boats caught more on average than both longer kinds of boats, which shows that a longer boat did not necessarily produce a larger catch. Choice A is incorrect because it shows a longer boat catching more than a shorter one, which fits the owners’ assumption. Choice C is incorrect because the number of boats says nothing about how catch relates to length. Choice B is incorrect because the shortest boats having the smallest catch is consistent with the idea that longer boats catch more."
@@ -792,7 +792,7 @@
      "choices": {
       "A": "In branches with fines, 22% of long-overdue books on children’s cards were returned, compared with 38% of those on adult cards.",
       "B": "In branches without fines, 51% of long-overdue books on children’s cards were returned, a higher share than the 41% for adult cards.",
-      "C": "For children’s cards, the share of long-overdue books returned was 51% without fines compared with 22% with fines, while for adult cards the shares were 41% and 38%.",
+      "C": "Long-overdue returns on children’s cards rose from 22% with fines to 51% without; on adult cards, only from 38% to 41%.",
       "D": "For both card types, a greater share of long-overdue books was returned in branches without fines than in branches with fines."
      },
      "answer": "C",
@@ -827,7 +827,7 @@
      "prompt": "Which choice most logically completes the text?",
      "choices": {
       "A": "assume that the records were written by the villagers who appeared in them.",
-      "B": "conclude that conflict dominated villagers’ lives simply because conflict is what the surviving records happen to document.",
+      "B": "conclude that conflict dominated villagers’ lives just because the records document it.",
       "C": "overlook the importance of ale brewing in the economy of medieval villages.",
       "D": "treat the records as less trustworthy than other kinds of evidence about medieval villages."
      },
@@ -1024,7 +1024,7 @@
      "passage": "While researching a topic, a student has taken the following notes:\n• The abacus is a frame of rods strung with beads that slide back and forth.\n• Versions of it were used in the ancient world, from Rome to China.\n• It was used mainly for addition and subtraction.\n• Napier’s bones are a set of rods printed with multiplication tables.\n• They were invented by Scottish mathematician John Napier and described in 1617.\n• They were used mainly for multiplication and division.",
      "prompt": "The student wants to contrast the main kinds of calculation that the two devices were used for. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
      "choices": {
-      "A": "Whereas the abacus was used mainly for addition and subtraction, Napier’s bones were used mainly for multiplication and division.",
+      "A": "The abacus was used mainly to add and subtract; Napier’s bones, to multiply and divide.",
       "B": "The abacus, a frame of rods with sliding beads, was used in the ancient world, from Rome to China.",
       "C": "Both the abacus and Napier’s bones are calculating devices made with rods.",
       "D": "Napier’s bones, described in 1617, appeared many centuries after the abacus had come into use."
@@ -1044,7 +1044,7 @@
      "choices": {
       "A": "Found in 1950 near the Semliki River, the Ishango bone is a baboon leg bone whose surface is marked with groups of carved notches arranged in columns.",
       "B": "The Ishango bone, which is roughly 20,000 years old, was found in what is now the Democratic Republic of the Congo.",
-      "C": "Roughly 20,000 years old, the notched Ishango bone may have served as a tally for counting—or, as other researchers suggest, a record of the Moon’s phases.",
+      "C": "Roughly 20,000 years old, the Ishango bone may have been a tally or, some suggest, a record of the Moon’s phases.",
       "D": "Some researchers think the notches on the Ishango bone were used for counting, while others think they record phases of the Moon."
      },
      "answer": "C",

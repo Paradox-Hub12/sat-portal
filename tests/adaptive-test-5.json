@@ -99,7 +99,7 @@
      "passage": "Most world maps hung in classrooms use the Mercator projection, which preserves the shapes of small areas but greatly enlarges regions near the poles. On such a map, Greenland appears about as large as Africa, even though Africa is roughly fourteen times larger. The projection became standard for a practical reason, however: on a Mercator map, a straight line between two points corresponds to a constant compass heading, which made the map extremely useful to sailors.",
      "prompt": "Which choice best states the main purpose of the text?",
      "choices": {
-      "A": "To explain why a map projection that distorts sizes nonetheless became widely used",
+      "A": "To explain why a map projection that distorts sizes still became widely used",
       "B": "To describe how sailors navigated before the invention of the Mercator projection",
       "C": "To compare the actual sizes of Greenland and Africa",
       "D": "To argue that classrooms should stop using maps based on the Mercator projection"
@@ -138,7 +138,7 @@
       "A": "By arguing that the tests were flawed because they used modern crystals instead of medieval ones",
       "B": "By pointing out that the results show crystals are too inaccurate to be used for holding a course",
       "C": "By claiming that Vikings could not have crossed the North Atlantic without magnetic compasses",
-      "D": "By agreeing that the results show the method is workable while maintaining that they don’t establish that Vikings used it"
+      "D": "By granting that the method can work while denying that the results show Vikings used it"
      },
      "answer": "D",
      "explanation": "Choice D is the best answer because Text 2 calls the idea “ingenious” and grants that the technique “can work,” but argues that this doesn’t show Vikings relied on it, given the lack of archaeological and textual evidence. Choice A is incorrect because Text 2 doesn’t criticize how the tests were done. Choice C is incorrect because Text 2 doesn’t dispute that Vikings crossed the Atlantic without compasses. Choice B is incorrect because Text 2 doesn’t dispute the accuracy found in the tests."
@@ -155,7 +155,7 @@
      "choices": {
       "A": "Scientists have recently discovered how to measure the ages of bristlecone pines.",
       "B": "Bristlecone pines grow faster than most other trees in the White Mountains.",
-      "C": "The harsh conditions where bristlecone pines grow help explain how the trees can live so long.",
+      "C": "Harsh growing conditions help explain the bristlecone pines’ great age.",
       "D": "Bristlecone pines are often damaged by fires that spread through the White Mountains."
      },
      "answer": "C",
@@ -173,7 +173,7 @@
      "choices": {
       "A": "In Milton, the vehicles are lighter and smaller than the heavy vehicles of the city.",
       "B": "In Milton, the vehicles move much more quickly than those in the city did.",
-      "C": "In Milton, the vehicles all seem to serve a single industry, while those in the city served many purposes.",
+      "C": "In Milton, the vehicles all carry cotton, while those in the city had various purposes.",
       "D": "In Milton, the vehicles carry only finished goods, while those in the city carried raw materials."
      },
      "answer": "C",
@@ -219,7 +219,7 @@
      },
      "prompt": "Which choice most effectively uses data from the table to support the ornithologist’s conclusion?",
      "choices": {
-      "A": "Nests with 4 eggs produced an average of 2.40 fledglings, more than nests with 5 eggs, which produced an average of 2.20.",
+      "A": "Nests with 4 eggs produced an average of 2.40 fledglings, more than the 2.20 for nests with 5 eggs.",
       "B": "The percent of eggs producing fledglings fell from 78% in nests with 2 eggs to 44% in nests with 5 eggs.",
       "C": "Nests with 3 eggs produced an average of 2.13 fledglings, more than nests with 2 eggs, which produced 1.56.",
       "D": "In nests with 2 eggs, 78% of eggs produced fledglings, the highest percent of any clutch size."
@@ -239,11 +239,11 @@
      "choices": {
       "A": "Male giraffes have somewhat longer necks than female giraffes do.",
       "B": "Other browsing animals that share giraffes’ habitat, such as kudu, cannot reach leaves higher than about two meters.",
-      "C": "During the dry season, when food is scarcest, giraffes do most of their feeding at shoulder height or lower rather than at their full reach.",
+      "C": "When food is scarcest, giraffes do most of their feeding at shoulder height or lower.",
       "D": "Giraffes spend a large part of each day feeding on trees and shrubs."
      },
      "answer": "C",
-     "explanation": "Choice C is the best answer because if a long neck evolved to reach otherwise unavailable leaves, giraffes should rely on that reach most when food is scarce. Feeding mostly at shoulder height during the dry season suggests the extra reach isn’t especially important, weakening the explanation. Choice D is incorrect because time spent feeding doesn’t show whether reaching high leaves matters. Choice A is incorrect because it may fit the alternative explanation but doesn’t directly undermine the feeding explanation, since longer necks could also help with feeding. Choice B is incorrect because it shows that giraffes can reach leaves other browsers can’t, which supports the explanation."
+     "explanation": "Choice C is the best answer because if a long neck evolved to reach otherwise unavailable leaves, giraffes should rely on that reach most when food is scarce. Feeding mostly at shoulder height when food is scarcest suggests the extra reach isn’t especially important, weakening the explanation. Choice D is incorrect because time spent feeding doesn’t show whether reaching high leaves matters. Choice A is incorrect because it may fit the alternative explanation but doesn’t directly undermine the feeding explanation, since longer necks could also help with feeding. Choice B is incorrect because it shows that giraffes can reach leaves other browsers can’t, which supports the explanation."
     },
     {
      "id": "rw1-12",
@@ -257,8 +257,8 @@
      "choices": {
       "A": "The fluid is colorless when first produced and turns red after a few minutes.",
       "B": "Young hippos produce the fluid in smaller amounts than adults do.",
-      "C": "Hippos produce more of the fluid when they are in water than when they are on land.",
-      "D": "Laboratory tests showed that the fluid strongly absorbs ultraviolet light in the range that causes sunburn."
+      "C": "Hippos produce more of the fluid when they are in water than when they are grazing or resting on land.",
+      "D": "Lab tests showed that the fluid strongly absorbs the ultraviolet light that causes sunburn."
      },
      "answer": "D",
      "explanation": "Choice D is the best answer because a fluid that absorbs the ultraviolet light responsible for sunburn would help shield skin from the sun, directly supporting the claim. Choice C is incorrect because producing more fluid in the water, where hippos are less exposed to the sun, doesn’t support the claim. Choice A is incorrect because a change in color doesn’t show that the fluid blocks sunlight. Choice B is incorrect because differences in the amount produced by age don’t show what the fluid does."
@@ -294,7 +294,7 @@
       "A": "produce larger elaiosomes in order to attract the native ants back to the forest.",
       "B": "spread more quickly, since their seeds will no longer be carried underground.",
       "C": "stop producing seeds, since the elaiosomes will be eaten before the seeds are ready.",
-      "D": "have fewer seeds that reach places where they are protected and have access to nutrients."
+      "D": "have fewer seeds that reach protected, nutrient-rich places."
      },
      "answer": "D",
      "explanation": "Choice D is the best answer because native ants move the seeds into nutrient-rich chambers hidden from rodents, while invasive ants leave the seeds exposed near the parent plant. As the invasive ants spread, fewer seeds will end up in protected, nutrient-rich places. Choice A is incorrect because nothing in the text suggests the plants could change their elaiosomes to attract native ants. Choice C is incorrect because eating the elaiosomes doesn’t stop the plants from producing seeds. Choice B is incorrect because seeds left near the parent plant, exposed to rodents, would likely spread less successfully, not more quickly."
@@ -526,7 +526,7 @@
      "prompt": "The student wants to explain how the Arecibo telescope lost its distinction as the world’s largest single-dish radio telescope. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
      "choices": {
       "A": "Both Arecibo, completed in 1963, and FAST, completed in 2016, are single-dish radio telescopes.",
-      "B": "Arecibo’s 305-meter dish collapsed in 2020 after support cables failed, ending its time as the world’s largest single-dish radio telescope.",
+      "B": "Arecibo’s 305-meter dish collapsed in 2020 after support cables failed, ending its long run as the world’s largest single-dish radio telescope.",
       "C": "Arecibo’s 305-meter dish was the world’s largest single-dish radio telescope for 53 years, until China completed the 500-meter FAST in 2016.",
       "D": "FAST, completed in China in 2016, has a dish 500 meters across."
      },
@@ -642,7 +642,7 @@
      "prompt": "Which choice best describes the overall structure of the text?",
      "choices": {
       "A": "It describes how hippos breathe, then explains why they spend so much time in water.",
-      "B": "It presents a common assumption about hippos, corrects it, and then explains how hippos actually move through water.",
+      "B": "It presents a common belief about hippos, shows that it is wrong, and describes how hippos actually move.",
       "C": "It describes a study of hippos, then questions the study’s conclusions.",
       "D": "It compares hippos with other animals that live in rivers, then explains why hippos are the best swimmers."
      },
@@ -662,7 +662,7 @@
       "A": "By arguing that brighter lighting increases crime rather than reducing it",
       "B": "By noting that their experiment did not measure crime at night",
       "C": "By claiming that lighting is too expensive to install in most cities",
-      "D": "By pointing out that their experiment provides evidence supporting the argument"
+      "D": "By noting that their experiment supports the argument"
      },
      "answer": "D",
      "explanation": "Choice D is the best answer because Text 2 reports that nighttime outdoor crime fell by about a third where lights were added, which supports Text 1’s argument that better lighting reduces crime. Choice A is incorrect because crime fell, rather than rose, in places with lights. Choice C is incorrect because Text 2 doesn’t discuss cost. Choice B is incorrect because the experiment specifically measured crimes committed outdoors at night."
@@ -680,10 +680,10 @@
       "A": "Frogs and fish compete with beavers for space in streams.",
       "B": "Beaver ponds create conditions that benefit many other living things.",
       "C": "Beavers build dams mainly to protect themselves from birds and bats.",
-      "D": "Beavers can survive only in areas that have dry summers."
+      "D": "Beavers can survive only in areas where the summers are long, hot, and dry."
      },
      "answer": "B",
-     "explanation": "Choice B is the best answer because the text describes how beaver ponds provide homes for fish, frogs, and insects, attract birds and bats, and keep soil moist for plants. Choice C is incorrect because the text doesn’t say why beavers build dams, and birds and bats are described as benefiting from the ponds. Choice D is incorrect because the text says the ponds help plants during dry summers, not that beavers need dry summers. Choice A is incorrect because the text describes fish and frogs benefiting from beaver ponds, not competing with beavers."
+     "explanation": "Choice B is the best answer because the text describes how beaver ponds provide homes for fish, frogs, and insects, attract birds and bats, and keep soil moist for plants. Choice C is incorrect because the text doesn’t say why beavers build dams, and birds and bats are described as benefiting from the ponds. Choice D is incorrect because the text says the ponds help plants during dry summers, not that beavers can survive only where summers are long, hot, and dry. Choice A is incorrect because the text describes fish and frogs benefiting from beaver ponds, not competing with beavers."
     },
     {
      "id": "rw2e-09",
@@ -698,7 +698,7 @@
       "A": "Mrs. Rachel has built a dam that slows the brook as it passes her house.",
       "B": "The brook is quieter because the hollow is far from the noise of the main road.",
       "C": "The brook has dried up after flowing a long distance from the woods.",
-      "D": "The narrator humorously suggests that the brook behaves itself because it knows Mrs. Rachel is watching."
+      "D": "The brook seems to behave because it knows Mrs. Rachel is watching."
      },
      "answer": "D",
      "explanation": "Choice D is the best answer because the narrator jokes that “not even a brook could run past Mrs. Rachel Lynde’s door” without behaving properly, since it “probably was conscious” that she was watching from her window. Choice A is incorrect because the text doesn’t mention a dam. Choice C is incorrect because the brook is still a “little stream,” not dried up. Choice B is incorrect because the hollow is right where the main road dips down, and the text credits Mrs. Rachel, not distance from the road."
@@ -763,8 +763,8 @@
      "choices": {
       "A": "Dolphins whistle more often when they are swimming in large groups than when they are alone.",
       "B": "Young dolphins develop their signature whistles within their first year of life.",
-      "C": "Dolphins make many sounds other than whistles, including clicks used to locate prey.",
-      "D": "When researchers played recordings of a dolphin’s own signature whistle, the dolphin responded far more often than it did to recordings of other dolphins’ whistles."
+      "C": "Dolphins make many sounds other than whistles, including clicks used to locate prey and judge its distance.",
+      "D": "Dolphins respond far more often to recordings of their own signature whistles than to others’ whistles."
      },
      "answer": "D",
      "explanation": "Choice D is the best answer because a dolphin responding mainly to its own signature whistle is similar to a person responding to their name, which supports the claim. Choice C is incorrect because other sounds don’t show how signature whistles are used. Choice A is incorrect because whistling more in groups doesn’t show that the whistles identify particular dolphins. Choice B is incorrect because when the whistles develop doesn’t show that they work like names."
@@ -822,7 +822,7 @@
      },
      "prompt": "Which choice most effectively uses data from the table to support the student’s conclusion?",
      "choices": {
-      "A": "The feeder with sunflower seed averaged 32 visits per hour, more than any other feeder.",
+      "A": "The sunflower feeder averaged 32 visits per hour, more than any other feeder.",
       "B": "The feeders with millet and thistle seed averaged a combined 35 visits per hour.",
       "C": "The feeder with thistle seed had an average of 21 visits per hour.",
       "D": "The feeder with cracked corn had the fewest visits per hour, an average of 9."
@@ -1059,7 +1059,7 @@
       "A": "Franklin Chang-Díaz earned a doctorate in plasma physics from the Massachusetts Institute of Technology.",
       "B": "Franklin Chang-Díaz flew on seven space shuttle missions, tying the record for the most spaceflights by any astronaut.",
       "C": "Born in Costa Rica in 1950, Franklin Chang-Díaz flew on his first space shuttle mission in 1986.",
-      "D": "After flying on seven space shuttle missions, Franklin Chang-Díaz founded the Ad Astra Rocket Company in 2005 to develop a plasma rocket engine."
+      "D": "After his spaceflights, Chang-Díaz founded the Ad Astra Rocket Company in 2005 to develop a plasma rocket engine."
      },
      "answer": "D",
      "explanation": "Choice D is the best answer because it emphasizes something Chang-Díaz achieved after his spaceflights: founding a company to develop a plasma rocket engine. Choice A is incorrect because his doctorate came before his spaceflights. Choice B is incorrect because it emphasizes the spaceflights themselves. Choice C is incorrect because it mentions his birth and his first mission, both of which came before his later accomplishment."
@@ -1074,13 +1074,13 @@
      "passage": "While researching a topic, a student has taken the following notes:\n• Mauna Loa, in Hawaii, is a shield volcano with broad, gentle slopes.\n• Its eruptions usually release runny lava that flows steadily downhill.\n• Mount St. Helens, in Washington State, is a stratovolcano with steep slopes.\n• Its eruptions can be explosive.\n• In 1980, an explosive eruption blew away the top 400 meters of Mount St. Helens.",
      "prompt": "The student wants to contrast how the two volcanoes erupt. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
      "choices": {
-      "A": "While Mauna Loa’s eruptions usually release runny lava that flows steadily downhill, Mount St. Helens can erupt explosively, as it did in 1980.",
+      "A": "Mauna Loa’s eruptions usually release runny lava, while Mount St. Helens can erupt explosively.",
       "B": "Mauna Loa is a shield volcano in Hawaii, while Mount St. Helens is a stratovolcano in Washington State.",
       "C": "Mauna Loa has broad, gentle slopes, while Mount St. Helens has steep slopes.",
       "D": "In 1980, an explosive eruption blew away the top 400 meters of Mount St. Helens."
      },
      "answer": "A",
-     "explanation": "Choice A is the best answer because it contrasts the volcanoes’ eruptions: Mauna Loa’s steady lava flows and Mount St. Helens’s explosive eruptions. Choice B is incorrect because it contrasts the volcanoes’ types and locations, not their eruptions. Choice D is incorrect because it describes only Mount St. Helens. Choice C is incorrect because it contrasts the volcanoes’ shapes, not how they erupt."
+     "explanation": "Choice A is the best answer because it contrasts the volcanoes’ eruptions: Mauna Loa’s runny lava and Mount St. Helens’s explosive eruptions. Choice B is incorrect because it contrasts the volcanoes’ types and locations, not their eruptions. Choice D is incorrect because it describes only Mount St. Helens. Choice C is incorrect because it contrasts the volcanoes’ shapes, not how they erupt."
     }
    ],
    "tier": "easier"
@@ -1173,7 +1173,7 @@
      "prompt": "Which choice best describes the function of the last sentence in the text as a whole?",
      "choices": {
       "A": "It reveals that Catherine’s efforts to please her father have finally succeeded, resolving the tension described earlier.",
-      "B": "It discloses something about her father’s feelings that Catherine fails to grasp, casting her hopeful efforts in a painful light.",
+      "B": "It reveals her father’s disappointment, which Catherine cannot know, casting her hopeful efforts in a painful light.",
       "C": "It suggests that Catherine’s father has never noticed his daughter’s wish to please him.",
       "D": "It explains that Catherine has deliberately chosen to ignore her father’s criticisms of her."
      },
@@ -1192,7 +1192,7 @@
      "choices": {
       "A": "It describes how lichens reproduce, then explains why some species spread faster than others.",
       "B": "It compares the effects of sulfur pollution and nitrogen pollution on human health.",
-      "C": "It explains a long-standing way of reading an environmental indicator, then shows how changed conditions can make that reading misleading.",
+      "C": "It presents a long-held reading of an indicator, then shows why it may now mislead.",
       "D": "It describes a method ecologists use to measure air quality, then argues that the method should be abandoned entirely."
      },
      "answer": "C",
@@ -1209,7 +1209,7 @@
      "prompt": "Based on the texts, how would the researchers described in Text 2 most likely respond to the 1993 finding described in Text 1?",
      "choices": {
       "A": "By agreeing that listening to Mozart has lasting effects on intelligence, especially in babies",
-      "B": "By accepting that a short-term effect can occur but attributing it to listeners’ mood and alertness rather than to Mozart’s music in particular",
+      "B": "By accepting that a brief effect can occur but crediting it to mood and alertness rather than to Mozart’s music",
       "C": "By claiming that slow, sad music produces larger gains in spatial reasoning than Mozart’s music does",
       "D": "By agreeing that the finding has been confirmed, though only for listeners who already perform well on spatial tasks"
      },
@@ -1226,7 +1226,7 @@
      "passage": "In 1865, the economist William Stanley Jevons observed that more efficient steam engines had not reduced Britain’s consumption of coal. By making coal-powered work cheaper, he argued, efficiency encouraged so many new uses of coal that total consumption rose. Economists still debate how often such a “rebound” cancels out the savings from greater efficiency. Many studies of household uses, such as heating and lighting, find that the rebound offsets only part of the savings, but some economists argue that across an entire economy, cheaper energy can spur enough new activity to offset much more.",
      "prompt": "Which choice best states the main idea of the text?",
      "choices": {
-      "A": "Jevons’s observation that efficiency can increase energy use remains debated, with evidence suggesting the effect varies with the scale being studied.",
+      "A": "Whether efficiency can raise energy use, as Jevons argued, remains debated, and the answer may depend on the scale studied.",
       "B": "Steam engines in nineteenth-century Britain were less efficient than Jevons and other economists believed.",
       "C": "Modern studies have shown that the rebound effect is too small to matter for household uses of energy.",
       "D": "Jevons showed that improvements in efficiency always increase total energy use, a conclusion modern economists have confirmed."
@@ -1244,10 +1244,10 @@
      "passage": "When the fossil fish <i>Tiktaalik</i> was described in 2006, its mix of fishlike and limblike features made it a celebrated example of the transition from water to land. Its age, about 375 million years, also fit well with the oldest known four-limbed animals, which appeared somewhat later. In 2010, however, researchers reported fossil trackways in Poland, about 395 million years old, that appear to have been made by four-limbed animals. If the tracks are correctly identified, four-limbed animals already existed long before <i>Tiktaalik</i> lived, suggesting that <i>Tiktaalik</i> was a late-surviving member of a group related to the ancestors of four-limbed animals rather than a direct ancestor itself.",
      "prompt": "According to the text, why did the trackways found in Poland change how some researchers view <i>Tiktaalik</i>?",
      "choices": {
-      "A": "The trackways suggested that four-limbed animals existed millions of years before <i>Tiktaalik</i>, so it was unlikely to be their direct ancestor.",
+      "A": "The trackways suggested that four-limbed animals predated <i>Tiktaalik</i>, so it was likely not their direct ancestor.",
       "B": "The trackways showed that <i>Tiktaalik</i> was able to walk on land.",
       "C": "The trackways revealed that <i>Tiktaalik</i> had more fishlike features than earlier fossils had shown.",
-      "D": "The trackways proved that <i>Tiktaalik</i> was much older than researchers had believed."
+      "D": "The trackways proved that <i>Tiktaalik</i> was much older than the 375 million years that researchers had first estimated."
      },
      "answer": "A",
      "explanation": "Choice A is the best answer because the tracks, about 20 million years older than <i>Tiktaalik</i>, suggest that four-limbed animals already existed before it lived, making it more likely a late-surviving relative than a direct ancestor. Choice B is incorrect because the trackways are attributed to four-limbed animals, not to <i>Tiktaalik</i>. Choice D is incorrect because the text doesn’t say <i>Tiktaalik</i>’s age was revised. Choice C is incorrect because the trackways don’t reveal anything about <i>Tiktaalik</i>’s anatomy."
@@ -1292,13 +1292,13 @@
      },
      "prompt": "Which choice most effectively uses data from the table to support the researchers’ conclusion?",
      "choices": {
-      "A": "Drip irrigation produced about 0.030 kilogram of fruit per liter of water, compared with about 0.019 kilogram for sprinkler irrigation.",
-      "B": "Drip irrigation produced 5.4 kilograms of fruit from 180 liters, about 0.030 kilogram per liter, more fruit per liter than any other method, while flood irrigation produced the most fruit, 6.0 kilograms.",
+      "A": "Drip irrigation produced about 0.030 kilogram of fruit per liter of water, compared with about 0.019 kilogram for sprinkler irrigation and about 0.015 kilogram for flood irrigation.",
+      "B": "Drip irrigation produced about 0.030 kilogram of fruit per liter, more than any other method, though flood irrigation produced the largest total harvest, 6.0 kilograms.",
       "C": "Subsurface drip irrigation produced 5.5 kilograms of fruit per plant, more than drip irrigation did.",
       "D": "Subsurface drip irrigation produced about 0.0275 kilogram of fruit per liter of water, more than either sprinkler or flood irrigation."
      },
      "answer": "B",
-     "explanation": "Choice B is the best answer because it addresses both parts of the conclusion: drip irrigation produced the most fruit per liter (about 0.030 kilogram, compared with 0.0275 for subsurface drip, 0.019 for sprinkler, and 0.015 for flood), and another method, flood, produced a larger total harvest. Choice D is incorrect because it concerns subsurface drip, not drip irrigation, and doesn’t address total harvest. Choice A is incorrect because it compares drip with only one other method, so it doesn’t show that drip produced the most fruit per liter, and it doesn’t address total harvest. Choice C is incorrect because it shows that drip didn’t have the largest harvest but says nothing about fruit per liter."
+     "explanation": "Choice B is the best answer because it addresses both parts of the conclusion: drip irrigation produced the most fruit per liter (about 0.030 kilogram, compared with 0.0275 for subsurface drip, 0.019 for sprinkler, and 0.015 for flood), and another method, flood, produced a larger total harvest. Choice D is incorrect because it concerns subsurface drip, not drip irrigation, and doesn’t address total harvest. Choice A is incorrect because it compares drip with only sprinkler and flood irrigation, leaving out subsurface drip, so it doesn’t show that drip produced the most fruit per liter, and it doesn’t address total harvest. Choice C is incorrect because it shows that drip didn’t have the largest harvest but says nothing about fruit per liter."
     },
     {
      "id": "rw2h-11",
@@ -1313,7 +1313,7 @@
       "A": "Some bird species in humid regions have pale feathers.",
       "B": "Feather-degrading bacteria are more abundant on birds in humid forests than on birds in dry grasslands.",
       "C": "Dark feathers absorb more heat from sunlight than pale feathers do.",
-      "D": "In laboratory tests, feather-degrading bacteria broke down dark feathers and pale feathers at about the same rate."
+      "D": "In lab tests, feather-degrading bacteria broke down dark and pale feathers at about the same rate."
      },
      "answer": "D",
      "explanation": "Choice D is the best answer because if bacteria break down dark and pale feathers equally fast, the extra melanin doesn’t protect feathers from bacteria, which undermines the hypothesis. Choice B is incorrect because more bacteria in humid regions is consistent with the hypothesis. Choice C is incorrect because it suggests another effect of dark feathers but doesn’t show that melanin fails to protect against bacteria. Choice A is incorrect because the pattern described in the text is a general tendency within species, so a few pale species in humid regions don’t directly test whether melanin protects feathers."
@@ -1328,9 +1328,9 @@
      "passage": "In parts of Kenya, members of the Maasai community have sometimes speared elephants during conflicts over grazing land and water, while members of the Kamba community, who are mainly farmers, rarely pose such a threat. Researchers hypothesized that elephants can judge how much danger a person poses from voice alone.",
      "prompt": "Which finding, if true, would most directly support the researchers’ hypothesis?",
      "choices": {
-      "A": "Elephants responded to recordings of other elephants’ calls more strongly than to recordings of human voices.",
+      "A": "Elephants responded to recordings of other elephants’ alarm calls more strongly than to recordings of human voices.",
       "B": "Elephants avoided areas where Maasai cattle had recently grazed.",
-      "C": "Elephants bunched together and retreated when played recordings of Maasai men saying a phrase, but reacted much less to recordings of Kamba men saying the same phrase.",
+      "C": "Elephants retreated from recordings of Maasai men saying a phrase but reacted much less to Kamba men saying it.",
       "D": "Elephants moved away from loudspeakers that played recordings of any human voice."
      },
      "answer": "C",
@@ -1377,7 +1377,7 @@
      "prompt": "Which choice most effectively uses data from the table to support the director’s claim?",
      "choices": {
       "A": "In 2019, visitors aged 65 and older were already more likely than visitors in any other age group to use the audio guide.",
-      "B": "Audio guide use rose by 14 percentage points among visitors aged 65 and older, compared with increases of no more than 9 percentage points in every other age group.",
+      "B": "Audio guide use rose 14 percentage points among visitors 65 and older but no more than 9 points in any other age group.",
       "C": "Audio guide use increased in every age group between 2019 and 2023.",
       "D": "In 2023, 44% of visitors aged 65 and older used the audio guide, a higher percentage than in any other age group."
      },
@@ -1396,11 +1396,11 @@
      "choices": {
       "A": "the oceans were losing water to evaporation more slowly than usual.",
       "B": "foraminifera were less common in the oceans than they are today.",
-      "C": "sea levels were higher than they are today.",
+      "C": "sea levels were higher than they are today, since less water was locked in ice.",
       "D": "large ice sheets covered much of Earth’s land surface."
      },
      "answer": "D",
-     "explanation": "Choice D is the best answer because when ice sheets grow, oxygen-16 is locked away in ice, leaving seawater, and the shells formed in it, with a higher proportion of oxygen-18. Choice C is incorrect because large ice sheets hold water that would otherwise be in the sea, so sea levels would be lower, not higher. Choice B is incorrect because the text links oxygen ratios to ice volume, not to how common foraminifera were. Choice A is incorrect because the text’s explanation depends on evaporated water being stored as ice, not on evaporation slowing."
+     "explanation": "Choice D is the best answer because when ice sheets grow, oxygen-16 is locked away in ice, leaving seawater, and the shells formed in it, with a higher proportion of oxygen-18. Choice C is incorrect because large ice sheets hold water that would otherwise be in the sea, so sea levels would be lower, not higher, and a high proportion of oxygen-18 points to more water locked in ice, not less. Choice B is incorrect because the text links oxygen ratios to ice volume, not to how common foraminifera were. Choice A is incorrect because the text’s explanation depends on evaporated water being stored as ice, not on evaporation slowing."
     },
     {
      "id": "rw2h-15",
@@ -1628,9 +1628,9 @@
      "passage": "While researching a topic, a student has taken the following notes:\n• Researchers studied adults living in one city.\n• Adults who lived within 500 meters of a park walked an average of 25 more minutes per week than those who lived farther away.\n• The researchers noted that people who already enjoy walking may choose to live near parks.\n• Because of this, the study cannot show that living near a park causes people to walk more.",
      "prompt": "The student wants to present the study’s main finding while acknowledging a limitation. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
      "choices": {
-      "A": "A study showed that living near a park causes adults to walk an average of 25 more minutes per week.",
+      "A": "A study of adults in one city showed that living within 500 meters of a park causes adults to walk an average of 25 more minutes per week than those living farther away.",
       "B": "Researchers noted that people who already enjoy walking may choose to live near parks.",
-      "C": "In one city, adults who lived within 500 meters of a park walked an average of 25 more minutes per week than other adults, though this may be because people who enjoy walking choose to live near parks.",
+      "C": "In one city, adults living within 500 meters of a park walked an average of 25 more minutes per week than others, though walkers may simply choose to live near parks.",
       "D": "Researchers studied how much adults in one city walked each week."
      },
      "answer": "C",
