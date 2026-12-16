@@ -1609,7 +1609,7 @@
       "D": "6<i>x</i>² − 11<i>x</i>"
      },
      "answer": "D",
-     "explanation": "Choice D is correct. Distributing gives 6<i>x</i>² − 15<i>x</i> + 4<i>x</i>, and combining like terms gives 6<i>x</i>² − 11<i>x</i>. Choice A leaves out the + 4<i>x</i>. Choice B results from computing 3<i>x</i>(−5) as −5<i>x</i>. Choice C results from adding 3<i>x</i> and 2<i>x</i> instead of multiplying them."
+     "explanation": "Choice D is correct. Distributing gives 6<i>x</i>² − 15<i>x</i> + 4<i>x</i>, and combining like terms gives 6<i>x</i>² − 11<i>x</i>. Choice A leaves out the + 4<i>x</i>. Choice B results from computing 3<i>x</i>(−5) as −5<i>x</i>. Choice C results from adding the coefficients 3 and 2 in 3x(2x) instead of multiplying them, which gives 5x²."
     },
     {
      "id": "math2-07",

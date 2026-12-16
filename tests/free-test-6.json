@@ -1130,7 +1130,7 @@
       "D": "36"
      },
      "answer": "B",
-     "explanation": "Choice B is correct. Substituting 3 for <i>x</i> gives <i>f</i>(3) = 2(3)² − 5 = 2(9) − 5 = 13. Choice A is incorrect; substituting 3 for <i>x</i> correctly gives 13, and 7 doesn’t come from any step of that calculation. Choice C results from squaring 2(3) instead of squaring 3 alone: 6² − 5 = 31. Choice D results from squaring 2(3) and leaving off the −5."
+     "explanation": "Choice B is correct. Substituting 3 for <i>x</i> gives <i>f</i>(3) = 2(3)² − 5 = 2(9) − 5 = 13. Choice A results from computing 3² as 6: 2(6) − 5 = 7. Choice C results from squaring 2(3) instead of squaring 3 alone: 6² − 5 = 31. Choice D results from squaring 2(3) and leaving off the −5."
     },
     {
      "id": "math1-04",

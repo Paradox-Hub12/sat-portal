@@ -1821,7 +1821,7 @@
       "D": "15"
      },
      "answer": "D",
-     "explanation": "Choice D is correct. The vertex is at <i>x</i> = 8/2 = 4, where <i>y</i> = 16 − 32 + <i>c</i> = <i>c</i> − 16. The vertex is below the <i>x</i>-axis when <i>c</i> − 16 &lt; 0, or <i>c</i> &lt; 16. The <i>y</i>-intercept is (0, <i>c</i>), which is above the <i>x</i>-axis when <i>c</i> &gt; 0. The integers with 0 &lt; <i>c</i> &lt; 16 are 1 through 15, which is 15 values. Choice A leaves out one endpoint value. Choice B includes <i>c</i> = 16, which puts the vertex on the <i>x</i>-axis, or <i>c</i> = 0, which puts the <i>y</i>-intercept at the origin. Choice C uses the <i>x</i>-coordinate of the vertex instead of its <i>y</i>-coordinate."
+     "explanation": "Choice D is correct. The vertex is at <i>x</i> = 8/2 = 4, where <i>y</i> = 16 − 32 + <i>c</i> = <i>c</i> − 16. The vertex is below the <i>x</i>-axis when <i>c</i> − 16 &lt; 0, or <i>c</i> &lt; 16. The <i>y</i>-intercept is (0, <i>c</i>), which is above the <i>x</i>-axis when <i>c</i> &gt; 0. The integers with 0 &lt; <i>c</i> &lt; 16 are 1 through 15, which is 15 values. Choice A leaves out one endpoint value. Choice B includes <i>c</i> = 16, which puts the vertex on the <i>x</i>-axis, or <i>c</i> = 0, which puts the <i>y</i>-intercept at the origin. Choice C uses the 8 from the coefficient of x instead of finding the values of c between 0 and 16."
     },
     {
      "id": "math2-19",

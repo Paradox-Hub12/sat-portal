@@ -2391,7 +2391,7 @@
       "D": "10"
      },
      "answer": "B",
-     "explanation": "Choice B is correct. The printer prints 24<i>t</i> pages in the first <i>t</i> minutes and 30(18 − <i>t</i>) pages in the remaining time, so 24<i>t</i> + 30(18 − <i>t</i>) = 500. This gives 540 − 6<i>t</i> = 500, so 6<i>t</i> = 40 and <i>t</i> = 20/3. Choice D results from setting 30<i>t</i> + 24(18 − <i>t</i>) = 500 and making a calculation error. Choices A and C may result from calculation errors."
+     "explanation": "Choice B is correct. The printer prints 24<i>t</i> pages in the first <i>t</i> minutes and 30(18 − <i>t</i>) pages in the remaining time, so 24<i>t</i> + 30(18 − <i>t</i>) = 500. This gives 540 − 6<i>t</i> = 500, so 6<i>t</i> = 40 and <i>t</i> = 20/3. Choice A gives 24(5) + 30(13) = 510 pages, Choice C gives 24(8) + 30(10) = 492 pages, and Choice D gives 24(10) + 30(8) = 480 pages, so none of them totals 500."
     },
     {
      "id": "math2h-02",
@@ -2425,7 +2425,7 @@
       "D": "5"
      },
      "answer": "A",
-     "explanation": "Choice A is correct. Substituting gives <i>x</i>² + (2<i>x</i> − 5)² = 10, so 5<i>x</i>² − 20<i>x</i> + 25 = 10, or <i>x</i>² − 4<i>x</i> + 3 = 0. The solutions are <i>x</i> = 1 and <i>x</i> = 3, which give <i>y</i> = −3 and <i>y</i> = 1. The greater <i>y</i>-coordinate is 1. Choice B is the greatest <i>x</i>-coordinate. Choice C is the sum of the <i>x</i>-coordinates. Choice D may result from a sign error when substituting."
+     "explanation": "Choice A is correct. Substituting gives <i>x</i>² + (2<i>x</i> − 5)² = 10, so 5<i>x</i>² − 20<i>x</i> + 25 = 10, or <i>x</i>² − 4<i>x</i> + 3 = 0. The solutions are <i>x</i> = 1 and <i>x</i> = 3, which give <i>y</i> = −3 and <i>y</i> = 1. The greater <i>y</i>-coordinate is 1. Choice B is the greatest <i>x</i>-coordinate. Choice C is the sum of the <i>x</i>-coordinates. Choice D uses the 5 from the constant in y = 2x − 5 instead of an intersection point."
     },
     {
      "id": "math2h-04",
