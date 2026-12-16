@@ -120,7 +120,7 @@
       "A": "It suggests that the sisters looked down on the labourers working in the fields.",
       "B": "It reveals that the sisters had recently moved to the county from somewhere else.",
       "C": "It explains why the cuckoo was more noticeable than the people in the fields.",
-      "D": "It contrasts the vast, busy life of the county described earlier with the sisters’ absorption in their own concerns."
+      "D": "It contrasts the county’s busy life with the sisters’ self-absorption."
      },
      "answer": "D",
      "explanation": "Choice D is the best answer because the last sentence sums up the county’s “immense variety and importance” and then notes that the sisters, though physically “in it,” were not part of it, which connects to the opening description of them as “busy with the intense preoccupations of youth” and unaware of “such matters.” Choice B is incorrect because nothing suggests that the sisters were newcomers; they are simply inattentive to the county. Choice A is incorrect because the sentence describes the sisters’ lack of awareness, not scorn. Choice C is incorrect because the sentence doesn’t address the cuckoo; that comparison appears earlier."
@@ -136,7 +136,7 @@
      "prompt": "Based on the texts, how would Goldstein (Text 2) most likely respond to the view described in Text 1?",
      "choices": {
       "A": "He would argue that infants do not begin babbling until well after six months of age.",
-      "B": "He would agree that babbling helps infants gain control of the muscles used in speech but would dispute that others’ responses have little effect on babbling.",
+      "B": "He would agree that babbling may serve as motor practice but dispute that others’ responses barely affect it.",
       "C": "He would claim that babbling plays no role in infants’ later speech.",
       "D": "He would agree that caregivers’ responses have little effect on babbling, as long as the responses come at random times."
      },
@@ -153,10 +153,10 @@
      "passage": "Many hermit crabs live in shells left behind by snails. As a crab grows, its shell becomes too tight, and it must find a larger one. When an empty shell washes up, crabs sometimes line up beside it from largest to smallest. When the largest crab moves into the new shell, the next crab takes the shell it left, and so on down the line, so that a single new shell can give several crabs better homes.",
      "prompt": "Which choice best states the main idea of the text?",
      "choices": {
-      "A": "By trading shells in order of size, several hermit crabs can each gain a larger shell when one empty shell appears.",
+      "A": "Several crabs can each gain a larger shell from one empty shell by trading shells in order of size.",
       "B": "Hermit crabs grow more quickly when they live near snails.",
       "C": "Hermit crabs can make their own shells when snail shells are unavailable.",
-      "D": "The largest hermit crab in a group usually prevents the others from finding new shells."
+      "D": "The largest hermit crab in a group usually keeps the other crabs from moving into new shells that wash up."
      },
      "answer": "A",
      "explanation": "Choice A is the best answer because the text describes how crabs line up by size and pass along their old shells, so one new shell benefits several crabs. Choice C is incorrect because the text says the crabs use shells left by snails, not shells they make. Choice B is incorrect because the text doesn’t link growth rate to living near snails. Choice D is incorrect because the largest crab’s move frees up a shell for the next crab rather than blocking the others."
@@ -172,8 +172,8 @@
      "prompt": "Which choice best states the main idea of the text?",
      "choices": {
       "A": "General stores were the most popular locations for traveling libraries.",
-      "B": "Traveling libraries were expensive programs that few states could afford.",
-      "C": "Traveling libraries brought books to rural Americans and helped lead to permanent libraries.",
+      "B": "Traveling libraries were expensive programs that only a few wealthy states could afford to run.",
+      "C": "Traveling libraries gave rural Americans books and spurred support for permanent libraries.",
       "D": "Most books in traveling libraries were chosen by the families who borrowed them."
      },
      "answer": "C",
@@ -210,7 +210,7 @@
      "prompt": "Which choice most effectively uses data from the table to support the researcher’s claim?",
      "choices": {
       "A": "Students who stayed awake after studying recalled 22 word pairs the next morning and 19 three days later.",
-      "B": "Even three days later, after both groups had slept normally, students who had slept after studying recalled 28 word pairs, compared with 19 for those who had stayed awake.",
+      "B": "Three days later, after both groups had slept normally, the sleep group recalled 28 word pairs and the awake group 19.",
       "C": "Students who slept after studying recalled 3 fewer word pairs three days later than they had the next morning.",
       "D": "Students who slept after studying recalled 31 word pairs the next morning, compared with 22 for students who stayed awake."
      },
@@ -228,8 +228,8 @@
      "prompt": "Which finding, if true, would most directly support O’Connell-Rodwell’s hypothesis?",
      "choices": {
       "A": "Elephants rumble more frequently at dawn and dusk than at midday.",
-      "B": "Elephants’ rumbles can be recorded by microphones placed several kilometers away.",
-      "C": "When recorded alarm rumbles were played only as vibrations through the ground, with no sound in the air, elephants responded with the same defensive behavior they show to the airborne calls.",
+      "B": "Elephants’ rumbles can be recorded by microphones placed several kilometers away from the elephants producing them.",
+      "C": "Elephants reacted defensively to recorded alarm rumbles played only as ground vibrations, with no airborne sound.",
       "D": "Elephants have larger ears than most other land mammals."
      },
      "answer": "C",
@@ -283,8 +283,8 @@
      "choices": {
       "A": "did not eat maize at all.",
       "B": "used the pottery only for storing water.",
-      "C": "grew maize in small gardens protected from the cold.",
-      "D": "obtained maize from lower elevations, likely already ground or prepared."
+      "C": "grew maize in small walled gardens that sheltered it from the high-altitude cold.",
+      "D": "obtained maize from lower elevations, likely already processed."
      },
      "answer": "D",
      "explanation": "Choice D is the best answer because maize residue in the pottery shows that maize was used at the site, but it wasn’t grown there and wasn’t ground there, so it most likely came from lower elevations in an already processed form. Choice C is incorrect because the text says maize wasn’t grown at the site. Choice A is incorrect because traces of maize in the pottery show it was used. Choice B is incorrect because maize residue shows the pottery held food, not only water."
@@ -481,7 +481,7 @@
      "choices": {
       "A": "Much of the Great Dismal Swamp is protected as a national wildlife refuge.",
       "B": "The Great Dismal Swamp lies in Virginia and North Carolina.",
-      "C": "The national wildlife refuge in the Great Dismal Swamp covers about 112,000 acres.",
+      "C": "The Great Dismal Swamp’s refuge covers about 112,000 acres.",
       "D": "Lake Drummond is near the center of the Great Dismal Swamp."
      },
      "answer": "C",
@@ -500,7 +500,7 @@
       "A": "Male fiddler crabs, which live on muddy shores, have one claw much larger than the other.",
       "B": "A male fiddler crab uses its small claw for feeding.",
       "C": "Fiddler crabs live on muddy shores, where males have one large claw and one small claw.",
-      "D": "A male fiddler crab waves its large claw to attract females and uses it to fight other males."
+      "D": "A male fiddler crab uses its large claw to attract females and to fight rival males."
      },
      "answer": "D",
      "explanation": "Choice D is the best answer because it gives both purposes of the large claw: attracting females and fighting other males. Choice A is incorrect because it describes the claw without explaining its purposes. Choice B is incorrect because it describes the small claw. Choice C is incorrect because it describes the claws and habitat without explaining what the large claw is for."
@@ -615,7 +615,7 @@
      "choices": {
       "A": "To argue that dandelions should be removed from gardens",
       "B": "To describe the colors of dandelion flowers",
-      "C": "To explain how dandelion seeds are able to travel long distances",
+      "C": "To explain how dandelion seeds travel long distances",
       "D": "To compare dandelions with other flowering plants"
      },
      "answer": "C",
@@ -631,7 +631,7 @@
      "passage": "Rotterdam, in the Netherlands, lies largely below sea level, and storms from the North Sea can push water up the river that leads to the city. To guard against this danger, engineers built the Maeslantkering, a barrier made of two huge curved gates that normally rest on the riverbanks. When a severe storm is forecast, the gates float out, swing shut across the river, and sink into place, holding back the rising sea.",
      "prompt": "Which choice best describes the overall structure of the text?",
      "choices": {
-      "A": "It describes a danger a city faces and then explains a structure built to protect against it.",
+      "A": "It presents a threat to a city and then a structure that protects against it.",
       "B": "It compares two cities that face flooding from the sea.",
       "C": "It explains how a barrier was built and then describes problems with its design.",
       "D": "It describes a severe storm and then lists the damage it caused."
@@ -649,10 +649,10 @@
      "passage": "Text 1\nHoming pigeons can find their way back to their lofts from places they have never been. Early experiments showed that pigeons use the position of the Sun as a compass, adjusting for the time of day with their internal clocks. Some researchers concluded that the Sun is the key to the pigeons’ navigation.\n\nText 2\nPigeons released under heavy cloud cover, with the Sun hidden, still usually fly home. In experiments by biologist William Keeton, however, pigeons carrying small magnets, which disrupt their sense of Earth’s magnetic field, often became lost on cloudy days but not on sunny ones. Keeton concluded that pigeons can also navigate using Earth’s magnetic field.",
      "prompt": "Based on the texts, how would Keeton (Text 2) most likely respond to the conclusion described in Text 1?",
      "choices": {
-      "A": "He would argue that pigeons can find their way home only from places they have visited before.",
+      "A": "He would argue that pigeons can find their way home only from places they have flown over before.",
       "B": "He would argue that pigeons do not use the Sun to navigate at all.",
       "C": "He would claim that pigeons navigate better on cloudy days than on sunny days.",
-      "D": "He would agree that the Sun helps pigeons navigate but argue that it isn’t their only guide, since they can use Earth’s magnetic field when the Sun is hidden."
+      "D": "He would agree that pigeons use the Sun but argue that they can also use Earth’s magnetic field."
      },
      "answer": "D",
      "explanation": "Choice D is the best answer because Keeton’s magnets disrupted navigation only on cloudy days, suggesting that pigeons rely on the Sun when they can see it but use Earth’s magnetic field when they can’t, so the Sun isn’t the only key. Choice B is incorrect because pigeons with magnets navigated normally on sunny days, consistent with using the Sun. Choice C is incorrect because Text 2 doesn’t compare how well pigeons navigate in the two conditions. Choice A is incorrect because Text 2 doesn’t dispute that pigeons can return from unfamiliar places."
@@ -667,8 +667,8 @@
      "passage": "Maple syrup is made from the sap of sugar maple trees. Sap flows best in early spring, when nights are below freezing and days are above freezing. Producers drill small holes in the trees, collect the sap, and boil it for hours. Because sap is mostly water, it takes about 40 liters of sap to make a single liter of syrup.",
      "prompt": "Which choice best states the main idea of the text?",
      "choices": {
-      "A": "Maple syrup is made by collecting sap from sugar maples in early spring and boiling it down.",
-      "B": "Drilling holes in sugar maple trees can damage them.",
+      "A": "Maple syrup is made by boiling down sap collected from sugar maples in spring.",
+      "B": "Drilling holes in sugar maple trees can damage them if too many holes are made each year.",
       "C": "Sugar maple trees grow best in places with cold winters.",
       "D": "Maple syrup is more expensive than other kinds of syrup."
      },
@@ -734,9 +734,9 @@
      "prompt": "Which choice most effectively uses data from the table to support the student’s statement?",
      "choices": {
       "A": "City A received 98 millimeters of rain in January and 41 in July.",
-      "B": "City B received 118 millimeters of rain in July and 62 in January, while Cities A, C, and D each received more rain in January than in July.",
+      "B": "City B got more rain in July (118 mm) than in January (62 mm), while Cities A, C, and D got more in January.",
       "C": "City C received the least rain in July of the four cities.",
-      "D": "City D received 110 millimeters of rain in January, more than any other city did that month."
+      "D": "City D received 110 millimeters of rain in January, more than any of the other three cities received that month."
      },
      "answer": "B",
      "explanation": "Choice B is the best answer because it shows that City B received more rain in July than in January while each of the other three cities received more in January, which is exactly the student’s statement. Choice D is incorrect because it describes only January rainfall. Choice A is incorrect because it describes only one city. Choice C is incorrect because it describes only July rainfall."
@@ -814,7 +814,7 @@
      "choices": {
       "A": "Only 57 students rode a bicycle.",
       "B": "More students rode the school bus (187) than rode in a car (142).",
-      "C": "More students walked (214) than used any other method, including the school bus (187).",
+      "C": "More students walked (214) than used any other method.",
       "D": "A total of 600 students responded to the survey."
      },
      "answer": "C",
@@ -830,7 +830,7 @@
      "passage": "Sea turtle eggs that develop in warmer sand are more likely to hatch as females, while eggs in cooler sand are more likely to hatch as males. On some beaches, the sand has grown warmer over recent decades. Researchers studying these beaches would therefore most likely expect to find that ______",
      "prompt": "Which choice most logically completes the text?",
      "choices": {
-      "A": "a larger share of hatchlings on those beaches are male than in the past.",
+      "A": "a larger share of the hatchlings on those beaches are male than in the past.",
       "B": "the eggs on those beaches take longer to hatch than in the past.",
       "C": "sea turtles have stopped laying eggs on those beaches.",
       "D": "a larger share of hatchlings on those beaches are female than in the past."
@@ -1031,7 +1031,7 @@
       "A": "The Great Wall of Gorgan was built around the 400s or 500s CE.",
       "B": "The Great Wall of Gorgan was built of red bricks.",
       "C": "The Great Wall of Gorgan is about 195 kilometers long.",
-      "D": "The Great Wall of Gorgan is in northern Iran."
+      "D": "The Great Wall of Gorgan is located in northern Iran."
      },
      "answer": "B",
      "explanation": "Choice B is the best answer because it states that the wall was built of red bricks. Choice C is incorrect because it gives the wall’s length. Choice D is incorrect because it gives the wall’s location. Choice A is incorrect because it gives when the wall was built."
@@ -1064,8 +1064,8 @@
      "passage": "While researching a topic, a student has taken the following notes:\n• Elijah McCoy was an engineer and inventor born in Canada in 1844.\n• Steam engines of his time had to be stopped often so their moving parts could be oiled by hand.\n• In 1872, McCoy patented an automatic lubricator that oiled engines while they ran.\n• Railroads adopted the device widely.\n• McCoy received more than fifty patents.",
      "prompt": "The student wants to explain the problem McCoy’s 1872 invention solved. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
      "choices": {
-      "A": "Elijah McCoy, an engineer born in 1844, received more than fifty patents.",
-      "B": "Steam engines once had to be stopped often to be oiled by hand, but McCoy’s 1872 automatic lubricator oiled them while they ran.",
+      "A": "Elijah McCoy, an engineer and inventor born in Canada in 1844, received more than fifty patents.",
+      "B": "McCoy’s 1872 lubricator oiled running steam engines, ending frequent stops for hand oiling.",
       "C": "Elijah McCoy was an engineer and inventor born in Canada.",
       "D": "Railroads widely adopted a device that Elijah McCoy patented in 1872."
      },
@@ -1162,9 +1162,9 @@
      "passage": "The following text is from Joseph Conrad’s 1900 novel <i>Lord Jim</i>.\n\nHe was an inch, perhaps two, under six feet, powerfully built, and he advanced straight at you with a slight stoop of the shoulders, head forward, and a fixed from-under stare which made you think of a charging bull. His voice was deep, loud, and his manner displayed a kind of dogged self-assertion which had nothing aggressive in it. It seemed a necessity, and it was directed apparently as much at himself as at anybody else.",
      "prompt": "Which choice best describes the function of the last sentence in the text as a whole?",
      "choices": {
-      "A": "It suggests that the man’s forceful manner arises from an inner need, perhaps to convince himself, rather than from a wish to dominate others.",
+      "A": "It suggests that the man’s forceful manner stems from an inner need, perhaps to convince himself, not a wish to dominate.",
       "B": "It reveals that the man is unaware of how loud his voice is.",
-      "C": "It confirms the impression created by the image of a charging bull that the man intends to intimidate others.",
+      "C": "It confirms the impression created by the image of a charging bull that the man intends to intimidate those he approaches.",
       "D": "It shows that other people find the man’s manner necessary and admirable."
      },
      "answer": "A",
@@ -1181,7 +1181,7 @@
      "prompt": "Which choice best describes the overall structure of the text?",
      "choices": {
       "A": "It describes an observation about lunar rocks and then explains why the observation is probably mistaken.",
-      "B": "It describes an accepted theory, presents an observation that is difficult to reconcile with that theory, and then outlines a modification proposed to account for the observation.",
+      "B": "It describes an accepted theory, presents an observation that challenges it, and then outlines a proposed revision.",
       "C": "It presents two competing theories and then explains why one of them has been abandoned.",
       "D": "It summarizes the results of several simulations and then argues that simulations cannot explain how the Moon formed."
      },
@@ -1199,9 +1199,9 @@
      "prompt": "Based on the texts, how would Mokyr (Text 2) most likely respond to Allen’s argument (Text 1)?",
      "choices": {
       "A": "He would agree that cheap coal was the most important cause of the Industrial Revolution.",
-      "B": "He would argue that Britain’s prices may explain why labor-saving machines were attractive there but not why Britain was able to keep producing improvements.",
-      "C": "He would claim that inventors in Britain were motivated mainly by scientific curiosity rather than by profit.",
-      "D": "He would reject the claim that wages in Britain were higher than in other countries."
+      "B": "He would argue that prices explain the appeal of labor-saving machines but not Britain’s continuing improvements.",
+      "C": "He would claim that inventors in Britain were driven mainly by scientific curiosity rather than by the prospect of profit.",
+      "D": "He would reject the claim that wages in Britain were higher than in other European countries."
      },
      "answer": "B",
      "explanation": "Choice B is the best answer because Mokyr “accepts that prices shaped which inventions were worth adopting,” as Allen argues, but contends that incentives can’t explain “the sustained stream of improvements,” which he attributes to Britain’s culture of shared knowledge. Choice D is incorrect because Mokyr doesn’t dispute Allen’s account of British wages. Choice A is incorrect because Mokyr argues that factors beyond prices were decisive. Choice C is incorrect because Mokyr doesn’t deny the role of profit; he says incentives were insufficient, not irrelevant."
@@ -1218,7 +1218,7 @@
      "choices": {
       "A": "Skills that have become automatic for experts are usually easy for beginners to learn.",
       "B": "Psychologists have found that experts deliberately leave out steps when teaching beginners.",
-      "C": "Experts’ mastery can hide from them the steps that beginners find difficult, a problem that may be addressed by closely observing beginners.",
+      "C": "Experts’ mastery can hide steps that beginners find hard, a problem that observing beginners may help solve.",
       "D": "Beginners learn skills more quickly when they are taught by other beginners than when they are taught by experts."
      },
      "answer": "C",
@@ -1235,7 +1235,7 @@
      "prompt": "Which choice best states the main idea of the text?",
      "choices": {
       "A": "Aranda argues that ancient seeds are rarely found at archaeological sites because they decay quickly.",
-      "B": "Aranda contends that the presence of a crop’s seeds at a site doesn’t by itself show that the crop was grown there, but that other remains of farming can make the case much stronger.",
+      "B": "Aranda argues that crop seeds show local farming convincingly only alongside other farming remains.",
       "C": "Aranda claims that weed seeds are more useful than crop seeds for identifying which crops a community ate.",
       "D": "Aranda believes that most crops found at ancient sites arrived through trade rather than being grown locally."
      },
@@ -1274,8 +1274,8 @@
      "choices": {
       "A": "Bee visits on farms with wildflower strips nearly doubled from Year 1 to Year 2.",
       "B": "Farms without wildflower strips averaged 11 bee visits per hour in Year 1 and 12 in Year 2.",
-      "C": "Farms with wildflower strips averaged 27 bee visits per hour in Year 2, the highest figure in the table.",
-      "D": "Farms with wildflower strips averaged 3 more bee visits per hour than farms without strips in Year 1, but 15 more in Year 2."
+      "C": "Farms with wildflower strips averaged 27 bee visits per hour in Year 2, the highest figure for any group in the table.",
+      "D": "Farms with strips averaged 3 more bee visits per hour than farms without them in Year 1, but 15 more in Year 2."
      },
      "answer": "D",
      "explanation": "Choice D is the best answer because it compares farms with and without strips in each year, showing that the strips were associated with more visits in both years and that the advantage grew from 3 visits per hour in Year 1 to 15 in Year 2. Choice C is incorrect because a single figure doesn’t show the size of the strips’ benefit in either year. Choice B is incorrect because it describes only farms without strips. Choice A is incorrect because a rise on farms with strips alone could reflect changes affecting all farms; it doesn’t compare the benefit across years."
@@ -1290,8 +1290,8 @@
      "passage": "In many languages, words for “mother” begin with an <i>m</i> sound, as in Swahili <i>mama</i>, Mandarin <i>māma</i>, and Welsh <i>mam</i>. Linguist Selin Kaya argues that this pattern does not reflect descent from a single ancient word. Instead, she proposes, <i>m</i> is among the easiest sounds for infants to produce, and adults in many cultures independently attached the infant’s early “mama” to the person who most often responded.",
      "prompt": "Which finding, if true, would most directly support Kaya’s proposal?",
      "choices": {
-      "A": "Some languages use words for “mother” that begin with sounds other than <i>m</i>.",
-      "B": "Several languages that are not known to be related, and whose speakers had no contact, independently use words beginning with <i>m</i> for “mother.”",
+      "A": "Some languages use words for “mother” that begin with sounds other than <i>m</i>, such as <i>d</i> or <i>n</i>.",
+      "B": "Unrelated languages whose speakers had no contact use words beginning with <i>m</i> for “mother.”",
       "C": "Words for “mother” in related languages tend to change over time in regular, predictable ways.",
       "D": "Infants in most cultures produce their first recognizable word between ten and fourteen months of age."
      },
@@ -1308,8 +1308,8 @@
      "passage": "Some species of wrasse, a type of reef fish, clean parasites from larger fish that visit their territories. Biologists observed that cleaner wrasses behave more cooperatively, biting their clients less often, when other potential clients are watching. They hypothesize that the cleaners behave well in order to build a reputation that attracts future clients.",
      "prompt": "Which finding, if true, would most directly weaken the biologists’ hypothesis?",
      "choices": {
-      "A": "Cleaner wrasses bite clients just as rarely when the onlookers are fish of species that never visit cleaners as when the onlookers are potential clients.",
-      "B": "Client fish that watch a cleaner bite another client are less likely to approach that cleaner afterward.",
+      "A": "Cleaners bite just as rarely when onlookers are species that never visit cleaners as when onlookers are potential clients.",
+      "B": "Client fish that watch a cleaner bite another client are less likely to approach that cleaner and more likely to seek out a different one.",
       "C": "Cleaner wrasses that have just been chased by an angry client bite their next few clients less often.",
       "D": "Cleaner wrasses spend more time cleaning large clients than small ones."
      },
@@ -1379,7 +1379,7 @@
      "passage": "In the nineteenth century, many European cities replaced their gas streetlights with electric lights. Historians have often assumed that the change made streets safer at night. But crime records of the period were kept inconsistently, and police in several cities expanded their night patrols at the same time that the electric lights were installed. Any decline in recorded nighttime crime during those years therefore ______",
      "prompt": "Which choice most logically completes the text?",
      "choices": {
-      "A": "can’t be confidently attributed to electric lighting, since other changes occurred at the same time and the records themselves are unreliable.",
+      "A": "can’t be confidently attributed to electric lighting.",
       "B": "shows that the expanded night patrols were the true cause of improved safety.",
       "C": "proves that electric lights were more effective than gas lights at preventing crime.",
       "D": "was probably caused by the closing of businesses that had relied on gas lighting."
@@ -1578,7 +1578,7 @@
      "prompt": "The student wants to explain why a destructive event helped preserve the library of Ashurbanipal. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
      "choices": {
       "A": "Clay tablets were usually dried in the sun and could be soaked and reused.",
-      "B": "When the library of Ashurbanipal burned in 612 BCE, the fire baked its sun-dried clay tablets hard, helping more than 30,000 tablets and fragments survive.",
+      "B": "When Ashurbanipal’s library burned in 612 BCE, the fire baked its clay tablets hard, helping more than 30,000 tablets and fragments survive.",
       "C": "The library of Ashurbanipal at Nineveh, which was burned in 612 BCE, held clay tablets of a kind that Sumerian scribes had used since around 3200 BCE.",
       "D": "More than 30,000 tablets and fragments survive from the library of Ashurbanipal, which was burned in 612 BCE."
      },

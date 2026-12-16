@@ -99,13 +99,13 @@
      "passage": "For decades, the giant squid was known only from carcasses that washed ashore or were pulled up in fishing nets. Scientists could describe its anatomy in detail but knew almost nothing about how it behaved in its deep-sea habitat. In 2004, zoologists Tsunemi Kubodera and Kyoichi Mori finally photographed a live giant squid in the wild, about 900 meters below the surface near Japan’s Ogasawara Islands. Their images showed the animal attacking bait with its long tentacles, offering the first direct evidence of how it hunts.",
      "prompt": "Which choice best describes the main purpose of the text?",
      "choices": {
-      "A": "To describe a breakthrough that provided information unavailable from earlier studies of the giant squid",
+      "A": "To describe a breakthrough that revealed what earlier studies of the giant squid could not",
       "B": "To compare the hunting behavior of giant squid with that of other deep-sea predators",
       "C": "To explain why the giant squid lives only in the deep sea",
-      "D": "To argue that studying carcasses is the most reliable way to learn about giant squid anatomy"
+      "D": "To argue that studying carcasses remains the most reliable way to learn about giant squid anatomy and behavior"
      },
      "answer": "A",
-     "explanation": "Choice A is the best answer because the text explains that scientists knew the giant squid only from carcasses, which revealed little about its behavior, and then describes the first photographs of a live giant squid, which showed how it hunts. Choice C is incorrect because the text doesn’t explain why the squid lives in the deep sea. Choice D is incorrect because the text emphasizes the limits of studying carcasses rather than arguing for them. Choice B is incorrect because no other predators are discussed."
+     "explanation": "Choice A is the best answer because the text explains that scientists knew the giant squid only from carcasses, which revealed little about its behavior, and then describes the first photographs of a live giant squid, which showed how it hunts. Choice C is incorrect because the text doesn’t explain why the squid lives in the deep sea. Choice D is incorrect because the text emphasizes the limits of studying carcasses, especially for learning about behavior, rather than arguing for them. Choice B is incorrect because no other predators are discussed."
     },
     {
      "id": "rw1-06",
@@ -136,12 +136,12 @@
      "prompt": "Based on the texts, how would Tankersley and colleagues (Text 2) most likely respond to the view described in Text 1?",
      "choices": {
       "A": "They would say that the reservoirs were built after the city’s population had declined.",
-      "B": "They would agree that rainwater was important but would suggest that the reservoirs were more than simple holding tanks.",
-      "C": "They would argue that Tikal’s residents did not depend on rainwater.",
+      "B": "They would agree that rainwater was important but say the reservoirs were more than simple holding tanks.",
+      "C": "They would argue that Tikal’s residents did not depend on rainwater but drew most of their water from a distant source.",
       "D": "They would claim that weak rains could not have affected Tikal’s water supply."
      },
      "answer": "B",
-     "explanation": "Choice B is the best answer because Text 2 describes minerals deliberately placed to filter water entering the reservoir. This doesn’t deny that residents relied on rainwater, but it challenges the idea that the reservoirs were “simple holding tanks.” Choice C is incorrect because Text 2 describes a system for cleaning collected water, which is consistent with dependence on rainwater. Choice D is incorrect because filtration improves water quality but wouldn’t prevent shortages in a dry year, and Text 2 doesn’t address the amount of water. Choice A is incorrect because neither text discusses when the reservoirs were built relative to the city’s population."
+     "explanation": "Choice B is the best answer because Text 2 describes minerals deliberately placed to filter water entering the reservoir. This doesn’t deny that residents relied on rainwater, but it challenges the idea that the reservoirs were “simple holding tanks.” Choice C is incorrect because Text 2 describes a system for cleaning collected water, which is consistent with dependence on rainwater; the distant source supplied filtering minerals, not water. Choice D is incorrect because filtration improves water quality but wouldn’t prevent shortages in a dry year, and Text 2 doesn’t address the amount of water. Choice A is incorrect because neither text discusses when the reservoirs were built relative to the city’s population."
     },
     {
      "id": "rw1-08",
@@ -154,12 +154,12 @@
      "prompt": "Which choice best states the main idea of the text?",
      "choices": {
       "A": "The Empire State Building is struck by lightning more often than any other building in the world.",
-      "B": "Contrary to a common belief, lightning often strikes the same place more than once, especially tall objects.",
+      "B": "Contrary to a common belief, lightning often strikes the same place repeatedly, especially tall objects.",
       "C": "Lightning storms are more common in New York City than in most other places.",
-      "D": "Tall objects such as radio towers are built to protect nearby buildings from lightning."
+      "D": "Tall objects such as radio towers are built to draw lightning away from nearby buildings and protect them."
      },
      "answer": "B",
-     "explanation": "Choice B is the best answer because the text corrects a common belief, that lightning never strikes the same place twice, and explains that tall objects are struck again and again. Choice A is incorrect because the text gives the Empire State Building as one example but never compares it with every other building. Choice C is incorrect because the text doesn’t compare how often storms occur in different places. Choice D is incorrect because the text says tall objects are struck repeatedly but never says they are built to protect other buildings."
+     "explanation": "Choice B is the best answer because the text corrects a common belief, that lightning never strikes the same place twice, and explains that tall objects are struck again and again. Choice A is incorrect because the text gives the Empire State Building as one example but never compares it with every other building. Choice C is incorrect because the text doesn’t compare how often storms occur in different places. Choice D is incorrect because the text says tall objects are struck repeatedly but never says they are built to draw lightning away from or protect other buildings."
     },
     {
      "id": "rw1-09",
@@ -172,12 +172,12 @@
      "prompt": "Which choice best states the main idea of the text?",
      "choices": {
       "A": "Vinyl sales recovered in the 2000s because engineers found ways to reduce the surface noise of records.",
-      "B": "Compact discs never fully replaced vinyl records because they cost more to produce.",
+      "B": "Compact discs never fully replaced vinyl records because they cost more to produce and sold for higher prices.",
       "C": "Most listeners cannot hear a difference between music played on compact discs and on vinyl records.",
-      "D": "Some features of vinyl records that the newer technology was designed to remove later became reasons that people valued records."
+      "D": "Qualities that compact discs were designed to eliminate later became part of vinyl’s appeal."
      },
      "answer": "D",
-     "explanation": "Choice D is the best answer because the text’s central point is summed up in its last sentence: the surface noise and other qualities that compact discs were designed to eliminate became part of vinyl’s appeal. Choice B is incorrect because the text says vinyl sales collapsed after CDs arrived and doesn’t discuss production costs. Choice A is incorrect because the text says buyers valued the surface noise, not that engineers reduced it. Choice C is incorrect because the text describes buyers who prefer vinyl’s sound, which implies they hear a difference."
+     "explanation": "Choice D is the best answer because the text’s central point is summed up in its last sentence: the surface noise and other qualities that compact discs were designed to eliminate became part of vinyl’s appeal. Choice B is incorrect because the text says vinyl sales collapsed after CDs arrived and doesn’t discuss production costs or prices. Choice A is incorrect because the text says buyers valued the surface noise, not that engineers reduced it. Choice C is incorrect because the text describes buyers who prefer vinyl’s sound, which implies they hear a difference."
     },
     {
      "id": "rw1-10",
@@ -207,13 +207,13 @@
      "passage": "Many songbirds learn their songs by listening to adults. Biologist Lauryn Benedict hypothesizes that in some species, young birds learn not only the notes of a song but also when it is socially appropriate to sing them, adjusting the timing of their songs to avoid overlapping with neighbors.",
      "prompt": "Which finding, if true, would most directly support the biologist’s hypothesis?",
      "choices": {
-      "A": "Young birds raised with adults that rarely overlapped their songs avoided overlapping, while young birds raised with adults that often overlapped did not.",
+      "A": "Young birds avoided overlapping their songs only if the adults they were raised with also rarely overlapped.",
       "B": "Adult birds of these species sang more often in spring than in autumn.",
-      "C": "Young birds raised in isolation from adults sang songs with unusual notes.",
-      "D": "Young birds that heard recordings of adult songs learned the notes as accurately as birds that heard live adults."
+      "C": "Young birds raised in isolation from adults sang songs with unusual notes that adults of their species rarely answered.",
+      "D": "Young birds that heard only recordings of adult songs learned the notes as accurately as birds raised alongside live adult tutors."
      },
      "answer": "A",
-     "explanation": "Choice A is the best answer because it shows young birds’ timing behavior matching what they observed in adults, which suggests they learned when to sing, not just what to sing. Choice C is incorrect because it concerns learning notes, not timing. Choice B is incorrect because seasonal patterns in adult singing say nothing about what young birds learn. Choice D is incorrect because it concerns the accuracy of notes, not the social timing of songs."
+     "explanation": "Choice A is the best answer because it shows young birds’ timing behavior matching what they observed in adults, which suggests they learned when to sing, not just what to sing. Choice C is incorrect because it concerns learning notes and how adults respond to them, not the timing of young birds’ songs. Choice B is incorrect because seasonal patterns in adult singing say nothing about what young birds learn. Choice D is incorrect because it concerns the accuracy of notes, not the social timing of songs."
     },
     {
      "id": "rw1-12",
@@ -323,11 +323,11 @@
      "choices": {
       "A": "linguists should count words other than core vocabulary in order to estimate when languages split.",
       "B": "words for basic concepts are replaced more slowly than other kinds of words.",
-      "C": "languages that have had extensive contact with neighboring languages share no core words with related languages.",
-      "D": "estimates of when languages split that rely on counting shared core words could be substantially wrong for languages that have had extensive contact with others."
+      "C": "languages that have had extensive contact with neighboring languages share no core words with related languages and must be dated by other methods.",
+      "D": "split dates estimated by counting shared core words could be substantially wrong for languages that have had extensive contact with others."
      },
      "answer": "D",
-     "explanation": "Choice D is the best answer because the counting method assumes a steady replacement rate, but the studies show that rates vary with factors such as language contact. If a language replaced core words faster because of contact, counting shared words would make the split seem older than it was, so such estimates could be substantially wrong. Choice C is incorrect because faster replacement doesn’t mean that all shared core words disappear. Choice B is incorrect because the text doesn’t compare core words with other kinds of words. Choice A is incorrect because the text doesn’t suggest that other words would solve the problem of varying rates."
+     "explanation": "Choice D is the best answer because the counting method assumes a steady replacement rate, but the studies show that rates vary with factors such as language contact. If a language replaced core words faster because of contact, counting shared words would make the split seem older than it was, so such estimates could be substantially wrong. Choice C is incorrect because faster replacement doesn’t mean that all shared core words disappear, and the text doesn’t propose other dating methods. Choice B is incorrect because the text doesn’t compare core words with other kinds of words. Choice A is incorrect because the text doesn’t suggest that other words would solve the problem of varying rates."
     },
     {
      "id": "rw1-15",
@@ -519,10 +519,10 @@
      "passage": "While researching a topic, a student has taken the following notes:\n• The Eiffel Tower was completed in 1889.\n• It was built as the entrance to the World’s Fair in Paris.\n• It is about 330 meters tall.\n• It was the tallest human-made structure in the world until 1930.",
      "prompt": "The student wants to emphasize the Eiffel Tower’s height. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
      "choices": {
-      "A": "The Eiffel Tower, in Paris, was completed in 1889.",
+      "A": "The Eiffel Tower, completed in 1889, stands in Paris, where it was built as the entrance to the World’s Fair.",
       "B": "Completed in 1889, the Eiffel Tower was built for the World’s Fair.",
       "C": "The Eiffel Tower was built as the entrance to the World’s Fair in Paris.",
-      "D": "At about 330 meters tall, the Eiffel Tower was the tallest human-made structure in the world until 1930."
+      "D": "At about 330 meters tall, the Eiffel Tower was the world’s tallest human-made structure until 1930."
      },
      "answer": "D",
      "explanation": "Choice D is the best answer because it gives the tower’s height and notes that it was the world’s tallest human-made structure for decades. Choices C, B, and A are incorrect because they describe the tower’s purpose, date, or location without mentioning its height."
@@ -537,13 +537,13 @@
      "passage": "While researching a topic, a student has taken the following notes:\n• The axolotl is a salamander native to lakes near Mexico City.\n• Unlike most salamanders, it keeps its gills and lives in water its whole life.\n• It can regrow lost limbs, parts of its heart, and even parts of its brain.\n• Scientists study axolotls to learn how regeneration might be triggered in humans.\n• Wild axolotls are critically endangered.",
      "prompt": "The student wants to explain why scientists are interested in the axolotl. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
      "choices": {
-      "A": "Because the axolotl can regrow lost limbs and even parts of its heart and brain, scientists study it to learn how regeneration might be triggered in humans.",
-      "B": "Wild axolotls, which are native to lakes near Mexico City, are critically endangered.",
+      "A": "The axolotl, which can regrow limbs and parts of its heart and brain, is studied to learn how regeneration might be triggered in humans.",
+      "B": "Wild axolotls, which are native to lakes near Mexico City and keep their gills their whole lives, are critically endangered.",
       "C": "Unlike most salamanders, the axolotl keeps its gills throughout its life.",
-      "D": "The axolotl, a salamander native to lakes near Mexico City, keeps its gills and lives in water its whole life."
+      "D": "The axolotl, a salamander native to lakes near Mexico City, keeps its gills and spends its whole life in water, unlike most other salamanders."
      },
      "answer": "A",
-     "explanation": "Choice A is the best answer because it explains the scientific interest: the axolotl’s ability to regrow body parts could help scientists learn about regeneration in humans. Choices D and C are incorrect because they describe the axolotl’s gills and habitat without explaining why scientists study it. Choice B is incorrect because it describes the axolotl’s conservation status, not the reason for scientific interest."
+     "explanation": "Choice A is the best answer because it explains the scientific interest: the axolotl’s ability to regrow body parts could help scientists learn about regeneration in humans. Choices D and C are incorrect because they describe the axolotl’s gills and habitat without explaining why scientists study it. Choice B is incorrect because it describes the axolotl’s habitat, gills, and conservation status, not the reason for scientific interest."
     },
     {
      "id": "rw1-27",
@@ -557,11 +557,11 @@
      "choices": {
       "A": "The Room for the River program lowered floodplains, moved some dikes farther from rivers, and dug side channels so that rivers could spread out safely.",
       "B": "After near-disasters in 1993 and 1995, the Dutch government launched a flood-control program called Room for the River.",
-      "C": "Instead of simply raising dikes, as the Dutch had done for centuries, Room for the River lets rivers spread out safely by lowering floodplains, moving dikes back, and digging side channels.",
+      "C": "Unlike the old Dutch practice of raising dikes ever higher, Room for the River lets rivers spread out safely.",
       "D": "For centuries, the Netherlands protected land from floods by building dikes higher, which kept rivers in narrow channels."
      },
      "answer": "C",
-     "explanation": "Choice C is the best answer because it sets the program against the older approach of raising dikes, using “Instead of” to make the contrast clear. Choice A is incorrect because it describes the program without comparing it to another approach. Choice B is incorrect because it explains when and why the program began but doesn’t describe a contrasting approach. Choice D is incorrect because it describes only the older approach and doesn’t mention Room for the River."
+     "explanation": "Choice C is the best answer because it sets the program against the older approach of raising dikes, using “Unlike” to make the contrast clear. Choice A is incorrect because it describes the program without comparing it to another approach. Choice B is incorrect because it explains when and why the program began but doesn’t describe a contrasting approach. Choice D is incorrect because it describes only the older approach and doesn’t mention Room for the River."
     }
    ],
    "tier": "routing"
@@ -655,11 +655,11 @@
      "choices": {
       "A": "To compare the swimming abilities of sloths with those of other mammals",
       "B": "To explain why sloths spend most of their time in trees",
-      "C": "To argue that sloths are faster on land than most people believe",
-      "D": "To present a surprising fact about sloths that contrasts with a common image of them"
+      "C": "To argue that sloths are faster on land than most people believe, covering many meters each minute",
+      "D": "To present a surprising fact that contrasts with a common image of sloths"
      },
      "answer": "D",
-     "explanation": "Choice D is the best answer because the text begins with the common image of a motionless sloth and then reveals that sloths are strong swimmers. Choice B is incorrect because the text doesn’t explain why sloths live in trees. Choice A is incorrect because no other mammals are discussed. Choice C is incorrect because the text agrees that sloths are slow on land."
+     "explanation": "Choice D is the best answer because the text begins with the common image of a motionless sloth and then reveals that sloths are strong swimmers. Choice B is incorrect because the text doesn’t explain why sloths live in trees. Choice A is incorrect because no other mammals are discussed. Choice C is incorrect because the text agrees that sloths are slow on land, sometimes covering only a few meters in an hour."
     },
     {
      "id": "rw2e-06",
@@ -691,8 +691,8 @@
      "choices": {
       "A": "By claiming that students are unwilling to eat vegetables they have grown",
       "B": "By suggesting that school gardens should be used only for math lessons",
-      "C": "By agreeing that school gardens can be valuable but warning that they need ongoing care to succeed",
-      "D": "By arguing that students learn nothing from working in school gardens"
+      "C": "By agreeing that school gardens can be valuable but warning that they need ongoing care",
+      "D": "By arguing that students learn nothing from school gardens that they couldn’t learn in a classroom"
      },
      "answer": "C",
      "explanation": "Choice C is the best answer because Text 2 calls a school garden “a wonderful resource” but notes that many are abandoned without someone to maintain them. Choice D is incorrect because Text 2 doesn’t deny that students learn from gardens. Choice A is incorrect because Text 2 doesn’t discuss students’ eating habits. Choice B is incorrect because Text 2 doesn’t mention limiting how gardens are used."
@@ -707,13 +707,13 @@
      "passage": "Honeybees keep their hive at about 35°C, the temperature their young need to develop. On cold days, worker bees cluster together and shiver their flight muscles to produce heat. On hot days, they fan their wings at the hive entrance to move air through it, and some bring in water, which cools the hive as it evaporates.",
      "prompt": "Which choice best states the main idea of the text?",
      "choices": {
-      "A": "Honeybees use different behaviors to keep their hive at a steady temperature.",
-      "B": "Honeybees prefer cold days to hot days.",
-      "C": "Young honeybees produce heat for the hive by shivering.",
-      "D": "Honeybees bring water into the hive to drink on hot days."
+      "A": "Honeybees use various behaviors to keep their hive’s temperature steady.",
+      "B": "Honeybees prefer cold days, when they cluster together, to hot days, when they must fan their wings.",
+      "C": "Young honeybees produce heat for the hive by clustering together and shivering their flight muscles.",
+      "D": "Honeybees bring water into the hive to drink on hot days, when fanning their wings tires them out."
      },
      "answer": "A",
-     "explanation": "Choice A is the best answer because the text explains how bees warm the hive on cold days and cool it on hot days to keep it near 35°C. Choice B is incorrect because the text doesn’t say which days bees prefer. Choice C is incorrect because the text says worker bees shiver to warm the young, not that the young do. Choice D is incorrect because the text says the water cools the hive as it evaporates."
+     "explanation": "Choice A is the best answer because the text explains how bees warm the hive on cold days and cool it on hot days to keep it near 35°C. Choice B is incorrect because the text doesn’t say which days bees prefer. Choice C is incorrect because the text says worker bees shiver to warm the young, not that the young do. Choice D is incorrect because the text says the water cools the hive as it evaporates and never says bees drink it or tire from fanning."
     },
     {
      "id": "rw2e-09",
@@ -726,8 +726,8 @@
      "prompt": "According to the text, what led Semmelweis to suspect that the doctors were spreading the fever?",
      "choices": {
       "A": "A new microscope that allowed him to see germs on the doctors’ hands",
-      "B": "His observation that the doctors often came to the ward directly from performing autopsies",
-      "C": "Complaints from the midwives about the doctors’ methods",
+      "B": "His observation that doctors often came to the ward straight from autopsies",
+      "C": "Complaints from the midwives about the doctors’ methods of examining patients in the ward",
       "D": "Reports from other hospitals that had begun using chlorine"
      },
      "answer": "B",
@@ -743,7 +743,7 @@
      "passage": "Researchers wondered whether dogs understand where a person is pointing or simply look wherever a hand is moving. They hypothesized that dogs follow the direction of the pointing gesture itself.",
      "prompt": "Which finding, if true, would most directly support the researchers’ hypothesis?",
      "choices": {
-      "A": "When a person held a hand still and pointed toward one of two cups, dogs usually went to the cup being pointed at.",
+      "A": "When a person held a hand still and pointed at one of two cups, dogs usually chose that cup.",
       "B": "Dogs found hidden treats faster when they could smell them.",
       "C": "Dogs that lived with children were more interested in people’s hands than other dogs were.",
       "D": "Dogs looked toward a person’s hand more often when the hand was moving than when it was still."
@@ -804,7 +804,7 @@
      },
      "prompt": "Which choice most effectively uses data from the table to support the librarian’s claim?",
      "choices": {
-      "A": "More books were borrowed in August than in June.",
+      "A": "More books were borrowed in August than in June, when 1,880 books were borrowed.",
       "B": "In June, 1,880 books were borrowed.",
       "C": "In May, 1,420 books were borrowed.",
       "D": "In July, 2,310 books were borrowed, more than in May, June, or August."
@@ -866,7 +866,7 @@
      "prompt": "Which choice most logically completes the text?",
      "choices": {
       "A": "prove that Mount Vesuvius will erupt again soon.",
-      "B": "learn a great deal about the details of daily life in a Roman city.",
+      "B": "learn much about daily life in a Roman city.",
       "C": "explain why the Romans built cities near volcanoes.",
       "D": "determine exactly how many people lived in every Roman city."
      },
@@ -1064,9 +1064,9 @@
      "prompt": "The student wants to identify the country that produces the most cacao. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
      "choices": {
       "A": "Chocolate comes from cacao trees, which grow near the equator.",
-      "B": "Côte d’Ivoire, in West Africa, produces more cacao than any other country.",
+      "B": "Côte d’Ivoire, in West Africa, produces the most cacao of any country.",
       "C": "Cacao trees grow only in hot, rainy places near the equator.",
-      "D": "Chocolate is made from the seeds of the cacao tree."
+      "D": "Chocolate is made from the seeds of the cacao tree, which grows only in hot, rainy places."
      },
      "answer": "B",
      "explanation": "Choice B is the best answer because it names the country that produces the most cacao. Choices D, C, and A are incorrect because they describe chocolate or cacao trees without identifying the leading producer."
@@ -1200,7 +1200,7 @@
       "A": "To explain why rare events are more dangerous than common ones",
       "B": "To argue that people make better decisions when they learn about risks from experience than from written descriptions",
       "C": "To describe a method that Hertwig and colleagues developed for teaching people to estimate odds accurately",
-      "D": "To present a finding that raises questions about whether a common research method captures how people judge risk in everyday life"
+      "D": "To present a finding that questions whether a common research method reflects how people judge risk in everyday life"
      },
      "answer": "D",
      "explanation": "Choice D is the best answer because the text describes a widely used method (written scenarios), reports that people choose differently when they learn odds through experience, and concludes that findings from written scenarios may not apply to real decisions. Choice B is incorrect because the text says the two methods lead to different weighting of rare events, not that one leads to better decisions. Choice A is incorrect because the text concerns how people weigh rare events, not how dangerous those events are. Choice C is incorrect because the text describes a research finding, not a teaching method."
@@ -1216,7 +1216,7 @@
      "prompt": "Which choice best describes the function of the last sentence in the overall structure of the text?",
      "choices": {
       "A": "It suggests that the engineering of the terraces is less impressive than many observers believe.",
-      "B": "It offers evidence that the terraces depend on social arrangements as well as on physical structures.",
+      "B": "It offers evidence that the terraces depend on social customs as well as physical structures.",
       "C": "It explains how the walls of the terraces are built to last for generations.",
       "D": "It describes a method that villages have used to repair damaged terraces."
      },
@@ -1235,7 +1235,7 @@
      "choices": {
       "A": "They would deny that predators ever learn to avoid toxic insects after tasting them.",
       "B": "They would claim that warning colors evolved before toxicity did, so the colors did not need to signal anything to predators.",
-      "C": "They would argue that the puzzle rests partly on an assumption that predators must learn to avoid warning colors before those colors offer any protection.",
+      "C": "They would argue that the puzzle overlooks a way warning colors could protect insects before predators learn to avoid them.",
       "D": "They would agree that the first brightly colored insects were eaten at high rates but argue that this didn’t matter for the species’ survival."
      },
      "answer": "C",
@@ -1253,7 +1253,7 @@
      "choices": {
       "A": "He believed that the performance would not be worth seeing from the beginning.",
       "B": "He had lost track of time and was dismayed to have missed part of the performance.",
-      "C": "He lingered in order to savor his anticipation of a pleasure he knew was coming.",
+      "C": "He lingered to savor his anticipation of a pleasure he knew was coming.",
       "D": "He wanted to avoid an encounter with someone he expected to see in the audience."
      },
      "answer": "C",
@@ -1269,7 +1269,7 @@
      "passage": "The following text is from George Eliot’s 1861 novel <i>Silas Marner</i>. Silas, a weaver who lives alone, has been saving the gold coins he earns.\n\nHe began to think it [the gold] was conscious of him, as his loom was, and he would on no account have exchanged those coins, which had become his familiars, for other coins with unknown faces. He handled them, he counted them, till their form and colour were like the satisfaction of a thirst to him; but it was only in the night, when his work was done, that he drew them out to enjoy their companionship.",
      "prompt": "Based on the text, how does Silas regard his coins?",
      "choices": {
-      "A": "He treats them almost as familiar companions rather than as interchangeable units of money.",
+      "A": "He treats them almost as companions rather than as interchangeable money.",
       "B": "He values them mainly for the things he will someday be able to buy with them.",
       "C": "He worries constantly that they will be stolen while he is working at his loom.",
       "D": "He is ashamed of them and hides them because he earned them through dull, repetitive work."
@@ -1290,7 +1290,7 @@
       "A": "<i>Therizinosaurus</i> had a beak and leaf-shaped teeth suited to eating plants.",
       "B": "The claws were too weak to withstand the forces of digging but could have handled the stresses of hooking and pulling branches.",
       "C": "The claws could have withstood the forces of hooking and pulling branches as well as the forces of digging.",
-      "D": "The claws would have bent or broken under the forces of hooking and pulling branches but could have withstood the forces of digging."
+      "D": "The claws would have failed under the forces of hooking and pulling branches but could have withstood the forces of digging."
      },
      "answer": "D",
      "explanation": "Choice D is the best answer because if the claws would fail under the stresses of pulling down branches, they couldn’t have been used mainly for that purpose, which weakens the proposal. Choice C is incorrect because claws that could handle both tasks are consistent with the proposal; the finding doesn’t rule out branch pulling, so it doesn’t weaken the claim. Choice B is incorrect because it supports the proposal by ruling out digging while showing the claws could handle branch pulling. Choice A is incorrect because evidence that the animal ate plants is consistent with the proposal, and it doesn’t come from the models of the claws."
@@ -1306,9 +1306,9 @@
      "prompt": "Which choice most logically completes the text?",
      "choices": {
       "A": "Jane addresses the reader to summarize events that took place over several years.",
-      "B": "Jane addresses the reader to describe her own feelings at a moment of crisis.",
-      "C": "Jane tells the reader how to interpret what has just happened or explicitly corrects a conclusion the reader might draw.",
-      "D": "Jane addresses her reader while describing events from her early childhood."
+      "B": "Jane addresses the reader to describe her own feelings at a moment of crisis, such as her flight from Thornfield.",
+      "C": "Jane tells the reader how to interpret an event or explicitly corrects a conclusion the reader might draw.",
+      "D": "Jane addresses her reader while describing events from her early childhood at Gateshead and at Lowood school."
      },
      "answer": "C",
      "explanation": "Choice C is the best answer because passages in which Jane tells the reader how to interpret events or corrects the reader’s possible conclusions would show her directing how the story is understood, which supports the argument that her addresses assert control. Choice B is incorrect because sharing her feelings with the reader doesn’t, by itself, show Jane directing how the reader interprets events. Choice A is incorrect because summarizing events is a matter of pacing, not of controlling the reader’s interpretation. Choice D is incorrect because the period of Jane’s life being described doesn’t matter; what matters is whether the addresses direct the reader’s interpretation."
@@ -1353,10 +1353,10 @@
      },
      "prompt": "Which choice most effectively uses data from the table to complete the statement?",
      "choices": {
-      "A": "pulling by roots resulted in 3.4 stems per square meter of buckthorn regrowth and 51% native plant cover.",
+      "A": "pulling by roots resulted in 3.4 stems per square meter of buckthorn regrowth and 51% native plant cover after two years.",
       "B": "cutting only allowed more buckthorn regrowth, 14.2 stems per square meter, than any other method.",
       "C": "controlled burning resulted in less buckthorn regrowth than cutting only but more than pulling by roots.",
-      "D": "cutting plus herbicide had the least buckthorn regrowth, 1.1 stems per square meter, but also the lowest native plant cover, 22%."
+      "D": "cutting plus herbicide had the least regrowth, 1.1 stems per square meter, but also the lowest native plant cover, 22%."
      },
      "answer": "D",
      "explanation": "Choice D is the best answer because it identifies the method most effective at preventing regrowth (cutting plus herbicide, 1.1 stems per square meter) and shows that this method also produced the least native plant cover (22%), which explains why it may not be best for restoring the forest. Choice B is incorrect because it describes the least effective method at preventing regrowth. Choice A is incorrect because it describes a method other than the one most effective at preventing regrowth. Choice C is incorrect because it compares regrowth among methods without addressing native plant cover or the most effective method."
@@ -1409,13 +1409,13 @@
      "passage": "When a star much more massive than the Sun ends its life in a supernova, it can leave behind either a neutron star or a black hole. Astronomers have found many neutron stars with masses up to about 2 times the Sun’s and many black holes with masses above about 5 times the Sun’s, but few objects in between. Some researchers have argued that this “mass gap” reflects how supernovas actually work. Others note that most known black holes were found because they pull material from a companion star, a method that is better at detecting some kinds of systems than others. If the second group is right, then ______",
      "prompt": "Which choice most logically completes the text?",
      "choices": {
-      "A": "the scarcity of objects between 2 and 5 times the Sun’s mass may result partly from the way astronomers find such objects rather than from how they form.",
-      "B": "objects with masses between 2 and 5 times the Sun’s cannot pull material from companion stars.",
+      "A": "the scarcity of objects between 2 and 5 times the Sun’s mass may partly reflect how they are found, not how they form.",
+      "B": "objects with masses between 2 and 5 times the Sun’s cannot pull material from companion stars and so can never be detected.",
       "C": "black holes with masses above 5 times the Sun’s should be rarer than astronomers believe.",
-      "D": "supernovas must produce only neutron stars with masses below 2 times the Sun’s."
+      "D": "supernovas must produce only neutron stars below 2 times the Sun’s mass or black holes above 5 times the Sun’s mass."
      },
      "answer": "A",
-     "explanation": "Choice A is the best answer because the second group suggests that detection methods favor certain systems. If so, the shortage of objects in the mass gap could reflect what astronomers are able to detect rather than a real absence produced by supernovas. Choice D is incorrect because the second group’s point undermines, rather than supports, conclusions about what supernovas produce. Choice C is incorrect because the text doesn’t suggest that heavy black holes are overcounted. Choice B is incorrect because the text says detection methods are better for some systems than others, not that gap objects can’t pull material at all."
+     "explanation": "Choice A is the best answer because the second group suggests that detection methods favor certain systems. If so, the shortage of objects in the mass gap could reflect what astronomers are able to detect rather than a real absence produced by supernovas. Choice D is incorrect because the second group’s point undermines, rather than supports, conclusions about what supernovas produce. Choice C is incorrect because the text doesn’t suggest that heavy black holes are overcounted. Choice B is incorrect because the text says detection methods are better for some systems than others, not that gap objects can’t pull material at all or can never be detected."
     },
     {
      "id": "rw2h-15",

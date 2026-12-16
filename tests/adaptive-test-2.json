@@ -99,13 +99,13 @@
      "passage": "A Venus flytrap snaps shut when an insect touches the trigger hairs inside its leaves, but a single touch is not enough. The plant closes only if two hairs are touched within about twenty seconds of each other. This requirement keeps the trap from wasting energy on raindrops or falling debris, which usually touch a hair only once.",
      "prompt": "Which choice best describes the overall structure of the text?",
      "choices": {
-      "A": "It explains how the Venus flytrap evolved and then describes where it grows.",
+      "A": "It explains how the Venus flytrap evolved its trigger hairs and then describes the regions where it grows.",
       "B": "It compares the Venus flytrap with other plants that eat insects.",
       "C": "It describes a feature of the Venus flytrap and then explains how that feature benefits the plant.",
       "D": "It presents a debate about how the Venus flytrap catches insects and then settles it."
      },
      "answer": "C",
-     "explanation": "Choice C is the best answer because the text first describes the flytrap’s requirement of two touches within about twenty seconds and then explains that this requirement keeps the trap from wasting energy on raindrops or debris. Choice B is incorrect because no other plants are mentioned. Choice D is incorrect because the text doesn’t describe any disagreement. Choice A is incorrect because the text doesn’t discuss the plant’s evolution or where it grows."
+     "explanation": "Choice C is the best answer because the text first describes the flytrap’s requirement of two touches within about twenty seconds and then explains that this requirement keeps the trap from wasting energy on raindrops or debris. Choice B is incorrect because no other plants are mentioned. Choice D is incorrect because the text doesn’t describe any disagreement. Choice A is incorrect because the text doesn’t discuss how the plant’s trigger hairs evolved or where it grows."
     },
     {
      "id": "rw1-06",
@@ -117,13 +117,13 @@
      "passage": "The following text is from a short story written for this test. Marisol is visiting the house where her late aunt lived.\n\nThe piano was smaller than she remembered, and its white keys had yellowed. Marisol sat down without meaning to. <u>Her hands, which had not played in fifteen years, found the opening chord of her aunt’s favorite waltz before she had decided what to play.</u> She let them continue.",
      "prompt": "Which choice best describes the function of the underlined sentence in the text as a whole?",
      "choices": {
-      "A": "It shows that Marisol’s memory of the music returns almost without her conscious choice.",
+      "A": "It shows that Marisol remembers the music almost involuntarily.",
       "B": "It reveals that Marisol has been practicing her aunt’s favorite waltz in secret.",
       "C": "It explains why Marisol stopped playing the piano fifteen years earlier.",
       "D": "It suggests that Marisol is disappointed by the condition of the piano."
      },
      "answer": "A",
-     "explanation": "Choice A is the best answer because the underlined sentence says that Marisol’s hands found the opening chord “before she had decided what to play,” which echoes her sitting down “without meaning to.” Together, these details show that her memory of the music returns almost on its own. Choice C is incorrect because the sentence says she hasn’t played in fifteen years but doesn’t explain why. Choice D is incorrect because the yellowed keys are described in an earlier sentence, and the underlined sentence focuses on her playing, not on disappointment. Choice B is incorrect because the sentence states that she “had not played in fifteen years.”"
+     "explanation": "Choice A is the best answer because the underlined sentence says that Marisol’s hands found the opening chord “before she had decided what to play,” which echoes her sitting down “without meaning to.” Together, these details show that she remembers the music almost involuntarily. Choice C is incorrect because the sentence says she hasn’t played in fifteen years but doesn’t explain why. Choice D is incorrect because the yellowed keys are described in an earlier sentence, and the underlined sentence focuses on her playing, not on disappointment. Choice B is incorrect because the sentence states that she “had not played in fifteen years.”"
     },
     {
      "id": "rw1-07",
@@ -136,9 +136,9 @@
      "prompt": "Based on the texts, how would the author of Text 2 most likely respond to the historians’ reasoning in Text 1?",
      "choices": {
       "A": "By claiming that Romans drank mostly from springs rather than from pipes",
-      "B": "By arguing that their reasoning overlooks a factor that limited how much lead reached the water",
+      "B": "By noting that they ignore a factor limiting how much lead reached the water",
       "C": "By pointing out that Roman pipes were not actually made of lead",
-      "D": "By agreeing that Roman pipes released enough lead to harm the population"
+      "D": "By agreeing that Roman pipes released enough lead into the water to harm the population over generations"
      },
      "answer": "B",
      "explanation": "Choice B is the best answer because the historians in Text 1 assume that lead dissolved from the pipes into the water, while Text 2 explains that a mineral crust “separated the water from the lead.” The author of Text 2 would likely say that the historians ignore this crust, which limited the amount of lead in the water. Choice D is incorrect because Text 2 says the lead in the water was “probably not enough to cause widespread poisoning.” Choice C is incorrect because Text 2 accepts that the pipes contained lead. Choice A is incorrect because Text 2 doesn’t discuss how much water Romans drank from springs compared with pipes."
@@ -153,13 +153,13 @@
      "passage": "Every winter in northern Sweden, builders use blocks of ice cut from a nearby river to build a hotel. The rooms, beds, and even some of the drinking glasses are made of ice, and artists carve new sculptures for the walls each year. In spring, the hotel melts back into the river, and the following winter, a completely new design is built in its place.",
      "prompt": "Which choice best states the main idea of the text?",
      "choices": {
-      "A": "Drinking glasses made of ice are popular throughout Sweden.",
-      "B": "A hotel in Sweden is built from river ice each winter and melts away each spring.",
-      "C": "Artists in Sweden prefer to work with ice rather than stone.",
+      "A": "Drinking glasses made of ice have become popular in restaurants and homes throughout Sweden.",
+      "B": "A Swedish hotel is built from river ice each winter and melts each spring.",
+      "C": "Artists in northern Sweden prefer to carve their sculptures from ice rather than from stone.",
       "D": "Hotels in northern Sweden are crowded during the winter."
      },
      "answer": "B",
-     "explanation": "Choice B is the best answer because the text describes a hotel built from river ice each winter that melts in spring and is replaced by a new design. Choice C is incorrect because the text doesn’t compare ice with stone. Choice D is incorrect because the text doesn’t mention how many guests visit. Choice A is incorrect because the ice glasses are a detail about this hotel, not a claim about all of Sweden."
+     "explanation": "Choice B is the best answer because the text describes a hotel built from river ice each winter that melts in spring and is replaced by a new design. Choice C is incorrect because the text doesn’t say what material artists prefer or compare ice with stone. Choice D is incorrect because the text doesn’t mention how many guests visit. Choice A is incorrect because the ice glasses are a detail about this hotel, not evidence of their popularity in restaurants and homes across Sweden."
     },
     {
      "id": "rw1-09",
@@ -172,7 +172,7 @@
      "prompt": "Which choice best states the main idea of the text?",
      "choices": {
       "A": "Kwame prefers trains to other kinds of travel.",
-      "B": "Kwame worries that his sister will not recognize him after four years.",
+      "B": "Kwame worries that his sister will not recognize him when she steps off the train after four years apart.",
       "C": "Kwame is annoyed that his sister’s train is late.",
       "D": "Kwame’s nervous preparation gives way to simple joy when his sister arrives."
      },
@@ -191,11 +191,11 @@
      "choices": {
       "A": "Archerfish can spit water as far as two meters above the surface.",
       "B": "Experienced archerfish hit moving targets more often than stationary targets.",
-      "C": "Archerfish that had only watched skilled fish hit moving targets performed better on their first attempts than archerfish that had not watched.",
-      "D": "Young archerfish that practiced hitting moving targets every day improved over several weeks."
+      "C": "Archerfish that had only watched skilled fish hit moving targets did better on their first tries than fish that had not watched.",
+      "D": "Young archerfish that practiced hitting moving targets every day, without watching other fish, improved steadily over several weeks."
      },
      "answer": "C",
-     "explanation": "Choice C is the best answer because it shows that fish who had only watched (without practicing) did better than fish who hadn’t watched, which directly supports the idea that young archerfish improve by observation alone. Choice B is incorrect because it compares types of targets, not the effect of watching other fish. Choice A is incorrect because it describes the range of the spit, not learning. Choice D is incorrect because it shows improvement through practice, which isn’t what Schuster proposed."
+     "explanation": "Choice C is the best answer because it shows that fish who had only watched (without practicing) did better than fish who hadn’t watched, which directly supports the idea that young archerfish improve by observation alone. Choice B is incorrect because it compares types of targets, not the effect of watching other fish. Choice A is incorrect because it describes the range of the spit, not learning. Choice D is incorrect because it shows improvement through practice, not through watching alone, which is what Schuster proposed."
     },
     {
      "id": "rw1-11",
@@ -298,8 +298,8 @@
      },
      "prompt": "Which choice best describes data from the table that support the engineers’ conclusion?",
      "choices": {
-      "A": "Coated streets were cooler than uncoated streets at every time measured.",
-      "B": "The difference between coated and uncoated streets was 11 °C at 1:00 p.m. but only 1 °C at 11:00 p.m.",
+      "A": "Coated streets were cooler than uncoated streets at every time measured, both day and night.",
+      "B": "Coated streets were 11 °C cooler at 1:00 p.m. but only 1 °C cooler at 11:00 p.m.",
       "C": "Uncoated streets were hotter at 1:00 p.m. than at any other time.",
       "D": "Coated streets reached 45 °C at 1:00 p.m., their highest temperature of the day."
      },
@@ -533,12 +533,12 @@
      "prompt": "The student wants to emphasize that Meitner’s contribution was not fully recognized. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
      "choices": {
       "A": "Lise Meitner, an Austrian physicist, worked with her nephew Otto Frisch.",
-      "B": "Although Lise Meitner helped explain nuclear fission in 1938, the 1944 Nobel Prize for its discovery went to her colleague Otto Hahn alone.",
+      "B": "Although Meitner helped explain nuclear fission in 1938, only her colleague Otto Hahn received the 1944 Nobel Prize for its discovery.",
       "C": "Otto Hahn received the 1944 Nobel Prize in Chemistry.",
-      "D": "In 1938, a uranium nucleus was shown to split into two smaller nuclei, a process called nuclear fission."
+      "D": "In 1938, Lise Meitner and Otto Frisch explained that a uranium nucleus can split into two smaller nuclei, a process called nuclear fission."
      },
      "answer": "B",
-     "explanation": "Choice B is the best answer because it contrasts Meitner’s role in explaining fission with the fact that the Nobel Prize went to Hahn “alone,” emphasizing that her contribution was overlooked. Choice A is incorrect because it doesn’t mention fission or recognition. Choice D is incorrect because it describes the discovery without mentioning Meitner. Choice C is incorrect because it mentions Hahn’s prize without mentioning Meitner’s contribution."
+     "explanation": "Choice B is the best answer because it contrasts Meitner’s role in explaining fission with the fact that only Hahn received the Nobel Prize, emphasizing that her contribution was overlooked. Choice A is incorrect because it doesn’t mention fission or recognition. Choice D is incorrect because it describes Meitner’s contribution without indicating that it went unrecognized. Choice C is incorrect because it mentions Hahn’s prize without mentioning Meitner’s contribution."
     },
     {
      "id": "rw1-27",
@@ -685,7 +685,7 @@
      "prompt": "Based on the texts, how would the economists in Text 2 most likely respond to the supporters in Text 1?",
      "choices": {
       "A": "By arguing that clocks should be set an hour behind in spring",
-      "B": "By pointing out that savings on lighting can be canceled out by greater use of heating and cooling",
+      "B": "By noting that lighting savings can be offset by more heating and cooling",
       "C": "By agreeing that daylight saving time reduces total electricity use",
       "D": "By claiming that people use less air conditioning during daylight saving time"
      },
@@ -702,13 +702,13 @@
      "passage": "When the Statue of Liberty was completed in 1886, its copper surface was a shiny reddish brown, like a new penny. Over the next few decades, the copper reacted with air and water and slowly turned green. This green layer, called a patina, actually protects the metal underneath from further damage.",
      "prompt": "Which choice best states the main idea of the text?",
      "choices": {
-      "A": "Workers clean the Statue of Liberty each year to remove its patina.",
+      "A": "Workers clean the Statue of Liberty’s copper surface each year to remove its green patina.",
       "B": "The Statue of Liberty was originally painted green.",
       "C": "The Statue of Liberty is made of the same material as pennies.",
-      "D": "The Statue of Liberty’s copper surface changed color over time, forming a protective layer."
+      "D": "The Statue of Liberty’s copper turned green over time, forming a protective layer."
      },
      "answer": "D",
-     "explanation": "Choice D is the best answer because the text explains that the statue’s copper turned from reddish brown to green as it reacted with air and water, and that this green layer protects the metal. Choice B is incorrect because the statue was originally reddish brown, and it was never painted. Choice C is incorrect because the comparison to a penny describes the statue’s original color, which isn’t the main idea. Choice A is incorrect because the text says the patina protects the statue, not that it is removed."
+     "explanation": "Choice D is the best answer because the text explains that the statue’s copper turned from reddish brown to green as it reacted with air and water, and that this green layer protects the metal. Choice B is incorrect because the statue was originally reddish brown, and it was never painted. Choice C is incorrect because the comparison to a penny describes the statue’s original color, which isn’t the main idea. Choice A is incorrect because the text says the green patina protects the statue, not that workers remove it."
     },
     {
      "id": "rw2e-09",
@@ -739,12 +739,12 @@
      "prompt": "Which finding from Schnell’s study would most directly support her claim?",
      "choices": {
       "A": "Cuttlefish are related to octopuses.",
-      "B": "Many cuttlefish waited more than a minute for their favorite food instead of eating the less-preferred food right away.",
+      "B": "Many cuttlefish passed up the less-preferred food to wait over a minute for their favorite food.",
       "C": "Cuttlefish can change the color of their skin.",
-      "D": "Cuttlefish ate the less-preferred food when no favorite food was offered."
+      "D": "Cuttlefish quickly ate the less-preferred food during trials in which no favorite food was offered."
      },
      "answer": "B",
-     "explanation": "Choice B is the best answer because cuttlefish passing up food that was available right away in order to wait for something better shows self-control. Choice C is incorrect because color change isn’t related to self-control. Choice D is incorrect because eating the only food offered doesn’t involve choosing to wait. Choice A is incorrect because the cuttlefish’s relatives say nothing about their self-control."
+     "explanation": "Choice B is the best answer because cuttlefish passing up food that was available right away in order to wait for something better shows self-control. Choice C is incorrect because color change isn’t related to self-control. Choice D is incorrect because eating the only food offered doesn’t involve choosing to wait for something better. Choice A is incorrect because the cuttlefish’s relatives say nothing about their self-control."
     },
     {
      "id": "rw2e-11",
@@ -865,7 +865,7 @@
      "passage": "On Earth, wind and rain slowly wear away footprints, tire tracks, and other marks in the ground. The Moon has almost no atmosphere, so it has no wind or rain. As a result, the footprints left by astronauts during the Apollo missions in the late 1960s and early 1970s ______",
      "prompt": "Which choice most logically completes the text?",
      "choices": {
-      "A": "can be seen easily from Earth without a telescope.",
+      "A": "are large enough to be seen from Earth without a telescope.",
       "B": "were made deeper by the Moon’s rain.",
       "C": "are likely still visible on the Moon’s surface today.",
       "D": "were quickly erased by lunar storms."
@@ -1063,13 +1063,13 @@
      "passage": "While researching a topic, a student has taken the following notes:\n• In 1783, brothers Joseph and Étienne Montgolfier launched a hot air balloon in France.\n• Their first passengers were a sheep, a duck, and a rooster.\n• The animals landed safely after about eight minutes in the air.\n• Later that year, two people made the first free flight in a Montgolfier balloon.",
      "prompt": "The student wants to describe the first passengers of the Montgolfier balloon. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
      "choices": {
-      "A": "Two people made the first free flight in a Montgolfier balloon in 1783.",
-      "B": "The first passengers of the Montgolfier brothers’ hot air balloon were a sheep, a duck, and a rooster.",
+      "A": "Later in 1783, two people made the first free flight in a Montgolfier hot air balloon.",
+      "B": "The Montgolfier balloon’s first passengers were a sheep, a duck, and a rooster.",
       "C": "Joseph and Étienne Montgolfier were brothers who lived in France.",
       "D": "In 1783, the Montgolfier brothers launched a hot air balloon."
      },
      "answer": "B",
-     "explanation": "Choice B is the best answer because it names the balloon’s first passengers: a sheep, a duck, and a rooster. Choice C is incorrect because it describes the brothers, not the passengers. Choice A is incorrect because it describes a later flight with people, not the first passengers. Choice D is incorrect because it describes the launch without naming any passengers."
+     "explanation": "Choice B is the best answer because it names the balloon’s first passengers: a sheep, a duck, and a rooster. Choice C is incorrect because it describes the brothers, not the passengers. Choice A is incorrect because it describes a later flight with people, not the balloon’s first passengers. Choice D is incorrect because it describes the launch without naming any passengers."
     },
     {
      "id": "rw2e-26",
@@ -1235,11 +1235,11 @@
      "choices": {
       "A": "As irrelevant, since the tasks used did not measure attention",
       "B": "As a reliable demonstration that is confirmed by later research",
-      "C": "As results that may not hold up, given larger studies and a tendency to publish positive findings",
-      "D": "As evidence that bilingualism harms children’s ability to control attention"
+      "C": "As possibly unreliable, given larger studies and a bias toward publishing positive results",
+      "D": "As evidence that managing two languages actually harms children’s ability to control attention"
      },
      "answer": "C",
-     "explanation": "Choice C is the best answer because Text 2 notes that larger studies “mostly failed to find a bilingual advantage” and that studies reporting an advantage were more likely to be published, which may have made the effect “seem more reliable than it is.” The author would therefore likely view the findings in Text 1 as doubtful. Choice D is incorrect because Text 2 says larger studies found no advantage, not that bilingualism is harmful. Choice B is incorrect because Text 2 says later research mostly failed to confirm the advantage. Choice A is incorrect because Text 2 doesn’t dispute that the tasks measured attention; it questions whether the advantage is real."
+     "explanation": "Choice C is the best answer because Text 2 notes that larger studies “mostly failed to find a bilingual advantage” and that studies reporting an advantage were more likely to be published, which may have made the effect “seem more reliable than it is.” The author would therefore likely view the findings in Text 1 as doubtful. Choice D is incorrect because Text 2 says larger studies found no advantage, not that managing two languages is harmful. Choice B is incorrect because Text 2 says later research mostly failed to confirm the advantage. Choice A is incorrect because Text 2 doesn’t dispute that the tasks measured attention; it questions whether the advantage is real."
     },
     {
      "id": "rw2h-08",
@@ -1251,7 +1251,7 @@
      "passage": "Eighteenth-century London coffeehouses are often celebrated as places where people of any rank could sit together and debate the news, helping to create a public sphere open to all. Historian Miriam Kessler accepts that the coffeehouses encouraged lively public debate but argues that their openness has been overstated. She points out that many coffeehouses drew customers from a single trade or political party, that women were rarely present as customers, and that regulars often treated newcomers with suspicion.",
      "prompt": "Which choice best states the main idea of the text?",
      "choices": {
-      "A": "Kessler agrees that coffeehouses fostered debate but challenges the claim that they were open to everyone.",
+      "A": "Kessler grants that coffeehouses fostered debate but argues that their openness is overstated.",
       "B": "Kessler shows that coffeehouses were more popular among women than historians had believed.",
       "C": "Kessler argues that London coffeehouses did little to encourage public debate.",
       "D": "Kessler claims that coffeehouses were mainly places for conducting business rather than discussing news."
@@ -1272,7 +1272,7 @@
       "A": "Mrs. Hale explains to Ruth the principles that guided how she arranged the parlor.",
       "B": "Ruth decides that the parlor is old-fashioned and that her mother should replace its furniture.",
       "C": "Visitors to Mrs. Hale’s parlor resent being expected to sit in particular chairs.",
-      "D": "Ruth’s initial dislike of her mother’s carefully ordered parlor gives way, reluctantly, to admiration."
+      "D": "Ruth’s dislike of her mother’s parlor reluctantly gives way to admiration."
      },
      "answer": "D",
      "explanation": "Choice D is the best answer because the text describes Mrs. Hale’s deliberately arranged parlor and then shows Ruth finding it “unbearable” at first before beginning, “somewhat to her own irritation,” to admire it. Choice A is incorrect because the text says Mrs. Hale’s principles were ones “she could not have named,” and she doesn’t explain them. Choice C is incorrect because the visitors simply sit “accordingly”; nothing suggests they resent it. Choice B is incorrect because Ruth comes to admire the room, and the text says nothing in it was shabby."
@@ -1289,11 +1289,11 @@
      "choices": {
       "A": "Norse Greenlanders relied more on hunting seals and less on raising cattle as temperatures dropped in the 1300s.",
       "B": "Walrus ivory from Greenland remained highly prized in Europe throughout the 1300s and 1400s.",
-      "C": "Imports of Greenland ivory into Europe fell sharply a generation before the settlements were abandoned, while local temperatures held steady.",
-      "D": "Summers in Greenland became noticeably cooler during the 1300s, before the settlements were abandoned."
+      "C": "Imports of Greenland ivory into Europe fell sharply a generation before the settlements were abandoned, while temperatures held steady.",
+      "D": "Summers in Greenland became noticeably cooler during the 1300s, and growing seasons shortened in the decades before the settlements were abandoned."
      },
      "answer": "C",
-     "explanation": "Choice C is the best answer because it supports the economic explanation (ivory sales collapsed before the settlements were abandoned) while undermining the climate explanation (temperatures held steady). Choice D is incorrect because cooler summers would support the common explanation. Choice A is incorrect because a shift in food sources in response to cooling also supports the climate explanation. Choice B is incorrect because continued demand for ivory would undermine the archaeologists’ argument that demand collapsed."
+     "explanation": "Choice C is the best answer because it supports the economic explanation (ivory sales collapsed before the settlements were abandoned) while undermining the climate explanation (temperatures held steady). Choice D is incorrect because cooler summers and shorter growing seasons would support the common explanation. Choice A is incorrect because a shift in food sources in response to cooling also supports the climate explanation. Choice B is incorrect because continued demand for ivory would undermine the archaeologists’ argument that demand collapsed."
     },
     {
      "id": "rw2h-11",
@@ -1414,7 +1414,7 @@
      "passage": "Medieval prayer books were handled for centuries, and their owners rarely wrote down which prayers they used most. To find out, art historian Kathryn Rudy measured the grime left on manuscript pages by the fingers of the people who handled them. In one prayer book, the dirtiest pages were those containing a prayer for protection from the plague, while pages with other prayers were much cleaner. Rudy therefore suggests that the book’s owners ______",
      "prompt": "Which choice most logically completes the text?",
      "choices": {
-      "A": "read the prayer for protection from the plague more often than the book’s other prayers.",
+      "A": "read the plague prayer more often than the book’s other prayers.",
       "B": "added the prayer for protection from the plague to the book long after it was made.",
       "C": "made the parchment for the book themselves.",
       "D": "rarely used the prayer book at all."
@@ -1630,13 +1630,13 @@
      "passage": "While researching a topic, a student has taken the following notes:\n• Katsushika Hokusai (1760–1849) and Utagawa Hiroshige (1797–1858) were Japanese printmakers.\n• Both made popular series of woodblock prints showing landscapes.\n• Hokusai’s <i>Thirty-Six Views of Mount Fuji</i> often uses dramatic, exaggerated forms, such as a towering wave.\n• Hiroshige’s <i>The Fifty-Three Stations of the Tōkaidō</i> often shows quiet scenes of travelers in rain, mist, or snow.",
      "prompt": "The student wants to introduce Hiroshige’s series to an audience already familiar with Hokusai’s work. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
      "choices": {
-      "A": "Like Hokusai, Hiroshige made a popular series of landscape prints, but his <i>Fifty-Three Stations of the Tōkaidō</i> favors quiet scenes of travelers over dramatic forms.",
+      "A": "Like Hokusai, Hiroshige made popular landscape prints, but his <i>Fifty-Three Stations of the Tōkaidō</i> favors quiet travel scenes over dramatic forms.",
       "B": "Hiroshige’s <i>The Fifty-Three Stations of the Tōkaidō</i>, a popular series of woodblock prints, often shows quiet scenes of travelers in rain, mist, or snow.",
       "C": "Like Hokusai, whose landscapes feature dramatic forms, Hiroshige was a Japanese printmaker, though he was born thirty-seven years later, in 1797.",
       "D": "Hokusai’s <i>Thirty-Six Views of Mount Fuji</i> is a popular series of landscape prints that often uses dramatic, exaggerated forms, such as a towering wave."
      },
      "answer": "A",
-     "explanation": "Choice A is the best answer because it introduces Hiroshige’s series by relating it to what the audience already knows: like Hokusai, Hiroshige made a popular landscape series, but his favors quiet scenes rather than Hokusai’s dramatic forms. Choice B is incorrect because it describes Hiroshige’s series without connecting it to Hokusai’s work, which the audience knows. Choice D is incorrect because it describes Hokusai’s series, which the audience is already familiar with, rather than introducing Hiroshige’s. Choice C is incorrect because although it relates Hiroshige to Hokusai, it compares the artists on their birth years and never introduces Hiroshige’s series."
+     "explanation": "Choice A is the best answer because it introduces Hiroshige’s series by relating it to what the audience already knows: like Hokusai, Hiroshige made popular landscape prints, but his series favors quiet travel scenes over Hokusai’s dramatic forms. Choice B is incorrect because it describes Hiroshige’s series without connecting it to Hokusai’s work, which the audience knows. Choice D is incorrect because it describes Hokusai’s series, which the audience is already familiar with, rather than introducing Hiroshige’s. Choice C is incorrect because although it relates Hiroshige to Hokusai, it compares the artists on their birth years and never introduces Hiroshige’s series."
     },
     {
      "id": "rw2h-27",
@@ -1648,13 +1648,13 @@
      "passage": "While researching a topic, a student has taken the following notes:\n• Monsoons are seasonal shifts in wind that bring heavy rain.\n• In India, the summer monsoon supplies about 70% of the country’s yearly rainfall.\n• Many Indian farmers plant rice at the start of the monsoon.\n• A weak monsoon can reduce harvests and raise food prices.",
      "prompt": "The student wants to explain how a weak monsoon can affect people who don’t farm. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
      "choices": {
-      "A": "Because a weak monsoon can reduce India’s harvests, it can also raise the prices that everyone pays for food.",
+      "A": "Because a weak monsoon can reduce India’s harvests, it can raise food prices for everyone.",
       "B": "In India, the summer monsoon supplies about 70% of yearly rainfall, and many farmers plant rice when it begins.",
       "C": "Many Indian farmers plant rice at the start of the monsoon, so a weak monsoon can reduce their harvests.",
       "D": "Monsoons are seasonal shifts in wind that bring heavy rain, supplying about 70% of India’s yearly rainfall."
      },
      "answer": "A",
-     "explanation": "Choice A is the best answer because it explains how a weak monsoon reaches people beyond farms: smaller harvests raise the food prices that everyone pays. Choice B is incorrect because it describes rainfall and planting without mentioning any effect of a weak monsoon. Choice C is incorrect because it describes the effect on farmers’ harvests, not on people who don’t farm. Choice D is incorrect because it defines monsoons without describing the effect of a weak one."
+     "explanation": "Choice A is the best answer because it explains how a weak monsoon reaches people beyond farms: smaller harvests can raise food prices for everyone. Choice B is incorrect because it describes rainfall and planting without mentioning any effect of a weak monsoon. Choice C is incorrect because it describes the effect on farmers’ harvests, not on people who don’t farm. Choice D is incorrect because it defines monsoons without describing the effect of a weak one."
     }
    ],
    "tier": "harder"

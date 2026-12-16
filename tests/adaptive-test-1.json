@@ -118,10 +118,10 @@
      "passage": "The following text is from a short story written for this test. Nell, a retired schoolteacher, is sorting through boxes in her attic.\n\nThe box marked <i>Grading</i> was heavier than she remembered. Inside were forty years of red pens, most of them dry, and a stack of essays she had never returned. She read the first one standing up, then the second sitting on the floor. <u>By the fifth, the light through the small window had turned orange, and she had not yet decided whether the essays belonged in the trash or back in the box.</u>",
      "prompt": "Which choice best describes the function of the underlined sentence in the text as a whole?",
      "choices": {
-      "A": "It indicates that Nell plans to finish grading the essays before the day ends.",
-      "B": "It suggests that Nell has become absorbed in the essays, losing track of time as she weighs what to do with them.",
-      "C": "It explains why Nell never returned the essays to her students.",
-      "D": "It reveals that Nell has grown frustrated with the poor quality of the essays."
+      "A": "It indicates that Nell plans to finish grading the essays before the light through the window fades.",
+      "B": "It suggests that Nell has become absorbed in the essays and is unsure what to do with them.",
+      "C": "It explains why Nell never returned the essays to her students when she was still teaching.",
+      "D": "It reveals that Nell has grown frustrated with the poor quality of her former students’ essays."
      },
      "answer": "B",
      "explanation": "Choice B is the best answer because the underlined sentence shows time passing (the light “had turned orange”) while Nell keeps reading, and it notes that she still hasn’t decided what to do with the essays. Along with the earlier detail that she moved from standing to sitting on the floor, this suggests she has become absorbed in the essays and is weighing their value. Choice D is incorrect because nothing in the sentence indicates frustration or a judgment about the essays’ quality. Choice C is incorrect because the sentence doesn’t give any reason the essays were never returned. Choice A is incorrect because Nell is deciding whether to keep or discard the essays, not planning to grade them."
@@ -136,7 +136,7 @@
      "passage": "Text 1\nSurveys consistently find that students who take music lessons earn higher math grades than students who don’t. Some education writers have concluded from this pattern that learning an instrument strengthens the reasoning skills used in mathematics, and they argue that schools seeking to raise math achievement should expand music programs.\n\nText 2\nWhen researchers randomly assign children either to receive music lessons or to receive a comparison activity, such as drama or visual art, the music groups generally show little or no extra improvement in math. Families that pay for music lessons tend to differ from other families in income and in the time parents spend on schoolwork at home, and these differences, rather than the lessons themselves, may account for much of the gap that surveys detect.",
      "prompt": "Based on the texts, how would the author of Text 2 most likely respond to the conclusion drawn by the education writers in Text 1?",
      "choices": {
-      "A": "By suggesting that the pattern found in surveys may be explained by other differences between students rather than by the lessons",
+      "A": "By suggesting that differences between families, not the lessons, may explain the survey pattern",
       "B": "By agreeing that schools should expand music programs, but only if those programs include instruction in math",
       "C": "By claiming that drama and visual art have a stronger effect on math achievement than music does",
       "D": "By arguing that music lessons improve math achievement only for students who already earn high grades"
@@ -155,9 +155,9 @@
      "prompt": "Which choice best states the main idea of the text?",
      "choices": {
       "A": "Tool libraries were created because public libraries could no longer afford to buy books.",
-      "B": "People who live in small apartments rarely need household tools.",
-      "C": "Most people who own power tools prefer not to share them with their neighbors.",
-      "D": "Tool libraries lend equipment to members, an arrangement that supporters say offers several practical benefits."
+      "B": "People who live in small apartments rarely need household tools such as ladders and power drills.",
+      "C": "Most people who own power tools prefer not to share them with their neighbors, even for a fee.",
+      "D": "Tool libraries lend equipment to members, which supporters say has several benefits."
      },
      "answer": "D",
      "explanation": "Choice D is the best answer because the text explains how tool libraries lend equipment and then describes the benefits supporters identify: saving money, reducing waste, and providing access for people with little storage space. Choice A is incorrect because the text doesn’t connect tool libraries to any problem with funding for books. Choice C is incorrect because the text doesn’t describe tool owners’ attitudes toward sharing. Choice B is incorrect because the text suggests people in small apartments do need tools but lack room to store them."
@@ -174,8 +174,8 @@
      "choices": {
       "A": "Amara decides that sailing is too difficult and asks her uncle to take the tiller.",
       "B": "Amara and her uncle disagree about the safest way to steer the boat in strong wind.",
-      "C": "Amara’s uncle is too distracted by the shoreline to give her useful sailing instructions.",
-      "D": "Amara learns to trust the boat by experiencing it herself, a lesson her uncle seems to have expected."
+      "C": "Amara’s uncle is too distracted by the shoreline and his apple to give her useful sailing instructions.",
+      "D": "Amara learns through experience to trust the boat, a lesson her uncle seems to have expected."
      },
      "answer": "D",
      "explanation": "Choice D is the best answer because Amara begins by over-correcting every tilt, then discovers on her own that the boat holds its course when she loosens her grip, and her uncle’s smile suggests “he had known all along that the boat would teach her what he could not.” Choice C is incorrect because the uncle’s silence appears deliberate; the final sentence suggests he wanted her to learn through experience, not that he was distracted. Choice A is incorrect because Amara never gives up the tiller. Choice B is incorrect because the characters don’t disagree; the uncle says nothing at all."
@@ -190,9 +190,9 @@
      "passage": "Eastern gray squirrels bury thousands of nuts each autumn and recover many of them months later. Biologist Pia Lindqvist hypothesizes that the squirrels do not simply search at random for buried nuts but instead remember the specific locations where they buried them.",
      "prompt": "Which finding, if true, would most directly support Lindqvist’s hypothesis?",
      "choices": {
-      "A": "Squirrels prefer to bury nuts in soft soil rather than in hard or rocky ground.",
+      "A": "Squirrels prefer to bury nuts in soft soil, where digging is easier, rather than in hard or rocky ground.",
       "B": "Squirrels sometimes dig up nuts buried by other squirrels.",
-      "C": "Squirrels recover nuts they buried themselves at a much higher rate than nuts that researchers buried nearby in similar spots.",
+      "C": "Squirrels find nuts they buried far more often than nuts researchers buried in similar nearby spots.",
       "D": "Squirrels bury more nuts in years when trees produce especially large crops."
      },
      "answer": "C",
@@ -209,7 +209,7 @@
      "prompt": "Which finding, if true, would most directly weaken Rostami’s argument?",
      "choices": {
       "A": "Other villages in the same region also used clay-lined pits to store grain.",
-      "B": "Hearths inside several of the village’s houses contain charred seeds of plants that ripen only while the river is in flood.",
+      "B": "Village hearths contain charred seeds of plants that ripen only when the river floods.",
       "C": "Some of the stored grain came from a wild plant species rather than from cultivated crops.",
       "D": "The clay lining of the pits came from a deposit located several kilometers from the village."
      },
@@ -317,8 +317,8 @@
      "passage": "Many recipes for bread call for a small amount of sugar, which feeds the yeast that makes dough rise. In a dough with no added sugar, yeast can still feed on sugars released as enzymes in the flour slowly break down starch. Bakers who make sugar-free loaves often let the dough rise for a longer time than the recipes with sugar require, which suggests that ______",
      "prompt": "Which choice most logically completes the text?",
      "choices": {
-      "A": "enzymes in flour break down starch more quickly when sugar is added.",
-      "B": "sugars released from starch become available to yeast more slowly than added sugar does.",
+      "A": "enzymes in flour break down starch more quickly when sugar is added to the dough.",
+      "B": "sugars released from starch reach yeast more slowly than added sugar does.",
       "C": "yeast cannot survive in dough that contains no added sugar.",
       "D": "sugar-free loaves are usually larger than loaves made with sugar."
      },
@@ -515,13 +515,13 @@
      "passage": "While researching a topic, a student has taken the following notes:\n• Mary Anning was a fossil collector in Lyme Regis, England.\n• In 1811, when she was about twelve, she and her brother found the first ichthyosaur skeleton to be correctly identified by scientists.\n• Ichthyosaurs were marine reptiles that lived at the same time as dinosaurs.\n• Anning later discovered the first nearly complete plesiosaur skeleton.",
      "prompt": "The student wants to emphasize how young Anning was when she made an important discovery. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
      "choices": {
-      "A": "Mary Anning, a fossil collector, discovered the first nearly complete plesiosaur skeleton.",
+      "A": "Mary Anning, a fossil collector in Lyme Regis, England, discovered the first nearly complete plesiosaur skeleton.",
       "B": "Mary Anning collected fossils in Lyme Regis, England, where she found both ichthyosaurs and plesiosaurs.",
-      "C": "When she was only about twelve years old, Mary Anning helped find the first ichthyosaur skeleton to be correctly identified by scientists.",
+      "C": "At only about twelve, Mary Anning helped find the first ichthyosaur skeleton scientists correctly identified.",
       "D": "Ichthyosaurs were marine reptiles that lived at the same time as dinosaurs."
      },
      "answer": "C",
-     "explanation": "Choice C is the best answer because it states Anning’s age (“only about twelve years old”) together with the important discovery she helped make. Choice A is incorrect because it describes a discovery but doesn’t mention her age. Choice D is incorrect because it describes ichthyosaurs without mentioning Anning at all. Choice B is incorrect because it summarizes her discoveries without mentioning her age."
+     "explanation": "Choice C is the best answer because it states Anning’s age (“only about twelve”) together with the important discovery she helped make. Choice A is incorrect because it describes a discovery but doesn’t mention her age. Choice D is incorrect because it describes ichthyosaurs without mentioning Anning at all. Choice B is incorrect because it summarizes her discoveries without mentioning her age."
     },
     {
      "id": "rw1-26",
@@ -533,13 +533,13 @@
      "passage": "While researching a topic, a student has taken the following notes:\n• Kelp forests grow in cool, shallow coastal waters.\n• Sea urchins eat kelp.\n• Sea otters eat sea urchins.\n• Where sea otters disappeared from the Pacific coast in the 1800s, urchin populations grew and many kelp forests were destroyed.\n• Where otters have returned, kelp forests have often recovered.",
      "prompt": "The student wants to explain why sea otters are important to kelp forests. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
      "choices": {
-      "A": "Sea otters disappeared from parts of the Pacific coast in the 1800s.",
-      "B": "By eating sea urchins, which feed on kelp, sea otters keep urchin populations in check, and kelp forests have often recovered where otters have returned.",
+      "A": "Sea otters disappeared from parts of the Pacific coast in the 1800s and have since returned to some areas.",
+      "B": "By eating urchins, which eat kelp, otters protect kelp forests, which often recover where otters return.",
       "C": "Sea urchins eat kelp, and sea otters eat sea urchins.",
       "D": "Kelp forests grow in cool, shallow coastal waters, where many sea urchins and sea otters also live."
      },
      "answer": "B",
-     "explanation": "Choice B is the best answer because it explains the chain that connects otters to kelp (otters eat urchins, which eat kelp) and uses the evidence that kelp forests recover where otters return. Choice D is incorrect because it describes where the species live without explaining the otters’ role. Choice A is incorrect because it states a historical fact without connecting it to kelp. Choice C is incorrect because it lists feeding relationships but doesn’t explain what they mean for kelp forests."
+     "explanation": "Choice B is the best answer because it explains the chain that connects otters to kelp (otters eat urchins, which eat kelp) and uses the evidence that kelp forests recover where otters return. Choice D is incorrect because it describes where the species live without explaining the otters’ role. Choice A is incorrect because it states historical facts without connecting them to kelp. Choice C is incorrect because it lists feeding relationships but doesn’t explain what they mean for kelp forests."
     },
     {
      "id": "rw1-27",
@@ -649,9 +649,9 @@
      "passage": "A popular saying claims that ostriches bury their heads in the sand when they are frightened. In fact, ostriches do no such thing. They lay their eggs in shallow holes dug in the ground, and several times a day they lower their heads into the nest to turn the eggs. From a distance, a bird bent over its nest can look as though its head is buried.",
      "prompt": "Which choice best states the main purpose of the text?",
      "choices": {
-      "A": "To argue that ostriches are more intelligent than other birds",
+      "A": "To argue that ostriches are more intelligent than most other large birds",
       "B": "To describe how ostriches defend themselves from predators",
-      "C": "To correct a common belief about ostriches and explain how it may have started",
+      "C": "To correct a common belief about ostriches and suggest its origin",
       "D": "To compare the nests of ostriches with the nests of other birds"
      },
      "answer": "C",
@@ -667,9 +667,9 @@
      "passage": "The following text is from a short story written for this test. Jonah has just moved to a new city.\n\nJonah walked the six blocks to the bakery every morning that first week, even though there was a grocery store on his own corner. <u>He told himself it was for the bread, which was very good, but really it was for the woman at the counter, who by Thursday had started setting aside a rye loaf before he arrived.</u> In a city where he knew no one, it was the closest thing he had to being expected.",
      "prompt": "Which choice best describes the function of the underlined sentence in the text as a whole?",
      "choices": {
-      "A": "It reveals the real reason Jonah makes the walk: the small sense of being known that the bakery offers him.",
+      "A": "It reveals the real reason Jonah makes the walk: the sense of being known that the bakery offers.",
       "B": "It shows that Jonah dislikes the grocery store on his corner.",
-      "C": "It explains that Jonah prefers the bakery’s bread to the bread sold at the grocery store.",
+      "C": "It explains that Jonah prefers the bakery’s fresh rye bread to the packaged bread sold at the grocery store.",
       "D": "It suggests that Jonah plans to find a job at the bakery."
      },
      "answer": "A",
@@ -687,11 +687,11 @@
      "choices": {
       "A": "By claiming that four-day weeks improve achievement in subjects other than math",
       "B": "By agreeing that teachers prefer four-day weeks to five-day weeks",
-      "C": "By arguing that rural districts should spend more on transportation",
-      "D": "By pointing out that the financial benefit is often small, while the academic costs are measurable"
+      "C": "By arguing that rural districts should spend more on transportation and less on buildings",
+      "D": "By noting that the savings are often small while the academic costs are measurable"
      },
      "answer": "D",
-     "explanation": "Choice D is the best answer because Text 2 reports that four-day weeks are linked to measurable declines in achievement and that the savings are “often modest.” The author of Text 2 would likely respond that the benefits are smaller and the drawbacks larger than Text 1 suggests. Choice B is incorrect because Text 2 doesn’t discuss teachers’ preferences. Choice C is incorrect because Text 2 doesn’t recommend any change in transportation spending. Choice A is incorrect because Text 2 doesn’t claim any improvement in achievement."
+     "explanation": "Choice D is the best answer because Text 2 reports that four-day weeks are linked to measurable declines in achievement and that the savings are “often modest.” The author of Text 2 would likely respond that the benefits are smaller and the drawbacks larger than Text 1 suggests. Choice B is incorrect because Text 2 doesn’t discuss teachers’ preferences. Choice C is incorrect because Text 2 doesn’t recommend any change in spending on transportation or buildings. Choice A is incorrect because Text 2 doesn’t claim any improvement in achievement."
     },
     {
      "id": "rw2e-08",
@@ -703,13 +703,13 @@
      "passage": "Before refrigerated ships existed, sailors on long voyages often developed scurvy, a disease caused by a lack of vitamin C. In the 1700s and 1800s, navies began giving sailors citrus juice, such as lemon or lime juice, to drink. As this practice became common, cases of scurvy at sea dropped sharply.",
      "prompt": "According to the text, what happened after navies began giving sailors citrus juice?",
      "choices": {
-      "A": "Doctors discovered a new form of scurvy.",
-      "B": "Sailors stopped making long voyages.",
-      "C": "Cases of scurvy among sailors decreased greatly.",
-      "D": "Ships began carrying refrigerators."
+      "A": "Doctors discovered a new form of scurvy among sailors.",
+      "B": "Navies stopped sending sailors on long voyages.",
+      "C": "Cases of scurvy at sea dropped sharply.",
+      "D": "Ships began carrying refrigerators to preserve fresh fruit."
      },
      "answer": "C",
-     "explanation": "Choice C is the best answer because the text states that as giving sailors citrus juice became common, “cases of scurvy at sea dropped sharply.” Choice D is incorrect because the text says refrigerated ships did not yet exist. Choice B is incorrect because the text doesn’t say sailors stopped making long voyages. Choice A is incorrect because the text doesn’t mention any new form of scurvy."
+     "explanation": "Choice C is the best answer because the text states that as giving sailors citrus juice became common, “cases of scurvy at sea dropped sharply.” Choice D is incorrect because the text says refrigerated ships did not yet exist. Choice B is incorrect because the text doesn’t say navies stopped sending sailors on long voyages. Choice A is incorrect because the text doesn’t mention any new form of scurvy."
     },
     {
      "id": "rw2e-09",
@@ -721,10 +721,10 @@
      "passage": "The city of Curitiba, Brazil, is known for a bus system that works much like a subway. Buses travel in lanes reserved only for them, and passengers pay before boarding at raised tube-shaped stations, so they can step on quickly at the level of the bus floor. Because this design costs far less to build than an underground railway, many other cities have copied it.",
      "prompt": "Which choice best states the main idea of the text?",
      "choices": {
-      "A": "Curitiba’s bus stations are popular mainly because of their unusual shape.",
+      "A": "Curitiba’s bus stations are popular with riders and planners mainly because of their unusual tube shape.",
       "B": "Buses in Curitiba are often delayed by heavy traffic.",
       "C": "Curitiba plans to replace its buses with an underground railway.",
-      "D": "Curitiba’s bus system uses features similar to a subway’s at a lower cost, and other cities have adopted it."
+      "D": "Curitiba’s bus system works like a subway but costs less to build, and other cities have copied it."
      },
      "answer": "D",
      "explanation": "Choice D is the best answer because the text explains that Curitiba’s buses work “much like a subway” (reserved lanes, paying before boarding, level boarding), that the design costs much less than an underground railway, and that many cities have copied it. Choice C is incorrect because the text doesn’t mention plans to build a railway. Choice A is incorrect because the shape of the stations is mentioned only as part of how the system works, not as the main reason for its popularity. Choice B is incorrect because the buses travel in reserved lanes, which suggests they avoid traffic."
@@ -739,8 +739,8 @@
      "passage": "A student claims that elephants can recognize themselves in a mirror, an ability that only a few animal species have shown.",
      "prompt": "Which finding, if true, would most directly support the student’s claim?",
      "choices": {
-      "A": "When researchers placed a mark on an elephant’s head that it could see only in a mirror, the elephant used its trunk to touch the mark while looking at its reflection.",
-      "B": "Elephants make low-frequency calls that other elephants can hear from several kilometers away.",
+      "A": "When shown a mirror, an elephant touched a mark on its head that it could see only in the reflection.",
+      "B": "Elephants make low-frequency calls that other elephants can recognize and answer from several kilometers away.",
       "C": "Elephants in zoos spend more time near water than elephants in the wild do.",
       "D": "Elephants often travel in family groups led by an older female."
      },
@@ -758,8 +758,8 @@
      "prompt": "Which finding, if true, would most directly support Ibarra’s hypothesis?",
      "choices": {
       "A": "Some species of fish feed heavily on mayflies.",
-      "B": "Mayflies are more common in rivers with clean water than in polluted rivers.",
-      "C": "On nights when streetlights near a river were switched off, researchers counted far more mayflies laying eggs on the water than on nights when the lights were on.",
+      "B": "Mayflies are more common in rivers with clean water than in rivers polluted by runoff from city streets.",
+      "C": "Far more mayflies laid eggs on a river on nights when its streetlights were off than when they were on.",
       "D": "Mayflies spend most of their lives as young insects living underwater."
      },
      "answer": "C",
@@ -862,10 +862,10 @@
      "passage": "Kangaroo rats live in some of the hottest, driest deserts in North America, yet they rarely, if ever, drink water. Their kidneys produce extremely concentrated urine, so they lose very little water when they get rid of wastes. They also spend the hot daytime hours in underground burrows, where the air is cooler and more humid than the air above ground. Together, these facts suggest that kangaroo rats ______",
      "prompt": "Which choice most logically completes the text?",
      "choices": {
-      "A": "drink large amounts of water at night, when it is cooler.",
-      "B": "would live longer if they moved to wetter environments.",
-      "C": "survive in part because their bodies and their behavior both help them conserve water.",
-      "D": "spend most of the day searching for food above ground."
+      "A": "drink large amounts of water at night, when the desert air is cooler.",
+      "B": "would live longer if they moved to wetter, less extreme environments.",
+      "C": "conserve water through both their bodies and their behavior.",
+      "D": "spend most of the day searching above ground for seeds to eat."
      },
      "answer": "C",
      "explanation": "Choice C is the best answer because the text describes a physical feature (kidneys that waste very little water) and a behavior (staying in cool, humid burrows during the hottest hours) that both reduce water loss, which explains how the animals survive while rarely drinking. Choice A is incorrect because the text says kangaroo rats rarely, if ever, drink water. Choice B is incorrect because the text gives no information about how long kangaroo rats live in other environments. Choice D is incorrect because the text says they spend the hot daytime hours underground."
@@ -1060,7 +1060,7 @@
      "passage": "While researching a topic, a student has taken the following notes:\n• Lake Baikal is in Siberia, Russia.\n• It is the deepest lake in the world, at about 1,640 meters.\n• It holds about 20 percent of the world’s unfrozen fresh surface water.\n• It is home to the Baikal seal, one of the only seal species that lives only in fresh water.",
      "prompt": "The student wants to emphasize the depth of Lake Baikal. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
      "choices": {
-      "A": "At about 1,640 meters deep, Lake Baikal in Siberia is the deepest lake in the world.",
+      "A": "Lake Baikal in Siberia is the world’s deepest lake, at about 1,640 meters.",
       "B": "Lake Baikal holds about 20 percent of the world’s unfrozen fresh surface water.",
       "C": "Lake Baikal is home to the Baikal seal.",
       "D": "Lake Baikal is located in Siberia, Russia."
@@ -1080,7 +1080,7 @@
      "choices": {
       "A": "Making paper from recycled paper uses about 40 percent less energy than making it from wood pulp.",
       "B": "Recycling paper saves energy, so many cities encourage it.",
-      "C": "Because its fibers get shorter each time, paper can usually be recycled only five to seven times.",
+      "C": "Because its fibers shorten each time, paper can usually be recycled only five to seven times.",
       "D": "Paper can be made either from wood pulp or from recycled paper."
      },
      "answer": "C",
@@ -1194,9 +1194,9 @@
      "passage": "For more than a century, biologists debated why zebras have stripes, proposing that the pattern might confuse predators, help the animals stay cool, or allow zebras to recognize one another. In a series of field experiments in the 2010s, researchers found that biting horseflies landed far less often on horses wearing striped coats than on horses wearing solid-colored coats. The finding suggests that stripes may protect zebras from biting insects that carry disease.",
      "prompt": "Which choice best describes the overall structure of the text?",
      "choices": {
-      "A": "It explains why the earliest proposals about zebra stripes were correct.",
-      "B": "It compares the stripes of zebras with the markings of other striped animals.",
-      "C": "It describes a longstanding question about zebra stripes and then presents evidence for a possible answer.",
+      "A": "It explains why the earliest proposals about zebra stripes were correct after all.",
+      "B": "It compares the stripes of zebras with the markings of other striped animals in Africa.",
+      "C": "It describes a longstanding question and offers evidence for a possible answer.",
       "D": "It lists the proposed purposes of zebra stripes and ranks them in order of importance."
      },
      "answer": "C",
@@ -1214,7 +1214,7 @@
      "choices": {
       "A": "It shows that Odile doesn’t understand how the new device is meant to be used.",
       "B": "It suggests that Odile plans to return the device to her son.",
-      "C": "It suggests that, despite her polite praise, Odile still prefers the tool she relied on throughout her career.",
+      "C": "It suggests that, despite her polite praise, Odile prefers her old tool.",
       "D": "It reveals that Odile regrets having retired from tuning pianos."
      },
      "answer": "C",
@@ -1231,7 +1231,7 @@
      "prompt": "Based on the texts, how would the author of Text 2 most likely respond to the merchants’ argument described in Text 1?",
      "choices": {
       "A": "By agreeing that merchants are the best judges of how their customers travel",
-      "B": "By suggesting that the merchants may misjudge how many of their customers depend on parking, and that customers who don’t drive may spend just as much overall",
+      "B": "By suggesting that merchants may overstate how many customers drive and that nondrivers may spend as much overall",
       "C": "By arguing that bike lanes should be built only on streets without small businesses",
       "D": "By claiming that drivers spend more per visit than any other group of customers, so cities should preserve parking"
      },
@@ -1249,9 +1249,9 @@
      "prompt": "Which choice best states the main idea of the text?",
      "choices": {
       "A": "Takahashi argues that bloodletting was an effective treatment for fevers and headaches.",
-      "B": "Takahashi claims that bloodletting continued because it made sense within the accepted medical theory of its era.",
+      "B": "Takahashi says bloodletting persisted because it fit the medical theory of its time.",
       "C": "Eighteenth-century doctors prescribed bloodletting mainly because patients demanded it.",
-      "D": "Medical theories of the eighteenth century were based on careful experiments."
+      "D": "Medical theories of the eighteenth century were based on careful experiments with patients."
      },
      "answer": "B",
      "explanation": "Choice B is the best answer because the text presents Takahashi’s argument that bloodletting “fit coherently into the medical theory of the time” and was “a logical way” to restore balance within that framework. Choice C is incorrect because the text doesn’t say patients demanded the treatment. Choice A is incorrect because Takahashi explains why doctors believed in bloodletting, not that it actually worked; the recoveries only “seemed” to confirm the theory. Choice D is incorrect because the text doesn’t say the theories were based on experiments."
@@ -1266,9 +1266,9 @@
      "passage": "The following text is from a short story written for this test.\n\nFor eleven years Mr. Adeyemi had grumbled that the Kowalskis’ old walnut tree stole his afternoon sun, and for eleven years he had planted his tomatoes in its shade anyway, out of stubbornness, and watched them come up pale and slow. This spring, when a storm finally brought the tree down, he found himself standing in the sudden brightness of his yard with a packet of seeds in his hand, oddly unwilling to open it. The light was everything he had asked for. It was also, he realized, the first spring in eleven years that he would have nothing to complain about to Mrs. Kowalski over the fence.",
      "prompt": "Which choice best states the main idea of the text?",
      "choices": {
-      "A": "Mr. Adeyemi realizes that his long-running complaint had also given him a way to connect with his neighbor, and he is unsettled to lose it.",
+      "A": "Mr. Adeyemi realizes that his old complaint also connected him to his neighbor, and he is unsettled to lose it.",
       "B": "Mr. Adeyemi is relieved that the loss of the tree will finally allow his tomatoes to thrive.",
-      "C": "Mr. Adeyemi regrets having planted his tomatoes in the shade for so many years instead of moving them.",
+      "C": "Mr. Adeyemi regrets having planted his tomatoes in the shade for so many years instead of moving them into the sun.",
       "D": "Mr. Adeyemi blames the Kowalskis for not having cut down the tree before the storm."
      },
      "answer": "A",
@@ -1284,10 +1284,10 @@
      "passage": "Desert locusts usually live alone, but when rain produces a burst of plant growth followed by drying, large numbers crowd onto the remaining patches of vegetation. Entomologist Kwame Asante hypothesizes that frequent physical contact with other locusts, specifically repeated touching of the hind legs, triggers the change from solitary behavior to the swarming behavior that makes locusts so destructive.",
      "prompt": "Which finding, if true, would most directly support Asante’s hypothesis?",
      "choices": {
-      "A": "Locusts that live alone are usually green, while swarming locusts are often yellow and black.",
+      "A": "Locusts that live alone are usually green, while those that have begun swarming are often yellow and black.",
       "B": "Swarming locusts can travel more than 100 kilometers in a single day.",
       "C": "Locust swarms are most common in years with heavy rainfall.",
-      "D": "Solitary locusts that were kept alone but had their hind legs repeatedly brushed with a small paintbrush began to show swarming behavior."
+      "D": "Locusts kept alone began to show swarming behavior when their hind legs were repeatedly brushed."
      },
      "answer": "D",
      "explanation": "Choice D is the best answer because locusts kept alone, without crowding, began swarming when their hind legs were repeatedly touched. This isolates the touching from other effects of crowding and directly supports the hypothesis that touching triggers the change. Choice B is incorrect because the distance swarms travel doesn’t address what triggers swarming. Choice A is incorrect because a color difference doesn’t show what causes the change in behavior. Choice C is incorrect because a link between rainfall and swarms doesn’t identify touching of the hind legs as the trigger."
@@ -1302,7 +1302,7 @@
      "passage": "Desert ants of the genus <i>Cataglyphis</i> forage far from their nests across featureless sand, yet after finding food they return in a nearly straight line and stop close to the nest entrance. A team of biologists hypothesized that the ants judge how far they have traveled by keeping track of the number of steps they take, rather than by watching the ground move past beneath them.",
      "prompt": "Which finding, if true, would most directly support the biologists’ hypothesis?",
      "choices": {
-      "A": "Ants whose legs were lengthened with tiny stilts after they reached a food source walked past their nest on the way back, while ants whose legs were shortened stopped before reaching it.",
+      "A": "Ants given stilts after reaching food walked past their nest on the way back, while ants with shortened legs stopped short of it.",
       "B": "Ants returning from a food source walked in a nearly straight line toward the nest even when their outward route had been winding.",
       "C": "Ants that were carried from the nest to a food source in a closed container were unable to find their way back to the nest.",
       "D": "Ants that traveled a long distance to reach a food source took more steps than ants that traveled a short distance did."
@@ -1351,8 +1351,8 @@
      "prompt": "Which choice best describes data from the table that support the researcher’s claim?",
      "choices": {
       "A": "Students in grade 11 slept less than students in grade 10 both before and after the change.",
-      "B": "In each grade, average sleep after the change was higher than before the change, with increases ranging from 0.6 to 0.7 hours.",
-      "C": "After the change, students in grade 12 slept an average of 7.0 hours.",
+      "B": "In each grade, average sleep rose after the change, by 0.6 to 0.7 hours.",
+      "C": "After the change, students in grade 12 slept an average of 7.0 hours on school nights.",
       "D": "Before the change, students in grade 9 slept more than students in grade 12."
      },
      "answer": "B",
@@ -1420,9 +1420,9 @@
      "prompt": "Which choice most logically completes the text?",
      "choices": {
       "A": "be the main reason that bird populations decline over time.",
-      "B": "ensure that every chick in a clutch receives an equal share of food.",
+      "B": "ensure that every chick in a clutch receives an equal share of food, regardless of its size.",
       "C": "cause parents to lay fewer eggs in years when food is plentiful.",
-      "D": "allow parents to raise as many chicks as food supplies allow while concentrating resources on the oldest chicks when food is scarce."
+      "D": "let parents raise as many chicks as food allows, favoring the oldest when food is scarce."
      },
      "answer": "D",
      "explanation": "Choice D is the best answer because the text shows that staggered hatching creates a size order among the chicks: in good years all can survive, while in lean years the oldest win the competition for food and the youngest starve. This suggests the pattern lets the brood size adjust to the food supply, with resources going to the oldest chicks when food is short. Choice C is incorrect because the text discusses hatching, not how many eggs are laid. Choice B is incorrect because the text says the older chicks win the competition for food, so shares are not equal. Choice A is incorrect because the text gives no information about long-term population trends."
@@ -1636,8 +1636,8 @@
      "prompt": "The student wants to contrast the settings of two of Verne’s novels. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
      "choices": {
       "A": "<i>Journey to the Center of the Earth</i> and <i>From the Earth to the Moon</i> are both novels by Jules Verne.",
-      "B": "Verne published <i>Journey to the Center of the Earth</i> in 1864 and <i>From the Earth to the Moon</i> in 1865.",
-      "C": "While Verne’s <i>Journey to the Center of the Earth</i> takes its explorers deep beneath the planet’s surface, his <i>From the Earth to the Moon</i> looks upward, toward a voyage into space.",
+      "B": "Verne published <i>Journey to the Center of the Earth</i> in 1864 and <i>From the Earth to the Moon</i> a year later, in 1865.",
+      "C": "<i>Journey to the Center of the Earth</i> goes deep underground, while <i>From the Earth to the Moon</i> looks toward space.",
       "D": "Jules Verne, a French novelist of the nineteenth century, is one of the most translated authors in history."
      },
      "answer": "C",

@@ -99,13 +99,13 @@
      "passage": "Before 1962, marine biologist Rachel Carson was best known for popular books about the ocean. That year she published <i>Silent Spring</i>, which documented how pesticides such as DDT were harming birds, fish, and other wildlife and raised questions about their effects on people. Chemical companies attacked the book, but it sparked wide public concern, and in 1972 the United States banned most uses of DDT.",
      "prompt": "Which choice best states the main purpose of the text?",
      "choices": {
-      "A": "To describe the contents of <i>Silent Spring</i> and the effect the book had on public concern and policy",
-      "B": "To argue that DDT was more harmful to birds than to fish",
+      "A": "To describe <i>Silent Spring</i> and its effect on public concern and policy",
+      "B": "To argue that DDT was more harmful to birds and fish than to the people exposed to it",
       "C": "To compare Carson’s books about the ocean with her later writing about pesticides",
       "D": "To explain why chemical companies opposed the publication of <i>Silent Spring</i>"
      },
      "answer": "A",
-     "explanation": "Choice A is the best answer because the text describes what <i>Silent Spring</i> documented and then explains that it “sparked wide public concern” and preceded the 1972 ban on most uses of DDT. Choice C is incorrect because the text mentions Carson’s ocean books only to give background; it doesn’t compare them with <i>Silent Spring</i>. Choice D is incorrect because the text notes that chemical companies attacked the book but doesn’t explain why. Choice B is incorrect because the text doesn’t compare the harm to birds and fish."
+     "explanation": "Choice A is the best answer because the text describes what <i>Silent Spring</i> documented and then explains that it “sparked wide public concern” and preceded the 1972 ban on most uses of DDT. Choice C is incorrect because the text mentions Carson’s ocean books only to give background; it doesn’t compare them with <i>Silent Spring</i>. Choice D is incorrect because the text notes that chemical companies attacked the book but doesn’t explain why. Choice B is incorrect because the text doesn’t compare DDT’s harm to wildlife with its harm to people."
     },
     {
      "id": "rw1-06",
@@ -117,10 +117,10 @@
      "passage": "The following text is from a short story written for this test. Rosa has just moved to a new city.\n\nThe apartment was smaller than the photographs had suggested, and the window looked out onto a brick wall. Rosa set down her suitcase and stood for a while in the empty room. <u>Then she noticed that, for about an hour each afternoon, the sun found a gap between the buildings and laid a narrow strip of light across the floor.</u> She moved her one chair into its path and sat down to wait for it.",
      "prompt": "Which choice best describes the function of the underlined sentence in the text as a whole?",
      "choices": {
-      "A": "It provides evidence that the photographs of the apartment were accurate after all.",
-      "B": "It marks a shift from Rosa’s disappointment with the apartment toward her finding something in it to value.",
+      "A": "It provides evidence that the photographs of the apartment were accurate after all, despite Rosa’s first impression.",
+      "B": "It marks a shift from Rosa’s disappointment toward her finding something in the apartment to value.",
       "C": "It suggests that Rosa intends to look for a larger apartment.",
-      "D": "It explains why Rosa decided to move to a new city."
+      "D": "It explains why Rosa decided to leave her old home and move to a new city."
      },
      "answer": "B",
      "explanation": "Choice B is the best answer because the text first describes the apartment’s disappointments, a small room and a view of a brick wall, and the underlined sentence then introduces a strip of afternoon sunlight, which Rosa responds to by placing her chair in its path. The sentence marks a shift toward finding something to appreciate. Choice A is incorrect because the apartment is still smaller than the photographs suggested; the sunlight doesn’t change that. Choice D is incorrect because the sentence describes the apartment, not her reasons for moving. Choice C is incorrect because Rosa’s response, settling in to wait for the light, suggests acceptance rather than a plan to leave."
@@ -135,9 +135,9 @@
      "passage": "Text 1\nIn a widely discussed study, participants who first spent fifteen minutes on a dull task, such as copying numbers from a phone book, later came up with more uses for everyday objects than participants who hadn’t been bored. The researchers proposed that boredom encourages the mind to wander, and that this wandering helps people make unusual connections.\n\nText 2\nThe idea that boredom sparks creativity is appealing, but the evidence for it is uneven. Some follow-up studies have found the effect; others, using larger groups of participants, have found little or none. The effect may depend on the kind of dull task and the kind of creative task used, which suggests that boredom does not reliably improve creativity on its own.",
      "prompt": "Based on the texts, how would the author of Text 2 most likely respond to the researchers’ proposal in Text 1?",
      "choices": {
-      "A": "By agreeing that mind wandering is the main source of creative ideas",
+      "A": "By agreeing that mind wandering, more than boredom itself, is the main source of creative ideas",
       "B": "By arguing that boredom actually makes people less creative in every situation",
-      "C": "By cautioning that the effect the proposal seeks to explain has not appeared consistently across studies",
+      "C": "By cautioning that the proposed effect hasn’t appeared consistently across studies",
       "D": "By pointing out that the study in Text 1 used too few dull tasks to be meaningful"
      },
      "answer": "C",
@@ -153,13 +153,13 @@
      "passage": "In 1960, Jane Goodall began studying chimpanzees in what is now Gombe National Park in Tanzania. Within months, she observed a chimpanzee strip the leaves from a twig and poke it into a termite mound to fish out termites to eat. At the time, many scientists believed that only humans made tools. Goodall’s observation forced researchers to rethink that belief.",
      "prompt": "Which choice best states the main idea of the text?",
      "choices": {
-      "A": "Goodall’s observation of a chimpanzee making a tool challenged a widely held belief about humans.",
-      "B": "Chimpanzees in Gombe eat mostly termites.",
-      "C": "Scientists had long known that chimpanzees use tools.",
-      "D": "Goodall spent decades studying chimpanzees in Tanzania."
+      "A": "Goodall’s observation of chimpanzee toolmaking challenged a widely held belief about humans.",
+      "B": "Chimpanzees in Gombe depend mostly on termites, which they catch with stripped twigs.",
+      "C": "Scientists had long known that chimpanzees make tools, so Goodall’s finding confirmed their view.",
+      "D": "Goodall spent decades studying chimpanzees in Tanzania before making her key observation."
      },
      "answer": "A",
-     "explanation": "Choice A is the best answer because the text describes Goodall’s observation of a chimpanzee shaping a twig into a tool and explains that this “forced researchers to rethink” the belief that only humans made tools. Choice B is incorrect because the text describes one chimpanzee catching termites, not the chimpanzees’ overall diet. Choice D is incorrect because the text discusses only her early observations, not how long she worked. Choice C is incorrect because the text says many scientists believed that only humans made tools."
+     "explanation": "Choice A is the best answer because the text describes Goodall’s observation of a chimpanzee shaping a twig into a tool and explains that this “forced researchers to rethink” the belief that only humans made tools. Choice B is incorrect because the text describes one chimpanzee catching termites, not the chimpanzees’ overall diet. Choice D is incorrect because the text says Goodall made her observation within months of beginning her study, not after decades. Choice C is incorrect because the text says many scientists believed that only humans made tools."
     },
     {
      "id": "rw1-09",
@@ -171,10 +171,10 @@
      "passage": "The following text is from a short story written for this test. Tomas is helping his grandmother sort through a box of old letters.\n\nTomas had expected the letters to be dull: bills, perhaps, or polite notes from distant cousins. Instead, nearly every envelope held a letter from the same person, a woman named Clara, written over fifty years. His grandmother read each one slowly before setting it on the pile, and twice she laughed out loud at something Tomas couldn’t see. When he asked who Clara was, she smiled. “Someone who knew me better than anyone,” she said, “for a very long time.”",
      "prompt": "Which choice best states the main idea of the text?",
      "choices": {
-      "A": "Tomas learns that Clara was a distant cousin who sent polite notes.",
+      "A": "Tomas learns that Clara was a distant cousin who sent his grandmother polite notes for years.",
       "B": "Tomas’s grandmother wants to throw away the letters from Clara.",
-      "C": "Tomas is frustrated that his grandmother won’t let him read the letters.",
-      "D": "Tomas discovers that the letters reveal a long and close friendship in his grandmother’s life."
+      "C": "Tomas is frustrated that his grandmother won’t let him read the letters she laughs at.",
+      "D": "Tomas discovers that the letters reveal a long, close friendship in his grandmother’s life."
      },
      "answer": "D",
      "explanation": "Choice D is the best answer because Tomas expects dull letters but finds fifty years of letters from Clara, whom his grandmother describes as “someone who knew me better than anyone.” The text centers on this discovery of a long, close friendship. Choice C is incorrect because nothing suggests that Tomas is frustrated or forbidden to read the letters. Choice B is incorrect because his grandmother reads each letter fondly and nothing suggests that she plans to discard them. Choice A is incorrect because polite notes from cousins are what Tomas expected, not what he found."
@@ -189,10 +189,10 @@
      "passage": "Hummingbirds have the highest metabolic rate of any warm-blooded animal, and they must feed almost constantly during the day. Biologists have hypothesized that at night, when the birds can’t feed, many hummingbirds enter a state called torpor, in which their body temperature and heart rate drop sharply, allowing them to save energy until morning.",
      "prompt": "Which finding, if true, would most directly support the biologists’ hypothesis?",
      "choices": {
-      "A": "Hummingbirds’ wings beat dozens of times per second while they hover.",
-      "B": "Hummingbirds visit hundreds of flowers each day to collect nectar.",
-      "C": "Hummingbirds that entered torpor overnight lost much less body weight by morning than hummingbirds kept warm enough to remain fully alert.",
-      "D": "Hummingbirds are found throughout North and South America."
+      "A": "Hummingbirds’ wings beat dozens of times per second while they hover, using a great deal of energy.",
+      "B": "Hummingbirds visit hundreds of flowers each day to collect the nectar that fuels them.",
+      "C": "Hummingbirds that entered torpor overnight lost much less weight than ones kept warm and alert.",
+      "D": "Hummingbirds are found throughout North and South America, from deserts to rainforests."
      },
      "answer": "C",
      "explanation": "Choice C is the best answer because it shows that hummingbirds in torpor used up much less of their stored energy overnight, losing less body weight, than birds that stayed alert. This directly supports the idea that torpor helps them save energy when they can’t feed. Choice B is incorrect because it describes daytime feeding without addressing what happens at night. Choice D is incorrect because the birds’ range doesn’t relate to torpor. Choice A is incorrect because it helps explain why hummingbirds need so much energy but doesn’t show that torpor saves energy."
@@ -209,8 +209,8 @@
      "choices": {
       "A": "Seagrass meadows provide habitat for many species of young fish.",
       "B": "Some land forests store more carbon in their soils than in their trees.",
-      "C": "Seagrass meadows cover a much smaller total area of Earth than land forests do.",
-      "D": "In many meadows, storms and boat traffic regularly churn up the sediments, exposing buried carbon to oxygen and releasing much of it within a few years."
+      "C": "Seagrass meadows cover a much smaller total area of Earth than land forests do, so they store less carbon in total.",
+      "D": "In many meadows, storms and boats churn up the sediments, releasing much of the buried carbon within a few years."
      },
      "answer": "D",
      "explanation": "Choice D is the best answer because the claim depends on carbon remaining buried in the sediments for centuries. If storms and boats frequently disturb the sediments and release much of the carbon within a few years, seagrass meadows wouldn’t store carbon as effectively as the researchers claim. Choice A is incorrect because habitat for fish doesn’t affect carbon storage. Choice C is incorrect because the claim compares storage “acre for acre,” so the total area covered doesn’t weaken it. Choice B is incorrect because where land forests store their carbon doesn’t show that seagrass meadows store less per acre."
@@ -250,13 +250,13 @@
      },
      "prompt": "Which choice most effectively uses data from the table to support the librarian’s statement?",
      "choices": {
-      "A": "The library lent 1,980 books in April.",
-      "B": "The library lent more books in October than in January.",
-      "C": "The library lent 3,410 books in July, more than in January, April, or October.",
+      "A": "The library lent 1,980 books in April, its lowest total of the months shown.",
+      "B": "The library lent more books in October (2,260) than in January (2,140).",
+      "C": "The library lent 3,410 books in July, more than in any other month shown.",
       "D": "The library lent 2,140 books in January and 2,260 books in October."
      },
      "answer": "C",
-     "explanation": "Choice C is the best answer because it shows that the July total, 3,410 books, was greater than the total for every other month in the table, which supports the librarian’s statement. Choice A is incorrect because it gives only April’s total and doesn’t mention July. Choice B is incorrect because it compares two months other than July. Choice D is incorrect because it gives totals for January and October without comparing them with July."
+     "explanation": "Choice C is the best answer because it shows that the July total, 3,410 books, was greater than the total for every other month in the table, which supports the librarian’s statement. Choice A is incorrect because it describes April’s total without mentioning July. Choice B is incorrect because it compares two months other than July. Choice D is incorrect because it gives totals for January and October without comparing them with July."
     },
     {
      "id": "rw1-13",
@@ -293,10 +293,10 @@
      },
      "prompt": "Which choice best describes data from the table that support the researcher’s claim?",
      "choices": {
-      "A": "Students in grade 10 averaged more than 7 hours of sleep.",
+      "A": "Students in grade 10 averaged more than 7 hours of sleep on school nights.",
       "B": "Students in grade 8 and grade 10 averaged a combined 16 hours of sleep.",
-      "C": "The average hours of sleep decreased with each higher grade shown, from 9.1 hours in grade 6 to 6.9 hours in grade 12.",
-      "D": "Students in grade 6 averaged 9.1 hours of sleep."
+      "C": "Average sleep decreased with each higher grade shown, from 9.1 hours in grade 6 to 6.9 hours in grade 12.",
+      "D": "Students in grade 6 averaged 9.1 hours of sleep on school nights."
      },
      "answer": "C",
      "explanation": "Choice C is the best answer because it shows that average sleep declined at each higher grade in the table, from 9.1 hours in grade 6 to 6.9 hours in grade 12, which supports the claim that older students tend to sleep less. Choice D is incorrect because it describes only one grade, so it can’t show a trend. Choice A is incorrect for the same reason. Choice B is incorrect because a combined total of two grades doesn’t show how sleep changes from grade to grade."
@@ -312,7 +312,7 @@
      "prompt": "Which choice most logically completes the text?",
      "choices": {
       "A": "the lemur’s hibernation is mainly a response to a shortage of food rather than to cold.",
-      "B": "the lemur hibernates because tree holes in Madagascar are warmer than the outside air.",
+      "B": "the lemur hibernates because the air inside tree holes in Madagascar is warmer than the outside air.",
       "C": "most hibernating mammals store fat in their tails.",
       "D": "the lemur would not hibernate at all if it lived in a colder climate."
      },
@@ -509,8 +509,8 @@
      "passage": "While researching a topic, a student has taken the following notes:\n• Ibn al-Haytham (c. 965–c. 1040) was a scholar who worked in Cairo.\n• In his <i>Book of Optics</i>, he argued that we see objects because light travels from them into our eyes.\n• Many earlier thinkers had believed that the eyes send out rays toward objects.\n• He supported his ideas with careful, repeatable experiments, such as observing light passing through small holes into dark rooms.\n• Historians often describe his approach as an early form of the scientific method.",
      "prompt": "The student wants to emphasize how Ibn al-Haytham supported his ideas. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
      "choices": {
-      "A": "Ibn al-Haytham tested his ideas about light with careful, repeatable experiments, such as observing light passing through small holes into dark rooms.",
-      "B": "Ibn al-Haytham argued that we see objects because light travels from them into our eyes.",
+      "A": "Ibn al-Haytham tested his ideas with careful, repeatable experiments, such as observing light passing through small holes into dark rooms.",
+      "B": "In his <i>Book of Optics</i>, Ibn al-Haytham argued that we see objects because light travels from them into our eyes.",
       "C": "Many thinkers before Ibn al-Haytham believed that the eyes send out rays toward objects.",
       "D": "Ibn al-Haytham, a scholar who worked in Cairo, wrote the <i>Book of Optics</i>."
      },
@@ -530,7 +530,7 @@
       "A": "Phillis Wheatley, who learned to read and write English, Latin, and Greek, published a book of poems in 1773.",
       "B": "In 1773, Phillis Wheatley’s <i>Poems on Various Subjects, Religious and Moral</i> was published in London.",
       "C": "Phillis Wheatley’s 1773 book was the first book of poetry published by an African American woman.",
-      "D": "Because some colonists doubted that Phillis Wheatley had written her poems, her 1773 book had to include a statement, signed by a group of Boston’s leading men who had examined her, confirming her authorship."
+      "D": "Because some colonists doubted that Wheatley wrote her poems, her 1773 book had to include a statement from Boston’s leading men, who had examined her, confirming her authorship."
      },
      "answer": "D",
      "explanation": "Choice D is the best answer because it shows that Wheatley had to be examined and have her authorship confirmed in writing because some colonists doubted that she wrote the poems, an obstacle to her recognition as an author. Choice A is incorrect because it emphasizes her learning, not the doubts she faced. Choice B is incorrect because it states when and where the book was published without mentioning any obstacle. Choice C is incorrect because it emphasizes the book’s historical importance rather than the obstacles Wheatley faced."
@@ -546,9 +546,9 @@
      "prompt": "The student wants to explain why Sor Juana became a nun. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
      "choices": {
       "A": "Sor Juana Inés de la Cruz was a seventeenth-century poet and scholar in present-day Mexico who became a nun.",
-      "B": "Because universities in New Spain did not admit women, Sor Juana became a nun in part so that she would have time to study and write.",
+      "B": "Because universities did not admit women, Sor Juana became a nun in part to have time to study and write.",
       "C": "Sor Juana, who taught herself Latin and read widely, is now considered one of the most important writers in Spanish.",
-      "D": "In 1691, Sor Juana wrote a long letter defending women’s right to education."
+      "D": "In 1691, after a bishop urged her to give up secular study, Sor Juana wrote a letter defending women’s education."
      },
      "answer": "B",
      "explanation": "Choice B is the best answer because it gives a reason Sor Juana became a nun: convent life offered her time to study and write at a time when universities didn’t admit women. Choice C is incorrect because it describes her education and reputation, not why she became a nun. Choice D is incorrect because it describes a letter she wrote later, not her reason for becoming a nun. Choice A is incorrect because it states that she became a nun without explaining why."
@@ -643,8 +643,8 @@
      "passage": "The eleven medieval churches of Lalibela, in Ethiopia, were not built in the usual way. Instead of stacking stones on top of one another, workers carved each church downward out of a single mass of solid volcanic rock, shaping the roof first and then the walls, windows, and rooms inside. Some of the churches stand in deep trenches cut into the ground around them.",
      "prompt": "Which choice best states the main purpose of the text?",
      "choices": {
-      "A": "To list the names of the churches of Lalibela",
-      "B": "To describe the unusual way in which the churches of Lalibela were made",
+      "A": "To list the names of the eleven churches of Lalibela and their locations",
+      "B": "To describe the unusual way the churches of Lalibela were made",
       "C": "To explain why Ethiopia’s churches are larger than churches elsewhere",
       "D": "To argue that carving churches from rock is easier than building them from stones"
      },
@@ -664,7 +664,7 @@
       "A": "It presents an argument between Ji-woo and Mr. Okafor and then explains how it was resolved.",
       "B": "It describes Mr. Okafor’s career as a baker and then introduces Ji-woo.",
       "C": "It lists the ingredients Ji-woo used and then describes the results.",
-      "D": "It describes Ji-woo’s discouragement, Mr. Okafor’s encouraging response, and her improvement."
+      "D": "It describes Ji-woo’s discouragement, Mr. Okafor’s encouragement, and her improvement."
      },
      "answer": "D",
      "explanation": "Choice D is the best answer because the text first shows Ji-woo ready to give up, then shows Mr. Okafor encouraging her with humor and a useful tip, and ends with her second loaf rising. Choice A is incorrect because the two characters don’t argue. Choice C is incorrect because the text doesn’t list ingredients. Choice B is incorrect because the text doesn’t describe Mr. Okafor’s career; it begins with Ji-woo’s first loaf."
@@ -680,8 +680,8 @@
      "prompt": "Based on the texts, how would the author of Text 2 most likely respond to the supporters described in Text 1?",
      "choices": {
       "A": "By arguing that four-day weeks cost districts more money than five-day weeks",
-      "B": "By insisting that four-day weeks greatly improve students’ test scores",
-      "C": "By agreeing that four-day weeks offer benefits but noting evidence that they may slightly slow student learning",
+      "B": "By insisting that the longer school days of four-day weeks greatly improve students’ test scores",
+      "C": "By granting that four-day weeks have benefits but noting that they may slightly slow learning",
       "D": "By claiming that teachers dislike having an extra day off"
      },
      "answer": "C",
@@ -697,10 +697,10 @@
      "passage": "Acorn woodpeckers, which live in western North America and Central America, store food in an unusual way. Working together in family groups, they drill thousands of small holes in a single tree or wooden post, then wedge an acorn tightly into each hole. These storage trees, called granaries, can hold tens of thousands of acorns, which the group eats during the winter and defends from squirrels and other birds.",
      "prompt": "Which choice best states the main idea of the text?",
      "choices": {
-      "A": "Squirrels are the main threat to acorn woodpeckers.",
-      "B": "Acorn woodpeckers prefer wooden posts to trees.",
-      "C": "Acorn woodpeckers eat only acorns.",
-      "D": "Acorn woodpeckers work in groups to store large numbers of acorns in holes they drill, saving food for winter."
+      "A": "Squirrels are the main threat to the acorns that woodpeckers store for winter.",
+      "B": "Acorn woodpeckers prefer to drill their storage holes in wooden posts rather than in trees.",
+      "C": "Acorn woodpeckers eat only acorns, both in winter and during the rest of the year.",
+      "D": "Acorn woodpeckers work in groups to store acorns in drilled holes, saving food for winter."
      },
      "answer": "D",
      "explanation": "Choice D is the best answer because the text focuses on how acorn woodpeckers cooperate to drill holes and fill them with acorns that they eat during the winter. Choice B is incorrect because the text says they use “a single tree or wooden post” without saying that they prefer posts. Choice A is incorrect because squirrels are mentioned only as one of the animals the woodpeckers defend their acorns against. Choice C is incorrect because the text doesn’t say acorns are their only food."
@@ -715,10 +715,10 @@
      "passage": "The following text is from a short story written for this test. Marco is waiting at a train station.\n\nThe 6:15 train was late again. Around Marco, people checked their phones and sighed. An older woman on the bench beside him took a paperback from her bag, opened it to a page marked with a ticket stub, and began to read as if she had all the time in the world. Marco watched her for a moment. Then, almost without thinking, he put his phone in his pocket and looked up at the pink clouds drifting over the tracks.",
      "prompt": "Based on the text, why does Marco put his phone away?",
      "choices": {
-      "A": "He has received news that the train has been canceled.",
-      "B": "He wants to read the woman’s book.",
-      "C": "He is following the woman’s calm example of making good use of the wait.",
-      "D": "His phone’s battery has run out."
+      "A": "He has received news that the train has been canceled for the night.",
+      "B": "He wants to read the paperback the woman took from her bag.",
+      "C": "He is following the woman’s calm example.",
+      "D": "His phone’s battery has run out from checking it so often."
      },
      "answer": "C",
      "explanation": "Choice C is the best answer because Marco watches the woman calmly reading “as if she had all the time in the world” and then, “almost without thinking,” puts his phone away to enjoy the clouds, suggesting that her example influences him. Choice D is incorrect because nothing indicates that his phone stopped working. Choice B is incorrect because he looks up at the clouds rather than at her book. Choice A is incorrect because the text says the train is late, not canceled."
@@ -735,7 +735,7 @@
      "choices": {
       "A": "Bumblebees can see some colors that humans cannot see.",
       "B": "Bumblebees visit flowers in gardens as well as in the wild.",
-      "C": "Bumblebees that had been fed sugar water only from yellow artificial flowers later visited yellow flowers much more often than blue ones.",
+      "C": "Bumblebees fed sugar water only from yellow artificial flowers later visited yellow flowers far more often than blue ones.",
       "D": "Some flowers produce more nectar on warm days than on cold days."
      },
      "answer": "C",
@@ -754,7 +754,7 @@
       "A": "“At dawn the fishing boats set out once more, / Their nets piled high upon the wooden floor.”",
       "B": "“The engines hush; the ropes hang slack and still; / The water barely stirs beneath the hill.”",
       "C": "“A storm is gathering beyond the bay, / And all the boats are rushing to get away.”",
-      "D": "“The gulls are fighting over scraps of bread / And sailors shout their orders overhead.”"
+      "D": "“The gulls are fighting loudly over scraps of bread / And sailors shout their orders overhead.”"
      },
      "answer": "B",
      "explanation": "Choice B is the best answer because the hushed engines, slack ropes, and barely stirring water show the harbor becoming quiet and calm. Choice D is incorrect because fighting gulls and shouting sailors suggest noise and activity. Choice C is incorrect because an approaching storm and rushing boats suggest danger and hurry. Choice A is incorrect because it describes dawn, not evening."
@@ -795,8 +795,8 @@
      "prompt": "Which choice most effectively uses data from the table to support the organizer’s claim?",
      "choices": {
       "A": "In 2023, there were 81 volunteers.",
-      "B": "The number of volunteers rose each year, from 48 in 2021 to 63, 81, and then 97 in 2024.",
-      "C": "There were more volunteers in 2024 than in 2021.",
+      "B": "Volunteers increased each year, from 48 in 2021 to 63, 81, and then 97 in 2024.",
+      "C": "There were 97 volunteers in 2024, about twice as many as the 48 in 2021.",
       "D": "In 2021, there were 48 volunteers."
      },
      "answer": "B",
@@ -842,10 +842,10 @@
      },
      "prompt": "Which choice best describes data from the table that support the student’s claim?",
      "choices": {
-      "A": "Both El Niño winters shown had more rainfall than either of the other winters shown.",
+      "A": "Both El Niño winters had more rainfall than either of the other winters shown.",
       "B": "Rainfall in the winter of 2014–15 was 41 cm.",
       "C": "Rainfall in 2020–21 was lower than in 2016–17.",
-      "D": "Rainfall was greater than 20 cm in every winter shown."
+      "D": "Rainfall was greater than 20 cm in every winter shown, including both El Niño winters."
      },
      "answer": "A",
      "explanation": "Choice A is the best answer because the two El Niño winters (41 and 38 cm) each had more rainfall than the two other winters (27 and 24 cm), supporting the claim. Choice B is incorrect because one winter’s rainfall doesn’t allow a comparison. Choice C is incorrect because it compares two winters that weren’t El Niño years. Choice D is incorrect because it doesn’t distinguish El Niño winters from other winters."
@@ -861,7 +861,7 @@
      "prompt": "Which choice most logically completes the text?",
      "choices": {
       "A": "anteaters cannot find new nests easily.",
-      "B": "the anteater may be able to return to the same nest to feed again later.",
+      "B": "the anteater may be able to feed at the same nest again later.",
       "C": "anteaters must eat other foods besides ants and termites.",
       "D": "ants and termites are able to defend their nests from anteaters."
      },
@@ -1058,10 +1058,10 @@
      "passage": "While researching a topic, a student has taken the following notes:\n• In 1964, physicist Peter Higgs and others predicted the existence of a particle now called the Higgs boson.\n• The particle helps explain why other particles have mass.\n• Detecting it required the Large Hadron Collider, a particle accelerator near Geneva, Switzerland.\n• Scientists announced that they had detected the particle in 2012.\n• Higgs and François Englert received the Nobel Prize in Physics in 2013.",
      "prompt": "The student wants to state when the Higgs boson was first detected. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
      "choices": {
-      "A": "The Higgs boson helps explain why other particles have mass.",
+      "A": "The Higgs boson is a particle that helps explain why other particles have mass.",
       "B": "Peter Higgs and François Englert received the Nobel Prize in Physics in 2013.",
       "C": "Scientists announced the detection of the Higgs boson in 2012.",
-      "D": "The Higgs boson was predicted in 1964."
+      "D": "The Higgs boson was predicted in 1964 by physicist Peter Higgs and others."
      },
      "answer": "C",
      "explanation": "Choice C is the best answer because it states the year, 2012, when scientists announced that they had detected the particle. Choice D is incorrect because it gives the year of the prediction, not the detection. Choice B is incorrect because it gives the year of the Nobel Prize. Choice A is incorrect because it explains what the particle does, not when it was detected."
@@ -1095,9 +1095,9 @@
      "prompt": "The student wants to explain where the idea for Velcro came from. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
      "choices": {
       "A": "After a walk in 1941, George de Mestral found burdock burrs stuck to his dog’s fur.",
-      "B": "The idea for Velcro came from burdock burrs, whose tiny hooks George de Mestral saw catching on loops in his dog’s fur.",
-      "C": "George de Mestral patented Velcro in 1955, and it is now used on shoes, clothing, and spacesuits.",
-      "D": "Velcro is a fastener made of one strip covered with tiny hooks and another covered with tiny loops."
+      "B": "Velcro was inspired by burdock burrs, whose tiny hooks de Mestral saw catching on loops in his dog’s fur.",
+      "C": "George de Mestral patented Velcro in 1955, and it is now used on shoes, clothing, and even spacesuits.",
+      "D": "Velcro is a fastener made of two strips, one covered with tiny hooks and the other covered with tiny loops."
      },
      "answer": "B",
      "explanation": "Choice B is the best answer because it links Velcro to its source: the hooks on burdock burrs that de Mestral saw catching on loops of fur. Choice A is incorrect because it describes finding the burrs but doesn’t connect them to Velcro or explain what about them inspired it. Choice C is incorrect because it describes the patent and later uses, not the origin of the idea. Choice D is incorrect because it describes how Velcro is made without saying where the idea came from."
@@ -1193,8 +1193,8 @@
      "prompt": "Which choice best describes the function of the underlined sentence in the text as a whole?",
      "choices": {
       "A": "It explains why Sagan chose music from many cultures for the records.",
-      "B": "It provides evidence that the records are likely to be found by intelligent beings.",
-      "C": "It presents a view of the records’ value that does not depend on their ever being found.",
+      "B": "It provides evidence that the records are likely to be found someday by intelligent beings.",
+      "C": "It presents a view of the records’ value that doesn’t depend on their ever being found.",
       "D": "It reveals that Sagan later regretted the decision to launch the records."
      },
      "answer": "C",
@@ -1211,9 +1211,9 @@
      "prompt": "Which choice best describes the main purpose of the text?",
      "choices": {
       "A": "To criticize Mr. Abernathy for wasting Evelyn’s time",
-      "B": "To show that Evelyn is unaware of the competition her store faces",
+      "B": "To show that Evelyn is unaware of the competition her store faces from the new superstore",
       "C": "To suggest that Evelyn’s store will soon be forced to close",
-      "D": "To convey Evelyn’s quiet rejection of the offer and her commitment to a personal kind of service"
+      "D": "To convey Evelyn’s quiet rejection of the offer and her commitment to personal service"
      },
      "answer": "D",
      "explanation": "Choice D is the best answer because Evelyn treats the purchase offer as nothing more than a shim for a wobbly table and then spends twenty minutes helping a customer find one washer, conveying both her rejection of the offer and her dedication to careful, personal service. Choice C is incorrect because nothing in the text indicates that the store will close; Evelyn’s actions suggest that she intends to continue. Choice B is incorrect because Evelyn reads the letter twice, so she clearly knows about the superstore. Choice A is incorrect because the text presents the search for the washer as an example of the service Evelyn values, not as wasted time."
@@ -1228,8 +1228,8 @@
      "passage": "Text 1\nIn the 1940s, Karl von Frisch proposed that honeybees returning from a food source perform a “waggle dance” whose angle and duration tell other bees the direction and distance of the food. In the 1960s, however, some researchers argued that recruits find food mainly by following the scent of the flowers carried on the dancer’s body, and that the dance itself conveys little useful information.\n\nText 2\nIn 2005, researchers attached tiny radar transponders to bees recruited by dancers and tracked their flights. When recruits were captured as they left the hive and released at a different spot, they flew the direction and distance the dance had indicated from that new spot—a route along which no scent from the food could have guided them. Odor may help bees pinpoint a flower once they are close, but the dance clearly directs the flight.",
      "prompt": "Based on the texts, how would the author of Text 2 most likely respond to the argument of the 1960s researchers described in Text 1?",
      "choices": {
-      "A": "By pointing out that recruits followed the dance’s directions even when scent couldn’t have guided them, though scent may still play a smaller role",
-      "B": "By agreeing that recruits locate food mainly by following scent rather than by using information from the dance",
+      "A": "By noting that recruits followed the dance even when scent couldn’t have guided them, though scent may still help",
+      "B": "By agreeing that recruits locate food mainly by following the scent on the dancer’s body rather than by using the dance",
       "C": "By claiming that von Frisch misunderstood how the angle of the dance relates to the direction of food",
       "D": "By arguing that scent plays no part at all in how bees find food"
      },
@@ -1265,9 +1265,9 @@
      "prompt": "Based on the text, why does Lena finally choose “longing”?",
      "choices": {
       "A": "She believes that readers will look up the Polish word for themselves.",
-      "B": "She is running out of time to finish the translation.",
-      "C": "She decides that “longing” is an exact equivalent of the Polish word.",
-      "D": "She expects the surrounding passages of her translation to convey the meaning that “longing” on its own lacks."
+      "B": "She is running out of time to finish the translation of the novel.",
+      "C": "She decides that “longing” is an exact equivalent of the Polish word after all.",
+      "D": "She trusts the surrounding pages to supply what “longing” lacks."
      },
      "answer": "D",
      "explanation": "Choice D is the best answer because the text says Lena chose “longing,” “trusting that the pages around it . . . would supply what the word alone could not.” Choice C is incorrect because Lena considers “longing” “too hopeful,” so she doesn’t think it is an exact equivalent. Choice B is incorrect because the text doesn’t mention a deadline; it describes her careful reasoning. Choice A is incorrect because nothing in the text suggests that readers will look up the original word."
@@ -1282,9 +1282,9 @@
      "passage": "The aye-aye, a lemur of Madagascar, feeds on beetle larvae that tunnel inside dead wood. It taps the wood rapidly with its long, thin middle finger, then gnaws an opening and fishes out the larvae. Researchers have hypothesized that the aye-aye locates the tunnels by listening to how the tapping sounds change over hollow spaces, rather than by smelling the larvae or hearing them move.",
      "prompt": "Which finding, if true, would most directly support the researchers’ hypothesis?",
      "choices": {
-      "A": "When offered blocks of wood containing no larvae, aye-ayes tapped the blocks and gnawed into them precisely where hidden empty cavities had been drilled.",
+      "A": "When offered wood blocks with no larvae, aye-ayes tapped and gnawed precisely where hidden empty cavities had been drilled.",
       "B": "Aye-ayes have unusually large ears compared with other lemurs of similar size.",
-      "C": "Aye-ayes eat fruit and seeds as well as beetle larvae.",
+      "C": "Aye-ayes eat fruit and seeds as well as the beetle larvae they find in dead wood.",
       "D": "Aye-ayes tap more rapidly on wood that contains larvae than on wood that doesn’t."
      },
      "answer": "A",
@@ -1301,9 +1301,9 @@
      "prompt": "Which finding, if true, would most directly support the conservationists’ hypothesis?",
      "choices": {
       "A": "Female kākāpō feed their chicks large amounts of rimu fruit.",
-      "B": "Kākāpō populations have grown since conservationists began protecting the birds on predator-free islands.",
+      "B": "Kākāpō populations have grown steadily since conservationists began protecting the birds on predator-free islands.",
       "C": "Rimu trees produce heavy fruit crops more often in warm years than in cool years.",
-      "D": "In years when rimu trees did not fruit heavily, kākāpō given large amounts of supplementary food gained weight but still rarely bred."
+      "D": "In years without a heavy rimu crop, kākāpō given plenty of extra food gained weight but still rarely bred."
      },
      "answer": "D",
      "explanation": "Choice D is the best answer because it shows that an abundance of food alone, which made the birds gain weight, did not trigger breeding in years without a heavy rimu crop. This supports the idea that something specific to rimu fruit, not just plentiful food, signals breeding. Choice A is incorrect because feeding chicks rimu fruit shows that the fruit is useful, not that it acts as a signal. Choice B is incorrect because population growth under protection doesn’t address what triggers breeding. Choice C is incorrect because it explains when rimu fruit is plentiful but doesn’t distinguish between rimu fruit as a signal and food abundance in general."
@@ -1340,7 +1340,7 @@
      "choices": {
       "A": "With half the usual water, the newer variety yielded 3.3 tons per hectare, compared with 4.0 tons per hectare with normal watering.",
       "B": "Both varieties yielded less with half the usual water than with normal watering, but the older variety’s yield fell by more.",
-      "C": "With half the usual water, the newer variety yielded 3.3 tons per hectare and the older variety 2.2, but with normal watering the two yielded nearly the same, 4.0 and 4.1 tons per hectare.",
+      "C": "With half the water, the newer variety yielded 3.3 tons per hectare and the older 2.2, but with normal watering they yielded nearly the same, 4.0 and 4.1.",
       "D": "With normal watering, the older variety yielded slightly more than the newer variety did, 4.1 tons per hectare compared with 4.0."
      },
      "answer": "C",
@@ -1376,7 +1376,7 @@
      },
      "prompt": "Which choice most effectively uses data from the table to complete the example?",
      "choices": {
-      "A": "large parks with low native planting averaged 16 species, more than small parks with low native planting, which averaged 12.",
+      "A": "large parks with low native planting averaged 16 species, four more than small parks with low native planting, which averaged 12.",
       "B": "large parks with high native planting had an average of 29 species, the most of any category.",
       "C": "small parks with low native planting averaged 12 species, the fewest of any category.",
       "D": "small parks with high native planting averaged 24 species, more than large parks with low native planting, which averaged 16."
@@ -1395,9 +1395,9 @@
      "prompt": "Which choice most logically completes the text?",
      "choices": {
       "A": "manillas were more valuable in West Africa than the goods they were traded for.",
-      "B": "the Benin Bronzes were made in the Rhineland and shipped to West Africa.",
+      "B": "the Benin Bronzes were made in the Rhineland and then shipped to West Africa by traders.",
       "C": "Benin’s artists did not begin making brass works until European traders arrived.",
-      "D": "Benin’s artists obtained much of their metal by melting down manillas brought by European traders."
+      "D": "Benin’s artists got much of their metal from melted-down European manillas."
      },
      "answer": "D",
      "explanation": "Choice D is the best answer because the metal in many Benin works matches manillas made in the Rhineland, which European traders brought to West Africa, and doesn’t match local ores. This suggests that the artists melted down manillas and recast the metal. Choice B is incorrect because the text says Benin artists cast the works; only the metal’s composition matches the Rhineland. Choice C is incorrect because the text doesn’t say when Benin’s artists began working in brass. Choice A is incorrect because the text gives no information comparing the values of manillas and other goods."
@@ -1594,8 +1594,8 @@
      "choices": {
       "A": "Basquiat, an American artist, painted figures on canvas, often crossing out some of the words he wrote.",
       "B": "In 2017, a painting by Basquiat, who began as a street artist, sold for more than $110 million.",
-      "C": "Words were central to Basquiat’s art throughout his career: the short phrases he spray-painted as SAMO gave way to canvases filled with handwritten words and lists.",
-      "D": "Basquiat moved from spray-painting buildings in the late 1970s to showing his paintings in galleries by the early 1980s."
+      "C": "Words ran through Basquiat’s career, from the phrases he spray-painted as SAMO to canvases filled with handwritten words and lists.",
+      "D": "Basquiat moved from spray-painting buildings in New York City in the late 1970s to showing his paintings in galleries by the early 1980s."
      },
      "answer": "C",
      "explanation": "Choice C is the best answer because it identifies a feature, the use of words, that runs through both the SAMO phrases and the later paintings, emphasizing continuity. Choice D is incorrect because it emphasizes the change from street art to gallery painting rather than a continuity. Choice B is incorrect because it focuses on the price of one painting. Choice A is incorrect because it describes the later paintings without connecting them to his street art."
@@ -1612,7 +1612,7 @@
      "choices": {
       "A": "Ynés Mexía, a Mexican American botanist who began studying botany in her fifties, lived from 1870 to 1938.",
       "B": "Ynés Mexía began studying botany in her fifties, and starting in 1925 she led collecting trips across Mexico and South America.",
-      "C": "Although Ynés Mexía didn’t begin studying botany until her fifties, she went on to collect about 145,000 specimens, including some 500 species new to science.",
+      "C": "Though Ynés Mexía took up botany only in her fifties, she collected about 145,000 specimens, some 500 of them new to science.",
       "D": "Although she often traveled alone, Ynés Mexía collected about 145,000 plant specimens, around 500 of them new to science."
      },
      "answer": "C",
@@ -1629,7 +1629,7 @@
      "prompt": "The student wants to explain the significance of the 1976 voyage for the debate about how Pacific islands were settled. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
      "choices": {
       "A": "In 1976, the canoe <i>Hōkūleʻa</i> sailed about 4,000 kilometers from Hawaiʻi to Tahiti, guided by navigator Mau Piailug using only traditional methods.",
-      "B": "By sailing about 4,000 kilometers using only traditional methods, the 1976 <i>Hōkūleʻa</i> voyage challenged the view that Pacific islands were settled mainly by accidental drift.",
+      "B": "By sailing about 4,000 kilometers with only traditional methods, the 1976 <i>Hōkūleʻa</i> voyage challenged the view that Pacific islands were settled mainly by accidental drift.",
       "C": "The 1976 voyage of <i>Hōkūleʻa</i> showed that deliberate long-distance navigation with traditional methods was possible.",
       "D": "Some twentieth-century scholars argued that Pacific islands had been settled mainly by canoes that drifted off course by accident."
      },

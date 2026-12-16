@@ -100,9 +100,9 @@
      "prompt": "Which choice best describes the function of the third sentence in the text?",
      "choices": {
       "A": "It explains the physical mechanism responsible for producing the installation's shadows.",
-      "B": "It identifies a design choice that supports the artist's emphasis on individual experience.",
+      "B": "It identifies a design choice that supports the artist's focus on individual experience.",
       "C": "It suggests that visitors need specialized knowledge to understand the artwork.",
-      "D": "It introduces a technical problem that the artist subsequently solves."
+      "D": "It introduces a technical problem with the threads' arrangement that the artist subsequently solves."
      },
      "answer": "B",
      "explanation": "Choice B is the best answer because the third sentence says Venn avoids giving a diagram of how the work should look, a choice that supports her emphasis on each visitor's own experience, as the last sentence explains. Choice D is incorrect because the sentence describes a deliberate choice, not a technical problem. Choice A is incorrect because the shadows are explained in the second sentence, not the third. Choice C is incorrect because the text invites visitors to rely on their own movements, not on specialized knowledge."
@@ -117,10 +117,10 @@
      "passage": "In several nineteenth-century farming districts, the expansion of irrigation canals coincided with an increase in household wealth. This correspondence has sometimes been taken as evidence that improved access to water directly raised incomes. Historian Leila Navarro cautions, however, that wealthier communities may have been more capable of financing canals in the first place. She proposes comparing districts with similar initial wealth but different access to naturally occurring waterways, arguing that such a comparison would help distinguish irrigation's effects from the economic conditions that preceded its expansion.",
      "prompt": "Which choice best describes the overall structure of the text?",
      "choices": {
-      "A": "It introduces a historian's proposed method and then presents evidence demonstrating that the method has already succeeded.",
+      "A": "It introduces a historian's proposed method and then presents evidence from several districts demonstrating that the method has already succeeded.",
       "B": "It describes a historical relationship, establishes its cause, and explains why additional research would be unnecessary.",
       "C": "It compares two unrelated historical developments before concluding that both arose from the same environmental change.",
-      "D": "It presents an observed association, identifies a competing causal interpretation, and proposes a way to distinguish the explanations."
+      "D": "It presents an observed association, raises a competing causal explanation, and proposes a way to distinguish the two explanations."
      },
      "answer": "D",
      "explanation": "Choice D is the best answer because the text first notes that canals and wealth rose together, then gives Navarro's competing explanation (wealthier places could afford canals), and finally describes her proposed comparison to tell the explanations apart. Choice B is incorrect because the text questions the cause rather than establishing it, and it calls for more research. Choice C is incorrect because the text discusses one related pair of developments, not two unrelated ones. Choice A is incorrect because Navarro's comparison is only proposed; nothing says it has already succeeded."
@@ -135,9 +135,9 @@
      "passage": "Text 1\nHistorian Mina Sato argues that early bicycle repair manuals helped democratize mechanical knowledge. Written for ordinary riders, the manuals translated workshop techniques into instructions that individuals could attempt at home, allowing readers to perform tasks once entrusted to professional mechanics.\n\nText 2\nMaterial historian Pavel Dube observes that many early bicycle repair manuals assumed access to specialized tools and replacement parts sold primarily in major cities. Consequently, the manuals' practical usefulness may have been considerably more limited in rural communities than their authors intended.",
      "prompt": "Based on the texts, how would Dube most likely respond to Sato's argument?",
      "choices": {
-      "A": "By suggesting that the manuals generally contained technically inaccurate instructions.",
-      "B": "By qualifying Sato's claim through attention to barriers that prevented some readers from applying the instructions.",
-      "C": "By denying that bicycle repair manuals contained instructions intended for nonprofessionals.",
+      "A": "By suggesting that the manuals generally contained technically inaccurate instructions that misled readers.",
+      "B": "By qualifying Sato's claim, noting barriers that kept some readers from applying the instructions.",
+      "C": "By denying that bicycle repair manuals contained instructions intended for riders without professional training.",
       "D": "By arguing that the manuals were equally useful in rural and urban communities."
      },
      "answer": "B",
@@ -153,10 +153,10 @@
      "passage": "Text 1\nMetallurgist Hana Okafor argues that a network connecting distant prehistoric settlements can be inferred from copper ingots recovered at those locations. Their remarkably similar trace-element compositions, she contends, indicate that the objects circulated through an interconnected system of exchange rather than originating independently.\n\nText 2\nArchaeometallurgist Tomas Bell notes that distinct ore deposits can exhibit overlapping trace-element signatures. He argues that chemical similarity, though potentially informative, cannot independently establish exchange between settlements. Evidence from casting techniques, manufacturing debris, or transportation contexts would strengthen such an interpretation.",
      "prompt": "Which choice best characterizes the relationship between the texts?",
      "choices": {
-      "A": "Text 2 establishes that the settlements discussed in Text 1 had no economic contact.",
-      "B": "Text 2 provides direct archaeological proof that the ingots were transported between settlements.",
-      "C": "Text 2 questions whether the evidence cited in Text 1 is sufficient to support its conclusion without ruling out that conclusion.",
-      "D": "Text 2 rejects chemical analysis as a useful method for investigating ancient metal production."
+      "A": "Text 2 establishes that the settlements discussed in Text 1 had no economic contact with one another.",
+      "B": "Text 2 provides direct archaeological proof, from casting debris and transport sites, that the ingots moved between settlements.",
+      "C": "Text 2 doubts that the evidence cited in Text 1 is sufficient, though it does not rule out Text 1's conclusion.",
+      "D": "Text 2 rejects chemical analysis as a useful method for investigating where ancient metal objects were produced."
      },
      "answer": "C",
      "explanation": "Choice C is the best answer because Bell argues that similar trace elements can come from different ore deposits, so chemistry alone cannot prove exchange; he says other evidence would strengthen the claim, so he doubts the evidence is sufficient without ruling the conclusion out. Choice A is incorrect because Bell never says the settlements had no contact. Choice B is incorrect because Bell offers no proof of transport; he only lists the kinds of evidence that would help. Choice D is incorrect because Bell calls chemical similarity potentially informative, so he does not reject chemical analysis."
@@ -171,8 +171,8 @@
      "passage": "Salt marshes form along sheltered coasts where tides regularly flood the land. The dense stems of marsh grasses slow incoming water and trap the sediment it carries. Over time, this trapped material can raise the surface of the marsh, allowing some marshes to keep pace with gradual sea-level rise. The process is less effective, however, when sea levels rise faster than sediment can accumulate.",
      "prompt": "Which choice best states the main idea of the text?",
      "choices": {
-      "A": "Marsh grasses can help salt marshes maintain their elevation, although that ability has limits.",
-      "B": "Salt marshes depend on tides to remove sediment from the stems of marsh grasses.",
+      "A": "Marsh grasses can help salt marshes keep pace with rising seas, but only up to a point.",
+      "B": "Salt marshes depend on incoming tides to wash trapped sediment away from the stems of marsh grasses.",
       "C": "Salt marshes are unaffected by changes in sea level.",
       "D": "Salt marshes can form only where sediment accumulates rapidly."
      },
@@ -189,8 +189,8 @@
      "passage": "In a mountainous region, generations of weavers incorporated recurring geometric motifs into ceremonial textiles. Researchers initially interpreted the motifs as purely decorative. Interviews with older weavers, however, revealed that particular arrangements corresponded to seasonal travel routes, including mountain passes considered dangerous after heavy rain. The textiles were not maps in the conventional sense: their spatial relationships were often approximate. Nevertheless, their patterns helped preserve practical geographical knowledge across generations.",
      "prompt": "Which choice best states the main idea of the text?",
      "choices": {
-      "A": "The precision of traditional textile patterns made conventional geographical maps unnecessary.",
-      "B": "Some textile motifs served as means of transmitting geographical knowledge despite not functioning as precise maps.",
+      "A": "The precision of traditional textile patterns made conventional geographical maps unnecessary for travelers in the region.",
+      "B": "Some textile motifs transmitted geographical knowledge, even though they did not function as precise maps.",
       "C": "Researchers have established that all geometric motifs in ceremonial textiles represent geographical features.",
       "D": "Older weavers generally understood the decorative significance of motifs better than their practical uses."
      },
@@ -207,10 +207,10 @@
      "passage": "Historian Julia Renner is studying traveling libraries that delivered books to isolated villages in the early twentieth century. She proposes that circulation ledgers substantially undercount the number of people who encountered the books. According to her hypothesis, borrowed volumes often reached audiences beyond their registered borrowers because reading was frequently a communal activity.",
      "prompt": "Which finding, if true, would most directly support Renner's hypothesis?",
      "choices": {
-      "A": "Library records indicate that novels were borrowed more frequently than scientific textbooks.",
+      "A": "Library records indicate that novels were borrowed more frequently than scientific textbooks in most of the villages served.",
       "B": "The traveling library returned to some villages more often than to others.",
       "C": "Several librarians reported that books were occasionally damaged during transportation.",
-      "D": "A villager's diary describes weekly gatherings at which one borrower read library books aloud to numerous neighbors."
+      "D": "A villager's diary describes weekly gatherings where one borrower read library books aloud to many neighbors."
      },
      "answer": "D",
      "explanation": "Choice D is the best answer because a diary describing one borrower reading library books aloud to many neighbors shows people encountering books without being recorded as borrowers, which is exactly how ledgers would undercount readers. Choice A is incorrect because which kinds of books were borrowed more says nothing about how many people encountered each book. Choice B is incorrect because how often the library visited a village does not show that more people read each book than borrowed it. Choice C is incorrect because damage during transport has no bearing on how many people read the books."
@@ -225,10 +225,10 @@
      "passage": "Archaeologist Nadiya Chen proposes that two groups of clay seals recovered from settlements separated by nearly 200 kilometers were manufactured in the same workshop. Although both groups display the same bird-shaped emblem, Chen argues that this similarity alone is insufficient: artisans at different locations might have copied a popular design. More specific evidence of shared production would be needed to distinguish her hypothesis from the possibility of independent manufacture.",
      "prompt": "Which finding, if true, would most strongly support Chen's hypothesis?",
      "choices": {
-      "A": "Seals from both settlements exhibit the same unusual defect in their stamped design and contain the same distinctive clay mixture.",
+      "A": "Seals from both settlements share the same unusual stamping defect and the same distinctive clay mixture.",
       "B": "The settlements where the seals were recovered existed during overlapping periods.",
-      "C": "The bird-shaped emblem appears on pottery from several other settlements in the region.",
-      "D": "The seals were primarily used to secure containers holding similar agricultural products."
+      "C": "The bird-shaped emblem appears on pottery and textiles from several other settlements in the region.",
+      "D": "The seals from both settlements were primarily used to secure containers holding similar agricultural products."
      },
      "answer": "A",
      "explanation": "Choice A is the best answer because a shared, unusual defect in the stamp and the same distinctive clay are details a copyist elsewhere would be unlikely to reproduce, so they point to a single workshop rather than a copied design. Choice C is incorrect because the emblem appearing at many settlements makes copying of a popular design more likely, which weakens Chen's hypothesis. Choice B is incorrect because settlements existing at the same time does not show that their seals came from one workshop. Choice D is incorrect because similar uses for the seals do not show where they were made."
@@ -329,10 +329,10 @@
      "passage": "Astronomers monitoring a distant star detected small fluctuations in its measured brightness. Initially, some researchers interpreted the fluctuations as possible evidence of material passing irregularly in front of the star. A subsequent analysis found, however, that the largest fluctuations occurred when the telescope's detector temperature increased. Measurements of several unrelated background stars taken during the same periods displayed similar disturbances. The astronomers could not determine whether all the target star's fluctuations arose from this instrumental effect.",
      "prompt": "Which conclusion is best supported by the text?",
      "choices": {
-      "A": "The background stars likely possess the same orbiting material as the target star.",
-      "B": "At least some apparent brightness variations may reflect measurement conditions rather than changes in the light the star actually emits.",
+      "A": "The background stars likely possess the same kind of orbiting material that was proposed for the target star.",
+      "B": "Some of the apparent brightness variations may reflect measurement conditions rather than changes in the star.",
       "C": "Changes in detector temperature cannot influence astronomical observations unless the stars are physically related.",
-      "D": "No material passes in front of the target star because all recorded brightness variations were instrumental."
+      "D": "No material passes in front of the target star, because all of the recorded brightness variations were instrumental."
      },
      "answer": "B",
      "explanation": "Choice B is the best answer because the largest fluctuations matched rises in detector temperature, and unrelated stars showed similar disturbances, so at least some of the variations probably came from the instrument; the astronomers could not tell whether all of them did. Choice D is incorrect because the text says the astronomers could not determine whether all the fluctuations were instrumental. Choice A is incorrect because the similar disturbances in background stars point to the instrument, not to orbiting material. Choice C is incorrect because the text shows detector temperature affecting measurements of unrelated stars."
@@ -643,10 +643,10 @@
      "passage": "The following text is from an original work of fiction.\n\nJonah had never baked bread before. He measured the flour twice, checked the temperature of the water, and read each instruction aloud before following it. When the dough finally began to rise, he called his sister into the kitchen to show her what he had accomplished.",
      "prompt": "Which choice best describes the function of the second sentence of the fictional passage in the text as a whole?",
      "choices": {
-      "A": "It describes the advice Jonah receives from his sister.",
-      "B": "It illustrates how carefully Jonah approaches an unfamiliar activity.",
-      "C": "It identifies the mistakes Jonah makes while preparing the dough.",
-      "D": "It explains why Jonah decides to stop baking."
+      "A": "It describes the advice Jonah receives from his sister about baking.",
+      "B": "It shows how carefully Jonah approaches an unfamiliar task.",
+      "C": "It identifies the mistakes Jonah makes while measuring and mixing the dough.",
+      "D": "It explains why Jonah decides to stop baking before the dough rises."
      },
      "answer": "B",
      "explanation": "Choice B is the best answer because the second sentence lists Jonah measuring twice, checking the water, and reading each step aloud, details that show how carefully he approaches a task he has never done. Choice D is incorrect because Jonah does not stop baking; the dough rises. Choice A is incorrect because his sister only appears at the end, and she gives no advice. Choice C is incorrect because the sentence describes careful steps, not mistakes."
@@ -661,10 +661,10 @@
      "passage": "For many years, city officials viewed public benches primarily as places where pedestrians could rest. More recently, urban researchers have examined how the placement of benches affects social interaction. Benches facing one another, for example, may encourage conversations among strangers more effectively than benches facing the same direction. Such findings suggest that the arrangement of even simple street furniture deserves careful consideration in urban design.",
      "prompt": "Which choice best describes the overall structure of the text?",
      "choices": {
-      "A": "It describes a disagreement among researchers and demonstrates that neither side is correct.",
+      "A": "It describes a disagreement among urban researchers about bench placement and demonstrates that neither side is correct.",
       "B": "It compares the manufacturing processes of two types of street furniture and identifies the less expensive process.",
-      "C": "It presents an unsuccessful urban design project and recommends removing the objects responsible for its failure.",
-      "D": "It introduces a traditional understanding of an object, presents an additional function of that object, and explains the significance of the additional function."
+      "C": "It presents an unsuccessful urban design project and recommends removing the benches and other objects responsible for its failure.",
+      "D": "It presents a traditional view of an object, describes an additional function, and explains that function's significance."
      },
      "answer": "D",
      "explanation": "Choice D is the best answer because the text starts with the traditional view of benches as places to rest, then describes a further function (encouraging conversation), and ends by explaining why that function matters for urban design. Choice A is incorrect because the text describes no disagreement among researchers. Choice C is incorrect because the text describes no failed project and recommends no removal. Choice B is incorrect because the text never discusses how benches are made or what they cost."
@@ -680,9 +680,9 @@
      "prompt": "Based on the texts, both Linden and Arden would most likely agree with which statement?",
      "choices": {
       "A": "Community gardens are less productive than privately maintained gardens.",
-      "B": "The main purpose of community gardens is to generate income.",
+      "B": "The main purpose of community gardens is to generate income for the neighborhoods that host them.",
       "C": "Community gardens should be managed exclusively by experienced gardeners.",
-      "D": "Community gardens can benefit participants in ways that extend beyond producing vegetables."
+      "D": "Community gardens offer benefits beyond producing vegetables."
      },
      "answer": "D",
      "explanation": "Choice D is the best answer because Linden stresses that gardens help people learn skills and Arden stresses that they help neighbors meet; both describe benefits beyond growing vegetables. Choice A is incorrect because neither text compares community gardens with private ones. Choice C is incorrect because Linden describes beginners learning alongside experienced gardeners, and Arden says nothing about who should manage the gardens. Choice B is incorrect because neither text mentions income."
@@ -697,7 +697,7 @@
      "passage": "Text 1\nEducation researcher Helen Mercer argues that recording classroom lectures allows students to review difficult material at their own pace. Students can pause a recording, repeat explanations, and revisit examples that they did not fully understand during a lesson.\n\nText 2\nEducation researcher Daniel Ivers notes that recorded lectures can be useful but cautions that students sometimes postpone reviewing them until immediately before an examination. He recommends combining lecture recordings with scheduled review activities that encourage students to revisit material regularly.",
      "prompt": "Based on the texts, how would Ivers most likely respond to Mercer's argument?",
      "choices": {
-      "A": "He would acknowledge the benefits of recordings while emphasizing the importance of how students use them.",
+      "A": "He would acknowledge the benefits of recordings while stressing how students use them.",
       "B": "He would argue that recorded lectures should completely replace classroom instruction.",
       "C": "He would suggest that recordings are useful only when students cannot attend classroom lectures.",
       "D": "He would reject the claim that students can learn by reviewing recorded material."
@@ -718,7 +718,7 @@
       "A": "Sea stars can regrow a lost arm within a few days.",
       "B": "Sea stars are unable to produce eggs until a lost arm has fully regrown.",
       "C": "Sea stars lose their arms more often than most other marine animals do.",
-      "D": "Although sea stars can regrow lost arms, doing so comes at a real cost to the animal."
+      "D": "Although sea stars can regrow lost arms, regrowth is costly."
      },
      "answer": "D",
      "explanation": "Choice D is the best answer because the text says sea stars can regrow arms but that regrowth is slow and uses energy that could go toward growth or eggs, so losing an arm has a real cost. Choice C is incorrect because the text never compares how often sea stars and other animals lose arms. Choice B is incorrect because the text says regrowth uses energy that might otherwise go toward eggs, not that the animals cannot produce eggs at all. Choice A is incorrect because the text says regrowth takes many months or more."
@@ -736,7 +736,7 @@
       "A": "The introduction of personal clocks prevented communities from maintaining shared schedules.",
       "B": "Public clocks were originally developed to replace inaccurate personal clocks.",
       "C": "Merchants were generally more skilled at estimating time than other residents.",
-      "D": "Public clocks helped communities coordinate activities by providing a shared reference for time."
+      "D": "Public clocks helped communities coordinate by giving everyone a shared time reference."
      },
      "answer": "D",
      "explanation": "Choice D is the best answer because the text explains that public clocks gave everyone a shared time, which helped merchants, workers, and travelers coordinate and reduced disagreements. Choice B is incorrect because the text says public clocks came before cheap personal clocks, not that they replaced inaccurate ones. Choice C is incorrect because the text does not compare how well different groups estimated time. Choice A is incorrect because the text never says personal clocks prevented shared schedules."
@@ -769,10 +769,10 @@
      "passage": "Food scientist Naomi Pierce hypothesizes that descriptions on packaging can influence consumers' perceptions of flavor. Specifically, she predicts that people will rate a beverage described as being made with premium ingredients more favorably than an identical beverage presented without such a description.",
      "prompt": "Which finding, if true, would most directly support Pierce's hypothesis?",
      "choices": {
-      "A": "Participants randomly assigned to receive a beverage labeled “premium” rate it more favorably than participants who receive the same beverage with a neutral label.",
+      "A": "Participants randomly given a beverage labeled “premium” rate it higher than those given the same beverage with a neutral label.",
       "B": "Participants correctly identify several ingredients in beverages that they consume regularly.",
       "C": "Consumers who regularly purchase premium beverages tend to spend more money on groceries.",
-      "D": "A beverage made with expensive ingredients receives higher ratings than a beverage made with inexpensive ingredients."
+      "D": "A beverage made with expensive ingredients receives higher ratings in a blind taste test than a beverage made with inexpensive ingredients."
      },
      "answer": "A",
      "explanation": "Choice A is the best answer because it compares the same beverage with two different labels, and people randomly given the \"premium\" label rated it higher; that isolates the effect of the description, as Pierce predicts. Choice C is incorrect because spending on groceries says nothing about how labels affect taste ratings. Choice D is incorrect because the beverages contain different ingredients, so the higher rating could come from the ingredients rather than the description. Choice B is incorrect because identifying ingredients does not show a description changing how a drink is rated."
@@ -819,8 +819,8 @@
      "choices": {
       "A": "The West branch was open for the fewest days and lent the fewest packets.",
       "B": "The North and West branches each lent 9 packets per day open.",
-      "C": "The East branch lent 150 packets, which was more than the 132 packets lent by the South branch.",
-      "D": "The North branch lent the most packets in total, 180, while the South branch lent the most per day open, 11 packets."
+      "C": "The East branch lent 150 packets, which was more than the 132 packets lent by the South branch over its 12 days open.",
+      "D": "The North branch lent the most packets, 180, but the South branch lent the most per day open, 11."
      },
      "answer": "D",
      "explanation": "Choice D is the best answer because it shows both parts of the claim: North lent the most packets in total (180), while South lent the most per day open (132 ÷ 12 = 11, compared with 9 for North, 10 for East, and 9 for West). Choice C is incorrect because comparing East's and South's totals says nothing about which branch lent the most per day. Choice B is incorrect because it gives two equal rates and does not identify the branch with the highest rate. Choice A is incorrect because it describes the branch that lent the least, which does not address the claim."
@@ -866,8 +866,8 @@
      },
      "choices": {
       "A": "Students J and K solved the same number of puzzles before training.",
-      "B": "Student K solved five more puzzles after training than before training, which was the greatest improvement among the students.",
-      "C": "Student K achieved the highest final score, solving 18 puzzles, whereas Student J showed the greatest improvement, solving seven more puzzles than before training.",
+      "B": "Student K solved five more puzzles after training than before training, which was the greatest improvement among the four students.",
+      "C": "Student K achieved the highest final score, 18, whereas Student J improved the most, solving seven more puzzles than before.",
       "D": "Student L solved 12 puzzles after training, and Student M solved 14 puzzles after training."
      },
      "answer": "C",
@@ -883,10 +883,10 @@
      "passage": "Biologists tracked a herd of caribou for three years. Each spring, the herd traveled north to its calving grounds, and each late summer it left them to head south. In the third year, deep late-season snow slowed the spring journey, and the herd reached the calving grounds about two weeks later than in the two earlier years. Even so, the herd left the calving grounds on nearly the same date as in those years. This suggests that ______",
      "prompt": "Which choice most logically completes the text?",
      "choices": {
-      "A": "the herd spends more time at its calving grounds in years with heavy snow.",
-      "B": "the herd's departure from its calving grounds may not depend on how long it has spent there.",
+      "A": "the herd spends more time at its calving grounds in years with heavy late-season snow.",
+      "B": "the herd's departure may not depend on its time at the calving grounds.",
       "C": "the herd will reach its calving grounds late every year from now on.",
-      "D": "deep snow caused the herd to leave its calving grounds earlier than usual."
+      "D": "deep snow caused the herd to leave its calving grounds earlier than in the previous two years."
      },
      "answer": "B",
      "explanation": "Choice B is the best answer because the herd arrived about two weeks late yet left on nearly the usual date, spending less time there than before; this suggests the departure date is not set by how long the herd has stayed. Choice C is incorrect because the late arrival came from one year's unusual snow, so nothing suggests it will happen every year. Choice D is incorrect because the herd left on nearly the usual date, not earlier. Choice A is incorrect because in the snowy year the herd arrived late and left on time, so it spent less time at the calving grounds, not more."
@@ -1081,10 +1081,10 @@
      "passage": "While researching recreational facilities, a student has taken the following notes:\n• Riverside Swimming Center opened in 2012.\n• Its pool is 50 meters long, and it hosts regional competitions.\n• Meadow Recreation Center opened in 2018.\n• Its pool is 25 meters long.\n• Both facilities offer swimming lessons throughout the year.",
      "prompt": "The student wants to emphasize a similarity between the two facilities. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
      "choices": {
-      "A": "Meadow Recreation Center opened in 2018, six years after Riverside Swimming Center.",
-      "B": "Both Riverside Swimming Center, which opened in 2012, and Meadow Recreation Center, which opened in 2018, offer swimming lessons throughout the year.",
+      "A": "Meadow Recreation Center opened in 2018, six years after Riverside Swimming Center opened in 2012.",
+      "B": "Both Riverside Swimming Center and Meadow Recreation Center offer swimming lessons throughout the year.",
       "C": "At 50 meters long, the pool at Riverside Swimming Center is twice as long as the pool at Meadow Recreation Center.",
-      "D": "Riverside Swimming Center, unlike Meadow Recreation Center, hosts regional competitions."
+      "D": "Riverside Swimming Center, unlike Meadow Recreation Center, has a 50-meter pool and hosts regional competitions."
      },
      "answer": "B",
      "explanation": "Choice B is the best answer because it presents something the two facilities share: both offer swimming lessons throughout the year. Choice C is incorrect because it emphasizes a difference in pool length. Choice D is incorrect because it emphasizes a difference, using the word \"unlike.\" Choice A is incorrect because it emphasizes a difference in opening dates."
@@ -1197,8 +1197,8 @@
      "passage": "The following text is from an original work of fiction.\n\nWhen Elian returned to the village, he found the square considerably smaller than he remembered. The bakery still occupied the eastern corner, the fountain stood where it always had, and the cobblestones retained their familiar irregularity. Yet the distances between these things seemed to have contracted. As a child, crossing the square had felt like undertaking a modest expedition. Now he could traverse it before the clock above the municipal office finished striking the hour.",
      "prompt": "Which choice best describes the function of the second sentence of the fictional passage in the text as a whole?",
      "choices": {
-      "A": "It establishes continuity in the physical setting, suggesting that Elian's changed perception accounts for his unfamiliar experience.",
-      "B": "It establishes that several buildings have been reconstructed since Elian's childhood.",
+      "A": "It establishes that the setting is unchanged, implying that Elian's perception is what has changed.",
+      "B": "It establishes that several buildings around the square have been reconstructed since Elian's childhood.",
       "C": "It introduces the physical obstacles that made crossing the square difficult during Elian's childhood.",
       "D": "It suggests that Elian remembers particular objects more accurately than their locations."
      },
@@ -1216,7 +1216,7 @@
      "prompt": "Which choice best describes the overall structure of the text?",
      "choices": {
       "A": "It describes a conventional research practice, traces its development through a historical change, and argues that the practice no longer yields useful evidence.",
-      "B": "It introduces an inference drawn from historical evidence, identifies a potential source of distortion, and explains how that complication should qualify the inference.",
+      "B": "It presents an inference drawn from historical evidence, identifies a potential distortion, and explains why the inference must be qualified.",
       "C": "It describes an apparent methodological limitation before demonstrating that the limitation can itself serve as a reliable measure of ecological change.",
       "D": "It presents competing explanations for a biological change and identifies historical evidence that establishes one explanation as more likely."
      },
@@ -1233,7 +1233,7 @@
      "passage": "Text 1\nTranslations of poetry are often evaluated according to how successfully they preserve the semantic content of the original work. Critic Soren Hall argues that this criterion is inadequate because a poem's meaning emerges partly from the reader's experience of its rhythms, ambiguities, and repetitions. A translation that reproduces literal meanings while eliminating such effects may preserve less of the poem than a less literal translation does.\n\nText 2\nTranslator Mira Desai cautions against treating a translation's ability to produce effects resembling those of the original as evidence of fidelity. Readers from different linguistic traditions may attach radically different significance to formally similar devices. Reproducing a poem's structure can thus generate an experience quite unlike that produced by the original.",
      "prompt": "Based on the texts, how would Desai most likely respond to Hall's argument?",
      "choices": {
-      "A": "She would accept the importance of readers' experiences but question whether reproducing poetic devices necessarily preserves those experiences across languages.",
+      "A": "She would grant that readers' experiences matter but doubt that reproducing poetic devices necessarily preserves them across languages.",
       "B": "She would argue that Hall underestimates the extent to which literal translations reproduce the original poem's formal structure.",
       "C": "She would agree that preserving poetic effects is preferable to preserving semantic content and contend that equivalent structures reliably accomplish that goal.",
       "D": "She would suggest that the cultural variability of readers' responses makes semantic content the only defensible criterion for evaluating translations."
@@ -1254,7 +1254,7 @@
       "A": "Text 2 disputes the claim that simplifying a model can make its underlying mathematical relationships easier to identify.",
       "B": "Text 2 argues that a simplified model is scientifically valuable only if it accurately predicts every observable feature of a system.",
       "C": "Text 2 contends that adding complexity to a model necessarily makes the mechanisms operating within a system more apparent.",
-      "D": "Text 2 suggests that the explanatory benefit of simplification depends partly on whether excluded factors participate in consequential interactions."
+      "D": "Text 2 suggests that simplification's explanatory benefit depends partly on whether excluded factors interact in consequential ways."
      },
      "answer": "D",
      "explanation": "Choice D is the best answer because Darzi argues that small factors left out of a model can interact to change a system's behavior, so simplifying helps only if the excluded factors do not take part in important interactions. Choice A is incorrect because Darzi does not deny that simplifying can make relationships clearer; she questions when that clarity is real. Choice B is incorrect because Darzi never says a model must predict every feature of a system. Choice C is incorrect because Darzi does not claim that adding complexity always makes mechanisms clearer."
@@ -1287,7 +1287,7 @@
      "passage": "The standardization of spelling is sometimes described as a process through which written language becomes increasingly uniform. Historian of language Beatriz Lorne argues that such accounts obscure an important distinction between the availability of standardized forms and their adoption. In the correspondence she examines, merchants who routinely employed standardized spellings in commercial documents frequently used nonstandard forms in private letters. Moreover, individual writers sometimes alternated between forms within the same letter in ways that corresponded to changes in the subject matter. Standardization, Lorne suggests, expanded the range of socially meaningful choices available to writers before it substantially reduced the range of spellings they actually employed.",
      "prompt": "Which choice best states the main idea of the text?",
      "choices": {
-      "A": "The emergence of standardized spelling initially enabled context-sensitive distinctions in written communication rather than simply eliminating variation.",
+      "A": "Standardized spelling initially enabled context-sensitive distinctions in writing rather than simply eliminating variation.",
       "B": "The adoption of standardized spelling proceeded more rapidly among merchants than among writers engaged exclusively in private correspondence.",
       "C": "The persistence of nonstandard spellings suggests that writers were frequently unaware that standardized alternatives existed.",
       "D": "The development of standardized commercial writing ultimately prevented writers from using spelling to communicate differences in social context."
@@ -1326,7 +1326,7 @@
       "A": "Participants who completed six retrieval exercises remembered more information than participants who reread the material on two occasions.",
       "B": "Participants who performed retrieval exercises with corrective feedback remembered more than participants who performed the same exercises without feedback.",
       "C": "Participants who considered the material personally interesting performed better on both retrieval exercises and subsequent memory tests than participants who considered it uninteresting.",
-      "D": "Among participants given the same number and duration of exposures, those required to retrieve the material before seeing it again retained more information than those who encountered it without attempting retrieval."
+      "D": "Among participants given the same number and duration of exposures, those who retrieved the material before seeing it again retained more than those who did not attempt retrieval."
      },
      "answer": "D",
      "explanation": "Choice D is the best answer because it keeps the number and length of exposures the same and changes only whether students tried to retrieve the material, so the better memory must come from retrieval itself, as Corbett proposes. Choice A is incorrect because the retrieval group had more sessions (six versus two), so extra exposure could explain the result, which fits the competing explanation. Choice C is incorrect because it concerns students' interest in the material, not retrieval. Choice B is incorrect because it compares retrieval with and without feedback, not retrieval with rereading."
@@ -1374,7 +1374,7 @@
       "A": "The treated building in pair P reached 29°C, which was 2°C warmer than the treated building in pair R.",
       "B": "The untreated building in pair Q reached 38°C, the highest untreated temperature, whereas the treated building in pair S reached 33°C.",
       "C": "Pair S exhibited a temperature difference of 3°C, whereas pair R exhibited the greatest temperature difference, at 4°C.",
-      "D": "The treated building in pair R reached 27°C, the lowest treated temperature, whereas pair Q exhibited the largest difference between untreated and treated buildings, at 6°C."
+      "D": "The treated building in pair R reached 27°C, the lowest treated temperature, but pair Q showed the largest difference, 6°C."
      },
      "answer": "D",
      "explanation": "Choice D is the best answer because it identifies the treated building with the lowest temperature (pair R, 27°C) and shows that a different pair, Q, had the largest difference (38 − 32 = 6°C). Choice B is incorrect because it compares an untreated and a treated temperature from different pairs and shows neither part of the observation. Choice A is incorrect because it compares only two treated temperatures and says nothing about the largest difference. Choice C is incorrect because pair R's difference of 4°C is not the greatest; pair Q's 6°C is."
@@ -1419,10 +1419,10 @@
       ]
      },
      "choices": {
-      "A": "The hypothesis is supported across the first three concentrations but not across the final increase, when the absolute difference remains unchanged and the percentage reduction decreases.",
+      "A": "The hypothesis holds through the third concentration but not the last, when the absolute difference stays at 9 mg and the percentage reduction falls.",
       "B": "The hypothesis is fully supported because Coating Y produces less metal loss than Coating X at every concentration tested.",
       "C": "The hypothesis is fully supported because the absolute difference increases from 3 mg at the lowest concentration to 9 mg at the highest concentration.",
-      "D": "The hypothesis is contradicted at every concentration increase because metal loss under Coating Y rises as concentration increases."
+      "D": "The hypothesis is contradicted at every concentration increase because metal loss under Coating Y rises from 9 mg to 21 mg as concentration increases."
      },
      "answer": "A",
      "explanation": "Choice A is the best answer because Coating Y's percentage reduction relative to Coating X is 3/12 = 25%, then 6/18 ≈ 33%, then 9/24 = 37.5%, then 9/30 = 30%; it rises through the first three concentrations but falls at the last, when the absolute difference stays at 9 mg. Choice C is incorrect because the hypothesis is about the percentage reduction, which falls at the highest concentration. Choice B is incorrect because Y doing better at every concentration does not show that its percentage advantage grows. Choice D is incorrect because Y's own metal loss rising does not determine its advantage relative to X."
@@ -1638,10 +1638,10 @@
       "A": "Falk's bacteria-based coloring process is ready to replace conventional dyeing because it reduces water consumption and eliminates every technical limitation associated with chemical colorants.",
       "B": "Falk developed a fabric-coloring process that uses bacteria, but producing consistent colors across large pieces of fabric remains challenging.",
       "C": "Conventional dyeing frequently requires heated water, whereas Falk's bacteria-based process produces more uniform colors while requiring considerably less water.",
-      "D": "Although producing uniform colors on large pieces of fabric remains challenging, Falk's bacteria-based process operates without heating the water and uses 35% less water than the conventional method tested."
+      "D": "Although producing uniform colors on large pieces of fabric remains challenging, Falk's bacteria-based process works at room temperature and uses 35% less water."
      },
      "answer": "D",
-     "explanation": "Choice D is the best answer because it names two environmental advantages (no heated water and 35% less water) and keeps the note that uniform color is still a challenge, so the process is not presented as ready for industry. Choice A is incorrect because it claims the process is ready and has no technical limits, which the notes contradict. Choice B is incorrect because it gives no environmental advantages. Choice C is incorrect because the notes say uniform color is a challenge, not an advantage."
+     "explanation": "Choice D is the best answer because it names two environmental advantages (operating at room temperature and using 35% less water) and keeps the note that uniform color is still a challenge, so the process is not presented as ready for industry. Choice A is incorrect because it claims the process is ready and has no technical limits, which the notes contradict. Choice B is incorrect because it gives no environmental advantages. Choice C is incorrect because the notes say uniform color is a challenge, not an advantage."
     },
     {
      "id": "rw2h-27",

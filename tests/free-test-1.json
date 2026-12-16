@@ -92,9 +92,9 @@
      "prompt": "Which choice best describes the overall structure of the text?",
      "choices": {
       "A": "It describes a research method, identifies a flaw in that method, and then proposes an alternative approach.",
-      "B": "It presents a long-held assumption, describes a discovery that contradicted it, and explains the discovery’s broader significance.",
+      "B": "It presents a long-held assumption, describes a discovery that contradicted it, and explains the discovery’s significance.",
       "C": "It compares two deep-sea ecosystems and then argues that one is more productive than the other.",
-      "D": "It recounts a disagreement between two groups of scientists and then explains how the disagreement was resolved."
+      "D": "It recounts a disagreement between two groups of marine scientists and then explains how new evidence resolved the disagreement."
      },
      "answer": "B",
      "explanation": "Choice B is the best answer because the text begins with the assumption that the deep seafloor supported little life, then describes the 1977 discovery of dense vent communities that contradicted this assumption, and ends by explaining that the discovery changed how biologists think about where ecosystems can arise. Choice A is incorrect because the text doesn’t identify a flaw in a research method. Choice C is incorrect because the text describes only one kind of ecosystem and doesn’t argue that one ecosystem is more productive than another. Choice D is incorrect because the text doesn’t describe a disagreement between two groups of scientists; it describes a general assumption that a discovery overturned."
@@ -111,7 +111,7 @@
      "choices": {
       "A": "It explains why the kitchen seems smaller to Mara than it did when she was a child.",
       "B": "It suggests that Mara has already decided to sell the farmhouse and its contents.",
-      "C": "It conveys Mara’s uncertainty about her feelings toward her old home, in contrast to the unchanged objects around her.",
+      "C": "It conveys Mara’s uncertainty about her feelings toward her old home.",
       "D": "It introduces a conflict between Mara and a family member who still lives in the farmhouse."
      },
      "answer": "C",
@@ -127,9 +127,9 @@
      "passage": "Text 1\nSediment cores taken from lakes on Mexico’s Yucatán Peninsula record a series of severe droughts between roughly 800 and 1000 CE, the same period in which many Classic Maya cities in the southern lowlands were abandoned. To some researchers, the timing is decisive: prolonged drought, they argue, would have devastated the maize harvests on which these cities depended, making large urban populations impossible to sustain.\n\nText 2\nDrought undoubtedly strained Maya society, but attributing the abandonment of the southern cities to climate alone overlooks the evidence of escalating warfare and political instability that preceded it in many places. Moreover, some cities in the drier northern lowlands, such as Chichén Itzá, flourished during this same period. Climate, in this view, was one pressure among many, and its effects depended on how each city’s institutions responded.",
      "prompt": "Based on the texts, how would the author of Text 2 most likely respond to the researchers’ argument in Text 1?",
      "choices": {
-      "A": "By agreeing that the droughts occurred but questioning whether drought alone can explain why the southern cities were abandoned",
-      "B": "By arguing that sediment cores cannot provide reliable evidence about the climate of the past",
-      "C": "By claiming that warfare, rather than drought, was responsible for the decline in maize harvests",
+      "A": "By accepting that the droughts occurred but doubting that drought alone explains the abandonment of the southern cities",
+      "B": "By arguing that sediment cores from Yucatán lakes cannot provide reliable evidence about the region’s past climate",
+      "C": "By claiming that warfare, rather than drought, was responsible for the decline in the maize harvests the cities depended on",
       "D": "By suggesting that the droughts were more severe in the northern lowlands than in the southern lowlands"
      },
      "answer": "A",
@@ -145,10 +145,10 @@
      "passage": "On hot summer afternoons, densely built city neighborhoods can be several degrees warmer than nearby rural areas. Dark surfaces such as asphalt and roofing absorb sunlight during the day and release the stored heat slowly, and the scarcity of trees reduces both shade and the cooling effect of water evaporating from leaves. In response, some cities have begun planting trees and installing reflective roofs to lower neighborhood temperatures.",
      "prompt": "Which choice best states the main idea of the text?",
      "choices": {
-      "A": "Cities are often warmer than surrounding rural areas because of their surfaces and lack of trees, a problem some cities are trying to address.",
-      "B": "Reflective roofs are more effective than trees at lowering temperatures in city neighborhoods.",
+      "A": "Dark surfaces and scarce trees can make cities warmer than rural areas, a problem some cities are working to address.",
+      "B": "Reflective roofs are more effective than trees at lowering temperatures in densely built city neighborhoods on hot afternoons.",
       "C": "Rural areas are cooler than cities mainly because they receive less sunlight.",
-      "D": "Planting trees is the most effective way for cities to lower temperatures in their neighborhoods."
+      "D": "Planting trees is the most effective way for cities to lower temperatures, since trees provide both shade and evaporative cooling."
      },
      "answer": "A",
      "explanation": "Choice A is the best answer because the text explains that city neighborhoods can be warmer than rural areas, identifies dark surfaces and a lack of trees as causes, and notes that some cities are responding by planting trees and installing reflective roofs. Choice B is incorrect because the text mentions both solutions without comparing their effectiveness. Choice C is incorrect because the text attributes the temperature difference to surfaces and vegetation, not to differences in sunlight. Choice D is incorrect because, although the text mentions planting trees as one response, it doesn’t claim that this is the most effective way to lower temperatures, and this detail isn’t the text’s main focus."
@@ -164,7 +164,7 @@
      "prompt": "Which choice best states the main idea of the text?",
      "choices": {
       "A": "Teodoro is frustrated that his customers no longer value clocks made by hand.",
-      "B": "Teodoro views his repair work as part of a long tradition of caring for objects across generations.",
+      "B": "Teodoro sees his work as part of a long tradition of caring for objects.",
       "C": "Teodoro believes that new clocks are more poorly made than old clocks.",
       "D": "Teodoro values the marks left by earlier repairers more than he values the clocks themselves."
      },
@@ -181,9 +181,9 @@
      "passage": "Researchers studying American crows on a university campus wore a distinctive rubber mask while briefly trapping and banding several birds, which were then released unharmed. The researchers hypothesized that crows can learn to associate a particular human face with danger and that this association can spread to crows that never experienced the threat directly.",
      "prompt": "Which finding, if true, would most directly support the researchers’ hypothesis?",
      "choices": {
-      "A": "Crows that had been trapped avoided the area where the trapping took place for several weeks afterward.",
+      "A": "Crows that had been trapped avoided the area where the trapping took place for several weeks afterward, even when no researchers were present.",
       "B": "Crows on the campus were more likely to approach people carrying food than people with empty hands.",
-      "C": "Crows that had never been trapped scolded and mobbed people wearing the mask but not people wearing a different, neutral mask.",
+      "C": "Crows that had never been trapped scolded people wearing the mask but not people wearing a different, neutral mask.",
       "D": "Crows on the campus produced a wider variety of calls than crows living in nearby rural areas."
      },
      "answer": "C",
@@ -247,7 +247,7 @@
      "passage": "A city transportation department counted cyclists on four streets before and after adding protected bike lanes. A student analyzing the department’s data notes that although the number of cyclists rose on all four streets, the effect of the lanes was far from uniform: ______",
      "prompt": "Which choice most effectively uses data from the table to complete the statement?",
      "choices": {
-      "A": "Mill Road, which had the most cyclists before the lanes were added, saw an increase of only 10 cyclists, while Elm Avenue saw an increase of 270.",
+      "A": "Mill Road gained only 10 cyclists, while Elm Avenue gained 270.",
       "B": "Pine Street saw a larger increase in cyclists than any of the other three streets.",
       "C": "the number of cyclists at least doubled on every street after the lanes were added.",
       "D": "Harbor Street had more cyclists after the lanes were added than Elm Avenue had before the lanes were added."
@@ -323,10 +323,10 @@
      "passage": "Most stars in the Milky Way are red dwarfs, which are smaller, cooler, and dimmer than the Sun. Because a red dwarf gives off relatively little energy, a planet would have to orbit very close to one to be warm enough for liquid water to exist on its surface. Red dwarfs, however, are prone to frequent, powerful flares that can strip away the atmospheres of planets near them. Thus, the orbital distance that would give a planet around a red dwarf a suitable surface temperature ______",
      "prompt": "Which choice most logically completes the text?",
      "choices": {
-      "A": "is greater than the distance between Earth and the Sun.",
+      "A": "is greater than the distance between Earth and the Sun, since red dwarfs are cooler than the Sun.",
       "B": "makes it likely that such a planet would be larger than Earth.",
       "C": "prevents astronomers from detecting such a planet with telescopes.",
-      "D": "would also expose the planet to flares that could make it difficult for the planet to keep its atmosphere."
+      "D": "would also expose the planet to flares that could strip away its atmosphere."
      },
      "answer": "D",
      "explanation": "Choice D is the best answer because the text explains that a planet must orbit very close to a red dwarf to be warm enough for liquid water, and that flares can strip the atmospheres of planets near red dwarfs. It follows that the same close orbit that gives a suitable temperature would expose the planet to those damaging flares. Choice A is incorrect because the text indicates that a planet would need to orbit “very close” to a dim red dwarf, which suggests a smaller distance, not a greater one. Choice B is incorrect because the text says nothing about the size of planets. Choice C is incorrect because the text doesn’t discuss how astronomers detect planets."
@@ -673,9 +673,9 @@
      "prompt": "Which choice best describes the overall structure of the text?",
      "choices": {
       "A": "The speaker contrasts the river’s behavior in the morning with its behavior at night.",
-      "B": "The speaker recalls a childhood memory and then explains why that memory remains painful.",
+      "B": "The speaker recalls a childhood memory of the river and then explains why that memory remains painful.",
       "C": "The speaker describes a landscape and then questions whether the landscape is real.",
-      "D": "The speaker describes what seems to be a failed struggle and then reinterprets it as a slow but successful process."
+      "D": "The speaker describes an apparently failed struggle and then reinterprets it as a slow success."
      },
      "answer": "D",
      "explanation": "Choice D is the best answer because the first three lines describe the river as if it were arguing with stones that won’t move, which suggests a struggle the river is failing to win. The final lines then reinterpret this: “the river was not losing,” since each stone it touched had been worn “a little rounder.” Choice A is incorrect because the poem moves from morning to noon, not to night. Choice B is incorrect because the poem doesn’t present a childhood memory or describe pain. Choice C is incorrect because the speaker never questions whether the landscape is real."
@@ -690,10 +690,10 @@
      "passage": "Text 1\nIn an influential 2008 study, adults who practiced a demanding memory game for several weeks scored higher afterward on tests of reasoning than did a comparison group that received no training. Companies soon began selling “brain-training” games, and their supporters argue that such studies show that practicing these games makes people better at thinking in general, not just at the games themselves.\n\nText 2\nLarger studies conducted since 2008 have found a consistent pattern: people who practice a memory game get much better at that game and at tasks closely resembling it, but they rarely improve on tasks that differ from it. Moreover, in several early studies the comparison group did nothing at all, so participants who were trained knew they were receiving something meant to help them—an expectation that may itself have raised their scores.",
      "prompt": "Based on the texts, how would the author of Text 2 most likely characterize the evidence that supporters in Text 1 cite?",
      "choices": {
-      "A": "As showing that practicing a memory game improves performance on that game but on no other task at all",
+      "A": "As showing that practicing a memory game improves performance on that game but on no other task at all, not even closely similar ones",
       "B": "As more reliable than the evidence from the larger studies conducted since 2008",
-      "C": "As insufficient to establish general improvement, both because gains seldom extend beyond tasks similar to the game and because a comparison group that did nothing may have exaggerated the benefits",
-      "D": "As convincing enough to justify the claims companies make, though in need of confirmation from larger studies"
+      "C": "As insufficient to show general improvement, since gains seldom extend beyond similar tasks and an inactive comparison group may have inflated the benefits",
+      "D": "As convincing enough to justify the claims companies make about thinking in general, though in need of confirmation from the larger studies conducted since 2008"
      },
      "answer": "C",
      "explanation": "Choice C is the best answer because Text 2 makes two points that undercut the supporters’ claim of general improvement: trained people “rarely improve on tasks that differ from” the game, and early studies used comparison groups that did nothing, so participants’ expectations may have raised their scores. Choice A is incorrect because Text 2 says people improve on the game “and at tasks closely resembling it,” so it doesn’t claim there is no improvement on any other task. Choice B is incorrect because Text 2 presents the larger studies as the stronger evidence. Choice D is incorrect because Text 2 doesn’t regard the evidence as convincing support for the supporters’ claim."
@@ -708,7 +708,7 @@
      "passage": "Although few land animals produce their own light, bioluminescence is remarkably common in the ocean. Analyzing years of video recorded by remotely operated vehicles off the coast of California, researchers found that roughly three-quarters of the animals observed were capable of producing light, from tiny crustaceans to fish and jellies. In the deep sea, where sunlight doesn’t reach, light production may help animals attract mates, lure prey, or startle predators.",
      "prompt": "Which choice best states the main idea of the text?",
      "choices": {
-      "A": "Bioluminescence is widespread among ocean animals and may serve a variety of purposes.",
+      "A": "Many ocean animals produce light, which may serve several purposes.",
       "B": "Remotely operated vehicles are the most effective tool for studying deep-sea animals.",
       "C": "Deep-sea animals produce light mainly to attract mates in the absence of sunlight.",
       "D": "Most land animals that produce light live near the coast of California."
@@ -729,7 +729,7 @@
       "A": "Priya is frustrated that Mr. Okafor criticizes the way she measures ingredients.",
       "B": "Mr. Okafor shows Priya a faster way to measure flour so that she can work more efficiently.",
       "C": "Priya worries that she has ruined a batch of dough on her first morning at work.",
-      "D": "After Mr. Okafor’s guidance, Priya begins to rely on her own observations rather than only on written instructions."
+      "D": "Mr. Okafor’s guidance leads Priya to trust what she observes, not just the recipe card."
      },
      "answer": "D",
      "explanation": "Choice D is the best answer because the text shows Priya first following measurements exactly out of fear, then, after Mr. Okafor suggests that she must “look at the road” as well as follow the “map,” adding flour because of what she observes in the dough rather than because the card told her to. Choice A is incorrect because Mr. Okafor doesn’t criticize Priya, and she doesn’t appear frustrated. Choice B is incorrect because, although Mr. Okafor does level the flour quickly, the point of his lesson is that Priya should pay attention to the dough, not simply that she should work faster. Choice C is incorrect because, although Priya is afraid of ruining a batch, the text doesn’t suggest that she has done so, and this fear isn’t the text’s main focus."
@@ -745,12 +745,12 @@
      "prompt": "Which finding, if true, would most directly support the biologists’ hypothesis?",
      "choices": {
       "A": "Corals living in deeper water were more likely to survive a heat wave than corals living in shallow water.",
-      "B": "During a heat wave, corals that hosted the heat-tolerant algae beforehand were more likely to survive than corals of the same species that hosted other types of algae.",
-      "C": "In laboratory tests at normal ocean temperatures, the heat-tolerant algae grew more slowly than other types of algae.",
+      "B": "During a heat wave, corals hosting the heat-tolerant algae survived at higher rates than same-species corals hosting other algae.",
+      "C": "In laboratory tests at normal ocean temperatures, the heat-tolerant algae grew more slowly and supplied less food than other types of algae.",
       "D": "Some corals that bleached during a heat wave later regained algae from the surrounding water."
      },
      "answer": "B",
-     "explanation": "Choice B is the best answer because it directly compares the survival of corals hosting the heat-tolerant algae with that of similar corals hosting other algae during a heat wave. If the corals with heat-tolerant algae survived at higher rates, that would support the hypothesis. Comparing corals of the same species also rules out species differences as an explanation. Choice A is incorrect because it concerns water depth, not the type of algae corals host. Choice C is incorrect because it describes algae growth at normal temperatures, not coral survival during a heat wave. Choice D is incorrect because it describes recovery after bleaching, not whether the type of algae affects survival."
+     "explanation": "Choice B is the best answer because it directly compares the survival of corals hosting the heat-tolerant algae with that of similar corals hosting other algae during a heat wave. If the corals with heat-tolerant algae survived at higher rates, that would support the hypothesis. Comparing corals of the same species also rules out species differences as an explanation. Choice A is incorrect because it concerns water depth, not the type of algae corals host. Choice C is incorrect because it describes how the algae grow and supply food at normal temperatures, not coral survival during a heat wave. Choice D is incorrect because it describes recovery after bleaching, not whether the type of algae affects survival."
     },
     {
      "id": "rw2-11",
@@ -807,7 +807,7 @@
      "choices": {
       "A": "though car travel remained more popular than air travel.",
       "B": "while the share of travelers going by air increased slightly.",
-      "C": "rising from 8% of travelers to 54%, while the share traveling by air fell from 62% to 24%.",
+      "C": "rising from 8% to 54% as air travel dropped to 24%.",
       "D": "with the shares of travelers going by air and by car each falling by the same amount."
      },
      "answer": "C",
@@ -853,10 +853,10 @@
      "passage": "Hedgerows, strips of shrubs and small trees planted between fields, can provide shelter for ground beetles that eat crop pests. An agricultural ecologist counted ground beetles in small and large fields, some bordered by hedgerows and some not. The ecologist concluded that hedgerows increase beetle numbers mainly in large fields, where the beetles have little other habitat nearby, and much less in small fields, where field edges already offer some shelter.",
      "prompt": "Which choice best describes data from the table that support the ecologist’s conclusion?",
      "choices": {
-      "A": "In large fields, traps caught more than twice as many beetles where hedgerows were present as where they were absent, whereas in small fields the difference was only 4 beetles per trap.",
+      "A": "Large fields had more than twice as many beetles per trap with hedgerows as without, while small fields differed by only 4.",
       "B": "Small fields bordered by hedgerows had more beetles per trap than any other type of field did.",
-      "C": "Large fields without hedgerows had fewer beetles per trap than any other type of field did.",
-      "D": "Small fields had more beetles per trap than large fields did, whether or not hedgerows were present."
+      "C": "Large fields without hedgerows averaged 11 beetles per trap, fewer than any other type of field did.",
+      "D": "Small fields had more beetles per trap than large fields did whether or not hedgerows were present, with 34 and 30 versus 29 and 11."
      },
      "answer": "A",
      "explanation": "Choice A is the best answer because it compares fields with and without hedgerows within each field size, showing a large difference in large fields (29 versus 11) and a small one in small fields (34 versus 30), which is exactly the pattern the conclusion describes. Choice B is incorrect because it identifies the highest count without comparing fields with and without hedgerows of the same size. Choice C is incorrect because the low count in large fields without hedgerows doesn’t, on its own, show how much hedgerows matter in large fields compared with small ones. Choice D is incorrect because it compares field sizes, not the effect of hedgerows."
@@ -872,7 +872,7 @@
      "prompt": "Which choice most logically completes the text?",
      "choices": {
       "A": "understate how much the toll reduced the number of trips made on the tolled bridge.",
-      "B": "overstate how much the toll reduced the total amount of driving between the neighborhoods.",
+      "B": "overstate how much the toll reduced total driving between the neighborhoods.",
       "C": "show that traffic on the tolled bridge increased after the toll was added.",
       "D": "accurately measure the toll’s effect on total driving between the neighborhoods."
      },
