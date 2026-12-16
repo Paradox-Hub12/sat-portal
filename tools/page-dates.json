@@ -136,16 +136,112 @@
   "h": "d781c12a1b59"
  },
  "/practice-tests/": {
-  "d": "2026-12-15",
-  "h": "d3315647326e"
+  "d": "2026-12-16",
+  "h": "ad8b91cd78f1"
  },
  "/practice-tests/adaptive/": {
-  "d": "2026-12-15",
-  "h": "97818242fdf8"
+  "d": "2026-12-16",
+  "h": "19947f81e97e"
+ },
+ "/practice-tests/adaptive/test-1/": {
+  "d": "2026-12-16",
+  "h": "c9b99948c611"
+ },
+ "/practice-tests/adaptive/test-10/": {
+  "d": "2026-12-16",
+  "h": "313292b55c16"
+ },
+ "/practice-tests/adaptive/test-11/": {
+  "d": "2026-12-16",
+  "h": "733052fa2ed5"
+ },
+ "/practice-tests/adaptive/test-12/": {
+  "d": "2026-12-16",
+  "h": "3a92834e5c2c"
+ },
+ "/practice-tests/adaptive/test-2/": {
+  "d": "2026-12-16",
+  "h": "a515a74ff46a"
+ },
+ "/practice-tests/adaptive/test-3/": {
+  "d": "2026-12-16",
+  "h": "3f7aded337e4"
+ },
+ "/practice-tests/adaptive/test-4/": {
+  "d": "2026-12-16",
+  "h": "86e2ae236986"
+ },
+ "/practice-tests/adaptive/test-5/": {
+  "d": "2026-12-16",
+  "h": "887badcb385b"
+ },
+ "/practice-tests/adaptive/test-6/": {
+  "d": "2026-12-16",
+  "h": "b49fa1382c67"
+ },
+ "/practice-tests/adaptive/test-7/": {
+  "d": "2026-12-16",
+  "h": "f0302a9d3d2c"
+ },
+ "/practice-tests/adaptive/test-8/": {
+  "d": "2026-12-16",
+  "h": "0a4d114cd8f3"
+ },
+ "/practice-tests/adaptive/test-9/": {
+  "d": "2026-12-16",
+  "h": "a9d43b03767f"
  },
  "/practice-tests/non-adaptive/": {
-  "d": "2026-12-15",
-  "h": "363d4325564c"
+  "d": "2026-12-16",
+  "h": "fa6e930043e3"
+ },
+ "/practice-tests/non-adaptive/test-1/": {
+  "d": "2026-12-16",
+  "h": "aee9c1687f2f"
+ },
+ "/practice-tests/non-adaptive/test-10/": {
+  "d": "2026-12-16",
+  "h": "d0727f8be2f5"
+ },
+ "/practice-tests/non-adaptive/test-11/": {
+  "d": "2026-12-16",
+  "h": "f38bfd5b09a7"
+ },
+ "/practice-tests/non-adaptive/test-12/": {
+  "d": "2026-12-16",
+  "h": "132b20e328c3"
+ },
+ "/practice-tests/non-adaptive/test-2/": {
+  "d": "2026-12-16",
+  "h": "86990d92a0f4"
+ },
+ "/practice-tests/non-adaptive/test-3/": {
+  "d": "2026-12-16",
+  "h": "756bdb0888b6"
+ },
+ "/practice-tests/non-adaptive/test-4/": {
+  "d": "2026-12-16",
+  "h": "fa761217f1b7"
+ },
+ "/practice-tests/non-adaptive/test-5/": {
+  "d": "2026-12-16",
+  "h": "bb537c16b144"
+ },
+ "/practice-tests/non-adaptive/test-6/": {
+  "d": "2026-12-16",
+  "h": "93eb5c496e1a"
+ },
+ "/practice-tests/non-adaptive/test-7/": {
+  "d": "2026-12-16",
+  "h": "f2fe2d0cd1a2"
+ },
+ "/practice-tests/non-adaptive/test-8/": {
+  "d": "2026-12-16",
+  "h": "d24d7dc05086"
+ },
+ "/practice-tests/non-adaptive/test-9/": {
+  "d": "2026-12-16",
+  "h": "d2479021e0c0"
  },
  "/practice-tests/results/": {
   "d": "2026-12-16",

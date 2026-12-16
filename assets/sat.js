@@ -1055,12 +1055,12 @@ function viewTestIntro(){
     return `<article class="tcard tmini ${t.mini?"c5":t.adaptive?"c4":"c1"} rise" style="--i:${i}" id="t-${t.id}">
       <svg class="scribble" aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">${DOODLE[(+n-1)%DOODLE.length]}</svg>
       ${statusTag(t.id)}
-      <h3><span class="hl">${t.mini?t.name:"Test "+n}</span><span class="sr"> (${t.mini?t.level:t.adaptive?"adaptive":"non-adaptive"})</span></h3>
+      <h3><span class="hl">${t.mini?t.name:`<a href="${testPage(t)}test-${n}/">Test ${n}</a>`}</span><span class="sr"> (${t.mini?t.level:t.adaptive?"adaptive":"non-adaptive"})</span></h3>
       ${t.mini?miniLevelTag(t.level):levelTag(t)}
       ${mine?`<p class="tprog">${tmodName(T.mi)}, question ${T.qi+1}</p>`:b?scoreStamp(b):""}
       <div class="tgo">${mine
         ? `<button class="btn pencil sm" data-resume="${t.id}">Resume</button><button class="btn ghost sm" data-restart="${t.id}">Start over</button>`
-        : `<button class="btn pencil sm" data-start="${t.id}" aria-label="${b?"Retake":"Start"} ${t.name}">${b?"Retake":"Start"}</button>`}</div>
+        : `<button class="btn pencil sm" data-start="${t.id}" aria-label="${b?"Retake":"Start"} ${t.name}">${b?"Retake":"Start"}</button>`}${t.mini?"":`<a class="tdet-link" href="${testPage(t)}test-${n}/" aria-label="What is in ${t.name}">What's on it</a>`}</div>
       <div class="confirm" data-ask="${t.id}" hidden><p>${mine?"Start over? Your answers in the test you started will be cleared.":inProgress?`You have ${tname(T.tid)} in progress. Starting this test will clear it.`:""}</p><div class="row"><button class="btn sm" data-yes="${t.id}">${mine?"Yes, start over":"Yes, start"}</button><button class="btn ghost sm" data-no="${t.id}">${mine?"Keep my progress":"Cancel"}</button></div></div>
     </article>`; };
   const avail=n=>`<b>${n} available</b>`;
@@ -1654,6 +1654,7 @@ function route(){
   else if(pg==="404") view404();
   else if(pg==="chapters") viewChapters();
   else if(pg==="lesson"||pg==="chapter"||pg==="cheatsheet"||pg==="checkpoint") setNav("study"); /* drawn by assets/chapter.js and assets/cheatsheet.js */
+  else if(pg==="test-detail") setNav("test"); /* built from the test file by tools/test-pages.js */
   else if(pg.startsWith("strat")) setNav("strategies"); /* strategy guides are drawn by assets/strategies.js */ /* lesson pages are drawn by assets/lesson.js */
   else viewHome();
   riseIn();
