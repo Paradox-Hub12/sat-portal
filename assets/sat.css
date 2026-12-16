@@ -359,9 +359,10 @@ nav.main a.on{color:var(--course-accent-text);font-weight:600}
 .sw i{width:26px;height:26px;border-radius:50%;display:block}
 body.exam-mode nav.main,body.exam-mode .mrp-footer{display:none}
 @media (max-width:880px){ .mrp-header__slot{width:100%;justify-content:space-between} .pop{left:0;right:auto} }
-.acctbtn{background:none;cursor:pointer;color:var(--brand-ink)}
-.acctbtn .pic{width:18px!important;height:18px!important;color:var(--brand-ink-soft)}
-.acctbtn .av{display:none;width:24px;height:24px;border-radius:50%;place-items:center;background:var(--course-tint);color:var(--course-accent-text);font-weight:800;font-size:.8rem}
+.acctbtn{background:var(--course-tint)!important;border-color:transparent!important;cursor:pointer;color:var(--course-accent-text);font-weight:700}
+.acctbtn:hover{border-color:var(--course-accent)!important}
+.acctbtn .pic{width:18px!important;height:18px!important;color:var(--course-accent-text)}
+.acctbtn .av{display:none;width:24px;height:24px;border-radius:50%;place-items:center;background:var(--course-accent);color:var(--course-on-accent);font-weight:800;font-size:.8rem}
 .acctbtn.in .av{display:grid}.acctbtn.in .pic{display:none}
 .acctbtn .lbl{max-width:12em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .acctbtn[aria-busy="true"]{opacity:.6;cursor:progress}
@@ -611,6 +612,7 @@ footer.site{border-top:1px solid var(--line);margin-top:24px;padding-top:20px;fo
 .h-facts span{display:inline-flex;align-items:center;gap:6px}
 .h-facts svg{width:16px;height:16px;color:var(--course-accent)}
 .dash{background:var(--surface);border:1px solid var(--line);border-radius:var(--course-radius);padding:22px;display:flex;flex-direction:column;gap:18px;box-shadow:var(--brand-shadow)}
+.dash-note{margin:10px 4px 0;font-size:.82rem;line-height:1.45;color:var(--muted);text-align:center}
 .dash .hd{display:flex;justify-content:space-between;align-items:center;font-size:.86rem;color:var(--muted)}
 .dash .score{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
 .ring{width:128px;height:128px;flex:none;position:relative}
