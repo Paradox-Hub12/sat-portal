@@ -1,27 +1,45 @@
 // Chapter: Central ideas and details (Reading and Writing, Unit 4: Information and Ideas, chapter 1). Drawn by assets/chapter.js.
 // All wording and examples are original to this site; people and places named in them are invented unless noted.
+const WRONG = `<div class="ch-wrap"><table class="ch-data"><thead><tr><th scope="col">Wrong-answer type</th><th scope="col">What it looks like</th></tr></thead>
+<tbody>
+<tr><th scope="row">Too narrow</th><td style="text-align:left">A true detail from one sentence, presented as the whole point</td></tr>
+<tr><th scope="row">Too broad</th><td style="text-align:left">A big claim about the whole world when the text is about one case</td></tr>
+<tr><th scope="row">Twisted</th><td style="text-align:left">Uses the text's words but changes who did what, or reverses a result</td></tr>
+<tr><th scope="row">Outside</th><td style="text-align:left">Sounds reasonable but isn't in the text at all</td></tr>
+<tr><th scope="row">Wrong focus</th><td style="text-align:left">About the background the text sets aside, not the point after \"but\"</td></tr>
+</tbody></table></div>`;
+
 module.exports = {
   h1: "Central ideas and details",
   unit: "Reading and Writing · Unit 4: Information and Ideas · Chapter 1",
-  minutes: 10,
+  minutes: 16,
   lesson: "central-ideas-and-details",
   next: ["command-of-evidence", "Command of evidence: text and data"],
-  intro: "Main idea questions want the point of the whole text, no bigger and no smaller. Detail questions want something the text actually says. Both reward careful reading over clever guessing.",
+  intro: "This is the full chapter on main idea and detail questions: how to state a text's point in your own words, why the point usually comes after the turn, the five kinds of wrong answer, and how to find a stated detail fast. These questions reward careful reading over clever guessing.",
   inShort: [
-    "The main idea covers the whole text. If a choice fits only one sentence, it's too narrow; if it reaches past the text, it's too broad.",
+    "The main idea covers the whole text, no bigger and no smaller. If a choice fits only one sentence, it's too narrow; if it reaches past the text, it's too broad.",
     "Most texts turn on a word like but, however or yet. The main idea is often what comes after it.",
-    "For a detail question, find the sentence that answers it. The right choice says the same thing in different words."
+    "For a detail question, find the sentence that answers it. The right choice says the same thing in different words.",
+    "In fiction, the main idea is usually about what a character feels, wants or realizes."
   ],
   keys: [
-    { big: "whole", t: "Main idea", d: "Not one detail, not the whole world." },
-    { big: "but…", t: "The turn", d: "The point often follows it." },
-    { big: "find it", t: "Details", d: "Point to the sentence." }
+    { big: "Who + point", t: "Main idea", d: "What the text is about, and what it says about it." },
+    { big: "but…", t: "The turn", d: "The point often comes right after it." },
+    { big: "Find it", t: "Details", d: "Point to the sentence that says it." }
   ],
   sections: [
     {
-      id: "main", title: "Finding the main idea",
-      short: "Say the point in your own words first. Then reject choices that are too narrow, too broad or off-target.",
-      body: `<p>Ask two questions: <b>who or what</b> is the text about, and <b>what point</b> does it make about them? Put both in one sentence before you read the choices.</p>`,
+      id: "why", title: "What a main idea is",
+      short: "A main idea has two parts: what the text is about, and the point it makes about that thing.",
+      body: `<p>\"Trees\" is a topic, not a main idea. \"A city's tree-planting program had benefits nobody planned\" is a main idea: it names what the text is about and what it says. Every main-idea answer on the SAT has both parts.</p>
+<p>The right answer is also the right <b>size</b>. It covers every sentence of the text, at least loosely, but it doesn't claim more than the text shows. If the text describes one study of one lake, the main idea is about that lake, not about \"all lakes\" or \"climate change everywhere\".</p>
+<p>A quick test: after you choose, ask whether each sentence of the text helps support or explain your answer. If two or three sentences have nothing to do with it, it's too narrow. If your answer says something the text never gets near, it's too broad.</p>`
+    },
+    {
+      id: "turn", title: "Find the turn",
+      short: "Many SAT texts set up one idea, then turn with but, however or yet. The main idea usually lives after the turn.",
+      body: `<p>Science and history texts on the SAT often follow a pattern: <i>People used to think X. <b>But</b> new research shows Y.</i> The main idea is Y, and how it changes our understanding of X. Background before the turn is there to set up the point, not to be the point.</p>
+<p>Look for turn words: <i>but, however, yet, although, in fact, actually, surprisingly, instead</i>. When you see one, slow down. The sentence after it is the most important one in the text.</p>`,
       lab: { type: "steps", title: "Main idea walkthrough",
         intro: "Text: An old iron bridge was built to carry freight trains. When rail service ended, the town turned it into a walking path, and it now draws more visitors each year than it ever did as a rail bridge.",
         sets: [
@@ -33,14 +51,47 @@ module.exports = {
       trap: { title: "Trap: the true detail", html: `<p>A choice that repeats a fact from the text is tempting because it's true. If it covers only one sentence, it isn't the main idea.</p>` }
     },
     {
+      id: "wrong", title: "The five kinds of wrong answer",
+      short: "Wrong choices are built in a few predictable ways. Name the type and cross it out.",
+      body: `${WRONG}
+<p>Practice spotting these. When you eliminate a choice, say why in a word (\"narrow\", \"broad\", \"twisted\"). That habit keeps you from switching back to a wrong answer because it sounds good.</p>`,
+      worked: { title: "Worked example: four choices, four types",
+        stem: "Text: Researchers expected that a lake's frogs would vanish after a fungus arrived in 2010. Instead, a survey in 2022 found frog numbers back near their earlier level, and lab tests showed the surviving frogs' skin now resists the fungus.",
+        steps: [
+          ["\"Frogs everywhere have become resistant to fungus.\"", "Too broad: the text is about one lake."],
+          ["\"A fungus arrived at the lake in 2010.\"", "Too narrow: just the setup."],
+          ["\"Researchers created frogs that resist the fungus.\"", "Twisted: the frogs adapted; nobody created them."],
+          ["\"The lake's frogs recovered unexpectedly, apparently by developing resistance.\"", "Covers the whole text at the right size. ✓"]] }
+    },
+    {
       id: "details", title: "Detail questions",
       short: "\"According to the text\" means the answer is stated. Find it and match it.",
-      body: `<p>Don't answer from memory or outside knowledge. Go back, find the sentence, and choose the option that restates it. Watch for choices that use the text's words but change their meaning.</p>`
+      body: `<p>Detail questions ask about something the text says directly: <i>According to the text, why did the team change its method?</i> Don't answer from memory or outside knowledge. Go back, find the sentence, and choose the option that restates it.</p>
+<p>The right answer is usually a <b>paraphrase</b>, not a copy. \"Collected droplets from fog\" might become \"gathered water from mist\". Wrong answers often copy exact words from the text but attach them to the wrong idea, so a choice with familiar words isn't automatically right.</p>`,
+      more: `<p><b>Finding the sentence fast.</b> Pick a key word from the question, ideally a name, a number or an unusual noun, and scan for it. If the question asks \"why did the team change its method?\", look for <i>because, so, since, after</i> or <i>led to</i> near the word method. The answer is usually within a sentence of where that key word appears.</p>
+<p><b>Paraphrase in your head first.</b> Before reading the choices, say the answer in your own words: \"they changed because the first method was too slow\". Then pick the choice that matches your paraphrase. This protects you from choices that borrow the text's exact words but change the meaning.</p>
+<p><b>\"Based on the text\" vs \"according to the text\".</b> \"According to\" wants something stated. \"Based on\" can want a small step of reasoning, which is covered in the Inferences chapter.</p>`
     },
     {
       id: "literary", title: "Literary passages",
-      short: "In fiction, the main idea is usually about a character's feelings or a change.",
-      body: `<p>Ask what the character wants, feels or realizes. Base it on actions and words in the text, not on what you imagine happens next.</p>`
+      short: "In fiction, the main idea is usually about a character's feelings, wants or a change in them.",
+      body: `<p>When the text is from a story, poem or play, ask: what does the character want, feel or realize in this moment? Base your answer on actions, words and details in the text, not on what you imagine happens next.</p>
+<p>Details in fiction are chosen to show feelings. A character who straightens the same papers twice, or can't stop looking at a door, is anxious. A character who notices every small thing about a room she's leaving may be sad to go. The main idea names that feeling and what causes it.</p>`,
+      worked: { title: "Worked example: the feeling behind the details",
+        stem: "Text: On her last morning in the house, Tamsin walked from room to room. She ran her hand along the dent in the hallway wall where her brother had crashed his bike, and stood for a long time in the empty kitchen, listening to the clock she was leaving behind.",
+        steps: [
+          ["What does she do?", "Walks slowly through the house, touches an old dent, stands listening."],
+          ["What do the details show?", "She's lingering over memories, not hurrying to leave."],
+          ["Name the feeling.", "Sadness or attachment to the home she's leaving."],
+          ["Main idea.", "\"A character takes a slow, emotional goodbye from a house full of memories.\" Not \"Tamsin describes the layout of the house\"."]] }
+    },
+    {
+      id: "sat", title: "How the SAT makes it harder",
+      short: "Academic language, long setups before the turn, and choices that are almost right.",
+      body: `<p><b>Dense wording.</b> Translate hard sentences into plain words as you read. \"The data were inconsistent with the prevailing hypothesis\" becomes \"the results didn't fit what most people thought\".</p>
+<p><b>Long setups.</b> Some texts spend three sentences on background before a one-sentence turn. Don't let the length fool you into thinking the background is the point.</p>
+<p><b>Almost-right choices.</b> Hard questions have one choice that's slightly too strong (\"proved\" instead of \"suggested\"). Match the text's level of certainty.</p>
+<p><b>Timing.</b> About 60 seconds. State the main idea in your head before you read the choices.</p>`
     }
   ],
   check: [
@@ -51,7 +102,13 @@ module.exports = {
     { lvl: "Medium", passage: "<p>Noor had practiced the piece every evening for a month, but when she sat down with her cello in front of the three judges, her hands felt like someone else's. She closed her eyes, pictured the cluttered living room where she had practiced, with its creaking floor and the cat asleep on the sofa, and began to play.</p>", stem: "Which choice best states the main idea of the text?", choices: ["A nervous performer steadies herself by recalling a familiar place.", "A cellist regrets that she didn't practice enough before a competition.", "A panel of judges criticizes a young cellist's performance.", "A young cellist describes the house where she grew up."], answer: 0,
       why: ["She feels strange, then pictures her practice room and begins.", "She practiced every evening for a month.", "The judges don't say anything in the text.", "The room is a memory she uses to calm down, not the point of the text."] },
     { lvl: "Hard", passage: "<p>Economist Ruth Adeyemi studied why some small farms in her region switched to drip irrigation while neighboring farms did not. Cost turned out not to be the deciding factor: many farms that could easily afford the systems never installed them. Instead, the strongest predictor was whether a farmer personally knew someone who already used drip irrigation and could show how it worked.</p>", stem: "Which choice best states the main idea of the text?", choices: ["Adeyemi found that personal connections did more than cost to explain which farms adopted a new irrigation method.", "Adeyemi found that drip irrigation systems are too expensive for most of the small farms in her region to install and maintain.", "Adeyemi argued that local governments should require small farms to switch to drip irrigation.", "Adeyemi found that farmers learn about most new methods through government training programs."], answer: 0,
-      why: ["Knowing a user mattered more than cost.", "The text says many farms could easily afford it.", "Adeyemi makes no argument about requirements.", "The text points to personal contacts, not government programs."] }
+      why: ["Knowing a user mattered more than cost.", "The text says many farms could easily afford it.", "Adeyemi makes no argument about requirements.", "The text points to personal contacts, not government programs."] },
+    { lvl: "Easy", passage: "<p>For decades, beekeepers in the Orrin Valley moved their hives to the hills each summer. In 2015, a group of younger beekeepers tried keeping their hives in the valley year-round, planting wildflowers along the river to feed the bees. Their hives produced as much honey as the hill hives, and the beekeepers saved the cost of moving them.</p>", stem: "Which choice best states the main idea of the text?", choices: ["A new way of keeping bees in the valley worked as well as the old one and cost less.", "Beekeepers in the Orrin Valley have always kept their hives in the hills each summer.", "Wildflowers are the most important food source for honeybees in every region.", "Younger beekeepers produce more honey than older beekeepers do."], answer: 0,
+      why: ["It covers the new method, its equal honey and its lower cost.", "That's only the background, and \"always\" is no longer true.", "Too broad: the text is about one valley.", "Twisted: the hives produced as much honey, not more."] },
+    { lvl: "Medium", passage: "<p>Engineers once assumed that the ancient stone bridge over the Teal River had survived for centuries because of its thick walls. A new study suggests a different reason. Sensors placed inside the bridge show that its arches flex slightly when floods push against them, spreading the force instead of resisting it.</p>", stem: "According to the text, what does the new study suggest about the bridge?", choices: ["Its arches survive floods by flexing slightly and spreading the force.", "Its thick stone walls are the main reason it has lasted for centuries.", "It was rebuilt several times after being badly damaged by spring floods.", "Its sensors were placed there when the bridge was first built."], answer: 0,
+      why: ["The sensors show the arches flex and spread the force.", "That's the old assumption the study disputes.", "The text never says it was rebuilt.", "The sensors are part of the new study, not the original bridge."] },
+    { lvl: "Hard", passage: "<p>Most studies of how children learn new words have taken place in quiet labs, with one adult reading to one child. Linguist Sara Okoye recorded children at crowded family dinners instead. She found that children picked up many new words not from adults speaking to them directly, but from overhearing conversations between adults, especially when those conversations were lively.</p>", stem: "Which choice best states the main idea of the text?", choices: ["Okoye's research suggests that children learn many words by overhearing adults talk to each other.", "Okoye argues that children learn more words in quiet labs than they do at crowded family dinners.", "Most earlier research on how children learn new words has been carried out with one adult reading aloud to one child.", "Okoye found that adults speak more slowly to children than they do to other adults at dinners."], answer: 0,
+      why: ["It names her new setting and what she found.", "Twisted: her study points to learning in busy, lively settings.", "Too narrow: that's the background before her study.", "Outside: the text says nothing about how fast adults speak."] }
   ],
-  takeaway: "State who or what the text is about and the point it makes, then reject choices that are too narrow, too broad or not in the text. For details, find the sentence and match it."
+  takeaway: "State what the text is about and the point it makes, find the turn, and reject choices that are too narrow, too broad, twisted or outside the text. For details, find the sentence and match its meaning, not its words."
 };
