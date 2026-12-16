@@ -9,7 +9,7 @@ module.exports = {
   intro: "The rules, shortcuts and traps that come up again and again on SAT Math, on one page. The basic area and volume formulas are given on test day, so this sheet covers what isn't.",
   inShort: [
     "Read what the question asks for before you solve: x, an expression, a constant or a count.",
-    "Most hard questions are one rule from this sheet plus careful algebra.",
+    "Many hard questions are one rule from this sheet plus careful algebra.",
     "Graph it in Desmos when two things are equal or you need a vertex, zero or crossing point."
   ],
   sections: [
@@ -22,7 +22,7 @@ module.exports = {
       ["Inequalities", "Flip the sign when you multiply or divide by a negative. A solid line or ≤ includes the boundary; a dashed line or < does not."]
     ] },
     { id: "advanced", title: "Advanced Math", area: ["Advanced Math", "/study/advanced-math/"], items: [
-      ["Exponent rules", `${M("aᵐ · aⁿ = aᵐ⁺ⁿ")}, ${M("aᵐ / aⁿ = aᵐ⁻ⁿ")}, ${M("(aᵐ)ⁿ = aᵐⁿ")}, ${M("a⁰ = 1")}, ${M("a⁻ⁿ = 1/aⁿ")}, ${M("a^(m/n) = ⁿ√(aᵐ)")}.`],
+      ["Exponent rules", `${M("aᵐ · aⁿ = aᵐ⁺ⁿ")}, ${M("aᵐ / aⁿ = aᵐ⁻ⁿ")}, ${M("(aᵐ)ⁿ = aᵐⁿ")}, ${M("a⁰ = 1")} and ${M("a⁻ⁿ = 1/aⁿ")} (a ≠ 0), ${M("a^(m/n) = ⁿ√(aᵐ)")}.`],
       ["Special products", `${M("(a + b)² = a² + 2ab + b²")} and ${M("a² − b² = (a + b)(a − b)")}. ${M("(a + b)²")} is never ${M("a² + b²")}.`],
       ["Three quadratic forms", `Standard ${M("ax² + bx + c")}: y-intercept c. Vertex ${M("a(x − h)² + k")}: vertex (h, k). Factored ${M("a(x − r)(x − s)")}: x-intercepts r and s, vertex halfway between them.`],
       ["Vertex shortcut", `The axis of symmetry is ${M("x = −b / (2a)")}. If a > 0 the parabola opens up and the vertex is a minimum.`],

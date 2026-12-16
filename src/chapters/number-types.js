@@ -33,7 +33,7 @@ module.exports = {
     {
       id: "even-odd-prime", title: "Even, odd and prime",
       short: "Even numbers divide by 2 with nothing left over. Primes have exactly two factors.",
-      body: `<p>An <b>even</b> number can be written as ${M("2k")} for some integer k; an <b>odd</b> number as ${M("2k + 1")}. Zero and negative numbers can be even or odd too: −4 is even, −7 is odd.</p>
+      body: `<p>An <b>even</b> number can be written as ${M("2k")} for some integer k; an <b>odd</b> number as ${M("2k + 1")}. Zero is even, and negative numbers can be even or odd too: −4 is even, −7 is odd.</p>
 <ul><li>even ± even = even, odd ± odd = even, even ± odd = odd</li><li>even × anything = even, odd × odd = odd</li></ul>
 <p>A <b>prime</b> number has exactly two positive factors, 1 and itself: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, … A number with more factors, like 12, is <b>composite</b>. To check whether a number is prime, try dividing it by the primes up to its square root. For 91, try 2, 3, 5, 7: ${M("91 = 7 × 13")}, so it isn't prime.</p>`,
       lab: { type: "steps", title: "Prime or not?",

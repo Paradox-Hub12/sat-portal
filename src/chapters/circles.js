@@ -53,9 +53,9 @@ module.exports = {
   ],
   check: [
     { lvl: "Easy", stem: "A circle has a radius of 11. What is its circumference?", choices: ["22π", "121π", "11π", "44π"], answer: 0,
-      why: ["2πr = 22π.", "That's the area.", "That's πr, missing the 2.", "That doubles the diameter."] },
+      why: ["2πr = 22π.", "That's the area.", "That's πr, missing the 2.", "That's twice the circumference."] },
     { lvl: "Easy", stem: "What are the center and radius of the circle (x + 1)² + (y − 5)² = 36?", choices: ["Center (−1, 5), radius 6", "Center (1, −5), radius 6", "Center (−1, 5), radius 36", "Center (1, 5), radius 18"], answer: 0,
-      why: ["The signs flip, and r = √36 = 6.", "Those signs weren't flipped.", "36 is r², not r.", "Wrong signs and 18 is half of 36."] },
+      why: ["The signs flip, and r = √36 = 6.", "Those signs weren't flipped.", "36 is r², not r.", "The x sign wasn't flipped, since x + 1 means x = −1, and 18 is half of 36, not its square root."] },
     { lvl: "Medium", stem: "A sector of a circle with radius 6 has a central angle of 120°. What is the area of the sector?", choices: ["12π", "4π", "18π", "36π"], answer: 0,
       why: ["120/360 × 36π = 12π.", "That's the arc length.", "That's half the circle.", "That's the whole circle."] },
     { lvl: "Medium", stem: "How many degrees are in an angle of 3π/4 radians?", num: 135,

@@ -70,18 +70,18 @@ module.exports = {
     }
   ],
   check: [
-    { lvl: "Easy", stem: `Which expression represents \"7 less than 3 times a number ${M("n")}\"?`, choices: [`${M("3n − 7")}`, `${M("7 − 3n")}`, `${M("3(n − 7)")}`, `${M("3n + 7")}`], answer: 0,
-      why: ["Start with 3 times n, then take 7 away.", "\"Less than\" reverses the order: the 7 is subtracted from 3n.", "This takes 7 from n before tripling.", "\"Less than\" means subtract."] },
-    { lvl: "Easy", stem: `A bike rental costs $12 plus $4 for each hour. Which equation gives the total cost ${M("C")}, in dollars, for ${M("h")} hours?`, choices: [`${M("C = 12 + 4h")}`, `${M("C = 4 + 12h")}`, `${M("C = 16h")}`, `${M("C = 12h + 4h")}`], answer: 0,
-      why: ["$12 once, plus $4 for each of h hours.", "This charges $12 per hour and $4 once.", "This charges the $12 every hour.", "The $12 is not multiplied by the hours."] },
+    { lvl: "Easy", stem: `Which expression represents \"5 less than twice a number ${M("n")}\"?`, choices: [`${M("2n − 5")}`, `${M("5 − 2n")}`, `${M("2(n − 5)")}`, `${M("2n + 5")}`], answer: 0,
+      why: ["Start with twice n, then take 5 away.", "\"Less than\" reverses the order: the 5 is subtracted from 2n.", "This takes 5 from n before doubling.", "\"Less than\" means subtract."] },
+    { lvl: "Easy", stem: `A gym charges a $30 sign-up fee plus $18 for each month. Which equation gives the total cost ${M("C")}, in dollars, for ${M("m")} months?`, choices: [`${M("C = 30 + 18m")}`, `${M("C = 18 + 30m")}`, `${M("C = 48m")}`, `${M("C = 30 − 18m")}`], answer: 0,
+      why: ["$30 once, plus $18 for each of m months.", "This charges $30 per month and $18 once.", "This charges the $30 sign-up fee every month.", "Each month adds $18 to the cost; it doesn't take it away."] },
     { lvl: "Medium", stem: `A class orders 3 pizzas for $11 each and ${M("d")} drinks for $2.50 each. The total is $43. What is the value of ${M("d")}?`, num: 4,
       exp: "33 + 2.50d = 43, so 2.50d = 10 and d = 4." },
-    { lvl: "Medium", stem: "The sum of three consecutive integers is 96. What is the largest of the three integers?", num: 33,
-      exp: "n + (n + 1) + (n + 2) = 96, so 3n + 3 = 96 and n = 31. The integers are 31, 32, 33." },
-    { lvl: "Medium", stem: `A tank holds 500 liters of water. It drains at 15 liters per minute. Which expression gives the number of liters left after ${M("m")} minutes?`, choices: [`${M("500 − 15m")}`, `${M("15m − 500")}`, `${M("500m − 15")}`, `${M("500 + 15m")}`], answer: 0,
-      why: ["Start at 500 and lose 15 for each minute.", "This is negative at the start (m = 0), but the tank begins full.", "This multiplies the starting amount by the minutes.", "Draining takes water away, so the 15m is subtracted."] },
-    { lvl: "Hard", stem: "Tank A holds 500 liters and drains at 15 liters per minute. At the same time, tank B starts with 200 liters and fills at 10 liters per minute. After how many minutes will the two tanks hold the same amount of water?", num: 12,
-      exp: "Tank A: 500 − 15m. Tank B: 200 + 10m. Set them equal: 500 − 15m = 200 + 10m, so 300 = 25m and m = 12. Check: both hold 320 liters ✓" }
+    { lvl: "Medium", stem: "The sum of three consecutive even integers is 78. What is the largest of the three integers?", num: 28,
+      exp: "Consecutive even integers are 2 apart: n + (n + 2) + (n + 4) = 78, so 3n + 6 = 78 and n = 24. The integers are 24, 26, 28, and the largest is 28." },
+    { lvl: "Medium", stem: `A phone battery is at 80% charge. During use, it loses 5 percentage points of charge each hour. Which expression gives the battery's charge, in percent, after ${M("t")} hours of use?`, choices: [`${M("80 − 5t")}`, `${M("5t − 80")}`, `${M("80t − 5")}`, `${M("80 + 5t")}`], answer: 0,
+      why: ["Start at 80 and lose 5 for each hour.", "This is negative at the start (t = 0), but the battery begins at 80%.", "This multiplies the starting charge by the hours.", "The battery loses charge, so the 5t is subtracted."] },
+    { lvl: "Hard", stem: "Tank A holds 600 liters and drains at 20 liters per minute. At the same time, tank B starts with 150 liters and fills at 25 liters per minute. After how many minutes will the two tanks hold the same amount of water?", num: 10,
+      exp: "Tank A: 600 − 20m. Tank B: 150 + 25m. Set them equal: 600 − 20m = 150 + 25m, so 450 = 45m and m = 10. Check: both hold 400 liters ✓" }
   ],
   takeaway: "Name the unknown, translate phrase by phrase (watch \"less than\"), and write a starting value plus a rate times a count. Then reread the question before you answer."
 };

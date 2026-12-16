@@ -17,7 +17,7 @@ module.exports = {
     { title: "Square roots: don't forget ±",
       html: "<p>If the equation is just something squared equals a number, take the square root of both sides, and remember <b>both signs</b>.</p><p>" + M("x² = 49") + " gives " + M("x = 7 or x = −7") + ". " + M("(x − 3)² = 16") + " gives " + M("x − 3 = 4 or x − 3 = −4") + ", so x = 7 or x = −1.</p><p>If a square equals a negative number, there is <b>no real solution</b>: no real number squared is negative.</p>",
       check: { stem: `Which is a solution of ${M("(x + 2)² = 25")}?`, choices: ["−7", "7", "23", "−3"], answer: 0,
-        why: ["x + 2 = −5 gives x = −7. (The other solution is x = 3.)", "x + 2 = 5 gives 3, not 7. Subtract 2 after taking the root.", "This subtracts 2 from 25 before taking the root.", "x + 2 = −5 gives −7, not −3."] } },
+        why: ["x + 2 = −5 gives x = −7. (The other solution is x = 3.)", "x + 2 = 5 gives 3, not 7. Subtract 2 after taking the root.", "This subtracts 2 from 25 and skips the square root. Take the root first: x + 2 = ±5.", "x + 2 = −5 gives −7, not −3."] } },
     { title: "The quadratic formula and the discriminant",
       html: "<p>For " + M("ax² + bx + c = 0") + ", when factoring is hard, use:</p><p class=\"ls-big\">x = (−b ± √(b² − 4ac)) ÷ 2a</p><p>The part under the root, " + M("b² − 4ac") + ", is the <b>discriminant</b>. It counts the solutions without solving:</p><ul><li>positive → <b>two</b> real solutions</li><li>zero → <b>one</b> real solution</li><li>negative → <b>no</b> real solutions</li></ul><p>On a graph, the solutions are where the parabola crosses the x-axis.</p>",
       visual: { scene: "parabola", alt: "A parabola and its x-intercepts", start: { a: 1, h: 0, k: -2 } },

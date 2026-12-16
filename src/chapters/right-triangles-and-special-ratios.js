@@ -12,7 +12,7 @@ module.exports = {
   minutes: 11,
   lesson: "right-triangles-and-trigonometry",
   next: ["trigonometry", "Trigonometry: SOH-CAH-TOA"],
-  intro: "Right triangles are the most tested shape in SAT geometry. Three tools cover almost every question: the Pythagorean theorem, a few whole-number triangles worth recognizing, and the two special triangles.",
+  intro: "Right triangles are among the most tested shapes in SAT geometry. Three tools cover almost every question: the Pythagorean theorem, a few whole-number triangles worth recognizing, and the two special triangles.",
   inShort: [
     "a² + b² = c², where c is the hypotenuse, the side across from the right angle.",
     "45°-45°-90°: sides x, x, x√2. 30°-60°-90°: sides x, x√3, 2x.",
@@ -69,8 +69,8 @@ module.exports = {
       exp: "The horizontal gap is 6 and the vertical gap is 8, so √(36 + 64) = 10." },
     { lvl: "Medium", stem: "A right triangle has a hypotenuse of 29 and one leg of 20. What is the length of the other leg?", num: 21,
       exp: "29² − 20² = 841 − 400 = 441, and √441 = 21." },
-    { lvl: "Hard", stem: "An equilateral triangle has sides of length 8. What is its area?", choices: ["16√3", "32√3", "32", "16"], answer: 0,
-      why: ["Height 4√3, area ½ × 8 × 4√3 = 16√3.", "This forgets the ½.", "This uses 8 as the height.", "This uses 4 as the height."] }
+    { lvl: "Hard", stem: "An equilateral triangle has a height of 6√3. What is its area?", choices: ["36√3", "72√3", "18√3", "27√3"], answer: 0,
+      why: ["The height is the long leg of a 30-60-90 triangle, so the short leg is 6 and each side is 12. Area ½ × 12 × 6√3 = 36√3.", "This finds the side, 12, but forgets the ½.", "This uses half the side, 6, as the base.", "This treats the height, 6√3, as the side length."] }
   ],
   takeaway: "Use a² + b² = c² and subtract when the hypotenuse is given. Know 45-45-90 (x, x, x√2) and 30-60-90 (x, x√3, 2x), and turn any distance question into a right triangle."
 };

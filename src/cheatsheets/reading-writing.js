@@ -52,11 +52,13 @@ module.exports = {
       ["Match every part of the goal", "If the goal says compare, the answer must name both things. If it says emphasize a difference, it needs a contrast word or two different facts."],
       ["Accurate is not enough", "Most wrong choices state true facts from the notes. They are wrong because they don't do what the goal asks."]
     ] },
-    { id: "reading", title: "Reading question types", area: ["Information and Ideas", "/study/information-and-ideas/"], items: [
+    { id: "reading-craft", title: "Reading question types: words and structure", area: ["Craft and Structure", "/study/craft-and-structure/"], items: [
       ["Words in context", "Read the sentence, cover the blank or word, and predict your own word. Then pick the closest choice. The common meaning of a word is often the trap."],
-      ["Main idea and purpose", "Ask what the whole passage does: argue, explain, describe or challenge. An answer about only one sentence is too narrow."],
       ["Structure", "Describe each part in a few words (claim, example, objection) and match the order."],
-      ["Two passages", "Find what Text 2's author would say about a specific claim in Text 1. Agree, disagree or add a limit?"],
+      ["Two passages", "Find what Text 2's author would say about a specific claim in Text 1. Agree, disagree or add a limit?"]
+    ] },
+    { id: "reading", title: "Reading question types: ideas and evidence", area: ["Information and Ideas", "/study/information-and-ideas/"], items: [
+      ["Main idea and purpose", "Ask what the whole passage does: argue, explain, describe or challenge. An answer about only one sentence is too narrow."],
       ["Support and weaken", "Restate the claim in your words. The answer gives evidence that is directly about that claim, not just the same topic."],
       ["Graphs and tables", "Read the title, axes and units. The answer must be true in the data and must also finish the passage's point."],
       ["Complete the text", "The blank finishes an argument. Pick what logically follows from all the sentences before it, nothing more."],

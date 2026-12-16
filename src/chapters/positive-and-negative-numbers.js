@@ -62,7 +62,7 @@ module.exports = {
   ],
   check: [
     { lvl: "Easy", stem: `What is the value of ${M("−8 − (−5)")}?`, choices: ["−3", "−13", "3", "13"], answer: 0,
-      why: ["Subtracting −5 is adding 5: −8 + 5 = −3.", "This subtracts 5 instead of adding it.", "Right size, wrong sign: 8 is bigger than 5, so the answer keeps 8's negative sign.", "This drops both negative signs."] },
+      why: ["Subtracting −5 is adding 5: −8 + 5 = −3.", "This subtracts 5 instead of adding it.", "Right size, wrong sign: 8 is bigger than 5, so the answer keeps 8's negative sign.", "This subtracts 5 instead of adding it, then drops the minus sign: −8 − 5 = −13 becomes 13."] },
     { lvl: "Easy", stem: `What is the value of ${M("(−2)³ × (−3)")}?`, num: 24,
       exp: "(−2)³ = −8, and −8 × −3 = 24. Three negatives from the cube plus one more makes four: positive." },
     { lvl: "Medium", stem: "What is the distance between −6 and 9 on the number line?", choices: ["15", "3", "−15", "54"], answer: 0,

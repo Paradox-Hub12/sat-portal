@@ -69,7 +69,7 @@ module.exports = {
   checks: [
     { stem: "A spinner has 8 equal sections numbered 1 to 8. What is the probability of spinning an even number?", choices: ["1/2", "1/4", "1/8", "3/8"], answer: 0,
       why: ["2, 4, 6 and 8: 4 of 8 sections.", "That's 2 of 8. There are 4 even numbers from 1 to 8.", "That's just one section.", "That's 3 of 8; count again: 2, 4, 6, 8."] },
-    { stem: "Using the school table from this lesson, what is the probability that a randomly chosen grade 11 student does not play a sport?", choices: ["0.4", "0.2", "0.421", "0.6"], answer: 0,
+    { stem: "The table shows the 200 students from this lesson's school." + SCHOOL + "What is the probability that a randomly chosen grade 11 student does not play a sport?", choices: ["0.4", "0.2", "0.421", "0.6"], answer: 0,
       why: ["40 of the 100 grade 11 students don't play.", "That's 40/200, out of all students.", "That's 40/95, the share of non-players who are in grade 11.", "That's the probability a grade 11 student does play."] },
     { stem: "The probability that a train is late is 0.12. What is the probability that it is not late?", choices: ["0.88", "0.12", "1.12", "0.24"], answer: 0,
       why: ["1 − 0.12 = 0.88.", "That's the probability it is late.", "A probability can't be more than 1.", "Doubling doesn't give the complement. Subtract from 1."] }

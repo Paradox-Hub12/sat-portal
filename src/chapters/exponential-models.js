@@ -72,8 +72,8 @@ module.exports = {
       exp: "15/5 = 3 tripling periods: 300 × 3³ = 300 × 27 = 8,100." },
     { lvl: "Medium", stem: "The table shows values of y for x = 0, 1, 2, 3: 81, 54, 36, 24. Which equation fits the table?", choices: [`${M("y = 81(2/3)ˣ")}`, `${M("y = 81 − 27x")}`, `${M("y = 81(1/3)ˣ")}`, `${M("y = 81(3/2)ˣ")}`], answer: 0,
       why: ["Each value is 2/3 of the one before.", "The differences are −27, −18, −12: not constant.", "81(1/3) = 27, not 54.", "3/2 would make the values grow."] },
-    { lvl: "Medium", stem: `The value, in dollars, of a machine ${M("t")} years after purchase is ${M("V(t) = 1,200(0.9)ᵗ")}. Which statement is true?`, choices: ["The value decreases by 10% each year.", "The value decreases by 90% each year.", "The value decreases by $120 each year.", "The value increases by 10% each year."], answer: 0,
-      why: ["0.9 keeps 90% each year: a 10% decrease.", "That would be a factor of 0.1.", "$120 is only the first year's drop; later drops are smaller.", "A factor below 1 means a decrease."] },
+    { lvl: "Medium", stem: `The value, in dollars, of a delivery van ${M("t")} years after purchase is ${M("V(t) = 2,500(0.8)ᵗ")}. Which statement is true?`, choices: ["The value decreases by 20% each year.", "The value decreases by 80% each year.", "The value decreases by $500 each year.", "The value increases by 20% each year."], answer: 0,
+      why: ["0.8 keeps 80% each year: a 20% decrease.", "That would be a factor of 0.2.", "$500 is only the first year's drop; later drops are smaller.", "A factor below 1 means a decrease."] },
     { lvl: "Hard", stem: `A model is ${M("P(t) = 40(1.44)ᵗ")}, where t is in years. Which equivalent model shows the growth rate per half-year?`, choices: [`${M("40(1.2)²ᵗ")}`, `${M("40(1.22)²ᵗ")}`, `${M("40(1.44)^(t/2)")}`, `${M("40(1.12)²ᵗ")}`], answer: 0,
       why: ["1.2² = 1.44, so this is equal, and it shows 20% growth each half-year.", "1.22² ≈ 1.488, not 1.44: halving the rate doesn't work.", "This is not equivalent; it grows more slowly.", "1.12² ≈ 1.254, not 1.44."] }
   ],

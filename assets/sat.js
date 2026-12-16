@@ -95,7 +95,7 @@ const DOMAINS = [
    ["Text Structure and Purpose","Describe the main purpose of a text or how its parts relate.","Label each sentence with its job: claim, example, contrast, conclusion. The structure answer must match that sequence in order."],
    ["Cross-Text Connections","Explain how the author of one text would respond to another.","Find each author's main claim. Then ask whether author 2 would agree, disagree or add a qualification to author 1."]
   ],
-  strategies:["Watch for contrast words (however, yet, rather than, although). They flip the meaning of the blank.","For purpose questions, focus on verbs in the choices: argue, describe, challenge, explain.","In paired texts, the right answer usually reflects a limitation or qualification, not total agreement or total rejection."],
+  strategies:["Watch for contrast words (however, yet, rather than, although). They flip the meaning of the blank.","For purpose questions, focus on verbs in the choices: argue, describe, challenge, explain.","In paired texts, the right answer often reflects a limitation or qualification. Check whether the author of Text 2 agrees, disagrees, or qualifies."],
   example:{p:"<p>Although the novel was a commercial failure when it was first published, critics today regard it as ______ work that shaped the genre for decades.</p>",q:"Which choice completes the text?",a:"an influential",why:"\"Although\" sets up a contrast with \"commercial failure,\" and \"shaped the genre\" confirms a positive, high-impact word."}
  },
  {id:"expr", sec:"rw", name:"Expression of Ideas", pct:20, short:"Combine notes to meet a goal and pick the most logical transition.",
@@ -104,7 +104,7 @@ const DOMAINS = [
    ["Rhetorical Synthesis","Use bulleted notes to write a sentence that accomplishes a specific goal.","Read the goal at the end first. Ignore whether choices are true; only ask which one does exactly what the goal says."],
    ["Transitions","Choose the word or phrase that connects two ideas logically.","Decide the relationship before looking: contrast, cause and effect, addition, example, or sequence. Then pick the transition from that family."]
   ],
-  strategies:["Contrast: however, nevertheless, nonetheless, in contrast. Cause: therefore, thus, as a result. Addition: moreover, furthermore, similarly. Example: for example, for instance.","If two choices mean the same thing, neither is likely correct.","For synthesis questions, the goal often names an audience (\"an audience unfamiliar with...\") which means the sentence must explain context."],
+  strategies:["Contrast: however, nevertheless, nonetheless, in contrast. Cause: therefore, thus, as a result. Addition: moreover, furthermore. Similarity: similarly, likewise. Example: for example, for instance.","If two choices mean the same thing, neither is likely correct.","For synthesis questions, the goal often names an audience (\"an audience unfamiliar with...\") which means the sentence must explain context."],
   example:{p:"<p>The new vaccine was effective in early trials. ______, regulators asked for a larger study before approving it.</p>",q:"Which transition fits?",a:"Even so",why:"Success in trials might suggest approval, but regulators wanted more data. That is a contrast, so a contrast transition fits."}
  },
  {id:"conv", sec:"rw", name:"Standard English Conventions", pct:26, short:"Apply rules of punctuation, sentence boundaries, agreement and modifiers.",
@@ -281,7 +281,7 @@ const Q = [
   e:"The follow-up removed the basil plant and kept only its scent, and aphids still stayed away. That points to the scent itself. Choice B can't explain the follow-up, since no basil was there for aphids to prefer."},
  {t:2,id:"s10",d:"conv",sk:"Boundaries",p:"<p>Scientists have long debated the purpose of the stegosaurus's back <span class='blank'></span> some argue that they helped regulate body temperature, while others believe they were used for display.</p>",
   q:"Which choice completes the text so that it conforms to the conventions of Standard English?",c:["plates,","plates","plates;","plates, which"],a:2,
-  e:"Both sides of the blank are complete sentences, so a semicolon fits. A comma alone makes a comma splice, no punctuation makes a run-on, and \"which\" leaves \"they\" with no verb structure that works."},
+  e:"Both sides of the blank are complete sentences, so a semicolon fits. A comma alone makes a comma splice, no punctuation makes a run-on, and \"which\" turns the second part into a clause that doesn't fit with \"some argue that they,\" so the sentence breaks."},
  {t:2,id:"s11",d:"conv",sk:"Form, Structure, and Sense",p:"<p>Each of the paintings in the museum's new exhibition <span class='blank'></span> a different season in the artist's hometown.</p>",
   q:"Which choice completes the text so that it conforms to the conventions of Standard English?",c:["depict","depicts","are depicting","have depicted"],a:1,
   e:"The subject is \"Each,\" which is singular. \"Of the paintings in the museum's new exhibition\" is a phrase between the subject and the verb. A singular subject takes \"depicts.\""},

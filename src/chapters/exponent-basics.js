@@ -62,8 +62,8 @@ module.exports = {
     }
   ],
   check: [
-    { lvl: "Easy", stem: `Which expression is equivalent to ${M("x⁴ · x³")}?`, choices: [`${M("x⁷")}`, `${M("x¹²")}`, `${M("2x⁷")}`, `${M("x")}`], answer: 0,
-      why: ["Same base: add the exponents, 4 + 3 = 7.", "This multiplies the exponents, which is the rule for a power of a power.", "Nothing doubles the coefficient; it is still 1.", "This subtracts the exponents, which is the rule for dividing."] },
+    { lvl: "Easy", stem: `Which expression is equivalent to ${M("x⁶ · x²")}?`, choices: [`${M("x⁸")}`, `${M("x¹²")}`, `${M("2x⁸")}`, `${M("x⁴")}`], answer: 0,
+      why: ["Same base: add the exponents, 6 + 2 = 8.", "This multiplies the exponents, which is the rule for a power of a power.", "Nothing doubles the coefficient; it is still 1.", "This subtracts the exponents, which is the rule for dividing."] },
     { lvl: "Easy", stem: `What is the value of ${M("5⁻² × 5⁴")}?`, num: 25,
       exp: "Add the exponents: −2 + 4 = 2, and 5² = 25." },
     { lvl: "Medium", stem: `Which expression is equivalent to ${M("(3x²)³")}?`, choices: [`${M("27x⁶")}`, `${M("9x⁶")}`, `${M("27x⁵")}`, `${M("3x⁶")}`], answer: 0,

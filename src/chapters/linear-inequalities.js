@@ -54,7 +54,7 @@ module.exports = {
 <div role="row"><span role="cell">at most, no more than, maximum, up to</span><span role="cell">≤</span></div>
 <div role="row"><span role="cell">more than, exceeds</span><span role="cell">&gt;</span></div>
 <div role="row"><span role="cell">fewer than, less than</span><span role="cell">&lt;</span></div></div>
-<p>Counts of people or objects must be whole numbers. If ${M("b ≤ 7.6")} boxes fit, the answer is 7, not 8: rounding up would break the limit. If you need ${M("q ≥ 4.2")} hours to reach a goal, round up to 5.</p>`,
+<p>Counts of people or objects must be whole numbers. If ${M("b ≤ 7.6")} boxes fit, the answer is 7, not 8: rounding up would break the limit. If you need ${M("n ≥ 4.2")} more sales to reach a goal, round up to 5: 4 sales would fall short.</p>`,
       worked: { title: "Worked example: a budget",
         stem: "A gardener has $60. Bags of soil cost $7 each, and a trowel costs $11. If the gardener buys one trowel, what is the greatest number of bags of soil the gardener can buy?",
         steps: [
@@ -79,12 +79,12 @@ module.exports = {
     }
   ],
   check: [
-    { lvl: "Easy", stem: `Which inequality is equivalent to ${M("−3x + 5 ≤ 17")}?`, choices: [`${M("x ≥ −4")}`, `${M("x ≤ −4")}`, `${M("x ≥ 4")}`, `${M("x ≤ 4")}`], answer: 0,
-      why: ["−3x ≤ 12. Dividing by −3 flips the sign: x ≥ −4.", "This forgets to flip the sign.", "This loses the negative sign when dividing.", "This loses the sign and forgets to flip."] },
+    { lvl: "Easy", stem: `Which inequality is equivalent to ${M("−5x + 2 ≤ 32")}?`, choices: [`${M("x ≥ −6")}`, `${M("x ≤ −6")}`, `${M("x ≥ 6")}`, `${M("x ≤ 6")}`], answer: 0,
+      why: ["−5x ≤ 30. Dividing by −5 flips the sign: x ≥ −6.", "This forgets to flip the sign.", "This loses the negative sign when dividing.", "This loses the sign and forgets to flip."] },
     { lvl: "Easy", stem: `Which value of ${M("x")} is a solution to ${M("2x − 7 > 9")}?`, choices: ["9", "8", "0", "−9"], answer: 0,
       why: ["2x > 16, so x > 8. 9 is greater than 8.", "x must be greater than 8; 2(8) − 7 = 9 is not greater than 9.", "2(0) − 7 = −7, not greater than 9.", "2(−9) − 7 = −25, not greater than 9."] },
-    { lvl: "Medium", stem: `Which point is in the solution set of ${M("y > 2x − 1")}?`, choices: ["(0, 0)", "(1, 1)", "(3, 4)", "(−1, −4)"], answer: 0,
-      why: ["0 > 2(0) − 1 = −1 ✓.", "1 > 1 is false: the point is on the dashed line.", "4 > 5 is false.", "−4 > −3 is false."] },
+    { lvl: "Medium", stem: `Which point is in the solution set of ${M("y > x + 1")}?`, choices: ["(2, 4)", "(0, 0)", "(1, 2)", "(3, 3)"], answer: 0,
+      why: ["4 > 2 + 1 = 3 ✓.", "0 > 0 + 1 = 1 is false. The origin is not always on the shaded side.", "2 > 2 is false: the point is on the dashed line.", "3 > 4 is false."] },
     { lvl: "Medium", stem: `How many integers ${M("x")} satisfy ${M("−2 < 3x + 4 ≤ 13")}?`, num: 5,
       exp: "Subtract 4: −6 < 3x ≤ 9. Divide by 3: −2 < x ≤ 3. The integers are −1, 0, 1, 2, 3." },
     { lvl: "Medium", stem: "A ferry can carry at most 2,000 kilograms of cargo. It is already carrying 380 kilograms. Each crate weighs 45 kilograms. What is the greatest number of crates that can be added?", num: 36,

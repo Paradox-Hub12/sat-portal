@@ -49,7 +49,7 @@ module.exports = {
 <div role="row"><span role="cell">${M("f(x − h)")}</span><span role="cell">right h; ${M("f(x + h)")} moves left h</span></div>
 <div role="row"><span role="cell">${M("−f(x)")}</span><span role="cell">flip over the x-axis</span></div>
 <div role="row"><span role="cell">${M("f(−x)")}</span><span role="cell">flip over the y-axis</span></div>
-<div role="row"><span role="cell">${M("a · f(x)")}</span><span role="cell">stretch vertically by a</span></div></div>
+<div role="row"><span role="cell">${M("a · f(x)")}</span><span role="cell">vertical stretch by a factor of |a| (a compression if |a| &lt; 1; a negative a also flips the graph)</span></div></div>
 <p>Track a key point, like a vertex: if f has vertex (2, −3), then ${M("f(x − 1) + 4")} has vertex (2 + 1, −3 + 4) = (3, 1).</p>`,
       trap: { title: "Trap: inside goes the other way", html: `<p>${M("f(x + 4)")} moves the graph <b>left</b> 4, not right. The input x = −4 now does what x = 0 used to do.</p>` }
     },
@@ -72,8 +72,8 @@ module.exports = {
       why: ["Inside the parentheses, + 4 moves the graph left.", "Inside, the direction is the opposite of the sign.", "Up would be f(x) + 4.", "Down would be f(x) − 4."] },
     { lvl: "Medium", stem: `The system ${M("y = x²")} and ${M("y = 3x + 10")} has two solutions. What is the greater of the two y-values?`, num: 25,
       exp: "x² − 3x − 10 = 0 gives (x − 5)(x + 2) = 0. At x = 5, y = 25; at x = −2, y = 4." },
-    { lvl: "Medium", stem: `The graph of f has its vertex at ${M("(2, −3)")}. What is the vertex of the graph of ${M("g(x) = f(x − 1) + 4")}?`, choices: ["(3, 1)", "(1, 1)", "(3, −7)", "(1, −7)"], answer: 0,
-      why: ["Right 1 and up 4: (2 + 1, −3 + 4).", "x − 1 moves right, not left.", "+ 4 outside moves up, not down.", "Both shifts are in the wrong direction."] },
+    { lvl: "Medium", stem: `The graph of f has its vertex at ${M("(−1, 4)")}. What is the vertex of the graph of ${M("g(x) = f(x + 3) − 2")}?`, choices: ["(−4, 2)", "(2, 2)", "(−4, 6)", "(2, 6)"], answer: 0,
+      why: ["Left 3 and down 2: (−1 − 3, 4 − 2).", "x + 3 moves left, not right.", "− 2 outside moves down, not up.", "Both shifts are in the wrong direction."] },
     { lvl: "Medium", stem: `How many solutions does the system ${M("y = x² + 2")} and ${M("y = −x² + 2")} have?`, choices: ["1", "0", "2", "4"], answer: 0,
       why: ["x² + 2 = −x² + 2 gives 2x² = 0, so only x = 0: the point (0, 2).", "They share the point (0, 2).", "x² = 0 has only one solution.", "Two parabolas here meet at most twice; these meet once."] },
     { lvl: "Hard", stem: `For ${M("f(x) = x² − 6x")}, the line ${M("y = k")} meets the graph of f at exactly one point. What is the value of ${M("k")}?`, num: -9,

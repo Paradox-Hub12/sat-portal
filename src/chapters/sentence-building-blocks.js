@@ -4,6 +4,7 @@ module.exports = {
   h1: "Subjects, verbs and sentence parts",
   unit: "Reading and Writing · Basics · Chapter 8",
   minutes: 9,
+  next: ["sentence-boundaries-and-punctuation", "Sentence boundaries and punctuation"],
   intro: "Every grammar question on the SAT tests how sentence parts fit together. You don't need the grammar names for their own sake, but you do need to spot a subject, a verb and a complete thought quickly.",
   inShort: [
     "A complete sentence needs a subject, a main verb, and a complete thought.",
