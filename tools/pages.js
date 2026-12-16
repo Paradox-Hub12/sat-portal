@@ -282,6 +282,20 @@ const CHEATSHEETS = [
 ];
 
 const CHAPTERS = [
+  { slug: "polynomials", area: "adv", title: "Polynomials and Multiplying Binomials: SAT Chapter | My Rough Page",
+    description: "Free SAT chapter on polynomials: adding and subtracting, multiplying binomials and longer factors, special products, dividing by a monomial and matching coefficients, with practice." },
+  { slug: "exponent-and-radical-rules", area: "adv", title: "Exponent and Radical Rules for the SAT: Fractional Exponents | My Rough Page",
+    description: "Free SAT chapter on exponent and radical rules: fractional and negative exponents, simplifying radicals with variables, and solving equations with the unknown in the exponent." },
+  { slug: "factoring", area: "adv", title: "Factoring Patterns for the SAT, Explained | My Rough Page",
+    description: "Free SAT chapter on factoring: greatest common factor, trinomials, the a\u00b7c method, difference of squares, perfect squares, and using factoring to solve and simplify, with practice." },
+  { slug: "quadratic-forms", area: "adv", title: "Quadratic Forms: Standard, Vertex and Factored | SAT Chapter | My Rough Page",
+    description: "Free SAT chapter on the three forms of a quadratic: what standard, vertex and factored form show, completing the square, and finding a maximum or minimum, with practice." },
+  { slug: "quadratic-formula-and-discriminant", area: "adv", title: "The Quadratic Formula and Discriminant: SAT Chapter | My Rough Page",
+    description: "Free SAT chapter on the quadratic formula, the discriminant and how many solutions a quadratic has, where a line meets a parabola, and the sum and product of roots." },
+  { slug: "exponential-models", area: "adv", title: "Exponential Growth and Decay Models: SAT Chapter | My Rough Page",
+    description: "Free SAT chapter on exponential models: linear vs exponential, growth and decay factors, doubling and half-life, and rewriting a model for a different time unit, with practice." },
+  { slug: "nonlinear-systems-and-transformations", area: "adv", title: "Nonlinear Systems and Graph Transformations: SAT Chapter | My Rough Page",
+    description: "Free SAT chapter on systems with a parabola, counting intersections, and graph transformations: shifts, reflections and stretches of f(x), with step-by-step examples and practice." },
   { slug: "linear-inequalities", area: "alg", title: "Linear Inequalities, Explained: SAT Chapter | My Rough Page",
     description: "Free SAT chapter on linear inequalities: solving and flipping the sign, compound inequalities, writing inequalities from words, and graphing inequalities in two variables, with practice." },
   { slug: "slope-and-linear-equations", area: "alg", title: "Slope and Linear Equations, Explained: SAT Chapter | My Rough Page",
