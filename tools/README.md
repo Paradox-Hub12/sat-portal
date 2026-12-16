@@ -65,3 +65,10 @@ The link preview image is `assets/og/sat-share.png`, made from `tools/share-imag
 Two printable one-page sheets at `/study/cheat-sheets/math/` and `/study/cheat-sheets/reading-writing/`.
 Words live in `src/cheatsheets/<slug>.js` (sections of `[term, html]` cards, optional `table`); the list and SEO text are `CHEATSHEETS` in `tools/pages.js`.
 `assets/cheatsheet.js` draws them and `assets/cheatsheet.css` styles them, including print (3 columns, no header or buttons). Rebuild with `node tools/build-pages.js`.
+
+## Checkpoints
+
+One mixed quiz per area at `/study/checkpoints/<area slug>/` (12 questions, easy to hard, a score per skill at the end).
+Questions live in `src/checkpoints/<area id>.js` (`answer` is the index as written; the page reshuffles choices with the 35% / no-3-in-a-row rule).
+List and SEO text: `CHECKPOINTS` in `tools/pages.js`; also add the area id to `CHECKPOINTS_READY` in `assets/sat.js` (the build fails if they differ).
+`assets/checkpoint.js` draws them, `assets/checkpoint.css` styles them. Best scores are saved in localStorage as `sat-cp-<area id>` and shown on the area page.

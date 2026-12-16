@@ -1,0 +1,13 @@
+/* Area checkpoints (/study/checkpoints/<area>/), drawn by assets/checkpoint.js. Builds on lesson.css and chapter.css. */
+.cp-skills{display:flex;flex-wrap:wrap;gap:8px}
+.cp-clock{font-family:var(--f-mono);font-size:.88rem;font-weight:600;color:var(--muted);padding:3px 10px;border-radius:99px;background:var(--surface-2)}
+.cp-clock.over{color:var(--wrong);background:var(--wrong-soft)}
+.cp-res{display:flex;flex-direction:column;gap:0}
+.cp-res h2{margin:0 0 8px}
+.cp-row{display:grid;grid-template-columns:1fr auto auto;gap:14px;align-items:center;padding:10px 4px;border-top:1px solid var(--line)}
+.cp-row .nm{font-weight:600}
+.cp-row .sc{font-family:var(--f-mono);font-size:.9rem}
+.cp-row.ok .ln{color:var(--brand-success);font-weight:600;font-size:.9rem}
+.cp-row.miss .sc{color:var(--wrong);font-weight:700}
+.cp-row .ln a{font-weight:600;font-size:.9rem}
+@media (max-width:560px){.cp-row{grid-template-columns:1fr auto}.cp-row .ln{grid-column:1/-1}}

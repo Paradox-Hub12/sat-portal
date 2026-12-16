@@ -513,6 +513,8 @@ const CHAPTER_LIST=[
   ["words-in-context","Words in context","craft",0,["words-in-context"]],["text-structure-and-purpose","Text structure and purpose","craft",0,["text-structure-and-purpose"]],["cross-text-connections","Cross-text connections","craft",0,["cross-text-connections"]],
   ["central-ideas-and-details","Central ideas and details","info",0,["central-ideas-and-details"]],["command-of-evidence","Command of evidence: text and data","info",0,["command-of-evidence-textual","command-of-evidence-quantitative"]],["inferences","Inferences","info",0,["inferences"]]
 ];
+/* Area checkpoints at /study/checkpoints/<area slug>/ (assets/checkpoint.js). Must match CHECKPOINTS in tools/pages.js. */
+const CHECKPOINTS_READY=["conv","expr","craft","info","alg","adv","psda","geo"];
 const CHAPTERS_READY=["linear-equations-one-variable","number-types","order-of-operations","positive-and-negative-numbers","like-terms-and-distributing","fractions-decimals-and-percents","exponent-basics","word-problems-into-algebra","sentence-building-blocks"];
 const chapterHref=slug=>`/study/chapters/${slug}/`;
 const chReady=c=>CHAPTERS_READY.includes(c[0]);
@@ -650,7 +652,9 @@ function viewTopic(id){
     <div class="stack" style="gap:10px"><span class="eyebrow">About ${d.pct}% of the ${SECTION_NAME[d.sec]} section</span><h1>${d.name}</h1><p class="lead">${d.intro}</p></div>
     <section class="stack" style="gap:12px" aria-labelledby="skills"><h2 id="skills" style="font-size:1.3rem">Skills in this area</h2><div class="skills">${SKILLS[id].map(skillRow).join("")}</div></section>
     ${(()=>{ const list=CHAPTER_LIST.filter(c=>c[2]===id&&chReady(c)); return list.length?`<section class="stack" style="gap:10px" aria-labelledby="chs"><h2 id="chs" style="font-size:1.3rem">Chapters in this area</h2><p class="note" style="margin:0">The full read for each topic. <a href="${PATH.chapters}">See all chapters</a>.</p><div class="chlist">${list.map(c=>`<a class="chi ready" href="${chapterHref(c[0])}"><span class="t">${c[1]}</span><span class="go" aria-hidden="true">→</span></a>`).join("")}</div></section>`:""; })()}
-    <div class="tcard review" style="flex-direction:row;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px"><div><h3>${d.name} review test</h3><p>About 15 timed questions that mix every skill in this area.</p></div>${BADGE.soon}</div>
+    ${(()=>{ const ready=CHECKPOINTS_READY.includes(id), href=areaHref(id).replace("/study/","/study/checkpoints/"); let best=null; try{ const o=JSON.parse(localStorage.getItem("sat-cp-"+id)); if(o&&o.best!=null) best=o.best+(o.n?"/"+o.n:""); }catch(e){}
+      return ready?`<a class="tcard review cp-card" href="${href}"><div><span class="way-k">Checkpoint</span><h3>${d.name} checkpoint</h3><p>Mixed questions on every skill in this area, with a score for each skill at the end.</p></div><span class="go">${best!=null?`Best ${best} · Try again`:"Start"} <i aria-hidden="true">→</i></span></a>`
+        :`<div class="tcard review" style="flex-direction:row;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px"><div><h3>${d.name} checkpoint</h3><p>Mixed questions on every skill in this area.</p></div>${BADGE.soon}</div>`; })()}
     <details class="guide"><summary>Quick guide: question types, strategies and a worked example</summary>
       <div class="prose">
         ${d.skills.map(s=>`<div class="skill"><span class="nm">${s[0]}</span><p>${s[1]}</p><div class="tip"><b>How to approach it:</b> ${s[2]}</div></div>`).join("")}
@@ -1640,7 +1644,7 @@ function route(){
   else if(pg==="intro") viewIntro();
   else if(pg==="404") view404();
   else if(pg==="chapters") viewChapters();
-  else if(pg==="lesson"||pg==="chapter"||pg==="cheatsheet") setNav("study"); /* drawn by assets/chapter.js and assets/cheatsheet.js */
+  else if(pg==="lesson"||pg==="chapter"||pg==="cheatsheet"||pg==="checkpoint") setNav("study"); /* drawn by assets/chapter.js and assets/cheatsheet.js */
   else if(pg.startsWith("strat")) setNav("strategies"); /* strategy guides are drawn by assets/strategies.js */ /* lesson pages are drawn by assets/lesson.js */
   else viewHome();
   riseIn();

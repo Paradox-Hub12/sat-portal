@@ -252,6 +252,27 @@ const LESSONS = [
 
 // Chapters: the long-form "read it properly" companion to each lesson, at /study/chapters/<slug>/.
 // The words live in src/chapters/<slug>.js; `area` is the Study area page id (as in SKILLS in assets/sat.js).
+// Area checkpoints at /study/checkpoints/<area slug>/, drawn by assets/checkpoint.js from src/checkpoints/<area>.js.
+// Keep in step with CHECKPOINTS_READY in assets/sat.js (the build checks).
+const CHECKPOINTS = [
+  { area: "conv", sec: "rw", title: "Standard English Conventions Checkpoint: SAT Grammar Quiz | My Rough Page",
+    description: "Free 12-question SAT grammar checkpoint: sentence boundaries, punctuation, agreement, verb tense, pronouns and modifiers, with explanations and a score for each skill." },
+  { area: "expr", sec: "rw", title: "Expression of Ideas Checkpoint: SAT Transitions and Notes Quiz | My Rough Page",
+    description: "Free 12-question SAT Expression of Ideas checkpoint: transitions and rhetorical synthesis (student notes) questions, with explanations and a score for each skill." },
+  { area: "craft", sec: "rw", title: "Craft and Structure Checkpoint: SAT Reading Quiz | My Rough Page",
+    description: "Free 12-question SAT Craft and Structure checkpoint: words in context, text structure and purpose, and cross-text connections, with explanations and a score for each skill." },
+  { area: "info", sec: "rw", title: "Information and Ideas Checkpoint: SAT Reading Quiz | My Rough Page",
+    description: "Free 12-question SAT Information and Ideas checkpoint: main ideas, textual and data evidence, and inferences, with explanations and a score for each skill." },
+  { area: "alg", sec: "math", title: "Algebra Checkpoint: SAT Math Quiz | My Rough Page",
+    description: "Free 12-question SAT Algebra checkpoint: linear equations, linear functions, systems and inequalities, from easy to hard, with explanations and a score for each skill." },
+  { area: "adv", sec: "math", title: "Advanced Math Checkpoint: SAT Math Quiz | My Rough Page",
+    description: "Free 12-question SAT Advanced Math checkpoint: equivalent expressions, quadratic and radical equations, and nonlinear functions, with explanations and a score for each skill." },
+  { area: "psda", sec: "math", title: "Problem-Solving and Data Analysis Checkpoint: SAT Math Quiz | My Rough Page",
+    description: "Free 12-question SAT data checkpoint: rates, units, percents, statistics, probability, sampling and studies, with explanations and a score for each skill." },
+  { area: "geo", sec: "math", title: "Geometry and Trigonometry Checkpoint: SAT Math Quiz | My Rough Page",
+    description: "Free 12-question SAT Geometry and Trigonometry checkpoint: angles, triangles, area and volume, trigonometry and circles, with explanations and a score for each skill." },
+];
+
 // Cheat sheets at /study/cheat-sheets/<slug>/, drawn by assets/cheatsheet.js from src/cheatsheets/<slug>.js.
 const CHEATSHEETS = [
   { slug: "math", name: "Math cheat sheet", title: "Digital SAT Math Cheat Sheet: Formulas, Rules and Desmos Tips | My Rough Page",
@@ -282,4 +303,4 @@ const CHAPTERS = [
     description: "A full SAT chapter on linear equations in one variable: balancing, clearing fractions, solution counts, word problems and Desmos, with labs and 6 practice questions." },
 ];
 
-module.exports = { SITE, BRAND, PAGES, LESSONS, CHAPTERS, CHEATSHEETS };
+module.exports = { SITE, BRAND, PAGES, LESSONS, CHAPTERS, CHEATSHEETS, CHECKPOINTS };
