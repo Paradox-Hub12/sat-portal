@@ -1530,10 +1530,10 @@
       "A": "loads during testing, however,",
       "B": "loads, during testing, however,",
       "C": "loads; during testing, however,",
-      "D": "loads, during testing; however,"
+      "D": "loads during testing; however"
      },
      "answer": "C",
-     "explanation": "Choice C is the best answer because the semicolon correctly separates two independent clauses (“The engineers had expected . . . heavy loads” and “during testing, however, the cables stretched . . .”), and the commas correctly set off the supplementary word “however” within the second clause. Choice B is incorrect because it joins two independent clauses with only a comma, creating a comma splice. Choice D is incorrect because the semicolon splits “during testing” from the clause it belongs to, leaving “however” at the start of the second clause and illogically placing “during testing” in the first. Choice A is incorrect because it also creates a comma splice and attaches “during testing” to the first clause."
+     "explanation": "Choice C is the best answer because the semicolon correctly separates two independent clauses (“The engineers had expected . . . heavy loads” and “during testing, however, the cables stretched . . .”), and the commas correctly set off the supplementary word “however” within the second clause. Choice B is incorrect because it joins two independent clauses with only a comma, creating a comma splice. Choice D is incorrect because it leaves out the comma needed after “however” at the start of the second clause, and it attaches “during testing” to the first clause. Choice A is incorrect because it also creates a comma splice and attaches “during testing” to the first clause."
     },
     {
      "id": "rw2h-21",

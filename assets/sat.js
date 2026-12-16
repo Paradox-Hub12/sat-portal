@@ -940,7 +940,7 @@ function makeOrder(ft, prev){
     for(let tries=0;tries<5000;tries++){
       const os=mc.map(q=>{ const po=prev&&prev[q.id]; let o; do{ o=shuf(q.c.length); }while(po&&o.indexOf(q.a)===po.indexOf(q.a)); return o; }), keys=mc.map((q,i)=>os[i].indexOf(q.a));
       const cnt=[0,0,0,0]; keys.forEach(k=>cnt[k]++);
-      let run=1, ok=Math.max(...cnt)<=0.35*keys.length;
+      let run=1, ok=Math.max(...cnt)<=Math.max(0.35*keys.length, Math.ceil(keys.length/4));  // small modules (e.g. 5 multiple-choice items) cannot meet 35%
       for(let i=1;ok&&i<keys.length;i++){ run=keys[i]===keys[i-1]?run+1:1; if(run>2) ok=false; }
       if(ok||tries===4999){ mc.forEach((q,i)=>ord[q.id]=os[i]); break; }
     }

@@ -1373,7 +1373,7 @@
       "D": "86"
      },
      "answer": "D",
-     "explanation": "Choice D is correct. If a small panel takes <i>s</i> minutes and a large panel takes <i>ℓ</i> minutes, then 5<i>s</i> + 3<i>ℓ</i> = 46 and 2<i>s</i> + 4<i>ℓ</i> = 40. Adding the two equations gives 7<i>s</i> + 7{ℓ} = 46 + 40 = 86. (Solving fully gives <i>s</i> = 32/7 and {ℓ} = 54/7.) Choice C is the time for the first order only. Choice A is twice the time for the second order. Choice B is twice the time for the first order."
+     "explanation": "Choice D is correct. If a small panel takes <i>s</i> minutes and a large panel takes <i>ℓ</i> minutes, then 5<i>s</i> + 3<i>ℓ</i> = 46 and 2<i>s</i> + 4<i>ℓ</i> = 40. Adding the two equations gives 7<i>s</i> + 7<i>ℓ</i> = 46 + 40 = 86. (Solving fully gives <i>s</i> = 32/7 and <i>ℓ</i> = 54/7.) Choice C is the time for the first order only. Choice A is twice the time for the second order. Choice B is twice the time for the first order."
     },
     {
      "id": "math1-22",
