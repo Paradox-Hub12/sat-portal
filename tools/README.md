@@ -72,3 +72,12 @@ One mixed quiz per area at `/study/checkpoints/<area slug>/` (12 questions, easy
 Questions live in `src/checkpoints/<area id>.js` (`answer` is the index as written; the page reshuffles choices with the 35% / no-3-in-a-row rule).
 List and SEO text: `CHECKPOINTS` in `tools/pages.js`; also add the area id to `CHECKPOINTS_READY` in `assets/sat.js` (the build fails if they differ).
 `assets/checkpoint.js` draws them, `assets/checkpoint.css` styles them. Best scores are saved in localStorage as `sat-cp-<area id>` and shown on the area page.
+
+Accounts (optional sign-in): `assets/account/account.js` draws the Sign in box and account menu and keeps progress in
+step with the person's account (Firebase project myroughpage-12d32, one account for every My Rough Page site). It
+loads only after a tap on Sign in, or when the browser is already signed in (`mrp-acct` in localStorage). Which keys
+sync and how two copies are merged (lists joined, best scores kept, nothing lost) is in the ACCOUNT section at the
+end of `assets/sat.js`. The same `account.js` is in the myroughpage-home repo (its Account page): change both together.
+Database rules: `firestore.rules` in myroughpage-home. `assets/account/firebase.js` is the Firebase SDK, bundled with
+
+    npm i firebase esbuild && npx esbuild tools/firebase-entry.js --bundle --format=esm --minify --legal-comments=none --outfile=assets/account/firebase.js
