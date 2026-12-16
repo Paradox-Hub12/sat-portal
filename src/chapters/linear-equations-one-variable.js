@@ -9,6 +9,7 @@ module.exports = {
   unit: "Math · Unit 1: Algebra · Chapter 1",
   minutes: 15,
   lesson: "linear-equations-one-variable",
+  next: ["linear-inequalities", "Linear inequalities"],
   intro: "This is the full chapter: the why behind every step, the ways the SAT makes these equations harder, and when Desmos is faster than doing it by hand. Short on time? The quick lesson covers the core in 10 minutes.",
   inShort: [
     "Do the same thing to both sides, and undo operations in reverse order.",

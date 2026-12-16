@@ -282,6 +282,12 @@ const CHEATSHEETS = [
 ];
 
 const CHAPTERS = [
+  { slug: "linear-inequalities", area: "alg", title: "Linear Inequalities, Explained: SAT Chapter | My Rough Page",
+    description: "Free SAT chapter on linear inequalities: solving and flipping the sign, compound inequalities, writing inequalities from words, and graphing inequalities in two variables, with practice." },
+  { slug: "slope-and-linear-equations", area: "alg", title: "Slope and Linear Equations, Explained: SAT Chapter | My Rough Page",
+    description: "Free SAT chapter on slope and lines: rise over run, slope-intercept, point-slope and standard form, parallel and perpendicular lines, and slope in context, with practice." },
+  { slug: "systems-of-equations", area: "alg", title: "Systems of Equations and Solution Counts: SAT Chapter | My Rough Page",
+    description: "Free SAT chapter on systems of linear equations: substitution, elimination, how to tell if there are zero, one or infinitely many solutions, and word problems, with practice." },
   { slug: "number-types", area: "alg", title: "Number Types for the SAT: Integers, Primes, Factors | My Rough Page",
     description: "Free SAT math basics chapter: integers, rational and irrational numbers, even and odd rules, primes, factors, GCF, LCM and remainders, with step-by-step examples and practice." },
   { slug: "order-of-operations", area: "alg", title: "Order of Operations for the SAT, Explained Simply | My Rough Page",
