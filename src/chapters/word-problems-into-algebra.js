@@ -5,9 +5,9 @@ const M = (s) => `<span class="ls-math">${s}</span>`;
 module.exports = {
   h1: "Turning word problems into algebra",
   unit: "Math · Basics · Chapter 7",
-  minutes: 10,
+  minutes: 14,
   next: ["sentence-building-blocks", "Subjects, verbs and sentence parts"],
-  intro: "About a third of SAT Math is written in words. The math inside is usually simple; the skill is translating the sentence into an equation without flipping anything around.",
+  intro: "About a third of SAT Math is written in words. The math inside is usually simple; the skill is translating the sentence into an equation without flipping anything around. This chapter gives you a phrase dictionary, a five-step method, the common problem types (rates, totals, two unknowns), and the reading habits that stop you answering the wrong question.",
   inShort: [
     "Name the unknown with a letter and write down what it stands for.",
     "\"Is\" and \"total\" mean =. \"Per\" and \"each\" mean multiply. \"Less than\" flips the order.",
@@ -67,6 +67,40 @@ module.exports = {
           ["Translate.", `${M("n + (n + 1) + (n + 2) = 72")}.`],
           ["Solve.", `${M("3n + 3 = 72")}, so n = 23.`],
           ["Answer the question.", "The integers are 23, 24, 25. The largest is 25, not n."]] }
+    },
+    {
+      id: "why", title: "Why word problems feel hard",
+      short: "The difficulty is in the reading, not the math. Slow down on the sentence and the algebra is usually one or two steps.",
+      body: `<p>Most students who miss word problems can solve the equation perfectly well. They miss because they wrote the wrong equation, or because they answered a different question from the one asked.</p>
+<p>So the skill splits into three parts: <b>reading</b> (what is unknown, what is given, what is asked), <b>translating</b> (turning phrases into symbols), and <b>checking</b> (does the answer make sense in the story?). The algebra in the middle is the same algebra you already know.</p>
+<p>A useful habit: before writing anything, say in plain words what you are looking for. \"I need the number of hours.\" That one sentence stops a lot of mistakes.</p>`
+    },
+    {
+      id: "totals", title: "Totals with two kinds of things",
+      short: "Count equation plus value equation. Or write the second amount as (total − x).",
+      body: `<p>A classic type: two kinds of tickets, coins or items, with a total count and a total value.</p>
+<div class="ch-worked"><p><b>Example.</b> A bakery sold 40 pastries, some muffins at $3 and some scones at $5, for $164 in all. How many scones were sold?</p>
+<p>Let s = scones. Then the muffins are ${M("40 − s")}, since together they make 40.</p>
+<p>Value: ${M("5s + 3(40 − s) = 164")}, so ${M("5s + 120 − 3s = 164")}, ${M("2s = 44")}, ${M("s = 22")}.</p>
+<p>Check: 22 scones ($110) and 18 muffins ($54) make $164. ✓</p></div>
+<p>You could also write a system: ${M("t + s = 40")} and ${M("3t + 5s = 164")}. Both routes give the same answer; writing the second amount as \"total minus x\" just saves a step.</p>`
+    },
+    {
+      id: "rates", title: "Rates, units and per",
+      short: "\"Per\" means divide when you find a rate and multiply when you use one. Let the units guide you.",
+      body: `<p>A rate is one quantity per another: miles per hour, dollars per pound, pages per minute. Distance = rate × time is the model for all of them.</p>
+<p>Units are a free check. If a car goes 55 miles per hour for ${M("t")} hours, then ${M("55t")} has units of (miles/hour) × hours = miles. If your expression has the wrong units, it's the wrong expression.</p>
+<p>Two-step rate questions are common: a printer prints 18 pages per minute; how many minutes for 4 reports of 45 pages each? Total pages ${M("4 × 45 = 180")}, then ${M("180 ÷ 18 = 10")} minutes.</p>
+<p>When two things move toward each other, their rates add; when one chases the other, they subtract. Two hikers 15 miles apart walking toward each other at 2 and 3 mph close the gap at 5 mph and meet after 3 hours.</p>`
+    },
+    {
+      id: "sat", title: "How the SAT makes it harder",
+      short: "Extra numbers, answers for the wrong quantity, and \"which equation\" questions instead of \"solve\".",
+      body: `<ul><li><b>Extra information.</b> Not every number in the problem is needed. Don't force all of them into the equation.</li>
+<li><b>The wrong quantity as a choice.</b> If you solve for the smaller number and the question asks for the larger, the smaller number will be sitting there as a wrong answer. Underline what the question asks.</li>
+<li><b>\"Which equation models…\"</b> Many questions never ask you to solve. They ask you to pick the setup. Translate first, then match; don't solve and work backward.</li>
+<li><b>Interpretation.</b> \"What does 15 represent in ${M("C = 15n + 40")}?\" A number multiplied by the variable is a rate; a number on its own is a starting or fixed amount.</li></ul>
+<p><b>Timing.</b> Most of these take under a minute once the equation is right. If you are stuck, plug a choice back into the story; that often finishes the problem faster than algebra.</p>`
     }
   ],
   check: [
@@ -81,7 +115,13 @@ module.exports = {
     { lvl: "Medium", stem: `A phone battery is at 80% charge. During use, it loses 5 percentage points of charge each hour. Which expression gives the battery's charge, in percent, after ${M("t")} hours of use?`, choices: [`${M("80 − 5t")}`, `${M("5t − 80")}`, `${M("80t − 5")}`, `${M("80 + 5t")}`], answer: 0,
       why: ["Start at 80 and lose 5 for each hour.", "This is negative at the start (t = 0), but the battery begins at 80%.", "This multiplies the starting charge by the hours.", "The battery loses charge, so the 5t is subtracted."] },
     { lvl: "Hard", stem: "Tank A holds 600 liters and drains at 20 liters per minute. At the same time, tank B starts with 150 liters and fills at 25 liters per minute. After how many minutes will the two tanks hold the same amount of water?", num: 10,
-      exp: "Tank A: 600 − 20m. Tank B: 150 + 25m. Set them equal: 600 − 20m = 150 + 25m, so 450 = 45m and m = 10. Check: both hold 400 liters ✓" }
+      exp: "Tank A: 600 − 20m. Tank B: 150 + 25m. Set them equal: 600 − 20m = 150 + 25m, so 450 = 45m and m = 10. Check: both hold 400 liters ✓" },
+    { lvl: "Easy", stem: `Which expression represents \"the quotient of ${M("k")} and 4, increased by 6\"?`, choices: [`${M("k/4 + 6")}`, `${M("(k + 6)/4")}`, `${M("4k + 6")}`, `${M("k/(4 + 6)")}`], answer: 0,
+      why: ["First divide k by 4, then add 6.", "This adds 6 before dividing.", "A quotient means divide, not multiply.", "This divides k by 10."] },
+    { lvl: "Medium", stem: "A school sold 50 raffle tickets. Adult tickets cost $12 and student tickets cost $7. The total was $460. How many adult tickets were sold?", num: 22,
+      exp: "Let a = adult tickets, so 50 − a are student tickets. 12a + 7(50 − a) = 460, so 5a + 350 = 460 and a = 22. Check: 22 × 12 + 28 × 7 = 264 + 196 = 460." },
+    { lvl: "Hard", stem: "A bike-share service charges a fixed unlock fee plus a constant amount per mile. A 6-mile ride costs $17 and a 10-mile ride costs $25. What is the unlock fee, in dollars?", num: 5,
+      exp: "The extra 4 miles cost 25 − 17 = $8, so the rate is $2 per mile. For 6 miles that's $12, so the unlock fee is 17 − 12 = $5." }
   ],
   takeaway: "Name the unknown, translate phrase by phrase (watch \"less than\"), and write a starting value plus a rate times a count. Then reread the question before you answer."
 };

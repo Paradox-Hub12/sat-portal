@@ -5,9 +5,9 @@ const M = (s) => `<span class="ls-math">${s}</span>`;
 module.exports = {
   h1: "Order of operations",
   unit: "Math · Basics · Chapter 2",
-  minutes: 8,
+  minutes: 13,
   next: ["positive-and-negative-numbers", "Positive and negative numbers"],
-  intro: "Every expression on the SAT has exactly one value, because everyone works it out in the same order. This chapter shows that order and the three spots where students slip.",
+  intro: "Every expression on the SAT has exactly one value, because everyone works it out in the same order. This chapter explains why the order exists, shows it step by step, covers the hidden grouping symbols people miss, and points out the three spots where students slip most: ties, negatives and substituted values.",
   inShort: [
     "Grouping first, then exponents, then × and ÷ left to right, then + and − left to right.",
     "× doesn't beat ÷, and + doesn't beat −. Ties go left to right.",
@@ -67,6 +67,27 @@ module.exports = {
           ["Exponent first.", `${M("(−2)² = 4")}, so ${M("3(4) − 4(−2) + 1")}.`],
           ["Multiply.", `${M("12 + 8 + 1")}. Note that ${M("−4(−2) = +8")}.`],
           ["Add.", "21. Writing 3 · (−4) or 12 − 8 are the usual slips."]] }
+    },
+    {
+      id: "hidden", title: "Hidden grouping symbols",
+      short: "Fraction bars, square roots and absolute value bars all act like parentheses.",
+      body: `<p>Parentheses are the obvious grouping symbol, but three others work the same way, even though they don't look like it:</p>
+<ul><li><b>A fraction bar</b> groups everything above it and everything below it. ${M("(6 + 9) / 3")} is ${M("15 / 3 = 5")}, not ${M("6 + 3 = 9")}.</li>
+<li><b>A square root sign</b> groups everything under it. ${M("√(16 + 9) = √25 = 5")}, not ${M("4 + 3 = 7")}.</li>
+<li><b>Absolute value bars</b> group what's inside. ${M("|2 − 9| = |−7| = 7")}. Work out the inside first, then take the distance from zero.</li></ul>
+<p>A minus sign in front of a group affects everything in it: ${M("10 − (4 − 1) = 10 − 3 = 7")}, which is the same as ${M("10 − 4 + 1")}. Dropping the parentheses without flipping the inside signs gives the wrong 5.</p>`
+    },
+    {
+      id: "why", title: "Why the order matters on the SAT",
+      short: "Answer choices are built from the common order mistakes. A calculator follows the order too, so type groups carefully.",
+      body: `<p>Wrong answer choices on the SAT are rarely random. For an expression like ${M("20 − 6 × 2")}, you can expect to see 8 (the right answer) next to 28 (working left to right: ${M("14 × 2")}). Knowing the order means you won't be tempted by the trap.</p>
+<p>Calculators, including Desmos, follow the same order. That's helpful, but only if you type the grouping yourself. To enter ${M("(12 + 3 × 4) / (2³ − 2)")}, type the parentheses; without them, Desmos reads ${M("12 + 3 × 4 / 2³ − 2")} and gives 11.5 instead of 4.</p>`
+    },
+    {
+      id: "timing", title: "Timing and checks",
+      short: "Rewrite one step per line. It's faster than redoing a whole problem.",
+      body: `<p>For long expressions, write a new line after each step, as in the lab above. It feels slower but is much faster than discovering a slip at the end and starting over.</p>
+<p>A quick check: estimate. ${M("2(5 − 8)² − 10 ÷ 5")} has a squared part, so it should be positive and fairly large; a negative answer means a sign slipped somewhere.</p>`
     }
   ],
   check: [
@@ -79,7 +100,13 @@ module.exports = {
     { lvl: "Medium", stem: `What is the value of ${M("(18 − 2 × 3) / (3² − 5)")}?`, num: 3,
       exp: "The fraction bar groups the top and the bottom. Top: 2 × 3 = 6 first, then 18 − 6 = 12. Bottom: 3² = 9 first, then 9 − 5 = 4. 12 ÷ 4 = 3." },
     { lvl: "Hard", stem: `If ${M("a = 4")} and ${M("b = −2")}, what is the value of ${M("(a − 3b)² ÷ (a + b)")}?`, choices: ["50", "2", "5", "200"], answer: 0,
-      why: ["a − 3b = 4 − 3(−2) = 10, so 10² = 100. a + b = 2. 100 ÷ 2 = 50.", "This uses 4 − 6 = −2 for a − 3b, losing the sign: (−2)² ÷ 2.", "This forgets to square: 10 ÷ 2.", "This multiplies by (a + b) instead of dividing."] }
+      why: ["a − 3b = 4 − 3(−2) = 10, so 10² = 100. a + b = 2. 100 ÷ 2 = 50.", "This uses 4 − 6 = −2 for a − 3b, losing the sign: (−2)² ÷ 2.", "This forgets to square: 10 ÷ 2.", "This multiplies by (a + b) instead of dividing."] },
+    { lvl: "Easy", stem: `What is the value of ${M("5 + 3 × (8 − 6)²")}?`, choices: ["17", "32", "41", "11"], answer: 0,
+      why: ["Parentheses: 2. Exponent: 4. Multiply: 12. Add: 17.", "This adds 5 + 3 first, then multiplies by 4.", "This squares 3 × 2 instead of only the 2.", "This forgets to square: 5 + 3 × 2."] },
+    { lvl: "Medium", stem: `What is the value of ${M("|3 − 8| − 2 × 3")}?`, num: -1,
+      exp: "The absolute value bars group 3 − 8 = −5, and |−5| = 5. Then multiply: 2 × 3 = 6. Finally 5 − 6 = −1." },
+    { lvl: "Hard", stem: `What is the value of ${M("4x² − 2x")} when ${M("x = −1/2")}?`, num: 2,
+      exp: "4(−1/2)² − 2(−1/2) = 4(1/4) + 1 = 1 + 1 = 2. Squaring the negative fraction gives a positive 1/4." }
   ],
   takeaway: "Groups, then exponents, then × and ÷ left to right, then + and − left to right. Put every substituted negative in parentheses so the exponent and the signs come out right."
 };

@@ -3,9 +3,9 @@
 module.exports = {
   h1: "Subjects, verbs and sentence parts",
   unit: "Reading and Writing · Basics · Chapter 8",
-  minutes: 9,
+  minutes: 14,
   next: ["sentence-boundaries-and-punctuation", "Sentence boundaries and punctuation"],
-  intro: "Every grammar question on the SAT tests how sentence parts fit together. You don't need the grammar names for their own sake, but you do need to spot a subject, a verb and a complete thought quickly.",
+  intro: "Every grammar question on the SAT tests how sentence parts fit together. You don't need the grammar names for their own sake, but you do need to spot a subject, a verb and a complete thought quickly. This chapter builds that skill from zero: the parts of a sentence, clauses and phrases, tricky subjects, modifiers that land in the wrong place, and how the SAT turns all of it into questions.",
   inShort: [
     "A complete sentence needs a subject, a main verb, and a complete thought.",
     "An independent clause can stand alone. A dependent clause starts with a word like because, although or which, and can't.",
@@ -54,6 +54,44 @@ module.exports = {
 <li><b>Agreement.</b> Find the true subject, then match the verb: singular with singular, plural with plural.</li>
 <li><b>Joining clauses.</b> Two independent clauses need a period, a semicolon, or a comma plus and, but, or, so. A dependent clause attaches with a comma or nothing.</li></ol>
 <p>The next chapter, on sentence boundaries and punctuation, builds on these parts.</p>`
+    },
+    {
+      id: "why", title: "Why sentence parts matter",
+      short: "Grammar questions are really structure questions. Find the skeleton of the sentence and most answers become clear.",
+      body: `<p>About a quarter of the Reading and Writing section tests Standard English conventions: punctuation, verb forms, agreement and sentence boundaries. Almost every one of those questions comes down to the same skill: finding the skeleton of the sentence underneath all the extra words.</p>
+<p>A sentence's skeleton is its <b>subject</b> (who or what) and its <b>main verb</b> (what the subject does or is). Everything else, such as descriptions, phrases and side comments, hangs off that skeleton. Long SAT sentences are long on purpose, so that the skeleton is harder to see.</p>
+<p>The quick kit of word types you need:</p>
+<ul><li><b>Nouns</b> name things (<i>river, scientist, idea</i>). <b>Pronouns</b> stand in for them (<i>it, they, which</i>).</li>
+<li><b>Verbs</b> show action or state (<i>runs, was, seemed</i>).</li>
+<li><b>Modifiers</b> describe: adjectives describe nouns (<i>a <b>rusty</b> gate</i>), adverbs describe verbs (<i>moved <b>slowly</b></i>), and whole phrases can describe too (<i>a gate <b>with a broken hinge</b></i>).</li>
+<li><b>Conjunctions</b> join parts: <i>and, but, so</i> join equals; <i>because, although, when</i> make a clause dependent.</li></ul>`
+    },
+    {
+      id: "tricky", title: "Tricky subjects",
+      short: "Inverted sentences, \"each\" and \"everyone\", \"or\" and \"nor\", and compound subjects all need a second look.",
+      body: `<ul><li><b>Inverted order.</b> In <i>Behind the station <b>were</b> two old <b>buses</b></i>, the subject comes after the verb. Flip it to check: <i>two old buses were behind the station</i>. Sentences starting with <i>There is / There are</i> work the same way.</li>
+<li><b>Compound subjects.</b> Two subjects joined by <i>and</i> are plural: <i>The map and the compass <b>are</b> in the drawer.</i></li>
+<li><b>Or and nor.</b> The verb agrees with the subject <b>closer</b> to it: <i>Either the teachers or the principal <b>is</b> going</i>, but <i>Either the principal or the teachers <b>are</b> going.</i></li>
+<li><b>Each, every, everyone, nobody.</b> These are singular: <i>Each of the paintings <b>was</b> restored.</i> \"Of the paintings\" is a phrase; the subject is <i>each</i>.</li>
+<li><b>Collective nouns</b> such as <i>team, committee, flock</i> are usually singular on the SAT: <i>The committee <b>has</b> voted.</i></li></ul>`
+    },
+    {
+      id: "modifiers", title: "Modifiers in the right place",
+      short: "An opening descriptive phrase must be followed right away by the thing it describes.",
+      body: `<p>A modifier describes whatever it sits next to. When it sits next to the wrong thing, the sentence says something silly.</p>
+<div class="ch-worked"><p><b>Example.</b> <i>Covered in snow, the hikers photographed the peak.</i></p>
+<p>The opening phrase <i>covered in snow</i> describes whatever comes right after the comma, so this says the hikers were covered in snow. If the peak was snowy, the peak must come next: <i>Covered in snow, the peak was photographed by the hikers</i>, or better, <i>The hikers photographed the snow-covered peak.</i></p></div>
+<p>On the SAT, these questions give you an opening phrase and four ways to finish the sentence. Ask \"who or what is doing this?\" and pick the choice that names it <b>immediately</b> after the comma. A choice that starts with a possessive (<i>the hikers' camera</i>) usually fails, because the camera, not the hikers, becomes the thing described.</p>`
+    },
+    {
+      id: "timing", title: "Timing and a quick routine",
+      short: "Read the whole sentence, cross out the extras, check the skeleton. About 30 seconds.",
+      body: `<p>Grammar questions are the fastest in the section, so they bank time for the longer reading questions. A routine that works:</p>
+<ol><li>Read the whole sentence, not just the blank.</li>
+<li>Mentally cross out prepositional phrases and anything between commas.</li>
+<li>Find the subject and main verb, and check whether the blank is part of the skeleton.</li>
+<li>Pick the choice that keeps one complete, correctly joined sentence.</li></ol>
+<p>If two choices both look grammatical, read each one in full. Often only one of them leaves the sentence with a main verb.</p>`
     }
   ],
   check: [
@@ -66,7 +104,13 @@ module.exports = {
     { lvl: "Medium", stem: "Which choice is an independent clause?", choices: ["the tide rose quickly", "when the tide rose", "rising quickly over the rocks", "which rose quickly"], answer: 0,
       why: ["Subject (tide) and verb (rose), with no dependent word: it can stand alone.", "\"When\" makes it dependent.", "A phrase: no subject, and rising isn't a main verb.", "\"Which\" makes it dependent, and it has no subject of its own."] },
     { lvl: "Hard", stem: "The sculptures that the artist carved from driftwood along the northern coast ______ now displayed in a museum in Oslo.<br>Which choice completes the text so that it conforms to the conventions of Standard English?", choices: ["are", "is", "being", "has been"], answer: 0,
-      why: ["The subject is sculptures (plural), so the verb is are.", "\"Is\" agrees with coast or driftwood, not the real subject.", "\"Being\" can't be a main verb, so the sentence would be a fragment.", "\"Has been\" is singular and doesn't agree with sculptures."] }
+      why: ["The subject is sculptures (plural), so the verb is are.", "\"Is\" agrees with coast or driftwood, not the real subject.", "\"Being\" can't be a main verb, so the sentence would be a fragment.", "\"Has been\" is singular and doesn't agree with sculptures."] },
+    { lvl: "Easy", stem: "Behind the old barn ______ two rusted tractors.<br>Which choice completes the text so that it conforms to the conventions of Standard English?", choices: ["sit", "sits", "sitting", "to sit"], answer: 0,
+      why: ["The subject comes after the verb: two rusted tractors (plural) sit behind the barn.", "\"Sits\" agrees with barn, which is inside the phrase \"behind the old barn\".", "\"Sitting\" can't be a main verb on its own.", "\"To sit\" can't be a main verb."] },
+    { lvl: "Medium", stem: "Neither the director nor the actors ______ prepared for the sudden power outage.<br>Which choice completes the text so that it conforms to the conventions of Standard English?", choices: ["had", "has", "having", "was"], answer: 0,
+      why: ["With \"nor\", the verb agrees with the closer subject, actors. \"Had\" works with a plural subject.", "\"Has\" is singular and would agree only with director.", "\"Having\" can't be the main verb, so the sentence would be a fragment.", "\"Was\" is singular, and \"was prepared for the outage\" changes the meaning to something done to them."] },
+    { lvl: "Hard", stem: "Walking along the trail at dawn, ______<br>Which choice completes the text so that it conforms to the conventions of Standard English?", choices: ["the hikers spotted a family of deer.", "a family of deer was spotted by the hikers.", "the hikers' camera captured a family of deer.", "a family of deer appeared in front of the hikers."], answer: 0,
+      why: ["The hikers were walking, so they must come right after the comma.", "This says the deer were walking along the trail, watching themselves.", "This says the camera was walking.", "This says the deer were the ones walking."] }
   ],
   takeaway: "Find the subject by crossing out phrases and extra information, make sure it has a real main verb, and only let an independent clause stand alone. Those three checks unlock most SAT grammar questions."
 };

@@ -6,9 +6,9 @@ const M = (s) => `<span class="ls-math">${s}</span>`;
 module.exports = {
   h1: "Number types",
   unit: "Math · Basics · Chapter 1",
-  minutes: 8,
+  minutes: 14,
   next: ["order-of-operations", "Order of operations"],
-  intro: "SAT questions use words like integer, rational, prime and factor without explaining them. This chapter makes sure each one means something exact to you.",
+  intro: "SAT questions use words like integer, rational, prime and factor without explaining them, and a single misread word can turn a right method into a wrong answer. This chapter makes sure each one means something exact to you, shows the divisibility shortcuts that save time, and explains how these words set hidden limits in SAT questions.",
   inShort: [
     "Integers are whole numbers and their negatives. Rational numbers can be written as a fraction of integers.",
     "A prime has exactly two factors: 1 and itself. 1 is not prime, and 2 is the only even prime.",
@@ -66,6 +66,36 @@ module.exports = {
           ["Break into primes.", `${M("6 = 2 · 3")} and ${M("8 = 2³")}.`],
           ["Take every prime at its highest power.", `${M("2³ · 3 = 24")}.`],
           ["Answer.", "24 seconds. (48 also works, but it isn't the next time. 6 × 8 = 48 is the usual slip.)"]] }
+    },
+    {
+      id: "divide", title: "Divisibility shortcuts",
+      short: "Quick tests tell you whether a number divides evenly, without long division.",
+      body: `<p>These tests check whether one number is a factor of another in seconds:</p>
+<ul><li><b>2:</b> the last digit is even (0, 2, 4, 6, 8).</li>
+<li><b>3:</b> the digits add to a multiple of 3. For 4,281: ${M("4 + 2 + 8 + 1 = 15")}, so yes.</li>
+<li><b>4:</b> the last two digits form a multiple of 4. 3,716 ends in 16, so yes.</li>
+<li><b>5:</b> the last digit is 0 or 5.</li>
+<li><b>6:</b> it passes the tests for both 2 and 3.</li>
+<li><b>9:</b> the digits add to a multiple of 9.</li>
+<li><b>10:</b> the last digit is 0.</li></ul>
+<p>These help with prime checks, simplifying fractions and remainder questions. They also help in reverse: if a question says a number is divisible by 6, you know it's even and a multiple of 3.</p>`
+    },
+    {
+      id: "sat", title: "How these words set limits on the SAT",
+      short: "Words like positive, integer, distinct and consecutive narrow the possible answers. Read them as rules.",
+      body: `<p>Many SAT questions hide a condition in one word. Treat each as a rule your answer must obey:</p>
+<ul><li><b>Positive</b> means greater than 0, so 0 doesn't count. <b>Nonnegative</b> means 0 or more.</li>
+<li><b>Integer</b> rules out fractions and decimals. If x must be an integer and ${M("x < 4.6")}, the greatest x is 4.</li>
+<li><b>Distinct</b> means all different from each other.</li>
+<li><b>Consecutive integers</b> follow one after another, like ${M("n, n + 1, n + 2")}. Consecutive even integers go up by 2: ${M("n, n + 2, n + 4")}.</li>
+<li><b>Digit</b> means one of 0 to 9.</li></ul>
+<p>When a question asks \"which could be the value\" or \"which must be true\", test each choice against every rule. For \"must be true\", one counterexample rules a choice out.</p>`
+    },
+    {
+      id: "timing", title: "Timing and checks",
+      short: "Use small examples to test rules about even, odd and primes.",
+      body: `<p>When a question is about even, odd or sign rules with letters, plug in small numbers. If ${M("n")} is odd, try ${M("n = 3")}: then ${M("n + 1 = 4")} is even and ${M("3n = 9")} is odd. One example can't prove a \"must be true\", but it can quickly rule choices out.</p>
+<p>For factor and multiple questions, break numbers into primes on scrap paper. It takes 10 seconds and makes the GCF and LCM almost automatic. Desmos has ${M("gcd(48, 72)")} and ${M("lcm(6, 8)")} built in if you want to check.</p>`
     }
   ],
   check: [
@@ -78,7 +108,13 @@ module.exports = {
     { lvl: "Medium", stem: `If ${M("n")} is an odd integer, which of the following must be even?`, choices: [`${M("n + 1")}`, `${M("3n")}`, `${M("n²")}`, `${M("2n + 1")}`], answer: 0,
       why: ["odd + odd = even, and 1 is odd.", "odd × odd = odd.", "n² = n × n, which is odd × odd = odd.", "2n is even, and even + 1 is odd."] },
     { lvl: "Hard", stem: `When the positive integer ${M("k")} is divided by 7, the remainder is 4. What is the remainder when ${M("2k")} is divided by 7?`, num: 1,
-      exp: "Write k = 7q + 4. Then 2k = 14q + 8 = 7(2q + 1) + 1, so the remainder is 1. Check with k = 11: 22 ÷ 7 = 3 remainder 1 ✓" }
+      exp: "Write k = 7q + 4. Then 2k = 14q + 8 = 7(2q + 1) + 1, so the remainder is 1. Check with k = 11: 22 ÷ 7 = 3 remainder 1 ✓" },
+    { lvl: "Easy", stem: "Which of the following numbers is divisible by 9?", choices: ["2,754", "3,562", "4,128", "6,301"], answer: 0,
+      why: ["2 + 7 + 5 + 4 = 18, a multiple of 9.", "3 + 5 + 6 + 2 = 16, not a multiple of 9.", "4 + 1 + 2 + 8 = 15, a multiple of 3 but not 9.", "6 + 3 + 0 + 1 = 10, not a multiple of 9."] },
+    { lvl: "Medium", stem: "What is the greatest common factor of 48 and 72?", num: 24,
+      exp: "48 = 2⁴ · 3 and 72 = 2³ · 3². They share 2³ · 3 = 24." },
+    { lvl: "Medium", stem: "How many positive integers less than 50 are multiples of both 6 and 8?", num: 2,
+      exp: "A multiple of both 6 and 8 is a multiple of their LCM, 24. Below 50, those are 24 and 48." }
   ],
   takeaway: "Know the families (integers, rationals, irrationals), the even and odd rules, and what makes a number prime. Break numbers into primes to find factors, the GCF and the LCM."
 };

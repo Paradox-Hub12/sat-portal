@@ -5,9 +5,9 @@ const M = (s) => `<span class="ls-math">${s}</span>`;
 module.exports = {
   h1: "Like terms and distributing",
   unit: "Math · Basics · Chapter 4",
-  minutes: 9,
+  minutes: 13,
   next: ["fractions-decimals-and-percents", "Fractions, decimals and percents"],
-  intro: "Simplifying an expression comes down to two moves: multiply out the parentheses, then combine what matches. Almost every algebra question on the SAT starts with them.",
+  intro: "Simplifying an expression comes down to two moves: multiply out the parentheses, then combine what matches. Almost every algebra question on the SAT starts with them. This chapter explains why those moves work, walks through the sign slips that cause most errors, and shows how the SAT uses them in \"equivalent expression\" questions.",
   inShort: [
     "Like terms have the same letters with the same exponents: 3x² and −5x² match, 3x² and 3x don't.",
     "To combine like terms, add the numbers in front (the coefficients) and keep the letter part.",
@@ -22,7 +22,8 @@ module.exports = {
     {
       id: "terms", title: "Terms and like terms",
       short: "A term is a number, letters, or both multiplied together. Like terms have matching letter parts.",
-      body: `<p>In ${M("7x² − 3x + 2x² + 5")} there are four terms. The <b>coefficient</b> is the number in front: 7, −3, 2. A term with no letter, like 5, is a <b>constant</b>.</p>
+      body: `<p>Think of a letter as a label for an unknown amount. ${M("3x")} means three of the same unknown thing, just as "3 boxes" means three boxes of the same size. ${M("3x + 4x")} is 7 of those things, but ${M("3x + 4y")} is three of one thing and four of another; they can't merge into one term. That is the whole idea behind like terms.</p>
+<p>In ${M("7x² − 3x + 2x² + 5")} there are four terms. The <b>coefficient</b> is the number in front: 7, −3, 2. A term with no letter, like 5, is a <b>constant</b>.</p>
 <p><b>Like terms</b> have exactly the same letters raised to the same powers. ${M("7x²")} and ${M("2x²")} are like terms, so they combine to ${M("9x²")}. ${M("−3x")} has no partner, so the expression simplifies to ${M("9x² − 3x + 5")}.</p>
 <p>${M("xy")} and ${M("yx")} are like terms (order doesn't matter in multiplication). ${M("x²")} and ${M("x")} are not.</p>`
     },
@@ -61,6 +62,26 @@ module.exports = {
           ["Combine the x-terms.", `${M("(3a + 4)x − 6")}.`],
           ["Match with 19x − 6.", `${M("3a + 4 = 19")}, and −6 matches −6 ✓.`],
           ["Solve.", `${M("3a = 15")}, so a = 5.`]] }
+    },
+    {
+      id: "why", title: "Why distributing works",
+      short: "Multiplying a sum means multiplying each part. A rectangle split in two shows it.",
+      body: `<p>Picture a rectangle 3 units tall and ${M("(x + 4)")} units wide. Its area is ${M("3(x + 4)")}. Split it into two smaller rectangles, one ${M("3 × x")} and one ${M("3 × 4")}. The total area hasn't changed, so ${M("3(x + 4) = 3x + 12")}.</p>
+<p>That's the <b>distributive property</b>: the outside factor has to reach every part inside. It works in reverse too. Seeing ${M("6x + 15")} as ${M("3(2x + 5)")} is called <b>factoring</b>, and it's the first step for many harder questions.</p>`
+    },
+    {
+      id: "sat", title: "How the SAT makes it harder",
+      short: "Answer choices built from sign slips, unknown constants, and expressions in context.",
+      body: `<ul><li><b>Sign slips in the choices.</b> Expect a choice for each common mistake: forgetting to distribute to the second term, not flipping signs after a minus, adding unlike terms.</li>
+<li><b>\"For all values of x\".</b> This phrase means the two sides are the same expression, so you can match coefficients.</li>
+<li><b>Expressions in context.</b> A rectangle's perimeter ${M("2(l + w)")} with ${M("l = 3x − 2")} and ${M("w = x + 5")} is ${M("2(4x + 3) = 8x + 6")}. The area would be a product instead: ${M("(3x − 2)(x + 5)")}.</li>
+<li><b>Fractions with a sum on top.</b> ${M("(6x + 9)/3 = 2x + 3")}. Divide every term on top, not just the first.</li></ul>`
+    },
+    {
+      id: "timing", title: "Timing and checks",
+      short: "Test a value like x = 2 in the original and your answer. Equivalent expressions always match.",
+      body: `<p>To check an \"equivalent expression\" answer, plug in a simple value like ${M("x = 2")} into both the original and your choice. If they give different numbers, they aren't equivalent. Avoid 0 and 1, which can make different expressions match by accident.</p>
+<p>In Desmos, graph the original and a choice; if they're equivalent, the two graphs lie exactly on top of each other.</p>`
     }
   ],
   check: [
@@ -73,7 +94,13 @@ module.exports = {
     { lvl: "Medium", stem: `When ${M("(2x + 3)(x − 4)")} is written as ${M("ax² + bx + c")}, what is the value of ${M("b")}?`, num: -5,
       exp: "2x · x = 2x², 2x · (−4) = −8x, 3 · x = 3x, 3 · (−4) = −12. The x-terms give −8x + 3x = −5x, so b = −5." },
     { lvl: "Hard", stem: `The expression ${M("k(4x − 6) + 2x")} is equivalent to ${M("14x − 18")}, where ${M("k")} is a constant. What is the value of ${M("k")}?`, num: 3,
-      exp: "k(4x − 6) + 2x = (4k + 2)x − 6k. Matching: 4k + 2 = 14 gives k = 3, and −6k = −18 also gives k = 3 ✓" }
+      exp: "k(4x − 6) + 2x = (4k + 2)x − 6k. Matching: 4k + 2 = 14 gives k = 3, and −6k = −18 also gives k = 3 ✓" },
+    { lvl: "Easy", stem: `Which expression is equivalent to ${M("4(x + 2) + 3(x − 1)")}?`, choices: [`${M("7x + 5")}`, `${M("7x + 11")}`, `${M("7x − 1")}`, `${M("7x + 1")}`], answer: 0,
+      why: ["4x + 8 + 3x − 3 = 7x + 5.", "This makes 3 · (−1) positive.", "This doesn't multiply the 2 by 4.", "This multiplies only the x-terms, leaving + 2 and − 1."] },
+    { lvl: "Medium", stem: `A rectangle has a length of ${M("3x − 2")} and a width of ${M("x + 5")}. Which expression gives its perimeter?`, choices: [`${M("8x + 6")}`, `${M("4x + 3")}`, `${M("8x + 14")}`, `${M("3x² + 13x − 10")}`], answer: 0,
+      why: ["2(3x − 2) + 2(x + 5) = 6x − 4 + 2x + 10 = 8x + 6.", "This adds the length and width once; a perimeter goes around both pairs of sides.", "This treats −2 as +2.", "That's the area, length times width."] },
+    { lvl: "Hard", stem: `If ${M("(ax + 3)(x − 2) − ax² = 5x − 6")} for all values of ${M("x")}, where ${M("a")} is a constant, what is the value of ${M("a")}?`, num: -1,
+      exp: "Expand: ax² − 2ax + 3x − 6 − ax² = (3 − 2a)x − 6. Matching with 5x − 6: 3 − 2a = 5, so a = −1." }
   ],
   takeaway: "Distribute to every term (signs included), then combine only terms with matching letter parts. If two expressions are equal for all x, match their coefficients."
 };

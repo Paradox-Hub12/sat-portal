@@ -5,9 +5,9 @@ const M = (s) => `<span class="ls-math">${s}</span>`;
 module.exports = {
   h1: "Exponent basics",
   unit: "Math · Basics · Chapter 6",
-  minutes: 9,
+  minutes: 14,
   next: ["word-problems-into-algebra", "Turning word problems into algebra"],
-  intro: "Exponents show up in growth models, quadratics and radicals. A handful of rules handles nearly all of them, and each rule comes from one idea: an exponent counts how many times you multiply.",
+  intro: "Exponents show up in growth models, quadratics and radicals. A handful of rules handles nearly all of them, and each rule comes from one idea: an exponent counts how many times you multiply. This chapter builds the rules from that idea, then covers negative bases, fractional exponents, solving by matching bases, and the traps the SAT sets.",
   inShort: [
     "Same base: multiply means add the exponents, divide means subtract them.",
     "A power of a power multiplies the exponents: (x³)² = x⁶.",
@@ -59,6 +59,53 @@ module.exports = {
 <p>A root is also an exponent: ${M("√x = x^(1/2)")}. So ${M("√x · √x = x")}.</p>
 <p>${M("√(a · b) = √a · √b")}, but ${M("√(a + b)")} is <b>not</b> ${M("√a + √b")}: ${M("√(9 + 16) = √25 = 5")}, not 3 + 4 = 7.</p>`,
       trap: { title: "Trap: adding exponents when you add", html: `<p>The exponent rules are for multiplying and dividing. ${M("x² + x³")} can't be combined, and ${M("2³ + 2³ = 2 · 2³ = 2⁴")}, not ${M("2⁶")}.</p>` }
+    },
+    {
+      id: "rules", title: "All the rules in one place",
+      short: "Multiply: add exponents. Divide: subtract. Power of a power: multiply. Each one only works with the same base.",
+      body: `<div class="ch-wrap"><table class="ch-data"><thead><tr><th>Rule</th><th>Pattern</th><th>Example</th></tr></thead><tbody>
+<tr><td>Multiply, same base</td><td>${M("xᵃ · xᵇ = xᵃ⁺ᵇ")}</td><td>${M("y² · y⁵ = y⁷")}</td></tr>
+<tr><td>Divide, same base</td><td>${M("xᵃ / xᵇ = xᵃ⁻ᵇ")}</td><td>${M("y⁹ / y⁴ = y⁵")}</td></tr>
+<tr><td>Power of a power</td><td>${M("(xᵃ)ᵇ = xᵃᵇ")}</td><td>${M("(y⁴)³ = y¹²")}</td></tr>
+<tr><td>Power of a product</td><td>${M("(xy)ᵃ = xᵃyᵃ")}</td><td>${M("(5y)² = 25y²")}</td></tr>
+<tr><td>Zero</td><td>${M("x⁰ = 1")}</td><td>${M("(7y)⁰ = 1")}</td></tr>
+<tr><td>Negative</td><td>${M("x⁻ᵃ = 1/xᵃ")}</td><td>${M("y⁻³ = 1/y³")}</td></tr>
+<tr><td>Fraction</td><td>${M("x^(1/n) = ⁿ√x")}</td><td>${M("8^(1/3) = 2")}</td></tr></tbody></table></div>
+<p>Every rule needs the <b>same base</b>. ${M("2³ · 3²")} can't be combined into one power; you just work it out: ${M("8 · 9 = 72")}.</p>
+<p>The bases can also be written to match. ${M("4 = 2²")} and ${M("8 = 2³")}, so ${M("4³ · 8 = 2⁶ · 2³ = 2⁹")}. Spotting that 4, 8, 16 and 32 are all powers of 2 (and 9, 27, 81 powers of 3) unlocks many SAT questions.</p>`
+    },
+    {
+      id: "negative-base", title: "Negative bases and parentheses",
+      short: "(−3)² = 9 but −3² = −9. Parentheses decide whether the minus gets squared.",
+      body: `<p>${M("(−3)²")} means ${M("(−3)(−3) = 9")}. But ${M("−3²")} means \"the negative of 3²\", which is ${M("−9")}. The exponent only touches what it is right next to.</p>
+<p>A negative base to an <b>even</b> power is positive; to an <b>odd</b> power it stays negative: ${M("(−2)⁴ = 16")} and ${M("(−2)³ = −8")}.</p>
+<p>This matters most when you substitute. If ${M("x = −4")}, then ${M("x² = (−4)² = 16")}. Always put a substituted negative in parentheses before you square it.</p>`
+    },
+    {
+      id: "fractional", title: "Fractional exponents",
+      short: "The bottom of the fraction is the root; the top is the power.",
+      body: `<p>${M("x^(m/n)")} means take the n-th root, then raise it to the m-th power (or the other way round; you get the same answer).</p>
+<div class="ch-worked"><p><b>Example.</b> Find ${M("27^(2/3)")}.</p>
+<p>The bottom is 3, so take the cube root first: ${M("∛27 = 3")}. Then square it: ${M("3² = 9")}.</p>
+<p>Taking the root first keeps the numbers small. Squaring first gives ${M("∛729")}, the same 9 but harder to see.</p></div>
+<p>The SAT often asks which expression is equivalent to a radical. ${M("∛(x⁵)")} is ${M("x^(5/3)")}: the power goes on top, the root on the bottom.</p>`
+    },
+    {
+      id: "sat", title: "Solving by matching bases",
+      short: "If both sides are powers of the same base, set the exponents equal.",
+      body: `<p>When an equation looks like ${M("3ˣ = 81")}, rewrite 81 as a power of 3: ${M("81 = 3⁴")}, so ${M("x = 4")}.</p>
+<div class="ch-worked"><p><b>Example.</b> If ${M("4ˣ⁺¹ = 8ˣ")}, find ${M("x")}.</p>
+<p>Write both bases as powers of 2: ${M("(2²)ˣ⁺¹ = (2³)ˣ")}, so ${M("2²ˣ⁺² = 2³ˣ")}.</p>
+<p>The bases match, so the exponents must too: ${M("2x + 2 = 3x")}, giving ${M("x = 2")}.</p>
+<p>Check: ${M("4³ = 64")} and ${M("8² = 64")}. ✓</p></div>
+<p>The SAT also asks you to rewrite expressions, for example ${M("9ˣ")} as ${M("3²ˣ")}, or ${M("x⁻²")} as ${M("1/x²")}. The rules above do all the work.</p>`
+    },
+    {
+      id: "timing", title: "Timing and Desmos",
+      short: "Test a number to check a rewrite. Desmos handles big powers instantly.",
+      body: `<p>Not sure two expressions are equivalent? Pick ${M("x = 2")} and evaluate both. If they give different values, they are not equivalent. If they match, try one more number to be safe.</p>
+<p>In Desmos, type the caret for an exponent: ${M("2^10")} gives 1024. For a fractional exponent, put the fraction in parentheses: ${M("27^(2/3)")}. Without them, Desmos reads ${M("27²/3")} and gives 243.</p>
+<p>Learn the small powers by heart (powers of 2 up to 2¹⁰, powers of 3 up to 3⁵, and squares up to 15²). Recognising them is faster than any calculator.</p>`
     }
   ],
   check: [
@@ -71,7 +118,13 @@ module.exports = {
     { lvl: "Medium", stem: `Which expression is equal to ${M("√48")}?`, choices: [`${M("4√3")}`, `${M("2√6")}`, `${M("6√2")}`, `${M("16√3")}`], answer: 0,
       why: ["48 = 16 · 3, and √16 = 4.", "2√6 = √24.", "6√2 = √72.", "This pulls out 16 without taking its square root."] },
     { lvl: "Hard", stem: `If ${M("2ˣ = 32")}, what is the value of ${M("2ˣ⁻¹")}?`, num: 16,
-      exp: "2ˣ⁻¹ = 2ˣ / 2 = 32 / 2 = 16. (Or: 2⁵ = 32, so x = 5 and 2⁴ = 16.)" }
+      exp: "2ˣ⁻¹ = 2ˣ / 2 = 32 / 2 = 16. (Or: 2⁵ = 32, so x = 5 and 2⁴ = 16.)" },
+    { lvl: "Easy", stem: `What is the value of ${M("−2⁴ + (−3)²")}?`, num: -7,
+      exp: "−2⁴ means the negative of 2⁴, so it is −16. (−3)² = 9. Then −16 + 9 = −7." },
+    { lvl: "Medium", stem: `What is the value of ${M("81^(3/4)")}?`, choices: [`${M("27")}`, `${M("60.75")}`, `${M("729")}`, `${M("3")}`], answer: 0,
+      why: ["The fourth root of 81 is 3, and 3³ = 27.", "This multiplies 81 by 3/4.", "This cubes 9, taking the square root instead of the fourth root.", "This stops after the fourth root and forgets the power 3."] },
+    { lvl: "Hard", stem: `If ${M("9ˣ = 27ˣ⁻¹")}, what is the value of ${M("x")}?`, num: 3,
+      exp: "Write both as powers of 3: 3²ˣ = 3³ˣ⁻³. Set the exponents equal: 2x = 3x − 3, so x = 3. Check: 9³ = 729 and 27² = 729." }
   ],
   takeaway: "Multiply: add exponents. Divide: subtract. Power of a power: multiply. Zero gives 1 and negative means reciprocal. Simplify roots by pulling out perfect squares."
 };
