@@ -5,7 +5,7 @@ const M = (s) => `<span class="ls-math">${s}</span>`;
 module.exports = {
   h1: "Exponent basics",
   unit: "Math · Basics · Chapter 6",
-  minutes: 14,
+  minutes: 16,
   next: ["word-problems-into-algebra", "Turning word problems into algebra"],
   intro: "Exponents show up in growth models, quadratics and radicals. A handful of rules handles nearly all of them, and each rule comes from one idea: an exponent counts how many times you multiply. This chapter builds the rules from that idea, then covers negative bases, fractional exponents, solving by matching bases, and the traps the SAT sets.",
   inShort: [
@@ -26,7 +26,15 @@ module.exports = {
 <ul><li>${M("x³ · x⁴")} is 3 copies times 4 copies, so 7 copies: ${M("x⁷")}.</li>
 <li>${M("x⁶ / x²")}: 2 copies cancel from 6, leaving ${M("x⁴")}.</li>
 <li>${M("(x³)²")} is ${M("x³ · x³ = x⁶")}.</li>
-<li>${M("(2x)³ = 2³x³ = 8x³")}: the exponent applies to every factor inside the parentheses.</li></ul>`
+<li>${M("(2x)³ = 2³x³ = 8x³")}: the exponent applies to every factor inside the parentheses.</li></ul>
+<p><b>Exponents count factors.</b> Multiplication is repeated addition (4 × 3 = 4 + 4 + 4); an exponent is repeated multiplication (4³ = 4 · 4 · 4 = 64, not 4 × 3 = 12). A base with no written exponent has an invisible 1: x = x¹. Every rule in this chapter comes from counting factors.</p>`,
+      labs: [ { type: "explore", title: "Count the factors",
+        intro: "Choose a base and an exponent, then decide whether the minus sign is inside the parentheses.",
+        params: [ { k: "b", label: "Base b", min: 1, max: 6, v: 4 }, { k: "n", label: "Exponent n", min: 0, max: 5, v: 3 } ],
+        toggles: [ { k: "ng", label: "Negative base", v: false }, { k: "par", label: "Parentheses around it", v: true } ],
+        calc: "const SU=n=>String(n).split('').map(ch=>({'0':'⁰','1':'¹','2':'²','3':'³','4':'⁴','5':'⁵','6':'⁶','7':'⁷','8':'⁸','9':'⁹','-':'⁻','/':'ᐟ'})[ch]||ch).join(''); const base=ng&&par?'(−'+b+')':String(b); const ex=(ng&&!par?'−':'')+base+SU(n); const v=ng?(par?Math.pow(-b,n):-Math.pow(b,n)):Math.pow(b,n); const exp=n===0?'no factors at all, which is 1':Array(n).fill(base).join(' × '); return {ex,v,exp};",
+        read: [ ["k0", "${ex}"], ["k2", "${exp}"], ["k1", "= ${fmt(v)}"] ],
+        note: "${n===0?'Any nonzero base to the 0 power is 1.':ng&&!par?'Only '+b+' touches the exponent, so the minus sign is applied last.':ng?'The parentheses put the minus sign inside every factor: '+(n%2?'an odd count stays negative.':'an even count is positive.'):'Not '+b+' × '+n+' = '+(b*n)+': the exponent counts factors.'}" } ]
     },
     {
       id: "rules", title: "All the rules in one place",
@@ -40,7 +48,14 @@ module.exports = {
 <tr><td>Negative</td><td>${M("x⁻ᵃ = 1/xᵃ")}</td><td>${M("y⁻³ = 1/y³")}</td></tr>
 <tr><td>Fraction</td><td>${M("x^(1/n) = ⁿ√x")}</td><td>${M("8^(1/3) = 2")}</td></tr></tbody></table></div>
 <p>Every rule needs the <b>same base</b>. ${M("2³ · 3²")} can't be combined into one power; you just work it out: ${M("8 · 9 = 72")}.</p>
-<p>The bases can also be written to match. ${M("4 = 2²")} and ${M("8 = 2³")}, so ${M("4³ · 8 = 2⁶ · 2³ = 2⁹")}. Spotting that 4, 8, 16 and 32 are all powers of 2 (and 9, 27, 81 powers of 3) unlocks many SAT questions.</p>`
+<p>The bases can also be written to match. ${M("4 = 2²")} and ${M("8 = 2³")}, so ${M("4³ · 8 = 2⁶ · 2³ = 2⁹")}. Spotting that 4, 8, 16 and 32 are all powers of 2 (and 9, 27, 81 powers of 3) unlocks many SAT questions.</p>`,
+      labs: [ { type: "explore", title: "Why each rule works",
+        intro: "Pick a rule and set the exponents. The shortcut sits next to the long way, written out factor by factor.",
+        params: [ { k: "a", label: "a", min: 1, max: 5, v: 2 }, { k: "c", label: "b", min: 1, max: 4, v: 3 } ],
+        presets: [ ["Multiply", { r: 0 }], ["Divide", { r: 1 }], ["Power of a power", { r: 2 }], ["Zero", { r: 3 }], ["Negative", { r: 4 }], ["Fraction", { r: 5 }] ], init: { r: 0 },
+        calc: "const SU=n=>String(n).split('').map(ch=>({'0':'⁰','1':'¹','2':'²','3':'³','4':'⁴','5':'⁵','6':'⁶','7':'⁷','8':'⁸','9':'⁹','-':'⁻','/':'ᐟ'})[ch]||ch).join(''); const F=k=>k<=0?'1':Array(k).fill('5').join(' · '); let sc, lw, nt; if(r===0){ sc='5'+SU(a)+' · 5'+SU(c)+' = 5'+SU(a+c); lw='('+F(a)+') · ('+F(c)+')'; nt='There are '+a+' + '+c+' = '+(a+c)+' fives in all, so add the exponents.'; } else if(r===1){ sc='5'+SU(a+c)+' ÷ 5'+SU(c)+' = 5'+SU(a); lw='('+F(a+c)+') ÷ ('+F(c)+')'; nt=c+' fives cancel from the top and bottom, leaving '+a+'. Subtract the exponents.'; } else if(r===2){ sc='(5'+SU(a)+')'+SU(c)+' = 5'+SU(a*c); lw=Array(c).fill('('+F(a)+')').join(' · '); nt=c+' groups of '+a+' fives is '+(a*c)+' fives. Multiply the exponents.'; } else if(r===3){ sc='5'+SU(a)+' ÷ 5'+SU(a)+' = 5⁰ = 1'; lw='('+F(a)+') ÷ ('+F(a)+')'; nt='Anything nonzero divided by itself is 1, and the subtraction rule gives exponent '+a+' − '+a+' = 0. So 5⁰ = 1.'; } else if(r===4){ sc='5'+SU(c)+' ÷ 5'+SU(a+c)+' = 5'+SU(-a)+' = 1/5'+SU(a); lw='('+F(c)+') ÷ ('+F(a+c)+')'; nt='The bottom has '+a+' more fives than the top, so '+a+' are left on the bottom. A negative exponent means \u201cmove to the other side of the fraction bar\u201d.'; } else { const q=Math.pow(2,c); sc='8^('+a+'/3) = (∛8)'+SU(a)+' = '+Math.pow(2,a); lw='∛8 = 2 because 2 · 2 · 2 = 8, then 2'+SU(a)+' = '+Math.pow(2,a); nt='In x^(m/n), the bottom n is the root and the top m is the power. (This one uses base 8 and exponent '+a+'/3; b is not used.)'; } return {sc,lw,nt};",
+        read: [ ["k1", "${sc}"] ],
+        note: "<b>Long way:</b> ${lw}<br>${nt}" } ]
     },
     {
       id: "zero-negative", title: "Zero and negative exponents",
@@ -128,7 +143,10 @@ module.exports = {
     { lvl: "Medium", stem: `What is the value of ${M("81^(3/4)")}?`, choices: [`${M("27")}`, `${M("60.75")}`, `${M("729")}`, `${M("3")}`], answer: 0,
       why: ["The fourth root of 81 is 3, and 3³ = 27.", "This multiplies 81 by 3/4.", "This cubes 9, taking the square root instead of the fourth root.", "This stops after the fourth root and forgets the power 3."] },
     { lvl: "Hard", stem: `If ${M("9ˣ = 27ˣ⁻¹")}, what is the value of ${M("x")}?`, num: 3,
-      exp: "Write both as powers of 3: 3²ˣ = 3³ˣ⁻³. Set the exponents equal: 2x = 3x − 3, so x = 3. Check: 9³ = 729 and 27² = 729." }
+      exp: "Write both as powers of 3: 3²ˣ = 3³ˣ⁻³. Set the exponents equal: 2x = 3x − 3, so x = 3. Check: 9³ = 729 and 27² = 729." },
+    { lvl: "Medium", stem: "Which expression is equivalent to (2x⁴y)³ ÷ (4x⁵y²), where x and y are nonzero?", choices: ["6x⁷y", "2x⁷y", "2x⁷y⁵", "8x⁷y"], answer: 1,
+      why: ["The 2 must be cubed (8), not multiplied by 3.", "(2x⁴y)³ = 8x¹²y³. Then 8 ÷ 4 = 2, x¹² ÷ x⁵ = x⁷ and y³ ÷ y² = y.", "Dividing subtracts exponents: y³ ÷ y² = y¹, not y⁵.", "That forgets to divide the 8 by 4."] },
+    { lvl: "Hard", stem: "If 8ˣ · 2³ = 4ˣ⁺⁵, what is the value of x?", num: "7", exp: "Write every base as a power of 2: 8ˣ = 2³ˣ and 4ˣ⁺⁵ = 2²ˣ⁺¹⁰. The left side is 2³ˣ⁺³. Match exponents: 3x + 3 = 2x + 10, so x = 7." }
   ],
   takeaway: "Multiply: add exponents. Divide: subtract. Power of a power: multiply. Zero gives 1 and negative means reciprocal. Simplify roots by pulling out perfect squares."
 };

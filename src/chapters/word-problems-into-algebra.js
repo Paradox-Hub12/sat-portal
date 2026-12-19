@@ -5,7 +5,7 @@ const M = (s) => `<span class="ls-math">${s}</span>`;
 module.exports = {
   h1: "Turning word problems into algebra",
   unit: "Math · Basics · Chapter 7",
-  minutes: 14,
+  minutes: 16,
   next: ["sentence-building-blocks", "Subjects, verbs and sentence parts"],
   intro: "About a third of SAT Math is written in words. The math inside is usually simple; the skill is translating the sentence into an equation without flipping anything around. This chapter gives you a phrase dictionary, a four-step method, the common problem types (rates, totals, two unknowns), and the reading habits that stop you answering the wrong question.",
   inShort: [
@@ -38,7 +38,15 @@ module.exports = {
 <div role="row"><span role="cell">twice, double, triple</span><span role="cell">× 2, × 2, × 3</span><span role="cell">\"twice a number\": 2n</span></div>
 <div role="row"><span role="cell">ratio of, quotient, out of</span><span role="cell">÷</span><span role="cell">\"a out of b\": a/b</span></div>
 <div role="row"><span role="cell">at least · at most</span><span role="cell">≥ · ≤</span><span role="cell">\"at least 12\": ≥ 12</span></div></div>`,
-      trap: { title: "Trap: \"less than\" reverses the order", html: `<p>\"7 less than 3 times a number\" starts with 3 times the number and then takes 7 away.</p><p><span class="ch-no">Wrong:</span> ${M("7 − 3n")}.<br><span class="ch-yes">Right:</span> ${M("3n − 7")}.</p>` }
+      trap: { title: "Trap: \"less than\" reverses the order", html: `<p>\"7 less than 3 times a number\" starts with 3 times the number and then takes 7 away.</p><p><span class="ch-no">Wrong:</span> ${M("7 − 3n")}.<br><span class="ch-yes">Right:</span> ${M("3n − 7")}.</p>` },
+      labs: [ { type: "choices", title: "Phrase decoder",
+        intro: "Each phrase has a word-order trap. Tap every choice.",
+        sets: [
+          { name: "less than", stem: `<p>"9 less than p"</p>`, choices: [["p − 9", true, "Start with p and take 9 away. \"Less than\" flips the order of the words."], ["9 − p", false, "That is p less than 9."], ["9 < p", false, "\"Less than\" here is subtraction, not a comparison: there's no \"is\"."], ["−9p", false, "Nothing is multiplied."]] },
+          { name: "fewer than twice", stem: `<p>"4 fewer than three times n"</p>`, choices: [["3n − 4", true, "Three times n comes first; then take away 4."], ["4 − 3n", false, "The order flipped the wrong way."], ["3(n − 4)", false, "That takes 4 from n before tripling."], ["3n + 4", false, "\"Fewer than\" means subtract."]] },
+          { name: "older than", stem: `<p>"Dana is 5 years older than Eli." Let D and E be their ages.</p>`, choices: [["D = E + 5", true, "Dana is the bigger number, so add 5 to Eli's age to get it."], ["D + 5 = E", false, "That makes Eli the older one."], ["E = D + 5", false, "Same mistake: Eli would be older."], ["D = 5E", false, "\"Older than\" adds; it doesn't multiply."]] },
+          { name: "half the sum", stem: `<p>"Half the sum of y and 6"</p>`, choices: [["(y + 6)/2", true, "Find the sum first, then halve the whole thing."], ["y/2 + 6", false, "That halves only y."], ["2(y + 6)", false, "Half means divide by 2."], ["y + 6/2", false, "Without parentheses, only the 6 gets halved."]] }
+        ] } ]
     },
     {
       id: "method", title: "A method that always works",
@@ -73,14 +81,23 @@ module.exports = {
       id: "models", title: "Starting value plus rate",
       short: "In y = mx + b form, b is what you pay or have at the start and m is the change per unit.",
       body: `<p>A huge share of SAT word problems are linear: something starts at a value and changes by the same amount each time. A bike rental that costs $12 plus $4 per hour is ${M("C = 12 + 4h")}. A 500-liter tank that drains 15 liters a minute holds ${M("500 − 15m")} liters after m minutes.</p>
-<p>When a question asks \"what does 4 represent?\", the answer is a rate (per hour). When it asks about 12, it is a starting or fixed amount.</p>`,
+<p>When a question asks \"what does 4 represent?\", the answer is a rate (per hour). When it asks about 12, it is a starting or fixed amount.</p>
+<p><b>Spot the rate by its repeating word.</b> "Per", "each" and "every" mark the rate m; a fee or starting amount that happens once is b. If two rates act at once, combine them first: an orchard that plants 9 trees a year and loses 3 grows by 6 a year. To interpret b in a model like C = 4m + 2,500, put m = 0: it is the cost before any m at all.</p>`,
       worked: { title: "Worked example: start plus rate",
         stem: "A plant is 6 cm tall when it is repotted and grows 1.5 cm each week. Which equation gives its height h, in cm, after w weeks, and how tall is it after 10 weeks?",
         steps: [
           ["Find the start.", "At repotting (w = 0) it is 6 cm. That is the fixed part."],
           ["Find the rate.", "It adds 1.5 cm for every week, so the rate is 1.5 per week, multiplied by w."],
           ["Write the model.", `${M("h = 6 + 1.5w")}.`],
-          ["Use it.", `After 10 weeks: ${M("6 + 1.5(10) = 21")} cm. In context, 1.5 is the growth per week and 6 is the height at repotting.`]] }
+          ["Use it.", `After 10 weeks: ${M("6 + 1.5(10) = 21")} cm. In context, 1.5 is the growth per week and 6 is the height at repotting.`]] },
+      labs: [ { type: "explore", title: "Fixed start plus rate",
+        intro: "Set the one-time start b, the repeating rate m, and the quantity x. The point shows the total.",
+        params: [ { k: "b", label: "Start b", min: 0, max: 400, step: 10, v: 40 }, { k: "m", label: "Rate m", min: -20, max: 40, v: 12 }, { k: "x", label: "Quantity x", min: 0, max: 20, v: 6 } ],
+        presets: [ ["Kayak: $40 + $12/hour", { b: 40, m: 12, x: 6, u: 0 }], ["Orchard: 120, +9 −3 a year", { b: 120, m: 6, x: 10, u: 1 }], ["Followers: 400 + 25/week", { b: 400, m: 25, x: 8, u: 2 }] ], init: { u: 0 },
+        calc: "const y=m*x+b, U=[['hours','dollars'],['years','trees'],['weeks','followers']][u]; const hi=Math.max(b,b+20*m,10)*1.15, lo=Math.min(0,b+20*m); return {y,U,hi,lo};",
+        read: [ ["k0", "y = ${fmt(m)}x + ${fmt(b)}"], ["k1", "x = ${fmt(x)}: y = ${fmt(y)}"] ],
+        note: "Starts at ${fmt(b)} ${U[1]} (the value when x = 0) and changes by ${fmt(m)} each ${U[0].replace(/s$/,'')}. After ${fmt(x)} ${U[0]}: ${fmt(m)} × ${fmt(x)} + ${fmt(b)} = ${fmt(y)}.",
+        graph: { x: [0, 20], y: "[lo, hi]", sx: 4, fns: [ { f: "m*x+b", c: 0 } ], pts: "[[0,b,'b','k2'],[x,y,pt(x,y),'k3']]" } } ]
     },
     {
       id: "totals", title: "Totals with two kinds of things",
@@ -107,7 +124,8 @@ module.exports = {
 <li><b>The wrong quantity as a choice.</b> If you solve for the smaller number and the question asks for the larger, the smaller number will be sitting there as a wrong answer. Underline what the question asks.</li>
 <li><b>\"Which equation models…\"</b> Many questions never ask you to solve. They ask you to pick the setup. Translate first, then match; don't solve and work backward.</li>
 <li><b>Interpretation.</b> \"What does 15 represent in ${M("C = 15n + 40")}?\" A number multiplied by the variable is a rate; a number on its own is a starting or fixed amount.</li></ul>
-<p><b>Timing.</b> Most of these take under a minute once the equation is right. If you are stuck, plug a choice back into the story; that often finishes the problem faster than algebra.</p>`
+<p><b>Timing.</b> Most of these take under a minute once the equation is right. If you are stuck, plug a choice back into the story; that often finishes the problem faster than algebra.</p>
+<p><b>"At least" is a floor, "at most" is a ceiling.</b> At least $1,200 means ≥ 1,200; at most $50 means ≤ 50. Then round for the situation: a shop with 30 books that orders boxes of 8 to have at least 100 needs 8c + 30 ≥ 100, so c ≥ 8.75 and the least whole number of boxes is 9. Even if it had come out to 8.1, the answer would still be 9, because 8 boxes would fall short of the floor.</p>`
     }
   ],
   check: [
@@ -128,7 +146,10 @@ module.exports = {
     { lvl: "Medium", stem: "A school sold 50 raffle tickets. Adult tickets cost $12 and student tickets cost $7. The total was $460. How many adult tickets were sold?", num: 22,
       exp: "Let a = adult tickets, so 50 − a are student tickets. 12a + 7(50 − a) = 460, so 5a + 350 = 460 and a = 22. Check: 22 × 12 + 28 × 7 = 264 + 196 = 460." },
     { lvl: "Hard", stem: "A bike-share service charges a fixed unlock fee plus a constant amount per mile. A 6-mile ride costs $17 and a 10-mile ride costs $25. What is the unlock fee, in dollars?", num: 5,
-      exp: "The extra 4 miles cost 25 − 17 = $8, so the rate is $2 per mile. For 6 miles that's $12, so the unlock fee is 17 − 12 = $5." }
+      exp: "The extra 4 miles cost 25 − 17 = $8, so the rate is $2 per mile. For 6 miles that's $12, so the unlock fee is 17 − 12 = $5." },
+    { lvl: "Medium", stem: "A store has 18 jars of honey and orders cases of 24 jars so that it will have at least 150 jars. What is the least number of cases it must order?", choices: ["5", "5.5", "6", "7"], answer: 2,
+      why: ["5 cases give 18 + 120 = 138 jars, short of 150.", "You can't order half a case.", "18 + 24c ≥ 150 gives c ≥ 5.5, and a count of cases rounds up: 6.", "7 works, but 6 is already enough."] },
+    { lvl: "Hard", stem: "A shop sells pens in packs of 6 and packs of 10. An order has 14 packs with 108 pens in all. How many packs of 10 are in the order?", num: "6", exp: "Let s be packs of 6 and t packs of 10: s + t = 14 and 6s + 10t = 108. Substitute s = 14 − t: 84 − 6t + 10t = 108, so 4t = 24 and t = 6." }
   ],
   takeaway: "Name the unknown, translate phrase by phrase (watch \"less than\"), and write a starting value plus a rate times a count. Then reread the question before you answer."
 };

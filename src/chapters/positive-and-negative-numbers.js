@@ -5,7 +5,7 @@ const M = (s) => `<span class="ls-math">${s}</span>`;
 module.exports = {
   h1: "Positive and negative numbers",
   unit: "Math · Basics · Chapter 3",
-  minutes: 13,
+  minutes: 16,
   next: ["like-terms-and-distributing", "Like terms and distributing"],
   intro: "Most wrong answers on SAT Math aren't wrong ideas, they're lost minus signs. This chapter explains what negative numbers mean, gives you rules for signs that you can use without thinking, and shows where signs quietly change inside algebra: in front of parentheses, in fractions, and when you compare numbers.",
   inShort: [
@@ -30,14 +30,23 @@ module.exports = {
       short: "Numbers grow to the right. Absolute value is how far a number is from 0.",
       body: `<p>On a number line, numbers get bigger as you move right. So ${M("−2 > −7")}, even though 7 looks bigger: −2 is further right.</p>
 <p>The <b>absolute value</b> ${M("|x|")} is the distance from x to 0, so ${M("|−6| = 6")} and ${M("|6| = 6")}. The distance between any two numbers a and b is ${M("|a − b|")}: from −4 to 9 is ${M("|−4 − 9| = 13")}.</p>
-<p>An equation like ${M("|x − 2| = 5")} has two answers, because there are two numbers 5 away from 2: ${M("x = 7")} and ${M("x = −3")}.</p>`
+<p>An equation like ${M("|x − 2| = 5")} has two answers, because there are two numbers 5 away from 2: ${M("x = 7")} and ${M("x = −3")}.</p>`,
+      labs: [ { type: "explore", title: "Flip across zero",
+        intro: "Pick a number, then apply minus signs. Each minus sign flips the number to the other side of 0; its distance from 0 never changes.",
+        params: [ { k: "x", label: "Number", min: -10, max: 10, v: 4 }, { k: "n", label: "Minus signs in front", min: 0, max: 3, v: 1 } ],
+        calc: "const X=v=>20+(v+12)*(280/24); let ax=L(20,70,300,70,'ch-ghost'); for(let v=-12;v<=12;v+=2){ ax+=L(X(v),65,X(v),75,'ch-ghost')+(v%4===0?T(X(v),92,fmt(v),v===0?'k0':'k2','middle'):''); } const v=n%2?-x:x; const ex=n===0?fmt(x):'−'.repeat(0)+['','−(','−(−(','−(−(−('][n]+fmt(x)+')'.repeat(n); return {ax,X,v,ex};",
+        read: [ ["k0", "${ex}"], ["k1", "= ${fmt(v)}"], ["k2", "distance from 0: ${fmt(Math.abs(v))}"] ],
+        note: "${n===0?'No flips yet.':n%2?'An odd number of flips lands on the opposite side.':'An even number of flips brings it back where it started.'} ${v>0?'Right of 0: positive, like '+fmt(v)+' dollars saved.':v<0?'Left of 0: negative, like '+fmt(-v)+' dollars owed.':'Zero is neither positive nor negative.'}",
+        svg: { w: 320, h: 100, alt: "Number line showing a number and its opposite", t: "${ax}${x!==0?L(X(0),40,X(v),40,'ch-hi'):''}${O(X(x),70,6,'ch-ghost')}${O(X(v),70,6,'ch-dot')}${T(X(v),30,fmt(v),'k1','middle')}" } } ]
     },
     {
       id: "add", title: "Adding and subtracting",
       short: "Same signs: add and keep the sign. Different signs: subtract the sizes and take the sign of the number farther from 0.",
       body: `<ul><li><b>Same signs:</b> ${M("−5 + (−8) = −13")}. You owe 5, then owe 8 more.</li>
 <li><b>Different signs:</b> ${M("−5 + 8 = 3")}. Subtract the sizes (8 − 5) and keep the sign of the larger one (8 is positive).</li>
-<li><b>Subtracting:</b> turn it into adding the opposite. ${M("4 − 9 = 4 + (−9) = −5")} and ${M("4 − (−9) = 4 + 9 = 13")}.</li></ul>`,
+<li><b>Subtracting:</b> turn it into adding the opposite. ${M("4 − 9 = 4 + (−9) = −5")} and ${M("4 − (−9) = 4 + 9 = 13")}.</li></ul>
+<p><b>Subtracting a negative cancels a debt.</b> If you have $5 and the bank removes a $3 charge you owed, you end up with $8: <span class="ls-math">5 − (−3) = 5 + 3 = 8</span>. Turn every "− (−" into a single "+" before you compute: <span class="ls-math">−4 − (−9) + 8 = −4 + 9 + 8 = 13</span>.</p>
+<p><b>Distance between two readings</b> is always "higher minus lower": from 27° down to −4° is <span class="ls-math">27 − (−4) = 31</span> degrees.</p>`,
       lab: { type: "steps", title: "Sign walkthrough",
         intro: "Step through each one and watch the signs.",
         sets: [
@@ -56,14 +65,31 @@ module.exports = {
             ["|−8| − |−5|", "3 − 11 = −8."],
             ["8 − 5", "Take the distance from 0 of each."],
             ["3", "The bars only make what is inside them positive. The minus sign between them stays."]] }
-        ] }
+        ] },
+      labs: [ { type: "explore", title: "Jumps on the number line",
+        intro: "Start at a, then add or subtract b. Every subtraction is rewritten as adding the opposite, and the arrow shows the real jump.",
+        params: [ { k: "a", label: "Start a", min: -10, max: 10, v: 5 }, { k: "b", label: "Second number b", min: -10, max: 10, v: -3 } ],
+        toggles: [ { k: "sub", label: "Subtract b", v: true } ],
+        presets: [ ["5 − (−3)", { a: 5, b: -3, sub: true }], ["−4 − (−9)", { a: -4, b: -9, sub: true }], ["5 + (−7)", { a: 5, b: -7, sub: false }], ["−6 + (−4)", { a: -6, b: -4, sub: false }] ],
+        calc: "const X=v=>20+(v+12)*(280/24); let ax=L(20,70,300,70,'ch-ghost'); for(let v=-12;v<=12;v+=2){ ax+=L(X(v),65,X(v),75,'ch-ghost')+(v%4===0?T(X(v),92,fmt(v),v===0?'k0':'k2','middle'):''); } const j=sub?-b:b, e=a+j; const p=v=>v<0?'('+fmt(v)+')':fmt(v); const rw=sub?fmt(a)+' − '+p(b)+'  →  '+fmt(a)+' + '+p(-b):fmt(a)+' + '+p(b); const dir=j>0?'right':j<0?'left':'nowhere'; const ar=j===0?'':L(X(a),45,X(e),45,'ch-hi')+G(j>0?[[X(e),45],[X(e)-8,40],[X(e)-8,50]]:[[X(e),45],[X(e)+8,40],[X(e)+8,50]],'ch-dot'); return {ax,X,j,e,rw,dir,ar};",
+        read: [ ["k0", "${rw}"], ["k1", "= ${fmt(e)}"] ],
+        note: "Start at ${fmt(a)} and move ${fmt(Math.abs(j))} to the ${dir}${sub&&b<0?': subtracting a negative moves right, just like adding':''}${!sub&&b<0?': adding a negative moves left':''}. ${Math.abs(e)>12?'(The end point is off this number line.)':''}",
+        svg: { w: 320, h: 100, alt: "Number line with an arrow for the jump", t: "${ax}${ar}${O(X(a),70,5,'ch-ghost')}${Math.abs(e)<=12?O(X(e),70,6,'ch-dot')+T(X(e),32,fmt(e),'k1','middle'):''}" } } ]
     },
     {
       id: "multiply", title: "Multiplying, dividing and powers",
       short: "Count the negatives. Even means positive, odd means negative.",
       body: `<p>${M("(−6)(4) = −24")}, ${M("(−6)(−4) = 24")}, ${M("−24 ÷ (−4) = 6")}. With several factors, count the negative signs: an even number gives a positive result.</p>
-<p>Powers follow the same rule. A negative number to an even power is positive: ${M("(−2)⁴ = 16")}. To an odd power it stays negative: ${M("(−2)³ = −8")}.</p>`,
-      trap: { title: "Trap: \"must be negative\" questions", html: `<p>If ${M("x < 0")}, then ${M("x²")} is positive and ${M("−x")} is positive. Test one easy number, like x = −2, in every choice before you decide.</p>` }
+<p>Powers follow the same rule. A negative number to an even power is positive: ${M("(−2)⁴ = 16")}. To an odd power it stays negative: ${M("(−2)³ = −8")}.</p>
+<p><b>Two-step shortcut for any chain of × and ÷.</b> Work with the plain numbers, then count the minus signs: odd means negative, even means positive. <span class="ls-math">20 ÷ (−5) × (−2)</span> has two negatives, so it is +8. Watch for a 0 anywhere in a product: then the answer is 0, which is neither positive nor negative.</p>`,
+      trap: { title: "Trap: \"must be negative\" questions", html: `<p>If ${M("x < 0")}, then ${M("x²")} is positive and ${M("−x")} is positive. Test one easy number, like x = −2, in every choice before you decide.</p>` },
+      labs: [ { type: "explore", title: "Sign counter",
+        intro: "Build a product of 2s and −2s. Only the count of negative factors decides the sign.",
+        params: [ { k: "k", label: "Number of factors", min: 1, max: 6, v: 4 }, { k: "ng", label: "How many are negative", min: 0, max: 6, v: 3 } ],
+        toggles: [ { k: "z", label: "Include a factor of 0", v: false } ],
+        calc: "const m=Math.min(ng,k); const fs=Array.from({length:k},(_,i)=>i<m?'(−2)':'2'); if(z) fs.push('0'); const v=z?0:Math.pow(2,k)*(m%2?-1:1); return {m,fs,v};",
+        read: [ ["k0", "${fs.join(' × ')}"], ["k1", "= ${fmt(v)}"] ],
+        note: "${z?'A factor of 0 makes the whole product 0, however many negatives there are.':m+' negative factor'+(m===1?'':'s')+': '+(m%2?'odd, so the product is negative.':'even, so the product is positive.')}${ng>k?' (Only '+k+' factors, so at most '+k+' can be negative.)':''}" } ]
     },
     {
       id: "algebra", title: "Signs inside algebra",
@@ -105,7 +131,11 @@ module.exports = {
     { lvl: "Medium", stem: `Which expression is equivalent to ${M("5 − (2x − 9)")}?`, choices: [`${M("14 − 2x")}`, `${M("−4 − 2x")}`, `${M("14 + 2x")}`, `${M("−2x − 14")}`], answer: 0,
       why: ["The minus flips both signs inside: 5 − 2x + 9 = 14 − 2x.", "This flips the sign of 2x but not of −9.", "This flips the sign of −9 but forgets to flip the sign of 2x.", "This makes both numbers negative."] },
     { lvl: "Medium", stem: "Which list shows the numbers in order from least to greatest?", choices: [`${M("−3/4, −1/2, −1/3, 1/4")}`, `${M("−1/3, −1/2, −3/4, 1/4")}`, `${M("1/4, −1/3, −1/2, −3/4")}`, `${M("−1/2, −3/4, −1/3, 1/4")}`], answer: 0,
-      why: ["−0.75 < −0.5 < −0.33 < 0.25.", "This orders the negatives by size, not by value.", "This is greatest to least.", "−3/4 is less than −1/2, so it should come first."] }
+      why: ["−0.75 < −0.5 < −0.33 < 0.25.", "This orders the negatives by size, not by value.", "This is greatest to least.", "−3/4 is less than −1/2, so it should come first."] },
+    { lvl: "Medium", stem: "What is the value of (−60) ÷ 5 × (−2) ÷ (−4)?", choices: ["6", "−6", "−1.5", "24"], answer: 1,
+      why: ["Three negative signs make the result negative.", "Left to right with plain numbers: 60 ÷ 5 = 12, × 2 = 24, ÷ 4 = 6. Three negatives (odd), so −6.", "That multiplies 5 × 2 × 4 first. × and ÷ go left to right.", "That stops before the last division."] },
+    { lvl: "Hard", stem: "If a < 0 < b and |a| > |b|, which of the following must be positive?", choices: ["a + b", "a − b", "b − a", "ab"], answer: 2,
+      why: ["a is the bigger size and negative, so a + b is negative. Try a = −5, b = 2: −3.", "A negative minus a positive is more negative: −5 − 2 = −7.", "Subtracting a negative adds its size: b − a = b + |a|, which is positive. With a = −5, b = 2: 7.", "A negative times a positive is negative."] }
   ],
   takeaway: "Rewrite subtraction as adding the opposite, count negatives when you multiply, and treat absolute value as a distance. When in doubt, test a small negative number."
 };
