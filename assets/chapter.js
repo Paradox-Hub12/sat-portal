@@ -160,7 +160,7 @@ const LABS={
       ${P.map(p=>`<label>${p.label} <b data-pv="${p.k}"></b><input type="range" min="${p.min}" max="${p.max}" step="${p.step||1}" data-p="${p.k}"></label>`).join("")}
       ${T.length?`<div class="ch-seg ch-wrapseg" role="group" aria-label="Show">${T.map(t=>`<button type="button" data-tog="${t.k}" aria-pressed="${t.v?"true":"false"}">${t.label}</button>`).join("")}</div>`:""}
       <div class="ch-read" data-r aria-live="polite"></div></div>${l.graph||l.svg?`<div data-g></div>`:""}</div>`;
-    const V={}; P.forEach(p=>V[p.k]=p.v); T.forEach(t=>V[t.k]=!!t.v);
+    const V=Object.assign({},l.init||{}); P.forEach(p=>V[p.k]=p.v); T.forEach(t=>V[t.k]=!!t.v);
     const inp=k=>body.querySelector(`[data-p="${k}"]`);
     function draw(){
       P.forEach(p=>{ V[p.k]=+inp(p.k).value; body.querySelector(`[data-pv="${p.k}"]`).textContent=p.show?tpl(p.show)(V):H.fmt(V[p.k])+(p.unit||""); });

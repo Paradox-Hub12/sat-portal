@@ -9,7 +9,7 @@ const TABLE = `<div class="ch-wrap"><table class="ch-data"><thead><tr><th scope=
 module.exports = {
   h1: "Right triangles and special ratios",
   unit: "Math · Unit 4: Geometry and Trigonometry · Chapter 4",
-  minutes: 17,
+  minutes: 22,
   lesson: "right-triangles-and-trigonometry",
   next: ["trigonometry", "Trigonometry: SOH-CAH-TOA"],
   intro: "Right triangles are among the most tested shapes in SAT geometry, and they hide inside rectangles, squares, ramps, ladders, coordinate grids and boxes. Three tools cover almost every question: the Pythagorean theorem, a few whole-number triangles worth recognizing, and the two special triangles. This chapter builds each from the ground up and shows where the SAT tucks them away.",
@@ -39,15 +39,69 @@ module.exports = {
       body: `<p>The theorem says ${M("a² + b² = c²")}. Picture a square built on each side of the triangle: the two smaller squares, together, have exactly the area of the big square on the hypotenuse.</p>
 <p>Legs 9 and 40: ${M("81 + 1600 = 1681")}, so the hypotenuse is 41. A leg of 11 with hypotenuse 61: ${M("61² − 11² = 3721 − 121 = 3600")}, so the other leg is 60.</p>
 <p><b>Triples worth knowing.</b> Some right triangles have whole-number sides: 3-4-5, 5-12-13, 8-15-17 and 7-24-25 are the common ones. Any multiple works too: 6-8-10, 15-20-25, 10-24-26. If the two legs of a right triangle are 16 and 30, notice it is 2 × (8-15-17), and the hypotenuse is 34 with no squaring at all.</p>
-<p><b>It works backward.</b> If ${M("a² + b² = c²")} for the three sides, the triangle has a right angle. If ${M("a² + b²")} is bigger than ${M("c²")}, the largest angle is acute; if smaller, it is obtuse.</p>`,
-      trap: { title: "Trap: adding when you should subtract", html: `<p>If the hypotenuse is given, the missing side is a leg: ${M("b² = c² − a²")}. <span class="ch-no">Wrong:</span> ${M("11² + 61²")}, which gives a side longer than the hypotenuse.</p>` }
+<p><b>It works backward.</b> If ${M("a² + b² = c²")} for the three sides, the triangle has a right angle. If ${M("a² + b²")} is bigger than ${M("c²")}, the largest angle is acute; if smaller, it is obtuse.</p>
+<p><b>Which kind of triangle?</b> With sides a ≤ b ≤ c, compare a² + b² with c²: equal means right, bigger means acute (every angle under 90°), smaller means obtuse.</p>`,
+      trap: { title: "Trap: adding when you should subtract", html: `<p>If the hypotenuse is given, the missing side is a leg: ${M("b² = c² − a²")}. <span class="ch-no">Wrong:</span> ${M("11² + 61²")}, which gives a side longer than the hypotenuse.</p>` },
+      labs: [ { type: "explore", title: "Squares on the sides",
+        intro: "Set the two legs. The squares on the legs always have the same total area as the square on the hypotenuse.",
+        params: [ { k: "a", label: "Leg a", min: 1, max: 12, v: 3 }, { k: "b", label: "Leg b", min: 1, max: 12, v: 4 } ],
+        presets: [ ["3-4-5", { a: 3, b: 4 }], ["6-8-10", { a: 6, b: 8 }], ["5-12-13", { a: 5, b: 12 }], ["7 and 7", { a: 7, b: 7 }], ["8 and 3", { a: 8, b: 3 }] ],
+        toggles: [ { k: "sq", label: "Show the squares", v: true } ],
+        calc: "const c2=a*a+b*b, c=Math.sqrt(c2), ci=Number.isInteger(c); let s=1; for(let k=2;k*k<=c2;k++) if(c2%(k*k)===0) s=k; const rest=c2/(s*s); const cs=ci?String(c):(s>1?s+'√'+rest:'√'+c2); const z=Math.min(300/(a+2*b),220/(2*a+b)); const P=(x,y)=>[10+(x+b)*z,10+(b+a-y)*z]; return {c2,c,ci,cs,P,z};",
+        read: [ ["k1", "a² = ${a*a}"], ["k1", "b² = ${b*b}"], ["k0", "c² = ${c2}"] ],
+        note: "${a*a} + ${b*b} = ${c2}, so c = √${c2}${ci?' = <b>'+c+'</b>. A whole number: this is a Pythagorean triple.':' = <b>'+cs+'</b> ≈ '+fmt(c)+'. Keep the exact radical unless the question asks for a decimal.'}",
+        svg: { w: 320, h: 240, alt: "Right triangle with squares drawn on its sides", t: "${sq?G([P(0,0),P(a,0),P(a,-a),P(0,-a)],'ch-fillA')+G([P(0,0),P(0,b),P(-b,b),P(-b,0)],'ch-fillB')+G([P(a,0),P(0,b),P(b,b+a),P(a+b,a)],'ch-ghost')+T(P(a/2,-a/2)[0],P(a/2,-a/2)[1]+4,a*a,'k1','middle')+T(P(-b/2,b/2)[0],P(-b/2,b/2)[1]+4,b*b,'k1','middle')+T(P((a+b)/2,(a+b)/2)[0],P((a+b)/2,(a+b)/2)[1]+4,c2,'k0','middle'):''}${G([P(0,0),P(a,0),P(0,b)],'ch-tri')}${T(P(a/2,0)[0],P(a/2,0)[1]-5,'a','k1','middle')}${T(P(0,b/2)[0]+5,P(0,b/2)[1],'b','k1','start')}${T(P(a/2+0.08*b,b/2+0.08*a)[0],P(a/2+0.08*b,b/2+0.08*a)[1],'c','k0','start')}" } } ],
+      worked: { title: "Worked example: rectangle from its diagonal",
+        stem: "A rectangle has a diagonal of length 10 and a width of 6. What is its area?",
+        steps: [
+          ["Draw the diagonal.", "It splits the rectangle into two right triangles. The diagonal is the hypotenuse (10); the width is a leg (6)."],
+          ["Spot the triple.", "6 and 10 are 2 × 3 and 2 × 5, so this is a 3-4-5 triangle doubled. The other leg (the length) is 2 × 4 = 8."],
+          ["Area.", "6 × 8 = 48."],
+          ["Check.", "6² + 8² = 36 + 64 = 100 = 10². ✓"]] }
+    },
+    {
+      id: "triples", title: "Pythagorean triples: answers in seconds",
+      short: "A handful of whole-number right triangles, and their multiples, cover most SAT questions. Spot one and you skip the squaring.",
+      body: `<div class="ch-wrap"><table class="ch-data"><thead><tr><th scope="col">Triple</th><th scope="col">Check</th><th scope="col">Common multiples</th></tr></thead><tbody>
+<tr><th scope="row">3-4-5</th><td>9 + 16 = 25</td><td style="text-align:left">6-8-10, 9-12-15, 12-16-20, 15-20-25, 30-40-50</td></tr>
+<tr><th scope="row">5-12-13</th><td>25 + 144 = 169</td><td style="text-align:left">10-24-26, 15-36-39, 2.5-6-6.5</td></tr>
+<tr><th scope="row">8-15-17</th><td>64 + 225 = 289</td><td style="text-align:left">16-30-34, 24-45-51</td></tr>
+<tr><th scope="row">7-24-25</th><td>49 + 576 = 625</td><td style="text-align:left">14-48-50, 21-72-75</td></tr>
+<tr><th scope="row">9-40-41</th><td>81 + 1,600 = 1,681</td><td style="text-align:left">18-80-82</td></tr>
+</tbody></table></div>
+<p>Multiply all three sides of a triple by any number k, even a fraction, and you still have a right triangle, because every square gets multiplied by k².</p>
+<p><b>Divide first.</b> Leg 14 and hypotenuse 50? Don't square 50. Divide both by 2: 7 and 25, which is the 7-24-25 triple. The other leg is 24 × 2 = 48.</p>
+<p><b>The hypotenuse trap.</b> A triple only works if the largest number is the hypotenuse. Legs 3 and 5 do <i>not</i> give a third side of 4: the hypotenuse is √(9 + 25) = √34 ≈ 5.83.</p>`,
+      lab: { type: "explore", title: "Triple multiplier",
+        intro: "Pick a triple and stretch it. The dashed outline is the original.",
+        params: [ { k: "k", label: "Scale factor k", min: 0.5, max: 5, step: 0.5, v: 2 } ],
+        presets: [ ["3-4-5", { t: 0 }], ["5-12-13", { t: 1 }], ["8-15-17", { t: 2 }], ["7-24-25", { t: 3 }] ], init: { t: 0 },
+        calc: "const T=[[3,4,5],[5,12,13],[8,15,17],[7,24,25]][t]; const [p,q,r]=T; const sc=150/(q*Math.max(k,1)); return {p,q,r,sc};",
+        read: [ ["k1", "${fmt(k*p)} - ${fmt(k*q)} - ${fmt(k*r)}"] ],
+        note: "(${fmt(k)}·${p})² + (${fmt(k)}·${q})² = ${fmt(k*k)}·(${p*p} + ${q*q}) = ${fmt(k*k*r*r)} = (${fmt(k*r)})². Still a right triangle.",
+        svg: { w: 320, h: 220, alt: "Scaled right triangle over the original", t: "${G([[40,200],[40+p*sc,200],[40,200-q*sc]],'ch-ghost')}${G([[40,200],[40+k*p*sc,200],[40,200-k*q*sc]],'ch-tri')}${T(40+k*p*sc/2,214,fmt(k*p),'k1','middle')}${T(34,200-k*q*sc/2,fmt(k*q),'k1','end')}${T(46+k*p*sc/2,196-k*q*sc/2,fmt(k*r),'k0','start')}" } },
+      labs: [ { type: "sort", title: "Triple or trap?", intro: "Find the missing side x in your head. Is it a whole-number triple, or not?", bins: ["Whole number", "Not a whole number"],
+        items: [
+          ["Legs 9 and 12. Hypotenuse x?", 0, "9-12-15 is 3-4-5 times 3. x = 15."],
+          ["Leg 10, hypotenuse 26. Other leg x?", 0, "Divide by 2: 5 and 13, so the other leg is 12 × 2 = 24."],
+          ["Legs 3 and 5. Hypotenuse x?", 1, "Both are legs, so it's not 3-4-5: x = √34."],
+          ["Leg 16, hypotenuse 34. Other leg x?", 0, "Divide by 2: 8 and 17, so 15 × 2 = 30."],
+          ["Legs 6 and 10. Hypotenuse x?", 1, "36 + 100 = 136, so x = √136 = 2√34. (6-8-10 would need 10 as the hypotenuse.)"],
+          ["Legs 14 and 48. Hypotenuse x?", 0, "Divide by 2: 7 and 24, so 25 × 2 = 50."]
+        ] } ]
     },
     {
       id: "special", title: "The two special triangles",
       short: "Learn the side patterns once; they are on the reference sheet too.",
       body: `${TABLE}<p><b>Where 45-45-90 comes from.</b> Cut a square along its diagonal. Each half has two equal legs (the sides of the square) and two 45° angles. With legs ${M("x")}, Pythagoras gives ${M("x² + x² = 2x²")}, so the hypotenuse is ${M("x√2")}. A square with side 5 has diagonal ${M("5√2")}.</p>
 <p><b>Where 30-60-90 comes from.</b> Cut an equilateral triangle with side ${M("2x")} down the middle. Each half has hypotenuse ${M("2x")}, short leg ${M("x")} (half the base), and height ${M("√(4x² − x²) = x√3")}. The short leg is always across from the 30° angle, and the hypotenuse is always twice the short leg.</p>
-<p>Always find the short leg first in a 30-60-90 triangle. From there, multiply by 2 for the hypotenuse or by ${M("√3")} for the long leg.</p>`,
+<p>Always find the short leg first in a 30-60-90 triangle. From there, multiply by 2 for the hypotenuse or by ${M("√3")} for the long leg.</p>
+<p><b>The bridge to trigonometry.</b> The two special triangles give the exact trig values the SAT expects you to know. Draw the 1 : 1 : √2 or 1 : √3 : 2 triangle and read the ratio off it.</p>
+<div class="ch-wrap"><table class="ch-data"><thead><tr><th scope="col">Angle</th><th scope="col">sin</th><th scope="col">cos</th><th scope="col">tan</th></tr></thead><tbody>
+<tr><th scope="row">30°</th><td>1/2</td><td>√3/2</td><td>√3/3</td></tr>
+<tr><th scope="row">45°</th><td>√2/2</td><td>√2/2</td><td>1</td></tr>
+<tr><th scope="row">60°</th><td>√3/2</td><td>1/2</td><td>√3</td></tr>
+</tbody></table></div>`,
       lab: { type: "steps", title: "Special triangle walkthrough",
         intro: "Step through each one.",
         sets: [
@@ -67,14 +121,29 @@ module.exports = {
         steps: [
           ["Drop the height.", "It splits the base into 5 and 5 and makes two 30-60-90 triangles."],
           ["Height.", "The short leg is 5, so the height (long leg) is 5√3."],
-          ["Area.", "½ × 10 × 5√3 = 25√3."]] }
+          ["Area.", "½ × 10 × 5√3 = 25√3."]] },
+      labs: [ { type: "explore", title: "Exact-ratio solver",
+        intro: "Choose the triangle and which side you know. The other sides follow from the ratios.",
+        params: [ { k: "g", label: "Given length", min: 1, max: 20, v: 8 } ],
+        presets: [ ["45-45-90: leg given", { m: 0 }], ["45-45-90: hypotenuse given", { m: 1 }], ["30-60-90: short leg given", { m: 2 }], ["30-60-90: hypotenuse given", { m: 3 }] ], init: { m: 0 },
+        calc: "const r2=Math.SQRT2, r3=Math.sqrt(3); let s1,s2,h,lab,e; if(m===0){s1=g;s2=g;h=g*r2; e=['leg = '+g,'leg = '+g,'hyp = '+g+'√2'];} else if(m===1){s1=g/r2;s2=s1;h=g; e=['leg = '+(g%2===0?(g/2)+'√2':g+'/√2'),'leg = same','hyp = '+g];} else if(m===2){s1=g;s2=g*r3;h=2*g; e=['short = '+g,'long = '+g+'√3','hyp = '+2*g];} else {s1=g/2;s2=g/2*r3;h=g; e=['short = '+fmt(g/2),'long = '+fmt(g/2)+'√3','hyp = '+g];} const sc=140/Math.max(s1,s2); return {s1,s2,h,e,sc,tri:m<2?'45°-45°-90°':'30°-60°-90°'};",
+        read: [ ["k1", "${e[0]}"], ["k1", "${e[1]}"], ["k0", "${e[2]}"] ],
+        note: "${m===0?'Leg × √2 = hypotenuse: '+g+'√2 ≈ '+fmt(h)+'.':m===1?'Hypotenuse ÷ √2 = leg. Multiply top and bottom by √2: '+g+'√2/2 ≈ '+fmt(s1)+'.':m===2?'Short leg x = '+g+': long leg x√3 ≈ '+fmt(s2)+', hypotenuse 2x = '+h+'.':'Hypotenuse 2x = '+g+', so x = '+fmt(g/2)+' and the long leg is x√3 ≈ '+fmt(s2)+'.'} Area = ${fmt(s1*s2/2)}.",
+        svg: { w: 320, h: 220, alt: "Special right triangle with its side ratios", t: "${G([[40,200],[40+s2*sc,200],[40,200-s1*sc]],'ch-tri')}${R(40,188,12,12,'ch-aux')}${T(40+s2*sc/2,215,m<2?'leg':'long leg (x√3)','k1','middle')}${T(34,200-s1*sc/2,m<2?'leg':'short (x)','k1','end')}${T(48+s2*sc/2,192-s1*sc/2,m<2?'hyp (leg·√2)':'hyp (2x)','k0','start')}${T(40+s2*sc-40,196,m<2?'45°':'30°','','start')}${T(46,200-s1*sc+22,m<2?'45°':'60°','','start')}" } } ]
     },
     {
       id: "distance", title: "Distance in the coordinate plane",
       short: "Draw the right triangle: horizontal gap and vertical gap are the legs.",
       body: `<p>Any two points on a grid can be joined by a slanted segment. Drop straight down from one and straight across from the other, and you get a right triangle whose legs are the horizontal gap and the vertical gap. The distance is the hypotenuse.</p>
 <p>From ${M("(1, −3)")} to ${M("(6, 9)")}: the gaps are ${M("6 − 1 = 5")} and ${M("9 − (−3) = 12")}, so the distance is ${M("√(25 + 144) = 13")}. Watch the signs when a coordinate is negative; the gap is always the bigger value minus the smaller one.</p>
-<p>The same idea finds the diagonal of a box. A box 2 by 3 by 6 has a floor diagonal of ${M("√(4 + 9) = √13")}, and the space diagonal from one corner to the far opposite corner is ${M("√(13 + 36) = 7")}. In one step: ${M("√(l² + w² + h²)")}.</p>`
+<p>The same idea finds the diagonal of a box. A box 2 by 3 by 6 has a floor diagonal of ${M("√(4 + 9) = √13")}, and the space diagonal from one corner to the far opposite corner is ${M("√(13 + 36) = 7")}. In one step: ${M("√(l² + w² + h²)")}.</p>`,
+      worked: { title: "Worked example: is it a right triangle?",
+        stem: "Points A(1, 1), B(4, 5) and C(8, 2) form a triangle. Is angle B a right angle?",
+        steps: [
+          ["Find the sides with the distance idea.", "AB: legs 3 and 4, so AB = 5. BC: legs 4 and 3, so BC = 5. AC: legs 7 and 1, so AC = √50."],
+          ["Test the converse.", "AB² + BC² = 25 + 25 = 50 = AC². So the angle opposite AC, which is angle B, is 90°."],
+          ["A second check with slopes.", "Slope AB = 4/3, slope BC = −3/4. They multiply to −1, so the sides are perpendicular. ✓"],
+          ["Bonus.", "AB = BC = 5, so this is a 45-45-90 triangle: AC should be 5√2 = √50. ✓"]] }
     },
     {
       id: "sat", title: "How the SAT makes it harder",
