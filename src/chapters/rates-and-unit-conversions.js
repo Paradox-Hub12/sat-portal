@@ -5,7 +5,7 @@ const M = (s) => `<span class="ls-math">${s}</span>`;
 module.exports = {
   h1: "Rates and unit conversions",
   unit: "Math · Unit 3: Problem-Solving and Data Analysis · Chapter 2",
-  minutes: 17,
+  minutes: 22,
   lesson: "ratios-rates-and-units",
   next: ["percent-change", "Percentages and percent change"],
   intro: "A rate is a ratio with units, like miles per hour or dollars per pound. Converting units is just multiplying by fractions equal to 1. This chapter builds one method that handles any conversion, then uses it on the rate questions the SAT likes most: travel, work, density, and \"which is the better deal\".",
@@ -33,7 +33,24 @@ module.exports = {
       short: "Divide to get an amount per 1 unit, then multiply to scale up.",
       body: `<p>A <b>unit rate</b> is the amount for exactly one unit. If 12 pens cost $9, one pen costs ${M("9 ÷ 12 = $0.75")}. A car that goes 28 miles per gallon needs ${M("210 ÷ 28 = 7.5")} gallons for 210 miles.</p>
 <p>Unit rates make comparisons easy. Which is cheaper: 18 ounces of cereal for $4.50 or 24 ounces for $5.76? Per ounce, the first is ${M("4.50 ÷ 18 = $0.25")} and the second is ${M("5.76 ÷ 24 = $0.24")}, so the bigger box is the better deal.</p>
-<p>The units tell you whether to multiply or divide. Write them on the numbers: ${M("210 miles ÷ 28 miles/gallon")} leaves gallons, which is what you wanted.</p>`
+<p>The units tell you whether to multiply or divide. Write them on the numbers: ${M("210 miles ÷ 28 miles/gallon")} leaves gallons, which is what you wanted.</p>
+<p><b>Read "per" in order.</b> "A per B" means A ÷ B. Dollars per pound is $ ÷ lb; pounds per dollar is the flip. Prices go on top when you want cost per item.</p>
+<p><b>Fractions are fine.</b> Swimming 2/3 of a mile every 1/4 hour is (2/3) ÷ (1/4) = 8/3 ≈ 2.67 miles per hour.</p>
+<p><b>Is it proportional?</b> A situation is proportional only if output ÷ input is the same every time, which means the graph is a straight line through (0, 0). A gym that charges a $20 joining fee plus $5 a month is <i>not</i> proportional: 1 month costs $25 (25 per month) but 4 months cost $40 (10 per month). Subtract the fee before you set up a proportion.</p>`,
+      labs: [ { type: "explore", title: "Unit rate flipper",
+        intro: "Pick a rate. The unit rate puts 1 on the bottom; flipping it gives the same relationship the other way round.",
+        presets: [ ["240 mi / 8 gal", { s: 0 }], ["$6.30 / 3.5 lb", { s: 1 }], ["0.75 mi / 0.25 h", { s: 2 }], ["150 cards / 12 packs", { s: 3 }] ], init: { s: 0 },
+        toggles: [ { k: "fl", label: "Flip it", v: false } ],
+        calc: "const S=[[240,'miles',8,'gallon'],[6.3,'dollars',3.5,'pound'],[0.75,'miles',0.25,'hour'],[150,'cards',12,'pack']][s]; const [p,pu,q,qu]=S; return {p,pu,q,qu,r:p/q,rr:q/p};",
+        read: [ ["k1", "${fl?fmt(q)+' '+qu+'s ÷ '+fmt(p)+' '+pu:fmt(p)+' '+pu+' ÷ '+fmt(q)+' '+qu+'s'}"], ["k0", "${fl?fmt(rr,4)+' '+qu+' per '+pu.replace(/s$/,''):fmt(r)+' '+pu+' per '+qu}"] ],
+        note: "${fl?'Same facts, other way up: useful when the question asks how many '+qu+'s for a given number of '+pu+'.':'Every 1 '+qu+' goes with '+fmt(r)+' '+pu+'.'} Both numbers describe the same situation; the units tell you which one the question wants." },
+        { type: "views", title: "Proportional or not?",
+        intro: "Two tables. Check the ratio in each row.",
+        views: [
+          { name: "Steady runner", html: `<div class="ch-wrap"><table class="ch-data"><thead><tr><th scope="col">Laps</th><th scope="col">Minutes</th><th scope="col">Minutes per lap</th></tr></thead><tbody><tr><td>1</td><td>5</td><td>5</td></tr><tr><td>3</td><td>15</td><td>5</td></tr><tr><td>4</td><td>20</td><td>5</td></tr><tr><td>7</td><td>35</td><td>5</td></tr></tbody></table></div><p>Same ratio every row, and 0 laps take 0 minutes. <b>Proportional:</b> 10 laps take 50 minutes.</p>` },
+          { name: "Gym with a fee", html: `<div class="ch-wrap"><table class="ch-data"><thead><tr><th scope="col">Months</th><th scope="col">Total cost</th><th scope="col">Cost ÷ months</th></tr></thead><tbody><tr><td>1</td><td>$25</td><td>25</td></tr><tr><td>2</td><td>$30</td><td>15</td></tr><tr><td>4</td><td>$40</td><td>10</td></tr><tr><td>6</td><td>$50</td><td>8.33</td></tr></tbody></table></div><p>The ratio keeps shrinking because of the $20 fee, so the graph starts at (0, 20). <b>Not proportional.</b> Doubling the months does not double the cost.</p>` }
+        ] }
+      ]
     },
     {
       id: "convert", title: "Converting units",
@@ -41,7 +58,16 @@ module.exports = {
       body: `<p>A <b>conversion factor</b> is a fraction whose top and bottom are equal amounts, like ${M("60 min / 1 h")}. Its value is 1, so multiplying by it changes the units without changing the amount. Choose which way up it goes so the unit you want to get rid of cancels.</p>
 <p>To turn 45 miles per hour into feet per second:</p>
 <p>${M("45 mi/h × 5,280 ft/mi × 1 h/3,600 s = 66 ft/s")}. Miles cancel, hours cancel, feet per second remain.</p>
-<p>Writing the units on every number is the whole trick: if they don't cancel, you have a fraction upside down. The SAT gives any conversion it expects you to use, except common ones like 60 minutes in an hour.</p>`,
+<p>Writing the units on every number is the whole trick: if they don't cancel, you have a fraction upside down. The SAT gives any conversion it expects you to use, except common ones like 60 minutes in an hour.</p>
+<p><b>The golden rule.</b> Put the unit you want to get rid of on the opposite side of the fraction bar, so it cancels diagonally. Then you never have to wonder whether to multiply or divide.</p>
+<p><b>Compound rates in one chain.</b> 30 gallons per minute in liters per hour (1 gallon ≈ 3.785 liters): 30 gal/min × 3.785 L/gal × 60 min/h ≈ 6,813 L/h. Because "per minute" is on the bottom, there is 60 times as much in an hour: you multiply by 60.</p>
+<p><b>A hidden first step.</b> A tower is 1,060 feet to its roof and 1,250 feet to the top of its antenna. How tall is the antenna in meters (3.28 ft = 1 m)? Subtract first: 190 ft ÷ 3.28 ≈ 58 m.</p>
+<div class="ch-wrap"><table class="ch-data"><thead><tr><th scope="col">Know by heart</th><th scope="col">Given in the question</th></tr></thead><tbody>
+<tr><td>12 in = 1 ft, 3 ft = 1 yd, 5,280 ft = 1 mi</td><td>1 mi ≈ 1.609 km</td></tr>
+<tr><td>60 s = 1 min, 60 min = 1 h, 24 h = 1 day</td><td>1 m ≈ 3.28 ft</td></tr>
+<tr><td>16 oz = 1 lb, 8 fl oz = 1 cup, 4 qt = 1 gal</td><td>1 gal ≈ 3.785 L</td></tr>
+<tr><td>kilo ×1,000, centi ÷100, milli ÷1,000</td><td>exchange rates, densities</td></tr>
+</tbody></table></div>`,
       lab: { type: "steps", title: "Conversion walkthrough",
         intro: "Step through each one.",
         sets: [
@@ -67,19 +93,53 @@ module.exports = {
           ["Multiply so seconds cancel.", "0.3 mL/s × 86,400 s = 25,920 mL."],
           ["Convert to liters.", "25,920 ÷ 1,000 = 25.92 liters. A small drip adds up."]] },
       more: `<p><b>Why the cubic factor is so big.</b> One cubic meter is a cube 100 cm on each edge, so it holds ${M("100 × 100 × 100 = 1,000,000")} cubic centimeters. A 2-meter-long box that is 0.5 m wide and 0.4 m deep holds ${M("0.4")} m³, which is ${M("400,000")} cm³. Whenever a question mixes area or volume with a unit change, convert each <i>length</i> first and then multiply; you can't forget a square or a cube that way.</p>
-<p><b>Rates with two unit changes.</b> Converting dollars per pound to cents per ounce changes the top and the bottom. Do one at a time: ${M("$4.80/lb × 100 ¢/$ = 480 ¢/lb")}, then ${M("480 ¢/lb × 1 lb/16 oz = 30 ¢/oz")}.</p>`
+<p><b>Rates with two unit changes.</b> Converting dollars per pound to cents per ounce changes the top and the bottom. Do one at a time: ${M("$4.80/lb × 100 ¢/$ = 480 ¢/lb")}, then ${M("480 ¢/lb × 1 lb/16 oz = 30 ¢/oz")}.</p>`,
+      labs: [ { type: "explore", title: "The cancellation rail",
+        intro: "Pick a conversion. Each factor is worth 1. Flip the first factor to see what happens when the units don't cancel.",
+        presets: [ ["4.2 mi → ft", { s: 0 }], ["$250 → euros", { s: 1 }], ["5 km → ft", { s: 2 }], ["30 mi/h → ft/s", { s: 3 }] ], init: { s: 0 },
+        toggles: [ { k: "fl", label: "Flip the first factor (trap)", v: false } ],
+        calc: "const C=[[4.2,'mi','',[[5280,'ft',1,'mi']],'ft'],[250,'USD','',[[0.92,'EUR',1,'USD']],'euros'],[5,'km','',[[1000,'m',1,'km'],[3.28,'ft',1,'m']],'ft'],[30,'mi','h',[[5280,'ft',1,'mi'],[1,'h',3600,'s']],'ft/s']][s]; const [q,u,du,F,target]=C; let v=q; const fr2=F.map((x,i)=>{ const z=(i===0&&fl)?[x[2],x[3],x[0],x[1]]:x; v=v*z[0]/z[2]; return '× ('+fmt(z[0])+' '+z[1]+' / '+fmt(z[2])+' '+z[3]+')'; }); return {q,u,du,target,v,chain:fr2.join(' ')};",
+        read: [ ["k0", "${fmt(q)} ${u}${du?'/'+du:''} ${chain}"], ["${fl?'k3':'k1'}", "= ${fmt(v,4)} ${fl?'(units wrong)':target}"] ],
+        note: "${fl?'<span class=ch-no>Now '+u+' sits on top twice, so nothing cancels and the number is nonsense.</span>':'Each unwanted unit appears once on top and once on the bottom, so only '+target+' is left.'}" } ]
+    },
+    {
+      id: "dims", title: "Square and cubic units",
+      short: "Area conversions use the factor squared; volume conversions use it cubed.",
+      body: `<p>A square foot is a square 12 inches on each side, so it holds 12 × 12 = <b>144 square inches</b>, not 12. A cubic foot holds 12 × 12 × 12 = <b>1,728 cubic inches</b>. In general, if 1 big unit = k small units, then 1 big² = k² small² and 1 big³ = k³ small³.</p>
+<p><b>Square every factor in the chain.</b> 2.5 square yards in square inches: 2.5 × 3² × 12² = 2.5 × 9 × 144 = 3,240 in². The trap choices are 2.5 × 3 × 12 = 90 and 2.5 × 9 × 12 = 270.</p>
+<p><b>Densities too.</b> 250 trees per square mile, in trees per square kilometer (1 mi ≈ 1.609 km): one square mile is 1.609² ≈ 2.589 km², so 250 ÷ 2.589 ≈ 97 trees per km².</p>`,
+      lab: { type: "explore", title: "Length, area, volume",
+        intro: "Choose the conversion and the dimension. The factor gets the same power as the units.",
+        params: [ { k: "q", label: "How many big units", min: 1, max: 10, v: 1 } ],
+        presets: [ ["1 yd = 3 ft", { kk: 3, big: 'yd', sm: 'ft' }], ["1 ft = 12 in", { kk: 12, big: 'ft', sm: 'in' }], ["1 m = 100 cm", { kk: 100, big: 'm', sm: 'cm' }] ], init: { kk: 3, big: 'yd', sm: 'ft' },
+        toggles: [ { k: "ar", label: "Area (squared units)", v: true } ],
+        calc: "const d=ar?2:1; const f=Math.pow(kk,d), v=q*f, naive=q*kk; const n=kk>12?10:kk; let g=''; const cell=200/n; if(ar){ for(let i=0;i<n;i++) for(let j=0;j<n;j++) g+=R(60+i*cell,10+j*cell,cell,cell,'ch-fillB'); g+=R(60,10,200,200,'ch-tri'); } else { for(let i=0;i<n;i++) g+=R(60+i*cell,95,cell,30,'ch-fillB'); g+=R(60,95,200,30,'ch-tri'); } return {d,f,v,naive,g,n};",
+        read: [ ["k1", "1 ${big}${ar?'²':''} = ${fmt(f)} ${sm}${ar?'²':''}"], ["k0", "${q} ${big}${ar?'²':''} = ${fmt(v)} ${sm}${ar?'²':''}"], ["k3", "trap: × ${kk} only → ${fmt(naive)}"] ],
+        note: "${ar?'A square '+kk+' '+sm+' on each side holds '+kk+' × '+kk+' = '+fmt(f)+' small squares':'A length of 1 '+big+' is '+kk+' '+sm}${kk>12?' (the picture groups them: each block is 10 × 10 '+sm+')':''}. Switch Area off and on to compare.",
+        svg: { w: 320, h: 220, alt: "Grid showing how many small units fit in one big unit", t: "${g}" } }
     },
     {
       id: "combine", title: "Rates in word problems",
       short: "Distance = rate × time, and work done = rate × time. Add rates for things working together.",
       body: `<p>The same formula covers travel and work: <b>amount = rate × time</b>. Solve for whichever piece is missing. A train at 80 km/h for 2.5 hours covers ${M("80 × 2.5 = 200")} km.</p>
 <p><b>Working together.</b> When two machines or people work at the same time, add their rates. When a job is described as \"done in 4 hours\", the rate is ${M("1/4")} of the job per hour. A painter who finishes a room in 4 hours and a helper who would take 12 hours together do ${M("1/4 + 1/12 = 1/3")} of the room per hour, so they finish in 3 hours.</p>
-<p><b>Average speed.</b> If you drive 90 miles at 45 mph and then 90 miles at 30 mph, the trip takes 2 + 3 = 5 hours for 180 miles. The average speed is ${M("180 ÷ 5 = 36")} mph, not ${M("(45 + 30) ÷ 2 = 37.5")}. You spend more time at the slower speed, so it counts more.</p>`,
+<p><b>Average speed.</b> If you drive 90 miles at 45 mph and then 90 miles at 30 mph, the trip takes 2 + 3 = 5 hours for 180 miles. The average speed is ${M("180 ÷ 5 = 36")} mph, not ${M("(45 + 30) ÷ 2 = 37.5")}. You spend more time at the slower speed, so it counts more.</p>
+<p><b>Equal distances, a shortcut.</b> For a round trip at speeds v₁ and v₂, the average speed is 2v₁v₂ ÷ (v₁ + v₂). At 60 and 40 that's 4,800 ÷ 100 = 48, not 50. If you forget the formula, pick a distance both speeds divide into (120 miles), find each time, and divide total distance by total time.</p>
+<p><b>The same idea for any combined rate.</b> Machines working different lengths of time, prices over different quantities: always total amount ÷ total time (or total quantity), never the plain average of the rates.</p>`,
       worked: { title: "Worked example: two printers",
         stem: "One printer prints 18 pages per minute and another prints 12 pages per minute. Working together, how many minutes will they take to print 450 pages?",
         steps: [
           ["Add the rates.", "18 + 12 = 30 pages per minute."],
-          ["Time = amount ÷ rate.", "450 ÷ 30 = 15 minutes."]] }
+          ["Time = amount ÷ rate.", "450 ÷ 30 = 15 minutes."]] },
+      labs: [ { type: "explore", title: "Average speed: trap vs truth",
+        intro: "Two legs of the same length. The slower leg takes longer, so it drags the average below the simple mean.",
+        params: [ { k: "v1", label: "Leg 1 speed", min: 10, max: 80, step: 5, v: 60, unit: " mph" }, { k: "v2", label: "Leg 2 speed", min: 10, max: 80, step: 5, v: 40, unit: " mph" }, { k: "d", label: "Each leg", min: 20, max: 240, step: 20, v: 120, unit: " mi" } ],
+        presets: [ ["60 and 40", { v1: 60, v2: 40, d: 120 }], ["30 and 60", { v1: 30, v2: 60, d: 60 }], ["20 and 80", { v1: 20, v2: 80, d: 80 }] ],
+        toggles: [ { k: "eqt", label: "Equal times instead of equal distances", v: false } ],
+        calc: "let t1,t2,d1,d2; if(eqt){t1=2;t2=2;d1=v1*2;d2=v2*2;} else {d1=d;d2=d;t1=d/v1;t2=d/v2;} const TT=t1+t2, D=d1+d2, avg=D/TT, mean=(v1+v2)/2; const w1=260*t1/TT; return {t1,t2,d1,d2,TT,D,avg,mean,w1};",
+        read: [ ["k3", "simple mean ${fmt(mean)} mph"], ["k1", "true average ${fmt(avg)} mph"] ],
+        note: "${eqt?'With equal times, each speed counts equally, so the true average is the simple mean: '+fmt(D)+' mi ÷ '+fmt(TT)+' h = '+fmt(avg)+' mph.':'Leg 1: '+fmt(d1)+' mi in '+fmt(t1)+' h. Leg 2: '+fmt(d2)+' mi in '+fmt(t2)+' h. Total '+fmt(D)+' mi ÷ '+fmt(TT)+' h = <b>'+fmt(avg)+' mph</b>. The bar shows how the time splits.'}",
+        svg: { w: 320, h: 80, alt: "Bar showing the share of time spent at each speed", t: "${R(30,16,w1,34,'ch-fillA')}${R(30+w1,16,260-w1,34,'ch-fillB')}${T(30+w1/2,38,fmt(t1)+' h @ '+v1,'k0','middle')}${T(30+w1+(260-w1)/2,38,fmt(t2)+' h @ '+v2,'k0','middle')}${T(160,68,'share of total time','k2','middle')}" } } ]
     },
     {
       id: "sat", title: "How the SAT makes it harder",
@@ -113,7 +173,11 @@ module.exports = {
     { lvl: "Medium", stem: "A hiker walks 8 miles at 4 miles per hour, then walks 6 more miles at 2 miles per hour. What is the hiker's average speed for the whole walk, in miles per hour?", num: 2.8,
       exp: "The first part takes 8 ÷ 4 = 2 hours and the second 6 ÷ 2 = 3 hours. Average speed: 14 miles ÷ 5 hours = 2.8 miles per hour, not the average of the two speeds, 3." },
     { lvl: "Hard", stem: "Working alone, one volunteer can sort a pile of donated books in 10 hours, and a second volunteer can sort the same pile in 15 hours. How many hours will it take the two volunteers working together to sort the pile?", num: 6,
-      exp: "Rates: 1/10 and 1/15 of the pile per hour. Together: 1/10 + 1/15 = 3/30 + 2/30 = 1/6 of the pile per hour, so the job takes 6 hours." }
+      exp: "Rates: 1/10 and 1/15 of the pile per hour. Together: 1/10 + 1/15 = 3/30 + 2/30 = 1/6 of the pile per hour, so the job takes 6 hours." },
+    { lvl: "Medium", stem: "A rectangular patio is 18 feet long and 12 feet wide. A sealant costs $3 per square yard. What is the cost of sealing the whole patio? (1 yard = 3 feet)", choices: ["$648", "$216", "$72", "$24"], answer: 2,
+      why: ["That charges $3 per square foot. The price is per square yard.", "That divides the area by 3 once. A square yard is 3 × 3 = 9 square feet.", "Area = 216 ft² = 216 ÷ 9 = 24 yd², and 24 × $3 = $72.", "That's the area in square yards, not the cost."] },
+    { lvl: "Hard", stem: "Machine P makes 30 parts per hour for 4 hours. Machine Q makes 15 parts per hour for 2 hours. What is the average number of parts made per machine-hour across both machines?", num: 25,
+      exp: "Total parts = 30 × 4 + 15 × 2 = 150. Total machine-hours = 4 + 2 = 6. Average = 150 ÷ 6 = 25. The simple average of the rates, 22.5, ignores that P ran twice as long." }
   ],
   takeaway: "Find rates by dividing, convert by multiplying fractions equal to 1 so the units cancel, and square or cube the factor for area or volume. Use amount = rate × time, add rates for things working together, and find average speed as total distance over total time."
 };

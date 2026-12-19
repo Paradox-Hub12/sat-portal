@@ -172,7 +172,7 @@ const LABS={
     P.forEach(p=>{ const i=inp(p.k); i.value=p.v; i.oninput=draw; });
     el.addEventListener("click",e=>{ const t=e.target.closest("[data-preset],[data-tog]"); if(!t||t.closest(".ch-lab")!==el) return;
       if(t.dataset.tog!==undefined){ const k=t.dataset.tog; V[k]=!V[k]; t.setAttribute("aria-pressed",V[k]); }
-      else { const pr=l.presets[+t.dataset.preset][1]; Object.keys(pr).forEach(k=>{ if(inp(k)) inp(k).value=pr[k]; else V[k]=pr[k]; }); el.querySelectorAll("[data-preset]").forEach(b=>b.setAttribute("aria-selected",b===t?"true":"false")); }
+      else { const pr=l.presets[+t.dataset.preset][1]; Object.keys(pr).forEach(k=>{ if(inp(k)) inp(k).value=pr[k]; else V[k]=pr[k]; }); el.querySelectorAll("[data-preset]").forEach(b=>b.setAttribute("aria-selected",b===t?"true":"false")); body.querySelectorAll("[data-tog]").forEach(b=>b.setAttribute("aria-pressed",V[b.dataset.tog]?"true":"false")); }
       draw(); });
     draw();
   },
