@@ -142,7 +142,7 @@ function chapterPages() {
     const url = `/study/chapters/${c.slug}/`;
     const chapter = { ...data, slug: c.slug, area: { name: areaPage.area, path: areaPage.path } };
     return { path: url, page: "chapter", nav: "study", title: c.title, description: c.description,
-      crumbs: [["Study", "/study/"], [areaPage.area, areaPage.path], [data.h1, url]], chapter };
+      crumbs: /Basics/.test(data.unit || "") ? [["Study", "/study/"], ["Chapters", "/study/chapters/"], [data.h1, url]] : [["Study", "/study/"], [areaPage.area, areaPage.path], [data.h1, url]], chapter };
   });
 }
 
