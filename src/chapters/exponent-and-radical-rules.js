@@ -13,7 +13,7 @@ const RULES = `<div class="ch-wrap"><table class="ch-data"><thead><tr><th scope=
 module.exports = {
   h1: "Exponent and radical rules",
   unit: "Math · Unit 2: Advanced Math · Chapter 2",
-  minutes: 17,
+  minutes: 22,
   lesson: "equivalent-expressions",
   next: ["factoring", "Factoring patterns"],
   intro: "This chapter builds on Exponent basics with the forms the SAT likes in harder questions: fractional exponents, radicals with variables, adding and multiplying radicals, and equations where the unknown is in the exponent. Each rule comes with the reason it works, so you can rebuild it under pressure instead of guessing.",
@@ -32,16 +32,44 @@ module.exports = {
     {
       id: "why", title: "The six rules, and where they come from",
       short: "An exponent counts repeated multiplication. Every rule follows from counting factors.",
-      body: `${RULES}<p>Each rule is just counting. ${M("x³ · x⁴")} is three x's times four x's, which is seven x's. Dividing cancels matching x's, so you subtract. ${M("(x²)⁵")} is five groups of two x's, ten in all.</p>
+      body: `<p><b>Start with the base.</b> An exponent counts how many times its base is multiplied: 5³ = 5 · 5 · 5 = 125, not 5 · 3. A number with no exponent has an invisible 1 (7 = 7¹), and any nonzero number to the 0 power is 1.</p>
+<p class="ch-warn"><b>Look right next to the exponent.</b> −4² means −(4 · 4) = −16. (−4)² means (−4)(−4) = +16. Only parentheses put the minus sign inside the base.</p>
+${RULES}<p>Each rule is just counting. ${M("x³ · x⁴")} is three x's times four x's, which is seven x's. Dividing cancels matching x's, so you subtract. ${M("(x²)⁵")} is five groups of two x's, ten in all.</p>
 <p>The zero and negative rules keep the pattern going. Each step down in the exponent divides by x: ${M("x² → x¹ → x⁰ → x⁻¹")} means ${M("x² → x → 1 → 1/x")}. So ${M("x⁰ = 1")} and a negative exponent means a reciprocal, not a negative number.</p>
-<p>All the rules need the <b>same base</b>. ${M("2³ · 5²")} can't be combined into one power; it's just ${M("8 × 25 = 200")}.</p>`
+<p>All the rules need the <b>same base</b>. ${M("2³ · 5²")} can't be combined into one power; it's just ${M("8 × 25 = 200")}.</p>
+<p><b>A memory hook.</b> With the same base: <i>multiply</i> the powers → <i>add</i> the exponents; <i>divide</i> → <i>subtract</i>; a <i>power of a power</i> → <i>multiply</i>. Each operation drops one step down the ladder.</p>
+<p><b>Negative exponents cross the fraction bar.</b> A negative exponent means "flip", not "make negative": 3⁻³ = 1/27 (never −27), 1/9⁻² = 81, and (2/3)⁻² = (3/2)² = 9/4. In 3x⁻²/y, only the x² moves down: 3/(x²y).</p>`,
+      labs: [ { type: "explore", title: "Is the minus inside the base?",
+        intro: "Compare (−b)ⁿ with −bⁿ. They agree only when n is odd.",
+        params: [ { k: "b", label: "b", min: 1, max: 6, v: 3 }, { k: "n", label: "n", min: 1, max: 6, v: 2 } ],
+        presets: [ ["3 and 2", { b: 3, n: 2 }], ["2 and 4", { b: 2, n: 4 }], ["2 and 3", { b: 2, n: 3 }] ],
+        calc: "const w=Math.pow(-b,n), wo=-Math.pow(b,n); return {w,wo,ex:Array(n).fill('('+'−'+b+')').join(' × ')};",
+        read: [ ["k1", "(−${b})<sup>${n}</sup> = ${fmt(w)}"], ["k3", "−${b}<sup>${n}</sup> = ${fmt(wo)}"] ],
+        note: "(−${b})<sup>${n}</sup> = ${ex}. −${b}<sup>${n}</sup> = −(${Array(n).fill(b).join(' × ')}). ${n%2?'n is odd, so both are negative and they match.':'n is even, so the minus signs pair up inside the parentheses: the results differ.'}" },
+        { type: "explore", title: "Rule sandbox",
+        intro: "Pick an operation and two exponents. The row of x's shows why the rule works: matching x's above and below the bar cancel.",
+        params: [ { k: "a", label: "Exponent a", min: -4, max: 6, v: 3 }, { k: "bb", label: "Exponent b", min: -4, max: 6, v: -2 } ],
+        presets: [ ["Multiply xᵃ · xᵇ", { op: 0 }], ["Divide xᵃ ÷ xᵇ", { op: 1 }], ["Power (xᵃ)ᵇ", { op: 2 }] ], init: { op: 0 },
+        calc: "const r=op===0?a+bb:op===1?a-bb:a*bb; const A1=fmt(a), B1=fmt(bb); const lhs=op===0?'x<sup>'+A1+'</sup> · x<sup>'+B1+'</sup>':op===1?'x<sup>'+A1+'</sup> ÷ x<sup>'+B1+'</sup>':'(x<sup>'+A1+'</sup>)<sup>'+B1+'</sup>'; const how=op===0?A1+' + '+(bb<0?'('+B1+')':B1):op===1?A1+' − '+(bb<0?'('+B1+')':B1):A1+' × '+(bb<0?'('+B1+')':B1); let g=''; const top=Math.max(r,0), bot=Math.max(-r,0); for(let i=0;i<Math.min(top,24);i++) g+=T(20+i*12,30,'x','k1','middle'); g+=L(10,42,310,42,'ch-aux'); for(let i=0;i<Math.min(bot,24);i++) g+=T(20+i*12,64,'x','k3','middle'); if(!top) g+=T(20,30,'1','k0','middle'); if(!bot) g+=T(20,64,'1','k0','middle'); return {r,lhs,how,g};",
+        read: [ ["k0", "${lhs}"], ["k1", "= x<sup>${how}</sup> = x<sup>${fmt(r)}</sup>"] ],
+        note: "${r<0?'A negative result means the x factors end up below the bar: x<sup>'+fmt(r)+'</sup> = 1/x<sup>'+(-r)+'</sup>.':r===0?'Everything cancels: x<sup>0</sup> = 1.':'After cancelling, '+r+(r===1?' factor':' factors')+' of x '+(r===1?'stays':'stay')+' on top.'}",
+        svg: { w: 320, h: 76, alt: "Factors of x above and below a fraction bar", t: "${g}" } }
+      ]
     },
     {
       id: "fractional", title: "Fractional exponents",
       short: "The denominator is the root and the numerator is the power. Take the root first to keep numbers small.",
       body: `<p>Why does ${M("x^(1/2)")} mean ${M("√x")}? Use the power rule: ${M("(x^(1/2))² = x^(1/2 · 2) = x¹ = x")}. A number that squares to x is the square root of x. In the same way, ${M("x^(1/3) = ∛x")}, and in general ${M("x^(m/n) = (ⁿ√x)ᵐ")}.</p>
 <p>${M("625^(3/4)")}: the fourth root of 625 is 5, and ${M("5³ = 125")}. Taking the root first is easier than computing ${M("625³")}.</p>
-<p>A negative exponent still means a reciprocal: ${M("27^(−2/3) = 1 / 27^(2/3) = 1/9")}. Deal with the three parts in any order: the minus sign flips, the denominator roots, the numerator powers.</p>`
+<p>A negative exponent still means a reciprocal: ${M("27^(−2/3) = 1 / 27^(2/3) = 1/9")}. Deal with the three parts in any order: the minus sign flips, the denominator roots, the numerator powers.</p>
+<p><b>Power on top, root on the bottom.</b> In x<sup>p/q</sup>, q is the root and p is the power, like a tree with its roots underground. Take the root first to keep the numbers small: 64<sup>2/3</sup> = (∛64)² = 4² = 16.</p>`,
+      labs: [ { type: "explore", title: "Exponent ↔ radical converter",
+        intro: "Pick a base, a power p and a root q. Root first, then power.",
+        params: [ { k: "b", label: "Base", min: 1, max: 700, v: 64 }, { k: "p", label: "Power p", min: -3, max: 4, v: 2 }, { k: "q", label: "Root q", min: 2, max: 5, v: 3 } ],
+        presets: [ ["64^(2/3)", { b: 64, p: 2, q: 3 }], ["625^(3/4)", { b: 625, p: 3, q: 4 }], ["27^(−2/3)", { b: 27, p: -2, q: 3 }], ["49^(1/2)", { b: 49, p: 1, q: 2 }], ["243^(2/5)", { b: 243, p: 2, q: 5 }] ],
+        calc: "const ord=q===2?'square':q===3?'cube':q+'th'; const rt=Math.pow(b,1/q), rr=Math.round(rt), clean=Math.abs(rr-rt)<1e-9, v=Math.pow(b,p/q); return {rt,rr,clean,v,ord};",
+        read: [ ["k0", "${b}<sup>${fmt(p)}/${q}</sup> = (<sup>${q}</sup>√${b})<sup>${fmt(p)}</sup>"], ["k1", "= ${clean?(p<0?'1/'+Math.pow(rr,-p):Math.pow(rr,p)):fmt(v,4)}"] ],
+        note: "${clean?'The '+ord+' root of '+b+' is '+rr+'. Then '+rr+'<sup>'+fmt(p)+'</sup>'+(p<0?' = 1/'+rr+'<sup>'+(-p)+'</sup> (a negative power flips it)':'')+' = '+(p<0?'1/'+Math.pow(rr,-p):Math.pow(rr,p))+'.':'The '+ord+' root of '+b+' is not a whole number (about '+fmt(rt,3)+'), so the SAT would leave this as a radical or use Desmos.'}" } ]
     },
     {
       id: "combine", title: "Combining rules with variables",
@@ -74,19 +102,40 @@ module.exports = {
       body: `<p><b>Simplifying.</b> Look for the largest perfect-square factor: ${M("√48 = √(16 · 3) = 4√3")}. With variables, pull out even powers: ${M("√(50x³) = √(25x² · 2x) = 5x√(2x)")} for ${M("x ≥ 0")}.</p>
 <p><b>Adding.</b> Radicals add like like terms, only when the part under the root matches: ${M("3√5 + 4√5 = 7√5")}. ${M("√9 + √16")} is ${M("3 + 4 = 7")}, not ${M("√25 = 5")}. Simplify first, and unlike-looking radicals sometimes become like: ${M("√12 + √27 = 2√3 + 3√3 = 5√3")}.</p>
 <p><b>Multiplying.</b> Roots multiply under one sign: ${M("√6 · √15 = √90 = 3√10")}.</p>
-<p><b>Rationalizing.</b> To clear a root from a denominator, multiply top and bottom by it: ${M("10/√5 = 10√5/5 = 2√5")}.</p>`
+<p><b>Rationalizing.</b> To clear a root from a denominator, multiply top and bottom by it: ${M("10/√5 = 10√5/5 = 2√5")}.</p>
+<ul><li><b>Use the biggest perfect square.</b> √48 = √(16 · 3) = 4√3 in one step. Using 4 gives 2√12, which isn't finished.</li>
+<li><b>Combine only matching radicals.</b> ∛128 − ∛54 + ∛24 = 4∛2 − 3∛2 + 2∛3 = ∛2 + 2∛3.</li>
+<li><b>Outside with outside, inside with inside.</b> 2√3 · 5√7 = 10√21, and 12√35 ÷ 4√5 = 3√7.</li>
+<li><b>Rationalize.</b> 6/√12 = 6√12/12 = √12/2 = √3.</li>
+<li><b>Different roots?</b> Switch to exponents: √x · ∛x = x<sup>1/2</sup> · x<sup>1/3</sup> = x<sup>5/6</sup>.</li></ul>`,
+      labs: [ { type: "explore", title: "Biggest perfect square",
+        intro: "Pick a number under the square root. The tool finds the largest perfect square factor.",
+        params: [ { k: "n", label: "Number under √", min: 2, max: 500, v: 48 } ],
+        presets: [ ["√48", { n: 48 }], ["√72", { n: 72 }], ["√200", { n: 200 }], ["√98", { n: 98 }], ["√300", { n: 300 }] ],
+        calc: "let s=1; for(let k=2;k*k<=n;k++) if(n%(k*k)===0) s=k; const rest=n/(s*s); let sm=0; for(let k=2;k<s;k++) if(n%(k*k)===0){ sm=k; break; } return {s,rest,sm};",
+        read: [ ["k1", "${s===1?'√'+n+' is already simplest':rest===1?'√'+n+' = '+s:'√'+n+' = √('+(s*s)+' · '+rest+') = '+s+'√'+rest}"] ],
+        note: "${s===1?'No perfect square (other than 1) divides '+n+'.':sm&&sm<s?'A smaller square, '+(sm*sm)+', also divides '+n+', but it gives '+sm+'√'+(n/(sm*sm))+', which still simplifies. Use '+(s*s)+'.':'The largest square factor is '+(s*s)+' = '+s+'².'}" } ]
     },
     {
       id: "equations", title: "Equations with exponents",
       short: "Rewrite both sides as powers of one base, then set the exponents equal.",
       body: `<p>For ${M("4ˣ⁺¹ = 8ˣ")}: ${M("4 = 2²")} and ${M("8 = 2³")}, so ${M("2²ˣ⁺² = 2³ˣ")}, which gives ${M("2x + 2 = 3x")} and ${M("x = 2")}. Know the common families: powers of 2 (2, 4, 8, 16, 32, 64), of 3 (3, 9, 27, 81, 243) and of 5 (5, 25, 125, 625).</p>
-<p>For equations with a fractional exponent, undo it with the reciprocal power: if ${M("x^(3/2) = 27")}, raise both sides to the ${M("2/3")}: ${M("x = 27^(2/3) = 9")}.</p>`,
+<p>For equations with a fractional exponent, undo it with the reciprocal power: if ${M("x^(3/2) = 27")}, raise both sides to the ${M("2/3")}: ${M("x = 27^(2/3) = 9")}.</p>
+<p><b>Peel off a fractional power with its reciprocal.</b> (x − 1)<sup>3/2</sup> = 27: raise both sides to 2/3, so x − 1 = 27<sup>2/3</sup> = 9 and x = 10.</p>
+<p class="ch-warn"><b>Two checks.</b> An even power hides a ±: x<sup>2/3</sup> = 9 gives x = ±27 unless the question says x &gt; 0. And squaring a radical equation can create a fake (extraneous) solution, so put every answer back into the original.</p>`,
       worked: { title: "Worked example: match the exponents",
         stem: `For ${M("x > 0")}, ${M("(x³)ᵏ · x^(1/2) = √(x¹⁹)")}. What is the value of k?`,
         steps: [
           ["Write everything as a power of x.", `Left: ${M("x^(3k + 1/2)")}. Right: ${M("x^(19/2)")}.`],
           ["Set the exponents equal.", `${M("3k + 1/2 = 19/2")}.`],
-          ["Solve.", `${M("3k = 9")}, so k = 3.`]] }
+          ["Solve.", `${M("3k = 9")}, so k = 3.`]] },
+      labs: [ { type: "explore", title: "Solve it, then see it",
+        intro: "Pick an equation. The graph shows the left side and the right side; real solutions are where they cross.",
+        presets: [ ["(x − 1)^(3/2) = 27", { e: 0 }], ["√(x + 12) = x", { e: 1 }], ["x^(2/3) = 9", { e: 2 }] ], init: { e: 0 },
+        calc: "const S=[['Raise both sides to 2/3: x − 1 = 27<sup>2/3</sup> = (∛27)² = 9, so x = 10. Check: 9<sup>3/2</sup> = 27 ✓.','x = 10'],['Square both sides: x + 12 = x², so x² − x − 12 = 0 and x = 4 or x = −3. Check x = −3: √9 = 3, not −3. Extraneous! Only x = 4 works.','x = 4 only'],['Raise both sides to 3/2: x = ±9<sup>3/2</sup> = ±27. Both work, because (−27)<sup>2/3</sup> = (∛−27)² = 9.','x = 27 or −27']][e]; return {st:S[0],ans:S[1],xr:[[-2,14],[-6,8],[-32,32]][e],yr:[[-2,40],[-6,8],[-2,14]][e]};",
+        read: [ ["k1", "${ans}"] ],
+        note: "${st}",
+        graph: { x: "xr", y: "yr", fns: [ { f: "e===0?(x>=1?Math.pow(x-1,1.5):NaN):e===1?(x>=-12?Math.sqrt(x+12):NaN):Math.pow(Math.cbrt(x)*Math.cbrt(x),1)", c: 0 }, { f: "e===0?27:e===1?x:9", c: 1 } ], pts: "e===0?[[10,27,'(10, 27)']]:e===1?[[4,4,'(4, 4)']]:[[27,9,'27'],[-27,9,'−27']]" } } ]
     },
     {
       id: "sat", title: "How the SAT makes it harder",
@@ -100,7 +149,12 @@ module.exports = {
       id: "timing", title: "Timing and Desmos",
       short: "Rewrite as one base, then apply rules. Desmos checks equivalence by graphing.",
       body: `<p>Most exponent questions are fast once everything is written with one base. If you're stuck between two choices, Desmos can decide: graph the original and the choice, and the right one lies exactly on top.</p>
-<p>For equations like ${M("9ˣ = 27ˣ⁻¹")}, Desmos can solve them directly: graph ${M("y = 9^x")} and ${M("y = 27^(x − 1)")} and click where they cross. Type fractional exponents with parentheses, such as ${M("x^(3/2)")}, or Desmos will read them differently.</p>`
+<p>For equations like ${M("9ˣ = 27ˣ⁻¹")}, Desmos can solve them directly: graph ${M("y = 9^x")} and ${M("y = 27^(x − 1)")} and click where they cross. Type fractional exponents with parentheses, such as ${M("x^(3/2)")}, or Desmos will read them differently.</p>
+<div class="ch-wrap"><table class="ch-data"><thead><tr><th scope="col">Question type</th><th scope="col">In Desmos</th></tr></thead><tbody>
+<tr><th scope="row">Solve an equation</th><td>y = left side and y = right side; click the crossing points. Extraneous answers never show up as crossings.</td></tr>
+<tr><th scope="row">Equivalent expressions</th><td>graph the original and a choice; the right one overlaps for every x &gt; 0</td></tr>
+<tr><th scope="row">Letters like k or t</th><td>replace them with x, or Desmos makes a slider</td></tr>
+</tbody></table></div>`
     }
   ],
   check: [
@@ -119,7 +173,11 @@ module.exports = {
     { lvl: "Medium", stem: `Which expression is equivalent to ${M("√18 + √50")}?`, choices: [`${M("8√2")}`, `${M("√68")}`, `${M("15√2")}`, `${M("8√4")}`], answer: 0,
       why: ["√18 = 3√2 and √50 = 5√2, so the sum is 8√2.", "Radicals don't add by adding what's under the root.", "This multiplies 3 and 5 instead of adding.", "This adds the radicands, 2 + 2, as well as the coefficients."] },
     { lvl: "Hard", stem: `If ${M("2ˣ · 8ˣ⁻¹ = 4ˣ⁺³")}, what is the value of ${M("x")}?`, num: 4.5,
-      exp: "Rewrite with base 2: 2ˣ · 2³⁽ˣ⁻¹⁾ = 2²⁽ˣ⁺³⁾, so 2^(4x − 3) = 2^(2x + 6). Then 4x − 3 = 2x + 6, 2x = 9 and x = 4.5." }
+      exp: "Rewrite with base 2: 2ˣ · 2³⁽ˣ⁻¹⁾ = 2²⁽ˣ⁺³⁾, so 2^(4x − 3) = 2^(2x + 6). Then 4x − 3 = 2x + 6, 2x = 9 and x = 4.5." },
+    { lvl: "Medium", stem: "What is the value of −3² + (−2)⁴ + (1/3)⁻²?", choices: ["16", "34", "−2", "64/9"], answer: 0,
+      why: ["−3² = −9, (−2)⁴ = 16 and (1/3)⁻² = 3² = 9, so −9 + 16 + 9 = 16.", "That treats −3² as +9.", "That treats (1/3)⁻² as −9. A negative exponent flips the fraction; it doesn't make it negative.", "That treats (1/3)⁻² as 1/9 instead of flipping it."] },
+    { lvl: "Hard", stem: "What is the solution set of √(2x + 9) = x + 3?", choices: ["{0, −4}", "{−4}", "{0}", "{4}"], answer: 2,
+      why: ["Squaring gives x² + 4x = 0, so x = 0 or −4, but x = −4 fails the original: √1 = 1, while −4 + 3 = −1.", "−4 is the extraneous solution.", "Square: 2x + 9 = x² + 6x + 9, so x(x + 4) = 0. Only x = 0 checks: √9 = 3 = 0 + 3.", "Sign slip: the roots of x² + 4x = 0 are 0 and −4."] }
   ],
   takeaway: "Every exponent rule comes from counting factors, and they only combine powers of the same base. Read x^(m/n) as root n, power m, rewrite radicals as exponents, add only like radicals, and when the unknown is in the exponent, rewrite both sides with a common base and set the exponents equal."
 };

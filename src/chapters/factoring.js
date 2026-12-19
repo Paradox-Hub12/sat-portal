@@ -5,7 +5,7 @@ const M = (s) => `<span class="ls-math">${s}</span>`;
 module.exports = {
   h1: "Factoring patterns",
   unit: "Math · Unit 2: Advanced Math · Chapter 3",
-  minutes: 18,
+  minutes: 22,
   lesson: "equivalent-expressions",
   next: ["quadratic-forms", "Quadratic forms: standard, vertex and factored"],
   intro: "Factoring is multiplying in reverse. It solves quadratics, simplifies fractions with x in them, and reveals the x-intercepts of a graph. This chapter explains why factoring is so useful, then walks through the five patterns that cover almost every SAT case, plus grouping and the factor test for bigger polynomials.",
@@ -34,7 +34,30 @@ module.exports = {
       short: "Pull out the GCF, then look for two numbers with the right product and sum.",
       body: `<p><b>GCF:</b> the greatest common factor is the biggest thing every term shares, numbers and variables. ${M("12x³ − 18x² = 6x²(2x − 3)")}. Check by distributing back. Always do this first; it makes everything after it smaller.</p>
 <p><b>x² + bx + c:</b> when ${M("(x + p)(x + q)")} is multiplied out, it gives ${M("x² + (p + q)x + pq")}. So you need two numbers whose <b>product is c</b> and whose <b>sum is b</b>. For ${M("x² − 3x − 28")}, find two numbers that multiply to −28 and add to −3: −7 and 4. So ${M("(x − 7)(x + 4)")}.</p>
-<p>Sign hints: if c is positive, both numbers have the same sign as b. If c is negative, the numbers have opposite signs, and the bigger one (in size) takes the sign of b. List factor pairs of c in order (1 × 28, 2 × 14, 4 × 7) until one pair works.</p>`
+<p>Sign hints: if c is positive, both numbers have the same sign as b. If c is negative, the numbers have opposite signs, and the bigger one (in size) takes the sign of b. List factor pairs of c in order (1 × 28, 2 × 14, 4 × 7) until one pair works.</p>
+<p><b>Why "two numbers that add to b and multiply to c" works.</b> Multiply (x + p)(x + q) as a rectangle: the four tiles are x², px, qx and pq. The two x-tiles combine into (p + q)x, and the corner tile is pq. So b = p + q and c = pq.</p>
+<div class="ch-wrap"><table class="ch-data"><thead><tr><th scope="col">c is</th><th scope="col">b is</th><th scope="col">Signs in the factors</th><th scope="col">Example</th></tr></thead><tbody>
+<tr><td>positive</td><td>positive</td><td>both +</td><td>x² + 8x + 15 = (x + 3)(x + 5)</td></tr>
+<tr><td>positive</td><td>negative</td><td>both −</td><td>x² − 9x + 14 = (x − 2)(x − 7)</td></tr>
+<tr><td>negative</td><td>either</td><td>one of each; the bigger number takes b's sign</td><td>x² − 4x − 21 = (x − 7)(x + 3)</td></tr>
+</tbody></table></div>`,
+      labs: [ { type: "views", title: "GCF first, then look again",
+        intro: "Each expression looks stuck until the common factor comes out. Try it, then reveal.",
+        views: [
+          { name: "12ax² − 75a", html: `<p>12 and 75 aren't perfect squares, and a isn't squared.</p><button class="btn ghost ch-small" type="button" data-reveal>Show the steps</button><div class="ch-hide"><p>GCF 3a: <b>3a(4x² − 25)</b>. Now a difference of squares: <b>3a(2x + 5)(2x − 5)</b>.</p></div>` },
+          { name: "5x³ − 45x", html: `<p>Every term has a 5 and an x.</p><button class="btn ghost ch-small" type="button" data-reveal>Show the steps</button><div class="ch-hide"><p>GCF 5x: <b>5x(x² − 9)</b> = <b>5x(x + 3)(x − 3)</b>.</p></div>` },
+          { name: "3x² − 9x − 30", html: `<p>Big coefficients make the trinomial look hard.</p><button class="btn ghost ch-small" type="button" data-reveal>Show the steps</button><div class="ch-hide"><p>GCF 3: <b>3(x² − 3x − 10)</b>. Two numbers that multiply to −10 and add to −3: −5 and 2. So <b>3(x − 5)(x + 2)</b>.</p></div>` },
+          { name: "8x³y² − 20x²y³", html: `<p>Two variables: take the smaller power of each.</p><button class="btn ghost ch-small" type="button" data-reveal>Show the steps</button><div class="ch-hide"><p>GCF 4x²y²: <b>4x²y²(2x − 5y)</b>.</p></div>` }
+        ] },
+        { type: "explore", title: "Tiles of (x + p)(x + q)",
+        intro: "Set p and q. The middle tiles add to b; the corner tile is c.",
+        params: [ { k: "p", label: "p", min: -9, max: 9, v: 3 }, { k: "q", label: "q", min: -9, max: 9, v: 5 } ],
+        presets: [ ["x² + 8x + 15", { p: 3, q: 5 }], ["x² − 9x + 14", { p: -2, q: -7 }], ["x² − 4x − 21", { p: -7, q: 3 }], ["x² + x − 12", { p: 4, q: -3 }] ],
+        calc: "const VS=['x³','x²','x','']; const ps=a=>{ let s='', first=true; a.forEach((c,i)=>{ if(!c) return; const v=VS[4-a.length+i]; s+=first?tm(c,v):' '+sg(c,v); first=false; }); return s||'0'; }; const b=p+q, c=p*q; return {b,c,res:ps([1,b,c]),lhs:'('+ps([1,p])+')('+ps([1,q])+')',px:tm(p,'x'),qx:tm(q,'x')};",
+        read: [ ["k0", "${lhs}"], ["k1", "= ${res}"] ],
+        note: "b = ${fmt(p)} ${sg(q)} = ${fmt(b)} and c = ${fmt(p)} × ${fmt(q)} = ${fmt(c)}. Going backward, you need two numbers with product ${fmt(c)} and sum ${fmt(b)}.",
+        svg: { w: 320, h: 210, alt: "Area model of two binomials", t: "${R(90,30,130,110,'ch-fillB')}${R(220,30,80,110,'ch-fillA')}${R(90,140,130,60,'ch-fillA')}${R(220,140,80,60,'ch-fillB')}${T(155,22,'x','k0','middle')}${T(260,22,(q<0?'':'+')+fmt(q),'k0','middle')}${T(82,90,'x','k0','end')}${T(82,175,(p<0?'':'+')+fmt(p),'k0','end')}${T(155,90,'x²','k0','middle')}${T(260,90,qx,'k1','middle')}${T(155,175,px,'k1','middle')}${T(260,175,fmt(p*q),'k0','middle')}" } }
+      ]
     },
     {
       id: "patterns", title: "Leading coefficients and special patterns",
@@ -43,7 +66,16 @@ module.exports = {
 <p>Three special patterns are worth spotting before you start any search:</p>
 <ul><li>${M("a² − b² = (a + b)(a − b)")}: ${M("4x² − 81 = (2x + 9)(2x − 9)")}. Two perfect squares with a minus between them.</li>
 <li>${M("a² + 2ab + b² = (a + b)²")}: ${M("x² + 14x + 49 = (x + 7)²")}. First and last terms are squares, and the middle is twice their roots multiplied.</li>
-<li>${M("a² − 2ab + b² = (a − b)²")}: ${M("9x² − 12x + 4 = (3x − 2)²")}.</li></ul>`,
+<li>${M("a² − 2ab + b² = (a − b)²")}: ${M("9x² − 12x + 4 = (3x − 2)²")}.</li></ul>
+<div class="ch-wrap"><table class="ch-data"><thead><tr><th scope="col">Pattern</th><th scope="col">Identity</th><th scope="col">Example</th></tr></thead><tbody>
+<tr><th scope="row">Difference of squares</th><td>a² − b² = (a + b)(a − b)</td><td>16x² − 49y² = (4x + 7y)(4x − 7y)</td></tr>
+<tr><th scope="row">Square of a sum</th><td>a² + 2ab + b² = (a + b)²</td><td>t² + 10t + 25 = (t + 5)²</td></tr>
+<tr><th scope="row">Square of a difference</th><td>a² − 2ab + b² = (a − b)²</td><td>m² − 12m + 36 = (m − 6)²</td></tr>
+<tr><th scope="row">Sum of cubes</th><td>a³ + b³ = (a + b)(a² − ab + b²)</td><td>x³ + 8 = (x + 2)(x² − 2x + 4)</td></tr>
+<tr><th scope="row">Difference of cubes</th><td>a³ − b³ = (a − b)(a² + ab + b²)</td><td>64 − y³ = (4 − y)(16 + 4y + y²)</td></tr>
+</tbody></table></div>
+<p><b>Signs in the cube patterns.</b> The first sign matches the original, the middle sign is the opposite, and the last sign is always plus.</p>
+<p><b>Spotting a difference of squares.</b> Two terms, a minus between them, perfect-square numbers (1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121, 144) and even powers. Keep going if a factor is itself a difference of squares: x⁴ − 81 = (x² + 9)(x + 3)(x − 3).</p>`,
       lab: { type: "steps", title: "Factor it",
         intro: "Step through each pattern.",
         sets: [
@@ -62,7 +94,13 @@ module.exports = {
             ["(2x)² − 9²", "4x² = (2x)² and 81 = 9²."],
             ["(2x + 9)(2x − 9)", "a² − b² = (a + b)(a − b)."]] }
         ] },
-      trap: { title: "Trap: a² + b² doesn't factor", html: `<p>${M("x² + 25")} is not ${M("(x + 5)(x − 5)")}, which equals ${M("x² − 25")}. A sum of two squares like x² + 25 can't be factored into real linear factors.</p>` }
+      trap: { title: "Trap: a² + b² doesn't factor", html: `<p>${M("x² + 25")} is not ${M("(x + 5)(x − 5)")}, which equals ${M("x² − 25")}. A sum of two squares like x² + 25 can't be factored into real linear factors.</p>` },
+      labs: [ { type: "explore", title: "The a·c split",
+        intro: "For ax² + bx + c with a > 1: find two numbers with product a·c and sum b, split the middle, then factor in pairs.",
+        presets: [ ["2x² + 11x + 5", { A: 2, B: 11, C: 5 }], ["6x² − 7x − 5", { A: 6, B: -7, C: -5 }], ["3x² + 4x − 4", { A: 3, B: 4, C: -4 }], ["5x² − 13x + 6", { A: 5, B: -13, C: 6 }] ], init: { A: 2, B: 11, C: 5 },
+        calc: "const VS=['x³','x²','x','']; const ps=a=>{ let s='', first=true; a.forEach((c,i)=>{ if(!c) return; const v=VS[4-a.length+i]; s+=first?tm(c,v):' '+sg(c,v); first=false; }); return s||'0'; }; const ac=A*C; let m=null,n=null; for(let i=-Math.abs(ac);i<=Math.abs(ac);i++){ if(i!==0&&ac%i===0&&i+ac/i===B){ m=i; n=ac/i; break; } } const g1=gcd(A,m), g2=n*g1/A; const f1=ps([g1,g2]).replace('x',''), inner=ps([A/g1,m/g1]); const fac='('+ps([g1,g2])+')('+inner+')'; return {ac,m,n,g1,g2,inner,fac,eq:ps([A,B,C]),split:tm(A,'x²')+' '+sg(m,'x')+' '+sg(n,'x')+' '+sg(C)};",
+        read: [ ["k0", "${eq}"], ["k2", "a·c = ${fmt(ac)}; ${fmt(m)} × ${fmt(n)} = ${fmt(ac)}, ${fmt(m)} ${sg(n)} = ${fmt(B)}"], ["k1", "= ${fac}"] ],
+        note: "Split: ${split}. Pairs: ${tm(g1,'x')}(${inner}) ${sg(g2)}(${inner}). Both pieces share (${inner}), so it factors as ${fac}." } ]
     },
     {
       id: "bigger", title: "Grouping and the factor test",
@@ -75,13 +113,21 @@ module.exports = {
       id: "use", title: "Using factoring",
       short: "Set each factor to zero to solve, and cancel common factors to simplify fractions.",
       body: `<p><b>Solving:</b> if a product is 0, one of the factors is 0. ${M("3x² − 12x = 0")} becomes ${M("3x(x − 4) = 0")}, so ${M("x = 0")} or ${M("x = 4")}. Never divide both sides by x; you would lose the solution x = 0. Make sure one side is 0 before factoring: ${M("x² = 5x + 14")} must become ${M("x² − 5x − 14 = 0")} first.</p>
-<p><b>Simplifying:</b> factor the top and bottom, then cancel a shared factor: ${M("(x² − x − 12) / (x − 4) = (x − 4)(x + 3) / (x − 4) = x + 3")} for ${M("x ≠ 4")}. Only whole factors cancel, never single terms.</p>`,
+<p><b>Simplifying:</b> factor the top and bottom, then cancel a shared factor: ${M("(x² − x − 12) / (x − 4) = (x − 4)(x + 3) / (x − 4) = x + 3")} for ${M("x ≠ 4")}. Only whole factors cancel, never single terms.</p>
+<p><b>The equation must equal zero.</b> If (x − 3)(x + 2) = 14, you can't set x − 3 = 14: lots of pairs multiply to 14. Move everything to one side first.</p>
+<p><b>Solve for a whole chunk.</b> In (3n + 1)² = 16, take square roots straight away: 3n + 1 = 4 or 3n + 1 = −4, so n = 1 or n = −5/3. No expanding needed.</p>`,
       worked: { title: "Worked example: a perfect square",
         stem: `If ${M("4x² + bx + 49 = (2x + c)²")} for all x, where b and c are positive constants, what is the value of b?`,
         steps: [
           ["Expand the right side.", `${M("(2x + c)² = 4x² + 4cx + c²")}.`],
           ["Match the constants.", `${M("c² = 49")}, so c = 7 (c is positive).`],
-          ["Match the x-terms.", `${M("b = 4c = 28")}.`]] }
+          ["Match the x-terms.", `${M("b = 4c = 28")}.`]] },
+      labs: [ { type: "explore", title: "Zero-product walkthrough",
+        intro: "Pick an equation and follow the steps.",
+        presets: [ ["3x² − 12x = 36", { e: 0 }], ["x² = 7x (trap)", { e: 1 }], ["(3n + 1)² = 16", { e: 2 }] ], init: { e: 0 },
+        calc: "const S=[['Set it equal to 0: 3x² − 12x − 36 = 0.','Pull out the GCF: 3(x² − 4x − 12) = 0.','Factor: 3(x − 6)(x + 2) = 0.','Each factor can be 0: x = 6 or x = −2.'],['Tempting: divide by x to get x = 7. That throws away a solution.','Instead set it to 0: x² − 7x = 0.','Factor: x(x − 7) = 0.','So x = 0 or x = 7. Dividing by x lost x = 0.'],['It is already a square equal to a number, so take square roots.','3n + 1 = 4 or 3n + 1 = −4.','Solve each: 3n = 3 or 3n = −5.','n = 1 or n = −5/3.']][e]; return {S,ans:['x = 6 or −2','x = 0 or 7','n = 1 or −5/3'][e]};",
+        read: [ ["k1", "${ans}"] ],
+        note: "<b>1.</b> ${S[0]}<br><b>2.</b> ${S[1]}<br><b>3.</b> ${S[2]}<br><b>4.</b> ${S[3]}" } ]
     },
     {
       id: "sat", title: "How the SAT makes it harder",
@@ -89,7 +135,8 @@ module.exports = {
       body: `<ul><li><b>A hidden GCF.</b> ${M("2x² − 18")} looks stuck until you pull out 2: ${M("2(x² − 9) = 2(x + 3)(x − 3)")}.</li>
 <li><b>Squares in disguise.</b> ${M("x⁴ − 16 = (x² + 4)(x² − 4) = (x² + 4)(x + 2)(x − 2)")}. Keep factoring until nothing more factors.</li>
 <li><b>Factors versus solutions.</b> The solution ${M("x = −3")} matches the factor ${M("(x + 3)")}. The signs are opposite; a common trap choice flips them.</li>
-<li><b>Sum or product of solutions.</b> Sometimes the question asks for the sum or product, not the solutions themselves. Factor, solve, then do what's asked.</li></ul>`
+<li><b>Sum or product of solutions.</b> Sometimes the question asks for the sum or product, not the solutions themselves. Factor, solve, then do what's asked.</li></ul>
+<p><b>Matching constants.</b> If (x + k)(x − 3) = x² + 4x − 21 for all x, the corner term says −3k = −21, so k = 7; check the middle: 7 − 3 = 4 ✓.</p>`
     },
     {
       id: "timing", title: "Timing and Desmos",
@@ -114,7 +161,11 @@ module.exports = {
     { lvl: "Medium", stem: `For the polynomial ${M("p(x) = x³ − 4x² + x + 6")}, which of the following is a factor of ${M("p(x)")}?`, choices: [`${M("x − 2")}`, `${M("x + 2")}`, `${M("x − 1")}`, `${M("x + 3")}`], answer: 0,
       why: ["p(2) = 8 − 16 + 2 + 6 = 0, so (x − 2) is a factor.", "p(−2) = −8 − 16 − 2 + 6 = −20, not 0.", "p(1) = 1 − 4 + 1 + 6 = 4, not 0.", "p(−3) = −27 − 36 − 3 + 6 = −60, not 0."] },
     { lvl: "Hard", stem: `What is the sum of all solutions to ${M("x³ + 3x² − 4x − 12 = 0")}?`, num: -3,
-      exp: "Group: x²(x + 3) − 4(x + 3) = (x² − 4)(x + 3) = (x + 2)(x − 2)(x + 3). The solutions are −2, 2 and −3, which add to −3." }
+      exp: "Group: x²(x + 3) − 4(x + 3) = (x² − 4)(x + 3) = (x + 2)(x − 2)(x + 3). The solutions are −2, 2 and −3, which add to −3." },
+    { lvl: "Medium", stem: "Which expression is equivalent to 32x² − 50y²?", choices: ["2(4x − 5y)²", "2(4x + 5y)(4x − 5y)", "(16x + 25y)(2x − 2y)", "2(16x² + 25y²)"], answer: 1,
+      why: ["A square of a difference has a middle term, −80xy, which isn't here.", "GCF 2 first: 2(16x² − 25y²), then a difference of squares.", "Multiplying this out gives cross terms in xy; it isn't equivalent.", "The minus sign between the terms disappeared."] },
+    { lvl: "Hard", stem: "Which expression is equivalent to 8a³ − 27b³?", choices: ["(2a − 3b)³", "(2a − 3b)(4a² − 6ab + 9b²)", "(2a + 3b)(4a² − 6ab + 9b²)", "(2a − 3b)(4a² + 6ab + 9b²)"], answer: 3,
+      why: ["Cubing a binomial gives four terms, including −36a²b and 54ab².", "The middle sign of the second factor should be the opposite of the first sign, so it's +6ab.", "That's the pattern for a sum of cubes, 8a³ + 27b³.", "a³ − b³ = (a − b)(a² + ab + b²) with a → 2a and b → 3b: (2a − 3b)(4a² + 6ab + 9b²)."] }
   ],
   takeaway: "Factoring turns one hard equation into easy ones, because a product is zero only when a factor is zero. Take out the GCF, use product-and-sum for trinomials, the a · c split when a ≠ 1, grouping for four terms, and the square patterns on sight. (x − k) is a factor exactly when p(k) = 0."
 };
