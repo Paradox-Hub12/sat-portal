@@ -5,7 +5,7 @@ const M = (s) => `<span class="ls-math">${s}</span>`;
 module.exports = {
   h1: "Slope and linear equations",
   unit: "Math · Unit 1: Algebra · Chapter 3",
-  minutes: 17,
+  minutes: 22,
   lesson: "linear-functions",
   next: ["systems-of-equations", "Systems of equations and solution counts"],
   intro: "Lines are the most common graph on SAT Math. This chapter starts with what makes a relationship linear, then covers slope, the three ways to write a line, how to build an equation from a table or a graph, what slope and intercept mean in a real situation, and how parallel and perpendicular lines are related.",
@@ -33,7 +33,28 @@ module.exports = {
       body: `<p>Between ${M("(1, 2)")} and ${M("(4, 11)")}, y rises 9 while x runs 3, so the slope is ${M("9 / 3 = 3")}. Subtract in the same order on top and bottom.</p>
 <ul><li>A horizontal line has slope 0. A vertical line has no defined slope.</li>
 <li>In a table, the slope is the change in y divided by the change in x between any two rows. If that ratio isn't the same everywhere, the table isn't linear.</li></ul>
-<p>The size of the slope tells you steepness. A slope of 5 is steeper than a slope of 1; a slope of ${M("−5")} is just as steep as 5 but goes down. A slope of ${M("1/4")} is gentle: up 1 for every 4 across.</p>`
+<p>The size of the slope tells you steepness. A slope of 5 is steeper than a slope of 1; a slope of ${M("−5")} is just as steep as 5 but goes down. A slope of ${M("1/4")} is gentle: up 1 for every 4 across.</p>`,
+      labs: [ { type: "explore", title: "Rise over run",
+        intro: "Move points A and B. The dashed legs show the run (across) and the rise (up or down).",
+        params: [ { k: "x1", label: "A: x", min: -6, max: 6, v: -2 }, { k: "y1", label: "A: y", min: -6, max: 6, v: -1 }, { k: "x2", label: "B: x", min: -6, max: 6, v: 4 }, { k: "y2", label: "B: y", min: -6, max: 6, v: 3 } ],
+        presets: [ ["Climb 2/3", { x1: -2, y1: -1, x2: 4, y2: 3 }], ["Downhill", { x1: -3, y1: 4, x2: 3, y2: -2 }], ["Flat", { x1: -4, y1: 2, x2: 5, y2: 2 }], ["Vertical", { x1: 2, y1: -3, x2: 2, y2: 4 }], ["Negative coordinates", { x1: -5, y1: 3, x2: 4, y2: -2 }] ],
+        calc: "const rise=y2-y1, run=x2-x1, p=v=>v<0?'('+fmt(v)+')':fmt(v); const m=run===0?null:rise/run; const kind=run===0?'undefined (a vertical line)':m>0?'positive: uphill left to right':m<0?'negative: downhill left to right':'zero (a horizontal line)'; return {rise,run,m,kind,sub:'('+fmt(y2)+' − '+p(y1)+') / ('+fmt(x2)+' − '+p(x1)+')'};",
+        read: [ ["k2", "rise ${fmt(rise)}, run ${fmt(run)}"], ["k1", "slope ${m===null?'undefined':fr(m)}"] ],
+        note: "m = ${sub} = ${fmt(rise)}/${fmt(run)}${m===null?', and you cannot divide by 0':''}. The slope is ${kind}.${m!==null&&m!==0?' Every 1 step right, y changes by '+fmt(m)+'.':''} Swapping A and B flips both signs, so the slope stays the same.",
+        graph: { x: [-7, 7], y: [-7, 7], sx: 1, sy: 1, fns: [ { f: "m===null?NaN:y1+m*(x-x1)", c: 0 } ], vl: "run===0?[[x1,0]]:[]", segs: "[[x1,y1,x2,y1,'fn f2 dash'],[x2,y1,x2,y2,'fn f2 dash']]", pts: "[[x1,y1,'A','k2'],[x2,y2,'B','k3']]" } },
+        { type: "sort", title: "One-second slope check",
+        intro: "Classify each line without calculating anything more than a sign.", bins: ["Positive", "Negative", "Zero", "Undefined"],
+        items: [
+          ["y = −4x + 7", 1, "The coefficient of x is negative: downhill."],
+          ["y = 5", 2, "No x at all: a horizontal line, slope 0."],
+          ["x = −3", 3, "No y: a vertical line, so the run is 0 and the slope is undefined."],
+          ["Through (0, 1) and (3, 5)", 0, "Both coordinates go up together: rise 4, run 3."],
+          ["3x + 2y = 10", 1, "Solve for y: y = −1.5x + 5. (Shortcut: −A/B = −3/2.)"],
+          ["Through (−2, 6) and (4, 6)", 2, "The y-values match, so the rise is 0."],
+          ["2x − 5y = 1", 0, "−A/B = −2/(−5) = 2/5, positive."],
+          ["Through (7, 1) and (7, −8)", 3, "The x-values match, so the run is 0."]
+        ], end: "Positive and negative come from the sign; zero means no x in y = …; undefined means no y in the equation." }
+      ]
     },
     {
       id: "forms", title: "Three ways to write a line",
@@ -53,7 +74,15 @@ module.exports = {
             ["6x − 2y = 10", "Get y alone to read the slope."],
             ["−2y = −6x + 10", "Subtract 6x from both sides."],
             ["y = 3x − 5", "Divide every term by −2. Slope 3, y-intercept −5."]] }
-        ] }
+        ] },
+      labs: [ { type: "explore", title: "Unpack Ax + By = C",
+        intro: "Set A, B and C. The slope, both intercepts and the slope-intercept form update.",
+        params: [ { k: "A", label: "A", min: -8, max: 8, v: 3 }, { k: "B", label: "B", min: -8, max: 8, v: 2 }, { k: "C", label: "C", min: -12, max: 12, v: 6 } ],
+        presets: [ ["3x + 2y = 6", { A: 3, B: 2, C: 6 }], ["4x − 5y = 10", { A: 4, B: -5, C: 10 }], ["2x + 4y = 8", { A: 2, B: 4, C: 8 }], ["x = 3 (B = 0)", { A: 1, B: 0, C: 3 }] ],
+        calc: "const lhs=(A?tm(A,'x'):'')+(B?(A?' '+sg(B,'y'):tm(B,'y')):'')||'0'; const m=B===0?null:-A/B, yi=B===0?null:C/B, xi=A===0?null:C/A; const si=B===0?(A===0?'not a line':'x = '+fr(C/A)+' (vertical)'):'y = '+(m===0?'':(m===1?'':m===-1?'−':Number.isInteger(m)?fr(m):'('+fr(m)+')')+'x')+(yi===0&&m!==0?'':(m===0?fr(yi):' '+(yi<0?'− ':'+ ')+fr(Math.abs(yi)))); return {lhs,m,yi,xi,si};",
+        read: [ ["k0", "${lhs} = ${fmt(C)}"], ["k1", "${si}"], ["k2", "slope ${m===null?'undefined':fr(m)}"] ],
+        note: "Slope = −A/B${m===null?' is undefined because B = 0':' = '+fr(m)}. y-intercept C/B ${yi===null?'does not exist':'= '+fr(yi)}; x-intercept C/A ${xi===null?'does not exist (horizontal line)':'= '+fr(xi)}.",
+        graph: { x: [-8, 8], y: [-8, 8], sx: 2, sy: 2, fns: [ { f: "B===0?NaN:(C-A*x)/B", c: 0 } ], vl: "B===0&&A!==0?[[C/A,0]]:[]", pts: "(yi!==null?[[0,yi,'y-int','k2']]:[]).concat(xi!==null?[[xi,0,'x-int','k3']]:[])" } } ]
     },
     {
       id: "parallel", title: "Parallel and perpendicular lines",
@@ -77,7 +106,16 @@ module.exports = {
           ["Find the slope of the given line.", `${M("−2y = −4x + 7")}, so ${M("y = 2x − 3.5")}. Slope 2.`],
           ["Parallel means the same slope.", "Line k also has slope 2."],
           ["Use the point.", "(0, −3) is the y-intercept, so b = −3."],
-          ["Answer.", `${M("y = 2x − 3")}.`]] }
+          ["Answer.", `${M("y = 2x − 3")}.`]] },
+      labs: [ { type: "explore", title: "Parallel or perpendicular",
+        intro: "Choose line 1's slope, then make line 2 parallel or perpendicular and slide its y-intercept.",
+        params: [ { k: "b2", label: "Line 2 y-intercept", min: -6, max: 6, v: -2 } ],
+        toggles: [ { k: "pp", label: "Perpendicular", v: true } ],
+        presets: [ ["m = 2", { m1: 2 }], ["m = −3/2", { m1: -1.5 }], ["m = 1/3", { m1: 1/3 }], ["m = 0", { m1: 0 }] ], init: { m1: 2 },
+        calc: "const vert=pp&&m1===0; const m2=pp?(m1===0?null:-1/m1):m1; return {vert,m2};",
+        read: [ ["k0", "line 1: y = ${m1===0?'1':(Number.isInteger(m1)?fr(m1):'('+fr(m1)+')')+'x + 1'}"], ["k1", "line 2 slope: ${m2===null?'undefined (vertical)':fr(m2)}"] ],
+        note: "${pp?(m1===0?'A horizontal line is perpendicular to a vertical one, so here there is no negative reciprocal to compute.':'Flip and change the sign: '+fr(m1)+' → '+fr(m2)+'. Check: '+fr(m1)+' × '+fr(m2)+' = −1.'):'Same slope, '+(b2===1?'same intercept: it is the same line.':'different intercept: the lines never meet.')}",
+        graph: { x: [-6, 6], y: [-6, 6], sx: 2, sy: 2, fns: [ { f: "m1*x+1", c: 1 }, { f: "vert?NaN:m2*x+b2", c: 0 } ], vl: "vert?[[b2,0]]:[]" } } ]
     },
     {
       id: "context", title: "Slope and intercept in context",
@@ -101,13 +139,23 @@ module.exports = {
 <li><b>Interpretation.</b> "What does 2.5 represent?" The slope is always a change per one unit of x, with units like "dollars per month". The intercept is the value when x is 0.</li>
 <li><b>Unknown constants.</b> A line through ${M("(k, 5)")} and ${M("(4, k)")} with a given slope: set up the slope formula and solve for k.</li>
 <li><b>Parallel and perpendicular in standard form.</b> Convert both lines to slopes first.</li>
-<li><b>No solution or infinitely many.</b> Lines with the same slope and different intercepts never meet. That idea leads straight into the next chapter.</li></ul>`
+<li><b>No solution or infinitely many.</b> Lines with the same slope and different intercepts never meet. That idea leads straight into the next chapter.</li></ul>`,
+      labs: [ { type: "explore", title: "Hidden constants in a system",
+        intro: "Line 1 is 3x − y = −2, which is y = 3x + 2. Slide k and c in line 2, kx − 2y = c, and watch the number of solutions.",
+        params: [ { k: "k", label: "k", min: -8, max: 10, v: 6 }, { k: "c", label: "c", min: -10, max: 10, v: 2 } ],
+        presets: [ ["No solution", { k: 6, c: 2 }], ["Infinitely many", { k: 6, c: -4 }], ["One solution", { k: 2, c: 4 }] ],
+        calc: "const m2=k/2, b2=-c/2; const n=m2!==3?1:b2===2?Infinity:0; const X0=n===1?(b2-2)/(3-m2):null; return {m2,b2,n,X0,Y0:n===1?3*X0+2:null};",
+        read: [ ["k0", "line 2: y = ${m2===1?'':Number.isInteger(m2)?fr(m2):'('+fr(m2)+')'}x ${b2<0?'−':'+'} ${fr(Math.abs(b2))}"], ["k1", "${n===1?'one solution':n===0?'no solution':'infinitely many solutions'}"] ],
+        note: "${n===1?'Different slopes (3 and '+fr(m2)+'), so the lines cross once, at '+pt(X0,Y0)+'.':n===0?'Same slope 3 (k/2 = 3, so k = 6) but different intercepts: parallel lines never meet.':'Same slope and same intercept: the two equations describe one line.'}",
+        graph: { x: [-6, 6], y: [-8, 10], sx: 2, sy: 2, fns: [ { f: "3*x+2", c: 1 }, { f: "m2*x+b2", c: 0, dash: true } ], pts: "n===1?[[X0,Y0,'','k3']]:[]" } } ]
     },
     {
       id: "timing", title: "Timing and Desmos",
       short: "Read slope and intercept by eye; use Desmos to check a line through given points.",
       body: `<p>Most line questions take under a minute. Write the slope first, because nearly every follow-up step uses it.</p>
-<p>In Desmos, type the points, such as ${M("(−1, 4)")} and ${M("(3, −8)")}, then type a candidate equation and see whether the line passes through both. For data in a table, ${M("y₁ ~ mx₁ + b")} gives the slope and intercept directly.</p>`
+<p>In Desmos, type the points, such as ${M("(−1, 4)")} and ${M("(3, −8)")}, then type a candidate equation and see whether the line passes through both. For data in a table, ${M("y₁ ~ mx₁ + b")} gives the slope and intercept directly.</p>
+<p><b>Fit a line from a table.</b> In Desmos, add a table, enter the x₁ and y₁ values, and on the next line type <span class="ls-math">y₁ ~ mx₁ + b</span>. Desmos reports m and b. Start a fresh graph for each question, so an old m or b doesn't carry over.</p>
+<p><b>Hidden constants.</b> Type <span class="ls-math">kx − 2y = c</span>, add sliders, and drag until the lines are parallel or the same. Then confirm with the slopes by hand.</p>`
     }
   ],
   check: [
@@ -126,7 +174,10 @@ module.exports = {
     { lvl: "Medium", stem: "For a linear relationship, the table shows x-values of 2, 5 and 8 with y-values of 11, 20 and 29. Which equation fits the table?", choices: [`${M("y = 3x + 5")}`, `${M("y = 9x − 7")}`, `${M("y = 3x + 11")}`, `${M("y = (1/3)x + 5")}`], answer: 0,
       why: ["Slope (20 − 11)/(5 − 2) = 3. Then 11 = 3(2) + b, so b = 5.", "This works for x = 2 but gives 38 at x = 5.", "11 is the y-value at x = 2, not at x = 0.", "The slope is upside down: run over rise."] },
     { lvl: "Hard", stem: `A line with slope −2 passes through the points ${M("(k, 5)")} and ${M("(4, k)")}. What is the value of ${M("k")}?`, num: 3,
-      exp: "Slope = (k − 5)/(4 − k) = −2, so k − 5 = −8 + 2k and k = 3. Check: (3, 5) and (4, 3) have slope (3 − 5)/(4 − 3) = −2 ✓." }
+      exp: "Slope = (k − 5)/(4 − k) = −2, so k − 5 = −8 + 2k and k = 3. Check: (3, 5) and (4, 3) have slope (3 − 5)/(4 − 3) = −2 ✓." },
+    { lvl: "Medium", stem: "Line k passes through (−3, 8) and (5, −4). Which equation defines a line parallel to line k?", choices: ["2x + 3y = 7", "3x − 2y = 7", "3x + 2y = 7", "2x − 3y = 7"], answer: 2,
+      why: ["Its slope is −A/B = −2/3, not −3/2.", "Its slope is 3/2: the sign is wrong.", "Line k's slope is (−4 − 8)/(5 − (−3)) = −12/8 = −3/2, and 3x + 2y = 7 has slope −3/2.", "Its slope is 2/3, the negative reciprocal: that line is perpendicular."] },
+    { lvl: "Hard", stem: "In the system 4x − 6y = 9 and kx − 15y = 20, k is a constant. For what value of k does the system have no solution?", num: "10", exp: "No solution means parallel lines: equal slopes, different intercepts. Slopes: 4/6 = 2/3 and k/15. So k/15 = 2/3 and k = 10. Check the intercepts: −9/6 = −1.5 and −20/15 ≈ −1.33 differ, so the lines never meet." }
   ],
   takeaway: "A linear relationship has a constant rate. Find slope as rise over run, rearrange to y = mx + b to read slope and intercept, build equations from tables and graphs by finding the rate and the value at x = 0, and treat slope as a rate in context. Parallel lines share a slope; perpendicular slopes are negative reciprocals."
 };
