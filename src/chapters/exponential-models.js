@@ -5,7 +5,7 @@ const M = (s) => `<span class="ls-math">${s}</span>`;
 module.exports = {
   h1: "Exponential models",
   unit: "Math · Unit 2: Advanced Math · Chapter 6",
-  minutes: 17,
+  minutes: 22,
   lesson: "nonlinear-functions",
   next: ["nonlinear-systems-and-transformations", "Nonlinear systems and transformations"],
   intro: "Populations, savings, medicine in the bloodstream and car values all change by a percent, not a fixed amount. This chapter explains why that makes them exponential, shows how to spot exponential change in a table or graph, how to write the model, and how to read what each number in it means.",
@@ -26,13 +26,25 @@ module.exports = {
       id: "why", title: "Adding versus multiplying",
       short: "If each step adds the same amount, it's linear. If each step multiplies by the same factor, it's exponential.",
       body: `<p>Two friends each start with $100. One adds $10 every month: 100, 110, 120, 130. The other's money grows 10% every month: 100, 110, 121, 133.10. At first they look almost the same. But the second friend's 10% is taken on a bigger amount each time, so the gains grow: after 2 years, the first has $340 and the second has about $985.</p>
-<p>That is the difference between <b>linear</b> and <b>exponential</b> change. Linear change adds a fixed amount each step. Exponential change multiplies by a fixed <b>factor</b> each step. Anything that changes by a percent, such as interest, population growth or depreciation, is exponential, because a percent of a changing amount is a multiplication.</p>`
+<p>That is the difference between <b>linear</b> and <b>exponential</b> change. Linear change adds a fixed amount each step. Exponential change multiplies by a fixed <b>factor</b> each step. Anything that changes by a percent, such as interest, population growth or depreciation, is exponential, because a percent of a changing amount is a multiplication.</p>`,
+      labs: [ { type: "explore", title: "The race: adding versus multiplying",
+        intro: "Both plans start with $500. Plan L adds $40 a year (that's 8% of the start, every year). Plan E grows 6% a year on whatever is there. Drag the years and watch who leads.",
+        params: [ { k: "T", label: "Years", min: 1, max: 25, v: 5 } ],
+        calc: "const m=n=>'$'+Math.round(n).toLocaleString('en-US'); const L=500+40*T, E=500*Math.pow(1.06,T), jE=E-500*Math.pow(1.06,T-1); return {m,L,E,jE};",
+        read: [ ["k1", "Plan L: ${m(L)}"], ["k2", "Plan E: ${m(E)}"] ],
+        note: "In year ${T}, Plan L gains $40 as always; Plan E gains ${m(jE)}. ${E>L?'Plan E has taken the lead (it first does in year 11) and the gap only widens from here.':'Plan L is ahead for now, but Plan E\u2019s yearly gain keeps growing.'}",
+        graph: { x: [0, 25], y: [0, 2200], sx: 5, sy: 500, vl: "[[T,2,1]]", fns: [ { f: "500+40*x", c: 1 }, { f: "500*Math.pow(1.06,x)", c: 2 } ], pts: "[[T,L,'L','k1'],[T,E,'E','k2']]" } } ]
     },
     {
       id: "spot", title: "Linear or exponential?",
       short: "Look at how the outputs change for equal steps in x: the same difference means linear, the same ratio means exponential.",
       body: `<p>In the table 5, 15, 45, 135, each value is 3 times the one before, so it is exponential: ${M("y = 5 · 3ˣ")}. In 5, 15, 25, 35, each value is 10 more, so it is linear: ${M("y = 5 + 10x")}.</p>
-<p>On a graph, linear change is a straight line. Exponential growth is a curve that starts flat and then rises faster and faster; exponential decay drops quickly at first and then levels off toward zero without ever reaching it. Exponential growth starts slowly and then outpaces any linear model eventually.</p>`
+<p>On a graph, linear change is a straight line. Exponential growth is a curve that starts flat and then rises faster and faster; exponential decay drops quickly at first and then levels off toward zero without ever reaching it. Exponential growth starts slowly and then outpaces any linear model eventually.</p>`,
+      labs: [ { type: "views", title: "Differences or ratios?",
+        intro: "For each table, look at the differences, then the ratios. Whichever stays constant tells you the model.",
+        views: [ { name: "Trout in a pond", html: `<p>A pond is stocked with trout and counted each spring.</p><div class="ch-wrap"><table class="ch-data"><thead><tr><th scope="col">Step</th><th scope="col">Value</th><th scope="col">Difference</th><th scope="col">Ratio</th></tr></thead><tbody><tr><td>0</td><td>40</td><td>—</td><td>—</td></tr><tr><td>1</td><td>52</td><td>+12</td><td>× 1.30</td></tr><tr><td>2</td><td>68</td><td>+16</td><td>× 1.31</td></tr><tr><td>3</td><td>88</td><td>+20</td><td>× 1.29</td></tr><tr><td>4</td><td>114</td><td>+26</td><td>× 1.30</td></tr></tbody></table></div><button class="btn ghost ch-small" type="button" data-reveal>Show the verdict</button><div class="ch-hide"><p><b>Exponential growth.</b> The differences keep growing, but the ratio holds at about 1.3: roughly 30% growth per step. Model: y ≈ 40(1.3)ˣ.</p></div>` },
+          { name: "Savings jar", html: `<p>Money in a jar after each month.</p><div class="ch-wrap"><table class="ch-data"><thead><tr><th scope="col">Step</th><th scope="col">Value</th><th scope="col">Difference</th><th scope="col">Ratio</th></tr></thead><tbody><tr><td>0</td><td>300</td><td>—</td><td>—</td></tr><tr><td>1</td><td>345</td><td>+45</td><td>× 1.15</td></tr><tr><td>2</td><td>390</td><td>+45</td><td>× 1.13</td></tr><tr><td>3</td><td>435</td><td>+45</td><td>× 1.12</td></tr><tr><td>4</td><td>480</td><td>+45</td><td>× 1.10</td></tr></tbody></table></div><button class="btn ghost ch-small" type="button" data-reveal>Show the verdict</button><div class="ch-hide"><p><b>Linear.</b> The difference is always +45, while the ratio drifts down. Model: y = 300 + 45x.</p></div>` },
+          { name: "Caffeine", html: `<p>Milligrams of caffeine left in the body.</p><div class="ch-wrap"><table class="ch-data"><thead><tr><th scope="col">Step</th><th scope="col">Value</th><th scope="col">Difference</th><th scope="col">Ratio</th></tr></thead><tbody><tr><td>0 h</td><td>200</td><td>—</td><td>—</td></tr><tr><td>5 h</td><td>100</td><td>−100</td><td>× 0.5</td></tr><tr><td>10 h</td><td>50</td><td>−50</td><td>× 0.5</td></tr><tr><td>15 h</td><td>25</td><td>−25</td><td>× 0.5</td></tr><tr><td>20 h</td><td>12.5</td><td>−12.5</td><td>× 0.5</td></tr></tbody></table></div><button class="btn ghost ch-small" type="button" data-reveal>Show the verdict</button><div class="ch-hide"><p><b>Exponential decay.</b> The drops shrink, but each value is half the one before: a half-life of 5 hours. Model: y = 200(0.5)^(t/5).</p></div>` } ] } ]
     },
     {
       id: "write", title: "Writing and reading the model",
@@ -63,7 +75,37 @@ module.exports = {
         steps: [
           ["Write the model.", `${M("N = 200 · 2^(t/5)")}.`],
           ["Count doubling periods.", "20/5 = 4."],
-          ["Compute.", `${M("200 · 2⁴ = 200 · 16 = 3,200")}.`]] }
+          ["Compute.", `${M("200 · 2⁴ = 200 · 16 = 3,200")}.`]] },
+      labs: [ { type: "explore", title: "Growth or decay?",
+        intro: "Set the starting value a and the percent change r. The base b = 1 + r is what you multiply by each step.",
+        params: [ { k: "a", label: "Starting value a", min: 10, max: 500, step: 10, v: 250 }, { k: "r", label: "Percent change per step", min: -50, max: 100, v: 6 } ],
+        presets: [ ["+6%", { a: 250, r: 6 }], ["−20%", { a: 100, r: -20 }], ["0%", { a: 100, r: 0 }], ["+100% (doubling)", { a: 20, r: 100 }] ],
+        calc: "const b=1+r/100, y10=a*Math.pow(b,10), top=Math.max(a,a*Math.pow(b,15))*1.1; return {b,y10,top};",
+        read: [ ["k0", "y = ${fmt(a)}(${fmt(b,3)})ᵗ"], ["k1", "b = 1 ${r<0?'−':'+'} ${fmt(Math.abs(r)/100,3)} = ${fmt(b,3)}"], ["k2", "at t = 10: ${fmt(y10,1)}"] ],
+        note: "${r>0?'b > 1, so it grows: each step keeps 100% and adds '+fmt(r)+'%.':r<0?'0 < b < 1, so it decays: each step keeps '+fmt(100+r)+'% and loses '+fmt(-r)+'%. The curve sinks toward 0 but never reaches it.':'b = 1 means no change at all: a flat line.'} The y-intercept is a = ${fmt(a)}.",
+        graph: { x: [0, 15], y: "[0, top]", sx: 3, fns: [ { f: "a*Math.pow(b,x)", c: 0 } ], vl: "[]", segs: "[[0,a,15,a,'fn f1 dash']]", pts: "[[0,a,'a','k2'],[10,y10,'','k3']]" } },
+        { type: "choices", title: "Base or percent?",
+        intro: "Anchor on 1, which is 100% of the current amount. Tap every choice.",
+        sets: [
+          { name: "b = 0.72", stem: `<p>A model is y = 900(0.72)ᵗ. What happens each step?</p>`, choices: [["It decreases by 28%", true, "1 − 0.72 = 0.28: 72% is kept, 28% is lost."], ["It decreases by 72%", false, "0.72 is what remains, not what is lost."], ["It increases by 72%", false, "A base below 1 means decay."], ["It decreases by 0.72", false, "Exponential change is a percent of the current amount, not a fixed amount."]] },
+          { name: "b = 1.045", stem: `<p>A model is y = 60(1.045)ᵗ. What happens each step?</p>`, choices: [["It increases by 4.5%", true, "1.045 − 1 = 0.045 = 4.5%."], ["It increases by 45%", false, "0.045 is 4.5%, not 45%. A 45% increase would be 1.45."], ["It increases by 104.5%", false, "That treats the whole base as the change. The 1 is the amount you keep."], ["It increases by 1.045", false, "That is an amount, not a percent."]] },
+          { name: "−7% to b", stem: `<p>A car loses 7% of its value each year. What is the base of the model?</p>`, choices: [["0.93", true, "Keep 100% − 7% = 93% each year."], ["0.07", false, "That would keep only 7%, a 93% loss."], ["1.07", false, "That is 7% growth."], ["−0.07", false, "A base must be positive. Subtract the rate from 1."]] }
+        ] }
+      ]
+    },
+    {
+      id: "cycles", title: "When one change takes several time units", short: "Cycles",
+      body: `<p>Often the change happens on a schedule that doesn't match the unit of t: "halves every 8 hours" with t in hours, or "doubles every 5 years" with t in years. Count completed cycles. If one cycle takes k units, then after t units there have been <span class="ls-math">t/k</span> cycles, so the model is <span class="ls-math">y = a · b^(t/k)</span>.</p>
+<p><b>Sanity check:</b> put in t = k. The exponent becomes 1, so the model multiplies by b exactly once, which is what one cycle should do. If you wrote <span class="ls-math">b^(kt)</span> instead, t = k would give b raised to k², far too many cycles.</p>
+<p>When the change happens several times <b>inside</b> each unit, multiply instead: 3% every month with t in years is <span class="ls-math">(1.03)^(12t)</span>, since there are 12 months in each year.</p>`,
+      labs: [ { type: "explore", title: "Cycle counter",
+        intro: "Pick a situation, then drag the cycle length k and the time t. The dots mark each completed cycle.",
+        params: [ { k: "k", label: "Cycle length k", min: 1, max: 24, v: 5 }, { k: "t", label: "Elapsed time t", min: 0, max: 60, v: 15 } ],
+        presets: [ ["Caffeine: 120 mg, halves every 5 h", { a: 120, b: 0.5, k: 5, t: 15, u: 0 }], ["Bacteria: 30, doubles every 4 h", { a: 30, b: 2, k: 4, t: 20, u: 0 }], ["Isotope: 64 g, halves every 12 yr", { a: 64, b: 0.5, k: 12, t: 36, u: 1 }] ], init: { a: 120, b: 0.5, u: 0 },
+        calc: "const n=t/k, mult=Math.pow(b,n), amt=a*mult, X=Math.max(t,4*k), top=Math.max(a,a*Math.pow(b,X/k))*1.1, un=['hours','years'][u]; const dots=Array.from({length:Math.floor(X/k)+1},(_,i)=>[i*k,a*Math.pow(b,i),'']); return {n,mult,amt,X,top,un,dots};",
+        read: [ ["k0", "y = ${fmt(a)}(${fmt(b)})^(t/${fmt(k)})"], ["k2", "cycles: ${fmt(t)}/${fmt(k)} = ${fmt(n)}"], ["k1", "amount: ${fmt(amt,2)}"] ],
+        note: "After ${fmt(t)} ${un}, there have been ${fmt(n)} cycles, so the start is multiplied by ${fmt(b)}^${fmt(n)} = ${fmt(mult,4)}.",
+        graph: { x: "[0, X]", y: "[0, top]", fns: [ { f: "a*Math.pow(b,x/k)", c: 0 } ], vl: "[[t,2,1]]", pts: "dots.concat([[t,amt,fmt(amt,1),'k2']])" } } ]
     },
     {
       id: "rewrite", title: "Changing the time unit",
@@ -79,7 +121,9 @@ module.exports = {
 <li><b>Factor versus rate.</b> Choices like ${M("(0.06)ᵗ")}, ${M("(1.6)ᵗ")} and ${M("(1.06)ᵗ")} for 6% growth. Only ${M("1.06")} is right.</li>
 <li><b>Odd periods.</b> \"Increases by 3% every 4 months, t in years\" means ${M("(1.03)^(3t)")}, since there are 3 four-month periods in a year.</li>
 <li><b>Linear versus exponential comparisons.</b> A table with two columns, and a question about which grows by a percent and which by an amount.</li>
-<li><b>Decay that never reaches zero.</b> A half-life model halves forever; it gets close to 0 but never gets there.</li></ul>`,
+<li><b>Decay that never reaches zero.</b> A half-life model halves forever; it gets close to 0 but never gets there.</li></ul>
+<p><b>"Percent of the original" is linear.</b> "Each year the account adds 5% of the original deposit" adds the same dollar amount every year, so it is linear. Only "5% of the current balance" is exponential.</p>
+<p><b>Multiplying the exponent instead of dividing.</b> "Doubles every 6 years" is <span class="ls-math">2^(t/6)</span>, not <span class="ls-math">2^(6t)</span>. Test t = 6: the exponent must be 1.</p>`,
       worked: { title: "Worked example: an unusual period",
         stem: "A town's population was 9,000 at the start of 2020 and has grown by 2% every 6 months since then. Which expression gives the population t years after the start of 2020?",
         steps: [
@@ -92,7 +136,13 @@ module.exports = {
       id: "timing", title: "Timing and Desmos",
       short: "Interpretation questions take seconds. Use Desmos for \"when does it reach…\" and \"which is bigger\".",
       body: `<p>Questions that ask what a number means need no calculation, just the model's anatomy. Questions that ask for a value at a time are one calculation; use parentheses in the calculator: ${M("24000(0.85)^2")}.</p>
-<p>For \"after how many years will it first exceed…\", graph the model and the target line in Desmos and read the crossing, or make a table with whole-number t values. The same works for comparing a linear and an exponential model.</p>`
+<p>For \"after how many years will it first exceed…\", graph the model and the target line in Desmos and read the crossing, or make a table with whole-number t values. The same works for comparing a linear and an exponential model.</p>
+<div class="ch-wrap"><table class="ch-data"><thead><tr><th scope="col">Situation</th><th scope="col">Desmos move</th></tr></thead><tbody>
+<tr><td>A table and "which exponential model fits"</td><td>Enter the table (x₁, y₁), then type y₁ ~ a·b^x₁. Desmos finds a and b.</td></tr>
+<tr><td>"When does it reach 800?"</td><td>Graph the model and y = 800, tap the crossing. No logarithms needed.</td></tr>
+<tr><td>"What does 0.85 mean?"</td><td>Skip the calculator: read it as 1 − 0.15, a 15% decrease.</td></tr>
+</tbody></table></div>
+<p>Start each question on a fresh graph, so a and b from the last regression don't carry over.</p>`
     }
   ],
   check: [
@@ -111,7 +161,10 @@ module.exports = {
     { lvl: "Medium", stem: `The balance, in dollars, of a savings account ${M("t")} years after it was opened is ${M("B(t) = 1,800(1.05)ᵗ")}. What is the best interpretation of 1,800 in this context?`, choices: ["The balance when the account was opened", "The amount the balance grows each year", "The balance after one year in the account", "The percent the balance grows each year"], answer: 0,
       why: ["At t = 0 the model gives 1,800, the starting balance.", "The yearly growth changes; it's 5% of the current balance.", "After one year the balance is 1,800 × 1.05 = 1,890.", "The percent comes from 1.05, not 1,800."] },
     { lvl: "Hard", stem: "Plan A starts at 500 and increases by 60 each year. Plan B starts at 500 and increases by 10% each year. After how many whole years will plan B's value first be greater than plan A's?", num: 5,
-      exp: "Plan A: 500 + 60t. Plan B: 500(1.1)ᵗ. Year 4: A = 740, B ≈ 732.05. Year 5: A = 800, B ≈ 805.26. Plan B first pulls ahead after 5 years." }
+      exp: "Plan A: 500 + 60t. Plan B: 500(1.1)ᵗ. Year 4: A = 740, B ≈ 732.05. Year 5: A = 800, B ≈ 805.26. Plan B first pulls ahead after 5 years." },
+    { lvl: "Medium", stem: "A colony of 75 bacteria triples in size every 6 hours. Which expression gives the number of bacteria after h hours?", choices: ["75(3)^(6h)", "75(3)^(h/6)", "75(6)^(h/3)", "75 + 3^(h/6)"], answer: 1,
+      why: ["Check h = 6: the exponent would be 36, not 1. Divide by the cycle length.", "Every 6 hours is one cycle, so there are h/6 cycles, each multiplying by 3. At h = 6 this gives 75 × 3 = 225.", "The base and the cycle length are swapped.", "Exponential growth multiplies the starting amount; it doesn't add to it."] },
+    { lvl: "Hard", stem: "The value of a painting doubles every 12 years. It was worth $3,500 in 1990. In what year was it first worth $28,000?", num: "2026", exp: "28,000 / 3,500 = 8 = 2³, so three doubling cycles have passed: 3 × 12 = 36 years. 1990 + 36 = 2026." }
   ],
   takeaway: "Adding the same amount is linear; multiplying by the same factor is exponential. Write start × factor^(periods), with the factor 1 + r or 1 − r, and put the period length in the exponent. To show another time unit, rewrite the factor so the model stays equal."
 };

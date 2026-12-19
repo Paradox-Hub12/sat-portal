@@ -5,7 +5,7 @@ const M = (s) => `<span class="ls-math">${s}</span>`;
 module.exports = {
   h1: "Nonlinear systems and transformations",
   unit: "Math · Unit 2: Advanced Math · Chapter 7",
-  minutes: 17,
+  minutes: 22,
   lesson: "nonlinear-equations-and-systems",
   intro: "Two last Advanced Math ideas: solving a system where one equation is a curve, and predicting how a graph moves when its equation changes. Both come from one picture: a solution is a point where graphs meet, and a transformation moves every point of a graph the same way. Both reward a quick sketch or a Desmos check.",
   inShort: [
@@ -42,7 +42,23 @@ module.exports = {
             ["x² − 3x − 4 = 0", "Subtract x + 1 from both sides."],
             ["(x − 4)(x + 1) = 0", "x = 4 or x = −1."],
             ["(4, 5) and (−1, 0)", "Put each x into y = x + 1."]] }
-        ] }
+        ] },
+      labs: [ { type: "explore", title: "Line meets curve",
+        intro: "Tilt and slide the line y = mx + b. Switch between the parabola y = x² − 4x + 1 and the circle x² + y² = 25. The substituted quadratic and its discriminant update with the picture.",
+        params: [ { k: "m", label: "Slope m", min: -3, max: 3, step: 0.25, v: 1 }, { k: "b", label: "Intercept b", min: -6, max: 6, step: 0.5, v: -3 } ],
+        toggles: [ { k: "c", label: "Use the circle x² + y² = 25", v: false } ],
+        presets: [ ["Parabola: two points", { c: false, m: 1, b: -3 }], ["Parabola: tangent", { c: false, m: -2, b: 0 }], ["Parabola: misses", { c: false, m: -2, b: -3 }], ["Circle: two points", { c: true, m: 2, b: 5 }], ["Circle: tangent", { c: true, m: 0, b: 5 }] ],
+        calc: "const VS=['x²','x','']; const ps=a=>{ let s='', first=true; a.forEach((q,i)=>{ if(Math.abs(q)<1e-9) return; s+=first?tm(q,VS[i]):' '+sg(q,VS[i]); first=false; }); return s||'0'; }; let A,B,C; if(c){ A=1+m*m; B=2*m*b; C=b*b-25; } else { A=1; B=-(4+m); C=1-b; } const D=B*B-4*A*C; const xs=D<-1e-9?[]:Math.abs(D)<1e-9?[-B/(2*A)]:[(-B-Math.sqrt(D))/(2*A),(-B+Math.sqrt(D))/(2*A)]; const P=xs.map(x=>[x,m*x+b]); const n=P.length; return {D,P,n,q:ps([A,B,C])+' = 0',list:P.map(p=>pt(p[0],p[1])).join(' and ')||'none'};",
+        read: [ ["k0", "${q}"], ["k2", "D = ${fmt(D)}"], ["k1", "${n===2?'2 points':n===1?'1 point (tangent)':'no points'}"] ],
+        note: "Meeting points: ${list}. ${c?'For the circle, substitute y = '+((m?tm(m,'x'):'')+(b?(m?' '+sg(b):fmt(b)):'')||'0')+' into x² + y² = 25 and expand the square fully.':'Set x² − 4x + 1 equal to the line and move everything to one side.'}",
+        graph: { x: [-8, 8], y: [-6.25, 6.25], sx: 2, sy: 2, fns: [ { f: "x*x-4*x+1", c: 0, when: "!c" }, { f: "Math.sqrt(25-x*x)", c: 0, from: -5, to: 5, when: "c" }, { f: "-Math.sqrt(25-x*x)", c: 0, from: -5, to: 5, when: "c" }, { f: "m*x+b", c: 1 } ], pts: "P.map(p=>[p[0],p[1],'','k3'])" } } ],
+      worked: { title: "A line and a circle", stem: "Find the points where y = x + 4 meets x² + y² = 40.", steps: [
+        ["Substitute the line into the circle.", "x² + (x + 4)² = 40"],
+        ["Expand the square fully: (x + 4)² = x² + 8x + 16.", "2x² + 8x + 16 = 40"],
+        ["Set to 0 and divide by 2.", "x² + 4x − 12 = 0"],
+        ["Factor.", "(x + 6)(x − 2) = 0, so x = −6 or x = 2"],
+        ["Get each y from the line.", "(2, 6) and (−6, −2)"] ] },
+      trap: { title: "Trap: a square has a middle term", html: `<p><span class="ls-math">(x + 4)² = x² + 8x + 16</span>. <span class="ch-no">Wrong:</span> <span class="ls-math">x² + 16</span>. Dropping the 8x gives 2x² = 24 and answers that aren't on the circle.</p>` }
     },
     {
       id: "count", title: "Counting intersections",
@@ -57,6 +73,21 @@ module.exports = {
           ["Answer.", "Two solutions: (2, 8) and (−2, 8)."]] }
     },
     {
+      id: "notation", title: "Function notation: inputs, outputs and composition", short: "Notation",
+      body: `<p><span class="ls-math">f(x)</span> never means f times x. Think of f as a machine: the number in the parentheses goes in, and <span class="ls-math">f(x)</span> is what comes out. On a graph, the input is the x-coordinate and the output is the y-coordinate.</p>
+<p>Two questions sound alike but run in opposite directions. <b>Find f(5)</b>: you know the input, so go up from x = 5 to the curve and read the y-value. <b>Solve f(x) = 5</b>: you know the output, so draw the horizontal line y = 5 and read every x where it meets the curve. There can be two answers, or none.</p>
+<p><b>Composition works inside out.</b> For <span class="ls-math">f(x) = 3x + 2</span> and <span class="ls-math">g(x) = x² − 1</span>: <span class="ls-math">g(f(1))</span> means f first, f(1) = 5, then g(5) = 24. In the other order, <span class="ls-math">f(g(1)) = f(0) = 2</span>. The SAT puts both numbers in the choices.</p>
+<p><b>In Desmos</b>, define <span class="ls-math">f(x) = x² − 4x</span> on one line, then type <span class="ls-math">f(5)</span> on the next to evaluate it, or <span class="ls-math">y = 5</span> to see where the output is 5.</p>`,
+      labs: [ { type: "explore", title: "Input to output, or output to input?",
+        intro: "The curve is f(x) = x² − 4x. Find an output from an input, or switch to solving for the inputs that give an output.",
+        params: [ { k: "a", label: "Input x", min: -2, max: 6, v: 5 }, { k: "k", label: "Target output k", min: -6, max: 12, v: 5 } ],
+        toggles: [ { k: "s", label: "Solve f(x) = k instead", v: false } ],
+        calc: "const fa=a*a-4*a; const D=4+k; const r=D<0?[]:D===0?[2]:[2-Math.sqrt(D),2+Math.sqrt(D)]; return {fa,r};",
+        read: [ ["k1", "${s?'f(x) = '+fmt(k)+': '+(r.length?'x = '+r.map(x=>fmt(x)).join(' or '):'no solution'):'f('+fmt(a)+') = '+fmt(fa)}"] ],
+        note: "${s?(r.length===2?'The line y = '+fmt(k)+' meets the curve twice, so two inputs give this output.':r.length===1?'The line touches the curve only at the vertex, so one input.':'The lowest output of f is −4, so no input gives '+fmt(k)+'.'):'One input always gives exactly one output: go up (or down) from x = '+fmt(a)+' to the curve and across to the y-axis.'}",
+        graph: { x: [-3, 7], y: [-6, 13], sx: 1, sy: 2, fns: [ { f: "x*x-4*x", c: 0 }, { f: "k", c: 1, when: "s" } ], segs: "s?r.map(x=>[x,k,x,0,'fn f2 dash']):[[a,0,a,fa,'fn f2 dash'],[a,fa,0,fa,'fn f2 dash']]", pts: "s?r.map(x=>[x,k,'','k3']):[[a,fa,pt(a,fa),'k2']]" } } ]
+    },
+    {
       id: "transform", title: "Transformations",
       short: "Changes outside f move the graph up or down; changes inside move it left or right, the opposite way to the sign.",
       body: `<p>A transformation changes a function's rule so that its whole graph moves, flips or stretches. Changes <b>outside</b> the function act on the outputs (y-values), so they move the graph up and down. Changes <b>inside</b> the parentheses act on the inputs (x-values), so they move it left and right, and in the opposite direction to the sign.</p>
@@ -68,7 +99,16 @@ module.exports = {
 <div role="row"><span role="cell">${M("f(−x)")}</span><span role="cell">flip over the y-axis</span></div>
 <div role="row"><span role="cell">${M("a · f(x)")}</span><span role="cell">vertical stretch by a factor of |a| (a compression if |a| &lt; 1; a negative a also flips the graph)</span></div></div>
 <p>Why is inside backward? In ${M("g(x) = f(x − 3)")}, g reaches the value f had at 0 only when ${M("x − 3 = 0")}, that is at ${M("x = 3")}. Everything happens 3 units later, so the graph moves right.</p>
-<p>Track a key point, like a vertex: if f has vertex (2, −3), then ${M("f(x − 1) + 4")} has vertex (2 + 1, −3 + 4) = (3, 1).</p>`,
+<p>Track a key point, like a vertex: if f has vertex (2, −3), then ${M("f(x − 1) + 4")} has vertex (2 + 1, −3 + 4) = (3, 1).</p>
+<div class="ch-wrap"><table class="ch-data"><thead><tr><th scope="col">Change</th><th scope="col">Point rule</th></tr></thead><tbody>
+<tr><td>f(x) + k</td><td>(x, y) → (x, y + k)</td></tr>
+<tr><td>f(x − h)</td><td>(x, y) → (x + h, y)</td></tr>
+<tr><td>−f(x)</td><td>(x, y) → (x, −y)</td></tr>
+<tr><td>f(−x)</td><td>(x, y) → (−x, y)</td></tr>
+<tr><td>a · f(x)</td><td>(x, y) → (x, a·y)</td></tr>
+<tr><td>f(2x)</td><td>(x, y) → (x/2, y): squeezed toward the y-axis, half as wide</td></tr>
+</tbody></table></div>
+<p><b>f(2x) is narrower, not wider.</b> To reach the value f had at 6, f(2x) only needs x = 3. Inside changes act backward, for stretches as well as shifts.</p>`,
       trap: { title: "Trap: inside goes the other way", html: `<p>${M("f(x + 4)")} moves the graph <b>left</b> 4, not right. The input x = −4 now does what x = 0 used to do.</p>` },
       lab: { type: "steps", title: "Transform a graph",
         intro: "Step through each one.",
@@ -79,7 +119,16 @@ module.exports = {
           { name: "Reflect", steps: [
             ["f(x) = x², g(x) = −f(x) + 1", "First flip over the x-axis, then move up 1."],
             ["g(x) = −x² + 1", "Opens down, with its maximum at (0, 1)."]] }
-        ] }
+        ] },
+      labs: [ { type: "explore", title: "Transformation playground",
+        intro: "Pick a parent function, then shift, stretch and flip it. The dashed curve is the parent; the dot tracks the point that started at (1, 1).",
+        params: [ { k: "h", label: "h: inside shift, f(x − h)", min: -5, max: 5, v: 2 }, { k: "k", label: "k: outside shift, + k", min: -5, max: 5, v: 1 }, { k: "sv", label: "a: vertical stretch, a · f(x)", min: 0.5, max: 3, step: 0.5, v: 1 } ],
+        toggles: [ { k: "fy", label: "−f(x)", v: false }, { k: "fx", label: "f(−x)", v: false }, { k: "c2", label: "f(2x)", v: false } ],
+        presets: [ ["y = x²", { p: 0 }], ["y = √x", { p: 1 }], ["y = x³", { p: 2 }], ["f(x + 3): left 3", { h: -3, k: 0, sv: 1, fy: false, fx: false, c2: false }], ["−f(x)", { h: 0, k: 0, sv: 1, fy: true, fx: false, c2: false }], ["f(−x)", { h: 0, k: 0, sv: 1, fy: false, fx: true, c2: false }] ], init: { p: 0 },
+        calc: "const bb=(fx?-1:1)*(c2?2:1), aa=(fy?-1:1)*sv; const nm=['x²','√x','x³'][p]; const ins=(fx?'−':'')+(c2?'2':'')+(h===0?'x':(fx||c2?'(x '+sg(-h)+')':'x '+sg(-h))); const g=(aa===1?'':aa===-1?'−':fmt(aa))+'f('+ins+')'+(k?' '+sg(k):''); const X1=h+1/bb, Y1=aa+k; const par=p===0?'x*x':p===1?'Math.sqrt(x)':'x*x*x'; const moves=[]; if(h) moves.push((h>0?'right ':'left ')+Math.abs(h)); if(c2) moves.push('half as wide'); if(fx) moves.push('flipped over the y-axis'); if(sv!==1) moves.push('stretched by '+fmt(sv)); if(fy) moves.push('flipped over the x-axis'); if(k) moves.push((k>0?'up ':'down ')+Math.abs(k)); return {bb,aa,g,X1,Y1,nm,moves};",
+        read: [ ["k0", "f(x) = ${nm}"], ["k1", "g(x) = ${g}"], ["k2", "(1, 1) → ${pt(X1,Y1)}"] ],
+        note: "${moves.length?'The graph is '+moves.join(', ')+'.':'No change yet.'} Inside changes (h, f(−x), f(2x)) act on x and run backward; outside changes (a, −, k) act on y and do what they look like.",
+        graph: { x: [-8, 8], y: [-8, 8], sx: 2, sy: 2, fns: [ { f: "p===0?x*x:p===1?Math.sqrt(x):x*x*x", c: 1, dash: true }, { f: "(u=>aa*(p===0?u*u:p===1?Math.sqrt(u):u*u*u)+k)(bb*(x-h))", c: 0 } ], pts: "[[1,1,''],[X1,Y1,pt(X1,Y1),'k3']]" } } ]
     },
     {
       id: "sat", title: "How the SAT makes it harder",
@@ -88,7 +137,8 @@ module.exports = {
 <li><b>Which equation matches the moved graph?</b> Find how the vertex or another clear point moved, then pick the equation with that shift.</li>
 <li><b>Systems with circles or two curves.</b> Substitute and solve the resulting quadratic; there may be two points with the same y.</li>
 <li><b>Parameters.</b> \"For what value of k does the line meet the parabola once?\" Set the discriminant to 0.</li>
-<li><b>Order of reflections and shifts.</b> In ${M("−f(x) + 1")}, flip first, then move up. Track a point to be sure.</li></ul>`
+<li><b>Order of reflections and shifts.</b> In ${M("−f(x) + 1")}, flip first, then move up. Track a point to be sure.</li></ul>
+<p><b>Answer the question that was asked.</b> After solving a system for x, reread the stem: it often wants y, x + y, or "the positive value of y". The x-value you found is usually sitting in the choices as a trap.</p>`
     },
     {
       id: "timing", title: "Timing and Desmos",
@@ -113,7 +163,11 @@ module.exports = {
     { lvl: "Medium", stem: `The point ${M("(2, 7)")} lies on the graph of ${M("y = f(x)")}. Which point must lie on the graph of ${M("y = f(x − 3) + 1")}?`, choices: ["(5, 8)", "(−1, 8)", "(5, 6)", "(−1, 6)"], answer: 0,
       why: ["Inside − 3 moves right 3 and outside + 1 moves up 1: (2 + 3, 7 + 1).", "x − 3 moves the graph right, not left.", "+ 1 outside moves the graph up, not down.", "Both shifts are in the wrong direction."] },
     { lvl: "Hard", stem: `The system ${M("y = x + 1")} and ${M("x² + y² = 25")} has two solutions. What is the sum of the x-coordinates of the two solutions?`, num: -1,
-      exp: "Substitute: x² + (x + 1)² = 25, so 2x² + 2x − 24 = 0 and x² + x − 12 = 0. Then (x + 4)(x − 3) = 0, giving x = −4 and x = 3. Their sum is −1. (Shortcut: the sum is −b/a = −1.)" }
+      exp: "Substitute: x² + (x + 1)² = 25, so 2x² + 2x − 24 = 0 and x² + x − 12 = 0. Then (x + 4)(x − 3) = 0, giving x = −4 and x = 3. Their sum is −1. (Shortcut: the sum is −b/a = −1.)" },
+    { lvl: "Medium", stem: "The functions f and g are defined by f(x) = 2x − 5 and g(x) = x² + 3. What is the value of g(f(4))?", choices: ["33", "19", "12", "6"], answer: 2,
+      why: ["That is f(g(4)) = f(19): the functions were applied in the wrong order.", "That is g(4), which skips f entirely.", "Inside out: f(4) = 8 − 5 = 3, then g(3) = 9 + 3 = 12.", "That is f(4) doubled, not g of anything."] },
+    { lvl: "Hard", stem: "The point (−2, 6) lies on the graph of y = f(x). Which point must lie on the graph of y = 3f(−x) − 4?", choices: ["(−2, 14)", "(2, 14)", "(2, 2)", "(2, −22)"], answer: 1,
+      why: ["f(−x) flips the graph over the y-axis, so the x-coordinate changes sign.", "f(−x) needs x = 2 to evaluate f(−2) = 6. Then 3 × 6 − 4 = 14.", "That skips the stretch: the output must be multiplied by 3 before subtracting 4.", "That flips the output too. The minus sign is inside, so only x changes sign."] }
   ],
   takeaway: "A solution is a point on both graphs. For a system with a curve, substitute, solve the quadratic (or check its discriminant), and put each x back into the line. For transformations, outside changes move the graph up or down, inside changes move it the opposite way left or right, and a minus sign reflects it. Track one point through every change."
 };
