@@ -182,3 +182,6 @@ html[data-skin="pastel"] .ch-key p{color:var(--course-ink-soft)}
 .ch-gq{margin:0;font-weight:600}
 .ch-lab .ch-stem p{margin:0 0 8px}.ch-lab .ch-stem p:last-child{margin:0}
 .ch-blank{display:inline-block;min-width:4.5em;border-bottom:2px solid var(--ink);text-align:center}
+@media (max-width:640px){main .ls-math{white-space:normal;overflow-wrap:break-word}}
+.ls-passage .ch-wrap{margin:0}.ls-passage .ch-data{font-size:.86em}.ls-passage .ch-data th,.ls-passage .ch-data td{padding:6px 8px}
+@media (max-width:640px){.ls-passage:has(.ch-data){padding:10px}.ls-passage .ch-data thead th{letter-spacing:0;font-size:.8em}}

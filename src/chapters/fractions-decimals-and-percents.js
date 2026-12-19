@@ -34,9 +34,11 @@ module.exports = {
 <p><b>Multiply:</b> top times top, bottom times bottom. ${M("2/3 × 9/10 = 18/30 = 3/5")}. Cancel common factors first to keep numbers small.</p>
 <p><b>Divide:</b> multiply by the reciprocal (the flipped fraction). ${M("5/6 ÷ 10/9 = 5/6 × 9/10 = 3/4")}.</p>
 <p><b>Simplify</b> by dividing top and bottom by their greatest common factor: ${M("18/24 = 3/4")} (both divide by 6).</p>
-<p><b>Why denominators must match.</b> The bottom number is a unit, like "fifths" or "fourths". You can add 1 fifth and 2 fifths to get 3 fifths, but adding fifths to fourths is like adding dollars to quarters: rename both to the same slice size first. Use the <i>least</i> common multiple: for 1/4 − 5/6 it's 12, not 24, so the numbers stay small: 3/12 − 10/12 = −7/12.</p>
-<p><b>Mixed numbers: convert first.</b> 2 1/3 × 1 1/4 is not 2 × 1 plus 1/3 × 1/4. Change to improper fractions, 7/3 × 5/4 = 35/12. For division, keep, change, flip: 7/3 ÷ 5/4 = 7/3 × 4/5 = 28/15.</p>
-<p><b>Cancel before you multiply.</b> In 9/10 × 25/21, cancel 9 with 21 (by 3) and 25 with 10 (by 5): 3/2 × 5/7 = 15/14. The numbers never get big.</p>`,
+<p><b>Why the bottoms have to match.</b> A denominator names a slice size. Two sevenths plus three sevenths is five sevenths, because every slice is the same size. Thirds and fifths are different sizes, so before adding them you cut both into fifteenths. Choose the <i>least</i> common multiple to keep the numbers small: for ${M("3/10 − 7/15")} it is 30 (not 150), giving ${M("9/30 − 14/30 = −5/30 = −1/6")}.</p>
+<p><b>What division by a fraction means.</b> ${M("4 ÷ 2/3")} asks how many two-thirds fit into 4. Each whole holds one and a half of them, so four wholes hold ${M("4 × 3/2 = 6")}. That is why dividing means multiplying by the flipped fraction.</p>
+<p><b>Mixed numbers: convert first.</b> ${M("3 1/2 × 1 1/5")} is not ${M("3 × 1")} plus ${M("1/2 × 1/5")}. As improper fractions, ${M("7/2 × 6/5 = 42/10 = 21/5")}. Division works the same way after converting: ${M("7/2 ÷ 6/5 = 7/2 × 5/6 = 35/12")}.</p>
+<p><b>Going back to a mixed number.</b> Divide the top by the bottom: ${M("29/6")} is ${M("29 ÷ 6 = 4")} remainder 5, so ${M("4 5/6")}. On a grid-in answer, enter ${M("29/6")} (or the decimal) instead: the answer grid reads 4 5/6 as 45/6.</p>
+<p><b>Cancel before you multiply.</b> In ${M("9/10 × 25/21")}, cancel 9 with 21 (by 3) and 25 with 10 (by 5): ${M("3/2 × 5/7 = 15/14")}. With signs and mixed numbers, settle the sign first, then convert and cancel: ${M("(−1 1/2) × 2 2/9 × (−3/5)")} has two negatives, so it is positive, and ${M("3/2 × 20/9 × 3/5")} cancels down to ${M("2")}.</p>`,
       lab: { type: "steps", title: "Fraction and percent walkthrough",
         intro: "Step through each one.",
         sets: [
@@ -58,11 +60,11 @@ module.exports = {
             ["50 × 1.2", "120% = 1.2."],
             ["$60", "One multiplication. No need to find 20% and add it."]] }
         ] },
-      labs: [ { type: "explore", title: "Slice matcher",
-        intro: "Pick a problem, then step through the stages: the raw slices, both renamed to the same slice size, then combined.",
+      labs: [ { type: "explore", title: "Same-size slices",
+        intro: "Pick a problem and move the stage slider: first the two fractions as they are, then both cut into equal slices, then the answer.",
         params: [ { k: "st", label: "Stage", min: 1, max: 3, v: 1 } ],
-        presets: [ ["2/3 + 1/4", { n1: 2, d1: 3, n2: 1, d2: 4, sb: 0, st: 1 }], ["1/6 − 3/4", { n1: 1, d1: 6, n2: 3, d2: 4, sb: 1, st: 1 }], ["3/8 + 1/6", { n1: 3, d1: 8, n2: 1, d2: 6, sb: 0, st: 1 }], ["5/6 − 1/4", { n1: 5, d1: 6, n2: 1, d2: 4, sb: 1, st: 1 }] ], init: { n1: 2, d1: 3, n2: 1, d2: 4, sb: 0 },
-        calc: "const l=d1*d2/gcd(d1,d2), k1=l/d1, k2=l/d2, a=n1*k1, b=n2*k2, r=sb?a-b:a+b, g=gcd(Math.abs(r),l)||1; const bar=(y,d,n,c)=>{ let s=''; const w=260/d; for(let i=0;i<d;i++) s+=R(30+i*w,y,w,26,i<n?c:'ch-ghost'); return s; }; const s1=st===1?bar(14,d1,n1,'ch-fillA')+bar(58,d2,n2,'ch-fillB'):bar(14,l,a,'ch-fillA')+bar(58,l,b,'ch-fillB'); const s3=st===3?(r>=0?bar(102,l,r,'ch-fillA'):bar(102,l,-r,'ch-fillB')):''; const msg=st===1?'Mismatched slices: one bar is cut into '+d1+', the other into '+d2+'. The tops can\u2019t be combined yet.':st===2?'LCD '+l+': '+n1+'/'+d1+' = '+a+'/'+l+' (× '+k1+') and '+n2+'/'+d2+' = '+b+'/'+l+' (× '+k2+'). Same slice size now.':a+'/'+l+(sb?' − ':' + ')+b+'/'+l+' = '+fr(r/l)+(g>1?' after dividing top and bottom by '+g:'')+(r<0?'. The result is negative, so the bottom bar shows how far below 0.':'.'); return {l,s1,s3,msg,r};",
+        presets: [ ["2/3 + 1/4", { n1: 2, d1: 3, n2: 1, d2: 4, sb: 0, st: 1 }], ["1/6 − 3/4", { n1: 1, d1: 6, n2: 3, d2: 4, sb: 1, st: 1 }], ["2/5 + 3/10", { n1: 2, d1: 5, n2: 3, d2: 10, sb: 0, st: 1 }], ["3/10 − 7/15", { n1: 3, d1: 10, n2: 7, d2: 15, sb: 1, st: 1 }] ], init: { n1: 2, d1: 3, n2: 1, d2: 4, sb: 0 },
+        calc: "const l=d1*d2/gcd(d1,d2), k1=l/d1, k2=l/d2, a=n1*k1, b=n2*k2, r=sb?a-b:a+b, g=gcd(Math.abs(r),l)||1; const bar=(y,d,n,c)=>{ let s=''; const w=260/d; for(let i=0;i<d;i++) s+=R(30+i*w,y,w,26,i<n?c:'ch-ghost'); return s; }; const s1=st===1?bar(14,d1,n1,'ch-fillA')+bar(58,d2,n2,'ch-fillB'):bar(14,l,a,'ch-fillA')+bar(58,l,b,'ch-fillB'); const s3=st===3?(r>=0?bar(102,l,r,'ch-fillA'):bar(102,l,-r,'ch-fillB')):''; const msg=st===1?'Unequal pieces: the top bar has '+d1+' pieces per whole and the bottom bar has '+d2+'. Counting them together would mix two sizes.':st===2?'LCD '+l+': '+n1+'/'+d1+' = '+a+'/'+l+' (× '+k1+') and '+n2+'/'+d2+' = '+b+'/'+l+' (× '+k2+'). Same slice size now.':a+'/'+l+(sb?' − ':' + ')+b+'/'+l+' = '+fr(r/l)+(g>1?' after dividing top and bottom by '+g:'')+(r<0?'. The result is negative, so the bottom bar shows how far below 0.':'.'); return {l,s1,s3,msg,r};",
         read: [ ["k0", "${n1}/${d1} ${sb?'−':'+'} ${n2}/${d2}"], ["k1", "${st===3?'= '+fr(r/l):st===2?'= '+(n1*l/d1)+'/'+l+' '+(sb?'−':'+')+' '+(n2*l/d2)+'/'+l:'stage 1 of 3'}"] ],
         note: "${msg}",
         svg: { w: 320, h: 140, alt: "Fraction bars cut into equal slices", t: "${T(22,32,'1','k2','end')}${T(22,76,'2','k2','end')}${s1}${st===3?T(22,120,'=','k1','end'):''}${s3}" } } ]
@@ -85,13 +87,16 @@ module.exports = {
 <div role="row"><span role="cell">1/4 · 3/4</span><span role="cell">0.25 · 0.75</span><span role="cell">25% · 75%</span></div>
 <div role="row"><span role="cell">1/5</span><span role="cell">0.2</span><span role="cell">20%</span></div>
 <div role="row"><span role="cell">1/8 · 3/8</span><span role="cell">0.125 · 0.375</span><span role="cell">12.5% · 37.5%</span></div>
-<div role="row"><span role="cell">1/3</span><span role="cell">0.333…</span><span role="cell">about 33.3%</span></div></div>
+<div role="row"><span role="cell">1/3 · 2/3</span><span role="cell">0.333… · 0.666…</span><span role="cell">about 33.3% · 66.7%</span></div>
+<div role="row"><span role="cell">2/5 · 3/5</span><span role="cell">0.4 · 0.6</span><span role="cell">40% · 60%</span></div>
+<div role="row"><span role="cell">5/8 · 7/8</span><span role="cell">0.625 · 0.875</span><span role="cell">62.5% · 87.5%</span></div>
+<div role="row"><span role="cell">1/10 · 1/20</span><span role="cell">0.1 · 0.05</span><span role="cell">10% · 5%</span></div></div>
 <p>To turn a decimal into a fraction, read its place value: ${M("0.375")} is \"375 thousandths\", ${M("375/1000 = 3/8")}.</p>
-<p><b>Percent means "per hundred".</b> Percent to decimal: move the point 2 places left (65% = 0.65, 6.5% = 0.065). Decimal to percent: 2 places right. Percents can be over 100 (125% = 1.25 = 5/4) or under 1. Keep an anchor for tiny ones: 4% = 0.04, 0.4% = 0.004, 0.04% = 0.0004. Each step down adds one more zero after the point.</p>`,
+<p><b>Percent means \"per hundred\".</b> To go from a percent to a decimal, divide by 100, which slides the point two places left: ${M("38% = 0.38")} and ${M("3.8% = 0.038")}. To go back, multiply by 100. A percent can be above 100 (${M("240% = 2.4")}, more than one whole) or below 1 (${M("0.6% = 0.006")}). Check tiny ones by size: 0.6% is less than 1%, and 1% is 0.01, so the decimal must be smaller than 0.01.</p>`,
       labs: [ { type: "explore", title: "Three ways to write it",
         intro: "Slide the percent. The grid has 100 squares, so the shaded count is the percent.",
-        params: [ { k: "p", label: "Percent", min: 0, max: 150, step: 0.5, v: 62.5 } ],
-        presets: [ ["25%", { p: 25 }], ["62.5%", { p: 62.5 }], ["125%", { p: 125 }], ["0.5%", { p: 0.5 }] ],
+        params: [ { k: "p", label: "Percent", min: 0, max: 200, step: 0.5, v: 37.5 } ],
+        presets: [ ["40%", { p: 40 }], ["87.5%", { p: 87.5 }], ["160%", { p: 160 }], ["0.5%", { p: 0.5 }] ],
         calc: "const d=p/100; let g=''; const sh=Math.min(p,100); for(let i=0;i<100;i++){ const x=10+(i%10)*14, y=8+Math.floor(i/10)*14; const part=Math.max(0,Math.min(1,sh-i)); g+=R(x,y,13,13,part>=1?'ch-fillA':'ch-ghost'); if(part>0&&part<1) g+=R(x,y,13*part,13,'ch-fillA'); } let g2=''; if(p>100){ const ex=p-100; for(let i=0;i<100;i++){ const x=170+(i%10)*14, y=8+Math.floor(i/10)*14; const part=Math.max(0,Math.min(1,ex-i)); g2+=R(x,y,13,13,part>=1?'ch-fillB':'ch-ghost'); if(part>0&&part<1) g2+=R(x,y,13*part,13,'ch-fillB'); } } const nn=Math.round(p*2), gg=gcd(nn,200)||1, fs=nn===0?'0':(nn/gg)+'/'+(200/gg); return {d,g,g2,fs};",
         read: [ ["k0", "${fmt(p,1)}%"], ["k1", "${fmt(d,4)}"], ["k2", "${fs}"] ],
         note: "${fmt(p,1)} out of every 100. ${p>100?'Over 100% means more than one whole: the second grid holds the extra '+fmt(p-100,1)+'%.':p<1&&p>0?'Under 1%: not even one full square. As a decimal that is '+fmt(d,4)+'.':''}",
@@ -103,13 +108,13 @@ module.exports = {
       body: `<ul><li><b>Percent of a number:</b> 15% of 240 is ${M("0.15 × 240 = 36")}.</li>
 <li><b>What percent:</b> \"12 is what percent of 48?\" ${M("12 / 48 = 0.25")}, so 25%. The \"of\" number goes on the bottom.</li>
 <li><b>Increase or decrease:</b> up 8% is ${M("× 1.08")}, down 30% is ${M("× 0.70")}.</li></ul>
-<p><b>Translate word for word:</b> "is" means =, "of" means ×, and "what" is the unknown. "4 is 40% of what number?" becomes 4 = 0.40 × n, so n = 10. "Over 100%" works too: 105% of 400 points is 420.</p>
-<p><b>Undo a percent change by dividing.</b> After 20% off, a jacket costs $80. The original was 80 ÷ 0.80 = $100, not 80 × 1.20 = $96.</p>`,
-      trap: { title: "Trap: taking the percent off the wrong number", html: `<p>A shirt costs $40 after a 20% discount. What was the original price?</p><p><span class="ch-no">Wrong:</span> ${M("40 × 1.2 = 48")}. The 20% was taken from the original, not from $40.<br><span class="ch-yes">Right:</span> ${M("original × 0.8 = 40")}, so the original is ${M("40 ÷ 0.8 = 50")}.</p>` },
+<p><b>Translate word for word:</b> \"is\" means =, \"of\" means ×, and \"what\" is the unknown. \"9 is 60% of what number?\" becomes ${M("9 = 0.60 × n")}, so ${M("n = 15")}. Percents over 100 work the same way: 130% of 70 is ${M("1.3 × 70 = 91")}.</p>
+<p><b>Undo a percent change by dividing.</b> A shop marks a lamp up 25% and sells it for $70. The shop paid ${M("70 ÷ 1.25 = 56")} dollars, not ${M("70 × 0.75 = 52.50")}: the 25% was a share of the cost, not of the selling price.</p>`,
+      trap: { title: "Trap: taking the percent off the wrong number", html: `<p>A phone costs $126 after a 10% discount. What was the original price?</p><p><span class="ch-no">Wrong:</span> ${M("126 × 1.1 = 138.60")}. The 10% was taken from the original, not from $126.<br><span class="ch-yes">Right:</span> ${M("original × 0.9 = 126")}, so the original is ${M("126 ÷ 0.9 = 140")}.</p>` },
       labs: [ { type: "explore", title: "Sentence decoder",
         intro: "Pick a sentence pattern, then set the numbers. The sentence turns into an equation word by word.",
-        params: [ { k: "A", label: "A", min: 1, max: 200, v: 30 }, { k: "B", label: "B", min: 1, max: 200, v: 120 } ],
-        presets: [ ["What is A% of B?", { m: 0, A: 30, B: 120 }], ["A is what percent of B?", { m: 1, A: 18, B: 72 }], ["A is B% of what?", { m: 2, A: 24, B: 40 }] ], init: { m: 0 },
+        params: [ { k: "A", label: "A", min: 1, max: 200, v: 15 }, { k: "B", label: "B", min: 1, max: 200, v: 260 } ],
+        presets: [ ["Find the part", { m: 0, A: 15, B: 260 }], ["Find the percent", { m: 1, A: 27, B: 90 }], ["Find the whole", { m: 2, A: 42, B: 35 }] ], init: { m: 0 },
         calc: "const q=m===0?'What is '+A+'% of '+B+'?':m===1?A+' is what percent of '+B+'?':A+' is '+B+'% of what number?'; const eq=m===0?'x = '+fmt(A/100,4)+' × '+B:m===1?A+' = (x/100) × '+B:A+' = '+fmt(B/100,4)+' × x'; const ans=m===0?fmt(A*B/100,2):m===1?fmt(100*A/B,2)+'%':fmt(A/(B/100),2); return {q,eq,ans};",
         read: [ ["k0", "${q}"], ["k2", "${eq}"], ["k1", "${ans}"] ],
         note: "${m===0?'\u201cWhat\u201d is x, \u201cis\u201d is =, \u201cof\u201d is ×. Multiply.':m===1?'The number after \u201cof\u201d is the whole, so it goes on the bottom: '+A+' ÷ '+B+'.':'The whole is unknown, so divide: '+A+' ÷ '+fmt(B/100,4)+'.'}" } ]
@@ -124,7 +129,14 @@ module.exports = {
 <p>The slip to avoid is multiplying only the fraction terms. In ${M("x/2 + 5 = 9")}, multiplying by 2 gives ${M("x + 10 = 18")}, not ${M("x + 5 = 18")}.</p>
 <p><b>Percent equations</b> work the same way. \"18 is 15% of what number?\" becomes ${M("0.15n = 18")}, so ${M("n = 120")}. Set it up as \"part = percent × whole\" and the unknown can sit in any of the three spots.</p>
 <p><b>Percent change</b> is ${M("(new − old) / old")}. From 40 to 50 is ${M("10/40 = 25%")} up; from 50 to 40 is ${M("10/50 = 20%")} down. The starting value always goes on the bottom, which is why the two answers differ.</p>
-<p><b>Three more traps.</b> (1) +25% then −25% is not zero: 1.25 × 0.75 = 0.9375, a 6.25% loss. (2) A rate going from 20% to 30% rose 10 <i>percentage points</i>, which is a 50% increase (10 ÷ 20). (3) "What percent <i>of the juniors</i>" uses only the juniors as the whole: the words right after "of" choose the bottom number.</p>`
+<p><b>Three more traps.</b> (1) Up 40% and then down 40% does not get you back: ${M("1.4 × 0.6 = 0.84")}, a 16% drop overall. (2) A pass rate that climbs from 40% to 50% has risen 10 <i>percentage points</i>, but that is a 25% increase (${M("10 ÷ 40")}). (3) In \"what percent <i>of the cyclists</i> were children\", the whole is the number of cyclists, not everyone in the park: the group named right after \"of\" goes on the bottom.</p>
+<p><b>Fractions from a chart.</b> A bar chart shows that factories A, B and C made 120, 300 and 180 units. \"What fraction of the combined output of A and C came from C?\" uses only A and C as the whole: ${M("180/(120 + 180) = 180/300 = 3/5")}. Dividing by all three factories' total (${M("180/600")}) is the trap.</p>`,
+      labs: [ { type: "explore", title: "Two changes in a row",
+        intro: "Apply one percent change, then another. Percent changes multiply; they don't add.",
+        params: [ { k: "r1", label: "First change (%)", min: -50, max: 50, v: 40 }, { k: "r2", label: "Second change (%)", min: -50, max: 50, v: -40 } ],
+        calc: "const m1=1+r1/100, m2=1+r2/100, m=m1*m2, net=(m-1)*100, end=100*m; return {m1,m2,m,net,end};",
+        read: [ ["k0", "100 × ${fmt(m1,2)} × ${fmt(m2,2)}"], ["k1", "= ${fmt(end,2)}"], ["k2", "net change ${net>0?'+':''}${fmt(net,2)}%"] ],
+        note: "Adding the two percents would predict ${r1+r2>0?'+':''}${fmt(r1+r2)}%, but the real change is ${net>0?'+':''}${fmt(net,2)}%. ${r1!==0&&r2!==0?'The second change is a percent of the new amount, not of the original 100.':'With one change at 0%, there is only one change to apply.'}" } ]
     },
     {
       id: "timing", title: "Timing and Desmos",
@@ -143,17 +155,19 @@ module.exports = {
       exp: "0.45 × 260 = 117. Or: 50% of 260 is 130 and 5% is 13, so 45% is 130 − 13 = 117." },
     { lvl: "Medium", stem: "A backpack that costs $80 is on sale for 25% off. What is the sale price, in dollars?", choices: ["60", "55", "20", "100"], answer: 0,
       why: ["80 × 0.75 = 60.", "This takes $25 off instead of 25%.", "$20 is the discount, not the sale price.", "This adds 25% instead of taking it off."] },
-    { lvl: "Hard", stem: "After a price increase of 20%, a ticket costs $54. What was the price before the increase, in dollars?", num: 45,
-      exp: "original × 1.2 = 54, so the original is 54 ÷ 1.2 = 45. (Taking 20% off $54 gives $43.20, which is the classic slip.)" },
     { lvl: "Medium", stem: `Which of the following is the greatest?`, choices: [`${M("4/7")}`, `${M("5/9")}`, `${M("0.55")}`, `${M("54%")}`], answer: 0,
       why: ["4/7 ≈ 0.571, the largest of the four.", "5/9 ≈ 0.556, a little less than 4/7.", "0.55 is less than both fractions.", "54% = 0.54, the smallest."] },
     { lvl: "Medium", stem: `If ${M("x/5 + x/2 = 21")}, what is the value of ${M("x")}?`, num: 30,
       exp: "Multiply every term by 10: 2x + 5x = 210, so 7x = 210 and x = 30. Check: 30/5 + 30/2 = 6 + 15 = 21." },
+    { lvl: "Medium", stem: `What is the value of ${M("1 3/4 × 2 2/3")}?`, choices: [`${M("14/3")}`, `${M("5/2")}`, `${M("21/32")}`, "2"], answer: 0,
+      why: ["Convert first: 7/4 × 8/3 = 56/12 = 14/3.", "That is 1 × 2 plus 3/4 × 2/3 = 2 + 1/2, which skips the cross terms. Mixed numbers can't be multiplied piece by piece.", "That divides 7/4 by 8/3 instead of multiplying: 7/4 × 3/8.", "That multiplies only the whole numbers."] },
+    { lvl: "Medium", stem: "In a club, 20 students chose soccer, 12 chose tennis and 28 chose swimming. Each student chose one sport. What fraction of the students who chose soccer or tennis chose tennis?", choices: [`${M("3/8")}`, `${M("1/5")}`, `${M("3/5")}`, `${M("5/8")}`], answer: 0,
+      why: ["The whole is only the soccer and tennis students: 12 / (20 + 12) = 12/32 = 3/8.", "This divides by all 60 students: 12/60.", "This compares tennis to soccer alone: 12/20.", "This is the fraction that chose soccer: 20/32."] },
+    { lvl: "Hard", stem: "After a price increase of 20%, a ticket costs $54. What was the price before the increase, in dollars?", num: 45,
+      exp: "original × 1.2 = 54, so the original is 54 ÷ 1.2 = 45. (Taking 20% off $54 gives $43.20, which is the classic slip.)" },
     { lvl: "Hard", stem: "A town's population fell from 2,500 to 2,150. By what percent did the population decrease?", choices: ["14%", "16.3%", "35%", "86%"], answer: 0,
       why: ["The drop is 350, and 350 ÷ 2,500 = 0.14, or 14%.", "This divides 350 by the new value, 2,150. The original value goes on the bottom.", "This treats the 350 drop as a percent of 1,000.", "2,150 is 86% of 2,500. That is what is left, not the decrease."] },
-    { lvl: "Medium", stem: "What is the value of 2 1/3 × 1 1/2?", choices: ["7/2", "13/6", "14/9", "2"], answer: 0,
-      why: ["Convert first: 7/3 × 3/2 = 21/6 = 7/2.", "That is 2 × 1 plus 1/3 × 1/2, which skips the cross terms. Mixed numbers can't be multiplied piece by piece.", "That divides 7/3 by 3/2 instead of multiplying.", "That multiplies only the whole numbers."] },
-    { lvl: "Hard", stem: "The percent of a town's households with solar panels rose from 20% to 26%. By what percent did the share of households with solar panels increase?", num: "30", exp: "The rise is 26 − 20 = 6 percentage points. As a percent of the starting share: 6 ÷ 20 = 0.30 = 30%. (Answering 6 confuses percentage points with percent change.)" }
+    { lvl: "Hard", stem: "The percent of a town's households with solar panels rose from 15% to 24%. By what percent did the share of households with solar panels increase?", num: 60, exp: "The rise is 24 − 15 = 9 percentage points. As a percent of the starting share: 9 ÷ 15 = 0.60 = 60%. (Answering 9 confuses percentage points with percent change.)" }
   ],
   takeaway: "Use a common denominator to add, flip and multiply to divide, and turn every percent into a decimal multiplier. To undo a percent change, divide by the multiplier."
 };

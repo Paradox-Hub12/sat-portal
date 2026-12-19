@@ -26,6 +26,7 @@ module.exports = {
       short: "An inequality describes a whole range of values. On a number line, it's a ray or a segment.",
       body: `<p>An equation like ${M("x = 4")} has one answer. An inequality like ${M("x > 4")} has infinitely many: 4.1, 5, 100, and every other number bigger than 4. The set of all the numbers that work is the <b>solution set</b>.</p>
 <p>On a number line, the solution set of ${M("x > 4")} is an <b>open circle</b> at 4 (4 itself doesn't count) with an arrow pointing right. For ${M("x ≥ 4")}, the circle is <b>filled in</b>, because 4 does count. A compound inequality like ${M("−1 < x ≤ 3")} is a segment between the two values, open at −1 and closed at 3.</p>
+<p><b>Interval notation</b> is a shorthand for the same sets. Write the left end, a comma, then the right end. A square bracket [ or ] means the end value is included (≤ or ≥, a filled circle); a round parenthesis ( or ) means it is left out (&lt; or &gt;, an open circle). An arrow that runs forever uses ${M("∞")} or ${M("−∞")}, which always gets a parenthesis because it is not a number you can reach. So ${M("x ≥ 4")} is ${M("[4, ∞)")}, and ${M("−1 < x ≤ 3")} is ${M("(−1, 3]")}.</p>
 <p>Read the symbol from the variable's point of view: ${M("x < 7")} says "x is less than 7". If the variable is on the right, as in ${M("7 > x")}, it means the same thing; rewrite it with x first to avoid confusion.</p>`,
       labs: [ { type: "explore", title: "Number line builder",
         intro: "Pick a sign, set the boundary b, then slide the test point t to see which numbers are in the solution set.",
@@ -40,11 +41,10 @@ module.exports = {
       id: "solve", title: "Solving an inequality",
       short: "Use the same moves as an equation. Flip the sign only when you multiply or divide by a negative number.",
       body: `<p>${M("2x + 5 < 17")} solves just like an equation: ${M("2x < 12")}, so ${M("x < 6")}. The answer is every number less than 6.</p>
-<p>The new rule: multiplying or dividing both sides by a negative <b>reverses</b> the inequality. Why? ${M("2 < 5")} is true, but ${M("−2 < −5")} is false; negatives swap the order, so the sign must swap too.</p>
+<p><b>The one new rule:</b> multiplying or dividing both sides by a negative number <b>reverses</b> the inequality sign. Here is why. Start with ${M("3 < 8")} and multiply both sides by ${M("−2")}: you get ${M("−6")} and ${M("−16")}. Owing $16 is worse than owing $6, so now ${M("−6 > −16")}: the smaller number has become the larger one. A negative multiplier always swaps the order like this, so the sign has to swap too. Adding or subtracting, even a negative number, shifts both sides by the same amount, so their order never changes.</p>
 <p>A <b>compound inequality</b> like ${M("−1 ≤ 2x − 5 < 7")} has three parts. Do every move to all three parts at once.</p>
-<p><b>Why the flip?</b> 2 &lt; 5 is true. Multiply both by −1 and you get −2 and −5, which sit as mirror images across 0: now −2 is to the <i>right</i> of −5, so −2 &gt; −5. Adding or subtracting, even a negative number, slides both sides the same way, so the order never changes.</p>
-<p><b>AND versus OR.</b> "x ≥ −1 and x ≤ 4" keeps only the overlap, −1 ≤ x ≤ 4. "x &lt; −3 or x &gt; 2" keeps everything in either piece: two separate rays. An AND with no overlap, like x &gt; 5 and x &lt; 1, has no solution at all.</p>
-<p><b>Chaining.</b> If y &gt; 4 and y &lt; 3x − 2, then 4 &lt; y &lt; 3x − 2, which forces 4 &lt; 3x − 2, so x &gt; 2.</p>`,
+<div class="ch-worked"><p><b>AND versus OR.</b> ${M("x ≥ −1")} and ${M("x ≤ 4")} keeps only the overlap, ${M("−1 ≤ x ≤ 4")}. ${M("x < −3")} or ${M("x > 2")} keeps everything in either piece: two separate rays. An AND with no overlap, like ${M("x > 5")} and ${M("x < 1")}, has no solution at all.</p></div>`,
+      more: `<p><b>Two inequalities that share a variable.</b> If ${M("2x − 1 < y")} and ${M("y < 9")}, then y sits between them: ${M("2x − 1 < y < 9")}. That can only happen if ${M("2x − 1 < 9")}, so ${M("x < 5")}. Write the shared variable in the middle, then drop it.</p>`,
       lab: { type: "steps", title: "Inequality walkthrough",
         intro: "Step through each one and watch for the flip.",
         sets: [
@@ -92,14 +92,14 @@ module.exports = {
       labs: [ { type: "choices", title: "Translate, then solve",
         intro: "Find the clue phrase, build the inequality, then decide how the answer should be rounded. Tap every choice.",
         sets: [
-          { name: "Commission", stem: `<p>A salesperson earns $900 a month plus 15% of her sales s. She wants to earn at least $1,500 this month. Which inequality describes s?</p>`,
-            choices: [["900 + 0.15s ≥ 1,500, so s ≥ 4,000", true, "\"At least\" is ≥. 0.15s ≥ 600, so s ≥ 4,000."], ["900 + 0.15s ≤ 1,500, so s ≤ 4,000", false, "\"At least\" means ≥, not ≤."], ["900 + 15s ≥ 1,500, so s ≥ 40", false, "15% is 0.15, not 15."], ["0.15(900 + s) ≥ 1,500", false, "The 15% applies only to sales, not to the base pay."]] },
+          { name: "Base plus bonus", stem: `<p>A music teacher is paid $320 a week plus $25 for each new student who enrolls. The teacher wants to be paid at least $470 this week. Which inequality describes n, the number of new students?</p>`,
+            choices: [["320 + 25n ≥ 470, so n ≥ 6", true, "\"At least\" is ≥. 25n ≥ 150, so n ≥ 6."], ["320 + 25n ≤ 470, so n ≤ 6", false, "\"At least\" means ≥, not ≤."], ["320n + 25 ≥ 470", false, "This pays the $320 for every student and the $25 once: the fixed amount and the rate are swapped."], ["25(320 + n) ≥ 470", false, "The $25 is paid per student; it does not multiply the base pay."]] },
           { name: "Elevator", stem: `<p>A freight elevator holds at most 1,000 kg. The operator weighs 80 kg, and each box weighs 35 kg. What is the greatest number of boxes the operator can take?</p>`,
             choices: [["26", true, "80 + 35b ≤ 1,000 gives b ≤ 26.28…, and a count rounds down."], ["27", false, "27 boxes would make 80 + 945 = 1,025 kg, over the limit. Round down."], ["28", false, "That ignores the operator's 80 kg."], ["26.3", false, "You can't take part of a box."]] },
-          { name: "Test average", stem: `<p>Ana scored 78, 85 and 90 on three tests. What is the lowest score on a fourth test that gives an average of at least 85?</p>`,
+          { name: "Fourth score", stem: `<p>Ana scored 78, 85 and 90 on three tests. What is the lowest score on a fourth test that gives an average of at least 85?</p>`,
             choices: [["87", true, "(253 + x)/4 ≥ 85, so 253 + x ≥ 340 and x ≥ 87."], ["85", false, "Her first three average 84.33, so she needs more than 85 to pull the average up."], ["86", false, "253 + 86 = 339, which averages 84.75: just short."], ["92", false, "That would be enough, but it isn't the lowest score that works."]] },
           { name: "Strict sign", stem: `<p>A tutor earns $18 an hour and needs to earn more than $250 this week. What is the least whole number of hours she can work?</p>`,
-            choices: [["14", true, "18h > 250 gives h > 13.9; 14 hours earns $252."], ["13", false, "13 hours earns only $234."], ["13.9", false, "Hours must be whole here; round up so the goal is actually met."], ["15", false, "15 works, but 14 already does."]] }
+            choices: [["14", true, "18h > 250 gives h > 13.88…; 14 hours earns $252."], ["13", false, "13 hours earns only $234."], ["13.9", false, "Hours must be whole here; round up so the goal is actually met."], ["15", false, "15 works, but 14 already does."]] }
         ] } ]
     },
     {
@@ -119,11 +119,11 @@ module.exports = {
       labs: [ { type: "explore", title: "Region tester",
         intro: "Pick an inequality or a system, then move the test point with the sliders. A dashed line is not included; a solid line is.",
         params: [ { k: "px", label: "Test point x", min: -6, max: 6, v: 0 }, { k: "py", label: "Test point y", min: -6, max: 6, v: 0 } ],
-        presets: [ ["y < x + 3", { md: 0 }], ["4x − 2y ≥ 6", { md: 1 }], ["System", { md: 2 }] ], init: { md: 0 },
-        calc: "let rows; if(md===0) rows=[['y < x + 3', py<px+3, fmt(py)+' < '+fmt(px+3)]]; else if(md===1) rows=[['4x − 2y ≥ 6', 4*px-2*py>=6, fmt(4*px-2*py)+' ≥ 6']]; else rows=[['y > −x + 1', py>-px+1, fmt(py)+' > '+fmt(-px+1)],['y ≤ 2x + 2', py<=2*px+2, fmt(py)+' ≤ '+fmt(2*px+2)]]; const all=rows.every(r=>r[1]); return {rows,all,chk:rows.map(r=>r[0]+': '+r[2]+(r[1]?' ✓':' ✗')).join('; ')};",
+        presets: [ ["y < ½x + 2", { md: 0 }], ["4x − 2y ≥ 6", { md: 1 }], ["System", { md: 2 }] ], init: { md: 0 },
+        calc: "let rows; if(md===0) rows=[['y < ½x + 2', py<0.5*px+2, fmt(py)+' < '+fmt(0.5*px+2)]]; else if(md===1) rows=[['4x − 2y ≥ 6', 4*px-2*py>=6, fmt(4*px-2*py)+' ≥ 6']]; else rows=[['y > −x + 1', py>-px+1, fmt(py)+' > '+fmt(-px+1)],['y ≤ 2x + 2', py<=2*px+2, fmt(py)+' ≤ '+fmt(2*px+2)]]; const all=rows.every(r=>r[1]); return {rows,all,chk:rows.map(r=>r[0]+': '+r[2]+(r[1]?' ✓':' ✗')).join('; ')};",
         read: [ ["k1", "${pt(px,py)} is ${all?'a solution':'not a solution'}"] ],
         note: "${chk}. ${md===1?'Solving for y means dividing by −2, so the sign flips: y ≤ 2x − 3, and the shading goes below the line.':md===2?'A system needs every inequality to be true: the solutions are where the shadings overlap.':'Strict <, so the line is dashed and points on it do not count.'}",
-        graph: { x: [-6, 6], y: [-6, 6], sx: 2, sy: 2, fns: [ { f: "x+3", c: 0, dash: true, shade: "below", when: "md===0" }, { f: "2*x-3", c: 0, shade: "below", when: "md===1" }, { f: "-x+1", c: 0, dash: true, shade: "above", when: "md===2" }, { f: "2*x+2", c: 1, shade: "below", when: "md===2" } ], pts: "[[px,py,pt(px,py),all?'k2':'k3']]" } } ]
+        graph: { x: [-6, 6], y: [-6, 6], sx: 2, sy: 2, fns: [ { f: "0.5*x+2", c: 0, dash: true, shade: "below", when: "md===0" }, { f: "2*x-3", c: 0, shade: "below", when: "md===1" }, { f: "-x+1", c: 0, dash: true, shade: "above", when: "md===2" }, { f: "2*x+2", c: 1, shade: "below", when: "md===2" } ], pts: "[[px,py,pt(px,py),all?'k2':'k3']]" } } ]
     },
     {
       id: "systems", title: "Systems of inequalities",
@@ -147,33 +147,37 @@ module.exports = {
       body: `<p>One-variable inequalities take about as long as equations. After solving, test one value from your answer in the original inequality; it catches a missed flip immediately.</p>
 <p>Desmos graphs inequalities directly: type ${M("y > 2x − 1")} and it draws a dashed line and shades the correct side (here, above the line). Type a second inequality and the overlap appears darker. To test a point, type it as ${M("(15, 12)")} and see whether it sits in the overlap.</p>
 <div class="ch-wrap"><table class="ch-data"><thead><tr><th scope="col">Situation</th><th scope="col">Type in Desmos</th><th scope="col">Desmos or paper?</th></tr></thead><tbody>
-<tr><td>One variable, one or two steps</td><td>−3x + 1 ≥ 7</td><td>Paper is faster; Desmos can confirm the boundary.</td></tr>
-<tr><td>Two variables in standard form</td><td>4x − 2y ≥ 6</td><td>Desmos: it shades the right side, so no flip mistakes.</td></tr>
-<tr><td>A system and four points</td><td>Both inequalities, then each point like (2, −1)</td><td>Desmos: see which dot lands in the overlap.</td></tr>
-<tr><td>A limited domain</td><td>y = 2x + 1 {x &gt; 0}</td><td>Desmos: braces cut the graph to that interval.</td></tr>
+<tr><td>Solve for one variable</td><td>7 − 2x &lt; 15</td><td>Pencil. It takes two lines; graphing is only worth it to double-check the boundary at −4.</td></tr>
+<tr><td>Shade a two-variable inequality</td><td>5x + 3y ≤ 15</td><td>Desmos. You skip solving for y, so there is no chance of a missed flip.</td></tr>
+<tr><td>Pick the point that solves a system</td><td>Both inequalities, then the choices, such as (1, 4)</td><td>Desmos. The right choice is the dot inside the darker overlap.</td></tr>
+<tr><td>Find a corner of a region</td><td>Both boundaries with = signs</td><td>Desmos. Click where the lines meet to read the corner, then check it against the question.</td></tr>
 </tbody></table></div>`
     }
   ],
   check: [
-    { lvl: "Easy", stem: `Which inequality is equivalent to ${M("−5x + 2 ≤ 32")}?`, choices: [`${M("x ≥ −6")}`, `${M("x ≤ −6")}`, `${M("x ≥ 6")}`, `${M("x ≤ 6")}`], answer: 0,
-      why: ["−5x ≤ 30. Dividing by −5 flips the sign: x ≥ −6.", "This forgets to flip the sign.", "This loses the negative sign when dividing.", "This loses the sign and forgets to flip."] },
+    { lvl: "Easy", stem: `Which inequality is equivalent to ${M("18 − 4x > 6")}?`, choices: [`${M("x < 3")}`, `${M("x > 3")}`, `${M("x < −3")}`, `${M("x > −3")}`], answer: 0,
+      why: ["Subtract 18: −4x > −12. Dividing by −4 flips the sign: x < 3.", "This divides by −4 but forgets to flip the sign.", "This flips the sign but gets −12 ÷ −4 wrong: a negative divided by a negative is positive.", "This forgets the flip and also gets the sign of −12 ÷ −4 wrong."] },
+    { lvl: "Easy", stem: "On a number line, a solution set is drawn as an open circle at −2, a filled circle at 6, and the segment between them shaded. Which interval notation describes this set?", choices: [`${M("(−2, 6]")}`, `${M("[−2, 6)")}`, `${M("[−2, 6]")}`, `${M("(−2, 6)")}`], answer: 0,
+      why: ["Open circle means −2 is left out: parenthesis. Filled circle means 6 is included: bracket. This is −2 < x ≤ 6.", "The bracket and parenthesis are swapped: this includes −2 and leaves out 6.", "This includes −2, but the open circle leaves it out.", "This leaves out 6, but the filled circle includes it."] },
     { lvl: "Easy", stem: `Which value of ${M("x")} is a solution to ${M("2x − 7 > 9")}?`, choices: ["9", "8", "0", "−9"], answer: 0,
       why: ["2x > 16, so x > 8. 9 is greater than 8.", "x must be greater than 8; 2(8) − 7 = 9 is not greater than 9.", "2(0) − 7 = −7, not greater than 9.", "2(−9) − 7 = −25, not greater than 9."] },
     { lvl: "Medium", stem: `Which point is in the solution set of ${M("y > x + 1")}?`, choices: ["(2, 4)", "(0, 0)", "(1, 2)", "(3, 3)"], answer: 0,
       why: ["4 > 2 + 1 = 3 ✓.", "0 > 0 + 1 = 1 is false. The origin is not always on the shaded side.", "2 > 2 is false: the point is on the dashed line.", "3 > 4 is false."] },
     { lvl: "Medium", stem: `How many integers ${M("x")} satisfy ${M("−2 < 3x + 4 ≤ 13")}?`, num: 5,
       exp: "Subtract 4: −6 < 3x ≤ 9. Divide by 3: −2 < x ≤ 3. The integers are −1, 0, 1, 2, 3." },
-    { lvl: "Medium", stem: "A ferry can carry at most 2,000 kilograms of cargo. It is already carrying 380 kilograms. Each crate weighs 45 kilograms. What is the greatest number of crates that can be added?", num: 36,
-      exp: "380 + 45c ≤ 2,000, so 45c ≤ 1,620 and c ≤ 36. 36 crates fit exactly." },
-    { lvl: "Hard", stem: `The point ${M("(a, 2a)")} is a solution to the system ${M("y ≤ −x + 6")} and ${M("y > x")}. Which could be the value of ${M("a")}?`, choices: ["2", "3", "0", "−1"], answer: 0,
-      why: ["4 ≤ −2 + 6 = 4 ✓ and 4 > 2 ✓.", "6 ≤ 3 is false.", "0 > 0 is false: the point is on the dashed line y = x.", "−2 > −1 is false."] },
+    { lvl: "Medium", stem: "A charity has raised $1,350 so far and needs to raise at least $4,000 in total. Each runner it signs up for a sponsored race brings in $180. What is the least number of runners it needs to sign up to reach its goal?", num: 15,
+      exp: "1,350 + 180r ≥ 4,000, so 180r ≥ 2,650 and r ≥ 14.72…. A count of runners must round up: 14 runners bring the total to only $3,870, while 15 bring it to $4,050." },
+    { lvl: "Medium", stem: "The graph of an inequality in the xy-plane shows a dashed line through the points (0, 2) and (3, −4). The region that contains the origin is shaded. Which inequality is shown?", choices: [`${M("y < −2x + 2")}`, `${M("y > −2x + 2")}`, `${M("y ≤ −2x + 2")}`, `${M("y < 2x + 2")}`], answer: 0,
+      why: ["The slope is (−4 − 2)/(3 − 0) = −2 and the y-intercept is 2. Dashed means strict, and (0, 0) gives 0 < 2, true, so the origin's side is shaded.", "Testing (0, 0) gives 0 > 2, which is false, so this would shade the side without the origin.", "≤ would need a solid line, but the line is dashed.", "The line falls from (0, 2) to (3, −4), so the slope is −2, not 2."] },
     { lvl: "Medium", stem: "On a number line, the solution set of an inequality is shown as a filled-in circle at −3 with an arrow pointing to the right. Which inequality has this solution set?", choices: [`${M("4 − 2x ≤ 10")}`, `${M("4 − 2x ≥ 10")}`, `${M("2x + 4 ≤ −2")}`, `${M("2x − 4 > −10")}`], answer: 0,
       why: ["−2x ≤ 6, and dividing by −2 flips the sign: x ≥ −3, a filled circle at −3 going right.", "This gives x ≤ −3, which points left.", "This gives x ≤ −3, which points left.", "This gives x > −3, with an open circle at −3."] },
-    { lvl: "Hard", stem: `In the system ${M("y ≥ 2x + 5")} and ${M("y ≤ 2x + k")}, ${M("k")} is a constant. What is the least value of ${M("k")} for which the system has at least one solution?`, num: 5,
-      exp: "The boundaries are parallel lines. A point must have 2x + 5 ≤ y ≤ 2x + k, which is possible only if 2x + 5 ≤ 2x + k, so k ≥ 5. When k = 5, the solutions are the points on the line y = 2x + 5." },
     { lvl: "Medium", stem: "Which of the following describes all solutions to −3 ≤ 2x + 5 < 11?", choices: ["−4 ≤ x < 3", "−4 < x ≤ 3", "1 ≤ x < 8", "x ≥ −4"], answer: 0,
       why: ["Subtract 5 from all three parts: −8 ≤ 2x < 6. Divide by 2: −4 ≤ x < 3. No flip, so each sign keeps its type.", "The open and closed ends got swapped. ≤ stays with −4.", "That adds 5 to each part instead of subtracting it.", "That drops the upper limit; x must also be less than 3."] },
-    { lvl: "Hard", stem: "If y > 9 and y + 5 < 2x, what is the least possible integer value of x?", num: "8", exp: "The second inequality says y < 2x − 5. Together, 9 < y < 2x − 5, which needs 9 < 2x − 5, so 14 < 2x and x > 7. The least integer greater than 7 is 8 (then y could be 10, since 9 < 10 < 11)." }
+    { lvl: "Hard", stem: `The point ${M("(a, 2a)")} is a solution to the system ${M("y ≤ −x + 6")} and ${M("y > x")}. Which could be the value of ${M("a")}?`, choices: ["2", "3", "0", "−1"], answer: 0,
+      why: ["4 ≤ −2 + 6 = 4 ✓ and 4 > 2 ✓.", "6 ≤ 3 is false.", "0 > 0 is false: the point is on the dashed line y = x.", "−2 > −1 is false."] },
+    { lvl: "Hard", stem: `In the system ${M("y ≥ 2x + 5")} and ${M("y ≤ 2x + k")}, ${M("k")} is a constant. What is the least value of ${M("k")} for which the system has at least one solution?`, num: 5,
+      exp: "The boundaries are parallel lines. A point must have 2x + 5 ≤ y ≤ 2x + k, which is possible only if 2x + 5 ≤ 2x + k, so k ≥ 5. When k = 5, the solutions are the points on the line y = 2x + 5." },
+    { lvl: "Hard", stem: `If ${M("x < 3y − 4")} and ${M("y ≤ 6")}, what is the greatest possible integer value of ${M("x")}?`, num: 13, exp: "y is at most 6, so 3y − 4 is at most 3(6) − 4 = 14. Then x < 3y − 4 ≤ 14, so x < 14. The greatest integer less than 14 is 13 (for example, y = 6 and x = 13, since 13 < 14)." }
   ],
   takeaway: "An inequality describes a range of values. Solve it like an equation, flipping the sign when you multiply or divide by a negative. Translate \"at least\" and \"at most\" carefully, round the way the situation allows, test a point to decide where to shade, and for a system, find where every region overlaps."
 };

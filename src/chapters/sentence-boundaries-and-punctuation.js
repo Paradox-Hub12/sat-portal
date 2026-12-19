@@ -38,20 +38,21 @@ module.exports = {
       body: `<p>A complete sentence (also called an <b>independent clause</b>) has a subject, a main verb and a finished thought: <i>The orchestra tuned up.</i> When you put two of these side by side, the reader needs a signal that one thought has ended and another is starting. That signal is the boundary.</p>
 <p>Get it wrong in one direction and you have a <b>run-on</b> or <b>comma splice</b>: two sentences crammed together with nothing, or only a comma, between them. Get it wrong in the other direction and you have a <b>fragment</b>: a piece of a sentence cut off and left standing alone, like <i>Because the hall was cold.</i></p>
 <p>The SAT tests this constantly because it's easy to write a question where all four choices look reasonable at a glance. The good news is that one habit solves most of them: <b>cover the blank and read each side on its own.</b> If a side could be its own sentence, say \"complete\". If it couldn't, say \"incomplete\". Then the rules below tell you which punctuation fits.</p>
-<p><b>Punctuate by structure, not by breath.</b> The most common mistake is putting a comma wherever you'd pause reading aloud. On the SAT, the mark depends only on what sits on each side of it. Picture a vertical line at the blank and ask of each side: could this stand alone as a sentence? Then sort the marks into three groups:</p>
+<p><b>Read the structure, not the rhythm.</b> Many students drop a comma wherever their voice would slow down. The SAT doesn't care about pauses; it cares what kind of word group sits on each side of the mark. Split the sentence at the blank, size up each half on its own, and the marks fall into three groups by what they allow:</p>
 <div class="ch-wrap"><table class="ch-data"><thead><tr><th scope="col">Group</th><th scope="col">Marks</th><th scope="col">Left side</th><th scope="col">Right side</th></tr></thead><tbody>
-<tr><th scope="row">Full stop</th><td>. &nbsp; ; &nbsp; , + and / but / so…</td><td>Complete</td><td>Complete</td></tr>
-<tr><th scope="row">Half stop</th><td>: &nbsp; — (one dash)</td><td>Complete</td><td>Anything that explains or lists</td></tr>
-<tr><th scope="row">Go</th><td>, (comma alone) &nbsp; or nothing</td><td>Anything</td><td>Anything, but never complete + complete</td></tr>
+<tr><th scope="row">Separate two sentences</th><td>. &nbsp; ; &nbsp; , + and / but / so…</td><td>Complete</td><td>Complete</td></tr>
+<tr><th scope="row">Introduce what follows</th><td>: &nbsp; — (one dash)</td><td>Complete</td><td>Anything that explains or lists</td></tr>
+<tr><th scope="row">Attach a part</th><td>, (comma alone) &nbsp; or nothing</td><td>Anything</td><td>Anything, but never complete + complete</td></tr>
 </tbody></table></div>
-<p>Adding a word like <i>when</i>, <i>because</i> or <i>although</i> to the front of a complete sentence makes it incomplete: <i>He shoots</i> is a sentence; <i>When he shoots</i> is waiting for the rest.</p>`,
+<p>A question mark or an exclamation point also ends a sentence, so it belongs in the first group, but SAT boundary questions almost always use periods and semicolons.</p>
+<p>Adding a word like <i>when</i>, <i>because</i> or <i>until</i> to the front of a complete sentence makes it incomplete: <i>The kettle boils</i> is a sentence; <i>Until the kettle boils</i> is waiting for the rest.</p>`,
       more: `<p><b>Why a comma isn't strong enough.</b> Commas have lots of jobs: separating items in a list, setting off extra information, following an introduction. Because a comma is so common, it can't tell the reader \"a whole new sentence starts here\". Periods and semicolons only ever do that job, so they can. A comma can join two sentences only with help from a joining word like <i>and</i> or <i>but</i>.</p>`,
       labs: [ { type: "sort", title: "Complete or incomplete?",
         intro: "Could each group of words stand alone as a sentence?", bins: ["Complete", "Incomplete"],
         items: [
-          ["The researchers rebuilt the weaving pattern", 0, "Subject (researchers), verb (rebuilt), finished thought."],
-          ["When the researchers rebuilt the weaving pattern", 1, "\"When\" makes it wait for a main clause."],
-          ["To get past the defender", 1, "No subject and no main verb: \"to get\" isn't a main verb."],
+          ["The divers mapped the sunken harbor wall", 0, "Subject (divers), verb (mapped), finished thought."],
+          ["Until the divers mapped the sunken harbor wall", 1, "\"Until\" makes it wait for a main clause."],
+          ["To finish the mural before the fair", 1, "No subject and no main verb: \"to finish\" isn't a main verb."],
           ["Most of the samples, however, were too damaged to test", 0, "\"However\" is an interrupter; remove it and the sentence still stands."],
           ["Which surprised everyone in the lab", 1, "A \"which\" clause must attach to something before it."],
           ["Rising slowly over the hills", 1, "A description with no subject doing a main verb."],
@@ -64,7 +65,10 @@ module.exports = {
       short: "Period, semicolon, comma plus a joining word, or a colon when the second part explains the first.",
       body: `<p>When both sides of the blank are complete, you have four standard options (a single dash can also do a colon's job) and several wrong ones:</p>${WAYS}
 <p>The seven joining words, often remembered as <b>FANBOYS</b> (for, and, nor, but, or, yet, so), are the only words that can join two sentences with just a comma. Everything else that sounds like a joining word (<i>however, therefore, moreover, meanwhile, for example, as a result, then</i>) is really an adverb. It can move around inside a sentence, so it can't hold two sentences together. Between two sentences it needs a semicolon or a period before it, and usually a comma after it.</p>
-<p>A period and a semicolon do the same job between two complete sentences. On the SAT, if two choices differ only by period vs semicolon and both would work, neither is the single right answer, so look for the choice that's different.</p>`,
+<p><b>Pick the joining word by direction.</b> <i>And</i> and <i>so</i> keep going the same way (more of the same, or a result); <i>but</i> and <i>yet</i> turn against what came before. <i>The bakery opened early, so the line was short</i> follows; <i>The bakery opened early, yet the line was long</i> surprises.</p>
+<p><b>Not every \", and\" joins two sentences.</b> In <i>The club sells pies, rents bikes, and runs a small library</i>, the comma before <i>and</i> only separates the last item of a list. Nothing after it could stand alone.</p>
+<p><b>However inside one sentence.</b> When <i>however</i> interrupts a single sentence instead of sitting between two, it takes a comma on both sides: <i>The plan, however, still needs funding.</i> That's correct, because neither \"The plan\" nor \"still needs funding\" is a sentence by itself.</p>
+<p>A period and a semicolon do the same job between two complete sentences. On the SAT, if two choices differ only by period vs semicolon and both would work, neither can be the single right answer: cross out both and decide between the other two.</p>`,
       lab: { type: "steps", title: "Test the two halves",
         intro: "Cover the blank and check each side.",
         sets: [
@@ -87,10 +91,10 @@ module.exports = {
       labs: [ { type: "views", title: "Boundary explorer",
         intro: "Pick what's on each side of the line. The legal marks follow automatically.",
         views: [
-          { name: "Complete | Complete", html: `<p class="ch-tapbox">The bridge was still safe <b>|</b> people wanted a new one anyway.</p><p class="ch-read"><span class="ok">. or ;</span><span class="ok">, but / , yet</span><span class="ok">: or — (if the second explains the first)</span><span class="bad">, alone (comma splice)</span><span class="bad">nothing (run-on)</span></p>` },
-          { name: "Complete | List or explanation", html: `<p class="ch-tapbox">The team brought three tools <b>|</b> a drill, a level and a tape measure.</p><p class="ch-read"><span class="ok">:</span><span class="ok">—</span><span class="bad">; (right side isn't complete)</span><span class="bad">. (fragment)</span></p><p>A colon or dash works because the left side is complete and the right side spells out what it promised.</p>` },
-          { name: "Incomplete | Complete", html: `<p class="ch-tapbox">Although the soup was cold <b>|</b> the guests ate every bite.</p><p class="ch-read"><span class="ok">,</span><span class="bad">; (left isn't complete)</span><span class="bad">: (left isn't complete)</span><span class="bad">. (fragment)</span></p>` },
-          { name: "Verb | its object", html: `<p class="ch-tapbox">The survey measured <b>|</b> rainfall and wind speed.</p><p class="ch-read"><span class="ok">nothing</span><span class="bad">,</span><span class="bad">:</span><span class="bad">;</span></p><p>A verb and its object belong together. Any mark between them breaks the sentence.</p>` }
+          { name: "Complete | Complete", html: `<p class="ch-tapbox">The ferry timetable hadn't changed in years <b>|</b> riders still checked it every morning.</p><p class="ch-read"><span class="ok">. or ;</span><span class="ok">, but / , yet</span><span class="ok">: or — (if the second explains the first)</span><span class="bad">, alone (comma splice)</span><span class="bad">nothing (run-on)</span></p>` },
+          { name: "Complete | List or explanation", html: `<p class="ch-tapbox">The soup needs only three spices <b>|</b> cumin, paprika and black pepper.</p><p class="ch-read"><span class="ok">:</span><span class="ok">—</span><span class="bad">; (right side isn't complete)</span><span class="bad">. (fragment)</span></p><p>A colon or dash works because the left side is complete and the right side spells out what it promised.</p>` },
+          { name: "Incomplete | Complete", html: `<p class="ch-tapbox">Since the library started opening on Sundays <b>|</b> weekend visits have doubled.</p><p class="ch-read"><span class="ok">,</span><span class="bad">; (left isn't complete)</span><span class="bad">: (left isn't complete)</span><span class="bad">. (fragment)</span></p>` },
+          { name: "Verb | its object", html: `<p class="ch-tapbox">The report compared <b>|</b> ticket prices and wait times.</p><p class="ch-read"><span class="ok">nothing</span><span class="bad">,</span><span class="bad">:</span><span class="bad">;</span></p><p>A verb and its object belong together. Any mark between them breaks the sentence.</p>` }
         ] } ]
     },
     {
@@ -129,28 +133,31 @@ module.exports = {
 <p>Two more rules the SAT tests again and again:</p>
 <ul><li><b>No single comma between a subject and its verb.</b> <span class="ch-no">Wrong:</span> <i>The students in the back row, laughed.</i></li>
 <li><b>No comma between a verb and its object.</b> <span class="ch-no">Wrong:</span> <i>The survey measured, rainfall and wind speed.</i></li></ul>
-<p><b>Backpack or wall?</b> Extra information is a backpack: take it off and the sentence still walks. It gets a matching pair of commas, dashes or parentheses. Essential information is a load-bearing wall: pull it out and the sentence collapses or no longer says which one you mean. It gets no commas.</p>
-<p><b>Three rules to remember:</b> (1) Never mix the pair: what opens with a dash closes with a dash. (2) <i>Which</i> clauses usually take commas; <i>that</i> clauses never do. (3) Never put one comma between a subject and its verb, however long the subject.</p>`,
+<p><b>The lift-out test.</b> Lift the phrase out. If the sentence still stands and still points to the same person or thing, the phrase is removable: wrap it in a matching pair of commas, dashes or parentheses. If lifting it out breaks the grammar or leaves you unsure which one is meant, the phrase is needed: no commas.</p>
+<p><b>At the start or the end.</b> A removable phrase that opens or closes the sentence needs only one comma, on the side that touches the rest: <i>A chemist by training, Brandt now runs the lab.</i> / <i>Brandt now runs the lab, a job she took in 2019.</i></p>
+<p><b>The one comma allowed before a verb.</b> A comma can sit right before the verb when it <b>closes a pair</b> that opened earlier: <i>The old ferry, after forty years of daily crossings, retired last June.</i> Lift out the middle and \"The old ferry retired last June\" is left. What's never allowed is a lone comma with no partner.</p>
+<p><b>Quick reminders:</b> (1) However long a subject gets (<i>The list of every bird species spotted on the island last spring</i>), it runs into its verb with no lone comma. (2) A <i>that</i> clause never takes commas; a <i>which</i> clause that adds a side note does. (3) A pair closes with the mark it opened with: dash with dash, comma with comma.</p>`,
       lab: { type: "steps", title: "Essential or extra?",
         intro: "Decide whether the middle part needs commas.",
         sets: [
           { name: "Extra", steps: [
-            ["My grandmother ___ who taught for forty years ___ still grades my essays.", "Can you lift the middle out?"],
-            ["\"My grandmother still grades my essays\" works, and you have only one grandmother there.", "So the middle is extra."],
-            ["My grandmother, who taught for forty years, still grades my essays.", "A comma on both sides."]] },
+            ["My mother ___ who taught for forty years ___ still grades my essays.", "Can you lift the middle out?"],
+            ["\"My mother still grades my essays\" works, and you have only one mother, so it's clear who is meant.", "So the middle is extra."],
+            ["My mother, who taught for forty years, still grades my essays.", "A comma on both sides."]] },
           { name: "Essential", steps: [
             ["The bike ___ that has a flat tire ___ belongs to Omar.", "Can you lift the middle out?"],
             ["\"The bike belongs to Omar\" loses which bike.", "The phrase identifies the bike, so it's essential."],
             ["The bike that has a flat tire belongs to Omar.", "No commas."]] }
         ] },
-      labs: [ { type: "views", title: "Strip-out tester",
+      labs: [ { type: "views", title: "Lift-out tester",
         intro: "Pull the highlighted part out. Does the sentence still stand and still mean the same thing?",
         views: [
-          { name: "Name after a title", html: `<p class="ch-tapbox">The first person to sail alone around the island, <span class="ch-hl">Rosa Ilunga</span>, finished in 41 days.</p><button class="btn ghost ch-small" type="button" data-reveal>Strip it</button><div class="ch-hide">\"The first person to sail alone around the island finished in 41 days.\" Still complete, still clear: there's only one first person. <b>Backpack: commas on both sides.</b></div>` },
-          { name: "which clause", html: `<p class="ch-tapbox">The old mill<span class="ch-hl">, which closed in 1952,</span> is now a museum.</p><button class="btn ghost ch-small" type="button" data-reveal>Strip it</button><div class="ch-hide">\"The old mill is now a museum.\" Complete, same meaning. <b>Backpack: a pair of commas.</b></div>` },
-          { name: "that clause", html: `<p class="ch-tapbox">The paintings <span class="ch-hl">that hang in the east wing</span> are copies.</p><button class="btn ghost ch-small" type="button" data-reveal>Strip it</button><div class="ch-hide">\"The paintings are copies.\" Now it sounds like all the paintings are copies. The clause tells you which ones. <b>Wall: no commas.</b></div>` },
-          { name: "Long subject", html: `<p class="ch-tapbox"><span class="ch-hl">The results of the three-year study of river otters</span> surprised the team.</p><button class="btn ghost ch-small" type="button" data-reveal>Strip it</button><div class="ch-hide">\"…surprised the team.\" No subject left. The whole highlighted part is the subject, so <b>no comma before \"surprised\"</b>, however long it gets.</div>` },
-          { name: "Dash pair", html: `<p class="ch-tapbox">The festival<span class="ch-hl">—now in its fortieth year—</span>drew record crowds.</p><button class="btn ghost ch-small" type="button" data-reveal>Strip it</button><div class="ch-hide">\"The festival drew record crowds.\" Backpack. It opened with a dash, so it must close with a dash, not a comma.</div>` }
+          { name: "Description after a name", html: `<p class="ch-tapbox">Mae Okonjo<span class="ch-hl">, the club's only left-handed pitcher,</span> threw the final inning.</p><button class="btn ghost ch-small" type="button" data-reveal>Lift it out</button><div class="ch-hide">\"Mae Okonjo threw the final inning.\" Still complete, and the name already says who. <b>Removable: commas on both sides.</b></div>` },
+          { name: "which clause", html: `<p class="ch-tapbox">The old mill<span class="ch-hl">, which closed in 1952,</span> is now a museum.</p><button class="btn ghost ch-small" type="button" data-reveal>Lift it out</button><div class="ch-hide">\"The old mill is now a museum.\" Complete, same meaning. <b>Removable: a pair of commas.</b></div>` },
+          { name: "that clause", html: `<p class="ch-tapbox">The paintings <span class="ch-hl">that hang in the east wing</span> are copies.</p><button class="btn ghost ch-small" type="button" data-reveal>Lift it out</button><div class="ch-hide">\"The paintings are copies.\" Now it sounds like all the paintings are copies. The clause tells you which ones. <b>Needed: no commas.</b></div>` },
+          { name: "Long subject", html: `<p class="ch-tapbox"><span class="ch-hl">The list of every bird species spotted on the island last spring</span> fills four pages.</p><button class="btn ghost ch-small" type="button" data-reveal>Lift it out</button><div class="ch-hide">\"…fills four pages.\" No subject left. The whole highlighted part is the subject, so <b>no comma before \"fills\"</b>, however long it gets.</div>` },
+          { name: "Comma before the verb", html: `<p class="ch-tapbox">The old ferry<span class="ch-hl">, after forty years of daily crossings,</span> retired last June.</p><button class="btn ghost ch-small" type="button" data-reveal>Lift it out</button><div class="ch-hide">\"The old ferry retired last June.\" Removable. The comma right before \"retired\" is correct because it <b>closes the pair</b> that opened after \"ferry\". Drop it and the side note never ends.</div>` },
+          { name: "Dash pair", html: `<p class="ch-tapbox">The festival<span class="ch-hl">—now in its fortieth year—</span>drew record crowds.</p><button class="btn ghost ch-small" type="button" data-reveal>Lift it out</button><div class="ch-hide">\"The festival drew record crowds.\" Removable. It opened with a dash, so it must close with a dash, not a comma.</div>` }
         ] } ]
     },
     {
@@ -158,21 +165,21 @@ module.exports = {
       short: "Long sentences, look-alike choices, and transition words that pretend to join sentences.",
       body: `<p><b>Long sentences.</b> The SAT stretches each side with extra phrases so you lose track of whether it's complete. Shrink each side to its subject and verb before you decide.</p>
 <p><b>Choices that differ by one mark.</b> When the four choices are the same word with different punctuation, the question is purely about boundaries. Run the cover-the-blank test, decide \"complete / incomplete\" for each side, and the right mark follows.</p>
-<p><b>Twin answers.</b> If two choices would both be correct for the same reason (a period and a semicolon between two complete sentences, say), the test can't have two answers, so the right one is the choice that's different.</p>
+<p><b>Twin answers.</b> If two choices would both be correct for the same reason (a period and a semicolon between two complete sentences, say), the test can't have two answers. Cross out both twins and decide between the other two choices.</p>
 <p><b>Timing.</b> These are quick questions. With practice, aim for 20 to 40 seconds each and bank the time for reading questions.</p>
-<p><b>Five traps that catch ear-punctuators.</b></p><ul>
-<li><b>The <i>however</i> splice.</b> <i>However</i>, <i>therefore</i> and <i>moreover</i> aren't joining words. Between two complete sentences they need a semicolon or period before them: <i>…promoted; however, he…</i>.</li>
-<li><b>The early colon.</b> A list doesn't automatically earn a colon. <i>The crew included: a pilot…</i> is wrong because "The crew included" isn't complete.</li>
-<li><b>Period and semicolon twins.</b> If two choices differ only by a period versus a semicolon, they do the same job, so neither is the answer, and the blank probably doesn't sit between two complete sentences.</li>
-<li><b>The lonely comma.</b> One comma between a long subject and its verb is always wrong.</li>
-<li><b>The false stop.</b> A semicolon before <i>which…</i>, <i>allowing…</i> or a prepositional phrase is wrong: the right side isn't complete.</li></ul>`,
+<p><b>Five traps to watch for.</b></p><ul>
+<li><b>A semicolon before a tail.</b> A semicolon before <i>which…</i>, <i>allowing…</i> or a prepositional phrase is wrong, because the right side isn't complete: <i>The trail ends at a waterfall<b>;</b> which freezes solid in January.</i> Use a comma.</li>
+<li><b>A lone comma before the verb.</b> <i>The bakery on the corner of Fifth and Main<b>,</b> sells out by noon</i> is wrong: nothing opened a pair for that comma to close. A comma before the verb is fine only when it closes a pair, as in <i>The bakery, which opened in 1990, sells out by noon.</i></li>
+<li><b>A comma before <i>however</i>.</b> <i>The museum raised ticket prices, however, attendance kept climbing</i> is a splice: both sides are complete, and <i>however</i> can't join them. Write <i>…ticket prices; however, attendance kept climbing.</i></li>
+<li><b>A colon after a verb.</b> A list doesn't automatically earn a colon. <i>The festival menu offered: tacos, dumplings and soup</i> is wrong because \"The festival menu offered\" isn't complete.</li>
+<li><b>Period and semicolon twins.</b> If two choices differ only by a period versus a semicolon, they do the same job, so neither is the answer, and the blank probably doesn't sit between two complete sentences.</li></ul>`,
       worked: { title: "Worked example: four look-alike choices",
         stem: "Kiri Tane grew up on a sheep farm far from the ocean ______ she studies how sea ice forms near Antarctica. (Choices: ocean, now / ocean now / ocean. Now, / ocean now,)",
         steps: [
           ["Left side.", "\"Kiri Tane grew up on a sheep farm far from the ocean\" is complete."],
           ["Right side.", "\"now she studies how sea ice forms near Antarctica\" is complete too."],
           ["Rule.", "Two complete sentences need a period, semicolon or comma + joiner."],
-          ["Check the choices.", "\"ocean, now\" is a splice; \"ocean now\" and \"ocean now,\" are run-ons, because nothing separates the two sentences. \"ocean. Now,\" is correct. (\"ocean, and now,\" would also work, which is why it isn't a choice.)"]] }
+          ["Check the choices.", "\"ocean, now\" and \"ocean now,\" are comma splices: a comma alone sits between the two sentences. \"ocean now\" is a run-on, with nothing between them. \"ocean. Now,\" is correct."]] }
     }
   ],
   check: [
@@ -180,16 +187,18 @@ module.exports = {
       why: ["A comma plus but correctly joins two complete sentences.", "No comma belongs after but here.", "With nothing between them, the two sentences run together.", "A comma alone between two sentences is a comma splice."] },
     { lvl: "Easy", passage: "<p>After months of training, the relay team had just one ______ to finish the race in under four minutes.</p>", stem: SE, choices: ["goal:", "goal;", "goal, which", "goal, and"], answer: 0,
       why: ["A complete sentence comes before the colon, and what follows explains the goal.", "A semicolon needs a complete sentence after it.", "\"Which to finish the race\" has no verb, so the clause doesn't work.", "\"And to finish\" doesn't connect to the sentence."] },
+    { lvl: "Easy", passage: "<p>Volunteers spent three weekends repairing the old stone ______ which had been closed to visitors since a storm damaged its roof.</p>", stem: SE, choices: ["chapel,", "chapel;", "chapel.", "chapel:"], answer: 0,
+      why: ["A comma attaches the which clause as extra information about the chapel.", "A semicolon would leave the which clause standing alone as a fragment.", "A period would also leave the which clause as a fragment.", "A colon must be followed by an explanation or list, and a which clause can't stand alone after it."] },
     { lvl: "Medium", passage: "<p>The museum's oldest artifact—a bone flute carved roughly 40,000 years ______ was found in a cave in southern Germany.</p>", stem: SE, choices: ["ago—", "ago,", "ago", "ago;"], answer: 0,
       why: ["The extra information opened with a dash, so it must close with one.", "A comma can't close information that opened with a dash.", "Without a closing mark, the extra information never ends.", "A semicolon can't close extra information."] },
     { lvl: "Medium", passage: "<p>Most spiders catch their food by spinning sticky webs and waiting for insects to fly ______ wolf spiders chase down their prey on the ground, relying on speed and sharp eyesight.</p>", stem: SE, choices: ["in; however,", "in, however,", "in however", "in, however"], answer: 0,
       why: ["Two complete sentences, with however as a transition: semicolon before, comma after.", "Commas alone can't join two sentences, even with however.", "With no punctuation, the sentences run together.", "This is still a comma splice, and however needs a comma after it."] },
-    { lvl: "Hard", passage: "<p>For her study of the Ardel River, ecologist Mina Okafor ______ the water temperature, the speed of the current and the number of fish per kilometer at forty sites.</p>", stem: SE, choices: ["recorded", "recorded:", "recorded—", "recorded;"], answer: 0,
+    { lvl: "Medium", passage: "<p>For her study of the Ardel River, ecologist Mina Okafor ______ the water temperature, the speed of the current and the number of fish per kilometer at forty sites.</p>", stem: SE, choices: ["recorded", "recorded:", "recorded—", "recorded;"], answer: 0,
       why: ["The verb needs its objects right after it, with no punctuation.", "A colon can't come between a verb and its objects.", "A dash would cut the verb off from its objects.", "The words before the semicolon aren't a complete sentence."] },
-    { lvl: "Easy", passage: "<p>Volunteers spent three weekends repairing the old stone ______ which had been closed to visitors since a storm damaged its roof.</p>", stem: SE, choices: ["chapel,", "chapel;", "chapel.", "chapel:"], answer: 0,
-      why: ["A comma attaches the which clause as extra information about the chapel.", "A semicolon would leave the which clause standing alone as a fragment.", "A period would also leave the which clause as a fragment.", "A colon must be followed by an explanation or list, and a which clause can't stand alone after it."] },
-    { lvl: "Medium", passage: "<p>Before the bridge opened to traffic, engineers parked twenty loaded gravel trucks across its ______ the deck sagged less than two centimeters under the weight.</p>", stem: SE, choices: ["center span; remarkably,", "center span, remarkably,", "center span remarkably", "center span, remarkably"], answer: 0,
-      why: ["Two complete sentences: a semicolon before remarkably and a comma after it.", "Commas alone can't join two complete sentences.", "With no punctuation, the two sentences run together.", "A comma alone is a splice, and remarkably needs a comma after it."] },
+    { lvl: "Medium", passage: "<p>The new express bus cut the trip downtown from forty minutes to ______ ridership on the route doubled within a year.</p>", stem: "Which choice completes the text so that it is logical and conforms to the conventions of Standard English?", choices: ["fifteen, so", "fifteen, yet", "fifteen so", "fifteen, so,"], answer: 0,
+      why: ["A comma plus so joins two complete sentences, and so fits: the doubling is a result of the faster trip.", "Yet signals a contrast, but more riders after a faster trip is what you'd expect, not a surprise.", "Without a comma before so, the two sentences run together.", "No comma belongs after so; it splits the joining word from the sentence it introduces."] },
+    { lvl: "Hard", passage: "<p>The lighthouse on Carrow Point, which keepers tended by hand until ______ fully automated in 1987 and now runs on solar power.</p>", stem: SE, choices: ["1961, was", "1961 was", "1961; was", "1961—was"], answer: 0,
+      why: ["The comma closes the pair that opened after \"Point\"; lift out the which clause and \"The lighthouse on Carrow Point was fully automated\" remains.", "Without a closing comma, the which clause never ends, and \"1961 was\" reads as if the year were automated.", "A semicolon needs a complete sentence on each side, and the left side has no main verb.", "A side note that opens with a comma must close with a comma, not a dash."] },
     { lvl: "Hard", passage: "<p>The team of engineers that designed the city's new tidal flood ______ will present its findings at a public meeting next month.</p>", stem: SE, choices: ["barriers", "barriers,", "barriers;", "barriers—"], answer: 0,
       why: ["The subject (team … barriers) runs straight into its verb (will present), so no punctuation belongs here.", "A single comma can't separate a subject from its verb.", "A semicolon needs a complete sentence on each side, and the left side has no main verb.", "A single dash would cut the subject off from its verb."] }
   ],

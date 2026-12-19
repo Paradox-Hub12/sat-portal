@@ -36,16 +36,14 @@ module.exports = {
       body: `<p>It's easy to think these questions reward a big vocabulary. They help, but they're not the main skill. Every text is written so that a careful reader could fill the blank with a simple word of their own, without knowing any of the choices. The choices then test whether you can match that meaning.</p>
 <p>Take: <i>The guide's directions were so ______ that every hiker reached the lake without a single wrong turn.</i> You don't need the choices to know the word means something like \"clear\". The result (no wrong turns) proves it. Now any choice meaning clear, like <i>precise</i> or <i>explicit</i>, works, and choices like <i>lengthy</i>, <i>friendly</i> or <i>vague</i> don't.</p>
 <p>That's the whole method: <b>find the clue, predict a plain word, then match.</b> When you know what you're looking for, even an unfamiliar choice can be judged by whether it could possibly mean your word.</p>
-<p><b>How the four choices are built.</b> The question always asks for the <i>most logical and precise</i> word. Those two words are the whole test. The writers follow two rules when they build the choices:</p>
-<ul><li><b>Every choice fits the grammar.</b> If the blank needs a verb, all four are verbs of the same form. Grammar never removes a choice here.</li>
-<li><b>No two choices are true synonyms in that sentence.</b> If two choices seem to mean the same thing, you've missed a clue: a contrast, or a difference in strength or tone.</li></ul>
-<p>So never ask "Which word sounds most academic?" Ask two sharper questions: <b>Does it point the right way?</b> and <b>Is it exactly as strong, and in the same voice, as the text?</b></p>`,
-      labs: [ { type: "views", title: "Three lenses on one set of choices",
-        intro: "The text: New tree-ring data ______ the old claim that the drought lasted only two years. Look at the same four verbs through each lens.",
+<p><b>Two checks hiding in the question.</b> The question wants the word that is <i>most logical and precise</i>. Split that into two separate checks. <i>Logical</i>: does the word agree with what the clue says? <i>Precise</i>: does it say exactly that much, no more and no less, in the kind of language this author uses? Grammar won't help you narrow things down, because every choice is the same part of speech and slots in cleanly. And when two choices look interchangeable, go back to the text: a small word such as <i>only</i>, <i>partly</i> or <i>yet</i> is usually what separates them.</p>
+<p>A habit that keeps you honest: before you commit, finish the sentence <i>"The author means ___, so the word has to be ___."</i> If you can't fill in the first blank from the text, you haven't found the clue yet.</p>`,
+      labs: [ { type: "views", title: "Three filters, one set of choices",
+        intro: "The text: A small study found that a new bandage helped cuts heal faster. A second trial, with 600 patients, found the same faster healing, which ______ the first study's results. Run the four choices through each filter in turn.",
         views: [
-          { name: "1. Grammar", html: `<p>New tree-ring data <span class="ch-blank">______</span> the old claim that the drought lasted only two years.</p><ul><li><b>support</b>: verb, takes an object</li><li><b>invent</b>: verb, takes an object</li><li><b>weaken</b>: verb, takes an object</li><li><b>belittle</b>: verb, takes an object</li></ul><p>All four fit the slot perfectly. Grammar leaves a four-way tie, so it can't be the skill being tested.</p>` },
-          { name: "2. Direction", html: `<p>Does the new data agree with the old claim or work against it? The text calls it the <i>old</i> claim and brings <i>new</i> data: that sets up a challenge.</p><ul><li><b>support</b>: points the wrong way (agrees)</li><li><b>invent</b>: about making things up, not about evidence</li><li><b>weaken</b>: works against the claim ✓</li><li><b>belittle</b>: works against, but see lens 3</li></ul>` },
-          { name: "3. Precision", html: `<p>Two choices point against the claim. Which is exact?</p><ul><li><b>weaken</b>: evidence makes a claim less believable. That's what data does. ✓</li><li><b>belittle</b>: to talk about something as if it doesn't matter. That's a person's attitude, not what evidence does.</li></ul><p>Right direction is not enough. The winning word also has the right <b>job</b> and the right <b>strength</b>.</p>` }
+          { name: "1. Does it fit?", html: `<p>A second trial, with 600 patients, found the same faster healing, which <span class="ch-blank">______</span> the first study's results.</p><ul><li><b>bolstered</b>: past-tense verb, takes an object</li><li><b>overturned</b>: past-tense verb, takes an object</li><li><b>guaranteed</b>: past-tense verb, takes an object</li><li><b>publicized</b>: past-tense verb, takes an object</li></ul><p>Every choice reads smoothly. This filter removes nothing, which is normal: the question is about meaning.</p>` },
+          { name: "2. Does it agree with the clue?", html: `<p>The clue is <i>found the same faster healing</i>. The second trial agrees with the first, so the word must mean something like \"backed up\".</p><ul><li><b>overturned</b>: says the trial disproved the first study. Wrong way.</li><li><b>publicized</b>: about spreading news, not about what evidence does. Wrong job.</li><li><b>bolstered</b>: backs it up ✓</li><li><b>guaranteed</b>: backs it up, but see filter 3</li></ul>` },
+          { name: "3. Is it the right amount?", html: `<p>Two choices agree with the first study. Which says exactly as much as the text?</p><ul><li><b>bolstered</b>: made the results stronger and more believable. One more trial does that. ✓</li><li><b>guaranteed</b>: means made certain beyond doubt. Two studies can't do that, so the word overstates the evidence.</li></ul><p>Agreeing with the clue gets a choice into the final two. Saying exactly the right amount wins.</p>` }
         ] } ]
     },
     {
@@ -91,48 +89,46 @@ module.exports = {
       labs: [ { type: "choices", title: "Cover the choices: three cases",
         intro: "Predict a plain word first. The choices appear after you pick a prediction.",
         sets: [
-          { name: "Contrast", stem: `<p>Gardeners long believed that the mountain violet grew best on its own, far from other plants. Yet careful plots showed that the violet wilted within weeks unless a particular moss grew beside it, suggesting the two plants are far more <span class="ch-blank">______</span> than once thought.</p>`,
-            gate: { q: "Which plain word fits the blank?", opts: [["\"dependent on each other\"", true, "The \"Yet\" flips the old belief (grows alone). The violet dies without the moss, so the plants rely on each other."], ["\"independent\"", false, "That's the old belief. \"Yet\" signals that the new evidence goes the other way."], ["\"beautiful\"", false, "Nothing in the text is about looks. The clue is about survival."]] },
-            choices: [["interconnected", true, "Matches \"dependent on each other\" exactly."], ["competitive", false, "Competition means they fight for resources. The text says one needs the other."], ["self-sufficient", false, "The opposite: that's the old belief the text overturns."], ["widespread", false, "About how common the plants are, which the text never discusses."]] },
+          { name: "Contrast", stem: `<p>To first-time visitors, the city's old night market looks like a jumble of stalls. A year-long study of the market told a different story: each vendor returned to the same spot every night, opened at the same hour, and followed unwritten rules about who could sell what. Beneath its busy surface, the market is highly <span class="ch-blank">______</span>.</p>`,
+            gate: { q: "Which plain word fits the blank?", opts: [["\"organized\"", true, "\"Beneath its busy surface\" sets up a contrast with the jumbled look, and the study's details (same spot, same hour, rules) all describe order."], ["\"messy\"", false, "That's how the market looks to visitors. The study, and \"Beneath its busy surface\", point the other way."], ["\"profitable\"", false, "Nothing in the text is about money. The details are about routine and rules."]] },
+            choices: [["structured", true, "Matches \"organized\": fixed places, fixed hours, shared rules."], ["crowded", false, "True of a busy market, and it echoes the topic, but the clue is about order, not numbers of people."], ["chaotic", false, "The opposite: that's the first impression the study corrects."], ["lucrative", false, "About earning money, which the text never mentions."]] },
           { name: "Colon", stem: `<p>When the theater swapped its old seats for new ones, the effect on the sound was <span class="ch-blank">______</span>: even the sound engineers could not hear any difference in blind tests.</p>`,
             gate: { q: "Which plain word fits the blank?", opts: [["\"tiny\" or \"barely noticeable\"", true, "The colon explains the blank: experts couldn't hear a change, so the effect was tiny."], ["\"huge\"", false, "If the effect were huge, experts would hear it easily."], ["\"expensive\"", false, "Cost isn't mentioned. The colon is about hearing."]] },
             choices: [["negligible", true, "So small it can be ignored: exactly \"barely noticeable\"."], ["profound", false, "Means deep or large, the opposite of the clue."], ["deliberate", false, "About intention, not size."], ["temporary", false, "About time. The text says nobody could hear any change at all."]] },
-          { name: "Older voice", stem: `<p>From a novel written in 1910: She crossed the crowded ballroom not with the nervous hurry of the younger guests but with a quiet, unhurried <span class="ch-blank">______</span> that seemed to calm the whole room.</p>`,
-            gate: { q: "Which plain word fits the blank?", opts: [["\"calmness\"", true, "\"Not with nervous hurry but with quiet, unhurried ___\": the contrast points to calm."], ["\"speed\"", false, "Speed matches the nervous hurry she is contrasted with."], ["\"tiredness\"", false, "Close, but tiredness wouldn't \"calm the whole room\". The text praises her."]] },
-            choices: [["composure", true, "Calm self-control, in a formal voice that suits a 1910 novel."], ["coolness", false, "Can mean calm, but it also suggests distance or unfriendliness, which the text never describes. \"Composure\" is the exact fit."], ["haste", false, "Means hurry: the opposite of the clue."], ["weariness", false, "Means tiredness. Calm strength, not fatigue, is what steadies a room."]] }
+          { name: "Older voice", stem: `<p>From a letter written in 1884: The new physician is a man of few words; yet his <span class="ch-blank">______</span> manner at every sickbed, where he will sit an hour to see a fever turn, has won him the trust of the whole village.</p>`,
+            gate: { q: "Which plain word fits the blank?", opts: [["\"caring and attentive\"", true, "\"Yet\" turns away from \"few words\", and sitting an hour at a sickbed shows close, patient care."], ["\"short and curt\"", false, "That matches \"few words\", but \"yet\" tells you the blank goes the other way."], ["\"wealthy\"", false, "Money never comes up. The clue is how he treats the sick."]] },
+            choices: [["solicitous", true, "Anxiously attentive to someone's needs: the caring, watchful manner the letter describes, in the formal voice of the time."], ["brusque", false, "Means abrupt and curt. It fits \"few words\" but ignores the turn signalled by \"yet\"."], ["garrulous", false, "Means very talkative, which contradicts \"a man of few words\"."], ["prosperous", false, "Means wealthy. Nothing in the letter is about money, and wealth wouldn't explain the village's trust."]] }
         ] } ]
     },
     {
       id: "roots", title: "Decode an unknown word from its parts",
       short: "Many hard SAT words are built from Latin or Greek pieces. The first part often tells you the direction, which is enough to keep or cut a choice.",
       body: `<p>You won't know every word on the test. You don't need to. Most long words split into three parts:</p>
-<ul><li><b>Prefix</b> (the start) often sets the direction: <i>anti-</i> against, <i>pre-</i> before, <i>circum-</i> around, <i>sub-</i> under.</li>
-<li><b>Root</b> (the middle) carries the core idea: <i>chron</i> time, <i>vis</i> see, <i>port</i> carry.</li>
-<li><b>Suffix</b> (the end) tells you what kind of word it is: <i>-able</i> able to be, <i>-less</i> without, <i>-ous</i> full of.</li></ul>
-<p>Use parts together with your prediction, not instead of it. If you predicted "spoke against the earlier claim", <i>contra-</i> (against) + <i>dict</i> (say) in <i>contradict</i> confirms it, while <i>corroborate</i> (<i>co-</i>, together) points the other way.</p>
+<ul><li><b>Prefix</b> (the start) often sets the direction: <i>re-</i> back or again, <i>trans-</i> across, <i>inter-</i> between, <i>mis-</i> wrongly.</li>
+<li><b>Root</b> (the middle) carries the core idea: <i>cred</i> believe, <i>loqu</i> speak, <i>tract</i> pull.</li>
+<li><b>Suffix</b> (the end) tells you what kind of word it is: <i>-ive</i> tending to, <i>-ity</i> the state of, <i>-ous</i> full of.</li></ul>
+<p>Use parts together with your prediction, not instead of it. Say you predicted \"refused to believe the report\". <i>Incredulous</i> (<i>in-</i>, not + <i>cred</i>, believe) fits. <i>Credulous</i>, which drops the <i>in-</i>, means the reverse: too quick to believe.</p>
 <div class="ch-wrap"><table class="ch-data"><thead><tr><th scope="col">Part</th><th scope="col">Meaning</th><th scope="col">In words like</th></tr></thead><tbody>
-<tr><th scope="row">anti-, contra-</th><td>against</td><td style="text-align:left">antidote, contradict, contrary</td></tr>
-<tr><th scope="row">pre-, ante-</th><td>before</td><td style="text-align:left">precede, predict, antecedent</td></tr>
-<tr><th scope="row">post-</th><td>after</td><td style="text-align:left">postpone, posthumous</td></tr>
-<tr><th scope="row">sub-</th><td>under</td><td style="text-align:left">submerge, subordinate, subtle</td></tr>
-<tr><th scope="row">circum-</th><td>around</td><td style="text-align:left">circumvent, circumspect</td></tr>
-<tr><th scope="row">ambi-</th><td>both</td><td style="text-align:left">ambivalent, ambiguous</td></tr>
-<tr><th scope="row">mal-</th><td>bad</td><td style="text-align:left">malfunction, malicious</td></tr>
-<tr><th scope="row">bene-</th><td>good</td><td style="text-align:left">benefit, benevolent, benign</td></tr>
-<tr><th scope="row">in-, im-, un-</th><td>not</td><td style="text-align:left">immutable, impervious, unfounded</td></tr>
-<tr><th scope="row">co-, com-, con-</th><td>together</td><td style="text-align:left">cooperate, corroborate, convene</td></tr>
-<tr><th scope="row">chron</th><td>time</td><td style="text-align:left">chronic, chronology, anachronism</td></tr>
-<tr><th scope="row">dict</th><td>say</td><td style="text-align:left">dictate, verdict, contradict</td></tr>
-<tr><th scope="row">vis, spec</th><td>see, look</td><td style="text-align:left">visible, inspect, spectator</td></tr>
-<tr><th scope="row">port</th><td>carry</td><td style="text-align:left">transport, portable, import</td></tr>
-<tr><th scope="row">mit, miss</th><td>send</td><td style="text-align:left">transmit, dismiss, intermittent</td></tr>
-<tr><th scope="row">gen</th><td>birth, kind</td><td style="text-align:left">generate, genesis, homogeneous</td></tr>
-<tr><th scope="row">dem</th><td>people</td><td style="text-align:left">democracy, epidemic, demographic</td></tr>
-<tr><th scope="row">terr, geo</th><td>earth, land</td><td style="text-align:left">terrain, territory, geology</td></tr>
-<tr><th scope="row">phon</th><td>sound</td><td style="text-align:left">symphony, phonetic</td></tr>
-<tr><th scope="row">mut</th><td>change</td><td style="text-align:left">mutation, immutable</td></tr>
-<tr><th scope="row">-able, -ible</th><td>able to be</td><td style="text-align:left">plausible, tenable, feasible</td></tr>
-<tr><th scope="row">-less</th><td>without</td><td style="text-align:left">relentless, baseless</td></tr>
+<tr><th scope="row">anti-, contra-</th><td>against</td><td style="text-align:left">antibody, contrast, contravene</td></tr>
+<tr><th scope="row">pre-, ante-</th><td>before</td><td style="text-align:left">preview, premature, anteroom</td></tr>
+<tr><th scope="row">post-</th><td>after</td><td style="text-align:left">postwar, postscript</td></tr>
+<tr><th scope="row">re-, retro-</th><td>back, again</td><td style="text-align:left">revoke, reiterate, retrospect</td></tr>
+<tr><th scope="row">trans-</th><td>across</td><td style="text-align:left">transparent, transient</td></tr>
+<tr><th scope="row">inter-</th><td>between</td><td style="text-align:left">interrupt, intervene</td></tr>
+<tr><th scope="row">mal-</th><td>bad</td><td style="text-align:left">malnourished, malady</td></tr>
+<tr><th scope="row">bene-</th><td>good</td><td style="text-align:left">benefactor, benediction</td></tr>
+<tr><th scope="row">in-, im-, un-</th><td>not</td><td style="text-align:left">inept, impartial, unfounded</td></tr>
+<tr><th scope="row">co-, com-, con-</th><td>together</td><td style="text-align:left">collaborate, compile, consensus</td></tr>
+<tr><th scope="row">cred</th><td>believe</td><td style="text-align:left">credible, credentials, incredulous</td></tr>
+<tr><th scope="row">loqu</th><td>speak</td><td style="text-align:left">eloquent, loquacious</td></tr>
+<tr><th scope="row">vis, spec</th><td>see, look</td><td style="text-align:left">visible, spectator, retrospect</td></tr>
+<tr><th scope="row">port</th><td>carry</td><td style="text-align:left">portable, export</td></tr>
+<tr><th scope="row">tract</th><td>pull, draw</td><td style="text-align:left">tractor, retract, distract</td></tr>
+<tr><th scope="row">path</th><td>feeling</td><td style="text-align:left">sympathy, apathy</td></tr>
+<tr><th scope="row">ver</th><td>true</td><td style="text-align:left">verify, verdict</td></tr>
+<tr><th scope="row">mut</th><td>change</td><td style="text-align:left">mutation, mutable</td></tr>
+<tr><th scope="row">-able, -ible</th><td>able to be</td><td style="text-align:left">credible, feasible, durable</td></tr>
+<tr><th scope="row">-less</th><td>without</td><td style="text-align:left">fearless, tireless, baseless</td></tr>
 <tr><th scope="row">-ous</th><td>full of</td><td style="text-align:left">perilous, meticulous</td></tr>
 <tr><th scope="row">-ify, -ize</th><td>to make</td><td style="text-align:left">clarify, solidify, minimize</td></tr>
 </tbody></table></div>
@@ -140,12 +136,12 @@ module.exports = {
       lab: { type: "views", title: "Word splitter",
         intro: "Pick a word to see its parts, and how the parts would help on a real question.",
         views: [
-          { name: "contradict", html: `<p class="ch-read"><span class="k1">contra- · against</span><span class="k2">dict · say</span></p><p>To <b>contradict</b> is to say the opposite. If your prediction was "argued against", this word fits; <i>corroborate</i> (<i>co-</i>, together) does not.</p>` },
-          { name: "circumspect", html: `<p class="ch-read"><span class="k1">circum- · around</span><span class="k2">spect · look</span></p><p>Someone who <b>looks around</b> before acting is careful. It fits predictions like "cautious" or "slow to commit".</p>` },
-          { name: "benevolent", html: `<p class="ch-read"><span class="k1">bene- · good</span><span class="k2">vol · wish</span><span class="k3">-ent · being</span></p><p><b>Wishing good</b>: kind and generous. Its opposite twin is <i>malevolent</i>, with <i>mal-</i> (bad).</p>` },
-          { name: "anachronism", html: `<p class="ch-read"><span class="k1">ana- · against</span><span class="k2">chron · time</span><span class="k3">-ism · thing</span></p><p>Something <b>out of its time</b>, like a wristwatch in a film about ancient Rome.</p>` },
-          { name: "impervious", html: `<p class="ch-read"><span class="k1">im- · not</span><span class="k2">per · through</span><span class="k3">via · way</span></p><p><b>No way through</b>: not affected by something. A raincoat is impervious to water; a confident speaker may be impervious to criticism.</p>` },
-          { name: "intermittent", html: `<p class="ch-read"><span class="k1">inter- · between</span><span class="k2">mitt · send</span><span class="k3">-ent · being</span></p><p>Sent with gaps between: <b>stopping and starting</b>. Intermittent rain comes and goes.</p>` }
+          { name: "incredulous", html: `<p class="ch-read"><span class="k1">in- · not</span><span class="k2">cred · believe</span><span class="k3">-ulous · inclined to</span></p><p><b>Not inclined to believe</b>: openly doubtful. It fits a prediction like \"couldn't believe it\"; <i>credulous</i>, without the <i>in-</i>, means the opposite.</p>` },
+          { name: "retrospect", html: `<p class="ch-read"><span class="k1">retro- · backward</span><span class="k2">spect · look</span></p><p><b>A look back</b>. \"In retrospect\" means thinking about events after they have happened, often with a new view of them.</p>` },
+          { name: "apathy", html: `<p class="ch-read"><span class="k1">a- · without</span><span class="k2">path · feeling</span><span class="k3">-y · state</span></p><p><b>Without feeling</b>: a lack of interest or concern. It fits a prediction like \"nobody cared\". Compare <i>sympathy</i>, feeling with someone.</p>` },
+          { name: "eloquent", html: `<p class="ch-read"><span class="k1">e- · out</span><span class="k2">loqu · speak</span><span class="k3">-ent · being</span></p><p><b>Speaking out well</b>: fluent and persuasive. Its cousin <i>loquacious</i> just means talkative, which is not always praise.</p>` },
+          { name: "benefactor", html: `<p class="ch-read"><span class="k1">bene- · good</span><span class="k2">fact · do, make</span><span class="k3">-or · one who</span></p><p><b>One who does good</b>: a person who gives money or help, such as the donor who pays for a new library.</p>` },
+          { name: "retract", html: `<p class="ch-read"><span class="k1">re- · back</span><span class="k2">tract · pull</span></p><p><b>To pull back</b>. A cat retracts its claws; a newspaper retracts a story it can no longer stand behind.</p>` }
         ] }
     },
     {
@@ -159,24 +155,24 @@ module.exports = {
 <li>To <i>entertain</i> a suggestion is to consider it.</li>
 <li>A <i>qualified</i> success is a limited one.</li></ul>
 <p>The method is the same: cover the word, predict a replacement from the context, then pick the choice that matches your replacement. Test your answer by reading it in place of the original word.</p>
-<p><b>The three traps in wrong choices.</b> Wrong answers aren't random. Most are one of these:</p>
-<ul><li><b>The borrowed word.</b> It echoes the passage's topic, so it feels familiar, but it doesn't fit the logic of the blank.</li>
-<li><b>The near miss.</b> Right direction, wrong strength or scope: <i>destroy</i> when the text only supports <i>weaken</i>, <i>always</i> when it says <i>often</i>.</li>
-<li><b>The wrong voice.</b> The meaning is roughly right, but the word is too casual, too dramatic, or too modern for the text.</li></ul>`,
+<p><b>What wrong choices usually look like.</b> Once you've crossed out the choices that point the wrong way, the ones left over tend to fail in one of three ways:</p>
+<ul><li><b>Wrong size.</b> The idea is right but the amount isn't: <i>destroy</i> where the text only supports <i>weaken</i>, <i>always</i> where it says <i>often</i>, <i>guarantee</i> where it says <i>suggest</i>.</li>
+<li><b>Wrong tone.</b> The meaning is close, but the word doesn't sound like the author: chatty in a science report, overheated in a calm one, or modern slang in an old letter.</li>
+<li><b>Topic echo.</b> The word belongs to the subject of the passage (glue is <i>sticky</i>, markets are <i>crowded</i>), so it feels at home, but it isn't what the blank's clue asks for.</li></ul>`,
       trap: { title: "Trap: the fancy word", html: `<p>A hard-sounding word is not more likely to be right. If a plain word matches your prediction, choose it. And never pick a word just because you don't know it; pick it only if you've ruled out the others.</p>` },
       labs: [ { type: "choices", title: "Trap X-ray",
-        intro: "Tap each choice to see which trap it is, or why it's right.",
+        intro: "Tap each choice to see how it fails, or why it's right.",
         sets: [
-          { name: "Text 1", stem: `<p>Biologists once assumed that fireflies flash mainly to attract mates. Recent filming showed that most flashes in one species happen when the insects are disturbed by a predator, findings that <span class="ch-blank">______</span> the idea that the light is used mainly for courtship.</p>`, choices: [
-            ["undermine", true, "New evidence makes the old \"mainly for courtship\" idea less believable, without proving it completely false. Right direction, right strength."],
-            ["confirm", false, "The borrowed-word trap: it sounds scientific and fits \"findings\", but it points the wrong way. The new evidence goes against the old idea."],
-            ["demolish", false, "The near miss: right direction, too strong. \"Most\" flashes, not all, so courtship may still play a part. The evidence weakens the idea; it doesn't wipe it out."],
-            ["diss", false, "The wrong voice: roughly \"criticize\", but slang in a science text. It's also about a person's attitude, not what evidence does."]] },
+          { name: "Text 1", stem: `<p>A materials lab tested a new glue on wood, metal and glass. The glue held firmly on wood, but on metal and glass it began to peel away within three days. In the lab's report, the glue's performance across the three surfaces was described as <span class="ch-blank">______</span>.</p>`, choices: [
+            ["uneven", true, "Good on one surface, poor on two: it varied. Right meaning, right size, and the calm voice of a lab report."],
+            ["disastrous", false, "Wrong size: it held firmly on wood, so calling the whole performance a disaster overstates the failure."],
+            ["sticky", false, "Topic echo: glue is sticky, so the word feels at home, but the clue is about how results varied across surfaces."],
+            ["all over the place", false, "Wrong tone: the idea (inconsistent) is close, but the phrase is far too casual for a lab report."]] },
           { name: "Text 2", stem: `<p>The coach's praise was <span class="ch-blank">______</span>: she said the team had played well in the first half, but she spent most of the meeting listing mistakes from the second.</p>`, choices: [
             ["qualified", true, "Praise with limits: well in one half, many mistakes in the other. A familiar word with a less familiar meaning."],
-            ["lavish", false, "The opposite: lavish praise is generous and complete."],
-            ["absent", false, "The near miss: too strong. She did praise the first half."],
-            ["super chill", false, "The wrong voice, and the wrong meaning: the passage describes measured, mixed praise."]] }
+            ["lavish", false, "Wrong way: lavish praise is generous and complete, with no list of mistakes."],
+            ["grudging", false, "Wrong shade: grudging praise is given unwillingly. The text shows limits on her praise, not reluctance to give it."],
+            ["so-so", false, "Wrong tone, and a slightly different idea: casual, and it rates the team's play as average rather than describing praise with limits."]] }
         ] } ]
     },
     {
@@ -186,12 +182,12 @@ module.exports = {
 <p><b>Same charge, wrong shade.</b> Hard questions often have three positive choices. Look for the exact idea: is the text about being careful, being generous, or being successful?</p>
 <p><b>Unknown words.</b> If you don't know a choice, don't panic. Decide whether each word you do know fits. If you can rule out all the words you know, the unknown one is probably right. Word parts help too: <i>bene-</i> means good, <i>mal-</i> means bad, <i>-less</i> means without.</p>
 <p><b>Timing.</b> Aim for about 45 seconds per question. These come first in each module, so a steady pace here protects your time later.</p>
-<p><b>Four habits for test day.</b></p><ul>
-<li>Hide the choices (the answer eliminator or your hand works) until you have a plain-word prediction.</li>
-<li>Mark the signal: a turn word (<i>yet</i>, <i>although</i>) flips the clue; a colon or dash repeats it.</li>
-<li>Stuck on a word? Split it into parts and check the direction.</li>
-<li>Before you confirm, name the trap in each wrong choice: borrowed word, near miss, or wrong voice.</li></ul>`,
-      more: `<p><b>Building vocabulary that pays off.</b> The words the SAT uses are not obscure; they're the kind you meet in serious newspapers and science articles: <i>undermine, corroborate, ambivalent, pragmatic, mitigate, scrutinize, tentative, meticulous</i>. Reading a few articles a week and noting words you can't define is the most reliable way to improve. Learn each word with an example sentence, not just a definition.</p>`
+<p><b>A test-day routine.</b></p><ul>
+<li>Read to the last word of the text first: the clue may come after the blank.</li>
+<li>Circle the signal in your head. A colon or dash repeats the idea; <i>yet</i>, <i>although</i> or <i>rather than</i> flips it.</li>
+<li>Only now look at the choices, with your plain word ready. Cut the ones going the wrong way.</li>
+<li>For the last two, ask which one is the right size and tone. An unknown word can be split into parts.</li></ul>`,
+      more: `<p><b>Building vocabulary that pays off.</b> The words the SAT uses are not obscure; they're the kind you meet in serious newspapers and science articles: <i>undermine, substantiate, wary, pragmatic, mitigate, scrutinize, tentative, meticulous</i>. Reading a few articles a week and noting words you can't define is the most reliable way to improve. Learn each word with an example sentence, not just a definition.</p>`
     }
   ],
   check: [
@@ -199,18 +195,22 @@ module.exports = {
       why: ["Doing more with less weight is efficient.", "Nothing describes decoration.", "Nothing suggests it won't last.", "Nothing mentions disagreement."] },
     { lvl: "Easy", passage: "<p>The documentary presents the arguments of both sides in the long dispute over the dam without ever taking a position of its own; throughout, its tone remains carefully ______.</p>", stem: WQ, choices: ["neutral", "hostile", "nostalgic", "urgent"], answer: 0,
       why: ["Taking no side is neutral.", "Hostile would take a side against something.", "Nothing looks back fondly on the past.", "Nothing suggests pressing alarm."] },
-    { lvl: "Easy", passage: "<p>Critics disagreed sharply about the historian's writing style, which some found dry. Nearly all of them agreed, however, that her central argument was sound: the court records she had gathered supported each of her claims.</p>", stem: "As used in the text, what does the word \"sound\" most nearly mean?", choices: ["valid", "noisy", "healthy", "deep"], answer: 0,
-      why: ["The evidence supports the claims, so the argument is valid.", "That's sound as in noise, which doesn't fit an argument.", "That's sound as in a sound body.", "That's sound as in a deep sleep."] },
-    { lvl: "Medium", passage: "<p>Early reviews of the play were ______, praising the cast's energetic performances while faulting the script's slow, repetitive second act.</p>", stem: WQ, choices: ["mixed", "glowing", "scathing", "brief"], answer: 0,
-      why: ["Praise plus criticism makes the reviews mixed.", "Glowing reviews wouldn't fault the script.", "Scathing reviews wouldn't praise the cast.", "Nothing describes the reviews' length."] },
-    { lvl: "Hard", passage: "<p>The panel's report was supposed to settle the question of whether the old mill should be torn down. Its conclusions, however, were so ______ that both the mill's defenders and its critics claimed the report supported their position.</p>", stem: WQ, choices: ["equivocal", "decisive", "belated", "meticulous"], answer: 0,
-      why: ["Both sides could read it their way, so it was unclear: equivocal.", "A decisive report would have settled the question.", "Lateness wouldn't let both sides claim it.", "Careful detail wouldn't make it support both sides."] },
     { lvl: "Easy", passage: "<p>Most of the town's residents welcomed the new park, but a few neighbors remained ______, worried that it would bring noise and traffic to their quiet street.</p>", stem: WQ, choices: ["skeptical", "grateful", "curious", "indifferent"], answer: 0,
       why: ["\"But\" and \"worried\" show doubt about the park.", "Grateful is the opposite of worried.", "Curious doesn't capture the worry.", "Indifferent means not caring, but these neighbors clearly care."] },
+    { lvl: "Medium", passage: "<p>Early reviews of the play were ______, praising the cast's energetic performances while faulting the script's slow, repetitive second act.</p>", stem: WQ, choices: ["mixed", "glowing", "scathing", "brief"], answer: 0,
+      why: ["Praise plus criticism makes the reviews mixed.", "Glowing reviews wouldn't fault the script.", "Scathing reviews wouldn't praise the cast.", "Nothing describes the reviews' length."] },
     { lvl: "Medium", passage: "<p>The biologist's early results were promising, but she was careful to call her conclusions ______ until other labs could repeat the experiment.</p>", stem: WQ, choices: ["tentative", "definitive", "irrelevant", "celebrated"], answer: 0,
       why: ["Waiting for other labs means the conclusions aren't final yet.", "Definitive is the opposite: final and certain.", "Nothing says the results don't matter.", "Being careful is the opposite of celebrating early."] },
-    { lvl: "Hard", passage: "<p>Critics who expected the director's new film to repeat the slow, quiet style of her earlier work were surprised. The film is ______, cutting rapidly between scenes and rarely pausing for more than a few seconds.</p>", stem: WQ, choices: ["frenetic", "contemplative", "derivative", "understated"], answer: 0,
-      why: ["Rapid cuts and no pauses describe a fast, frantic style.", "Contemplative means slow and thoughtful, the style critics expected.", "Derivative means copied; the text stresses that it's new for her.", "Understated means quiet and restrained, the opposite of rapid cutting."] }
+    { lvl: "Medium", passage: "<p>For ten years the town's population fell steadily. The opening of a new rail line to the city helped <u>arrest</u> that decline: the number of residents has held steady for the past three years.</p>", stem: "As used in the text, what does the word \"arrest\" most nearly mean?", choices: ["halt", "capture", "attract", "speed up"], answer: 0,
+      why: ["The decline stopped: the population has held steady.", "That's the police meaning, seizing a person, which doesn't fit a decline.", "That's arrest as in catching someone's attention, which doesn't fit a decline either.", "The population held steady, so the decline didn't speed up; it stopped."] },
+    { lvl: "Medium", passage: "<p>The panel's report was supposed to settle the question of whether the old mill should be torn down. Its conclusions, however, were so ______ that both the mill's defenders and its critics claimed the report supported their position.</p>", stem: WQ, choices: ["equivocal", "decisive", "belated", "meticulous"], answer: 0,
+      why: ["Both sides could read it their way, so it was unclear: equivocal.", "A decisive report would have settled the question.", "Lateness wouldn't let both sides claim it.", "Careful detail wouldn't make it support both sides."] },
+    { lvl: "Medium", passage: "<p>Critics who expected the director's new film to repeat the slow, quiet style of her earlier work were surprised. The film is ______, cutting rapidly between scenes and rarely pausing for more than a few seconds.</p>", stem: WQ, choices: ["frenetic", "contemplative", "derivative", "understated"], answer: 0,
+      why: ["Rapid cuts and no pauses describe a fast, frantic style.", "Contemplative means slow and thoughtful, the style critics expected.", "Derivative means copied; the text stresses that it's new for her.", "Understated means quiet and restrained, the opposite of rapid cutting."] },
+    { lvl: "Hard", passage: "<p>Explorer Ines Corrado's journals are full of vivid detail, but historians treat her account of the 1904 river crossing with caution. She wrote it twenty years after the event, and two members of her party remembered the crossing quite differently. Her version of that day is therefore ______.</p>", stem: WQ, choices: ["debatable", "fraudulent", "definitive", "colorful"], answer: 0,
+      why: ["A late account that other witnesses remember differently is open to question, and that is all the text claims.", "Too strong: nothing says she lied on purpose. Memories fade and differ.", "The opposite: conflicting accounts mean her version can't be the final word.", "True of her journals' style, but the clue (late writing, conflicting memories) is about reliability, not color."] },
+    { lvl: "Hard", passage: "<p>The following text is from an 1872 novel. A stranger has stopped to ask a boy the way to the mill.</p><p>The boy did not answer at once. He <u>regarded</u> the stranger with a grave and searching look, as though to discover whether so finely dressed a gentleman could have any honest business at a country mill.</p>", stem: "As used in the text, what does the word \"regarded\" most nearly mean?", choices: ["studied", "esteemed", "classified", "greeted"], answer: 0,
+      why: ["A grave, searching look meant to find something out about the man: the boy studied him.", "That's regard as in respect. The boy is suspicious of the stranger, not admiring him.", "That's \"regarded as\", meaning considered to be. Here there's no \"as\", only a long look.", "A greeting would be a hello, and the boy hasn't spoken at all."] }
   ],
   takeaway: "Find the clue (restatement, contrast, result, example or pairing), predict a plain word, check its charge, then pick the choice that matches most precisely. For \"most nearly means\" questions, the everyday meaning is often the trap."
 };

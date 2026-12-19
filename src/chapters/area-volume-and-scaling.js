@@ -27,7 +27,7 @@ module.exports = {
       short: "Area is how many unit squares cover a shape. Volume is how many unit cubes fill it.",
       body: `<p>Area measures how much flat surface a shape covers, counted in unit squares. A rectangle 5 units long and 3 units wide is covered by 3 rows of 5 squares, so its area is ${M("5 × 3 = 15")} square units. That picture explains every area formula: you are always multiplying <b>two lengths</b> that meet at a right angle.</p>
 <p>Volume measures how much space a solid fills, counted in unit cubes. A box 5 by 3 by 2 holds 2 layers of 15 cubes, so its volume is ${M("30")} cubic units. Every volume multiplies <b>three lengths</b>. Keep this \"two lengths versus three lengths\" idea in mind; it is the whole secret of the scaling section later.</p>
-<p>Geometry and trigonometry make up roughly 5 to 7 of the 44 Math questions. During each Math module you can open a <b>reference sheet</b> at any time with the area of a circle, rectangle and triangle, the Pythagorean theorem, the special right triangles, and the volumes of a box, cylinder, sphere, cone and pyramid. The trapezoid is <b>not</b> on it, and neither is surface area, so those two are worth knowing by heart.</p>`
+<p>Geometry and trigonometry make up roughly 5 to 7 of the 44 Math questions. During each Math module you can open a <b>reference sheet</b> at any time with the area of a circle, rectangle and triangle, the Pythagorean theorem, the special right triangles, and the volumes of a box, cylinder, sphere, cone and pyramid. The trapezoid and the parallelogram are <b>not</b> on it, and neither is surface area, so those are worth knowing by heart.</p>`
     },
     {
       id: "area", title: "Area formulas and the height trap",
@@ -37,19 +37,27 @@ module.exports = {
 <li><b>Parallelogram:</b> ${M("A = bh")}. Slice a triangle off one end and slide it to the other, and you get a rectangle with the same base and height.</li>
 <li><b>Triangle:</b> ${M("A = ½bh")}. Two copies of any triangle fit together into a parallelogram, so one triangle is half of it.</li>
 <li><b>Trapezoid:</b> ${M("A = ½h(b₁ + b₂)")}. Average the two parallel sides, then multiply by the height. Parallel sides 9 and 15 with height 4 give ${M("4 × 12 = 48")}.</li>
-<li><b>Circle:</b> ${M("A = πr²")}, and the distance around is ${M("C = 2πr")}.</li></ul>
+<li><b>Circle:</b> ${M("A = πr²")}, and the distance around is ${M("C = 2πr")}. A slice of a circle (a sector) is the same fraction of πr² as its angle is of 360°; the Circles chapter covers arcs and sectors in full.</li></ul>
 <p>In every one of these, the <b>height</b> is the straight-up distance from the base to the opposite side or vertex, at a right angle to the base. On the SAT it is often drawn as a dashed line with a small square marking the right angle. In an obtuse triangle the height can even fall outside the shape.</p>
 <figure class="ch-fig" style="margin:12px 0"><svg viewBox="0 0 320 180" width="320" style="max-width:100%;height:auto" role="img" aria-label="A parallelogram with base 9 and slanted side 5. A dashed vertical segment of length 4 shows the height."><g stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><polygon points="60,150 222,150 276,78 114,78"/><line x1="114" y1="78" x2="114" y2="150" stroke-dasharray="5 4" stroke-width="1.5"/><polyline points="114,140 124,140 124,150" stroke-width="1.3"/></g><g fill="currentColor" font-size="12" font-family="inherit"><text x="132" y="168">base 9</text><text x="94" y="120">4</text><text x="254" y="122">5</text><text x="120" y="116" font-size="11">height</text></g></svg><figcaption style="font-size:.85rem;opacity:.75">Area = base × height = 9 × 4 = 36. The slanted side, 5, is not the height.</figcaption></figure>`,
       trap: { title: "Trap: the slanted side is not the height", html: `<p>A parallelogram with base 9, slanted side 5 and height 4 has area ${M("9 × 4 = 36")}. <span class="ch-no">Wrong:</span> ${M("9 × 5 = 45")}. If a figure gives you a slanted side and no height, you usually have to find the height first, often with the Pythagorean theorem.</p>` },
       more: `<p><b>Finding a missing height.</b> An isosceles triangle has two sides of 17 and a base of 16. The height from the top vertex splits the base into two halves of 8, making two right triangles with hypotenuse 17. So ${M("h² + 8² = 17²")}, which gives ${M("h² = 225")} and ${M("h = 15")}, and the area is ${M("½ × 16 × 15 = 120")}. Expect the SAT to hide a right triangle like this inside many area questions.</p>`,
-      labs: [ { type: "explore", title: "The shear test",
+      labs: [ { type: "explore", title: "Slide the top corner",
         intro: "Slide the top corner sideways. The slanted sides change length, so the perimeter changes, but the area stays put as long as the base and the straight-up height don't change.",
-        params: [ { k: "b", label: "Base b", min: 3, max: 10, v: 7 }, { k: "h", label: "Height h", min: 2, max: 7, v: 3 }, { k: "s", label: "Slide the top", min: -4, max: 12, step: 0.5, v: 2.5 } ],
-        presets: [ ["Top centered", { s: 3.5 }], ["Right angle", { s: 0 }], ["Leaning out", { s: 9 }] ],
+        params: [ { k: "b", label: "Base b", min: 3, max: 10, v: 6 }, { k: "h", label: "Height h", min: 2, max: 7, v: 4 }, { k: "s", label: "Slide the top", min: -4, max: 12, step: 0.5, v: 1.5 } ],
+        presets: [ ["Top centered", { b: 6, s: 3 }], ["Right angle", { s: 0 }], ["Leaning out", { b: 6, s: 9 }] ],
         calc: "const s1=Math.hypot(s,h), s2=Math.hypot(b-s,h), P=b+s1+s2, Ar=b*h/2; const z=Math.min(240/(Math.max(b,s)-Math.min(0,s)+0.01),150/h); const x0=40-Math.min(0,s)*z; return {s1,s2,P,Ar,z,x0};",
         read: [ ["k1", "area = ½ · ${b} · ${h} = ${fmt(Ar)}"], ["k2", "perimeter ≈ ${fmt(P)}"] ],
-        note: "The slanted sides are ${fmt(s1)} and ${fmt(s2)}. Neither is the height. ${s<0||s>b?'The top corner is past the end of the base, so the height falls <b>outside</b> the triangle, and the area is still ½bh.':'The height is the dashed line, at a right angle to the base.'}",
-        svg: { w: 320, h: 210, alt: "Triangle with a fixed base and height and a sliding top corner", t: "${G([[x0,190],[x0+b*z,190],[x0+s*z,190-h*z]],'ch-tri')}${(s<0||s>b)?L(x0+Math.min(0,s)*z,190,x0+Math.max(b,s)*z,190,'ch-aux'):''}${L(x0+s*z,190,x0+s*z,190-h*z,'ch-hi2')}${R(x0+s*z,178,12,12,'ch-aux')}${T(x0+b*z/2,206,'b = '+b,'k0','middle')}${T(x0+s*z+6,190-h*z/2,'h = '+h,'k2','start')}" } } ]
+        note: "${s===0||s===b?'One side is vertical here, so that side <b>is</b> the height ('+h+'). The other side, '+fmt(s===0?s2:s1)+', is slanted.':'The slanted sides are '+fmt(s1)+' and '+fmt(s2)+'. Neither is the height. '+(s<0||s>b?'The top corner is past the end of the base, so the height falls <b>outside</b> the triangle, and the area is still ½bh.':'The height is the dashed line, at a right angle to the base.')}",
+        svg: { w: 320, h: 210, alt: "Triangle with a fixed base and height and a sliding top corner", t: "${G([[x0,190],[x0+b*z,190],[x0+s*z,190-h*z]],'ch-tri')}${(s<0||s>b)?L(x0+Math.min(0,s)*z,190,x0+Math.max(b,s)*z,190,'ch-aux'):''}${L(x0+s*z,190,x0+s*z,190-h*z,'ch-hi2')}${R(x0+s*z,178,12,12,'ch-aux')}${T(x0+b*z/2,206,'b = '+b,'k0','middle')}${T(x0+s*z+6,190-h*z/2,'h = '+h,'k2','start')}" } },
+        { type: "explore", title: "Trapezoid: average the parallel sides",
+        intro: "Change the two parallel sides and the height. The area equals a rectangle whose width is the average of the parallel sides.",
+        params: [ { k: "p", label: "Bottom side", min: 2, max: 12, v: 10 }, { k: "q", label: "Top side", min: 1, max: 12, v: 4 }, { k: "h", label: "Height", min: 1, max: 8, v: 5 } ],
+        presets: [ ["Equal sides (rectangle)", { p: 8, q: 8, h: 4 }], ["Top shrinks to 1", { p: 10, q: 1, h: 6 }], ["Wide and flat", { p: 12, q: 9, h: 2 }] ],
+        calc: "const m=(p+q)/2, Ar=m*h; const z=Math.min(260/Math.max(p,q),150/h); const cx=160, yb=180, yt=180-h*z; return {m,Ar,z,cx,yb,yt};",
+        read: [ ["k1", "average side = (${p} + ${q}) ÷ 2 = ${fmt(m)}"], ["k2", "area = ${fmt(m)} × ${h} = ${fmt(Ar)}"] ],
+        note: "${p===q?'With equal parallel sides the shape is a rectangle, and the formula gives '+p+' × '+h+', just like lw.':'The dashed rectangle is '+fmt(m)+' wide and '+h+' tall. It has exactly the same area as the trapezoid.'}",
+        svg: { w: 320, h: 200, alt: "Trapezoid with a dashed rectangle of the same area", t: "${G([[cx-p*z/2,yb],[cx+p*z/2,yb],[cx+q*z/2,yt],[cx-q*z/2,yt]],'ch-fillA')}${R(cx-m*z/2,yt,m*z,h*z,'ch-aux')}${T(cx,yb+16,'bottom '+p,'k0','middle')}${T(cx,yt-6,'top '+q,'k0','middle')}" } } ]
     },
     {
       id: "composite", title: "Odd shapes: add or subtract",
@@ -71,14 +79,14 @@ module.exports = {
             ["Circle area = π · 4² = 16π", "Use the radius, not the diameter."],
             ["Shaded corners: 64 − 16π", "That's about 13.7 square units."]] }
         ] },
-      worked: { title: "Worked example: a box with a roof",
-        stem: "A storage shed is a rectangular box 8 feet long, 6 feet wide and 9 feet tall, with a pyramid roof that has the same 8-by-6 base. The total height of the shed is 13 feet. What is the shed's volume?",
+      worked: { title: "Worked example: a block with a hole",
+        stem: "A concrete block is a box 20 cm long, 10 cm wide and 10 cm tall. A round hole with a diameter of 4 cm is drilled straight through it along its 20-cm length. To the nearest cubic centimeter, how much concrete is left?",
         steps: [
-          ["Split the solid.", "Box plus pyramid. Never push one formula over the whole thing."],
-          ["The box.", "8 × 6 × 9 = 432 cubic feet."],
-          ["The pyramid's height.", "13 − 9 = 4 feet. The total height includes the box."],
-          ["The pyramid.", "⅓ × (8 × 6) × 4 = ⅓ × 48 × 4 = 64 cubic feet."],
-          ["Add.", "432 + 64 = 496 cubic feet."]] }
+          ["Choose the move.", "The block is a box with a cylinder taken out: subtract."],
+          ["The whole box.", "20 × 10 × 10 = 2,000 cm³."],
+          ["The hole's radius.", "The diameter is 4, so r = 2. Halve before you square."],
+          ["The hole.", "A cylinder 20 cm long: π · 2² · 20 = 80π ≈ 251.3 cm³."],
+          ["Subtract.", "2,000 − 80π ≈ 1,748.7, so about 1,749 cm³."]] }
     },
     {
       id: "volume", title: "Volume and surface area",
@@ -86,7 +94,7 @@ module.exports = {
       body: `<p>One idea covers most solids: a <b>prism</b> or <b>cylinder</b> is a flat base stacked up to a height, so its volume is ${M("(base area) × h")}. A box is ${M("lwh")}, a cylinder is ${M("πr²h")}, and a triangular prism is ${M("½bh")} (the triangle) times its length.</p>
 <p>Solids that come to a point hold exactly one third as much as the matching prism: a cone is ${M("⅓πr²h")} and a pyramid is ${M("⅓ × (base area) × h")}. A sphere is ${M("⁴⁄₃πr³")}. These are all on the reference sheet.</p>
 <p><b>Surface area</b> is the total area of the outside, as if you unfolded the solid flat and added up the pieces. A box has three pairs of matching faces: ${M("2lw + 2lh + 2wh")}. A closed cylinder is two circles plus a rectangle that wraps around: ${M("2πr² + 2πrh")}.</p>
-<p><b>Three families cover every solid.</b> <i>Stacked</i> solids (boxes, prisms, cylinders) are a base pushed straight up: V = Bh. <i>Pointed</i> solids (pyramids, cones) hold a third as much: V = ⅓Bh. The <i>sphere</i> is its own case: ⁴⁄₃πr³.</p>
+<p><b>A quick sort.</b> Ask one question about the solid: does every slice parallel to the base look the same? If yes (box, prism, cylinder), V = Bh. If the slices shrink to a single tip (pyramid, cone), V = ⅓Bh. A ball has no base at all, so it gets its own formula, ⁴⁄₃πr³.</p>
 <div class="ch-wrap"><table class="ch-data"><thead><tr><th scope="col">Solid</th><th scope="col">Volume (on the sheet)</th><th scope="col">Surface area (not on the sheet)</th></tr></thead><tbody>
 <tr><th scope="row">Box</th><td>lwh</td><td>2(lw + lh + wh)</td></tr>
 <tr><th scope="row">Any prism</th><td>Bh</td><td>2B + (perimeter of base) × h</td></tr>
@@ -95,8 +103,9 @@ module.exports = {
 <tr><th scope="row">Pyramid</th><td>⅓Bh</td><td>base + the triangular faces</td></tr>
 <tr><th scope="row">Sphere</th><td>⁴⁄₃πr³</td><td>4πr²</td></tr>
 </tbody></table></div>
+<p><b>Example: a triangular prism.</b> Each end is a right triangle with legs 5 and 12, and the prism is 4 long. The third side of the triangle is ${M("√(25 + 144) = 13")}. Two ends: ${M("2 × ½ × 5 × 12 = 60")}. Three rectangles, one per side of the triangle: ${M("(5 + 12 + 13) × 4 = 120")}. Total surface area: ${M("180")}.</p>
 <p><b>Slant height vs height.</b> For volume, cones and pyramids use the straight-up height h. For surface area the sloping faces use the slant height ℓ, which is the hypotenuse of a right triangle with legs h and r (or h and half the base side).</p>`,
-      worked: { title: "Worked example: how high does the water rise?",
+      worked: { title: "Worked example: the rock's volume from the water rise",
         stem: "An aquarium has a rectangular base 40 cm long and 25 cm wide. A rock is dropped in and sinks completely under the water, and the water level rises by 0.6 cm. What is the volume of the rock?",
         steps: [
           ["Picture the change.", "The extra water height is a thin box with the aquarium's base and a height of 0.6 cm."],
@@ -107,7 +116,7 @@ module.exports = {
         intro: "Pick a solid and set its sizes. Surface area is the area of the flat net you'd get by unfolding it. The reference sheet gives volumes but no surface areas.",
         params: [ { k: "a", label: "Length, radius or base side", min: 1, max: 12, v: 5 }, { k: "w", label: "Width (box only)", min: 1, max: 10, v: 3 }, { k: "h", label: "Height", min: 1, max: 14, v: 4 } ],
         presets: [ ["Box", { m: 0, a: 5, w: 3, h: 4 }], ["Cylinder", { m: 1, a: 4, h: 6 }], ["Cone", { m: 2, a: 5, h: 12 }], ["Square pyramid", { m: 3, a: 6, h: 4 }], ["Sphere", { m: 4, a: 3 }] ], init: { m: 0 },
-        calc: "let V,SA,ve,se,net='',nm; const cx=160; if(m===0){nm='Box';V=a*w*h;SA=2*(a*w+a*h+w*h);ve='lwh = '+a+' · '+w+' · '+h;se='2(lw + lh + wh) = 2('+a*w+' + '+a*h+' + '+w*h+')'; const z=Math.min(300/(a+2*w),226/(2*w+2*h)); const X=cx-a*z/2; let y=4; net+=R(X,y,a*z,w*z,'ch-fillB'); y+=w*z; net+=R(X,y,a*z,h*z,'ch-fillA')+R(X-w*z,y,w*z,h*z,'ch-fillB')+R(X+a*z,y,w*z,h*z,'ch-fillB'); y+=h*z; net+=R(X,y,a*z,w*z,'ch-fillB'); y+=w*z; net+=R(X,y,a*z,h*z,'ch-fillA');} else if(m===1){nm='Cylinder';V=PI*a*a*h;SA=2*PI*a*a+2*PI*a*h;ve='πr²h = π · '+a*a+' · '+h+' = '+fmt(a*a*h)+'π';se='2πr² + 2πrh = '+fmt(2*a*a)+'π + '+fmt(2*a*h)+'π = '+fmt(2*a*a+2*a*h)+'π'; const z=Math.min(300/(2*PI*a),226/(h+4*a)); net+=O(cx,4+a*z,a*z,'ch-fillB')+R(cx-PI*a*z,4+2*a*z,2*PI*a*z,h*z,'ch-fillA')+O(cx,4+2*a*z+h*z+a*z,a*z,'ch-fillB');} else if(m===2){nm='Cone';const l=Math.hypot(a,h);V=PI*a*a*h/3;SA=PI*a*a+PI*a*l;ve='⅓πr²h = '+fmt(a*a*h/3)+'π';se='πr² + πrℓ, ℓ = √('+a*a+' + '+h*h+') = '+fmt(l)+', so '+fmt(a*a)+'π + '+fmt(a*l)+'π = '+fmt(a*a+a*l)+'π'; const ang=360*a/l; const z=Math.min(150/(ang>=180?l:l*sind(ang/2)+0.01),226/(l+2*a)); net+=S(cx,4,l*z,270-ang/2,270+ang/2,'ch-fillA')+O(cx,4+l*z+a*z,a*z,'ch-fillB');} else if(m===3){nm='Square pyramid';const sl=Math.hypot(h,a/2);V=a*a*h/3;SA=a*a+2*a*sl;ve='⅓Bh = ⅓ · '+a*a+' · '+h;se='base + 4 triangles = '+a*a+' + 4 · ½ · '+a+' · '+fmt(sl)+' (slant height √('+h*h+' + '+fmt(a*a/4)+') = '+fmt(sl)+')'; const z=220/(a+2*sl); const X=cx-a*z/2, Y=113-a*z/2; net+=R(X,Y,a*z,a*z,'ch-fillB')+G([[X,Y],[X+a*z,Y],[cx,Y-sl*z]],'ch-fillA')+G([[X,Y+a*z],[X+a*z,Y+a*z],[cx,Y+a*z+sl*z]],'ch-fillA')+G([[X,Y],[X,Y+a*z],[X-sl*z,113]],'ch-fillA')+G([[X+a*z,Y],[X+a*z,Y+a*z],[X+a*z+sl*z,113]],'ch-fillA');} else {nm='Sphere';V=4*PI*a*a*a/3;SA=4*PI*a*a;ve='⁴⁄₃πr³ = '+fmt(4*a*a*a/3)+'π';se='4πr² = '+fmt(4*a*a)+'π (a sphere has no flat net)'; net+=O(cx,113,90,'ch-fillA')+T(cx,118,'no flat net','k2','middle');} return {V,SA,ve,se,net,nm};",
+        calc: "let V,SA,ve,se,net='',nm; const cx=160; if(m===0){nm='Box';V=a*w*h;SA=2*(a*w+a*h+w*h);ve='lwh = '+a+' · '+w+' · '+h;se='2(lw + lh + wh) = 2('+a*w+' + '+a*h+' + '+w*h+')'; const z=Math.min(300/(a+2*w),226/(2*w+2*h)); const X=cx-a*z/2; let y=4; net+=R(X,y,a*z,w*z,'ch-fillB'); y+=w*z; net+=R(X,y,a*z,h*z,'ch-fillA')+R(X-w*z,y,w*z,h*z,'ch-fillB')+R(X+a*z,y,w*z,h*z,'ch-fillB'); y+=h*z; net+=R(X,y,a*z,w*z,'ch-fillB'); y+=w*z; net+=R(X,y,a*z,h*z,'ch-fillA');} else if(m===1){nm='Cylinder';V=PI*a*a*h;SA=2*PI*a*a+2*PI*a*h;ve='πr²h = π · '+a*a+' · '+h+' = '+fmt(a*a*h)+'π';se='2πr² + 2πrh = '+fmt(2*a*a)+'π + '+fmt(2*a*h)+'π = '+fmt(2*a*a+2*a*h)+'π'; const z=Math.min(300/(2*PI*a),226/(h+4*a)); net+=O(cx,4+a*z,a*z,'ch-fillB')+R(cx-PI*a*z,4+2*a*z,2*PI*a*z,h*z,'ch-fillA')+O(cx,4+2*a*z+h*z+a*z,a*z,'ch-fillB');} else if(m===2){nm='Cone';const l=Math.hypot(a,h);V=PI*a*a*h/3;SA=PI*a*a+PI*a*l;ve='⅓πr²h = '+fmt(a*a*h/3)+'π';se='πr² + πrℓ, ℓ = √('+a*a+' + '+h*h+') = '+fmt(l)+', so '+fmt(a*a)+'π + '+fmt(a*l)+'π = '+fmt(a*a+a*l)+'π'; const ang=360*a/l; const up=ang>180?-cosd(ang/2):0; const hw=ang>=180?l:l*sind(ang/2); const z=Math.min(150/(hw+0.01),226/(l*(1+up)+2*a)); const cy=4+l*up*z; net+=S(cx,cy,l*z,270-ang/2,270+ang/2,'ch-fillA')+O(cx,cy+l*z+a*z,a*z,'ch-fillB');} else if(m===3){nm='Square pyramid';const sl=Math.hypot(h,a/2);V=a*a*h/3;SA=a*a+2*a*sl;ve='⅓Bh = ⅓ · '+a*a+' · '+h;se='base + 4 triangles = '+a*a+' + 4 · ½ · '+a+' · '+fmt(sl)+' (slant height √('+h*h+' + '+fmt(a*a/4)+') = '+fmt(sl)+')'; const z=220/(a+2*sl); const X=cx-a*z/2, Y=113-a*z/2; net+=R(X,Y,a*z,a*z,'ch-fillB')+G([[X,Y],[X+a*z,Y],[cx,Y-sl*z]],'ch-fillA')+G([[X,Y+a*z],[X+a*z,Y+a*z],[cx,Y+a*z+sl*z]],'ch-fillA')+G([[X,Y],[X,Y+a*z],[X-sl*z,113]],'ch-fillA')+G([[X+a*z,Y],[X+a*z,Y+a*z],[X+a*z+sl*z,113]],'ch-fillA');} else {nm='Sphere';V=4*PI*a*a*a/3;SA=4*PI*a*a;ve='⁴⁄₃πr³ = '+fmt(4*a*a*a/3)+'π';se='4πr² = '+fmt(4*a*a)+'π (a sphere has no flat net)'; net+=O(cx,113,90,'ch-fillA')+T(cx,118,'no flat net','k2','middle');} return {V,SA,ve,se,net,nm};",
         read: [ ["k0", "${nm}"], ["k1", "volume ≈ ${fmt(V)}"], ["k2", "surface area ≈ ${fmt(SA)}"] ],
         note: "<b>Volume:</b> ${ve}${m===0||m===3?' = '+fmt(V):''}.<br><b>Surface area:</b> ${se}${m===0?' = '+fmt(SA):m===3?' = '+fmt(SA):''}.",
         svg: { w: 320, h: 234, alt: "Flat net of the chosen solid", t: "${net}" } } ]
@@ -143,25 +152,25 @@ module.exports = {
           ["Combine.", "9 × 1/3 = 3. The volume triples."]] },
       labs: [ { type: "explore", title: "k, k² and k³",
         intro: "Stretch every length by k. Lengths follow k, areas follow k², volumes follow k³.",
-        params: [ { k: "k", label: "Scale factor k", min: 0.5, max: 3, step: 0.1, v: 2 } ],
-        presets: [ ["Cube (side 1)", { t: 0 }], ["Cylinder r 1, h 2", { t: 1 }], ["Sphere r 1", { t: 2 }], ["Cone r 1, h 2", { t: 3 }] ], init: { t: 0 },
-        calc: "const B=[['cube',6,1],['cylinder',6*PI,2*PI],['sphere',4*PI,4*PI/3],['cone',PI*(1+sqrt(5)),2*PI/3]][t]; return {nm:B[0],sa:B[1],vo:B[2]};",
+        params: [ { k: "k", label: "Scale factor k", min: 0.25, max: 2.5, step: 0.05, v: 1.5 } ],
+        presets: [ ["Cube, side 2", { t: 0 }], ["Cylinder r 2, h 3", { t: 1 }], ["Ball r 2", { t: 2 }], ["Cone r 3, h 4", { t: 3 }] ], init: { t: 0 },
+        calc: "const B=[['cube',24,8],['cylinder',20*PI,12*PI],['ball',16*PI,32*PI/3],['cone',24*PI,12*PI]][t]; return {nm:B[0],sa:B[1],vo:B[2]};",
         read: [ ["k1", "length × ${fmt(k)}"], ["k2", "area × ${fmt(k*k)}"], ["k3", "volume × ${fmt(k*k*k)}"] ],
         note: "Scaled ${nm}: surface area ${fmt(sa)} → ${fmt(sa*k*k)}, volume ${fmt(vo)} → ${fmt(vo*k*k*k)}. ${k<1?'Shrinking works the same way: k = '+fmt(k)+' cuts volume to '+fmt(k*k*k)+' of the original.':''}",
-        graph: { x: [0, 3.2], y: [0, 28], sx: 0.5, sy: 4, fns: [ { f: "x", c: 0, from: 0.5, to: 3 }, { f: "x*x", c: 1, from: 0.5, to: 3 }, { f: "x*x*x", c: 2, from: 0.5, to: 3 } ], vl: "[[k,3,1]]", pts: "[[k,k,'k'],[k,k*k,'k²'],[k,k*k*k,'k³']]" } },
+        graph: { x: [0, 2.7], y: [0, 16], sx: 0.5, sy: 2, fns: [ { f: "x", c: 0, from: 0.25, to: 2.5 }, { f: "x*x", c: 1, from: 0.25, to: 2.5 }, { f: "x*x*x", c: 2, from: 0.25, to: 2.5 } ], vl: "[[k,3,1]]", pts: "[[k,k,'k'],[k,k*k,'k²'],[k,k*k*k,'k³']]" } },
         { type: "explore", title: "Partial scaling",
         intro: "Change the radius and the height by different amounts. Only the uniform rule uses k³; here you multiply through the formula.",
-        params: [ { k: "kr", label: "Radius (or base side) × ", min: 0.5, max: 4, step: 0.5, v: 2 }, { k: "kh", label: "Height ×", min: 0.25, max: 4, step: 0.25, v: 0.5 } ],
-        presets: [ ["r × 2, h × ½", { kr: 2, kh: 0.5 }], ["r × 3, h × ⅓", { kr: 3, kh: 0.25 }], ["r × ½, h × 4", { kr: 0.5, kh: 4 }], ["Both × 2", { kr: 2, kh: 2 }] ],
-        read: [ ["k1", "base area × ${fmt(kr*kr)}"], ["k2", "height × ${fmt(kh)}"], ["k0", "volume × ${fmt(kr*kr*kh)}"] ],
-        note: "V = πr²h (or ⅓πr²h, or s²h): the radius is squared, the height isn't. So volume is multiplied by (${fmt(kr)})² × ${fmt(kh)} = ${fmt(kr*kr*kh)}.${kr===kh?' Both changed by the same factor, so this is just k³ = '+fmt(kr*kr*kr)+'.':''}",
+        params: [ { k: "kr", label: "Radius (or base side) × ", min: 0.5, max: 4, step: 0.5, v: 1.5 }, { k: "kh", label: "Height ×", min: 0.25, max: 4, step: 1/12, v: 2, show: "${fr(kh)}" } ],
+        presets: [ ["r × 3, h × ⅓", { kr: 3, kh: 1/3 }], ["r × 2, h × ¼", { kr: 2, kh: 0.25 }], ["r × 1.5, h × 2", { kr: 1.5, kh: 2 }], ["Both × 2", { kr: 2, kh: 2 }] ],
+        read: [ ["k1", "base area × ${fmt(kr*kr)}"], ["k2", "height × ${fr(kh)}"], ["k0", "volume × ${fmt(kr*kr*kh)}"] ],
+        note: "V = πr²h (or ⅓πr²h, or s²h): the radius is squared, the height isn't. So volume is multiplied by (${fmt(kr)})² × ${fr(kh)} = ${fmt(kr*kr*kh)}.${Math.abs(kr-kh)<1e-9?' Both changed by the same factor, so this is just k³ = '+fmt(kr*kr*kr)+'.':''}",
         svg: { w: 320, h: 200, alt: "Original and scaled cylinders side by side", t: "${R(40,180-60,40,60,'ch-ghost')}${R(150,180-60*kh>10?180-60*kh:10,40*kr>150?150:40*kr,Math.min(60*kh,170),'ch-fillA')}${T(60,196,'original','k2','middle')}${T(150+Math.min(40*kr,150)/2,196,'scaled','k1','middle')}" } },
         { type: "choices", title: "Work backward from a ratio",
         intro: "Given a ratio of volumes or areas, find the length factor k first. Tap every answer to see the reasoning.",
         sets: [
           { name: "Volumes to areas", stem: `<p>Two similar cones have volumes 16π and 250π. The smaller cone has surface area 20π. What is the larger cone's surface area?</p>`,
             choices: [["125π", true, "250/16 = 15.625 = 2.5³, so k = 2.5. Surface area scales by k² = 6.25: 20π × 6.25 = 125π."], ["312.5π", false, "That multiplies the area by the volume ratio 15.625. Areas scale by k², not k³."], ["50π", false, "That multiplies by k = 2.5. Areas need k²."], ["80π", false, "That multiplies by 4, as if k were 2. The volume ratio is 15.625, not 8, so k = 2.5."]] },
-          { name: "Areas to lengths", stem: `<p>Two similar triangles have areas of 18 and 50. The shorter one has a perimeter of 21. What is the larger one's perimeter?</p>`,
+          { name: "Areas to lengths", stem: `<p>Two similar triangles have areas of 18 and 50. The smaller one has a perimeter of 21. What is the larger one's perimeter?</p>`,
             choices: [["35", true, "50/18 = 25/9, so k = 5/3. Perimeter is a length: 21 × 5/3 = 35."], ["58⅓", false, "That multiplies the perimeter by the area ratio 25/9. Lengths scale by k."], ["53", false, "That adds the area difference (32) to the perimeter. Scaling multiplies."], ["12.6", false, "That divides by k instead of multiplying. The larger triangle must have the larger perimeter."]] },
           { name: "Lengths to volumes", stem: `<p>A model of a water tower is built at a scale of 1 : 20. The model holds 3 liters. How many liters does the real tower hold?</p>`,
             choices: [["24,000", true, "k = 20, so volume scales by 20³ = 8,000: 3 × 8,000 = 24,000."], ["60", false, "That scales a volume by k. Volumes need k³."], ["1,200", false, "That scales by k² = 400, which is for areas."], ["480,000", false, "That's 3 × 20⁴. One power too many."]] }
@@ -178,10 +187,10 @@ module.exports = {
 <li><b>Percent changes to dimensions.</b> Increasing each side by 20% multiplies lengths by 1.2 and area by ${M("1.2² = 1.44")}, a 44% increase, not 40%.</li>
 <li><b>Hidden right triangles.</b> A slant height, a diagonal or an isosceles side often needs the Pythagorean theorem before any area or volume step.</li></ul>
 <p><b>Three more patterns.</b></p>
-<ul><li><b>Density.</b> A cylindrical tank has a <i>diameter</i> of 8 m and is 2 m deep. Water is about 1,000 kg per m³. Halve first: r = 4, so V = π · 16 · 2 = 32π m³ and the mass is 32,000π kg. Using 8 as the radius would make it four times too big.</li>
-<li><b>Area as an expression.</b> A rectangle's area is 12x² + 20x and one side is 4x. The other side is (12x² + 20x) ÷ 4x = 3x + 5, so the perimeter is 2(4x + 3x + 5) = 14x + 10.</li>
+<ul><li><b>Density.</b> A steel ball has a radius of 30 <i>millimeters</i>, and steel is about 8 grams per cm³. Convert first: r = 3 cm, so V = ⁴⁄₃π · 27 = 36π ≈ 113 cm³ and the mass is 8 × 36π = 288π ≈ 905 g. Using 30 as the radius would make it 1,000 times too big.</li>
+<li><b>Area as an expression.</b> A triangle's area is 10x² + 15x and its base is 5x. From A = ½bh, the height is 2A ÷ b = (20x² + 30x) ÷ 5x = 4x + 6. Forgetting the 2 gives 2x + 3, which is half the true height.</li>
 <li><b>Prism vs pyramid.</b> Same base, same volume? The pyramid must be 3 times as tall, because of the ⅓.</li></ul>
-<p><b>Desmos tip.</b> For reverse scaling, type cbrt(250/16) to get k without arithmetic slips.</p>`,
+<p><b>Desmos tip.</b> To undo a volume ratio, raise it to the power 1/3: entering (250/16)^(1/3) shows 2.5.</p>`,
       trap: { title: "Trap: converting after you multiply", html: `<p>A floor is 4 yd by 3 yd. Its area is 12 square yards, which is ${M("12 × 9 = 108")} square feet. <span class="ch-no">Wrong:</span> ${M("12 × 3 = 36")}. Safer: convert first, ${M("12 ft × 9 ft = 108 ft²")}.</p>` }
     },
     {
@@ -205,16 +214,20 @@ module.exports = {
       why: ["½ × 6 × (7 + 13) = 60.", "This forgets the ½.", "That's 13 × 6, a rectangle on the longer side.", "That's 7 × 6, a rectangle on the shorter side."] },
     { lvl: "Medium", stem: "Two similar solids have corresponding lengths in the ratio 3 : 4. The smaller solid has a volume of 54 cubic units. What is the volume of the larger solid?", num: 128,
       exp: "The volume ratio is 3³ : 4³ = 27 : 64, so 54 × 64/27 = 128." },
-    { lvl: "Hard", stem: "A sphere has a volume of 36π cubic units. A cylinder has the same radius as the sphere and the same volume. What is the height of the cylinder?", num: 4,
-      exp: "⁴⁄₃πr³ = 36π gives r³ = 27, so r = 3. The cylinder's volume is π · 3² · h = 9πh, and 9πh = 36π gives h = 4." },
     { lvl: "Medium", stem: "A closed cylinder has a radius of 3 and a height of 5. What is its total surface area?", choices: ["48π", "39π", "45π", "30π"], answer: 0,
       why: ["Two circles, 2 × 9π = 18π, plus the side, 2π × 3 × 5 = 30π. Total 48π.", "This counts only one circular end: 9π + 30π.", "That's the volume, π × 3² × 5.", "That's only the curved side, with no ends."] },
+    { lvl: "Medium", stem: "A floor tile is a parallelogram with sides of 16 cm and 10 cm. The perpendicular distance between its two 10-cm sides is 12 cm. What is the area of the tile, in square centimeters?", choices: ["120", "160", "192", "52"], answer: 0,
+      why: ["The 12-cm distance is the height for the 10-cm sides, so the area is 10 × 12 = 120.", "That multiplies the two sides. Neither side is a height.", "That pairs the 12-cm height with the 16-cm side, but 12 cm is measured between the 10-cm sides.", "That's the perimeter, 2(16 + 10), not the area."] },
+    { lvl: "Medium", stem: "A cone has a base radius of 9 and a height of 12. What is its total surface area, including the base?", choices: ["216π", "135π", "189π", "297π"], answer: 0,
+      why: ["The slant height is √(81 + 144) = 15. Base 81π plus curved side π · 9 · 15 = 135π gives 216π.", "That's only the curved side, πrℓ. The base is missing.", "That uses the height 12 in place of the slant height: 81π + 108π.", "That adds two circular bases, as for a cylinder. A cone has only one."] },
+    { lvl: "Hard", stem: "A sphere has a volume of 36π cubic units. A cylinder has the same radius as the sphere and the same volume. What is the height of the cylinder?", num: 4,
+      exp: "⁴⁄₃πr³ = 36π gives r³ = 27, so r = 3. The cylinder's volume is π · 3² · h = 9πh, and 9πh = 36π gives h = 4." },
     { lvl: "Hard", stem: "A rectangular garden bed is 12 yards long and 5 yards wide. Soil is spread evenly over it to a depth of 4 inches. How many cubic feet of soil are needed?", num: 180,
       exp: "Convert first: 12 yd = 36 ft, 5 yd = 15 ft, 4 in = 1/3 ft. Volume: 36 × 15 × 1/3 = 180 cubic feet." },
-    { lvl: "Medium", stem: "A parallelogram has sides of length 9 cm and 14 cm. The perpendicular distance between the two 14-cm sides is 6 cm. What is the area of the parallelogram, in square centimeters?", choices: ["126", "54", "84", "46"], answer: 2,
-      why: ["That multiplies the two sides. The 9-cm side is slanted, not the height.", "That uses the 9-cm side as the base with the 6-cm height, but 6 cm is measured between the 14-cm sides.", "Base 14 times the perpendicular height 6 = 84.", "That's the perimeter, 2(9 + 14), not the area."] },
-    { lvl: "Hard", stem: "Prisms P and Q are similar. The volume of Q is 125 times the volume of P. The perimeter of the base of P is 9 meters. What is the perimeter of the base of Q, in meters?", num: 45,
-      exp: "k³ = 125, so k = 5. Perimeter is a length, so it scales by k: 9 × 5 = 45." }
+    { lvl: "Hard", stem: "A prism is 9 units long. Each end is a right triangle with legs 6 and 8. What is the total surface area of the prism, in square units?", num: 264,
+      exp: "The third side of the triangle is √(36 + 64) = 10. Two ends: 2 × ½ × 6 × 8 = 48. Three rectangles: (6 + 8 + 10) × 9 = 216. Total 48 + 216 = 264." },
+    { lvl: "Hard", stem: "A large juice bottle and a small juice bottle have exactly the same shape. The large bottle holds 8 times as much juice as the small one. The label on the small bottle uses 30 square inches of paper. A label in the same position on the large bottle uses how many square inches of paper?", num: 120,
+      exp: "Volumes scale by k³ = 8, so k = 2. A label is an area, so it scales by k² = 4: 30 × 4 = 120." }
   ],
   takeaway: "Area uses two lengths and volume uses three, which is why scaling every length by k multiplies area by k² and volume by k³. Use the perpendicular height, split or subtract odd shapes, convert units before you multiply, and reread what the question actually asks for."
 };

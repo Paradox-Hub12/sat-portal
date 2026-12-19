@@ -45,12 +45,12 @@ module.exports = {
 <tr><td>−2(x − 1)² + 7</td><td>opens down, maximum 7</td><td>calling 7 a minimum</td></tr>
 <tr><td>2x² − 8x + 3</td><td>y-intercept 3</td><td>taking 3 as the vertex's y</td></tr>
 </tbody></table></div>
-<p><b>How many x-intercepts?</b> The discriminant b² − 4ac decides: positive gives two, zero gives one (the vertex touches the axis), negative gives none. Vertex form shows this without any arithmetic. If a and k have opposite signs, the curve starts beyond the axis and heads toward it, so it crosses twice. If k = 0, the vertex is on the axis. If a and k have the same sign, the parabola turns away before it reaches the axis, so there are no x-intercepts.</p>`,
+<p><b>How many x-intercepts?</b> The discriminant ${M("b² − 4ac")} decides. It is the part under the square root in the quadratic formula, which the next chapter covers: positive gives two intercepts, zero gives one (the vertex touches the axis), negative gives none. Vertex form shows the same thing without arithmetic. If the vertex is below the x-axis and the U opens up (k &lt; 0, a &gt; 0), or the vertex is above the axis and the U opens down (k &gt; 0, a &lt; 0), the curve must cross the axis twice. If k = 0, the vertex sits on the axis: one intercept. If the vertex is above the axis and the U opens up, or below and opens down, the curve turns away before it reaches the axis: no intercepts.</p>`,
       trap: { title: "Trap: the sign of h", html: `<p>${M("(x + 2)² − 9")} is ${M("(x − (−2))² − 9")}, so the vertex is ${M("(−2, −9)")}, not ${M("(2, −9)")}. The k keeps its sign.</p>` },
-      labs: [ { type: "explore", title: "Three forms, one curve",
+      labs: [ { type: "explore", title: "Move the vertex, watch every form",
         intro: "Move a, h and k. The curve and all three forms update together, so you can see which numbers each form puts on show.",
-        params: [ { k: "a", label: "a (shape)", min: -3, max: 3, step: 0.5, v: 1 }, { k: "h", label: "h (left/right)", min: -5, max: 5, v: 3 }, { k: "k", label: "k (up/down)", min: -10, max: 10, v: -4 } ],
-        presets: [ ["(x − 3)² − 4", { a: 1, h: 3, k: -4 }], ["−2(x + 1)² + 8", { a: -2, h: -1, k: 8 }], ["(x − 2)²: one zero", { a: 1, h: 2, k: 0 }], ["0.5(x + 2)² + 3: no zeros", { a: 0.5, h: -2, k: 3 }] ],
+        params: [ { k: "a", label: "a (shape)", min: -3, max: 3, step: 0.5, v: 1 }, { k: "h", label: "h (left/right)", min: -5, max: 5, v: -2 }, { k: "k", label: "k (up/down)", min: -10, max: 10, v: -9 } ],
+        presets: [ ["(x + 2)² − 9", { a: 1, h: -2, k: -9 }], ["−0.5(x − 1)² + 8", { a: -0.5, h: 1, k: 8 }], ["2(x − 3)²: one zero", { a: 2, h: 3, k: 0 }], ["−(x + 1)² − 2: no zeros", { a: -1, h: -1, k: -2 }] ],
         calc: "const VS=['x³','x²','x','']; const ps=a=>{ let s='', first=true; a.forEach((c,i)=>{ if(!c) return; const v=VS[4-a.length+i]; s+=first?tm(c,v):' '+sg(c,v); first=false; }); return s||'0'; }; const A=a===0?0.5:a; const co=A===1?'':A===-1?'−':fmt(A); const b=-2*A*h, c=A*h*h+k; const sq=h===0?'x²':'(x '+sg(-h)+')²'; const vf=co+sq+(k===0?'':' '+sg(k)); const sf=ps([A,b,c]); let r=null, ff; if(-k/A>0){ const d=Math.sqrt(-k/A); r=[h-d,h+d]; const nice=r.every(x=>Math.abs(x*2-Math.round(x*2))<1e-9); const fx=x=>x===0?'x':'(x '+sg(-x)+')'; ff=nice?co+fx(r[0])+fx(r[1]):'zeros at x ≈ '+fmt(r[0])+' and '+fmt(r[1])+' (no tidy factors)'; } else if(k===0){ r=[h]; ff=co+sq; } else { ff='no real zeros, so no factored form'; } const n=k===0?'one x-intercept (the vertex sits on the axis)':r?'two x-intercepts':'no x-intercepts'; return {A,b,c,vf,sf,ff,r,n,D:-4*A*k};",
         read: [ ["k0", "Vertex form: ${vf}"], ["k1", "Standard form: ${sf}"], ["k2", "Factored form: ${ff}"] ],
         note: "${a===0?'a = 0 is not a quadratic, so the lab uses 0.5. ':''}Vertex (${fmt(h)}, ${fmt(k)}), a ${A>0?'minimum':'maximum'}. y-intercept ${fmt(c)}. Discriminant b² − 4ac = ${fmt(D)}, so ${n}.",
@@ -65,33 +65,33 @@ module.exports = {
       lab: { type: "steps", title: "Change the form",
         intro: "Step through each conversion.",
         sets: [
-          { name: "To vertex form", steps: [
+          { name: "Expand to standard", steps: [
+            ["2(x − 1)² + 3", "Expand the square first."],
+            ["2(x² − 2x + 1) + 3", "(x − 1)² = x² − 2x + 1."],
+            ["2x² − 4x + 5", "Distribute the 2, then add 3. y-intercept 5."]] },
+          { name: "Factor out the GCF", steps: [
+            ["3x² − 6x − 24", "Pull out the GCF first."],
+            ["3(x² − 2x − 8)", "Two numbers with product −8 and sum −2: −4 and 2."],
+            ["3(x − 4)(x + 2)", "Zeros 4 and −2. The 3 stays in front; it doesn't change the zeros."] ] },
+          { name: "Complete the square", steps: [
             ["x² − 6x + 5", "Half of −6 is −3, and (−3)² = 9."],
             ["(x² − 6x + 9) − 9 + 5", "Add 9 and subtract 9, so nothing changes."],
             ["(x − 3)² − 4", "Vertex (3, −4)."]] },
-          { name: "From factored", steps: [
-            ["3(x + 1)(x − 5)", "The zeros are −1 and 5."],
-            ["x = (−1 + 5) / 2 = 2", "The vertex is halfway between the zeros."],
-            ["3(2 + 1)(2 − 5) = 3(3)(−3) = −27", "Put x = 2 back in."],
-            ["Vertex (2, −27)", "a = 3 is positive, so this is a minimum."]] },
-          { name: "a ≠ 1", steps: [
+          { name: "Leading coefficient 2", steps: [
             ["2x² − 12x + 7", "Factor 2 out of the x-terms only."],
             ["2(x² − 6x) + 7", "Half of −6 is −3; (−3)² = 9."],
             ["2(x² − 6x + 9) − 18 + 7", "The 9 inside is really 2 × 9 = 18, so subtract 18, not 9."],
             ["2(x − 3)² − 11", "Vertex (3, −11). Subtracting 9 here is the usual slip."] ] },
-          { name: "a = −1", steps: [
+          { name: "Leading coefficient −1", steps: [
             ["−x² + 4x + 5", "Factor −1 out of the x-terms: the sign of 4x flips."],
             ["−(x² − 4x) + 5", "Half of −4 is −2; (−2)² = 4."],
             ["−(x² − 4x + 4) + 4 + 5", "The 4 inside counts as −4, so add 4 outside."],
             ["−(x − 2)² + 9", "Vertex (2, 9), a maximum because a is negative."] ] },
-          { name: "GCF to factored", steps: [
-            ["3x² − 6x − 24", "Pull out the GCF first."],
-            ["3(x² − 2x − 8)", "Two numbers with product −8 and sum −2: −4 and 2."],
-            ["3(x − 4)(x + 2)", "Zeros 4 and −2. The 3 stays in front; it doesn't change the zeros."] ] },
-          { name: "To standard", steps: [
-            ["2(x − 1)² + 3", "Expand the square first."],
-            ["2(x² − 2x + 1) + 3", "(x − 1)² = x² − 2x + 1."],
-            ["2x² − 4x + 5", "Distribute the 2, then add 3. y-intercept 5."]] }
+          { name: "Vertex from the zeros", steps: [
+            ["3(x + 1)(x − 5)", "The zeros are −1 and 5."],
+            ["x = (−1 + 5) / 2 = 2", "The vertex is halfway between the zeros."],
+            ["3(2 + 1)(2 − 5) = 3(3)(−3) = −27", "Put x = 2 back in."],
+            ["Vertex (2, −27)", "a = 3 is positive, so this is a minimum."]] }
         ] }
     },
     {
@@ -115,6 +115,7 @@ module.exports = {
 <li><b>Time of greatest height:</b> ${M("t = −48 / (2 · −16) = 1.5")} seconds.</li>
 <li><b>Greatest height:</b> ${M("h(1.5) = −36 + 72 + 6 = 42")} feet.</li>
 <li><b>When it lands:</b> the positive solution of ${M("h(t) = 0")}. Ignore a negative time; it has no meaning here.</li></ul>
+<p><b>Starting value in other forms.</b> The constant is the value at t = 0 only in standard form. In vertex or factored form, substitute t = 0 yourself: for ${M("−5(t − 2)(t + 1)")}, ${M("−5(0 − 2)(0 + 1) = 10")}, not −5 or 2.</p>
 <p>Area and profit questions work the same way. A rectangle with a fixed perimeter of 40 has area ${M("x(20 − x)")}, a downward parabola with zeros at 0 and 20, so the largest area is at ${M("x = 10")}.</p>`,
       labs: [ { type: "choices", title: "Which form answers the question?",
         intro: "One ball, three equivalent forms: h(t) = −5t² + 5t + 10 = −5(t − 0.5)² + 11.25 = −5(t − 2)(t + 1). Pick the form that shows each answer as a number you can read off.",
@@ -133,7 +134,8 @@ module.exports = {
       body: `<ul><li><b>\"Which equivalent form displays…\"</b> Choose by the feature: y-intercept → standard, min or max → vertex, zeros → factored. Two choices are often equivalent; only one shows the asked-for value as a constant.</li>
 <li><b>Unknown constants.</b> \"${M("f(x) = a(x − 2)² + 5")} passes through ${M("(4, 17)")}.\" Plug in: ${M("17 = 4a + 5")}, so ${M("a = 3")}.</li>
 <li><b>Symmetry.</b> Two points at the same height give the axis; one zero and the vertex give the other zero by reflection.</li>
-<li><b>Sign traps.</b> The vertex of ${M("(x + 5)² − 4")} is at ${M("x = −5")}; the zeros of ${M("(x + 3)(x − 6)")} are ${M("−3")} and ${M("6")}.</li></ul>`
+<li><b>Sign traps.</b> The vertex of ${M("(x + 5)² − 4")} is at ${M("x = −5")}; the zeros of ${M("(x + 3)(x − 6)")} are ${M("−3")} and ${M("6")}.</li></ul>
+<p><b>Vertex plus one zero gives the other zero.</b> A parabola has its vertex at ${M("(1, −8)")} and an x-intercept at ${M("x = −1")}. The zeros sit the same distance from the axis ${M("x = 1")}: −1 is 2 units to the left, so the other zero is 2 units to the right, at ${M("x = 3")}.</p>`
     },
     {
       id: "timing", title: "Timing and Desmos",
@@ -145,6 +147,7 @@ module.exports = {
 <tr><td>Zeros or x-intercepts</td><td>Tap the gray points where the curve meets the x-axis.</td></tr>
 <tr><td>When two things are equal</td><td>Graph both sides; tap where they cross.</td></tr>
 <tr><td>A missing constant</td><td>Type the equation with a letter (like a); add the slider and drag until the curve passes through the given point.</td></tr>
+<tr><td>Three points, no equation</td><td>Enter the points in a table (x₁, y₁), then type y₁ ~ ax₁² + bx₁ + c. Desmos reports a, b and c.</td></tr>
 <tr><td>"Which form is equivalent"</td><td>Graph the original and each choice; the one that lies exactly on top is the match.</td></tr>
 </tbody></table></div>`
     }
@@ -164,11 +167,13 @@ module.exports = {
       exp: "x = −16 / (2 · −2) = 4. f(4) = −32 + 64 − 9 = 23." },
     { lvl: "Medium", stem: "The graph of a quadratic function passes through the points (−1, 7) and (5, 7). What is the x-coordinate of the vertex of the graph?", num: 2,
       exp: "Points at the same height are mirror images across the axis of symmetry, which is halfway between them: (−1 + 5) / 2 = 2." },
-    { lvl: "Hard", stem: "A stone is launched upward, and its height, in meters, t seconds after launch is h(t) = −5t² + 20t + 1.5. What is the greatest height, in meters, that the stone reaches?", num: 21.5,
+    { lvl: "Medium", stem: "A stone is launched upward, and its height, in meters, t seconds after launch is h(t) = −5t² + 20t + 1.5. What is the greatest height, in meters, that the stone reaches?", num: 21.5,
       exp: "The greatest height is at t = −20 / (2 · −5) = 2 seconds. h(2) = −20 + 40 + 1.5 = 21.5 meters." },
     { lvl: "Medium", stem: "The function f is defined by f(x) = −3(x − 2)² + 12. What are the x-intercepts of the graph of f?", choices: ["x = 0 and x = 4", "x = −2 and x = 2", "x = 2 only", "x = −4 and x = 0"], answer: 0,
       why: ["Set f(x) = 0: (x − 2)² = 4, so x − 2 = ±2, giving 0 and 4.", "Those come from x² = 4, which forgets the shift to the right by 2.", "2 is the vertex's x-coordinate; the vertex is 12 units above the axis.", "Sign slip: the vertex is at x = 2, not x = −2."] },
-    { lvl: "Hard", stem: "The graph of y = a(x − 4)² − 9 passes through the point (1, 9). What is the y-coordinate of the y-intercept of the graph?", num: "23", exp: "Substitute (1, 9): 9 = a(1 − 4)² − 9 = 9a − 9, so a = 2. At x = 0: y = 2(0 − 4)² − 9 = 32 − 9 = 23." }
+    { lvl: "Hard", stem: "The graph of a quadratic function has its vertex at (−2, 5) and crosses the x-axis at x = 3. What is the product of the two x-intercepts of the graph?", num: -21,
+      exp: "The axis of symmetry is x = −2. The zero x = 3 is 5 units to the right of it, so the other zero is 5 units to the left: x = −7. The product is 3 × (−7) = −21." },
+    { lvl: "Hard", stem: "The graph of y = a(x − 4)² − 9 passes through the point (1, 9). What is the y-coordinate of the y-intercept of the graph?", num: 23, exp: "Substitute (1, 9): 9 = a(1 − 4)² − 9 = 9a − 9, so a = 2. At x = 0: y = 2(0 − 4)² − 9 = 32 − 9 = 23." }
   ],
   takeaway: "A parabola is symmetric about its vertex. Standard form shows the y-intercept, vertex form shows the max or min, and factored form shows the zeros. Convert by completing the square, expanding or factoring, and use x = −b/(2a), the midpoint of the zeros, or any two points at the same height to find the axis."
 };

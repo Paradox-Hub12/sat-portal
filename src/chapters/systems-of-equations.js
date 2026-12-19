@@ -37,7 +37,7 @@ module.exports = {
     {
       id: "methods", title: "Substitution and elimination",
       short: "Substitute an expression for one variable, or add the equations so one variable cancels.",
-      body: `<p><b>Substitution</b> works best when one equation already says ${M("y = …")} or ${M("x = …")}. Replace that variable in the other equation and solve.</p>
+      body: `<p><b>Substitution</b> works best when one equation already says ${M("y = …")} or ${M("x = …")}. Replace that variable in the other equation and solve. If no variable is alone yet, look for one with a coefficient of 1 or −1 and isolate it first: ${M("4x + y = 13")} becomes ${M("y = 13 − 4x")} in one step, with no fractions.</p>
 <p><b>Elimination</b> works best when the same variable has equal or opposite coefficients, or can be made to with one multiplication. Add or subtract the equations to cancel it.</p>
 <p>Sometimes neither variable lines up. Multiply one or both equations first: in ${M("3x + 2y = 12")} and ${M("5x − 4y = 20")}, doubling the first gives ${M("6x + 4y = 24")}, and adding cancels y: ${M("11x = 44")}, so ${M("x = 4")} and ${M("y = 0")}.</p>
 <p>Often the SAT asks for something like ${M("x + y")}. Adding or subtracting the original equations may give it directly. If ${M("2x + 7y = 30")} and ${M("7x + 2y = 15")}, adding gives ${M("9x + 9y = 45")}, so ${M("x + y = 5")} without finding x or y.</p>`,
@@ -58,7 +58,7 @@ module.exports = {
       labs: [ { type: "explore", title: "Elimination lab",
         intro: "Pick a system, then choose the multipliers. When one variable's coefficients become opposites, adding the equations cancels it.",
         params: [ { k: "m1", label: "Multiply equation 1 by", min: -5, max: 5, v: 1 }, { k: "m2", label: "Multiply equation 2 by", min: -5, max: 5, v: 1 } ],
-        presets: [ ["Add directly", { a1: 2, b1: 1, c1: 9, a2: 1, b2: -1, c2: 3, m1: 1, m2: 1 }], ["Multiply one", { a1: 4, b1: 3, c1: 5, a2: 2, b2: 1, c2: 1, m1: 1, m2: -3 }], ["Multiply both", { a1: 6, b1: 4, c1: 2, a2: 9, b2: 7, c2: 5, m1: 3, m2: -2 }], ["Start at 1 × 1", { m1: 1, m2: 1 }] ], init: { a1: 2, b1: 1, c1: 9, a2: 1, b2: -1, c2: 3 },
+        presets: [ ["Ready to add", { a1: 2, b1: 1, c1: 9, a2: 1, b2: -1, c2: 3, m1: 1, m2: 1 }], ["Scale one equation", { a1: 4, b1: 3, c1: 5, a2: 2, b2: 1, c2: 1, m1: 1, m2: -3 }], ["Scale both equations", { a1: 6, b1: 4, c1: 2, a2: 9, b2: 7, c2: 5, m1: 3, m2: -2 }], ["Reset multipliers", { m1: 1, m2: 1 }] ], init: { a1: 2, b1: 1, c1: 9, a2: 1, b2: -1, c2: 3 },
         calc: "const eq=(a,b,c)=>((a?tm(a,'x'):'')+(b?(a?' '+sg(b,'y'):tm(b,'y')):'')||'0')+' = '+fmt(c); const A=m1*a1+m2*a2, B=m1*b1+m2*b2, C=m1*c1+m2*c2; const D=a1*b2-a2*b1, X0=(c1*b2-c2*b1)/D, Y0=(a1*c2-a2*c1)/D; let res; if(m1===0||m2===0) res='A multiplier of 0 throws an equation away. Use nonzero numbers.'; else if(A===0&&B!==0) res='x cancels: '+tm(B,'y')+' = '+fmt(C)+', so y = '+fr(C/B)+'. Put it back in to get x = '+fr(X0)+'.'; else if(B===0&&A!==0) res='y cancels: '+tm(A,'x')+' = '+fmt(C)+', so x = '+fr(C/A)+'. Put it back in to get y = '+fr(Y0)+'.'; else res='Nothing cancels yet. Make the x (or y) coefficients opposites.'; return {e1:eq(m1*a1,m1*b1,m1*c1),e2:eq(m2*a2,m2*b2,m2*c2),sum:eq(A,B,C),res,o1:eq(a1,b1,c1),o2:eq(a2,b2,c2),X0,Y0};",
         read: [ ["k2", "${o1}  and  ${o2}"], ["k0", "${e1}"], ["k0", "${e2}"], ["k1", "sum: ${sum}"] ],
         note: "${res}${(m1&&m2)&&(m1*a1+m2*a2===0||m1*b1+m2*b2===0)?' Solution: '+pt(X0,Y0)+'.':''}" } ]
@@ -82,7 +82,7 @@ module.exports = {
             ["3k ≠ 9: no solution", "Same left side, different right side means parallel lines."],
             ["3k = 9, k = 3: infinitely many", "Identical equations are the same line."]] }
         ] },
-      labs: [ { type: "explore", title: "Solution-count grapher",
+      labs: [ { type: "explore", title: "Cross, parallel or same line?",
         intro: "Line 1 is fixed: y = −x + 3, or x + y = 3. Set line 2's slope and intercept.",
         params: [ { k: "m", label: "Line 2 slope", min: -4, max: 4, step: 0.5, v: 2 }, { k: "b", label: "Line 2 y-intercept", min: -6, max: 6, v: -3 } ],
         presets: [ ["One solution", { m: 2, b: -3 }], ["No solution", { m: -1, b: -2 }], ["Infinitely many", { m: -1, b: 3 }] ],
@@ -118,8 +118,8 @@ module.exports = {
         sets: [
           { name: "No solution", stem: `<p>For what value of k does the system 5x − 2y = 9 and kx − 6y = 4 have no solution?</p>`,
             choices: [["15", true, "y-coefficients: −6 is 3 × (−2), so the x-coefficient must be 3 × 5 = 15. The constants (9 × 3 = 27, not 4) don't match, so the lines are parallel."], ["5", false, "That keeps the same x-coefficient, but the y-coefficients are in a 3 : 1 ratio."], ["−15", false, "The sign must stay the same to keep the slopes equal."], ["12", false, "That makes the x ratio 12/5 = 2.4, but the y ratio is 3. Both ratios must match."]] },
-          { name: "Constant flip", stem: `<p>The system 2x − 3y = 5 and 6x − 9y = k has infinitely many solutions. What is k?</p>`,
-            choices: [["15", true, "The second equation is 3 times the first, so k = 3 × 5 = 15. Any other k gives no solution."], ["5", false, "The constant has to be scaled by 3 like everything else."], ["3", false, "3 is the scale factor, not the constant."], ["Any value", false, "Only k = 15 makes the lines identical; every other k makes them parallel."]] },
+          { name: "Mixed forms", stem: `<p>The system y = (3/4)x − 2 and 3x − 4y = c has infinitely many solutions. What is c?</p>`,
+            choices: [["8", true, "Put the first equation in the same form. Multiply by 4: 4y = 3x − 8. Move the y-term: 3x − 4y = 8. Identical lines need c = 8."], ["−8", false, "A sign slip while moving terms: 4y = 3x − 8 gives 3x − 4y = 8, not −8."], ["−2", false, "That is the first line's y-intercept. Rewrite the first equation in the form 3x − 4y = … before comparing constants."], ["Any value except 8", false, "That describes no solution. Every c other than 8 makes the lines parallel."]] },
           { name: "Add and divide", stem: `<p>If 5x + 2y = 19 and 2x + 5y = 16, what is x + y?</p>`,
             choices: [["5", true, "Add the equations: 7x + 7y = 35, so x + y = 5. No need to find x and y."], ["35", false, "That is 7(x + y). Divide by 7."], ["3", false, "That's x alone (x = 3, y = 2), not x + y."], ["1", false, "Subtracting gives 3x − 3y = 3, which is x − y = 1."]] }
         ] } ]
@@ -142,15 +142,15 @@ module.exports = {
       exp: "Add: 8x = 16, so x = 2. Then 6 − 2y = 0 gives y = 3. x + y = 5." },
     { lvl: "Medium", stem: "A school store sold 60 items, some notebooks at $4 each and the rest pens at $3 each, for a total of $210. How many notebooks did the store sell?", num: 30,
       exp: "n + p = 60 and 4n + 3p = 210. Substituting p = 60 − n: 4n + 180 − 3n = 210, so n = 30." },
-    { lvl: "Hard", stem: `In the system ${M("ax + 6y = 5")} and ${M("2x + 3y = 4")}, ${M("a")} is a constant. For what value of ${M("a")} does the system have no solution?`, choices: ["4", "1", "2", "3"], answer: 0,
-      why: ["The y-coefficients are in ratio 6 : 3 = 2, so a = 2 × 2 = 4. The constants (5 and 2 × 4 = 8) don't match, so the lines are parallel.", "This divides 2 by the ratio instead of multiplying: 2 ÷ 2 = 1.", "2 is the ratio of the y-coefficients, not a. With a = 2 the slopes differ, so there is one solution.", "This copies the y-coefficient 3 from the second equation. With a = 3 the slopes differ, so there is one solution."] },
     { lvl: "Medium", stem: `Which ordered pair ${M("(x, y)")} is a solution to the system ${M("2x − y = 4")} and ${M("x + 3y = 9")}?`, choices: ["(3, 2)", "(2, 0)", "(0, 3)", "(4, 4)"], answer: 0,
       why: ["6 − 2 = 4 ✓ and 3 + 6 = 9 ✓.", "It works in the first equation but gives 2 in the second, not 9.", "It works in the second equation but gives −3 in the first, not 4.", "It works in the first equation but gives 16 in the second, not 9."] },
+    { lvl: "Medium", stem: "A theater sold 250 tickets for $2,450 in total. Adult tickets cost $12 and student tickets cost $7. How many more adult tickets than student tickets were sold?", choices: ["30", "110", "140", "15"], answer: 0,
+      why: ["a + s = 250 and 12a + 7s = 2,450. Substitute s = 250 − a: 5a + 1,750 = 2,450, so a = 140 and s = 110. 140 − 110 = 30.", "That's the number of student tickets.", "That's the number of adult tickets; the question asks how many more.", "This compares the 140 adult tickets with half of all the tickets (125) instead of with the 110 student tickets."] },
+    { lvl: "Hard", stem: `In the system ${M("ax + 6y = 5")} and ${M("2x + 3y = 4")}, ${M("a")} is a constant. For what value of ${M("a")} does the system have no solution?`, choices: ["4", "1", "2", "3"], answer: 0,
+      why: ["The y-coefficients are in ratio 6 : 3 = 2, so a = 2 × 2 = 4. The constants (5 and 2 × 4 = 8) don't match, so the lines are parallel.", "This divides 2 by the ratio instead of multiplying: 2 ÷ 2 = 1.", "2 is the ratio of the y-coefficients, not a. With a = 2 the slopes differ, so there is one solution.", "This copies the y-coefficient 3 from the second equation. With a = 3 the slopes differ, so there is one solution."] },
     { lvl: "Hard", stem: `If ${M("3x + 5y = 22")} and ${M("5x + 3y = 18")}, what is the value of ${M("x − y")}?`, num: -2,
       exp: "Subtract the first equation from the second: 2x − 2y = −4, so x − y = −2. (Solving fully gives x = 1.5 and y = 3.5.)" },
-    { lvl: "Medium", stem: "A theater sold 250 tickets for $2,450 in total. Adult tickets cost $12 and student tickets cost $7. How many more adult tickets than student tickets were sold?", choices: ["30", "110", "140", "40"], answer: 0,
-      why: ["a + s = 250 and 12a + 7s = 2,450. Substitute s = 250 − a: 5a + 1,750 = 2,450, so a = 140 and s = 110. 140 − 110 = 30.", "That's the number of student tickets.", "That's the number of adult tickets; the question asks how many more.", "That comes from an arithmetic slip; check 12(140) + 7(110) = 1,680 + 770 = 2,450."] },
-    { lvl: "Hard", stem: "The system 6x + 2y = 7 and ax + 8y = b, where a and b are constants, has infinitely many solutions. What is the value of a + b?", num: "52", exp: "Infinitely many solutions means the second equation is a multiple of the first. 2y × 4 = 8y, so multiply everything by 4: 24x + 8y = 28. Then a = 24 and b = 28, and a + b = 52." }
+    { lvl: "Hard", stem: "The system 6x + 2y = 7 and ax + 8y = b, where a and b are constants, has infinitely many solutions. What is the value of a + b?", num: 52, exp: "Infinitely many solutions means the second equation is a multiple of the first. 2y × 4 = 8y, so multiply everything by 4: 24x + 8y = 28. Then a = 24 and b = 28, and a + b = 52." }
   ],
-  takeaway: "A solution is a point on both lines. Substitute when a variable is alone, eliminate when coefficients line up (multiplying first if needed), and add or subtract the equations when the question asks for a combination. Compare slopes and constants to count solutions without solving. For word problems, write one equation for the count and one for the total."
+  takeaway: "A solution is the one point on both lines: substitute when a variable is alone, eliminate when coefficients line up, and add or subtract the equations when the question wants a combination. Compare slopes and constants to count solutions without solving, and for word problems write one equation for the count and one for the total."
 };

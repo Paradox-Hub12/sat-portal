@@ -24,22 +24,21 @@ module.exports = {
       short: "A term is a number, letters, or both multiplied together. Like terms have matching letter parts.",
       body: `<p>Think of a letter as a label for an unknown amount. ${M("3x")} means three of the same unknown thing, just as "3 boxes" means three boxes of the same size. ${M("3x + 4x")} is 7 of those things, but ${M("3x + 4y")} is three of one thing and four of another; they can't merge into one term. That is the whole idea behind like terms.</p>
 <p>In ${M("7x² − 3x + 2x² + 5")} there are four terms. The <b>coefficient</b> is the number in front: 7, −3, 2. A term with no letter, like 5, is a <b>constant</b>.</p>
-<p><b>Like terms</b> have exactly the same letters raised to the same powers. ${M("7x²")} and ${M("2x²")} are like terms, so they combine to ${M("9x²")}. ${M("−3x")} has no partner, so the expression simplifies to ${M("9x² − 3x + 5")}.</p>
-<p>${M("xy")} and ${M("yx")} are like terms (order doesn't matter in multiplication). ${M("x²")} and ${M("x")} are not.</p>
-<p><b>Every term has a sign, a coefficient and an exponent, even when you can't see them.</b> <span class="ls-math">x</span> is really <span class="ls-math">+1x¹</span>, and <span class="ls-math">−x</span> is <span class="ls-math">−1x</span>. A minus sign belongs to the term right after it: in <span class="ls-math">3g² + 47h − 19</span>, the terms are +3g², +47h and −19.</p>
-<p><b>Like terms need the same letters to the same powers.</b> 4y and 3y² don't combine, because y² is y · y, a different unit. But 3ab and 4ba do combine to 7ab, since a · b = b · a. Write the result with the highest power first and the constant last, the way the answer choices are written.</p>`,
+<p><b>Like terms</b> have exactly the same letters raised to the same powers. ${M("7x²")} and ${M("2x²")} are like terms, so they combine to ${M("9x²")}. ${M("−3x")} has no partner: ${M("x²")} means ${M("x · x")}, a different unit from ${M("x")}. So the expression simplifies to ${M("9x² − 3x + 5")}. The order of letters doesn't matter, since multiplication can be done in any order: ${M("2mn")} and ${M("−5nm")} combine to ${M("−3mn")}. Answer choices usually list the highest power first and the constant last, so write yours that way too.</p>
+<p><b>Parts you can't see.</b> A plain ${M("x")} has coefficient 1 and exponent 1, and ${M("−x")} has coefficient −1. Each sign travels with the term to its right: in ${M("8 − 2p + p³")}, the terms are 8, −2p and +p³.</p>
+<p><b>Names by size.</b> An expression with one term is a <b>monomial</b> (${M("6k")}), with two terms a <b>binomial</b> (${M("x + 9")}), and with three a <b>trinomial</b> (${M("x² − 3x + 2")}).</p>`,
       labs: [ { type: "sort", title: "Like-terms sorter",
-        intro: "Simplify 4y + 3y² − y + 5y² − 6 + 3ab − 2ba + 9. Put each term in its family.", bins: ["y", "y²", "ab", "Constant"],
+        intro: "Simplify 6m − 2m³ + 9 + 4m³ − m − 5pq + 3qp − 1. Put each term in its family.", bins: ["m", "m³", "pq", "Constant"],
         items: [
-          ["4y", 0, "Letter y, power 1."],
-          ["3y²", 1, "y squared is its own family: it can't join 4y."],
-          ["−y", 0, "Invisible coefficient: −1y."],
-          ["5y²", 1, "Same family as 3y²."],
-          ["−6", 3, "No letter: a constant. The minus sign comes with it."],
-          ["3ab", 2, "Letters a and b, each to the first power."],
-          ["−2ba", 2, "ba is the same as ab, so it joins 3ab."],
-          ["9", 3, "Constants combine only with constants."]
-        ], end: "8y² + 3y + ab + 3. (y² terms: 3 + 5; y terms: 4 − 1; ab terms: 3 − 2; constants: −6 + 9.)" } ]
+          ["6m", 0, "Letter m, power 1."],
+          ["−2m³", 1, "m cubed is its own family: it can't join 6m. The minus sign comes with it."],
+          ["9", 3, "No letter: a constant."],
+          ["4m³", 1, "Same family as −2m³."],
+          ["−m", 0, "Invisible coefficient: −1m."],
+          ["−5pq", 2, "Letters p and q, each to the first power."],
+          ["3qp", 2, "qp is the same as pq, so it joins −5pq."],
+          ["−1", 3, "Constants combine only with constants."]
+        ], end: "2m³ + 5m − 2pq + 8. (m³ terms: −2 + 4; m terms: 6 − 1; pq terms: −5 + 3; constants: 9 − 1.)" } ]
     },
     {
       id: "why", title: "Why distributing works",
@@ -50,7 +49,8 @@ module.exports = {
     {
       id: "distribute", title: "Distributing",
       short: "Multiply the outside term by each term inside. Watch the signs.",
-      body: `<p>${M("3(2x − 4) = 6x − 12")}. The 3 multiplies both the 2x and the −4. With a negative outside, every sign inside flips: ${M("−2(x − 5) = −2x + 10")}.</p>
+      body: `<p>${M("3(2x − 4) = 6x − 12")}. The 3 multiplies both the 2x and the −4. With a negative outside, every sign inside flips: ${M("−2(x − 5) = −2x + 10")}. The sign in front of the parentheses belongs to the multiplier: in ${M("x − 2(x + 3)")}, the multiplier is −2, so you get ${M("x − 2x − 6 = −x − 6")}.</p>
+<p><b>Squaring a group.</b> ${M("(x + 3)²")} means ${M("(x + 3)(x + 3) = x² + 3x + 3x + 9 = x² + 6x + 9")}. It is not ${M("x² + 9")}: squaring each term separately loses the middle term. The patterns are ${M("(a + b)² = a² + 2ab + b²")} and ${M("(a − b)² = a² − 2ab + b²")}.</p>
 <p>Two sets of parentheses work the same way, just with more pieces: multiply each term in the first by each term in the second, then combine like terms.</p>`,
       lab: { type: "steps", title: "Expand and simplify",
         intro: "Step through each expression.",
@@ -70,10 +70,10 @@ module.exports = {
             ["4x(3x − 2)", "Pull out 4x. Check by distributing: 12x² − 8x ✓"]] }
         ] },
       trap: { title: "Trap: subtracting a whole group", html: `<p>${M("(5x + 2) − (3x − 4)")} means subtract <b>both</b> terms of the second group.</p><p><span class="ch-no">Wrong:</span> ${M("5x + 2 − 3x − 4 = 2x − 2")}.<br><span class="ch-yes">Right:</span> ${M("5x + 2 − 3x + 4 = 2x + 6")}.</p>` },
-      labs: [ { type: "explore", title: "Sign flipper",
+      labs: [ { type: "explore", title: "Sign tracker",
         intro: "Pick an expression. Each step shows what the outside number does to every term inside, sign included.",
-        presets: [ ["−(6x − 5y)", { e: 0 }], ["4(3 − 2x)", { e: 1 }], ["2(5x² − 3x) − 3(2x² + 4)", { e: 2 }], ["x(−x + 5) − 3x(x + 2)", { e: 3 }] ], init: { e: 0 },
-        calc: "const S=[[['−(6x − 5y)','Start. The lone minus sign means multiply by −1.'],['(−1)(6x) + (−1)(−5y)','−1 hits both terms.'],['−6x + 5y','One negative gives −; two negatives give +.']],[['4(3 − 2x)','Start.'],['4(3) + 4(−2x)','The 4 multiplies both terms, sign included.'],['12 − 8x','Usually written −8x + 12.']],[['2(5x² − 3x) − 3(2x² + 4)','Start. The second multiplier is −3, not 3.'],['10x² − 6x − 6x² − 12','−3 times +4 is −12.'],['4x² − 6x − 12','Combine the x² terms: 10 − 6 = 4.']],[['x(−x + 5) − 3x(x + 2)','Start. The second multiplier is −3x.'],['−x² + 5x − 3x² − 6x','−3x times +2 is −6x.'],['−4x² − x','Combine: −1 − 3 = −4 for x², 5 − 6 = −1 for x.']]][e]; const W=['−6x − 5y (only the first sign flipped)','12 + 8x (lost the minus on 2x)','4x² − 6x + 12 (used +3 instead of −3 on the 4)','−4x² + 11x (used +3x instead of −3x on the 2)'][e]; return {S,W,ans:S[S.length-1][0]};",
+        presets: [ ["−(4a + 7b − 2)", { e: 0 }], ["−5(2 − 3x) + 4x", { e: 1 }], ["x − 2(x + 3)", { e: 2 }], ["(x + 9)²", { e: 3 }] ], init: { e: 0 },
+        calc: "const S=[[['−(4a + 7b − 2)','Start. A lone minus sign in front means multiply by −1.'],['(−1)(4a) + (−1)(7b) + (−1)(−2)','All three terms get the −1.'],['−4a − 7b + 2','The positive terms turn negative; the negative one turns positive.']],[['−5(2 − 3x) + 4x','Start. The multiplier is −5, sign included.'],['−10 + 15x + 4x','−5 times −3x is +15x.'],['19x − 10','Combine the x-terms: 15 + 4 = 19.']],[['x − 2(x + 3)','Start. The −2 belongs to the group: do not work out x − 2 first.'],['x − 2x − 6','−2 times +3 is −6.'],['−x − 6','Combine the x-terms: 1 − 2 = −1.']],[['(x + 9)²','Start. Squaring means the group times itself.'],['(x + 9)(x + 9)','Write it as two groups.'],['x² + 9x + 9x + 81','Each term times each term: four products.'],['x² + 18x + 81','Combine the middle terms: the pattern is a² + 2ab + b².']]][e]; const W=['−4a + 7b − 2 (only the first sign flipped)','−11x − 10 (wrote −5 times −3x as −15x)','−x + 6 (wrote −2 times +3 as +6)','x² + 81 (squared each term and lost the middle 18x)'][e]; return {S,W,ans:S[S.length-1][0]};",
         read: [ ["k1", "= ${ans}"] ],
         note: "${S.map((s,i)=>(i?'→ ':'')+'<b>'+s[0]+'</b> <i>'+s[1]+'</i>').join('<br>')}<br>Trap choice: ${W}." } ]
     },
@@ -96,15 +96,16 @@ module.exports = {
 <li><b>\"For all values of x\".</b> This phrase means the two sides are the same expression, so you can match coefficients.</li>
 <li><b>Expressions in context.</b> A rectangle's perimeter ${M("2(l + w)")} with ${M("l = 3x − 2")} and ${M("w = x + 5")} is ${M("2(4x + 3) = 8x + 6")}. The area would be a product instead: ${M("(3x − 2)(x + 5)")}.</li>
 <li><b>Fractions with a sum on top.</b> ${M("(6x + 9)/3 = 2x + 3")}. Divide every term on top, not just the first.</li></ul>
-<p><b>Treat a repeated chunk as one thing.</b> If <span class="ls-math">5(x − 3) = 3(x − 3) + 8</span>, call x − 3 a single unknown U: 5U = 3U + 8, so U = 4, and x − 3 = 4. If the question asks for x − 3, the answer is 4; x = 7 is the trap waiting in the choices.</p>
-<p><b>a + b + c in one step.</b> If <span class="ls-math">(x − 2)² + 7 = ax² + bx + c</span> for all x, put x = 1 into both sides: the right side becomes a + b + c, and the left side is (1 − 2)² + 7 = 8.</p>
-<p><b>Geometry with terms.</b> A rectangle's area is <span class="ls-math">12x² + 20x</span> and one side is 4x. Divide each term by 4x to get the other side, 3x + 5. The perimeter is 2(4x) + 2(3x + 5) = 14x + 10. Adding just two sides (7x + 5) is a trap answer.</p>`
+<p><b>Treat a repeated chunk as one thing.</b> In ${M("(y + 6)/4 = (y + 6)/2 − 3")}, the chunk ${M("y + 6")} appears twice. Call it U: ${M("U/4 = U/2 − 3")}, so ${M("U/4 = 3")} and ${M("U = 12")}. If the question asks for ${M("y + 6")}, the answer is 12, and solving all the way to ${M("y = 6")} gives a trap choice.</p>
+<p><b>Plug in a smart value.</b> If ${M("(x + 5)(x − 1) + 2 = ax² + bx + c")} for all x, then ${M("x = 0")} wipes out the a and b terms: ${M("c = (5)(−1) + 2 = −3")}. In the same way, ${M("x = 1")} turns the right side into ${M("a + b + c")}.</p>
+<p><b>Geometry with terms.</b> A triangle has sides ${M("2x + 1")}, ${M("3x − 4")} and ${M("x + 6")}. Its perimeter is the sum of all three: ${M("6x + 3")}. Trap choices add only two of the sides or turn the −4 into +4.</p>`
     },
     {
       id: "timing", title: "Timing and checks",
       short: "Test a value like x = 2 in the original and your answer. Equivalent expressions always match.",
       body: `<p>To check an \"equivalent expression\" answer, plug in a simple value like ${M("x = 2")} into both the original and your choice. If they give different numbers, they aren't equivalent. Avoid 0 and 1, which make many expressions look alike, and if your two results match, try a second value: one match can be luck.</p>
-<p>In Desmos, graph the original and a choice; if they're equivalent, the two graphs lie exactly on top of each other.</p>`
+<p>In Desmos, graph the original and a choice; if they're equivalent, the two graphs lie exactly on top of each other.</p>
+<p>Desmos has limits, though. It won't simplify an expression for you, and an expression with an unknown constant like ${M("k")} only graphs if you add a slider for it. When the question asks for a constant or the choices use letters other than x, doing the algebra is usually faster.</p>`
     }
   ],
   check: [
@@ -112,21 +113,23 @@ module.exports = {
       why: ["5x − 2x = 3x and 3y + y = 4y.", "y on its own has a coefficient of 1, so 3y + y = 4y.", "The −2x is subtracted, not added.", "x-terms and y-terms are not like terms, so they can't combine."] },
     { lvl: "Easy", stem: `Which expression is equivalent to ${M("−4(3 − 2x)")}?`, choices: [`${M("8x − 12")}`, `${M("−12 − 8x")}`, `${M("8x + 12")}`, `${M("−12 − 2x")}`], answer: 0,
       why: ["−4 · 3 = −12 and −4 · (−2x) = +8x.", "This misses that negative times negative is positive.", "This flips the sign of the 12 too.", "This only multiplies the first term."] },
+    { lvl: "Easy", stem: `Which expression is equivalent to ${M("4(x + 2) + 3(x − 1)")}?`, choices: [`${M("7x + 5")}`, `${M("7x + 11")}`, `${M("7x − 1")}`, `${M("7x + 1")}`], answer: 0,
+      why: ["4x + 8 + 3x − 3 = 7x + 5.", "This makes 3 · (−1) positive.", "This doesn't multiply the 2 by 4.", "This multiplies only the x-terms, leaving + 2 and − 1."] },
     { lvl: "Medium", stem: `Which expression is equivalent to ${M("2(x² − 3x) − (x² − 6x + 1)")}?`, choices: [`${M("x² − 1")}`, `${M("x² − 12x − 1")}`, `${M("x² − 12x + 1")}`, `${M("3x² − 12x + 1")}`], answer: 0,
       why: ["2x² − 6x − x² + 6x − 1 = x² − 1. The x-terms cancel.", "This doesn't flip the sign of −6x when subtracting the group.", "This flips none of the signs in the second group.", "This adds the second group instead of subtracting it."] },
     { lvl: "Medium", stem: `When ${M("(2x + 3)(x − 4)")} is written as ${M("ax² + bx + c")}, what is the value of ${M("b")}?`, num: -5,
       exp: "2x · x = 2x², 2x · (−4) = −8x, 3 · x = 3x, 3 · (−4) = −12. The x-terms give −8x + 3x = −5x, so b = −5." },
+    { lvl: "Medium", stem: `A rectangle has a length of ${M("4x − 3")} and a width of ${M("2x + 1")}. Which expression gives its perimeter?`, choices: [`${M("12x − 4")}`, `${M("6x − 2")}`, `${M("12x + 8")}`, `${M("8x² − 2x − 3")}`], answer: 0,
+      why: ["2(4x − 3) + 2(2x + 1) = 8x − 6 + 4x + 2 = 12x − 4.", "This adds the length and width once; a perimeter goes around both pairs of sides.", "This treats −3 as +3: 2(6x + 4).", "That's the area, length times width."] },
+    { lvl: "Medium", stem: `If ${M("6(x + 2) − 5 = 2(x + 2) + 11")}, what is the value of ${M("x + 2")}?`, choices: ["2", "4", "16", "1.5"], answer: 1,
+      why: ["That is x. The question asks for x + 2.", "Treat x + 2 as one unknown U: 6U − 5 = 2U + 11, so 4U = 16 and U = 4.", "16 is 4U, before dividing by 4.", "This moves the −5 across without changing its sign: 4U = 11 − 5 = 6, so U = 1.5."] },
+    { lvl: "Medium", stem: `Which expression is equivalent to ${M("(x − 6)²")}?`, choices: [`${M("x² − 12x + 36")}`, `${M("x² + 36")}`, `${M("x² − 36")}`, `${M("x² − 6x + 36")}`], answer: 0,
+      why: ["(x − 6)(x − 6) = x² − 6x − 6x + 36 = x² − 12x + 36.", "This squares each term separately and drops the middle term, −12x.", "This squares each term, loses the middle term and gives 36 a minus sign.", "This writes only one of the two −6x middle products."] },
     { lvl: "Hard", stem: `The expression ${M("k(4x − 6) + 2x")} is equivalent to ${M("14x − 18")}, where ${M("k")} is a constant. What is the value of ${M("k")}?`, num: 3,
       exp: "k(4x − 6) + 2x = (4k + 2)x − 6k. Matching: 4k + 2 = 14 gives k = 3, and −6k = −18 also gives k = 3 ✓" },
-    { lvl: "Easy", stem: `Which expression is equivalent to ${M("4(x + 2) + 3(x − 1)")}?`, choices: [`${M("7x + 5")}`, `${M("7x + 11")}`, `${M("7x − 1")}`, `${M("7x + 1")}`], answer: 0,
-      why: ["4x + 8 + 3x − 3 = 7x + 5.", "This makes 3 · (−1) positive.", "This doesn't multiply the 2 by 4.", "This multiplies only the x-terms, leaving + 2 and − 1."] },
-    { lvl: "Medium", stem: `A rectangle has a length of ${M("3x − 2")} and a width of ${M("x + 5")}. Which expression gives its perimeter?`, choices: [`${M("8x + 6")}`, `${M("4x + 3")}`, `${M("8x + 14")}`, `${M("3x² + 13x − 10")}`], answer: 0,
-      why: ["2(3x − 2) + 2(x + 5) = 6x − 4 + 2x + 10 = 8x + 6.", "This adds the length and width once; a perimeter goes around both pairs of sides.", "This treats −2 as +2.", "That's the area, length times width."] },
     { lvl: "Hard", stem: `If ${M("(ax + 3)(x − 2) − ax² = 5x − 6")} for all values of ${M("x")}, where ${M("a")} is a constant, what is the value of ${M("a")}?`, num: -1,
       exp: "Expand: ax² − 2ax + 3x − 6 − ax² = (3 − 2a)x − 6. Matching with 5x − 6: 3 − 2a = 5, so a = −1." },
-    { lvl: "Medium", stem: "If 7(2x + 1) = 4(2x + 1) + 15, what is the value of 2x + 1?", choices: ["2", "5", "15", "3"], answer: 1,
-      why: ["That is x. The question asks for 2x + 1.", "Treat 2x + 1 as one unknown U: 7U = 4U + 15, so 3U = 15 and U = 5.", "15 is 3U, before dividing by 3.", "3 is the difference of the coefficients, 7 − 4."] },
-    { lvl: "Hard", stem: "If (2x − 3)² + 4 = ax² + bx + c for all values of x, where a, b and c are constants, what is the value of a + b + c?", num: "5", exp: "Put x = 1 into both sides. The right side becomes a + b + c. The left side is (2 − 3)² + 4 = 1 + 4 = 5. (Expanding gives 4x² − 12x + 13, and 4 − 12 + 13 = 5.)" }
+    { lvl: "Hard", stem: `If ${M("(3x + 1)² − 2x = ax² + bx + c")} for all values of ${M("x")}, where ${M("a")}, ${M("b")} and ${M("c")} are constants, what is the value of ${M("a − b + c")}?`, num: 6, exp: "Put x = −1 into both sides. The right side becomes a − b + c. The left side is (−3 + 1)² − 2(−1) = 4 + 2 = 6. (Expanding gives 9x² + 4x + 1, and 9 − 4 + 1 = 6.)" }
   ],
   takeaway: "Distribute to every term (signs included), then combine only terms with matching letter parts. If two expressions are equal for all x, match their coefficients."
 };

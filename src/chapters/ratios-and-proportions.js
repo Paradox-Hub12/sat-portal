@@ -31,8 +31,8 @@ module.exports = {
 <p><b>Part to part, or part to whole?</b> A fruit bowl has 6 apples, 9 pears and 3 plums. Apples to pears is 6 : 9 = 2 : 3. Apples to <i>all the fruit</i> is 6 : 18 = 1 : 3. Same apples, two different ratios. Before you write anything, decide which one the question wants. Mixing them up is the most common ratio mistake on the test.</p>`,
       labs: [ { type: "explore", title: "Part to part vs part to whole",
         intro: "Set the two groups. Doubling both changes the counts but not the ratios or the bar.",
-        params: [ { k: "a", label: "Group A", min: 1, max: 20, v: 4 }, { k: "b", label: "Group B", min: 1, max: 20, v: 6 } ],
-        presets: [ ["4 and 6", { a: 4, b: 6 }], ["Double: 8 and 12", { a: 8, b: 12 }], ["14 and 13", { a: 14, b: 13 }], ["5 and 15", { a: 5, b: 15 }] ],
+        params: [ { k: "a", label: "Group A", min: 1, max: 20, v: 3 }, { k: "b", label: "Group B", min: 1, max: 20, v: 9 } ],
+        presets: [ ["3 and 9", { a: 3, b: 9 }], ["Double: 6 and 18", { a: 6, b: 18 }], ["7 and 8", { a: 7, b: 8 }], ["10 and 15", { a: 10, b: 15 }] ],
         calc: "const g=gcd(a,b), t=a+b, g2=gcd(a,t); return {g,t,g2,wa:260*a/t};",
         read: [ ["k1", "A : B = ${a/g} : ${b/g}"], ["k2", "A : total = ${a/g2} : ${t/g2}"], ["k0", "A is ${fmt(100*a/t,1)}% of the total"] ],
         note: "Raw counts ${a} and ${b}, total ${t}. Part to part compares A with B; part to whole compares A with all ${t}.",
@@ -44,8 +44,8 @@ module.exports = {
       body: `<p>If the ratio of boys to girls in a class of 32 is 3 : 5, there are 3 + 5 = 8 parts, so each part is 32 ÷ 8 = 4 students: 12 boys and 20 girls.</p>
 <p>A ratio can also be written as a fraction of the whole: boys are ${M("3/8")} of the class. Don't confuse ${M("3/5")} (boys to girls) with ${M("3/8")} (boys to everyone).</p>
 <p>The same method works with three parts. Money shared in the ratio ${M("2 : 3 : 7")} has 12 parts, so if the total is $360, one part is $30 and the shares are $60, $90 and $210.</p>
-<p><b>The multiplier k.</b> "The ratio of red to blue is 3 : 5" does not mean 3 red and 5 blue. Write <b>red = 3k</b>, <b>blue = 5k</b>, so the <b>total = 8k</b> and the <b>difference = 2k</b>. The question always gives one real number (a total, one part, or a difference). Match it to the right k-expression, solve for k, and multiply back.</p>
-<p><b>A free check.</b> If the items are whole things, the total must be a multiple of 3 + 5 = 8. A choice like 50 can be crossed out at a glance.</p>`,
+<p><b>Give the ratio a scale.</b> A parking lot with trucks and cars in the ratio 4 : 9 might hold 4 and 9 vehicles, or 40 and 90, or 400 and 900. So write trucks = <b>4k</b> and cars = <b>9k</b> for some unknown k. Everything else follows: all the vehicles make <b>13k</b>, and cars outnumber trucks by <b>5k</b>. The question will hand you one actual count. Set it equal to the matching expression, find k, then scale back up.</p>
+<p><b>A quick filter.</b> With whole items, the total has to be a multiple of ${M("4 + 9 = 13")}, so a choice like 50 can't be the number of vehicles.</p>`,
       lab: { type: "steps", title: "Ratio walkthrough",
         intro: "Step through each one.",
         sets: [
@@ -54,13 +54,13 @@ module.exports = {
             ["32 ÷ 8 = 4 per part", "One part is 4 students."],
             ["12 boys, 20 girls", "3 × 4 and 5 × 4. Check: 12 + 20 = 32 ✓"]] }
         ] },
-      labs: [ { type: "explore", title: "Blocks of k",
-        intro: "Each block holds k items. Grow k and the counts grow, but the number of blocks, and so the ratio, never changes.",
+      labs: [ { type: "explore", title: "Same boxes, any k",
+        intro: "Every box stands for the same unknown amount, k. Slide k: the counts change, but each row keeps its number of boxes, and that is the ratio.",
         params: [ { k: "k", label: "Items per block k", min: 1, max: 12, v: 4 } ],
         presets: [ ["3 : 4", { p: 3, q: 4 }], ["2 : 5", { p: 2, q: 5 }], ["5 : 6", { p: 5, q: 6 }], ["7 : 2", { p: 7, q: 2 }] ], init: { p: 3, q: 4 },
         calc: "let s=''; for(let i=0;i<p;i++) s+=R(30+i*36,20,32,32,'ch-fillA')+T(46+i*36,41,k,'k0','middle'); for(let i=0;i<q;i++) s+=R(30+i*36,70,32,32,'ch-fillB')+T(46+i*36,91,k,'k0','middle'); return {blocks:s};",
-        read: [ ["k1", "A = ${p}k = ${p*k}"], ["k2", "B = ${q}k = ${q*k}"], ["k0", "total = ${p+q}k = ${(p+q)*k}"] ],
-        note: "Difference |A − B| = ${Math.abs(p-q)}k = ${Math.abs(p-q)*k}. Any total must be a multiple of ${p+q}.",
+        read: [ ["k1", "A = ${tm(p,'k')} = ${p*k}"], ["k2", "B = ${tm(q,'k')} = ${q*k}"], ["k0", "total = ${tm(p+q,'k')} = ${(p+q)*k}"] ],
+        note: "Difference |A − B| = ${tm(Math.abs(p-q),'k')} = ${Math.abs(p-q)*k}. Any total must be a multiple of ${p+q}.",
         svg: { w: 320, h: 120, alt: "Rows of blocks for each group", t: "${blocks}" } } ],
       worked: { title: "Worked example: a difference clue",
         stem: "In a choir, the ratio of altos to sopranos is 3 : 7. There are 20 more sopranos than altos. How many singers are in the choir?",
@@ -77,15 +77,9 @@ module.exports = {
 <p>If 3 liters of blue paint mix with 2 liters of yellow, then for 4.5 liters of blue: ${M("3/2 = 4.5/y")}, so ${M("3y = 9")} and y = 3 liters of yellow. Before cross-multiplying, check that the units line up: blue over yellow on both sides.</p>
 <p><b>Three ways to solve.</b> Cross-multiplying always works. A <b>scale factor</b> is often faster: in ${M("4/7 = x/63")}, 63 is 7 × 9, so x is 4 × 9. A <b>unit rate</b> is best for real-world amounts: if 6 notebooks cost $15, one costs $2.50, so 14 cost $35.</p>
 <p>When two quantities are always in the same ratio, they are <b>proportional</b>: ${M("y = kx")} for a constant ${M("k")}. Doubling one doubles the other, and the graph is a straight line through the origin.</p>
-<p><b>Cross-products test a proportion.</b> 2/3 = 8/12 because 2 × 12 = 3 × 8 = 24. But 3/4 and 4/8 are not equal: 24 ≠ 16.</p>
-<p><b>Two habits.</b> Keep the units in the same places on both sides (miles over hours = miles over hours), and put the unknown on top where you can, so one multiplication finishes it.</p>
-<p><b>Chaining units.</b> For a two-step conversion, multiply by fractions that are each worth 1, arranged so the unwanted units cancel: 2 gallons × (3.785 liters / 1 gallon) × (1,000 mL / 1 liter) = 7,570 mL.</p>
-<div class="ch-wrap"><table class="ch-data"><thead><tr><th scope="col">Kind</th><th scope="col">Facts worth knowing</th></tr></thead><tbody>
-<tr><th scope="row">Metric length</th><td>1 m = 100 cm = 1,000 mm; 1 km = 1,000 m</td></tr>
-<tr><th scope="row">US length</th><td>1 ft = 12 in; 1 yd = 3 ft; 1 mile = 5,280 ft</td></tr>
-<tr><th scope="row">Volume</th><td>1 L = 1,000 mL; 1 gallon ≈ 3.785 L</td></tr>
-<tr><th scope="row">Time</th><td>1 hour = 60 minutes = 3,600 seconds</td></tr>
-</tbody></table></div>`,
+<p><b>Cross-products test a proportion.</b> ${M("5/6 = 15/18")} because ${M("5 × 18 = 6 × 15 = 90")}. But 4/9 and 6/13 are not equal: ${M("4 × 13 = 52")} while ${M("9 × 6 = 54")}.</p>
+<p><b>Label before you solve.</b> Write the unit or category next to each number. If the left fraction is kilometers over hours, the right one must be kilometers over hours too. It also helps to keep the unknown in a numerator, so a single multiplication finishes the job.</p>
+<p>Converting between units is a proportion problem too; the next chapter, on rates and unit conversions, shows how to chain conversion factors and lists the facts worth knowing.</p>`,
       trap: { title: "Trap: mixing part and whole", html: `<p>If juice and water are mixed 2 : 3, juice is ${M("2/5")} of the drink, not ${M("2/3")}. Use part : part or part : whole consistently.</p>` },
       lab: { type: "steps", title: "Proportion walkthrough",
         intro: "Step through each one.",
@@ -101,9 +95,9 @@ module.exports = {
         ] },
       labs: [ { type: "explore", title: "Line up the units",
         intro: "Pick a situation, then try both setups. A flipped fraction gives a nonsense answer.",
-        presets: [ ["Drive: 120 km in 2 h → 5 h", { s: 0 }], ["Notebooks: 3 for $4.50 → 8", { s: 1 }], ["Rain: 2.4 cm in 6 h → 15 h", { s: 2 }], ["Feet: 1 ft = 12 in → 7.5 ft", { s: 3 }] ], init: { s: 0 },
+        presets: [ ["Cyclist: 45 km in 3 h → 7 h", { s: 0 }], ["Seeds: 5 packets for $8 → 12", { s: 1 }], ["Snow: 9 cm in 4 h → 10 h", { s: 2 }], ["Fabric: 3 m for $21 → 8 m", { s: 3 }] ], init: { s: 0 },
         toggles: [ { k: "fl", label: "Flip the second fraction (trap)", v: false } ],
-        calc: "const S=[[120,'km',2,'h',5],[4.5,'dollars',3,'notebooks',8],[2.4,'cm',6,'h',15],[12,'in',1,'ft',7.5]][s]; const [top,tu,bot,bu,giv]=S; const good=top*giv/bot, bad=top/(bot*giv); return {top,tu,bot,bu,giv,good,bad,x:fl?bad:good};",
+        calc: "const S=[[45,'km',3,'h',7],[8,'dollars',5,'packets',12],[9,'cm',4,'h',10],[21,'dollars',3,'m',8]][s]; const [top,tu,bot,bu,giv]=S; const good=top*giv/bot, bad=bot*giv/top; return {top,tu,bot,bu,giv,good,bad,x:fl?bad:good};",
         read: [ ["k1", "${fmt(top)} ${tu} / ${fmt(bot)} ${bu}"], ["${fl?'k3':'k2'}", "${fl?fmt(giv)+' '+bu+' / x':'x / '+fmt(giv)+' '+bu}"], ["k0", "x = ${fmt(x,4)}"] ],
         note: "${fl?'<span class=ch-no>The right side has '+bu+' on top and the left has '+tu+' on top. Cross-multiplying gives x = '+fmt(bad,4)+', which makes no sense.</span>':'Units match: '+tu+' over '+bu+' on both sides. Multiply both sides by '+fmt(giv)+': x = '+fmt(top)+' × '+fmt(giv)+' ÷ '+fmt(bot)+' = <b>'+fmt(good)+' '+tu+'</b>.'}" } ]
     },
@@ -113,15 +107,15 @@ module.exports = {
       body: `<p>Some questions give a ratio, then add or remove something and give a new ratio. Since the original amounts are unknown multiples of the ratio, write them as ${M("2k")} and ${M("3k")}.</p>
 <p>Example: a club has members and guests in the ratio 2 : 3. After 5 more members and 5 more guests arrive, the ratio is 3 : 4. So ${M("(2k + 5)/(3k + 5) = 3/4")}. Cross-multiply: ${M("8k + 20 = 9k + 15")}, so ${M("k = 5")}. There were 10 members and 15 guests at first, and 15 and 20 after (15 : 20 = 3 : 4 ✓).</p>
 <p>Notice that adding the same number to both parts changes the ratio. Ratios stay the same only when both parts are <i>multiplied</i> by the same number.</p>
-<p class="ch-warn"><b>Never add straight onto the ratio numbers.</b> Adding 6 to the first group of a 2 : 3 ratio does not make 8 : 3. If there were really 20 and 30, adding 6 gives 26 : 30 = 13 : 15. Always attach k first.</p>
-<p><b>Read the time frame.</b> After solving for k, check whether the question wants the count <i>before</i> the change (2k) or <i>after</i> it (2k + 6). Both are usually among the choices.</p>`,
-      labs: [ { type: "explore", title: "Ratio shift: trap vs reality",
+<p class="ch-warn"><b>Never add straight onto the ratio numbers.</b> Adding 4 to the first group of a 5 : 2 ratio does not make 9 : 2. If there were really 15 and 6, adding 4 gives 19 : 6. Always attach k first.</p>
+<p><b>Read the time frame.</b> After solving for k, check whether the question wants the count <i>before</i> the change (5k) or <i>after</i> it (5k + 4). Both are usually among the choices.</p>`,
+      labs: [ { type: "explore", title: "When a ratio changes",
         intro: "The starting ratio is 3 : 4, with a hidden multiplier k. Add or remove items from each group and compare the naive answer with the real one.",
-        params: [ { k: "k", label: "Hidden k", min: 1, max: 12, v: 5 }, { k: "da", label: "Change to group A", min: -10, max: 10, v: 5 }, { k: "db", label: "Change to group B", min: -10, max: 10, v: 0 } ],
+        params: [ { k: "k", label: "Hidden k", min: 1, max: 12, v: 5 }, { k: "da", label: "Change to group A", min: -6, max: 10, v: 5 }, { k: "db", label: "Change to group B", min: -6, max: 10, v: 0 } ],
         presets: [ ["A + 5", { k: 5, da: 5, db: 0 }], ["Both + 4", { k: 8, da: 4, db: 4 }], ["A − 3, B + 3", { k: 6, da: -3, db: 3 }] ],
-        calc: "const A0=3*k,B0=4*k,A1=A0+da,B1=B0+db; const g=gcd(A1,B1)||1; const n1=3+da,n2=4+db; return {A0,B0,A1,B1,g,n1,n2};",
-        read: [ ["k3", "naive: ${n1} : ${n2}"], ["k1", "real: ${A1} : ${B1} = ${A1/g} : ${B1/g}"] ],
-        note: "${A1<0||B1<0?'<span class=ch-no>A group cannot go below zero.</span>':'The groups started at 3k = '+A0+' and 4k = '+B0+' and ended at '+A1+' and '+B1+'. A question would give you the new ratio '+(A1/g)+' : '+(B1/g)+' and you would solve (3k '+sg(da)+') / (4k '+sg(db)+') = '+(A1/g)+'/'+(B1/g)+' to get back k = '+k+'.'}" } ]
+        calc: "const A0=3*k,B0=4*k,A1=A0+da,B1=B0+db; const ok=A1>0&&B1>0; const g=ok?gcd(A1,B1):1; const n1=3+da,n2=4+db; const ea=da===0?'3k':'(3k '+sg(da)+')', eb=db===0?'4k':'(4k '+sg(db)+')'; return {A0,B0,A1,B1,g,n1,n2,ok,ea,eb};",
+        read: [ ["k3", "${n1>0&&n2>0?'naive: '+n1+' : '+n2:'naive: '+n1+' : '+n2+' (not even a ratio)'}"], ["k1", "${ok?'real: '+A1+' : '+B1+' = '+(A1/g)+' : '+(B1/g):'real: no ratio'}"] ],
+        note: "${!ok?'<span class=ch-no>With k = '+k+', the groups start at '+A0+' and '+B0+', so this change would leave a group with zero or fewer items. Raise k or remove fewer.</span>':'The groups started at 3k = '+A0+' and 4k = '+B0+' and ended at '+A1+' and '+B1+'. A question would give you the new ratio '+(A1/g)+' : '+(B1/g)+' and you would solve '+ea+' / '+eb+' = '+(A1/g)+'/'+(B1/g)+' to get back k = '+k+'.'}" } ]
     },
     {
       id: "linked", title: "Linked ratios and mixtures",
@@ -129,7 +123,7 @@ module.exports = {
       body: `<p>If ${M("a : b = 2 : 5")} and ${M("b : c = 3 : 4")}, make b the same in both: multiply the first by 3 and the second by 5. Then ${M("a : b : c = 6 : 15 : 20")}, so ${M("a : c = 6 : 20 = 3 : 10")}.</p>
 <p><b>Mixtures</b> are ratios in disguise. The key is to track the ingredient that <b>doesn't change</b>. Add water to a salt solution and the salt stays the same while the total grows. Add pure juice to a drink and the water stays the same.</p>
 <p><b>Why you can't just glue them.</b> In a : b = 2 : 5 the b-group is 5 units; in b : c = 3 : 4 it is 3 units. Those are different unit sizes. Scale both so b becomes the least common multiple (15), and every part is measured in the same units.</p>
-<p><b>With a total.</b> Laptops : tablets = 2 : 3 and tablets : monitors = 4 : 5, 70 devices in all. Make tablets 12: 8 : 12 : 15. That's 35k = 70, so k = 2 and there are 16 laptops.</p>`,
+<p><b>With a total.</b> A rental shop's bikes : scooters = 3 : 4 and scooters : skateboards = 6 : 5, with 93 of these in all. Make scooters 12 in both: 9 : 12 : 10. That's ${M("31k = 93")}, so k = 3 and there are 27 bikes.</p>`,
       worked: { title: "Worked example: strengthen a mixture",
         stem: "A 10-liter drink is 30% juice. How many liters of pure juice must be added to make the drink 50% juice?",
         steps: [
@@ -151,13 +145,21 @@ module.exports = {
       body: `<p>A map key like 1 cm : 25 km is a ratio, so map questions are proportions: 3.2 cm on the map is 3.2 × 25 = 80 km.</p>
 <p>Similar shapes work the same way: each length of the bigger shape is k times the matching length of the smaller one. The catch comes with area and volume. If every length is multiplied by k:</p>
 <ul><li>lengths, perimeters, heights: × k</li><li>areas: × k²</li><li>volumes: × k³</li></ul>
-<p>So if two similar triangles have sides in the ratio 1 : 3, their areas are in the ratio 1 : 9. The geometry chapter on area and volume has labs for this.</p>`,
+<p>So if two similar triangles have sides in the ratio 1 : 3, their areas are in the ratio 1 : 9. Two similar jars with heights in the ratio 1 : 2 hold volumes in the ratio ${M("1 : 2³ = 1 : 8")}: the bigger jar holds 8 times as much, not twice as much.</p>`,
+      labs: [ { type: "explore", title: "Scale up by k",
+        intro: "Slide the scale factor k. Watch a length, an area and a volume grow at different speeds.",
+        params: [ { k: "k", label: "Scale factor k", min: 1, max: 4, step: 0.5, v: 2 } ],
+        presets: [ ["k = 1.5", { k: 1.5 }], ["k = 2", { k: 2 }], ["k = 3", { k: 3 }] ],
+        calc: "const k2=k*k, k3=k*k*k, s0=22, s1=s0*k, u=3.3; let g=R(20,100-s0,s0,s0,'ch-fillB')+R(60,100-s1,s1,s1,'ch-fillA')+T(31,112,'1','k2','middle')+T(60+s1/2,112,'× '+fmt(k),'k2','middle'); [['length',k,'ch-fillB'],['area',k2,'ch-fillB'],['volume',k3,'ch-fillA']].forEach((b,n)=>{ const y=124+n*22; g+=T(84,y+13,b[0],'k0','end')+R(90,y,b[1]*u,16,b[2])+T(94+b[1]*u,y+13,'× '+fmt(b[1]),'k2','start'); }); return {k2,k3,g};",
+        read: [ ["k1", "lengths × ${fmt(k)}"], ["k2", "areas × ${fmt(k)}² = × ${fmt(k2,3)}"], ["k0", "volumes × ${fmt(k)}³ = × ${fmt(k3,3)}"] ],
+        note: "A shape whose lengths are ${fmt(k)} times as long has ${fmt(k2,3)} times the area and ${fmt(k3,3)} times the volume.${k===1?' At k = 1 nothing changes.':''}",
+        svg: { w: 320, h: 196, alt: "A small square, a square scaled by k, and bars comparing the length, area and volume factors", t: "${g}" } } ],
       lab: { type: "choices", title: "Which power of k?", intro: "Tap each answer to see why it works or fails.",
         sets: [
           { name: "Area", stem: `<p>Triangle DEF is similar to triangle ABC, and each side of DEF is 4 times as long as the matching side of ABC. The area of ABC is 11 square inches. What is the area of DEF?</p>`,
             choices: [["176 square inches", true, "Area scales by k² = 16: 11 × 16 = 176."], ["44 square inches", false, "That scales area by k = 4. Areas need k²."], ["704 square inches", false, "That's k³ = 64, the rule for volume."], ["15 square inches", false, "Adding 4 never scales anything."]] },
           { name: "Map", stem: `<p>On a map, 2 centimeters represent 15 kilometers. Two lakes are 9 centimeters apart on the map. How far apart are they in real life?</p>`,
-            choices: [["67.5 kilometers", true, "15/2 = 7.5 km per cm, and 9 × 7.5 = 67.5."], ["135 kilometers", false, "That uses 15 km per centimeter, ignoring the 2."], ["1.2 kilometers", false, "That divides the wrong way: 2 × 9 ÷ 15 = 1.2. The real distance must be bigger than the map distance."], ["22 kilometers", false, "That adds instead of scaling."]] }
+            choices: [["67.5 kilometers", true, "15/2 = 7.5 km per cm, and 9 × 7.5 = 67.5."], ["135 kilometers", false, "That uses 15 km per centimeter, ignoring the 2."], ["1.2 kilometers", false, "That divides the wrong way: 2 × 9 ÷ 15 = 1.2. The real distance must be bigger than the map distance."], ["24 kilometers", false, "That adds instead of scaling: 15 + 9 = 24."]] }
         ] }
     },
     {
@@ -167,12 +169,8 @@ module.exports = {
 <li><b>Mismatched units.</b> A recipe in cups and a question in tablespoons, or a scale in centimeters and a distance in meters. Convert so each position in the proportion has one unit.</li>
 <li><b>The answer is a different part.</b> You find one part, but the question asks for the total, or the difference between two parts.</li>
 <li><b>Ratio in a table.</b> Two-way tables hide ratios: \"what is the ratio of students who chose art to students who chose music among seniors only?\" Read only the row asked about.</li>
-<li><b>Changing totals.</b> Items added or removed after the first ratio. Use the ${M("k")} method above.</li></ul>
-<p><b>Four traps in one list.</b></p>
-<ol><li><b>Part vs whole.</b> Is the second number the other group, or everything?</li>
-<li><b>Adding to ratio numbers.</b> Attach k before you add or subtract.</li>
-<li><b>Flipped units.</b> Label each fraction; mismatched units jump out.</li>
-<li><b>Area with k.</b> Lengths use k, areas k², volumes k³.</li></ol>`
+<li><b>Changing totals.</b> Items added or removed after the first ratio. Use the ${M("k")} method above.</li>
+<li><b>Scaled figures.</b> A scale factor on lengths is squared for areas and cubed for volumes.</li></ul>`
     },
     {
       id: "timing", title: "Timing and checks",
@@ -192,16 +190,18 @@ module.exports = {
       why: ["54 ÷ 12 = 4.5 inches.", "This multiplies instead of dividing.", "This subtracts 12.", "This adds 12."] },
     { lvl: "Medium", stem: `If ${M("a : b = 3 : 4")} and ${M("b : c = 6 : 5")}, what is ${M("a : c")}?`, choices: ["9 : 10", "3 : 5", "3 : 4", "5 : 8"], answer: 0,
       why: ["Make b equal 12 in both: a : b : c = 9 : 12 : 10, so a : c = 9 : 10.", "This uses 3 : 5 without matching b.", "This repeats a : b.", "This multiplies across in the wrong way: 3 × 5 and 4 × 6 give 15 : 24, which is 5 : 8."] },
-    { lvl: "Hard", stem: "A 12-liter solution is 25% salt. How many liters of water must be added to make it 20% salt?", num: 3,
-      exp: "Salt: 0.25 × 12 = 3 liters, which doesn't change. 3 / (12 + w) = 0.20 gives 12 + w = 15, so w = 3." },
     { lvl: "Medium", stem: "A bakery uses 4 cups of flour for every 30 rolls it makes. How many cups of flour does it need to make 75 rolls?", num: 10,
       exp: "The rolls go from 30 to 75, a factor of 2.5, so the flour is 4 × 2.5 = 10 cups. Or: 4/30 = f/75 gives 30f = 300 and f = 10." },
+    { lvl: "Medium", stem: "A jar holds red, blue and green beads. The ratio of red to blue is 3 : 2, and the ratio of blue to green is 3 : 4. There are 92 beads in all. How many blue beads are there?", choices: ["36", "24", "32", "23"], answer: 1,
+      why: ["That's the red count.", "Make blue 6 in both: red : blue : green = 9 : 6 : 8, so 23k = 92, k = 4 and blue = 24.", "That's the green count.", "That's 9 + 6 + 8, the number of parts, not a bead count."] },
+    { lvl: "Hard", stem: "A 12-liter solution is 25% salt. How many liters of water must be added to make it 20% salt?", num: 3,
+      exp: "Salt: 0.25 × 12 = 3 liters, which doesn't change. 3 / (12 + w) = 0.20 gives 12 + w = 15, so w = 3." },
     { lvl: "Hard", stem: "A bag holds red and green tokens in the ratio 3 : 5. After 8 red tokens are added, the bag holds equal numbers of red and green tokens. How many green tokens are in the bag?", num: 20,
       exp: "Write the amounts as 3k and 5k. Then 3k + 8 = 5k, so k = 4. Green tokens: 5 × 4 = 20 (and red goes from 12 to 20)." },
     { lvl: "Hard", stem: "A shelf holds fiction and nonfiction books in the ratio 5 : 3. After 6 fiction books are removed and 6 nonfiction books are added, the shelf holds equal numbers of each. How many fiction books are on the shelf after the change?", num: 24,
       exp: "Fiction = 5k, nonfiction = 3k. After the change, 5k − 6 = 3k + 6, so k = 6. Fiction started at 30 and is now 30 − 6 = 24. (30 is the count before the change.)" },
-    { lvl: "Medium", stem: "A jar holds red, blue and green beads. The ratio of red to blue is 3 : 2, and the ratio of blue to green is 3 : 4. There are 92 beads in all. How many blue beads are there?", choices: ["36", "24", "32", "23"], answer: 1,
-      why: ["That's the red count.", "Make blue 6 in both: red : blue : green = 9 : 6 : 8, so 23k = 92, k = 4 and blue = 24.", "That's the green count.", "That's 9 + 6 + 8, the number of parts, not a bead count."] }
+    { lvl: "Hard", stem: "Two storage boxes are similar in shape. Each edge of the larger box is 2.5 times as long as the matching edge of the smaller box. The smaller box holds 16 liters. How many liters does the larger box hold?", num: 250,
+      exp: "Volume scales by the cube of the length factor: 2.5³ = 15.625. So the larger box holds 16 × 15.625 = 250 liters. (16 × 2.5 = 40 uses lengths, and 16 × 6.25 = 100 uses areas.)" }
   ],
   takeaway: "A ratio describes shape, not size: turn it into parts of a whole, line up units before cross-multiplying, and use 3k and 5k when amounts change. Scale linked ratios to share a value, and in mixtures track the amount that stays fixed."
 };

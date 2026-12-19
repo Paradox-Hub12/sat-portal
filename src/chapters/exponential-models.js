@@ -49,8 +49,9 @@ module.exports = {
     {
       id: "write", title: "Writing and reading the model",
       short: "Start value times (1 ± rate) to the power of the number of periods.",
-      body: `<p>Every exponential model has the shape ${M("y = a · bᵗ")}. When ${M("t = 0")}, ${M("b⁰ = 1")}, so ${M("y = a")}: <b>a is the starting value</b>, which is also the y-intercept of the graph. <b>b is the growth factor</b>, what you multiply by each period. If ${M("b > 1")}, the amount grows by ${M("(b − 1)")} as a percent; if ${M("b < 1")}, it shrinks by ${M("(1 − b)")}.</p>
+      body: `<p>Every exponential model has the shape ${M("y = a · bᵗ")}. When ${M("t = 0")}, ${M("b⁰ = 1")}, so ${M("y = a")}: <b>a is the starting value</b>, which is also the y-intercept of the graph. <b>b is the growth factor</b>, what you multiply by each period. If ${M("b > 1")}, the amount grows by ${M("(b − 1) × 100%")} each period; if ${M("b < 1")}, it shrinks by ${M("(1 − b) × 100%")} each period.</p>
 <p>In ${M("V(t) = 1,200(0.9)ᵗ")}, 1,200 is the value at ${M("t = 0")} and 0.9 means each year's value is 90% of the year before, a 10% decrease.</p>
+<p><b>Reading a model in context.</b> A hiking club has ${M("C(t) = 250(1.12)ᵗ")} members t years after it was founded. What does 250 represent? Put in t = 0: ${M("C(0) = 250")}, so 250 is the number of members when the club was founded. What percent does 1.12 show? ${M("1.12 − 1 = 0.12")}, so membership grows by 12% each year.</p>
 <p>When the period isn't 1 unit, put it in the exponent: a medicine with a half-life of 6 hours follows ${M("A = 80(1/2)^(t/6)")}.</p>`,
       lab: { type: "steps", title: "Build the model",
         intro: "Step through each situation.",
@@ -78,34 +79,35 @@ module.exports = {
           ["Compute.", `${M("200 · 2⁴ = 200 · 16 = 3,200")}.`]] },
       labs: [ { type: "explore", title: "Growth or decay?",
         intro: "Set the starting value a and the percent change r. The base b = 1 + r is what you multiply by each step.",
-        params: [ { k: "a", label: "Starting value a", min: 10, max: 500, step: 10, v: 250 }, { k: "r", label: "Percent change per step", min: -50, max: 100, v: 6 } ],
-        presets: [ ["+6%", { a: 250, r: 6 }], ["−20%", { a: 100, r: -20 }], ["0%", { a: 100, r: 0 }], ["+100% (doubling)", { a: 20, r: 100 }] ],
-        calc: "const b=1+r/100, y10=a*Math.pow(b,10), top=Math.max(a,a*Math.pow(b,15))*1.1; return {b,y10,top};",
-        read: [ ["k0", "y = ${fmt(a)}(${fmt(b,3)})ᵗ"], ["k1", "b = 1 ${r<0?'−':'+'} ${fmt(Math.abs(r)/100,3)} = ${fmt(b,3)}"], ["k2", "at t = 10: ${fmt(y10,1)}"] ],
+        params: [ { k: "a", label: "Starting value a", min: 10, max: 500, step: 10, v: 150 }, { k: "r", label: "Percent change per step", min: -50, max: 100, v: 12 } ],
+        presets: [ ["+12%", { a: 150, r: 12 }], ["+3% (slow)", { a: 300, r: 3 }], ["−35%", { a: 400, r: -35 }], ["−50% (halving)", { a: 240, r: -50 }], ["+100% (doubling)", { a: 20, r: 100 }] ],
+        calc: "const b=1+r/100, y10=a*Math.pow(b,10), top=Math.max(a,a*Math.pow(b,15))*1.1, y10s=y10>=100?fmt(y10,1):String(Number(y10.toPrecision(3))); return {b,y10,top,y10s};",
+        read: [ ["k0", "y = ${fmt(a)}(${fmt(b,3)})ᵗ"], ["k1", "b = 1 ${r<0?'−':'+'} ${fmt(Math.abs(r)/100,3)} = ${fmt(b,3)}"], ["k2", "at t = 10: ${y10s}"] ],
         note: "${r>0?'b > 1, so it grows: each step keeps 100% and adds '+fmt(r)+'%.':r<0?'0 < b < 1, so it decays: each step keeps '+fmt(100+r)+'% and loses '+fmt(-r)+'%. The curve sinks toward 0 but never reaches it.':'b = 1 means no change at all: a flat line.'} The y-intercept is a = ${fmt(a)}.",
         graph: { x: [0, 15], y: "[0, top]", sx: 3, fns: [ { f: "a*Math.pow(b,x)", c: 0 } ], vl: "[]", segs: "[[0,a,15,a,'fn f1 dash']]", pts: "[[0,a,'a','k2'],[10,y10,'','k3']]" } },
         { type: "choices", title: "Base or percent?",
-        intro: "Anchor on 1, which is 100% of the current amount. Tap every choice.",
+        intro: "Ask how far the base is from 1, because 1 stands for the whole current amount. Tap every choice.",
         sets: [
-          { name: "b = 0.72", stem: `<p>A model is y = 900(0.72)ᵗ. What happens each step?</p>`, choices: [["It decreases by 28%", true, "1 − 0.72 = 0.28: 72% is kept, 28% is lost."], ["It decreases by 72%", false, "0.72 is what remains, not what is lost."], ["It increases by 72%", false, "A base below 1 means decay."], ["It decreases by 0.72", false, "Exponential change is a percent of the current amount, not a fixed amount."]] },
-          { name: "b = 1.045", stem: `<p>A model is y = 60(1.045)ᵗ. What happens each step?</p>`, choices: [["It increases by 4.5%", true, "1.045 − 1 = 0.045 = 4.5%."], ["It increases by 45%", false, "0.045 is 4.5%, not 45%. A 45% increase would be 1.45."], ["It increases by 104.5%", false, "That treats the whole base as the change. The 1 is the amount you keep."], ["It increases by 1.045", false, "That is an amount, not a percent."]] },
+          { name: "b = 0.64", stem: `<p>A model is y = 900(0.64)ᵗ. What happens each step?</p>`, choices: [["It decreases by 36%", true, "1 − 0.64 = 0.36. Each step leaves 64% of the amount, so 36% is gone."], ["It decreases by 64%", false, "0.64 is the share that remains, not the share that disappears."], ["It increases by 64%", false, "A base below 1 means decay."], ["It decreases by 0.64", false, "Exponential change is a percent of the current amount, not a fixed amount."]] },
+          { name: "b = 1.025", stem: `<p>A model is y = 60(1.025)ᵗ. What happens each step?</p>`, choices: [["It increases by 2.5%", true, "1.025 − 1 = 0.025 = 2.5%."], ["It increases by 25%", false, "0.025 is 2.5%, not 25%. A 25% increase would be 1.25."], ["It increases by 102.5%", false, "That treats the whole base as the change. The 1 is the amount already there."], ["It increases by 1.025", false, "That is an amount, not a percent."]] },
           { name: "−7% to b", stem: `<p>A car loses 7% of its value each year. What is the base of the model?</p>`, choices: [["0.93", true, "Keep 100% − 7% = 93% each year."], ["0.07", false, "That would keep only 7%, a 93% loss."], ["1.07", false, "That is 7% growth."], ["−0.07", false, "A base must be positive. Subtract the rate from 1."]] }
         ] }
       ]
     },
     {
-      id: "cycles", title: "When one change takes several time units", short: "Cycles",
-      body: `<p>Often the change happens on a schedule that doesn't match the unit of t: "halves every 8 hours" with t in hours, or "doubles every 5 years" with t in years. Count completed cycles. If one cycle takes k units, then after t units there have been <span class="ls-math">t/k</span> cycles, so the model is <span class="ls-math">y = a · b^(t/k)</span>.</p>
-<p><b>Sanity check:</b> put in t = k. The exponent becomes 1, so the model multiplies by b exactly once, which is what one cycle should do. If you wrote <span class="ls-math">b^(kt)</span> instead, t = k would give b raised to k², far too many cycles.</p>
+      id: "cycles", title: "When one change takes several time units", short: "Divide the elapsed time by the length of one cycle; that quotient is the exponent.",
+      body: `<p>Many problems describe a change that takes more than one unit of t: a medicine that "loses half its strength every 3 days" with t in days, or a town that "quadruples every 10 years" with t in years. The exponent has to count how many of those cycles fit into the elapsed time. If one cycle lasts k units, then t units hold <span class="ls-math">t/k</span> cycles, and the model is <span class="ls-math">y = a · b^(t/k)</span>.</p>
+<p><b>Test it at the end of one cycle.</b> At t = k the exponent t/k equals 1, so you should see a single factor of b, exactly one cycle's change. A model written as <span class="ls-math">b^(kt)</span> would show b to the power k² at that moment, which is many cycles too many.</p>
+<p><b>Match the units first.</b> If the half-life is 18 hours but the time is given as 3 days, convert before you divide: 3 days = 72 hours = 4 half-lives, so ${M("(1/2)⁴ = 1/16")} of the starting amount is left.</p>
 <p>When the change happens several times <b>inside</b> each unit, multiply instead: 3% every month with t in years is <span class="ls-math">(1.03)^(12t)</span>, since there are 12 months in each year.</p>`,
       labs: [ { type: "explore", title: "Cycle counter",
-        intro: "Pick a situation, then drag the cycle length k and the time t. The dots mark each completed cycle.",
+        intro: "Pick a situation, then drag the cycle length k and the time t. The dots mark each cycle completed by time t.",
         params: [ { k: "k", label: "Cycle length k", min: 1, max: 24, v: 5 }, { k: "t", label: "Elapsed time t", min: 0, max: 60, v: 15 } ],
         presets: [ ["Caffeine: 120 mg, halves every 5 h", { a: 120, b: 0.5, k: 5, t: 15, u: 0 }], ["Bacteria: 30, doubles every 4 h", { a: 30, b: 2, k: 4, t: 20, u: 0 }], ["Isotope: 64 g, halves every 12 yr", { a: 64, b: 0.5, k: 12, t: 36, u: 1 }] ], init: { a: 120, b: 0.5, u: 0 },
-        calc: "const n=t/k, mult=Math.pow(b,n), amt=a*mult, X=Math.max(t,4*k), top=Math.max(a,a*Math.pow(b,X/k))*1.1, un=['hours','years'][u]; const dots=Array.from({length:Math.floor(X/k)+1},(_,i)=>[i*k,a*Math.pow(b,i),'']); return {n,mult,amt,X,top,un,dots};",
-        read: [ ["k0", "y = ${fmt(a)}(${fmt(b)})^(t/${fmt(k)})"], ["k2", "cycles: ${fmt(t)}/${fmt(k)} = ${fmt(n)}"], ["k1", "amount: ${fmt(amt,2)}"] ],
-        note: "After ${fmt(t)} ${un}, there have been ${fmt(n)} cycles, so the start is multiplied by ${fmt(b)}^${fmt(n)} = ${fmt(mult,4)}.",
-        graph: { x: "[0, X]", y: "[0, top]", fns: [ { f: "a*Math.pow(b,x/k)", c: 0 } ], vl: "[[t,2,1]]", pts: "dots.concat([[t,amt,fmt(amt,1),'k2']])" } } ]
+        calc: "const n=t/k, mult=Math.pow(b,n), amt=a*mult, X=Math.max(t,4*k), top=Math.max(a,a*Math.pow(b,X/k))*1.1, un=['hours','years'][u]; const sci=v=>(v>=1e6||(v>0&&v<1e-3))?v.toExponential(2).replace(/e\\+?/,' × 10^').replace('-','−'):fmt(v,4); const dots=Array.from({length:Math.floor(t/k)+1},(_,i)=>[i*k,a*Math.pow(b,i),'']); const amtS=sci(amt), multS=sci(mult), lab=amt>=1e6?'':fmt(amt,1); return {n,mult,amt,X,top,un,dots,amtS,multS,lab};",
+        read: [ ["k0", "y = ${fmt(a)}(${fmt(b)})^(t/${fmt(k)})"], ["k2", "cycles: ${fmt(t)}/${fmt(k)} = ${fmt(n)}"], ["k1", "amount: ${amtS}"] ],
+        note: "After ${fmt(t)} ${un}, there have been ${fmt(n)} cycles, so the start is multiplied by ${fmt(b)}^${fmt(n)} = ${multS}.",
+        graph: { x: "[0, X]", y: "[0, top]", fns: [ { f: "a*Math.pow(b,x/k)", c: 0 } ], vl: "[[t,2,1]]", pts: "dots.concat([[t,amt,lab,'k2']])" } } ]
     },
     {
       id: "rewrite", title: "Changing the time unit",
@@ -122,8 +124,8 @@ module.exports = {
 <li><b>Odd periods.</b> \"Increases by 3% every 4 months, t in years\" means ${M("(1.03)^(3t)")}, since there are 3 four-month periods in a year.</li>
 <li><b>Linear versus exponential comparisons.</b> A table with two columns, and a question about which grows by a percent and which by an amount.</li>
 <li><b>Decay that never reaches zero.</b> A half-life model halves forever; it gets close to 0 but never gets there.</li></ul>
-<p><b>"Percent of the original" is linear.</b> "Each year the account adds 5% of the original deposit" adds the same dollar amount every year, so it is linear. Only "5% of the current balance" is exponential.</p>
-<p><b>Multiplying the exponent instead of dividing.</b> "Doubles every 6 years" is <span class="ls-math">2^(t/6)</span>, not <span class="ls-math">2^(6t)</span>. Test t = 6: the exponent must be 1.</p>`,
+<p><b>A fixed share of the start is still a fixed amount.</b> If a gym raises its fee each year by 4% of the first year's fee, the raise is the same number of dollars every year, so the fee grows linearly. The model is exponential only when the 4% is taken from the current fee.</p>
+<p><b>Divide by the cycle length.</b> "Triples every 8 years" is <span class="ls-math">3^(t/8)</span>, not <span class="ls-math">3^(8t)</span>. Try t = 16: two cycles should give 3², and t/8 = 2 does, while 8t would give 3 to the 128th power.</p>`,
       worked: { title: "Worked example: an unusual period",
         stem: "A town's population was 9,000 at the start of 2020 and has grown by 2% every 6 months since then. Which expression gives the population t years after the start of 2020?",
         steps: [
@@ -141,8 +143,7 @@ module.exports = {
 <tr><td>A table and "which exponential model fits"</td><td>Enter the table (x₁, y₁), then type y₁ ~ a·b^x₁. Desmos finds a and b.</td></tr>
 <tr><td>"When does it reach 800?"</td><td>Graph the model and y = 800, tap the crossing. No logarithms needed.</td></tr>
 <tr><td>"What does 0.85 mean?"</td><td>Skip the calculator: read it as 1 − 0.15, a 15% decrease.</td></tr>
-</tbody></table></div>
-<p>Start each question on a fresh graph, so a and b from the last regression don't carry over.</p>`
+</tbody></table></div>`
     }
   ],
   check: [
@@ -154,17 +155,19 @@ module.exports = {
       exp: "15/5 = 3 tripling periods: 300 × 3³ = 300 × 27 = 8,100." },
     { lvl: "Medium", stem: "The table shows values of y for x = 0, 1, 2, 3: 81, 54, 36, 24. Which equation fits the table?", choices: [`${M("y = 81(2/3)ˣ")}`, `${M("y = 81 − 27x")}`, `${M("y = 81(1/3)ˣ")}`, `${M("y = 81(3/2)ˣ")}`], answer: 0,
       why: ["Each value is 2/3 of the one before.", "The differences are −27, −18, −12: not constant.", "81(1/3) = 27, not 54.", "3/2 would make the values grow."] },
-    { lvl: "Medium", stem: `The value, in dollars, of a delivery van ${M("t")} years after purchase is ${M("V(t) = 2,500(0.8)ᵗ")}. Which statement is true?`, choices: ["The value decreases by 20% each year.", "The value decreases by 80% each year.", "The value decreases by $500 each year.", "The value increases by 20% each year."], answer: 0,
-      why: ["0.8 keeps 80% each year: a 20% decrease.", "That would be a factor of 0.2.", "$500 is only the first year's drop; later drops are smaller.", "A factor below 1 means a decrease."] },
-    { lvl: "Hard", stem: `A model is ${M("P(t) = 40(1.44)ᵗ")}, where t is in years. Which equivalent model shows the growth rate per half-year?`, choices: [`${M("40(1.2)²ᵗ")}`, `${M("40(1.22)²ᵗ")}`, `${M("40(1.44)^(t/2)")}`, `${M("40(1.12)²ᵗ")}`], answer: 0,
-      why: ["1.2² = 1.44, so this is equal, and it shows 20% growth each half-year.", "1.22² ≈ 1.488, not 1.44: halving the rate doesn't work.", "This is not equivalent; it grows more slowly.", "1.12² ≈ 1.254, not 1.44."] },
+    { lvl: "Medium", stem: `The value, in dollars, of a used piano ${M("t")} years after it was bought is ${M("P(t) = 3,200(0.75)ᵗ")}. Which statement is true?`, choices: ["The value decreases by 25% each year.", "The value decreases by 75% each year.", "The value decreases by $800 each year.", "The value increases by 25% each year."], answer: 0,
+      why: ["0.75 keeps 75% each year, so 25% is lost each year.", "75% is the share that remains; a 75% drop would use 0.25.", "$800 is only the first year's drop (25% of 3,200); later drops are smaller.", "A factor below 1 means a decrease."] },
     { lvl: "Medium", stem: `The balance, in dollars, of a savings account ${M("t")} years after it was opened is ${M("B(t) = 1,800(1.05)ᵗ")}. What is the best interpretation of 1,800 in this context?`, choices: ["The balance when the account was opened", "The amount the balance grows each year", "The balance after one year in the account", "The percent the balance grows each year"], answer: 0,
       why: ["At t = 0 the model gives 1,800, the starting balance.", "The yearly growth changes; it's 5% of the current balance.", "After one year the balance is 1,800 × 1.05 = 1,890.", "The percent comes from 1.05, not 1,800."] },
+    { lvl: "Medium", stem: "On day 0, 75 people have heard a rumor, and the number who have heard it triples every 6 days. Which expression gives the number who have heard it d days later?", choices: [`${M("75(3)^(d/6)")}`, `${M("75(1/3)^(d/6)")}`, `${M("75(4)^(d/6)")}`, `${M("225(3)^(d/6)")}`], answer: 0,
+      why: ["d/6 counts the 6-day cycles, and each cycle multiplies by 3. At d = 6 this gives 75 × 3 = 225.", "A base of 1/3 makes the number shrink to a third each cycle; tripling needs 3.", "This reads \"triples\" as a 300% increase added to 1. Tripling means 3 times as many, a 200% increase.", "This uses the count after the first cycle as the start; at d = 0 it gives 225, not 75."] },
+    { lvl: "Medium", stem: "A substance has a half-life of 8 hours. What fraction of the original amount remains after 2 days?", choices: ["1/64", "1/4", "1/6", "63/64"], answer: 0,
+      why: ["2 days = 48 hours, and 48/8 = 6 half-lives: (1/2)⁶ = 1/64.", "This counts 2 days as 2 half-lives without converting days to hours.", "This divides by the 6 half-lives instead of halving 6 times.", "63/64 is the fraction that has decayed, not the fraction left."] },
+    { lvl: "Hard", stem: `A model is ${M("P(t) = 40(1.44)ᵗ")}, where t is in years. Which equivalent model shows the growth rate per half-year?`, choices: [`${M("40(1.2)²ᵗ")}`, `${M("40(1.22)²ᵗ")}`, `${M("40(1.44)^(t/2)")}`, `${M("40(1.12)²ᵗ")}`], answer: 0,
+      why: ["1.2² = 1.44, so this is equal, and it shows 20% growth each half-year.", "1.22² ≈ 1.488, not 1.44: halving the rate doesn't work.", "This is not equivalent; it grows more slowly.", "1.12² ≈ 1.254, not 1.44."] },
     { lvl: "Hard", stem: "Plan A starts at 500 and increases by 60 each year. Plan B starts at 500 and increases by 10% each year. After how many whole years will plan B's value first be greater than plan A's?", num: 5,
       exp: "Plan A: 500 + 60t. Plan B: 500(1.1)ᵗ. Year 4: A = 740, B ≈ 732.05. Year 5: A = 800, B ≈ 805.26. Plan B first pulls ahead after 5 years." },
-    { lvl: "Medium", stem: "A colony of 75 bacteria triples in size every 6 hours. Which expression gives the number of bacteria after h hours?", choices: ["75(3)^(6h)", "75(3)^(h/6)", "75(6)^(h/3)", "75 + 3^(h/6)"], answer: 1,
-      why: ["Check h = 6: the exponent would be 36, not 1. Divide by the cycle length.", "Every 6 hours is one cycle, so there are h/6 cycles, each multiplying by 3. At h = 6 this gives 75 × 3 = 225.", "The base and the cycle length are swapped.", "Exponential growth multiplies the starting amount; it doesn't add to it."] },
-    { lvl: "Hard", stem: "The value of a painting doubles every 12 years. It was worth $3,500 in 1990. In what year was it first worth $28,000?", num: "2026", exp: "28,000 / 3,500 = 8 = 2³, so three doubling cycles have passed: 3 × 12 = 36 years. 1990 + 36 = 2026." }
+    { lvl: "Hard", stem: "The value of a painting doubles every 12 years. It was worth $3,500 in 1990. In what year was it first worth $28,000?", num: 2026, exp: "28,000 / 3,500 = 8 = 2³, so three doubling cycles have passed: 3 × 12 = 36 years. 1990 + 36 = 2026." }
   ],
   takeaway: "Adding the same amount is linear; multiplying by the same factor is exponential. Write start × factor^(periods), with the factor 1 + r or 1 − r, and put the period length in the exponent. To show another time unit, rewrite the factor so the model stays equal."
 };

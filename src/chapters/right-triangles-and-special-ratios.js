@@ -38,9 +38,8 @@ module.exports = {
       short: "Legs squared add to the hypotenuse squared. When you know the hypotenuse, subtract.",
       body: `<p>The theorem says ${M("a² + b² = c²")}. Picture a square built on each side of the triangle: the two smaller squares, together, have exactly the area of the big square on the hypotenuse.</p>
 <p>Legs 9 and 40: ${M("81 + 1600 = 1681")}, so the hypotenuse is 41. A leg of 11 with hypotenuse 61: ${M("61² − 11² = 3721 − 121 = 3600")}, so the other leg is 60.</p>
-<p><b>Triples worth knowing.</b> Some right triangles have whole-number sides: 3-4-5, 5-12-13, 8-15-17 and 7-24-25 are the common ones. Any multiple works too: 6-8-10, 15-20-25, 10-24-26. If the two legs of a right triangle are 16 and 30, notice it is 2 × (8-15-17), and the hypotenuse is 34 with no squaring at all.</p>
-<p><b>It works backward.</b> If ${M("a² + b² = c²")} for the three sides, the triangle has a right angle. If ${M("a² + b²")} is bigger than ${M("c²")}, the largest angle is acute; if smaller, it is obtuse.</p>
-<p><b>Which kind of triangle?</b> With sides a ≤ b ≤ c, compare a² + b² with c²: equal means right, bigger means acute (every angle under 90°), smaller means obtuse.</p>`,
+<p><b>Triples worth knowing.</b> Some right triangles have whole-number sides: 3-4-5, 5-12-13, 8-15-17 and 7-24-25 are the common ones. Any multiple works too, such as 6-8-10 or 50-120-130. If the two legs of a right triangle are 30 and 72, notice it is 6 × (5-12-13), and the hypotenuse is 78 with no squaring at all.</p>
+<p><b>It works backward, and it sorts triangles.</b> Put the sides in order, a ≤ b ≤ c, and compare ${M("a² + b²")} with ${M("c²")}. Equal means the triangle has a right angle. Bigger means the largest angle is acute, so every angle is under 90°. Smaller means the largest angle is obtuse.</p>`,
       trap: { title: "Trap: adding when you should subtract", html: `<p>If the hypotenuse is given, the missing side is a leg: ${M("b² = c² − a²")}. <span class="ch-no">Wrong:</span> ${M("11² + 61²")}, which gives a side longer than the hypotenuse.</p>` },
       labs: [ { type: "explore", title: "Squares on the sides",
         intro: "Set the two legs. The squares on the legs always have the same total area as the square on the hypotenuse.",
@@ -51,43 +50,42 @@ module.exports = {
         read: [ ["k1", "a² = ${a*a}"], ["k1", "b² = ${b*b}"], ["k0", "c² = ${c2}"] ],
         note: "${a*a} + ${b*b} = ${c2}, so c = √${c2}${ci?' = <b>'+c+'</b>. A whole number: this is a Pythagorean triple.':' = <b>'+cs+'</b> ≈ '+fmt(c)+'. Keep the exact radical unless the question asks for a decimal.'}",
         svg: { w: 320, h: 240, alt: "Right triangle with squares drawn on its sides", t: "${sq?G([P(0,0),P(a,0),P(a,-a),P(0,-a)],'ch-fillA')+G([P(0,0),P(0,b),P(-b,b),P(-b,0)],'ch-fillB')+G([P(a,0),P(0,b),P(b,b+a),P(a+b,a)],'ch-ghost')+T(P(a/2,-a/2)[0],P(a/2,-a/2)[1]+4,a*a,'k1','middle')+T(P(-b/2,b/2)[0],P(-b/2,b/2)[1]+4,b*b,'k1','middle')+T(P((a+b)/2,(a+b)/2)[0],P((a+b)/2,(a+b)/2)[1]+4,c2,'k0','middle'):''}${G([P(0,0),P(a,0),P(0,b)],'ch-tri')}${T(P(a/2,0)[0],P(a/2,0)[1]-5,'a','k1','middle')}${T(P(0,b/2)[0]+5,P(0,b/2)[1],'b','k1','start')}${T(P(a/2+0.08*b,b/2+0.08*a)[0],P(a/2+0.08*b,b/2+0.08*a)[1],'c','k0','start')}" } } ],
-      worked: { title: "Worked example: rectangle from its diagonal",
-        stem: "A rectangle has a diagonal of length 10 and a width of 6. What is its area?",
+      worked: { title: "Worked example: a rectangle's perimeter from its diagonal",
+        stem: "A rectangular garden is 24 meters long, and a straight path from one corner to the opposite corner is 26 meters long. What is the perimeter of the garden?",
         steps: [
-          ["Draw the diagonal.", "It splits the rectangle into two right triangles. The diagonal is the hypotenuse (10); the width is a leg (6)."],
-          ["Spot the triple.", "6 and 10 are 2 × 3 and 2 × 5, so this is a 3-4-5 triangle doubled. The other leg (the length) is 2 × 4 = 8."],
-          ["Area.", "6 × 8 = 48."],
-          ["Check.", "6² + 8² = 36 + 64 = 100 = 10². ✓"]] }
+          ["Find the right triangle.", "The path is a diagonal. It is the hypotenuse (26) of a right triangle whose legs are the length (24) and the unknown width."],
+          ["Spot the triple.", "24 and 26 are 2 × 12 and 2 × 13, so this is 5-12-13 doubled. The width is 2 × 5 = 10."],
+          ["Perimeter.", "2 × (24 + 10) = 68 meters."],
+          ["Check.", "10² + 24² = 100 + 576 = 676 = 26². ✓"]] }
     },
     {
       id: "triples", title: "Pythagorean triples: answers in seconds",
       short: "A handful of whole-number right triangles, and their multiples, cover most SAT questions. Spot one and you skip the squaring.",
-      body: `<div class="ch-wrap"><table class="ch-data"><thead><tr><th scope="col">Triple</th><th scope="col">Check</th><th scope="col">Common multiples</th></tr></thead><tbody>
-<tr><th scope="row">3-4-5</th><td>9 + 16 = 25</td><td style="text-align:left">6-8-10, 9-12-15, 12-16-20, 15-20-25, 30-40-50</td></tr>
-<tr><th scope="row">5-12-13</th><td>25 + 144 = 169</td><td style="text-align:left">10-24-26, 15-36-39, 2.5-6-6.5</td></tr>
-<tr><th scope="row">8-15-17</th><td>64 + 225 = 289</td><td style="text-align:left">16-30-34, 24-45-51</td></tr>
-<tr><th scope="row">7-24-25</th><td>49 + 576 = 625</td><td style="text-align:left">14-48-50, 21-72-75</td></tr>
-<tr><th scope="row">9-40-41</th><td>81 + 1,600 = 1,681</td><td style="text-align:left">18-80-82</td></tr>
+      body: `<div class="ch-wrap"><table class="ch-data"><thead><tr><th scope="col">Base triple</th><th scope="col">Check</th><th scope="col">One scaled copy to recognize</th></tr></thead><tbody>
+<tr><th scope="row">3-4-5</th><td>9 + 16 = 25</td><td style="text-align:left">1.5-2-2.5 (half size)</td></tr>
+<tr><th scope="row">5-12-13</th><td>25 + 144 = 169</td><td style="text-align:left">25-60-65 (× 5)</td></tr>
+<tr><th scope="row">8-15-17</th><td>64 + 225 = 289</td><td style="text-align:left">40-75-85 (× 5)</td></tr>
+<tr><th scope="row">7-24-25</th><td>49 + 576 = 625</td><td style="text-align:left">3.5-12-12.5 (half size)</td></tr>
 </tbody></table></div>
-<p>Multiply all three sides of a triple by any number k, even a fraction, and you still have a right triangle, because every square gets multiplied by k².</p>
-<p><b>Divide first.</b> Leg 14 and hypotenuse 50? Don't square 50. Divide both by 2: 7 and 25, which is the 7-24-25 triple. The other leg is 24 × 2 = 48.</p>
-<p><b>The hypotenuse trap.</b> A triple only works if the largest number is the hypotenuse. Legs 3 and 5 do <i>not</i> give a third side of 4: the hypotenuse is √(9 + 25) = √34 ≈ 5.83.</p>`,
-      lab: { type: "explore", title: "Triple multiplier",
-        intro: "Pick a triple and stretch it. The dashed outline is the original.",
-        params: [ { k: "k", label: "Scale factor k", min: 0.5, max: 5, step: 0.5, v: 2 } ],
+<p><b>Why scaled copies still work.</b> If ${M("a² + b² = c²")}, then ${M("(ka)² + (kb)² = k²(a² + b²) = (kc)²")}. Squaring turns the factor k into k² on both sides, so the equation still balances, for whole-number k or not.</p>
+<p><b>Look for a common factor.</b> Leg 33 and hypotenuse 55? Both are multiples of 11: dividing gives 3 and 5, so the triangle is 3-4-5 scaled by 11, and the other leg is 4 × 11 = 44. No squaring of 55 needed.</p>
+<p><b>Check which side is the hypotenuse.</b> A triple fits only when its largest number is the hypotenuse. Legs 5 and 13 do <i>not</i> make a third side of 12: the hypotenuse is √(25 + 169) = √194 ≈ 13.93.</p>`,
+      lab: { type: "explore", title: "Stretch a triple",
+        intro: "Pick a base triple and scale it. The shaded triangle is the base triple; the outlined one is the scaled copy.",
+        params: [ { k: "k", label: "Scale factor k", min: 0.5, max: 4, step: 0.5, v: 1.5 } ],
         presets: [ ["3-4-5", { t: 0 }], ["5-12-13", { t: 1 }], ["8-15-17", { t: 2 }], ["7-24-25", { t: 3 }] ], init: { t: 0 },
         calc: "const T=[[3,4,5],[5,12,13],[8,15,17],[7,24,25]][t]; const [p,q,r]=T; const sc=150/(q*Math.max(k,1)); return {p,q,r,sc};",
         read: [ ["k1", "${fmt(k*p)} - ${fmt(k*q)} - ${fmt(k*r)}"] ],
         note: "(${fmt(k)}·${p})² + (${fmt(k)}·${q})² = ${fmt(k*k)}·(${p*p} + ${q*q}) = ${fmt(k*k*r*r)} = (${fmt(k*r)})². Still a right triangle.",
-        svg: { w: 320, h: 220, alt: "Scaled right triangle over the original", t: "${G([[40,200],[40+p*sc,200],[40,200-q*sc]],'ch-ghost')}${G([[40,200],[40+k*p*sc,200],[40,200-k*q*sc]],'ch-tri')}${T(40+k*p*sc/2,214,fmt(k*p),'k1','middle')}${T(34,200-k*q*sc/2,fmt(k*q),'k1','end')}${T(46+k*p*sc/2,196-k*q*sc/2,fmt(k*r),'k0','start')}" } },
-      labs: [ { type: "sort", title: "Triple or trap?", intro: "Find the missing side x in your head. Is it a whole-number triple, or not?", bins: ["Whole number", "Not a whole number"],
+        svg: { w: 320, h: 220, alt: "Scaled right triangle over the original", t: "${G([[40,200],[40+p*sc,200],[40,200-q*sc]],'ch-fillB')}${G([[40,200],[40+k*p*sc,200],[40,200-k*q*sc]],'ch-tri')}${T(40+k*p*sc/2,214,fmt(k*p),'k1','middle')}${T(34,200-k*q*sc/2,fmt(k*q),'k1','end')}${T(46+k*p*sc/2,196-k*q*sc/2,fmt(k*r),'k0','start')}" } },
+      labs: [ { type: "sort", title: "Whole number or not?", intro: "Find the missing side x in your head. Is it a whole-number triple, or not?", bins: ["Whole number", "Not a whole number"],
         items: [
-          ["Legs 9 and 12. Hypotenuse x?", 0, "9-12-15 is 3-4-5 times 3. x = 15."],
-          ["Leg 10, hypotenuse 26. Other leg x?", 0, "Divide by 2: 5 and 13, so the other leg is 12 × 2 = 24."],
-          ["Legs 3 and 5. Hypotenuse x?", 1, "Both are legs, so it's not 3-4-5: x = √34."],
-          ["Leg 16, hypotenuse 34. Other leg x?", 0, "Divide by 2: 8 and 17, so 15 × 2 = 30."],
-          ["Legs 6 and 10. Hypotenuse x?", 1, "36 + 100 = 136, so x = √136 = 2√34. (6-8-10 would need 10 as the hypotenuse.)"],
-          ["Legs 14 and 48. Hypotenuse x?", 0, "Divide by 2: 7 and 24, so 25 × 2 = 50."]
+          ["Legs 21 and 28. Hypotenuse x?", 0, "Divide by 7: 3 and 4, so x = 5 × 7 = 35."],
+          ["Leg 27, hypotenuse 45. Other leg x?", 0, "Divide by 9: 3 and 5, so the other leg is 4 × 9 = 36."],
+          ["Legs 12 and 13. Hypotenuse x?", 1, "Both are legs, so it's not 5-12-13: x = √(144 + 169) = √313."],
+          ["Leg 30, hypotenuse 50. Other leg x?", 0, "Divide by 10: 3 and 5, so 4 × 10 = 40."],
+          ["Legs 8 and 17. Hypotenuse x?", 1, "64 + 289 = 353, so x = √353. (8-15-17 would need 17 as the hypotenuse.)"],
+          ["Legs 18 and 24. Hypotenuse x?", 0, "Divide by 6: 3 and 4, so x = 5 × 6 = 30."]
         ] } ]
     },
     {
@@ -121,10 +119,11 @@ module.exports = {
         steps: [
           ["Drop the height.", "It splits the base into 5 and 5 and makes two 30-60-90 triangles."],
           ["Height.", "The short leg is 5, so the height (long leg) is 5√3."],
-          ["Area.", "½ × 10 × 5√3 = 25√3."]] },
+          ["Area.", "½ × 10 × 5√3 = 25√3."],
+          ["The general formula.", "Doing the same with side s gives height (s/2)√3 and area ½ · s · (s/2)√3 = s²√3/4. Check: 10²√3/4 = 25√3. ✓"]] },
       labs: [ { type: "explore", title: "Exact-ratio solver",
         intro: "Choose the triangle and which side you know. The other sides follow from the ratios.",
-        params: [ { k: "g", label: "Given length", min: 1, max: 20, v: 8 } ],
+        params: [ { k: "g", label: "Given length", min: 1, max: 20, v: 6 } ],
         presets: [ ["45-45-90: leg given", { m: 0 }], ["45-45-90: hypotenuse given", { m: 1 }], ["30-60-90: short leg given", { m: 2 }], ["30-60-90: hypotenuse given", { m: 3 }] ], init: { m: 0 },
         calc: "const r2=Math.SQRT2, r3=Math.sqrt(3); let s1,s2,h,lab,e; if(m===0){s1=g;s2=g;h=g*r2; e=['leg = '+g,'leg = '+g,'hyp = '+g+'√2'];} else if(m===1){s1=g/r2;s2=s1;h=g; e=['leg = '+(g%2===0?(g/2)+'√2':g+'/√2'),'leg = same','hyp = '+g];} else if(m===2){s1=g;s2=g*r3;h=2*g; e=['short = '+g,'long = '+g+'√3','hyp = '+2*g];} else {s1=g/2;s2=g/2*r3;h=g; e=['short = '+fmt(g/2),'long = '+fmt(g/2)+'√3','hyp = '+g];} const sc=140/Math.max(s1,s2); return {s1,s2,h,e,sc,tri:m<2?'45°-45°-90°':'30°-60°-90°'};",
         read: [ ["k1", "${e[0]}"], ["k1", "${e[1]}"], ["k0", "${e[2]}"] ],
@@ -180,10 +179,10 @@ module.exports = {
       exp: "The horizontal gap is 6 and the vertical gap is 8, so √(36 + 64) = 10." },
     { lvl: "Medium", stem: "A right triangle has a hypotenuse of 29 and one leg of 20. What is the length of the other leg?", num: 21,
       exp: "29² − 20² = 841 − 400 = 441, and √441 = 21." },
-    { lvl: "Hard", stem: "An equilateral triangle has a height of 6√3. What is its area?", choices: ["36√3", "72√3", "18√3", "27√3"], answer: 0,
-      why: ["The height is the long leg of a 30-60-90 triangle, so the short leg is 6 and each side is 12. Area ½ × 12 × 6√3 = 36√3.", "This finds the side, 12, but forgets the ½.", "This uses half the side, 6, as the base.", "This treats the height, 6√3, as the side length."] },
     { lvl: "Medium", stem: "Which set of side lengths forms a right triangle?", choices: ["9, 12 and 15", "5, 11 and 12", "4, 6 and 8", "7, 9 and 11"], answer: 0,
       why: ["81 + 144 = 225 = 15², so it's a right triangle (3 times 3-4-5).", "25 + 121 = 146, which is close to 144 but not equal.", "16 + 36 = 52, not 64.", "49 + 81 = 130, not 121."] },
+    { lvl: "Hard", stem: "An equilateral triangle has a height of 6√3. What is its area?", choices: ["36√3", "72√3", "18√3", "27√3"], answer: 0,
+      why: ["The height is the long leg of a 30-60-90 triangle, so the short leg is 6 and each side is 12. Area ½ × 12 × 6√3 = 36√3.", "This finds the side, 12, but forgets the ½.", "This uses half the side, 6, as the base.", "This treats the height, 6√3, as the side length."] },
     { lvl: "Hard", stem: "A rectangular box is 3 inches wide, 4 inches long and 12 inches tall. What is the length, in inches, of a straight rod that runs from one bottom corner to the opposite top corner?", num: 13,
       exp: "The floor diagonal is √(9 + 16) = 5. The rod is the hypotenuse of a right triangle with legs 5 and 12, so it is 13. In one step: √(9 + 16 + 144) = √169 = 13." }
   ],

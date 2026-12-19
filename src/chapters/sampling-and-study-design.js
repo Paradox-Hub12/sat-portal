@@ -40,17 +40,17 @@ module.exports = {
 <tr><th scope="row">Convenience</th><td style="text-align:left">Asking shoppers at one grocery store about a citywide bus tax</td><td style="text-align:left">Only people in that place had a chance</td></tr>
 <tr><th scope="row">Voluntary response</th><td style="text-align:left">An online poll anyone can answer</td><td style="text-align:left">People with strong opinions reply more</td></tr>
 <tr><th scope="row">Access</th><td style="text-align:left">A phone survey of households with landlines only</td><td style="text-align:left">Whole groups can't be reached</td></tr>
-<tr><th scope="row">Too small</th><td style="text-align:left">5 people in a city of 80,000</td><td style="text-align:left">Luck swings the result wildly</td></tr>
+<tr><th scope="row">Too small</th><td style="text-align:left">5 people in a city of 80,000</td><td style="text-align:left">Who happens to be picked can change the result a lot</td></tr>
 </tbody></table></div>
-<p><b>The scope rule.</b> Results generalize only to the group the sample was randomly drawn from. A random sample of a hospital's night-shift nurses speaks for that hospital's night-shift nurses: not for all its staff, and not for nurses everywhere.</p>`,
+<p><b>Who the result covers.</b> Ask where the names were drawn from; that list is the group the result describes. A random sample of a hospital's night-shift nurses speaks for that hospital's night-shift nurses: not for all its staff, and not for nurses everywhere.</p>`,
       labs: [ { type: "explore", title: "Watch bias distort a survey",
-        intro: "100 residents. The north district (top 4 rows) mostly supports a new park; the rest mostly doesn't. True support is 44%. Draw samples different ways.",
+        intro: "A company has 100 employees and asks whether the workday should start an hour later. Most of the night shift (bottom 3 rows) says yes; most of the day staff says no. The true share saying yes is 31%. Sample 20 people in different ways.",
         params: [ { k: "dr", label: "Draw number", min: 1, max: 20, v: 1 } ],
-        presets: [ ["Random 25", { md: 0 }], ["North only", { md: 1 }], ["Voluntary poll", { md: 2 }], ["Random 4", { md: 3 }] ], init: { md: 0 },
-        calc: "let sd=dr*7919+md*104729; const rnd=()=>{ sd=(sd*9301+49297)%233280; return sd/233280; }; const yes=i=>i<40?(i*13)%40<32:((i-40)*7)%60<12; const order=[...Array(100).keys()]; for(let i=99;i>0;i--){ const j=Math.floor(rnd()*(i+1)); [order[i],order[j]]=[order[j],order[i]]; } let S=[]; if(md===0) S=order.slice(0,25); else if(md===1) S=order.filter(i=>i<40).slice(0,25); else if(md===2){ for(const i of order){ if(S.length>=25) break; if(yes(i)||rnd()<0.3) S.push(i); } } else S=order.slice(0,4); const k=S.filter(yes).length, est=100*k/S.length; const inS=new Set(S); let g=''; for(let i=0;i<100;i++){ const x=22+(i%10)*26, y=16+Math.floor(i/10)*22; g+=O(x,y,6,yes(i)?'ch-dot':'ch-ghost'); if(inS.has(i)) g+=A(x,y,10,0,180,'ch-hia')+A(x,y,10,180,360,'ch-hia'); } g+=L(10,93,268,93,'ch-aux')+T(274,52,'north','k2','start')+T(274,160,'rest','k2','start'); return {g,k,n:S.length,est};",
-        read: [ ["k1", "estimate ${k}/${n} = ${fmt(est,1)}%"], ["${Math.abs(est-44)>10?'k3':'k2'}", "truth 44% (${est>=44?'+':'−'}${fmt(Math.abs(est-44),1)} points)"] ],
-        note: "${md===0?'Every resident had an equal chance. Change the draw number: estimates bounce around 44% but stay near it.':md===1?'Only the north had a chance, so the estimate lands far above 44% on every draw. Bias does not average out.':md===2?'Supporters were more likely to answer, so the estimate runs high.':'Random, but only 4 people: the estimate jumps all over the place from draw to draw.'}",
-        svg: { w: 320, h: 236, alt: "Grid of 100 residents with supporters filled and sampled residents circled", t: "${g}" } } ]
+        presets: [ ["Random 20", { md: 0 }], ["Night shift only", { md: 1 }], ["Email replies", { md: 2 }], ["Random 5", { md: 3 }] ], init: { md: 0 },
+        calc: "let sd=dr*7919+md*104729; const rnd=()=>{ sd=(sd*9301+49297)%233280; return sd/233280; }; const yes=i=>i>=70?((i-70)*11)%30<21:(i*17)%70<10; const order=[...Array(100).keys()]; for(let i=99;i>0;i--){ const j=Math.floor(rnd()*(i+1)); [order[i],order[j]]=[order[j],order[i]]; } let S=[]; if(md===0) S=order.slice(0,20); else if(md===1) S=order.filter(i=>i>=70).slice(0,20); else if(md===2){ for(const i of order){ if(S.length>=20) break; if(yes(i)||rnd()<0.3) S.push(i); } } else S=order.slice(0,5); const k=S.filter(yes).length, est=100*k/S.length; const inS=new Set(S); let g=''; for(let i=0;i<100;i++){ const x=22+(i%10)*26, y=16+Math.floor(i/10)*22; g+=O(x,y,6,yes(i)?'ch-dot':'ch-ghost'); if(inS.has(i)) g+=A(x,y,10,0,180,'ch-hia')+A(x,y,10,180,360,'ch-hia'); } g+=L(10,159,268,159,'ch-aux')+T(274,86,'day','k2','start')+T(274,192,'night','k2','start'); return {g,k,n:S.length,est};",
+        read: [ ["k1", "estimate ${k}/${n} = ${fmt(est,1)}%"], ["${Math.abs(est-31)>10?'k3':'k2'}", "truth 31% (${est>=31?'+':'−'}${fmt(Math.abs(est-31),1)} points)"] ],
+        note: "${md===0?'Every employee had an equal chance. Change the draw number: the estimates wander around 31% but stay close to it.':md===1?'Only night-shift workers could be picked, so the estimate lands far above 31% on every draw. A biased method stays biased however often you repeat it.':md===2?'People who wanted the change were keener to reply, so the estimate runs high.':'Random, but only 5 people: the estimate swings a long way from one draw to the next.'}",
+        svg: { w: 320, h: 236, alt: "Grid of 100 employees with yes answers filled and sampled employees circled", t: "${g}" } } ]
     },
     {
       id: "moe", title: "Margin of error",
@@ -58,8 +58,8 @@ module.exports = {
       body: `<p>Even a perfectly random sample won't match the population exactly, because a different random sample would give a slightly different answer. The <b>margin of error</b> says how far off the estimate could reasonably be.</p>
 <p>A poll estimates that 42% of voters favor a plan, with a margin of error of 5%. The plausible range is ${M("37% to 47%")}. It would be reasonable to say the true share could be 45%; it would not be reasonable to say it is definitely 42%, or that it is above 50%.</p>
 <p>A larger random sample gives a smaller margin of error, because more data means less luck in who was chosen. Doubling the sample does not halve the margin, but it does shrink it. More variable data gives a larger margin.</p>
-<p><b>The square-root rule.</b> For a simple random sample, the margin of error shrinks with the square root of n. A rough 95% benchmark is ME ≈ 98% ÷ √n. Quadrupling the sample cuts the margin of error in half; doubling it only cuts it by about 29%.</p>
-<p>Only a bigger <i>random</i> sample helps. Moving the survey to a different place, or surveying a smaller population, doesn't shrink the margin of error.</p>`,
+<p><b>The square-root rule.</b> For a simple random sample, the margin of error shrinks with the square root of the sample size n. A handy rough guide for a percent is ${M("margin ≈ 100% ÷ √n")}: about 5% for n = 400 and about 2.5% for n = 1,600. Four times the people gives half the margin; cutting the margin to a third takes nine times the people.</p>
+<p>The margin depends on how many people are in the random sample, not on how big the population is. A random sample of 1,000 gives about the same margin for a town of 50,000 as for a country of 50 million.</p>`,
       lab: { type: "steps", title: "Margin of error walkthrough",
         intro: "Step through each poll.",
         sets: [
@@ -76,27 +76,27 @@ module.exports = {
             ["Is 31 minutes plausible?", "No, it's above the range."]] }
         ] },
       labs: [ { type: "explore", title: "Sample size vs margin of error",
-        intro: "Drag the sample size. The margin of error falls fast at first, then slowly.",
-        params: [ { k: "n", label: "Sample size n", min: 25, max: 2500, step: 25, v: 400 } ],
-        presets: [ ["n = 100", { n: 100 }], ["n = 400", { n: 400 }], ["n = 900", { n: 900 }], ["n = 1,600", { n: 1600 }] ],
-        calc: "const me=98/Math.sqrt(n); return {me};",
-        read: [ ["k1", "ME ≈ ±${fmt(me,1)}%"], ["k2", "on a 55% result: ${fmt(55-me,1)}% to ${fmt(55+me,1)}%"] ],
-        note: "To halve this margin of error you'd need n = ${4*n}. ${55-me>50?'The whole band on a 55% result stays above 50%.':'The band on a 55% result dips below 50%, so a majority is not certain.'}",
-        graph: { x: [0, 2600], y: [0, 22], sx: 500, sy: 5, fns: [ { f: "98/Math.sqrt(x)", c: 0, from: 25, to: 2500 } ], pts: "[[n,me,'±'+fmt(me,1)+'%']]" } } ]
+        intro: "Drag the sample size. The rough margin of error, 100% ÷ √n, falls fast at first and then slowly.",
+        params: [ { k: "n", label: "Sample size n", min: 50, max: 3000, step: 50, v: 600 } ],
+        presets: [ ["n = 150", { n: 150 }], ["n = 600", { n: 600 }], ["n = 2,400", { n: 2400 }] ],
+        calc: "const me=100/Math.sqrt(n); return {me};",
+        read: [ ["k1", "margin ≈ ±${fmt(me,1)}%"], ["k2", "on a 46% result: ${fmt(46-me,1)}% to ${fmt(46+me,1)}%"] ],
+        note: "To halve this margin you'd need n = ${(4*n).toLocaleString('en-US')}. ${46+me<50?'The whole range for a 46% result stays below 50%, so the poll points to a minority.':'The range for a 46% result reaches 50% or more, so the poll cannot rule out a majority.'}",
+        graph: { x: [0, 3100], y: [0, 16], sx: 500, sy: 4, fns: [ { f: "100/Math.sqrt(x)", c: 0, from: 50, to: 3000 } ], pts: "[[n,me,'±'+fmt(me,1)+'%']]" } } ]
     },
     {
       id: "interval", title: "Plausible values and counts",
       short: "Estimate ± margin of error gives a range of plausible values. Work it forward, backward, and up to the whole population.",
-      body: `<p>A poll says 40% with a 3% margin of error. Every value from 37% to 43% is plausible, and the true value could be any of them. 40% is just the middle.</p>
-<ul><li><b>Backward.</b> A range of 46% to 54% means the estimate is the midpoint, 50%, and the margin of error is half the width, 4%.</li>
-<li><b>Up to counts.</b> For a population of N, multiply both ends of the range by N. 46% to 54% of 30,000 is 13,800 to 16,200.</li>
+      body: `<p>A survey finds that 71% of a school's students eat breakfast, with a margin of error of 4%. Any value from 67% to 75% is a reasonable guess for the true share. The 71% is the center of that range, not a promise.</p>
+<ul><li><b>Backward.</b> A range of 27% to 35% means the estimate is the midpoint, 31%, and the margin of error is half the width, 4%.</li>
+<li><b>Up to counts.</b> For a population of N, multiply both ends of the range by N. 27% to 35% of 40,000 people is 10,800 to 14,000 people.</li>
 <li><b>Overlapping ranges.</b> If two candidates' ranges overlap, the poll can't say who is ahead.</li></ul>`,
       lab: { type: "explore", title: "Plausible-value explorer",
         intro: "Set the estimate and margin of error, then test a value. Inside the band is plausible; outside is not.",
-        params: [ { k: "p", label: "Estimate", min: 20, max: 80, step: 0.5, v: 55, unit: "%" }, { k: "me", label: "Margin of error", min: 1, max: 10, step: 0.5, v: 3, unit: "%" }, { k: "N", label: "Population (thousands)", min: 10, max: 500, step: 10, v: 200 }, { k: "t", label: "Test value", min: 20, max: 80, step: 0.5, v: 54, unit: "%" } ],
-        presets: [ ["55% ± 3%", { p: 55, me: 3, N: 200, t: 54 }], ["Range 46% to 54%", { p: 50, me: 4, N: 30, t: 45 }], ["38% ± 5%", { p: 38, me: 5, N: 120, t: 44 }] ],
-        calc: "const lo=p-me, hi=p+me, ok=t>=lo&&t<=hi, X=v=>20+(v-20)*4.67; return {lo,hi,ok,X};",
-        read: [ ["k1", "${fmt(lo,1)}% to ${fmt(hi,1)}%"], ["k2", "${fmt(lo*N*10,0)} to ${fmt(hi*N*10,0)} people"], ["${ok?'k1':'k3'}", "${fmt(t,1)}% is ${ok?'plausible':'not plausible'}"] ],
+        params: [ { k: "p", label: "Estimate", min: 20, max: 80, step: 0.5, v: 63, unit: "%" }, { k: "me", label: "Margin of error", min: 1, max: 10, step: 0.5, v: 4, unit: "%" }, { k: "N", label: "Population (thousands)", min: 10, max: 500, step: 10, v: 80 }, { k: "t", label: "Test value", min: 20, max: 80, step: 0.5, v: 58, unit: "%" } ],
+        presets: [ ["63% ± 4%", { p: 63, me: 4, N: 80, t: 58 }], ["Range 27% to 35%", { p: 31, me: 4, N: 40, t: 34 }], ["48% ± 2.5%", { p: 48, me: 2.5, N: 250, t: 50 }] ],
+        calc: "const lo=p-me, hi=p+me, ok=t>=lo&&t<=hi, X=v=>20+(Math.max(20,Math.min(80,v))-20)*4.67, cl=Math.round(lo*N*10).toLocaleString('en-US'), ch=Math.round(hi*N*10).toLocaleString('en-US'); return {lo,hi,ok,X,cl,ch};",
+        read: [ ["k1", "${fmt(lo,1)}% to ${fmt(hi,1)}%"], ["k2", "${cl} to ${ch} people"], ["${ok?'k1':'k3'}", "${fmt(t,1)}% is ${ok?'plausible':'not plausible'}"] ],
         note: "Midpoint ${fmt(p,1)}% = (${fmt(lo,1)} + ${fmt(hi,1)}) ÷ 2. Margin = (${fmt(hi,1)} − ${fmt(lo,1)}) ÷ 2 = ${fmt(me,1)}. Counts: ${fmt(lo/100,3)} × ${N},000 and ${fmt(hi/100,3)} × ${N},000.",
         svg: { w: 320, h: 80, alt: "Number line with the plausible band and a test value", t: "${L(20,40,300,40,'ch-aux')}${R(X(lo),28,X(hi)-X(lo),24,'ch-fillA')}${L(X(p),22,X(p),58,'ch-hi')}${O(X(t),40,6,ok?'ch-dot':'poi k3')}${T(X(p),16,fmt(p,1)+'%','k1','middle')}${[20,40,60,80].map(v=>T(X(v),72,v,'k2','middle')).join('')}" } },
       worked: { title: "Worked example: the remaining-sample trap",
@@ -110,7 +110,7 @@ module.exports = {
     {
       id: "design", title: "Observational studies and experiments",
       short: "Only a randomized experiment supports a cause-and-effect claim.",
-      body: `<p>In an <b>observational study</b>, researchers just record what people already do, such as how much tea they drink and how well they sleep. Even a strong link could come from something else, like age or stress, so it shows association only.</p>
+      body: `<p>In an <b>observational study</b>, researchers just record what people already do, such as how much tea they drink and how well they sleep. Even a strong link could come from something else, like age or stress. An outside factor like that, linked to both things being measured, is called a <b>confounding variable</b>. Because one might always be hiding, an observational study shows association only.</p>
 <p>In an <b>experiment</b>, researchers randomly assign subjects to treatments. Random assignment balances the other factors, so a difference in outcomes can be credited to the treatment. If 80 volunteers are split by coin flip into a group that uses a new study app and a group that doesn't, any difference in test scores is likely due to the app.</p>`,
       trap: { title: "Trap: mixing up the two kinds of random", html: `<p>Random <b>selection</b> decides who you can generalize to. Random <b>assignment</b> decides whether you can claim cause. Volunteers who are randomly assigned support a cause claim, <span class="ch-no">but</span> only for people like those volunteers.</p>` }
     },
@@ -123,10 +123,10 @@ module.exports = {
 <p>To answer any \"which conclusion is appropriate?\" question, ask the two questions in order: Was the sample chosen at random from a population? Were the treatments assigned at random? Then pick the choice that matches the box, and reject anything stronger.</p>`,
       labs: [ { type: "explore", title: "Ten-second study check",
         intro: "Answer the two yes-or-no questions, or load a study, to see the strongest conclusion allowed.",
-        presets: [ ["Tea and sleep survey", { rs: true, ra: false, nm: 'A random sample of 600 adults in a state reported their tea habits and sleep.' }], ["Volunteer sleep lab", { rs: false, ra: true, nm: '40 volunteers were randomly assigned to a blue-light filter or none.' }], ["District tutoring trial", { rs: true, ra: true, nm: '500 students chosen at random from a district were randomly assigned to tutoring or study hall.' }], ["Gym member poll", { rs: false, ra: false, nm: 'Members who chose to answer a gym poll reported their exercise and mood.' }] ], init: { nm: '' },
+        presets: [ ["Coffee and focus survey", { rs: true, ra: false, prs: true, pra: false, nm: 'A random sample of 700 office workers in a region reported how much coffee they drink and how well they focus.' }], ["Volunteer screen-time trial", { rs: false, ra: true, prs: false, pra: true, nm: '36 volunteers were randomly assigned to a no-screens-after-9-p.m. rule or no rule.' }], ["County reading program", { rs: true, ra: true, prs: true, pra: true, nm: '300 third graders chosen at random from a county were randomly assigned to a reading program or regular class.' }], ["Fitness app poll", { rs: false, ra: false, prs: false, pra: false, nm: 'App users who chose to answer a poll reported their step counts and stress.' }] ], init: { nm: '', prs: null, pra: null },
         toggles: [ { k: "rs", label: "Randomly selected from the population?", v: true }, { k: "ra", label: "Treatments randomly assigned?", v: false } ],
         read: [ ["${rs?'k1':'k3'}", "Generalize: ${rs?'yes, to the population sampled':'no, only people like these'}"], ["${ra?'k1':'k3'}", "Cause: ${ra?'yes, the treatment caused the difference':'no, association only'}"] ],
-        note: "${nm?nm+' ':''}${rs&&ra?'Gold standard: a cause-and-effect conclusion for the whole population.':rs?'A link for the whole population, but something else (age, stress) could explain it.':ra?'The treatment caused the effect, but only for people like these volunteers.':'Weakest: a description of this group, with no cause and no generalizing.'}" } ]
+        note: "${nm&&rs===prs&&ra===pra?nm+' ':''}${rs&&ra?'Both random: a cause-and-effect conclusion for the whole population sampled.':rs?'A link for the whole population, but a confounding variable (age, stress) could explain it.':ra?'The treatment likely caused the effect, but only for people like these volunteers.':'Neither random: a description of this group only, with no cause and no generalizing.'}" } ]
     },
     {
       id: "sat", title: "How the SAT makes it harder",
@@ -136,12 +136,7 @@ module.exports = {
 <li><b>Treating the estimate as exact.</b> \"Exactly 54%\" or \"must be more than half\" when the range crosses 50%.</li>
 <li><b>Comparing two estimates.</b> If two candidates' ranges overlap, the poll doesn't clearly show who is ahead.</li>
 <li><b>Fixing bias with size.</b> A choice that says a larger voluntary sample would remove bias. It wouldn't.</li></ul>
-<div class="ch-wrap"><table class="ch-data"><thead><tr><th scope="col">Ask</th><th scope="col">If yes</th><th scope="col">If no</th></tr></thead><tbody>
-<tr><th scope="row">Randomly selected?</th><td>generalize to that exact population</td><td>describe only the people studied</td></tr>
-<tr><th scope="row">Randomly assigned?</th><td>cause and effect</td><td>association only</td></tr>
-<tr><th scope="row">Bigger random sample?</th><td>smaller margin of error</td><td>a bigger biased sample is still biased</td></tr>
-<tr><th scope="row">Value inside estimate ± ME?</th><td>plausible</td><td>not supported by the poll</td></tr>
-</tbody></table></div>`
+<p><b>When a choice names a number,</b> check whether it falls between estimate − margin and estimate + margin. Inside, \"plausible\" is fair and \"exactly\" is not. And a choice that promises a smaller margin needs more randomly chosen people, not more volunteers.</p>`
     },
     {
       id: "timing", title: "Timing and checks",
@@ -160,16 +155,16 @@ module.exports = {
       why: ["An observational study shows a link, not a cause.", "There was no random assignment, so cause can't be concluded.", "Same problem in the other direction.", "The data do show a link, so this goes too far."] },
     { lvl: "Medium", stem: "A survey estimates that 54% of commuters in a city ride the bus at least once a week, with a margin of error of 6%. Which statement is supported?", choices: ["It is plausible that 49% of the city's commuters ride the bus weekly.", "Exactly 54% of the city's commuters ride the bus weekly.", "It is plausible that 62% of the city's commuters ride the bus weekly.", "More than half of the city's commuters must ride the bus weekly."], answer: 0,
       why: ["49% is inside the plausible range, 48% to 60%.", "The estimate comes with a margin, so we can't say exactly.", "62% is above the top of the range, 60%.", "The range starts at 48%, below half, so this isn't certain."] },
-    { lvl: "Hard", stem: "A researcher asks for volunteers to test a typing program. The 90 volunteers are randomly assigned to use the program or not, and program users type faster on a later test. Which conclusion is appropriate?", choices: ["The program likely causes faster typing for people similar to the volunteers.", "The program likely causes faster typing for everyone.", "The program is associated with faster typing, but no cause can be concluded.", "No conclusion can be drawn because the volunteers weren't selected at random."], answer: 0,
-      why: ["Random assignment supports cause, but volunteers limit who it applies to.", "Without random selection, it can't be applied to everyone.", "Random assignment does allow a cause claim.", "A cause claim is still allowed for this group."] },
     { lvl: "Medium", stem: "A researcher surveys a random sample of 500 adults who live in State X about how many hours of sleep they get. To which group can the results most reasonably be applied?", choices: ["All adults in State X", "All adults in the country", "Only the 500 adults surveyed", "All residents of State X, including children"], answer: 0,
       why: ["The sample was drawn at random from adults in State X.", "Adults in other states weren't sampled.", "A random sample lets you go beyond the people surveyed, to the population it came from.", "Children weren't part of the population sampled."] },
-    { lvl: "Hard", stem: "A random poll of a city's voters found that 48% support candidate A and 44% support candidate B. Each estimate has a margin of error of 3%. Which statement is best supported?", choices: ["The poll doesn't clearly show which candidate has more support.", "Candidate A has more support than candidate B among all voters.", "Candidate B has more support than candidate A among all voters.", "Exactly 8% of all voters in the city support neither candidate."], answer: 0,
-      why: ["A's range is 45% to 51% and B's is 41% to 47%. They overlap, so B could be ahead.", "A's lead is inside the margins of error.", "The estimates point the other way, and the ranges overlap.", "8% comes from the sample, not the whole city, and it has a margin of error too."] },
     { lvl: "Medium", stem: "Based on a random sample, a city estimates that between 34% and 42% of its 50,000 residents walk to work at least once a week. Which of the following gives the estimate and its margin of error?", choices: ["38% ± 4%", "38% ± 8%", "34% ± 8%", "42% ± 4%"], answer: 0,
       why: ["Midpoint (34 + 42) ÷ 2 = 38; half the width (42 − 34) ÷ 2 = 4.", "8 is the full width of the range, not half of it.", "The estimate is the middle of the range, not its low end.", "The estimate is the middle of the range, not its high end."] },
-    { lvl: "Hard", stem: "A ranger randomly checks 50 of the 400 trees in a grove and finds 9 with a fungus. How many of the remaining trees, F, must have the fungus for more than 20% of all 400 trees to have it?", choices: ["F > 80", "F > 71", "F > 70", "F > 89"], answer: 1,
-      why: ["That forgets the 9 trees already found.", "20% of 400 is 80, and 9 + F > 80 gives F > 71.", "That takes 20% of only the 350 unchecked trees.", "That adds the 9 instead of subtracting it."] }
+    { lvl: "Hard", stem: "A researcher asks for volunteers to test a typing program. The 90 volunteers are randomly assigned to use the program or not, and program users type faster on a later test. Which conclusion is appropriate?", choices: ["The program likely causes faster typing for people similar to the volunteers.", "The program likely causes faster typing for everyone.", "The program is associated with faster typing, but no cause can be concluded.", "No conclusion can be drawn because the volunteers weren't selected at random."], answer: 0,
+      why: ["Random assignment supports cause, but volunteers limit who it applies to.", "Without random selection, it can't be applied to everyone.", "Random assignment does allow a cause claim.", "A cause claim is still allowed for this group."] },
+    { lvl: "Hard", stem: "A random poll of a city's voters found that 48% support candidate A and 44% support candidate B. Each estimate has a margin of error of 3%. Which statement is best supported?", choices: ["The poll doesn't clearly show which candidate has more support.", "Candidate A has more support than candidate B among all voters.", "Candidate B has more support than candidate A among all voters.", "Exactly 8% of all voters in the city support neither candidate."], answer: 0,
+      why: ["A's range is 45% to 51% and B's is 41% to 47%. They overlap, so B could be ahead.", "A's lead is inside the margins of error.", "The estimates point the other way, and the ranges overlap.", "8% comes from the sample, not the whole city, and it has a margin of error too."] },
+    { lvl: "Hard", stem: "An inspector randomly tests 60 of the 500 batteries in a shipment and finds 3 that are defective. The shipment will be rejected if more than 8% of all 500 batteries are defective. What is the greatest number of the untested batteries that could be defective without the shipment being rejected?", num: 37,
+      exp: "8% of 500 is 40, so the shipment passes as long as at most 40 batteries in all are defective. 3 are already known, so the untested batteries can include at most 40 − 3 = 37. (40 forgets the 3 already found; 35.2 is 8% of only the 440 untested batteries.)" }
   ],
   takeaway: "Random selection tells you who the result applies to. Random assignment tells you whether you can claim cause. Margin of error turns an estimate into a range, bigger samples make that range narrower, and overlapping ranges mean the poll can't pick a winner. Choose the most modest conclusion the design supports."
 };

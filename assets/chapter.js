@@ -30,7 +30,7 @@ const lessonHref=C.lesson?`/lessons/${C.lesson}.html`:"";
 const labsOf=s=>(s.lab?[s.lab]:[]).concat(s.labs||[]);
 const nLabs=C.sections.reduce((n,s)=>n+labsOf(s).length,0);
 function head(){
-  return `<nav class="crumbs" aria-label="Breadcrumb"><a href="/study/">Study</a> › <a href="${C.area.path}">${C.area.name}</a> › ${esc(C.h1)}</nav>
+  return `<nav class="crumbs" aria-label="Breadcrumb"><a href="/study/">Study</a> › ${/Basics/.test(C.unit||"")?`<a href="/study/chapters/">Chapters</a>`:`<a href="${C.area.path}">${C.area.name}</a>`} › ${esc(C.h1)}</nav>
   <header class="ch-head stack" style="gap:10px">
     <span class="eyebrow">${C.unit}</span>
     <h1>${C.h1}</h1>
@@ -289,7 +289,7 @@ const LABS={
       if(mode===0){ body.querySelector("[data-lab]").firstChild.textContent="Top angle "; const base=(180-v)/2; svg=tri(base,60,200); body.querySelector("[data-v]").textContent=v+"°";
         txt=`<span class="k0">Top = ${v}°</span><span class="k1">Each base = ${+base.toFixed(1)}°</span><p>Base = (180 − ${v}) ÷ 2 = ${+base.toFixed(1)}. Check: ${v} + ${+base.toFixed(1)} + ${+base.toFixed(1)} = 180.</p>`; }
       else if(mode===1){ body.querySelector("[data-lab]").firstChild.textContent="Base angle "; const base=v/2+10, top=180-2*base; svg=tri(base,60,200); body.querySelector("[data-v]").textContent=base+"°";
-        txt=`<span class="k1">Each base = ${base}°</span><span class="k0">Top = ${top}°</span><p>Top = 180 − 2 × ${base} = ${top}. ${base===60?"All three angles are 60°: equilateral.":base>45?"The top angle is acute.":"The top angle is obtuse."}</p>`; }
+        txt=`<span class="k1">Each base = ${base}°</span><span class="k0">Top = ${top}°</span><p>Top = 180 − 2 × ${base} = ${top}. ${base===60?"All three angles are 60°: equilateral.":base===45?"The top angle is exactly 90°: a right isosceles triangle.":base>45?"The top angle is acute.":"The top angle is obtuse."}</p>`; }
       else { svg=tri(70,10,140,"40° on top")+tri(40,170,140,"40° at the base");
         txt=`<p>\"An isosceles triangle has a 40° angle\" fits <b>two</b> triangles: 40°, 70°, 70° or 40°, 40°, 100°. If the question doesn't say which angle is 40°, check both, or look for a clue (\"the vertex angle\", \"an obtuse triangle\").</p>`; }
       body.querySelector("[data-g]").innerHTML=`<svg viewBox="0 0 320 240" class="ch-svg ch-geo" role="img" aria-label="Isosceles triangle with tick marks on the two equal sides">${svg}</svg>`;
@@ -474,7 +474,7 @@ function drawQ(){
     fb.innerHTML=`<div class="ls-fb ${ok?"ok":"bad"}"><b>${ok?"✓ Right.":"✗ Not quite."}</b> ${q.why[ci]}${ok?"":` <br><b>Right answer:</b> ${q.why[q.answer]}`}</div>`;
     record(ok);
   });
-  else qEl.querySelector("form").onsubmit=e=>{ e.preventDefault(); const inp=qEl.querySelector("input"), v=inp.value.trim().replace("−","-");
+  else qEl.querySelector("form").onsubmit=e=>{ e.preventDefault(); const inp=qEl.querySelector("input"), v=inp.value.trim().replace(/−/g,"-").replace(/[,\s]/g,"");
     if(!v) return; const val=v.includes("/")?v.split("/").reduce((a,b)=>+a/+b):+v, ok=Math.abs(val-q.num)<1e-9;
     inp.disabled=true; qEl.querySelector("form button").disabled=true;
     fb.innerHTML=`<div class="ls-fb ${ok?"ok":"bad"}"><b>${ok?"✓ Right.":"✗ The answer is "+q.num+"."}</b> ${q.exp}</div>`; record(ok); };

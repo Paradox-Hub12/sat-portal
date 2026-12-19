@@ -13,7 +13,7 @@ module.exports = {
   minutes: 22,
   lesson: "right-triangles-and-trigonometry",
   next: ["circles", "Circles, radians and circle equations"],
-  intro: "Most SAT trigonometry stays inside right triangles (the rest, radians and arcs, is in the Circles chapter). You need to understand why the three ratios work, the habit of labeling sides from the angle you're using, a handful of exact values, and two facts that connect sine and cosine. This chapter covers each from zero.",
+  intro: "Most SAT trigonometry stays inside right triangles. This chapter also introduces the unit circle and radians; the Circles chapter covers radians, arcs and sectors in more depth. You need to understand why the three ratios work, the habit of labeling sides from the angle you're using, a handful of exact values, and two facts that connect sine and cosine. This chapter covers each from zero.",
   inShort: [
     "sin = opposite / hypotenuse, cos = adjacent / hypotenuse, tan = opposite / adjacent (SOH-CAH-TOA).",
     "Label opposite and adjacent from the angle in the question; they swap for the other acute angle.",
@@ -45,9 +45,9 @@ module.exports = {
       trap: { title: "Trap: labeling from the wrong angle", html: `<p>\"Opposite\" depends on which angle you're standing at. <span class="ch-no">Wrong:</span> using the same opposite side for both acute angles. The hypotenuse is the only side that never changes.</p>` },
       labs: [ { type: "explore", title: "Switch corners",
         intro: "Pick a triangle, then stand at angle A or angle B. Watch opposite and adjacent trade places while the hypotenuse stays put.",
-        presets: [ ["3-4-5", { t: 0 }], ["5-12-13", { t: 1 }], ["7-24-25", { t: 2 }], ["8-15-17", { t: 3 }] ], init: { t: 0 },
-        toggles: [ { k: "fb", label: "Stand at angle B", v: false } ],
-        calc: "const TT=[[4,3,5],[12,5,13],[24,7,25],[15,8,17]][t]; const p=TT[0],q=TT[1],r=TT[2]; const sc=Math.min(180/p,160/q); const Ax=110+p*sc, By=200-q*sc; const o=fb?p:q, a=fb?q:p; const ph=Math.atan(q/p)*180/Math.PI; return {p,q,r,sc,Ax,By,o,a,ph,ang:fb?'B':'A'};",
+        presets: [ ["12-35-37", { t: 0 }], ["48-55-73", { t: 1 }], ["65-72-97", { t: 2 }], ["39-80-89", { t: 3 }] ], init: { t: 0 },
+        toggles: [ { k: "fb", label: "Move to angle B", v: false } ],
+        calc: "const TT=[[35,12,37],[55,48,73],[72,65,97],[80,39,89]][t]; const p=TT[0],q=TT[1],r=TT[2]; const sc=Math.min(180/p,160/q); const Ax=110+p*sc, By=200-q*sc; const o=fb?p:q, a=fb?q:p; const ph=Math.atan(q/p)*180/Math.PI; return {p,q,r,sc,Ax,By,o,a,ph,ang:fb?'B':'A'};",
         read: [ ["k1", "sin ${ang} = ${o}/${r}"], ["k2", "cos ${ang} = ${a}/${r}"], ["k3", "tan ${ang} = ${o}/${a}"] ],
         note: "From angle ${ang}, the opposite side is ${o} and the adjacent side is ${a}. Switch corners and sine and cosine swap: sin A = cos B = ${q}/${r}.",
         svg: { w: 320, h: 230, alt: "Right triangle with the opposite and adjacent sides marked from the chosen angle", t: "${G([[110,200],[Ax,200],[110,By]],'ch-tri')}${R(110,188,12,12,'ch-aux')}${L(110,200,110,By,fb?'ch-hi2':'ch-hi')}${L(110,200,Ax,200,fb?'ch-hi':'ch-hi2')}${fb?A(110,By,24,270,360-ph,'ch-hia'):A(Ax,200,24,180-ph,180,'ch-hia')}${T(Ax+6,216,'A','k0','start')}${T(104,By-6,'B','k0','end')}${T(104,216,'C','k0','end')}${T(102,(200+By)/2+4,(fb?'adjacent ':'opposite ')+q,fb?'k2':'k1','end')}${T((110+Ax)/2,218,(fb?'opposite ':'adjacent ')+p,fb?'k1':'k2','middle')}${T((110+Ax)/2+8,(200+By)/2-6,'hyp '+r,'k0','start')}" } } ]
@@ -75,9 +75,9 @@ module.exports = {
         ] },
       labs: [ { type: "explore", title: "Multiply or divide?",
         intro: "Choose what you know and what you want. If x lands on top of the fraction you multiply; if it lands on the bottom you divide.",
-        params: [ { k: "th", label: "Angle", min: 10, max: 80, v: 35, unit: "°" }, { k: "g", label: "Known side", min: 2, max: 30, v: 12 } ],
-        presets: [ ["Know hyp, want opp", { m: 0 }], ["Know adj, want opp", { m: 1 }], ["Know opp, want hyp", { m: 2 }], ["Know opp, want adj", { m: 3 }] ], init: { m: 0 },
-        toggles: [ { k: "rad", label: "Show the radian-mode mistake", v: false } ],
+        params: [ { k: "th", label: "Angle", min: 10, max: 80, v: 52, unit: "°" }, { k: "g", label: "Known side", min: 2, max: 30, v: 7 } ],
+        presets: [ ["Opposite known, hypotenuse wanted", { m: 2 }], ["Adjacent known, opposite wanted", { m: 1 }], ["Hypotenuse known, opposite wanted", { m: 0 }], ["Opposite known, adjacent wanted", { m: 3 }] ], init: { m: 2 },
+        toggles: [ { k: "rad", label: "What a calculator set to radians would say", v: false } ],
         calc: "const s=sind(th),c=cosd(th),tn=tand(th); let h,o,a,eq,x,w; if(m===0){h=g;o=g*s;a=g*c;x=o;w=g*sin(th);eq='sin '+th+'° = x/'+g+', so x = '+g+' · sin '+th+'°';} else if(m===1){a=g;o=g*tn;h=g/c;x=o;w=g*tan(th);eq='tan '+th+'° = x/'+g+', so x = '+g+' · tan '+th+'°';} else if(m===2){o=g;h=g/s;a=g/tn;x=h;w=g/sin(th);eq='sin '+th+'° = '+g+'/x, so x = '+g+' ÷ sin '+th+'°';} else {o=g;a=g/tn;h=g/s;x=a;w=g/tan(th);eq='tan '+th+'° = '+g+'/x, so x = '+g+' ÷ tan '+th+'°';} const sc=Math.min(200/a,160/o); const Cx=50+a*sc, By=200-o*sc; const KS=['h','a','o','o'][m], US=['o','o','h','a'][m]; const cl=z=>z===KS?'ch-hi2':z===US?'ch-hi':'ch-tri'; const lb=(z,v)=>z===KS?String(g):z===US?'x':fmt(v); return {h,o,a,x,w,eq,sc,Cx,By,cl,lb,mul:m<2};",
         read: [ ["k1", "x ≈ ${fmt(x)}"], ["k2", "known side = ${g}"] ],
         note: "${eq} ≈ <b>${fmt(x)}</b>. ${mul?'x was on top, so you multiply.':'x was on the bottom, so you divide.'}${rad?' <span class=ch-no>In radian mode Desmos would read '+th+' as radians and give '+fmt(w)+'.</span> Check the wrench menu before you type sin.':''}",
@@ -103,7 +103,7 @@ module.exports = {
 <p>Questions phrase this in many ways: \"sin(x°) = cos(y°); what is x + y?\" (answer 90, if both are acute), or \"in right triangle ABC, sin A = k; what is cos B?\" (answer k).</p>
 <p><b>How the SAT disguises it.</b> The angle expressions get algebra inside them, but the rule doesn't change: if a sine equals a cosine (both angles acute), the two angles add to 90.</p>
 <ul><li><b>Algebra inside.</b> sin(2k + 20)° = cos(k + 10)°: add them, 3k + 30 = 90, so k = 20. Setting the two angles <i>equal</i> is the trap.</li>
-<li><b>A ratio that equals 1.</b> sin 41° / cos 49° = 1, because the top and bottom are the same number.</li>
+<li><b>A difference that equals 0.</b> sin 17° − cos 73° = 0, because 17 + 73 = 90 makes the two values identical.</li>
 <li><b>In a triangle.</b> In right triangle ABC with the right angle at C, sin A = cos B and cos A = sin B, always.</li>
 <li><b>Tangents flip.</b> tan B = 1 / tan A, because opposite and adjacent swap. If tan A = 5/12, tan B = 12/5.</li></ul>`,
       worked: { title: "Worked example: complementary angles",
@@ -114,17 +114,17 @@ module.exports = {
           ["Answer.", "cos B = 0.42."]] },
       labs: [ { type: "explore", title: "The complementary mirror",
         intro: "Slide the angle. The side across from x° is the side next to the other angle, so the two readouts always match.",
-        params: [ { k: "x", label: "Angle x", min: 5, max: 85, v: 30, unit: "°" } ],
-        presets: [ ["30 and 60", { x: 30 }], ["45 and 45", { x: 45 }], ["22 and 68", { x: 22 }], ["18 and 72", { x: 18 }] ],
+        params: [ { k: "x", label: "Angle x", min: 5, max: 85, v: 25, unit: "°" } ],
+        presets: [ ["20 and 70", { x: 20 }], ["36 and 54", { x: 36 }], ["45 and 45", { x: 45 }], ["80 and 10", { x: 80 }] ],
         calc: "const y=90-x; const a=200*cosd(x), o=200*sind(x); const sc=Math.min(1,190/o); const Cx=50+a*sc, By=230-o*sc; return {y,Cx,By};",
         read: [ ["k1", "sin ${x}° ≈ ${fmt(sind(x),3)}"], ["k1", "cos ${y}° ≈ ${fmt(cosd(y),3)}"], ["k2", "cos ${x}° = sin ${y}° ≈ ${fmt(cosd(x),3)}"] ],
         note: "The highlighted side is opposite the ${x}° angle and adjacent to the ${y}° angle. So sin ${x}° = cos ${y}°, and ${x} + ${y} = 90.",
         svg: { w: 320, h: 262, alt: "Right triangle with complementary angles and the shared side highlighted", t: "${G([[50,230],[Cx,230],[Cx,By]],'ch-tri')}${L(Cx,230,Cx,By,'ch-hi')}${R(Cx-12,218,12,12,'ch-aux')}${A(50,230,28,0,x,'ch-hia')}${A(Cx,By,24,180+x,270,'ch-a1')}${T(84,224,x+'°','k1','start')}${T(Cx-6,By+40,y+'°','k2','end')}${T(50,250,'Highlighted: opposite '+x+'°, adjacent to '+y+'°','k1','start')}" } },
         { type: "choices", title: "Spot the disguise",
-        intro: "Each one is the complementary rule in costume. Tap every answer to see why the others fail.",
+        intro: "Each one is the complementary rule in disguise. Tap every answer to see why the others fail.",
         sets: [
           { name: "Algebra inside", stem: `<p>If sin(3n + 4)° = cos(n + 6)° and both angles are acute, what is n?</p>`,
-            choices: [["20", true, "Add the angles: 4n + 10 = 90, so n = 20. Check: 64° and 26° add to 90°."], ["1", false, "That sets the angles equal (3n + 4 = n + 6). Sine equals cosine when the angles add to 90, not when they match."], ["43", false, "That uses 180 instead of 90: 4n + 10 = 180."], ["21", false, "Close, but 4n + 10 = 90 gives 4n = 80, not 84."]] },
+            choices: [["20", true, "Add the angles: 4n + 10 = 90, so n = 20. Check: 64° and 26° add to 90°."], ["1", false, "That sets the angles equal (3n + 4 = n + 6). Sine equals cosine when the angles add to 90, not when they match."], ["42.5", false, "That uses 180 instead of 90: 4n + 10 = 180 gives n = 42.5."], ["21", false, "Close, but 4n + 10 = 90 gives 4n = 80, not 84."]] },
           { name: "A ratio", stem: `<p>What is the value of cos 27° / sin 63°?</p>`,
             choices: [["1", true, "27 + 63 = 90, so cos 27° = sin 63°. Same number over itself."], ["27/63", false, "Trig values aren't proportional to the angles. You can't cancel degrees."], ["0", false, "That would need the top to be 0, and cos 27° isn't."], ["It can't be found without a calculator", false, "No calculator needed: the two values are identical because the angles are complementary."]] },
           { name: "Inside a triangle", stem: `<p>In right triangle JKL, angle L is the right angle and tan J = 11/60. What is tan K?</p>`,
@@ -140,6 +140,7 @@ module.exports = {
 <ul><li><b>Signs.</b> Past 90° the point moves left, so cosine turns negative. Past 180° it moves below the axis, so sine turns negative too.</li>
 <li><b>Mirror angles.</b> 150° sits level with 30°, so sin 150° = sin 30° = 1/2, while cos 150° = −cos 30°.</li>
 <li><b>sin²θ + cos²θ = 1</b> is just the distance from the origin: the point is always 1 away.</li></ul>
+<p><b>The four axis points.</b> At 0° the point is (1, 0), at 90° it is (0, 1), at 180° it is (−1, 0), and at 270° it is (0, −1); 360° brings you back to (1, 0). Read sine and cosine straight off: sin 90° = 1, cos 180° = −1, sin 270° = −1. Since tan θ = sin θ / cos θ, the tangent is 0 at 0° and 180°, and it is <b>undefined</b> at 90° and 270°, where the cosine is 0.</p>
 <p><b>Radians.</b> A radian measures an angle by arc length on a radius-1 circle. Half a turn is π radians, so <b>π radians = 180°</b>. To convert degrees to radians multiply by π/180; to go back multiply by 180/π. The common ones: 30° = π/6, 45° = π/4, 60° = π/3, 90° = π/2.</p>
 <p><b>Arcs and sectors in radians.</b> With the angle θ in radians, arc length is s = rθ and sector area is ½r²θ. Using degrees in these formulas is a classic mistake; the circles chapter walks through both.</p>`,
       lab: { type: "explore", title: "Walk around the unit circle",
@@ -159,13 +160,13 @@ module.exports = {
 <li><b>Word problems.</b> Angle of elevation (looking up from the ground), ramps, ladders, shadows. Sketch the triangle and mark the right angle and the given angle first.</li>
 <li><b>Answers left exact.</b> Choices like ${M("10√3")} mean the angle is 30°, 45° or 60° and you should use exact values, not decimals.</li>
 <li><b>The identity.</b> Expressions like ${M("(sin x)² + (cos x)²")} or ${M("1 − (cos x)²")} simplify to 1 and ${M("(sin x)²")}.</li></ul>
-<p><b>Six traps to watch for.</b></p>
-<ol><li><b>Radian mode.</b> Desmos in radians turns sin 30 into sin of 30 radians (about −0.99). Set degrees first.</li>
-<li><b>The wrong corner.</b> Opposite and adjacent depend on the angle you stand at. Re-label every time the question names a new angle.</li>
-<li><b>Multiply vs divide.</b> If the unknown is the hypotenuse, it ends up on the bottom: x = 10 ÷ sin 40°, not 10 · sin 40°.</li>
-<li><b>A leg posing as the hypotenuse.</b> The hypotenuse is across from the right angle, not just the side that looks longest in a sketch.</li>
-<li><b>Degrees in s = rθ.</b> Arc and sector formulas with r and θ need radians.</li>
-<li><b>Missing the complementary pair.</b> When you see sine and cosine together with two different angles, check whether the angles add to 90 before doing anything else.</li></ol>`,
+<p><b>Slips to check before you answer.</b></p>
+<ul><li><b>Sine next to cosine.</b> If two different angles appear, add them first. A total of 90 means the sine of one equals the cosine of the other.</li>
+<li><b>The hypotenuse as the unknown.</b> It lands in the denominator, so you divide: if sin 52° = 7/x, then x = 7 ÷ sin 52°, about 8.9. Multiplying gives about 5.5, shorter than the leg, which is impossible.</li>
+<li><b>sin⁻¹ is not 1/sin.</b> sin⁻¹(0.5) is an angle, 30°. 1 ÷ sin 30° is the number 2.</li>
+<li><b>A new angle, new labels.</b> When the question moves from angle A to angle B, opposite and adjacent trade places; only the hypotenuse stays.</li>
+<li><b>Calculator units.</b> With the calculator set to radians, sin 30 comes out negative, near −1, instead of 0.5. Check the setting whenever a question uses degrees.</li>
+<li><b>Find the right-angle mark.</b> The hypotenuse is the side across from it, even when another side looks longer in a rough sketch.</li></ul>`,
       worked: { title: "Worked example: the scale cancels",
         stem: "Right triangles ABC and DEF are similar, with right angles at C and F, and angle A corresponds to angle D. In triangle ABC, BC = 9 and AB = 15. If DF = 36, what is tan D?",
         steps: [
@@ -193,14 +194,18 @@ module.exports = {
       exp: "sin 30° = ½, so the side is 30 × ½ = 15." },
     { lvl: "Medium", stem: "In right triangle RST, angle T is the right angle and sin R = 0.28. What is cos S?", num: 0.28,
       exp: "R and S are complementary, so cos S = sin R = 0.28." },
-    { lvl: "Hard", stem: "In right triangle ABC, angle C is the right angle, AC = 16 and cos A = 0.8. What is the length of BC?", num: 12,
-      exp: "cos A = AC/AB, so AB = 16/0.8 = 20. Then BC = √(20² − 16²) = 12." },
     { lvl: "Medium", stem: "A straight support wire is 20 feet long. It runs from the top of a vertical pole to the ground and makes a 60° angle with the ground. How tall is the pole?", choices: ["10√3 feet", "10 feet", "20√3 feet", "10√2 feet"], answer: 0,
       why: ["The pole is opposite the 60° angle: 20 · sin 60° = 20 · √3/2 = 10√3.", "That's 20 · cos 60°, the distance along the ground.", "That multiplies 20 by √3 without the ½.", "That uses the 45° value √2/2."] },
+    { lvl: "Medium", stem: "What is the value of cos 58° − sin 32°?", choices: ["0", "1", "26", "cos 26°"], answer: 0,
+      why: ["58 + 32 = 90, so cos 58° = sin 32°, and a number minus itself is 0.", "That's the value of the ratio cos 58° ÷ sin 32°, not the difference.", "That subtracts the angle measures, 58 − 32. Trig values don't subtract like that.", "That subtracts inside the function, as if cos 58° − sin 32° were cos(58° − 32°)."] },
+    { lvl: "Medium", stem: "An angle θ satisfies 90° < θ < 180°. Which statement about θ must be true?", choices: ["sin θ > 0 and cos θ < 0", "sin θ < 0 and cos θ > 0", "sin θ > 0 and cos θ > 0", "sin θ < 0 and cos θ < 0"], answer: 0,
+      why: ["Between 90° and 180° the point on the unit circle is left of the y-axis (cosine negative) and above the x-axis (sine positive).", "That describes angles between 270° and 360°.", "That describes angles between 0° and 90°.", "That describes angles between 180° and 270°."] },
+    { lvl: "Medium", stem: "If cos(3w + 8)° = sin(5w − 14)° and both angles are acute, what is the value of w?", num: 12,
+      exp: "A cosine of one acute angle equals the sine of another when the angles add to 90: (3w + 8) + (5w − 14) = 90, so 8w − 6 = 90 and w = 12. Check: 44° and 46° add to 90°." },
+    { lvl: "Hard", stem: "In right triangle ABC, angle C is the right angle, AC = 16 and cos A = 0.8. What is the length of BC?", num: 12,
+      exp: "cos A = AC/AB, so AB = 16/0.8 = 20. Then BC = √(20² − 16²) = 12." },
     { lvl: "Hard", stem: "For an acute angle x, sin x = 0.6. What is the value of tan x?", num: 0.75,
       exp: "cos x = √(1 − 0.36) = √0.64 = 0.8, so tan x = 0.6 / 0.8 = 0.75. (It's a 3-4-5 triangle.)" },
-    { lvl: "Medium", stem: "If sin(4t − 5)° = cos(2t + 11)° and both angles are acute, what is the value of t?", num: 14,
-      exp: "Sine of one angle equals cosine of the other when the angles add to 90: (4t − 5) + (2t + 11) = 90, so 6t + 6 = 90 and t = 14. Check: 51° and 39° add to 90°." },
     { lvl: "Hard", stem: "Right triangles PQR and XYZ are similar, with right angles at R and Z, and angle P corresponds to angle X. In triangle PQR, PR = 40 and QR = 9. If XZ = 120, what is sin X?", choices: ["40/41", "9/40", "9/41", "27/41"], answer: 2,
       why: ["That's cos X: adjacent over hypotenuse.", "That's tan X: opposite over adjacent.", "PQ = √(1,600 + 81) = 41, so sin P = 9/41, and the similar angle X has the same sine.", "That scales only the top. The ratio stays the same in the bigger triangle."] }
   ],

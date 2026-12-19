@@ -34,15 +34,15 @@ module.exports = {
       body: `<p>If the points rise from left to right, the association is <b>positive</b>: bigger x tends to go with bigger y. If they fall, it is <b>negative</b>. If they hug a straight line, the association is <b>strong and linear</b>; if they form a loose cloud, it is weak. A curve that bends upward faster and faster suggests a nonlinear (often exponential) pattern. A flat, shapeless cloud means no association.</p>
 <p>Watch for points far from the overall pattern. An outlier in a scatterplot is a point with an unusual combination of x and y, like a student who slept 9 hours but scored very low.</p>
 <p><b>Three words to know.</b> <i>Positive</i>: as x goes up, y tends to go up (minutes practiced and points scored). <i>Negative</i>: as x goes up, y tends to go down (ticket price and tickets sold). <i>None</i>: no pattern (shoe size and test score).</p>
-<p>Individual dots can break the trend. Two students who both studied 3 hours can score 70 and 90; neither one defines the cloud.</p>`,
+<p>Single dots can go against the trend. In a positive cloud of practice time against points scored, one player who practiced a lot and scored little is still just one dot; the trend comes from the whole cloud.</p>`,
       labs: [ { type: "explore", title: "Association explorer",
-        intro: "Pick a data set. Each dot is one person or object; the cloud shows the trend.",
-        presets: [ ["Positive", { s: 0 }], ["Negative", { s: 1 }], ["No association", { s: 2 }], ["With an outlier", { s: 3 }] ], init: { s: 0 },
+        intro: "Pick a data set. Each dot is one person or thing; the cloud shows the trend.",
+        presets: [ ["Study time and score", { s: 0 }], ["Price and units sold", { s: 1 }], ["Shoe size and quiz score", { s: 2 }], ["Bending upward", { s: 3 }] ], init: { s: 0 },
         toggles: [ { k: "ln", label: "Show a line of fit", v: true } ],
-        calc: "const P=[[[1,52],[2,55],[2,61],[3,60],[4,66],[4,62],[5,70],[6,71],[6,75],[7,78],[8,80]],[[1,80],[2,77],[2,72],[3,70],[4,64],[5,62],[5,57],[6,55],[7,50],[8,46]],[[1,62],[2,71],[2,55],[3,66],[4,58],[5,73],[5,60],[6,67],[7,56],[8,69]],[[1,22],[2,26],[3,31],[3,29],[4,58],[5,40],[6,44],[7,49],[8,52]]][s]; const n=P.length, mx=P.reduce((a,p)=>a+p[0],0)/n, my=P.reduce((a,p)=>a+p[1],0)/n; let sxy=0,sxx=0; P.forEach(p=>{sxy+=(p[0]-mx)*(p[1]-my); sxx+=(p[0]-mx)*(p[0]-mx);}); const m=sxy/sxx, b=my-m*mx; const words=['Positive: as x increases, y tends to increase.','Negative: as x increases, y tends to decrease.','No association: x tells you nothing reliable about y; the line is nearly flat.','Positive with one outlier at (4, 58), far above the trend. One dot does not change the overall direction.'][s]; return {P,m,b,words,y0:s===3?[10,70]:[40,90]};",
-        read: [ ["k1", "line of fit: ŷ = ${fmt(m)}x ${sg(b)}"], ["k0", "${m>0.5?'positive':m<-0.5?'negative':'about flat'}"] ],
+        calc: "const P=[[[1,48],[2,55],[3,53],[4,61],[5,64],[5,59],[6,68],[7,70],[8,76],[8,72]],[[1,88],[2,84],[3,79],[3,83],[4,74],[5,70],[6,68],[6,63],[7,60],[8,55]],[[1,66],[2,58],[3,72],[3,61],[4,69],[5,57],[6,70],[6,62],[7,59],[8,68]],[[1,41],[2,42],[3,46],[4,49],[5,56],[6,61],[7,70],[8,78]]][s]; const n=P.length, mx=P.reduce((a,p)=>a+p[0],0)/n, my=P.reduce((a,p)=>a+p[1],0)/n; let sxy=0,sxx=0; P.forEach(p=>{sxy+=(p[0]-mx)*(p[1]-my); sxx+=(p[0]-mx)*(p[0]-mx);}); const m=sxy/sxx, b=my-m*mx; const words=['Positive: more study time tends to go with a higher score.','Negative: a higher price tends to go with fewer units sold.','No association: shoe size tells you nothing reliable about the score; a line would be nearly flat.','Positive but curved: the points bend upward, so a straight line runs above the middle points and below the end points. A curved model would fit better.'][s]; return {P,m,b,words,y0:[30,95]};",
+        read: [ ["k1", "${ln?'line of fit: ŷ = '+fmt(m)+'x '+sg(b):'line hidden'}"], ["k0", "${m>0.5?'positive':m<-0.5?'negative':'about flat'}"] ],
         note: "${words}",
-        graph: { x: [0, 9], y: "y0", sx: 1, sy: 10, fns: [ { f: "m*x+b", c: 0, when: "ln" } ], pts: "P.map((p,i)=>[p[0],p[1],'',s===3&&i===4?'k3':''])" } } ]
+        graph: { x: [0, 9], y: "y0", sx: 1, sy: 10, fns: [ { f: "m*x+b", c: 0, when: "ln" } ], pts: "P.map(p=>[p[0],p[1]])" } } ]
     },
     {
       id: "cause", title: "Association is not causation",
@@ -58,18 +58,24 @@ module.exports = {
 <li>Slope 3.2: each additional week, the plant is predicted to grow about 3.2 cm.</li>
 <li>Intercept 10: the predicted height at week 0.</li></ul>
 <p>Say \"predicted\" or \"about\": a line of fit describes the trend, not every point. If the line is drawn on a graph but no equation is given, find the slope from two points <i>on the line</i> (not data points), using rise over run.</p>
-<p><b>Sentence templates.</b> For ŷ = mx + b (the hat means <i>predicted</i>):</p>
-<ul><li><b>Slope:</b> "For each increase of 1 [x-unit] in [x], the model predicts [y] to increase (or decrease) by |m| [y-units]."</li>
-<li><b>Intercept:</b> "When [x] is 0, the model predicts [y] to be b [y-units]."</li></ul>
-<p class="ch-warn"><b>The axis-break trap.</b> If the horizontal axis starts at 10 (or at the year 1990) instead of 0, the place where the line meets the left edge is <i>not</i> the y-intercept. Find the slope from two points and work back to x = 0.</p>`,
+<p><b>Say it in words.</b> Models are often written ŷ = mx + b, where the hat means <i>predicted</i>. For the plant model, a good slope sentence is \"each extra week goes with about 3.2 cm more predicted height\", and a good intercept sentence is \"at week 0 the predicted height is 10 cm\". Swap in the variables and units of your own question, and keep the word \"predicted\".</p>
+<p class="ch-warn"><b>Charts that don't start at 0.</b> When the x-axis begins at some other value, say 2010 for years or 50 for test scores, the height where the line meets the left edge is <i>not</i> the y-intercept. Find the slope from two points and work back to x = 0.</p>`,
       trap: { title: "Trap: reading too much into the line", html: `<p>Predicting far outside the data (week 60 for data from weeks 1 to 10) is risky, and the slope never means \"every plant grows exactly 3.2 cm\". <span class="ch-no">Wrong:</span> \"the plant grows 3.2 cm per week.\" <span class="ch-yes">Right:</span> \"predicted to grow about 3.2 cm per week.\"</p>` },
       labs: [ { type: "explore", title: "Where does the axis start?",
-        intro: "The line goes through (10, 47) and (20, 29). The chart starts at x = 10. Extend it to x = 0 to find the real intercept.",
+        intro: "The line goes through (40, 62) and (60, 47). The chart starts at x = 40. Extend it to x = 0 to find the real intercept.",
         toggles: [ { k: "ext", label: "Extend the axis to x = 0", v: false } ],
-        calc: "const m=(29-47)/(20-10), b=47-m*10; return {m,b};",
-        read: [ ["k3", "left edge: y = 47 at x = 10"], ["k1", "slope = (29 − 47) ÷ (20 − 10) = ${fmt(m)}"], ["k0", "intercept b = ${fmt(b)}"] ],
-        note: "${ext?'From x = 10 back to x = 0 is 10 steps of −1.8, so y rises by 18: b = 47 + 18 = 65. The model is ŷ = −1.8x + 65.':'Reading 47 as the intercept is the trap: the left edge is x = 10, not x = 0.'}",
-        graph: { x: "ext?[0,25]:[10,25]", y: [0, 80], sx: 5, sy: 10, fns: [ { f: "m*x+b", c: 0 } ], pts: "[[10,47,'(10, 47)'],[20,29,'(20, 29)']].concat(ext?[[0,b,'(0, '+fmt(b)+')','k2']]:[])" } } ]
+        calc: "const m=(47-62)/(60-40), b=62-m*40; return {m,b};",
+        read: [ ["k3", "left edge: y = 62 at x = 40"], ["k1", "slope = (47 − 62) ÷ (60 − 40) = ${fmt(m)}"], ["k0", "intercept b = ${fmt(b)}"] ],
+        note: "${ext?'From x = 40 back to x = 0 is 40 steps of −0.75, so y rises by 30: b = 62 + 30 = 92. The model is ŷ = −0.75x + 92.':'Reading 62 as the intercept is the trap: the left edge is x = 40, not x = 0.'}",
+        graph: { x: "ext?[0,70]:[40,70]", y: [0, 100], sx: 10, sy: 10, fns: [ { f: "m*x+b", c: 0 } ], pts: "[[40,62,'(40, 62)'],[60,47,'(60, 47)']].concat(ext?[[0,b,'(0, '+fmt(b)+')','k2']]:[])" } },
+        { type: "explore", title: "Fit your own line",
+        intro: "Eight players: practice hours (x) and free throws made out of 15 (y). Move the slope and intercept until the line runs through the middle of the cloud. The dashed segments are the residuals.",
+        params: [ { k: "m", label: "Slope m", min: 0, max: 2.5, step: 0.05, v: 1.6 }, { k: "b", label: "Intercept b", min: -2, max: 8, step: 0.25, v: 0 } ],
+        presets: [ ["Too steep", { m: 2, b: -1 }], ["Too flat", { m: 0.5, b: 6 }], ["Close fit", { m: 1.2, b: 2.5 }] ],
+        calc: "const P=[[1,4],[2,5],[3,7],[4,6],[5,9],[6,10],[7,10],[8,13]]; const r=P.map(p=>p[1]-(m*p[0]+b)); const sr=r.reduce((a,v)=>a+v,0), ss=r.reduce((a,v)=>a+v*v,0), up=r.filter(v=>v>0.001).length, dn=r.filter(v=>v<-0.001).length; return {P,sr,ss,up,dn};",
+        read: [ ["k1", "your line: ŷ = ${m===0?'':fmt(m)+'x'}${b===0?(m===0?'0':''):(m===0?fmt(b):' '+sg(b))}"], ["k2", "sum of residuals ${fmt(sr,2)}"], ["${ss<6?'k1':'k3'}", "sum of squared residuals ${fmt(ss,1)}"] ],
+        note: "${up} points above your line, ${dn} below. ${Math.abs(sr)>3?(sr>0?'The residuals add to a big positive number, so the line sits too low overall.':'The residuals add to a big negative number, so the line sits too high overall.'):ss<6?'Close: the residuals balance out and their squares are small. The best possible line here is about ŷ = 1.19x + 2.64, with a squared total of about 4.5.':'The residuals roughly balance, but the squared total is still large: try changing the slope.'}",
+        graph: { x: [0, 9], y: [0, 16], sx: 1, sy: 2, fns: [ { f: "m*x+b", c: 0 } ], segs: "P.map(p=>[p[0],p[1],p[0],m*p[0]+b,'fn f1 dash'])", pts: "P.map(p=>[p[0],p[1]])" } } ]
     },
     {
       id: "residual", title: "Residuals",
@@ -77,7 +83,7 @@ module.exports = {
       body: `<p>A residual says how far a real point is from the line, measured straight up or down. Use the point's x to get the predicted y from the model, then subtract: actual minus predicted. Points above the line have positive residuals (the model guessed too low), points below have negative residuals (it guessed too high), and points on the line have a residual of 0.</p>
 <p>On a graph, a residual is the vertical gap between the dot and the line. The point with the largest residual in absolute value is the one farthest above or below the line, not the one farthest from the origin.</p>
 <figure class="ch-fig" style="margin:12px 0"><svg viewBox="0 0 320 200" width="320" style="max-width:100%;height:auto" role="img" aria-label="A scatterplot with the line y = 3.2x + 10. The point (5, 30) sits 4 above the line and the point (8, 33) sits 2.6 below it; dashed vertical segments show these residuals."><g stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"><line x1="40" y1="180" x2="305" y2="180" stroke-width="1.4"/><line x1="40" y1="180" x2="40" y2="15" stroke-width="1.4"/><line x1="40" y1="148" x2="300" y2="45.6" stroke-width="2.5"/><line x1="170" y1="84" x2="170" y2="96.8" stroke-dasharray="3 3"/><line x1="248" y1="74.4" x2="248" y2="66.1" stroke-dasharray="3 3"/></g><circle cx="66" cy="135.2" r="4.5" fill="currentColor"/><circle cx="92" cy="132" r="4.5" fill="currentColor"/><circle cx="118" cy="116" r="4.5" fill="currentColor"/><circle cx="144" cy="109.6" r="4.5" fill="currentColor"/><circle cx="170" cy="84" r="4.5" fill="currentColor"/><circle cx="196" cy="87.2" r="4.5" fill="currentColor"/><circle cx="222" cy="80.8" r="4.5" fill="currentColor"/><circle cx="248" cy="74.4" r="4.5" fill="currentColor"/><circle cx="274" cy="48.8" r="4.5" fill="currentColor"/><g fill="currentColor" font-size="12" font-family="inherit"><text x="136" y="94.4">+4</text><text x="255" y="74.2">−2.6</text><text x="150" y="75" font-size="11">(5, 30)</text><text x="226" y="92.4" font-size="11">(8, 33)</text><text x="222" y="37.6" font-size="11">y = 3.2x + 10</text><text x="37" y="195" font-size="10">0</text><text x="167" y="195" font-size="10">5</text><text x="297" y="195" font-size="10">10</text><text x="18" y="152" font-size="10">10</text><text x="18" y="88" font-size="10">30</text><text x="18" y="24" font-size="10">50</text></g></svg><figcaption style="font-size:.85rem;opacity:.75">Residuals are the dashed vertical gaps: (5, 30) is 4 above the line, (8, 33) is 2.6 below it.</figcaption></figure>
-<p><b>Remember A − P.</b> Residual = actual − predicted, in alphabetical order. Positive means the dot is above the line (the model guessed too low). Negative means below (the model guessed too high). Zero means the dot is on the line.</p>`,
+<p><b>Adding residuals.</b> Some questions ask for the sum of several residuals. Find each one with its sign, then add. For the figure's line, (5, 30) has residual +4 and (8, 33) has residual −2.6, so together they add to ${M("4 + (−2.6) = 1.4")}. A good line of fit has residuals that roughly cancel out across all the points.</p>`,
       lab: { type: "steps", title: "Residual walkthrough",
         intro: "Model y = 3.2x + 10. Step through two points.",
         sets: [
@@ -89,20 +95,20 @@ module.exports = {
             ["Residual = 33 − 35.6 = −2.6", "Negative: the point sits 2.6 cm below the line."]] }
         ] },
       labs: [ { type: "explore", title: "Residual inspector",
-        intro: "The line is ŷ = 2.5x + 10. Move the actual value of the point at x = 6 above, onto or below the line.",
-        params: [ { k: "ya", label: "Actual y at x = 6", min: 15, max: 35, step: 0.5, v: 28 } ],
-        presets: [ ["Above (+3)", { ya: 28 }], ["On the line", { ya: 25 }], ["Below (−4)", { ya: 21 }] ],
-        calc: "const yp=2.5*6+10, r=ya-yp; return {yp,r};",
-        read: [ ["k2", "predicted ŷ(6) = 2.5(6) + 10 = ${yp}"], ["k1", "residual = ${fmt(ya)} − ${yp} = ${sg(r).replace('+ ','+').replace('− ','−')}"] ],
+        intro: "The line is ŷ = 3x + 8. Drag the actual value of the point at x = 5 and watch the residual change sign.",
+        params: [ { k: "ya", label: "Actual y at x = 5", min: 13, max: 33, step: 0.5, v: 27 } ],
+        presets: [ ["Model too low (+4)", { ya: 27 }], ["Exact fit", { ya: 23 }], ["Model too high (−5)", { ya: 18 }] ],
+        calc: "const yp=3*5+8, r=ya-yp; return {yp,r};",
+        read: [ ["k2", "predicted ŷ(5) = 3(5) + 8 = ${yp}"], ["k1", "residual = ${fmt(ya)} − ${yp} = ${r===0?'0':sg(r).replace('+ ','+').replace('− ','−')}"] ],
         note: "${r>0?'Actual is '+fmt(r)+' above predicted: the model <b>underestimated</b> by '+fmt(r)+'.':r<0?'Actual is '+fmt(-r)+' below predicted: the model <b>overestimated</b> by '+fmt(-r)+'.':'The point is on the line: zero error.'}",
-        graph: { x: [0, 10], y: [0, 40], sx: 1, sy: 5, fns: [ { f: "2.5*x+10", c: 0 } ], segs: "[[6,yp,6,ya,'fn f'+(r>=0?1:3)]]", pts: "[[6,ya,'('+6+', '+fmt(ya)+')','k2']]" } } ],
+        graph: { x: [0, 10], y: [0, 40], sx: 1, sy: 5, fns: [ { f: "3*x+8", c: 0 } ], segs: "[[5,yp,5,ya,'fn f'+(r>=0?1:3)]]", pts: "[[5,ya,'(5, '+fmt(ya)+')','k2']]" } } ],
       worked: { title: "Worked example: build the line, then the residual",
         stem: "A line of fit passes through (4, 30) and (12, 50). One data point is (7, 41). What is its residual?",
         steps: [
           ["Slope.", "(50 − 30) ÷ (12 − 4) = 20 ÷ 8 = 2.5."],
           ["Intercept.", "30 = 2.5(4) + b, so b = 20. The line is ŷ = 2.5x + 20."],
           ["Predict at x = 7.", "ŷ = 2.5(7) + 20 = 37.5."],
-          ["Actual minus predicted.", "41 − 37.5 = 3.5. The point is 3.5 above the line. For a sum of residuals, find each one with its sign and then add."]] }
+          ["Actual minus predicted.", "41 − 37.5 = 3.5. The point is 3.5 above the line."]] }
     },
     {
       id: "model", title: "Linear or exponential?",
@@ -119,19 +125,19 @@ module.exports = {
           ["Differences.", "−30, −27, −24.3: not equal, so not linear."],
           ["Ratios.", "270/300 = 0.9, 243/270 = 0.9, 218.7/243 = 0.9."],
           ["Model.", "Exponential decay: y = 300(0.9)ˣ."]] },
-      labs: [ { type: "explore", title: "Try the wrong curve",
-        intro: "Pick a data set, then fit each kind of model. The total squared error (SSE) is small only when the shape matches.",
-        presets: [ ["Practice and quiz score", { d: 0 }], ["A value that shrinks", { d: 1 }], ["Daylight hours", { d: 2 }] ], init: { d: 0, md: 0 },
-        params: [ { k: "md", label: "Model: 0 line, 1 exponential, 2 quadratic", min: 0, max: 2, v: 0 } ],
-        calc: "const DS=[[[1,52],[2,57],[3,59],[4,63],[5,67],[6,70],[7,72],[8,77]],[[0,300],[1,256],[2,216],[3,185],[4,157],[5,133],[6,113]],[[0,12],[1,13.4],[2,14.4],[3,14.8],[4,14.4],[5,13.3],[6,12.1]]][d]; const M=[[[3.417,49.25],[50.427,1.0549],[-0.0298,3.6845,48.8036]],[[-30.929,287.071],[300.451,0.8498],[2.4524,-45.6429,299.3333]],[[0.004,13.475],[13.431,1.0004],[-0.2988,1.7964,11.981]]][d][md]; const fn=md===0?(x=>M[0]*x+M[1]):md===1?(x=>M[0]*Math.pow(M[1],x)):(x=>M[0]*x*x+M[1]*x+M[2]); const sse=DS.reduce((a,p)=>a+(p[1]-fn(p[0]))**2,0); const eq=md===0?'ŷ = '+fmt(M[0])+'x '+sg(M[1]):md===1?'ŷ = '+fmt(M[0],1)+'('+fmt(M[1],3)+')ˣ':'ŷ = '+fmt(M[0],3)+'x² '+sg(M[1])+'x '+sg(M[2]); const best=[0,1,2][d]; return {DS,M,sse,eq,best,yr:[[40,85],[80,320],[10,16]][d],xr:[[0,9],[-0.5,6.5],[-0.5,6.5]][d]};",
-        read: [ ["k1", "${eq}"], ["${sse<5?'k2':'k3'}", "SSE = ${fmt(sse,1)}"] ],
-        note: "${d===0?'Equal steps add about the same amount, so a line fits.':d===1?'Each step multiplies by about 0.85, so exponential fits. A quadratic can bend too, but it would turn back up later, which makes no sense for something that keeps shrinking.':'Daylight rises to a peak and falls again: only a quadratic can turn around.'} ${md===best?'This is the right shape.':'This shape leaves a big error.'}",
-        graph: { x: "xr", y: "yr", sx: 1, fns: [ { f: "md===0?M[0]*x+M[1]:md===1?M[0]*Math.pow(M[1],x):M[0]*x*x+M[1]*x+M[2]", c: 0 } ], pts: "DS.map(p=>[p[0],p[1]])" } } ]
+      labs: [ { type: "explore", title: "Test every shape",
+        intro: "Pick a data set. All three kinds of model are fitted to it, and each one's sum of squared residuals (SSE) is shown: the smaller, the closer the fit. Use the buttons to show or hide each curve.",
+        presets: [ ["Distance and calories", { d: 0 }], ["Medicine left in the body", { d: 1 }], ["Height of a thrown ball", { d: 2 }] ], init: { d: 0 },
+        toggles: [ { k: "sl", label: "Line", v: true }, { k: "se", label: "Exponential", v: true }, { k: "sq", label: "Quadratic", v: true } ],
+        calc: "const DS=[[[1,23],[2,28],[3,30],[4,36],[5,38],[6,45],[7,46],[8,52]],[[0,250],[1,150],[2,90],[3,54],[4,32],[5,19],[6,12]],[[0,2],[1,9.2],[2,13.8],[3,17.1],[4,17.9],[5,17.2],[6,13.9],[7,9.1]]][d]; const lin=Q=>{const n=Q.length,mx=Q.reduce((a,p)=>a+p[0],0)/n,my=Q.reduce((a,p)=>a+p[1],0)/n;let sxy=0,sxx=0;Q.forEach(p=>{sxy+=(p[0]-mx)*(p[1]-my);sxx+=(p[0]-mx)*(p[0]-mx);});const m=sxy/sxx;return [m,my-m*mx];}; const S=[0,0,0,0,0],T=[0,0,0]; DS.forEach(([x,y])=>{for(let k=0;k<5;k++)S[k]+=Math.pow(x,k);for(let k=0;k<3;k++)T[k]+=y*Math.pow(x,k);}); const A=[[S[4],S[3],S[2],T[2]],[S[3],S[2],S[1],T[1]],[S[2],S[1],S[0],T[0]]]; for(let i=0;i<3;i++)for(let j=i+1;j<3;j++){const f=A[j][i]/A[i][i];for(let k=i;k<4;k++)A[j][k]-=f*A[i][k];} const q=[0,0,0]; for(let i=2;i>=0;i--){let t=A[i][3];for(let k=i+1;k<3;k++)t-=A[i][k]*q[k];q[i]=t/A[i][i];} const L=lin(DS); const El=lin(DS.map(p=>[p[0],Math.log(p[1])])), E=[Math.exp(El[1]),Math.exp(El[0])]; const fL=x=>L[0]*x+L[1], fE=x=>E[0]*Math.pow(E[1],x), fQ=x=>q[0]*x*x+q[1]*x+q[2]; const sse=f=>DS.reduce((a,p)=>a+Math.pow(p[1]-f(p[0]),2),0); const s0=sse(fL), s1=sse(fE), s2=sse(fQ); const cf=v=>Math.abs(v)<0.1?fmt(v,3):fmt(v,2), ld=v=>{const t=cf(v);return t==='1'?'':t==='−1'?'−':t;}, sn=v=>(v<0?'− ':'+ ')+cf(Math.abs(v)); const eL='ŷ = '+ld(L[0])+'x '+sn(L[1]), eE='ŷ = '+cf(E[0])+'('+fmt(E[1],3)+')ˣ', eQ='ŷ = '+ld(q[0])+'x² '+sn(q[1])+'x '+sn(q[2]); const nm=['line','exponential','quadratic'], SS=[s0,s1,s2], best=SS.indexOf(Math.min(...SS)); return {DS,L,E,q,s0,s1,s2,eL,eE,eQ,best,bn:nm[best],yr:[[10,60],[-40,280],[-2,22]][d],xr:[[0,9],[-0.5,6.5],[-0.5,7.5]][d]};",
+        read: [ ["k1", "line: ${eL}, SSE ${fmt(s0,1)}"], ["k2", "exponential: ${eE}, SSE ${fmt(s1,1)}"], ["k3", "quadratic: ${eQ}, SSE ${fmt(s2,1)}"] ],
+        note: "${d===0?'Equal steps add about the same amount, so a line fits. The quadratic has a slightly smaller SSE, but its x² coefficient is only about '+fmt(q[0],2)+': it is really the same line with a tiny bend. The exponential misses by almost twice as much.':d===1?'Each step multiplies by about 0.6, and the exponential fits almost perfectly (SSE '+fmt(s1,1)+'). The line misses badly. The quadratic gets closer, but its SSE is still hundreds of times bigger, and it turns back up after x = 5, which makes no sense for medicine that keeps leaving the body.':'The ball rises, peaks and falls, and only the quadratic can turn around (SSE '+fmt(s2,1)+'). The line and the exponential keep going one way, so their errors are huge.'}",
+        graph: { x: "xr", y: "yr", sx: 1, fns: [ { f: "L[0]*x+L[1]", c: 1, when: "sl" }, { f: "E[0]*Math.pow(E[1],x)", c: 2, when: "se" }, { f: "q[0]*x*x+q[1]*x+q[2]", c: 3, when: "sq" } ], pts: "DS.map(p=>[p[0],p[1]])" } } ]
     },
     {
       id: "sat", title: "How the SAT makes it harder",
       short: "Interpretation in context, matching a graph to an equation, and predictions outside the data.",
-      body: `<ul><li><b>Interpretation choices.</b> Four sentences about the slope or intercept, differing only in units, \"predicted\", or which variable changes. Check that the sentence says \"for each 1-unit increase in x, y is predicted to change by slope\".</li>
+      body: `<ul><li><b>Interpretation choices.</b> Four sentences about the slope or intercept, differing only in units, \"predicted\", or which variable changes. Check three things: the units, the word \"predicted\" (or \"about\"), and which variable is doing the changing.</li>
 <li><b>Which equation fits the graph?</b> Check the sign of the slope (rising or falling), then the y-intercept (where the line crosses the y-axis), then estimate one point.</li>
 <li><b>Intercepts that don't make sense.</b> An intercept of −300 thousand gallons of water at 0°F isn't real; the model just doesn't apply there.</li>
 <li><b>Counting points.</b> \"How many data points have a positive residual?\" means counting the dots above the line.</li></ul>
@@ -141,15 +147,11 @@ module.exports = {
       id: "timing", title: "Timing and Desmos",
       short: "Read the axes first. Desmos can find a line of fit from a table in seconds.",
       body: `<p>Start every scatterplot question by reading both axis titles, units and scales. That takes five seconds and prevents most errors.</p>
-<p>If a question gives a table and asks for the line of best fit, Desmos can compute it: add a table, enter the data in ${M("x₁")} and ${M("y₁")}, and type ${M("y₁ ~ mx₁ + b")}. Desmos reports ${M("m")} and ${M("b")}. For exponential data, ${M("y₁ ~ a·bˣ¹")} works the same way. For most questions, though, estimating from the graph is faster.</p>
-<div class="ch-wrap"><table class="ch-data"><thead><tr><th scope="col">Task</th><th scope="col">Type in Desmos</th></tr></thead><tbody>
-<tr><th scope="row">Enter the data</th><td>add a table (x₁, y₁)</td></tr>
-<tr><th scope="row">Fit a line</th><td><code>y₁ ~ m x₁ + b</code></td></tr>
-<tr><th scope="row">Fit a curve</th><td><code>y₁ ~ a b^x₁</code> or <code>y₁ ~ a x₁² + b x₁ + c</code></td></tr>
-<tr><th scope="row">Predict</th><td><code>f(x) = m x + b</code>, then <code>f(7)</code></td></tr>
-<tr><th scope="row">See residuals</th><td>click "plot" next to e₁</td></tr>
-</tbody></table></div>
-<p>Delete old regressions between questions, or the old m and b will linger.</p>`
+<p>If a question gives a table and asks for a model, Desmos can fit one. Add a table and enter the data in the columns ${M("x₁")} and ${M("y₁")}. Then type the shape you want, using ${M("~")} instead of ${M("=")}:</p>
+<ul><li>a line: ${M("y₁ ~ mx₁ + b")}</li>
+<li>an exponential: ${M("y₁ ~ a·b^(x₁)")}</li>
+<li>a quadratic: ${M("y₁ ~ ax₁² + bx₁ + c")}</li></ul>
+<p>Desmos fills in the letters, and you can then use them to predict, for example by typing ${M("m·7 + b")}. For most questions, though, estimating from the graph is faster.</p>`
     }
   ],
   check: [
@@ -163,16 +165,18 @@ module.exports = {
       why: ["The slope is the predicted change in y per 1-unit change in x.", "That would be the y-intercept, which here is −300.", "A model predicts; it doesn't say every month changes exactly that much.", "That swaps the two variables."] },
     { lvl: "Medium", stem: "A data point lies below the line of fit. Which must be true about its residual?", choices: ["It is negative.", "It is positive.", "It is zero.", "It equals the y-intercept."], answer: 0,
       why: ["Below the line means actual is less than predicted, so actual − predicted < 0.", "Positive residuals belong to points above the line.", "Only points on the line have a residual of 0.", "The residual depends on the point, not on the intercept; it is actual minus predicted."] },
-    { lvl: "Hard", stem: "For x = 0, 1, 2, 3, 4, the values of y are 64, 96, 144, 216, 324. Which equation fits the data exactly?", choices: ["y = 64(1.5)ˣ", "y = 32x + 64", "y = 64(0.5)ˣ", "y = 96(1.5)ˣ"], answer: 0,
-      why: ["It is 64 at x = 0, and each value is 1.5 times the one before: 96/64 = 144/96 = 1.5.", "That gives 64, 96, 128, ...; the differences here are 32, 48, 72, 108, not equal.", "A factor of 0.5 halves each value. Each value here is 50% more than the one before, so the factor is 1 + 0.5 = 1.5.", "That gives 96 at x = 0, but y is 64 there; 96 is the value at x = 1."] },
     { lvl: "Medium", stem: "A study of 200 cities found a strong positive association between the number of coffee shops and the number of bookstores in each city. Which conclusion is best supported by the study?", choices: ["Cities with more coffee shops tend to have more bookstores.", "Opening more coffee shops in a city will cause more bookstores to open.", "Bookstores in these cities sell coffee to attract more customers.", "Cities that have few coffee shops have no bookstores at all."], answer: 0,
       why: ["A positive association means the two tend to rise together.", "An observational study can't show cause; city size could drive both.", "The study says nothing about what bookstores sell.", "A tendency doesn't mean every city with few coffee shops has zero bookstores."] },
+    { lvl: "Medium", stem: "A caterer models the cost ŷ, in dollars, of an order for x guests as ŷ = 12x + 150. Four actual orders were: 20 guests for $420, 30 guests for $490, 40 guests for $640 and 50 guests for $735. Which order has the residual with the greatest absolute value?", choices: ["The order for 20 guests", "The order for 30 guests", "The order for 40 guests", "The order for 50 guests"], answer: 0,
+      why: ["Predicted: 12(20) + 150 = 390, so the residual is 420 − 390 = 30, the largest in size.", "Predicted 510, residual −20. The minus sign only says the point is below the line; 20 is smaller than 30.", "Predicted 630, residual 10.", "Predicted 750, residual −15. The biggest order doesn't have the biggest residual."] },
+    { lvl: "Medium", stem: "The line of fit for a data set is ŷ = 2x + 5. Three of the data points are (1, 8), (3, 10) and (4, 12). What is the sum of the residuals for these three points?", num: -1,
+      exp: "Predicted values: 7, 11 and 13. Residuals: 8 − 7 = 1, 10 − 11 = −1 and 12 − 13 = −1. Sum: 1 − 1 − 1 = −1." },
+    { lvl: "Hard", stem: "For x = 0, 1, 2, 3, the values of y are 400, 300, 225, 168.75. Which equation fits the data exactly?", choices: ["y = 400(0.75)ˣ", "y = 400 − 100x", "y = 400(0.25)ˣ", "y = 300(0.75)ˣ"], answer: 0,
+      why: ["It is 400 at x = 0, and each value is 0.75 times the one before: 300/400 = 225/300 = 0.75.", "That gives 400, 300, 200, …; the drops here are 100, 75 and 56.25, not equal.", "Each value is 25% less than the one before, so the factor is 1 − 0.25 = 0.75, not 0.25.", "That gives 300 at x = 0, but y is 400 there; 300 is the value at x = 1."] },
     { lvl: "Hard", stem: "The model y = 500(1.2)ˣ predicts the number of users of an app x months after launch. Two months after launch, the app actually had 700 users. What is the residual for this month?", num: -20,
       exp: "Predicted: 500(1.2)² = 500 × 1.44 = 720. Residual = actual − predicted = 700 − 720 = −20. The app had 20 fewer users than the model predicted." },
-    { lvl: "Medium", stem: "A model predicts the resale price ŷ, in dollars, of a scooter x years old as ŷ = 3,100 − 220x. A 5-year-old scooter actually sold for $2,240. What is the residual for this scooter, and what does it mean?", choices: ["−240; it sold for $240 less than predicted", "240; it sold for $240 more than predicted", "860; it lost $860 in value", "240; the model overestimated its price"], answer: 1,
-      why: ["That's predicted minus actual. Residual is actual minus predicted.", "Predicted: 3,100 − 220(5) = 2,000. Residual: 2,240 − 2,000 = 240, so it sold for $240 more than the model said.", "That's 3,100 − 2,240, the drop from the starting value, not the residual.", "A positive residual means the model <i>under</i>estimated."] },
-    { lvl: "Hard", stem: "A scatterplot's horizontal axis starts at x = 20. Its line of fit passes through (20, 34) and (30, 49). According to the line, what is the value of y when x = 0?", num: 4,
-      exp: "Slope = (49 − 34) ÷ (30 − 20) = 1.5. Going from x = 20 back to x = 0 lowers y by 20 × 1.5 = 30, so y = 34 − 30 = 4. Reading 34 at the left edge is the trap." }
+    { lvl: "Hard", stem: "A chart shows the fuel y, in gallons, left in a truck's tank after it has driven x miles. The horizontal axis starts at x = 50. The line of fit passes through (50, 11) and (150, 7). According to the line, how many gallons were in the tank at x = 0?", num: 13,
+      exp: "Slope = (7 − 11) ÷ (150 − 50) = −0.04 gallon per mile. Going from x = 50 back to x = 0 adds 50 × 0.04 = 2 gallons, so y = 11 + 2 = 13. Reading 11 at the left edge is the trap." }
   ],
   takeaway: "Read the axes, then describe a scatterplot by direction, form and strength. Use the line of fit to predict, read its slope as a predicted rate, and find residuals as actual minus predicted. Equal differences mean linear, equal ratios mean exponential, and an association alone never proves cause."
 };
