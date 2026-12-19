@@ -15,7 +15,7 @@ const POSS = `<div class="ch-wrap"><table class="ch-data"><thead><tr><th scope="
 module.exports = {
   h1: "Pronouns, modifiers and apostrophes",
   unit: "Reading and Writing · Unit 1: Standard English Conventions · Chapter 3",
-  minutes: 17,
+  minutes: 22,
   lesson: "form-structure-and-sense",
   intro: "This is the full chapter on three grammar topics that share one idea: every word has to point clearly at the right thing. A pronoun points back to a noun, a modifier points at what it describes, and an apostrophe shows who owns what. You'll learn the rule behind each, the look-alike words the SAT loves, and the sentence shapes that hide the mistakes.",
   inShort: [
@@ -48,7 +48,13 @@ module.exports = {
 <ul><li><b>its</b> (belonging to it) vs <b>it's</b> (it is / it has)</li>
 <li><b>their</b> (belonging to them) vs <b>they're</b> (they are) vs <b>there</b> (a place)</li>
 <li><b>whose</b> (belonging to whom) vs <b>who's</b> (who is)</li></ul>
-<p><b>Subject or object?</b> Use <i>who, he, she, they</i> for the one doing the action and <i>whom, him, her, them</i> for the one receiving it. A quick test: if you'd answer with \"him\", the right word is \"whom\".</p>`,
+<p><b>Subject or object?</b> Use <i>who, he, she, they</i> for the one doing the action and <i>whom, him, her, them</i> for the one receiving it. A quick test: if you'd answer with \"him\", the right word is \"whom\".</p>
+<div class="ch-wrap"><table class="ch-data"><thead><tr><th scope="col">Number</th><th scope="col">Words</th></tr></thead><tbody>
+<tr><th scope="row">Always singular</th><td style="text-align:left">anyone, everybody, someone, nothing, each, either, neither, one</td></tr>
+<tr><th scope="row">Always plural</th><td style="text-align:left">both, few, many, several</td></tr>
+<tr><th scope="row">Depends on the of-noun</th><td style="text-align:left">all, most, some, any, none: <i>all of the runners</i> (plural), <i>all of the water</i> (singular)</td></tr>
+</tbody></table></div>
+<p><b>When the pronoun could point two ways, name the noun.</b> If <i>it</i> or <i>they</i> could mean two different things in the sentence, the SAT treats it as wrong, and the right choice usually replaces the pronoun with the specific noun.</p>`,
       more: `<p><b>Unclear pronouns.</b> Even when a pronoun matches in number, it must have only one possible target. <i>Mara called Jess after she got home</i> could mean either person got home. The SAT fixes this by replacing the pronoun with a name or noun. If a choice swaps a vague <i>it</i>, <i>they</i> or <i>this</i> for a specific noun, check whether the original was unclear.</p>
 <p><b>Pronoun case after and.</b> Cover the other person to test: <i>The coach gave the medals to Ana and (I / me).</i> Without Ana, \"gave the medals to me\", so <i>me</i> is right. <i>(She / Her) and her brother built the raft</i>: without the brother, \"She built the raft\", so <i>She</i>.</p>
 <p><b>Who and which.</b> Use <i>who</i> for people and <i>which</i> or <i>that</i> for things: <i>the engineer who designed it</i>, <i>the bridge that she designed</i>.</p>`,
@@ -63,6 +69,35 @@ module.exports = {
             ["The set of encyclopedias had lost ___ index.", "Which noun owns the index?"],
             ["The set (one), not the encyclopedias.", "Cross out \"of encyclopedias\"."],
             ["The set of encyclopedias had lost its index.", "Singular pronoun."]] }
+        ] },
+      labs: [ { type: "choices", title: "Antecedent stripper",
+        intro: "Cross out the phrases in the way, find the real antecedent, then choose.",
+        sets: [
+          { name: "1", stem: `<p>Each <s>of the runners on the junior team</s> must hand in <span class="ch-blank">______</span> signed permission form by Friday.</p>`, choices: [["his or her", true, "\"Each\" is singular, so it needs a singular pronoun."], ["their", false, "Tempting because \"runners\" is plural, but it's inside the crossed-out phrase. In SAT grammar, \"their\" can't refer to \"each\"."], ["our", false, "The sentence isn't about us."]] },
+          { name: "2", stem: `<p>The museum <s>, which reopened after two years of repairs,</s> has expanded <span class="ch-blank">______</span> collection of maps.</p>`, choices: [["its", true, "One museum: singular, and \"its\" (no apostrophe) shows ownership."], ["their", false, "A museum is one institution, not a plural."], ["it's", false, "\"It's\" means \"it is\": \"has expanded it is collection\" makes no sense."]] },
+          { name: "3", stem: `<p>The bus nearly hit the delivery van in the narrow street, but <span class="ch-blank">______</span> driver braked just in time.</p>`, choices: [["the van's", true, "Names exactly which driver. Clear."], ["its", false, "Vague: the bus's driver or the van's? Two nouns compete equally."], ["their", false, "Plural, and still unclear."]] },
+          { name: "4", stem: `<p>Neither the coach nor the players had checked <span class="ch-blank">______</span> email before the game was moved.</p>`, choices: [["their", true, "Neither/nor matches the closer noun: players, plural."], ["his or her", false, "That would match \"coach\", but the closer noun is \"players\"."], ["its", false, "Nothing here is an \"it\"."]] }
+        ] } ]
+    },
+    {
+      id: "case", title: "I or me, who or whom, it or which",
+      short: "A pronoun's form depends on its job in its own clause: doing the action, receiving it, owning something, or starting a description.",
+      body: `<div class="ch-wrap"><table class="ch-data"><thead><tr><th scope="col">Job</th><th scope="col">Pronouns</th></tr></thead><tbody>
+<tr><th scope="row">Doing the action</th><td style="text-align:left">I, he, she, we, they, who</td></tr>
+<tr><th scope="row">Receiving it, or after <i>to, for, with, between</i></th><td style="text-align:left">me, him, her, us, them, whom</td></tr>
+<tr><th scope="row">Owning (never an apostrophe)</th><td style="text-align:left">my, his, her, its, our, their, whose</td></tr>
+<tr><th scope="row">Starting a description</th><td style="text-align:left">who, whom, which, that</td></tr>
+</tbody></table></div>
+<p><b>The cover-the-other-person test.</b> In "for Maya and ___", cover "Maya and". You'd say "for me", never "for I". So: <i>for Maya and me</i>. In "Leo and ___ won", you'd say "I won": <i>Leo and I won</i>.</p>
+<p><b>Who or whom?</b> Answer the clause with <i>he</i> or <i>him</i>. <i>He</i> → who. <i>Him</i> → whom (both end in m).</p>
+<p><b>It or which?</b> This one is really about sentence boundaries. <i>She won the contest, it earned her a scholarship</i> is a comma splice, because "it earned her a scholarship" is complete. <i>She won the contest, which earned her a scholarship</i> is correct: "which" turns the second half into a description. And after a comma, use <i>which</i>, not <i>that</i>.</p>`,
+      lab: { type: "choices", title: "Case switchboard",
+        intro: "Use the tests above on each blank.",
+        sets: [
+          { name: "who/whom", stem: `<p>The librarian, <span class="ch-blank">______</span> also runs the chess club, announced the winners.</p>`, choices: [["who", true, "\"He also runs the chess club\": he → who."], ["whom", false, "\"Him also runs the chess club\" is wrong, so not whom."], ["which", false, "\"Which\" is for things, not people."]] },
+          { name: "whom", stem: `<p>The scientist <span class="ch-blank">______</span> the committee chose will lead the project.</p>`, choices: [["whom", true, "\"The committee chose him\": him → whom."], ["who", false, "Inside the clause, the scientist receives the action (chose ___), so the object form fits."], ["which", false, "For things, not people."]] },
+          { name: "me/I", stem: `<p>The coach gave extra practice time to Dana and <span class="ch-blank">______</span> before the final.</p>`, choices: [["me", true, "Cover \"Dana and\": \"to me\". After \"to\", use the object form."], ["I", false, "\"Gave extra time to I\" is wrong."], ["myself", false, "\"Myself\" only works when I am also the subject (I taught myself)."]] },
+          { name: "it/which", stem: `<p>The city planted 5,000 trees last year<span class="ch-blank">______</span> lowered summer temperatures on several streets.</p>`, choices: [[", which", true, "\"Which\" makes the second part a description of the planting, so a comma is enough."], [", it", false, "\"It lowered…\" is a complete sentence: a comma alone between two sentences is a splice."], [", that", false, "\"That\" never comes right after a comma like this."]] }
         ] }
     },
     {
@@ -71,7 +106,10 @@ module.exports = {
       body: `<p>A <b>modifier</b> is a word or phrase that describes something. When a sentence opens with a describing phrase, English assumes it describes the first noun after the comma. If that noun is wrong, the modifier <b>dangles</b>.</p>
 <p><span class="ch-no">Wrong:</span> <i>Walking to the station, the rain began to fall.</i> The rain wasn't walking.<br><span class="ch-yes">Right:</span> <i>Walking to the station, Leo felt the rain begin to fall.</i></p>
 <p>Opening phrases come in a few shapes: <i>-ing</i> phrases (<i>Hoping to win</i>), <i>-ed</i> phrases (<i>Built in 1890</i>), <i>to</i> phrases (<i>To reach the summit</i>), descriptions (<i>A gifted pianist</i>) and comparisons (<i>Like her sister</i>, <i>Unlike most deserts</i>). For each, ask \"who or what is this about?\" and put that right after the comma.</p>
-<p>Comparisons have an extra rule: compare like with like. <i>Unlike the old bridge, <span class="ch-no">the new bridge's deck</span> is steel</i> compares a bridge with a deck. Fix it so a bridge is compared with a bridge.</p>`,
+<p>Comparisons have an extra rule: compare like with like. <i>Unlike the old bridge, <span class="ch-no">the new bridge's deck</span> is steel</i> compares a bridge with a deck. Fix it so a bridge is compared with a bridge.</p>
+<p><b>The taxi rule.</b> Think of the comma after an opening phrase as the curb. Whoever steps out of the taxi first, right after the comma, is the one the phrase describes. <i>After finishing the long hike, Xavier took a nap</i> works. <i>After finishing the long hike, Xavier's nap lasted three hours</i> doesn't: the noun that steps out is <i>nap</i>, and a nap can't hike.</p>
+<p><b>Parallel pairs.</b> Items joined by <i>and</i>, <i>or</i> or a list must have the same shape: <i>My brother, a football fan, and my sister, a baseball fan</i>, not <i>…and my sister, who is a baseball fan</i>. Verbs with verbs, <i>-ing</i> with <i>-ing</i>.</p>
+<p><b>Like with like.</b> Comparisons must compare the same kind of thing. <i>The rules at my new school are stricter than my old school</i> compares rules to a building. Fix it: <i>…stricter than <b>those at</b> my old school</i>, or <i>…than my old school's</i>.</p>`,
       more: `<p><b>Misplaced modifiers in the middle.</b> Describing words also go wrong inside a sentence. <i>She served sandwiches to the guests on paper plates</i> suggests the guests were on the plates. Moving the phrase fixes it: <i>She served the guests sandwiches on paper plates.</i> Words like <i>only, almost</i> and <i>nearly</i> should sit right before what they limit: <i>He only ate two apples</i> vs <i>He ate only two apples</i>.</p>
 <p><b>How to fix a dangling modifier.</b> There are two ways, and the SAT uses both: put the right noun after the comma (<i>Walking to the station, Leo…</i>), or turn the opening phrase into a full clause with its own subject (<i>As Leo walked to the station, the rain…</i>). Either is correct; the error is only when the phrase has no proper target.</p>`,
       lab: { type: "steps", title: "Modifier walkthrough",
@@ -86,21 +124,42 @@ module.exports = {
             ["…, the common cuckoo lays its eggs in other birds' nests.", "Bird compared with bird."],
             ["Not \"the eggs of the cuckoo…\"", "That compares birds with eggs."]] }
         ] },
-      trap: { title: "Trap: the possessive that hides the subject", html: `<p><i>Having trained for months, <span class="ch-no">the runner's legs</span> felt strong.</i> The noun right after the comma is legs, and the legs didn't train. <span class="ch-yes">Right:</span> <i>Having trained for months, the runner felt strong.</i> A possessive (<i>the runner's</i>) is a describer, not the subject.</p>` }
+      trap: { title: "Trap: the possessive that hides the subject", html: `<p><i>Having trained for months, <span class="ch-no">the runner's legs</span> felt strong.</i> The noun right after the comma is legs, and the legs didn't train. <span class="ch-yes">Right:</span> <i>Having trained for months, the runner felt strong.</i> A possessive (<i>the runner's</i>) is a describer, not the subject.</p>` },
+      labs: [ { type: "choices", title: "Taxi rule bench",
+        intro: "Ask what the opening phrase describes. That noun must come right after the comma.",
+        sets: [
+          { name: "1", stem: `<p>Widely seen as a simple way to cut waste, <span class="ch-blank">______</span></p>`, choices: [["composting is now encouraged by many towns.", true, "What is seen as a way to cut waste? Composting. It steps out first."], ["many towns now encourage composting.", false, "Towns aren't a way to cut waste."], ["many towns' rules now encourage composting.", false, "The noun after the comma is really \"rules\" (the possessive hides it). Rules aren't a way to cut waste."]] },
+          { name: "2", stem: `<p>Built in 1889 for a world's fair, <span class="ch-blank">______</span></p>`, choices: [["the tower was meant to stand for only twenty years.", true, "The tower was built in 1889: it comes right after the comma."], ["visitors still climb the tower every day.", false, "Visitors weren't built in 1889."], ["the tower's designers expected it to stand for only twenty years.", false, "\"Designers\" steps out first, and the designers weren't built for the fair."]] },
+          { name: "3", stem: `<p>The new library's hours are longer than <span class="ch-blank">______</span></p>`, choices: [["those of the old library.", true, "Hours compared with hours (\"those\" = the hours)."], ["the old library.", false, "Compares hours with a building."], ["the old library is.", false, "Still compares hours with a building."]] }
+        ] } ]
     },
     {
       id: "apostrophes", title: "Apostrophes and possessives",
       short: "First decide singular or plural, then add 's or '. Pronouns never take an apostrophe to show ownership.",
       body: `${POSS}
 <p>Work in two steps. <b>First, how many owners?</b> Read the sentence for clues: <i>several</i>, <i>all of the</i>, <i>each</i>. <b>Then add the ending:</b> 's for one owner or for a plural that doesn't end in s; just ' for a plural that already ends in s.</p>
-<p>Many SAT apostrophe questions have <b>two</b> nouns in the blank: <i>the ______ fur</i> might be <i>dog's</i> or <i>dogs'</i>, and a second noun might be plural with no apostrophe at all. Handle each noun separately: does it own something right after it? Only owners get an apostrophe.</p>`,
+<p>Many SAT apostrophe questions have <b>two</b> nouns in the blank: <i>the ______ fur</i> might be <i>dog's</i> or <i>dogs'</i>, and a second noun might be plural with no apostrophe at all. Handle each noun separately: does it own something right after it? Only owners get an apostrophe.</p>
+<p><b>The two-question gate.</b> An apostrophe has only two jobs, and it never makes a plural.</p>
+<ol><li><b>Can it expand into two words?</b> <i>it is, they are, who is, you are</i> → <i>it's, they're, who's, you're</i>. If not, pronouns never take an apostrophe to own something: <i>its, their, whose, your</i>.</li>
+<li><b>Does the noun own the next word?</b> If yes, it needs an apostrophe (then count the owners). If the next word is a verb or nothing at all, it's a plain plural: no apostrophe.</li></ol>`,
       worked: { title: "Worked example: two nouns in one blank",
         stem: "Each spring, the ______ attract visitors from across the region. (Choices: gardens' tulips / garden's tulips' / gardens tulips' / garden's tulips, where the text is about one garden)",
         steps: [
           ["Take the first noun.", "The text is about one garden, and the garden owns the tulips. One owner: garden's."],
           ["Take the second noun.", "Do the tulips own anything right after them? No, the next word is attract. So tulips is a plain plural with no apostrophe."],
           ["Put them together.", "garden's tulips."],
-          ["Check the others.", "gardens' means several gardens; garden's tulips' gives the tulips ownership of nothing; gardens tulips' drops the owner's apostrophe and adds one where nothing is owned."]] }
+          ["Check the others.", "gardens' means several gardens; garden's tulips' gives the tulips ownership of nothing; gardens tulips' drops the owner's apostrophe and adds one where nothing is owned."]] },
+      labs: [ { type: "sort", title: "Run the gate",
+        intro: "Which form fits the blank?", bins: ["Contraction", "Possessive", "Plain plural"],
+        items: [
+          ["The committee said ______ ready to vote. (they're / their / theirs)", 0, "\"They are ready\": it expands, so they're."],
+          ["The ______ shells were found far from the sea. (snails' / snails / snail's is)", 1, "The shells belong to the snails: owners, plural, so snails'."],
+          ["The ______ migrated south in October. (geese / geese's / geeses')", 2, "Next word is a verb (migrated). Nothing is owned: plain plural."],
+          ["The company changed ______ logo. (its / it's / its')", 1, "Owned by the company: its, with no apostrophe."],
+          ["______ going to present first? (Who's / Whose)", 0, "\"Who is going\": expands, so who's."],
+          ["Several ______ arrived late. (students / student's / students')", 2, "Next word is a verb (arrived). Plain plural."],
+          ["The ______ lounge was repainted. (teachers' / teachers / teacher's are)", 1, "A lounge shared by many teachers: plural owners, apostrophe after the s."]
+        ] } ]
     },
     {
       id: "sat", title: "How the SAT makes it harder",

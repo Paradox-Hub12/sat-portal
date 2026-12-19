@@ -14,7 +14,7 @@ const TRAPS = `<div class="ch-wrap"><table class="ch-data"><thead><tr><th scope=
 module.exports = {
   h1: "Inferences",
   unit: "Reading and Writing · Unit 4: Information and Ideas · Chapter 3",
-  minutes: 16,
+  minutes: 20,
   lesson: "inferences",
   intro: "This is the full chapter on inference questions: what the SAT means by \"most logically completes\", how to chain the facts in a text into a conclusion, the five traps that catch careful readers, and how to read a character's feelings from small details. These are often the hardest questions in a module, and the method below makes them far more predictable.",
   inShort: [
@@ -34,14 +34,34 @@ module.exports = {
       short: "An inference is a conclusion the text's facts force, even though the text doesn't state it. It's not a guess or a creative idea.",
       body: `<p>In everyday life, \"inference\" can mean a hunch. On the SAT it means something stricter: a conclusion that <b>must</b> follow, or very nearly must, from what the text says. If you can imagine a reasonable reader disagreeing with your answer based on the text alone, it isn't the inference the test wants.</p>
 <p>Most SAT inference questions end with a blank: <i>…This suggests that ______</i>. The text has set up two or three facts, and the blank is where the writer would state the conclusion. Your job is to write that conclusion yourself, then find the choice that matches.</p>
-<p>The right answer often feels almost too obvious once you've lined up the facts. That's a good sign. Wrong answers feel more interesting because they go further, bring in outside ideas, or sound more dramatic.</p>`
+<p>The right answer often feels almost too obvious once you've lined up the facts. That's a good sign. Wrong answers feel more interesting because they go further, bring in outside ideas, or sound more dramatic.</p>
+<p><b>The one-stone rule.</b> Picture the text as one bank of a stream and the answer as the other. The right answer is the stone you can step onto directly from what the text says. A choice that needs two or three extra steps, or an outside fact to bridge the gap, is a leap, and leaps fall in. The right answer is often the <b>smallest</b> safe conclusion, which can feel disappointingly obvious. That's normal.</p>`,
+      labs: [ { type: "choices", title: "One step or a leap?",
+        intro: "Each scenario has one stone that crosses safely. Tap every stone to see why the others fail.",
+        sets: [
+          { name: "Light sensor", stem: `<p>A gardener tracks a grow lamp with a light sensor on the wall. Over two weeks, the sensor's readings fall by 15 percent. When the gardener wipes a film of dust off the sensor's lens, without touching the lamp, the readings jump straight back to normal. This suggests that <span class="ch-blank">______</span></p>`, choices: [
+            ["the drop in readings doesn't show that the lamp itself was getting dimmer.", true, "One step: cleaning only the sensor fixed the readings, so the dust, not the lamp, explains the drop."],
+            ["the dust came from water sprayed by the greenhouse sprinklers.", false, "A leap with an outside fact. The text never says where the dust came from."],
+            ["wall-mounted light sensors are always unreliable in greenhouses.", false, "Too extreme. One dusty sensor doesn't prove anything about all sensors."],
+            ["wiping the lens made the lamp shine 15 percent brighter.", false, "Reversed. The lamp wasn't touched; only the measurement changed."]] },
+          { name: "Old timber", stem: `<p>Builders in one coastal town have long said that boards cut in winter rot more slowly than boards cut in summer. When researchers tested old beams from the town's houses, winter-cut and summer-cut beams had rotted at the same rate, but beams that had been coated with tar had rotted far less than uncoated ones. This suggests that <span class="ch-blank">______</span></p>`, choices: [
+            ["the tar coating, not the season of cutting, better explains which beams lasted.", true, "Season made no difference; tar did. That's the one-step conclusion."],
+            ["the builders invented the winter-cutting rule to sell more wood.", false, "Invents a motive the text never hints at."],
+            ["tar prevents rot in every kind of wood in every climate.", false, "Too broad: one town, one test."],
+            ["beams rot more slowly because they were cut in winter.", false, "Contradicts the test, which found no difference by season."]] }
+        ] } ]
     },
     {
       id: "chain", title: "Chain the facts",
       short: "Write the facts as a short chain. Ask: what must be true if all of these are?",
       body: `<p>Treat the text like a short argument. Label each fact, then connect them:</p>
 <p><i>All of the tickets for the first show sold out in an hour. The theater added a second show.</i> Fact 1: high demand. Fact 2: the theater responded by adding a show. A logical conclusion: the theater expected more people to want tickets. <b>Not</b>: the second show sold out too (the text doesn't say), or the theater raised its prices (nothing about prices).</p>
-<p>Pay the most attention to the sentence just before the blank. It usually contains the fact the conclusion depends on most, often introduced by <i>however</i>, <i>but</i> or <i>yet</i>.</p>`,
+<p>Pay the most attention to the sentence just before the blank. It usually contains the fact the conclusion depends on most, often introduced by <i>however</i>, <i>but</i> or <i>yet</i>.</p>
+<p><b>The four-step protocol.</b> Build the chain before you look at the choices, because the wrong choices are made of the passage's own words and will sound right.</p>
+<ol><li><b>Premise 1:</b> what expectation, rule or first result does the text set up?</li>
+<li><b>Premise 2:</b> watch for <i>yet</i>, <i>however</i>, <i>surprisingly</i>, <i>notably</i>. What complicates premise 1?</li>
+<li><b>Predict:</b> say the narrowest link between the two in your own words.</li>
+<li><b>Match:</b> pick the choice that says your prediction and nothing more.</li></ol>`,
       more: `<p><b>Predict before you read the choices.</b> Cover the choices and finish the sentence in your own words. Your version doesn't need to be elegant: \"so the birds probably…\" is enough. Then look for the choice that says the same thing. This stops the more dramatic wrong answers from pulling you in.</p>
 <p><b>Comparisons and controls.</b> Many science inference texts describe a comparison: two groups, two places, before and after. The conclusion is almost always about the one thing that differed between them. If the only difference between two groups of students was the study method, the conclusion is about the method. If a test changed one factor (adding noise) and nothing happened, the conclusion is that this factor probably isn't the cause.</p>`,
       lab: { type: "steps", title: "Inference walkthrough",
@@ -56,7 +76,17 @@ module.exports = {
             ["Bees in autumn have few choices.", "So they likely depend heavily on the gentian."],
             ["Answer: \"probably rely on the gentian for much of their food.\"", "Not \"prefer blue flowers\" (the text doesn't say), and not \"never visit spring flowers\"."]] }
         ] },
-      trap: { title: "Trap: too far", html: `<p>A choice that sounds smart but goes one step further than the text, like naming a cause the text never gives, is wrong. The answer should feel almost obvious once you've lined up the facts.</p>` }
+      trap: { title: "Trap: too far", html: `<p>A choice that sounds smart but goes one step further than the text, like naming a cause the text never gives, is wrong. The answer should feel almost obvious once you've lined up the facts.</p>` },
+      labs: [ { type: "choices", title: "Build the chain first",
+        intro: "Pick a prediction before the choices appear.",
+        sets: [
+          { name: "Cover crop", stem: `<p>Farmers often plant clover over winter because bacteria in its roots add nitrogen to the soil. In a three-year trial, fields planted with clover grew 18 percent more corn than fields left bare, when neither got fertilizer. Yet when both kinds of field were given plenty of nitrogen fertilizer, the clover fields' advantage disappeared. This suggests that the clover <span class="ch-blank">______</span></p>`,
+            gate: { q: "P1: clover helps when there's no fertilizer. P2: the help vanishes when nitrogen is added. Prediction?", opts: [["Clover helped mainly by supplying nitrogen.", true, "If extra nitrogen erases the advantage, the advantage was the nitrogen."], ["Fertilizer is cheaper than clover.", false, "Cost is never mentioned. That's an outside leap."]] },
+            choices: [["helped the corn mainly by providing nitrogen rather than through some other benefit.", true, "Matches the prediction exactly."], ["harms corn whenever fertilizer is used.", false, "The advantage disappeared; nothing says clover caused harm."], ["should be replaced by fertilizer on every farm.", false, "A recommendation, and far too broad."], ["improves the soil's ability to hold water.", false, "An outside idea. Water isn't in the text."]] },
+          { name: "Concert halls", stem: `<p>Music historians once credited the warm sound of old concert halls to their aged wooden walls, saying that decades of drying made the wood resonate better. However, lab tests found that panels taken from four such halls vibrated no differently from new wood. Notably, all four halls were long and narrow with low ceilings, a shape that sends early echoes back toward the audience. Together, these findings suggest that <span class="ch-blank">______</span></p>`,
+            gate: { q: "Two steps here. What do \"However\" and \"Notably\" add up to?", opts: [["The room's shape explains the warmth better than the wood's age.", true, "Old wood acts like new wood (so age doesn't explain it), and the shape offers another explanation."], ["New halls should never use wooden walls.", false, "Too far: the text doesn't say wood is bad, only that age isn't the cause."]] },
+            choices: [["the halls' shape may explain their warm sound better than the age of their wood does.", true, "Combines both premises, with a careful \"may\"."], ["wood has no effect at all on how any room sounds.", false, "Too extreme. The tests only show old and new wood behave alike."], ["the halls were built narrow because their walls were made of old wood.", false, "Invents a reversed cause."], ["modern lab equipment cannot measure how wood vibrates.", false, "Contradicts the text, which reports such measurements."]] }
+        ] } ]
     },
     {
       id: "traps", title: "The five traps",
@@ -69,7 +99,17 @@ module.exports = {
           ["Fact 1.", "On sunny summer afternoons, shaded playgrounds were used twice as much."],
           ["Fact 2.", "On cloudy days, use was about equal."],
           ["Chain.", "The difference appears only when it's sunny, so shade, not something else about those parks, likely explains it."],
-          ["Answer.", "\"shade may be an important reason families choose a playground on sunny summer days.\" Not \"all playgrounds without trees should be closed\" (extreme) or \"children prefer cloudy days\" (not in the text)."]] }
+          ["Answer.", "\"shade may be an important reason families choose a playground on sunny summer days.\" Not \"all playgrounds without trees should be closed\" (extreme) or \"children prefer cloudy days\" (not in the text)."]] },
+      labs: [ { type: "sort", title: "Trap spotter",
+        intro: "The text: Researchers noticed that dolphins in a busy harbor made half as many clicking sounds whenever large ships passed nearby. Some observers concluded that the ships drove the dolphins out of the harbor. Yet underwater microphones showed the dolphins stayed in the harbor the whole time and simply clicked less while ships passed. The observers may have been mistaken in ______ Sort each possible ending.",
+        bins: ["Valid", "Too extreme", "Reversed", "Outside fact", "Half true"],
+        items: [
+          ["\"…treating a drop in clicking as a sign that the dolphins had left.\"", 0, "The microphones show the dolphins stayed, so fewer clicks didn't mean fewer dolphins. One step."],
+          ["\"…believing that ships always drive every dolphin away from every coast.\"", 1, "\"Always\", \"every\": the text is about one harbor."],
+          ["\"…assuming the dolphins' clicks attract ships into the harbor.\"", 2, "Flips the direction: ships came first; clicking changed in response."],
+          ["\"…ignoring noise from fishing boats' sonar.\"", 3, "Fishing sonar is never mentioned."],
+          ["\"…thinking that the dolphins clicked less near ships and then swam out to sea for the night.\"", 4, "The first half is true; the second half invents a departure the microphones rule out."]
+        ], end: "95 percent true plus 5 percent false is 100 percent wrong. Read every ending to the last word." } ]
     },
     {
       id: "hedges", title: "Matching the strength of the evidence",

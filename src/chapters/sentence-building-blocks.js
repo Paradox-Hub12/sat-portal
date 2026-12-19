@@ -3,7 +3,7 @@
 module.exports = {
   h1: "Subjects, verbs and sentence parts",
   unit: "Reading and Writing · Basics · Chapter 8",
-  minutes: 14,
+  minutes: 18,
   next: ["sentence-boundaries-and-punctuation", "Sentence boundaries and punctuation"],
   intro: "Every grammar question on the SAT tests how sentence parts fit together. You don't need the grammar names for their own sake, but you do need to spot a subject, a verb and a complete thought quickly. This chapter builds that skill from zero: the parts of a sentence, clauses and phrases, tricky subjects, modifiers that land in the wrong place, and how the SAT turns all of it into questions.",
   inShort: [
@@ -32,8 +32,15 @@ module.exports = {
       id: "core", title: "Subject and verb",
       short: "The subject is who or what the sentence is about. The main verb says what it does or is.",
       body: `<p>In <i>The volunteers planted forty trees</i>, the subject is <b>volunteers</b> and the main verb is <b>planted</b>. A verb can be an action (planted, measured) or a state (is, seems, became).</p>
-<p>Words like <i>planting</i>, <i>to plant</i> and <i>having planted</i> look like verbs but can't be the main verb on their own. <i>The volunteers planting forty trees</i> is not a sentence: it never says what the volunteers did.</p>`,
-      trap: { title: "Trap: the long subject", html: `<p>SAT sentences often put a long phrase between the subject and its verb. <i>The <b>set</b> of tools that the engineers brought from the coast <b>was</b> heavy.</i> The subject is set (singular), so the verb is was, not were.</p>` }
+<p>Words like <i>planting</i>, <i>to plant</i> and <i>having planted</i> look like verbs but can't be the main verb on their own. <i>The volunteers planting forty trees</i> is not a sentence: it never says what the volunteers did.</p>
+<p><b>Engine and scenery.</b> Split every sentence into two layers. The <b>engine</b> is the subject plus its main verb: who is doing what. Everything else is <b>scenery</b>: phrases that say where, when, which one, or add extra detail. Find the engine first; most grammar questions are about the engine.</p>
+<p><b>The it/they test.</b> An <i>-s</i> on a noun usually means plural (<i>teachers</i>), but an <i>-s</i> on a present-tense verb means singular (<i>the teacher grades</i>). If you're unsure, swap the subject for <i>it</i> or <i>they</i>: <i>it grades</i>, <i>they grade</i>.</p>`,
+      trap: { title: "Trap: the long subject", html: `<p>SAT sentences often put a long phrase between the subject and its verb. <i>The <b>set</b> of tools that the engineers brought from the coast <b>was</b> heavy.</i> The subject is set (singular), so the verb is was, not were.</p>` },
+      labs: [ { type: "tap", title: "Sentence X-ray",
+        intro: "Find the engine under the scenery.", rolesBtn: "Show every label",
+        sets: [ { name: "1", ask: "Tap the two parts of the engine: the subject and the main verb.", parts: [["Only", null, false], [" one", "Subject", true, "The subject: one."], [" of the runners", "Scenery", false, "A prepositional phrase. The subject is never inside one."], [" in the second heat", "Scenery", false, "Another prepositional phrase."], [" "], ["is wearing", "Main verb", true, "The main verb. \"One… is wearing\": singular."], [" new shoes."]], done: "Engine: one is wearing. \"Runners\" is plural, but it's scenery." },
+{ name: "2", ask: "Tap the subject and the main verb.", parts: [["The best-known collection", "Subject", true, "The subject is \"collection\", with describing words in front."], [" of the poet's letters", "Scenery", false, "Prepositional phrase."], [", <i>Notes from the Harbor</i>,", "Scenery", false, "Extra information between commas: the book's title."], [" "], ["was published", "Main verb", true, "The main verb, singular to match \"collection\"."], [" in 1968."]], done: "Engine: collection was published. \"Letters\" sits right before the verb, but it's scenery." },
+{ name: "3", ask: "Tap the subject and the main verb.", parts: [["Hoping to see the comet", "Scenery", false, "An opening description, not the engine. \"Hoping\" isn't a main verb."], [", "], ["the students", "Subject", true, "The subject: who's doing the main action?"], [" "], ["stayed", "Main verb", true, "The main verb."], [" on the roof", " Scenery", false, "Prepositional phrase."], [" until midnight.", "Scenery", false, "Prepositional phrase of time."]], done: "Engine: students stayed. The opening phrase describes the students, which is why it must sit right before them." } ] } ]
     },
     {
       id: "clauses", title: "Clauses and phrases",
@@ -41,7 +48,16 @@ module.exports = {
       body: `<ul><li><b>Independent clause:</b> a subject and verb that make a complete thought. <i>The tide rose quickly.</i></li>
 <li><b>Dependent clause:</b> a subject and verb that start with a word like <i>because, although, when, if, since, which, who</i> or <i>that</i>. <i>When the tide rose quickly</i> leaves you waiting for the rest.</li>
 <li><b>Phrase:</b> a group of words without its own subject and verb. <i>Over the rocks</i>, <i>rising quickly</i>, <i>to reach the shore</i>.</li></ul>
-<p>A <b>fragment</b> is a dependent clause or phrase posing as a sentence. A <b>run-on</b> is two independent clauses jammed together without the right punctuation. Most SAT punctuation questions are about keeping these two apart.</p>`,
+<p>A <b>fragment</b> is a dependent clause or phrase posing as a sentence. A <b>run-on</b> is two independent clauses jammed together without the right punctuation. Most SAT punctuation questions are about keeping these two apart.</p>
+<p><b>Three building blocks.</b> Run every group of words through two questions: (1) Is there a subject doing a main verb? (2) Can it stand alone?</p>
+<ul><li><b>Phrase</b>, no subject-plus-verb: <i>in the nick of time</i>, <i>racing down the hill</i>, <i>before class</i>.</li>
+<li><b>Dependent clause</b>, subject and verb but can't stand alone: <i>before the summer ended</i>, <i>because the wolf hid</i>, <i>which remains popular</i>.</li>
+<li><b>Independent clause</b>, subject, verb, finished thought, even if it's two words: <i>She laughed.</i></li></ul>
+<div class="ch-wrap"><table class="ch-data"><thead><tr><th scope="col">Opener</th><th scope="col">Phrase</th><th scope="col">Dependent clause</th></tr></thead><tbody>
+<tr><th scope="row">before / after</th><td style="text-align:left">before class</td><td style="text-align:left">before the class started</td></tr>
+<tr><th scope="row">during / while</th><td style="text-align:left">during the storm</td><td style="text-align:left">while the storm raged</td></tr>
+<tr><th scope="row">-ing word</th><td style="text-align:left">walking home</td><td style="text-align:left">as she walked home</td></tr>
+</tbody></table></div>`,
       lab: { type: "steps", title: "Strip the sentence to its core",
         intro: "Step through each sentence. Cross out the extras until only the subject and main verb are left.",
         sets: [
@@ -55,7 +71,19 @@ module.exports = {
             ["[Although the bridge was finished in 1932,] it did not open until 1933.", "\"Although\" makes the first clause dependent. It can't stand alone."],
             ["it did not open until 1933.", "This independent clause is the core. Subject: it. Verb: did open."],
             ["Dependent clause + comma + independent clause", "A comma after an opening dependent clause is standard."]] }
-        ] }
+        ] },
+      labs: [ { type: "sort", title: "Building-block bench",
+        intro: "Phrase, dependent clause or independent clause?", bins: ["Phrase", "Dependent", "Independent"],
+        items: [
+          ["in the nick of time", 0, "No subject and no verb."],
+          ["before the summer ended", 1, "Subject (summer) and verb (ended), but \"before\" makes it wait for more."],
+          ["She smiled.", 2, "Two words, but a subject, a verb and a finished thought."],
+          ["racing down the hill", 0, "\"Racing\" isn't a main verb, and there's no subject."],
+          ["which remains a best-seller", 1, "Has a verb (remains), but \"which\" makes it a description that must attach to something."],
+          ["The researchers checked the data twice.", 2, "Complete thought."],
+          ["during the long winter", 0, "\"During\" takes a noun, not a clause."],
+          ["because the bridge was closed", 1, "Subject and verb, but \"because\" makes it dependent."]
+        ] } ]
     },
     {
       id: "tricky", title: "Tricky subjects",
@@ -64,7 +92,12 @@ module.exports = {
 <li><b>Compound subjects.</b> Two subjects joined by <i>and</i> are plural: <i>The map and the compass <b>are</b> in the drawer.</i></li>
 <li><b>Or and nor.</b> The verb agrees with the subject <b>closer</b> to it: <i>Either the teachers or the principal <b>is</b> going</i>, but <i>Either the principal or the teachers <b>are</b> going.</i></li>
 <li><b>Each, every, everyone, nobody.</b> These are singular: <i>Each of the paintings <b>was</b> restored.</i> \"Of the paintings\" is a phrase; the subject is <i>each</i>.</li>
-<li><b>Collective nouns</b> such as <i>team, committee, flock</i> are usually singular on the SAT: <i>The committee <b>has</b> voted.</i></li></ul>`
+<li><b>Collective nouns</b> such as <i>team, committee, flock</i> are usually singular on the SAT: <i>The committee <b>has</b> voted.</i></li></ul>`,
+      labs: [ { type: "explore", title: "Strip-out workshop",
+        intro: "Strip away one layer at a time. What's left must still be a complete sentence with an agreeing subject and verb.",
+        toggles: [ { k: "a", label: "Strip the opening phrase" }, { k: "b", label: "Strip the prepositional phrases" }, { k: "c", label: "Strip the extra clause" } ],
+        read: [],
+        note: "${a?'<s>In the museum&#39;s archive,</s>':'In the museum&#39;s archive,'} the pattern${b?' <s>of woven threads</s>':' of woven threads'}${c?'<s>, when scholars could rebuild it,</s>':', when scholars could rebuild it,'} provided a reliable way to date each workshop.<br><br>${a&&b&&c?'<b>Skeleton: the pattern provided a reliable way.</b> Subject <i>pattern</i> (singular), main verb <i>provided</i>. Notice the extra clause needed commas on both sides: without the second comma, the sentence would jam.':'Keep stripping until only the engine is left.'}" } ]
     },
     {
       id: "modifiers", title: "Modifiers in the right place",
@@ -81,7 +114,13 @@ module.exports = {
 <ol><li><b>Missing main verb.</b> If the sentence has no main verb, choose the option that gives it one (<i>comes</i> rather than <i>coming</i>).</li>
 <li><b>Agreement.</b> Find the true subject, then match the verb: singular with singular, plural with plural.</li>
 <li><b>Joining clauses.</b> Two independent clauses need a period, a semicolon, or a comma plus and, but, or, so. A dependent clause attaches with a comma or nothing.</li></ol>
-<p>The next chapter, on sentence boundaries and punctuation, builds on these parts.</p>`
+<p>The next chapter, on sentence boundaries and punctuation, builds on these parts.</p>
+<div class="ch-wrap"><table class="ch-data"><thead><tr><th scope="col">Pattern</th><th scope="col">Legal joins</th><th scope="col">Illegal</th></tr></thead><tbody>
+<tr><th scope="row">Independent + independent</th><td style="text-align:left">. &nbsp; ; &nbsp; , and / but / so</td><td style="text-align:left">comma alone, nothing</td></tr>
+<tr><th scope="row">Dependent + independent</th><td style="text-align:left">comma</td><td style="text-align:left">; or .</td></tr>
+<tr><th scope="row">Independent + dependent</th><td style="text-align:left">usually nothing (a comma before <i>which</i> or <i>although</i>)</td><td style="text-align:left">; or .</td></tr>
+<tr><th scope="row">Independent + list or explanation</th><td style="text-align:left">: or —</td><td style="text-align:left">;</td></tr>
+</tbody></table></div><p>The full rules are in the Sentence boundaries chapter.</p>`
     },
     {
       id: "timing", title: "Timing and a quick routine",

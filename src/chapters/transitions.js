@@ -19,7 +19,7 @@ const DIRS = `<div class="ch-wrap"><table class="ch-data"><thead><tr><th scope="
 module.exports = {
   h1: "Transitions",
   unit: "Reading and Writing · Unit 2: Expression of Ideas · Chapter 1",
-  minutes: 18,
+  minutes: 24,
   lesson: "transitions",
   next: ["rhetorical-synthesis", "Rhetorical synthesis"],
   intro: "This is the full chapter: what transition questions really test, the handful of relationships every transition belongs to, a method you can use on every question, and the close calls that separate a good score from a great one. Short on time? The quick lesson covers the core in 10 minutes.",
@@ -40,8 +40,22 @@ module.exports = {
       short: "A transition is a signpost. It tells the reader what kind of idea is coming next before they read it.",
       body: `<p>Read these two sentences: <i>The museum lowered its ticket prices. Attendance doubled.</i> You can guess they're related, but the reader has to work it out. Now add a transition: <i>The museum lowered its ticket prices. <b>As a result,</b> attendance doubled.</i> The two words tell you, before you reach the second idea, that it was caused by the first.</p>
 <p>Change the transition and the meaning changes: <i>The museum lowered its ticket prices. <b>However,</b> attendance doubled.</i> Now the writer is telling you the doubling was surprising, as if cheaper tickets should have hurt attendance. That reads as nonsense, and that is exactly what the SAT is checking: whether the signpost points the same way as the ideas.</p>
-<p>This is why grammar rules won't help here. <i>As a result</i>, <i>however</i>, <i>for example</i> and <i>similarly</i> can all sit in the same spot with the same comma. The only way to choose is to understand how the two ideas connect.</p>`,
-      more: `<p><b>Where the blank sits.</b> Most blanks start a sentence, so the link is between the previous sentence and this one. Some blanks sit in the middle of a sentence, after a semicolon or between commas. Then the link is between the part of the sentence before the blank and the part after it, and the earlier sentences are just background. Always check which two ideas the blank sits between.</p>`
+<p>This is why grammar rules won't help here. <i>As a result</i>, <i>however</i>, <i>for example</i> and <i>similarly</i> can all sit in the same spot with the same comma. The only way to choose is to understand how the two ideas connect.</p>`
+    },
+    {
+      id: "where", title: "Where transitions show up, and where the blank sits",
+      short: "Transition questions come near the end of each Reading and Writing module. The blank can start the sentence or sit inside it, and that changes nothing about the link.",
+      body: `<p>Each Reading and Writing module groups its questions by type, in the same order every time: words and structure first, then reading and evidence, then grammar, and near the end the <b>expression of ideas</b> questions. Transitions sit there, just after the grammar block and just before the questions built from a student's notes. Expect a few in every module.</p>
+<p>The question is always worded the same way: <i>Which choice completes the text with the most logical transition?</i> That's useful. When you see it, switch off the grammar part of your brain. Almost every choice will be a word like <i>however</i> or <i>therefore</i> followed by a comma, and all of them would be correct English. The only thing that decides the answer is how the two ideas connect.</p>
+<p><b>Where the blank sits.</b> About half the time the blank opens the second sentence. The rest of the time it is tucked inside the sentence, usually right after the subject, with commas on both sides: <i>The hare, ____ grows a white coat.</i> Students then read only the few words around the blank and lose the link. Fix it by sliding the blank to the front in your head: <i>____ the hare grows a white coat.</i> Now it's clearly linking the whole of sentence 2 to sentence 1.</p>
+<p>One more case: if the blank follows a semicolon, the link is between the two halves of that sentence, and the sentence before it is only background.</p>`,
+      lab: { type: "views", title: "Slide the blank to the front",
+        intro: "Two texts with the blank in different places. In both, the word links the whole second idea to the first.",
+        views: [
+          { name: "Blank at the start", html: `<p class="ch-tapbox"><span class="ch-hl2">A baker tested a new rye flour on small loaves first, and they rose evenly.</span> <b class="ch-blank">However,</b> <span class="ch-hl">the large loaves made with the same flour collapsed in the middle.</span></p><p>The blank sits right on the seam between the two ideas, so the link is easy to see: small loaves worked, large ones didn't. That's a turn.</p>` },
+          { name: "Blank mid-sentence", html: `<p class="ch-tapbox"><span class="ch-hl2">Many desert plants survive long droughts in surprising ways.</span> <span class="ch-hl">Some cactus seeds,</span> <b class="ch-blank">for example,</b> <span class="ch-hl">can wait in dry soil for decades before sprouting.</span></p><p>The blank sits after the subject, <i>Some cactus seeds</i>. Don't link it to those three words. Slide it forward: <i>For example, some cactus seeds can wait in dry soil for decades.</i> Sentence 2 is one case of sentence 1's general idea.</p><button class="btn ghost ch-small" type="button" data-reveal>Why not "however"?</button><div class="ch-hide">Nothing in sentence 2 goes against sentence 1. Waiting decades in dry soil is exactly the kind of surprising survival trick sentence 1 promised.</div>` },
+          { name: "After a semicolon", html: `<p class="ch-tapbox">The museum opened a new wing last spring. <span class="ch-hl2">Most of its rooms were crowded on opening day;</span> <span class="ch-hl">the room of old maps,</span> <b class="ch-blank">by contrast,</b> <span class="ch-hl">stayed nearly empty.</span></p><p>The blank lives in the second half of the sentence, after the semicolon. It links <i>most rooms were crowded</i> to <i>the map room stayed empty</i>. The first sentence, about the new wing, is only background.</p>` }
+        ] }
     },
     {
       id: "directions", title: "The four directions",
@@ -50,7 +64,27 @@ module.exports = {
 <p><b>Same way.</b> Idea 2 keeps going in the direction of idea 1. It might add another point (<i>The trail is short. <b>Moreover,</b> it is shaded the whole way.</i>), give an example (<i>Some birds use tools. <b>For instance,</b> certain crows bend twigs into hooks.</i>) or restate it more simply (<i>The plan is revenue-neutral. <b>In other words,</b> it neither raises nor lowers the town's income.</i>).</p>
 <p><b>Turn.</b> Idea 2 pushes against idea 1. A plain contrast sets up a difference (<i>Most of the team trained indoors. <b>By contrast,</b> the captain ran outside every day.</i>). A concession admits a problem and carries on (<i>The new road will cost more than planned. <b>Even so,</b> the council still supports it.</i>). A replacement says what happened in place of something (<i>The club didn't cancel the show. <b>Instead,</b> it moved the show indoors.</i>).</p>
 <p><b>Result.</b> Idea 2 happens because of idea 1 (<i>The bridge was closed for repairs. <b>Therefore,</b> drivers took the long way around.</i>). Test it with \"because\": <i>drivers took the long way <u>because</u> the bridge was closed</i> makes sense, so a result word fits.</p>
-<p><b>Time.</b> Idea 2 comes after, before or at the same moment as idea 1 (<i>The players warmed up. <b>Afterward,</b> the coach announced the lineup.</i>).</p>`
+<p><b>Time.</b> Idea 2 comes after, before or at the same moment as idea 1 (<i>The players warmed up. <b>Afterward,</b> the coach announced the lineup.</i>).</p>`,
+      labs: [ { type: "choices", title: "Stress-test each family",
+        intro: "One text per family. Tap every choice: the feedback explains why the bridge holds or breaks.",
+        sets: [
+          { name: "Add", stem: `<p>Learning to read music takes patience, because every symbol has to become automatic. <span class="ch-blank">______</span> beginners must train their hands to keep a steady rhythm while their eyes read ahead.</p>`, choices: [
+            ["Moreover,", true, "Reading symbols is one hard part; keeping rhythm while reading ahead is a second, separate hard part. A new point on the same side: addition."],
+            ["By contrast,", false, "The second idea doesn't go against the first. Both describe what makes learning music hard."],
+            ["As a result,", false, "Needing to keep a steady rhythm isn't caused by the symbols becoming automatic. It's simply another demand."]] },
+          { name: "Turn", stem: `<p>For years, the tallest tree in the park was thought to be the old oak by the gate. <span class="ch-blank">______</span> a survey with a laser rangefinder found that a pine near the pond stood four meters taller.</p>`, choices: [
+            ["Additionally,", false, "The survey doesn't add another point in favor of the oak. It overturns the belief."],
+            ["However,", true, "Sentence 1 states a belief; sentence 2 brings evidence against it. That's a turn."],
+            ["Therefore,", false, "The belief about the oak didn't cause the survey's result."]] },
+          { name: "Result", stem: `<p>A late frost in April killed most of the blossoms in the region's apple orchards. <span class="ch-blank">______</span> the autumn harvest was less than half the usual size.</p>`, choices: [
+            ["Nevertheless,", false, "That would mean the harvest was fine anyway. It wasn't."],
+            ["For example,", false, "A small harvest isn't one example of a frost. It's what the frost caused."],
+            ["Consequently,", true, "No blossoms means no apples: the frost caused the small harvest. Test it with \"because\": the harvest was small because the frost killed the blossoms. ✓"]] },
+          { name: "Example or time", stem: `<p>Some birds time their migrations to the weather rather than the calendar. <span class="ch-blank">______</span> certain small songbirds wait on the coast until a cold front brings strong tailwinds before crossing open water.</p>`, choices: [
+            ["Specifically,", true, "Sentence 1 states a general pattern; sentence 2 zooms into one group and its exact cue. That's an example."],
+            ["In addition,", false, "The songbirds aren't a separate, new point. They are a case of the pattern already stated."],
+            ["Meanwhile,", false, "Nothing here is happening at the same time as something else. The second idea illustrates the first."]] }
+        ] } ]
     },
     {
       id: "method", title: "The three-step method",
@@ -83,7 +117,20 @@ module.exports = {
           ["Find the two ideas.", "The blank is inside the second half of the sentence. The two ideas are \"most clocks ran on time\" and \"this one was ten minutes fast\"."],
           ["Say the link.", "Most were right, but this one was wrong: a turn."],
           ["Pick the shade.", "This is a plain difference, not a problem being admitted. \"However\" fits."],
-          ["Answer.", "… the one above platform 4, however, was always ten minutes fast."]] }
+          ["Answer.", "… the one above platform 4, however, was always ten minutes fast."]] },
+      labs: [ { type: "choices", title: "Predict, then choose",
+        intro: "The choices stay hidden until you name the direction. That's the habit the method builds.",
+        sets: [
+          { name: "Case 1", stem: `<p>Historians long believed that the town's first newspaper was founded in 1852. <span class="ch-blank">______</span> a copy dated 1847 was recently found inside the wall of an old print shop.</p><p class="note">Gist 1: historians thought 1852. Gist 2: a paper from 1847 turned up.</p>`,
+            gate: { q: "Does idea 2 go the same way as idea 1, or push against it?", opts: [["Same way", false, "Look again: an 1847 copy proves the belief about 1852 wrong."], ["Push against", true, "The find contradicts what historians believed. You want a turn word."]] },
+            choices: [["Similarly,", false, "Wrong direction. Nothing is alike here."], ["Therefore,", false, "The old belief didn't cause the copy to be found."], ["However,", true, "A belief, then evidence against it: a classic turn."], ["For instance,", false, "The 1847 copy isn't an example of the 1852 belief. It disproves it."]] },
+          { name: "Case 2", stem: `<p>The new library has quickly become the busiest building on campus. <span class="ch-blank">______</span> on most weekday evenings, students have to wait for a free seat.</p><p class="note">Gist 1: library is very busy. Gist 2: students wait for seats.</p>`,
+            gate: { q: "Same way, or push against?", opts: [["Same way", true, "Waiting for seats backs up \"busiest building\". Now decide which same-way job it does."], ["Push against", false, "Waiting for a seat doesn't contradict a busy library. It supports it."]] },
+            choices: [["Consequently,", false, "Tempting, but being busy doesn't cause a new event here; the waiting is the busyness. That's emphasis, not result."], ["Indeed,", true, "Sentence 2 confirms and sharpens sentence 1: it's so busy that students wait. That's emphasis."], ["Nevertheless,", false, "Wrong direction."], ["Likewise,", false, "\"Likewise\" needs a second subject doing something similar. There is only one library."]] },
+          { name: "Case 3", stem: `<p>Most kinds of coral lose their color and begin to die when sea temperatures stay high for a few weeks. One coral found in a warm, shallow bay, <span class="ch-blank">______</span> keeps its color through summers that would bleach its neighbors.</p><p class="note">Slide the blank forward: "____ one coral found in a warm bay keeps its color."</p>`,
+            gate: { q: "Same way, or push against?", opts: [["Same way", false, "Most corals die in heat; this one doesn't. That's a difference."], ["Push against", true, "Two subjects, opposite results. You want a contrast word."]] },
+            choices: [["by contrast,", true, "Two subjects compared side by side, with different results: contrast."], ["for example,", false, "This coral is the exception, not an example of the rule."], ["similarly,", false, "Twin with \"likewise\" below, and both point the wrong way."], ["likewise,", false, "Means the same as \"similarly\". Two choices with one meaning can't both be right, so both go."]] }
+        ] } ]
     },
     {
       id: "close", title: "Close calls inside a direction",
@@ -95,8 +142,28 @@ module.exports = {
 <li><b>Instead vs however.</b> <i>Instead</i> needs something that didn't happen, then what happened in its place. <i>The team didn't fly. <b>Instead,</b> it took the overnight train.</i></li>
 <li><b>Similarly vs in contrast.</b> These are opposites, so look at what the two subjects actually do. Same behavior: <i>similarly</i>. Different behavior: <i>in contrast</i>.</li>
 <li><b>Meanwhile.</b> Two things happening at the same time, often in different places: <i>The chefs prepared the meal. <b>Meanwhile,</b> the servers set the tables.</i></li>
-</ul>`,
-      trap: { title: "Trap: the twin choices", html: `<p>If two choices mean the same thing, like <i>therefore</i> and <i>consequently</i>, or <i>however</i> and <i>by contrast</i> when two things are compared, they can't both be right, and the test only has one answer. So both are wrong. Cross them out together.</p>` }
+</ul>
+<div class="ch-wrap"><table class="ch-data"><thead><tr><th scope="col">Word</th><th scope="col">Its exact job</th><th scope="col">The text must have</th></tr></thead><tbody>
+<tr><th scope="row">however</th><td style="text-align:left">General turn</td><td style="text-align:left">Idea 2 corrects, limits or surprises idea 1</td></tr>
+<tr><th scope="row">in contrast, conversely</th><td style="text-align:left">Side-by-side difference</td><td style="text-align:left">Two different subjects, times or groups</td></tr>
+<tr><th scope="row">nevertheless, even so</th><td style="text-align:left">Concession</td><td style="text-align:left">An obstacle in idea 1 that idea 2 overcomes</td></tr>
+<tr><th scope="row">therefore, consequently</th><td style="text-align:left">Result</td><td style="text-align:left">Idea 1 causes or proves idea 2</td></tr>
+<tr><th scope="row">indeed, in fact</th><td style="text-align:left">Emphasis</td><td style="text-align:left">Idea 2 confirms or strengthens idea 1</td></tr>
+<tr><th scope="row">moreover, furthermore</th><td style="text-align:left">Sideways step</td><td style="text-align:left">A new, separate point on the same side</td></tr>
+<tr><th scope="row">specifically, for instance</th><td style="text-align:left">Step down</td><td style="text-align:left">A detail or case inside idea 1</td></tr>
+</tbody></table></div>
+<p>The hardest questions give you three choices going the same direction. Then check the last column: two subjects for <i>in contrast</i>, an obstacle for <i>nevertheless</i>, a real cause for <i>therefore</i>, a new point for <i>moreover</i>.</p>`,
+      trap: { title: "Trap: the twin choices", html: `<p>If two choices mean the same thing, like <i>therefore</i> and <i>consequently</i>, or <i>however</i> and <i>by contrast</i> when two things are compared, they can't both be right, and the test only has one answer. So both are wrong. Cross them out together.</p>` },
+      labs: [ { type: "choices", title: "Same direction, different job",
+        intro: "Each pair below points the same way. The text decides which job is needed.",
+        sets: [
+          { name: "Two subjects", stem: `<p>In the trial, the cotton mask filtered out about 40 percent of fine dust. <span class="ch-blank">______</span> the paper mask, tested in the same way, filtered out about 70 percent.</p>`, choices: [["In contrast,", true, "Two masks measured the same way with different results: a side-by-side difference."], ["Nevertheless,", false, "There's no obstacle being overcome. The paper mask isn't succeeding despite the cotton mask's result."]] },
+          { name: "Obstacle", stem: `<p>The climbers lost a full day of their schedule to a snowstorm. <span class="ch-blank">______</span> they reached the summit on the planned date.</p>`, choices: [["In contrast,", false, "There's only one group here, so there's nothing to set side by side."], ["Nevertheless,", true, "Losing a day is an obstacle; reaching the top on time anyway is a concession."]] },
+          { name: "Real cause", stem: `<p>The well had been pumped faster than rain could refill it for ten straight summers. <span class="ch-blank">______</span> it ran dry in the middle of the eleventh.</p>`, choices: [["Consequently,", true, "Years of over-pumping caused the well to run dry."], ["In fact,", false, "\"In fact\" would just restate the over-pumping more strongly. Running dry is a new event caused by it."]] },
+          { name: "Stronger", stem: `<p>Night nurses on the ward handle a heavy workload. <span class="ch-blank">______</span> a single nurse may look after twelve patients on a busy shift.</p>`, choices: [["Therefore,", false, "The heavy workload doesn't cause the twelve patients; the twelve patients are the heavy workload."], ["Indeed,", true, "Sentence 2 confirms sentence 1 with a striking detail: emphasis."]] },
+          { name: "New point", stem: `<p>Planting trees along city streets cools the pavement on hot days. <span class="ch-blank">______</span> the trees soak up rainwater that would otherwise flood the drains.</p>`, choices: [["Moreover,", true, "Cooling is one benefit, soaking up rain is a second, separate one: a sideways step."], ["Specifically,", false, "Soaking up rain isn't a detail of how trees cool the pavement. It's a different benefit."]] },
+          { name: "Detail", stem: `<p>Planting trees along city streets cools the pavement on hot days. <span class="ch-blank">______</span> shaded asphalt can stay up to 15 degrees cooler than asphalt in full sun.</p>`, choices: [["Moreover,", false, "This isn't a new benefit; it measures the cooling already mentioned."], ["Specifically,", true, "Sentence 2 zooms into sentence 1 with an exact number: a step down."]] }
+        ] } ]
     },
     {
       id: "traps", title: "How the SAT makes it harder",
@@ -104,7 +171,14 @@ module.exports = {
       body: `<p><b>The impressive word.</b> <i>Furthermore</i> and <i>consequently</i> sound academic, so they feel right in a formal passage. Ignore how a word sounds and check its direction.</p>
 <p><b>The wrong pair of ideas.</b> In a three-sentence text, the blank links the sentence it's in to the one just before it, unless it sits mid-sentence. Don't connect it to the first sentence because that's the one you remember best.</p>
 <p><b>The hidden turn.</b> Sometimes the turn is quiet. <i>The first study found no effect. A larger study ___ found a clear one.</i> No word like \"but\" appears, yet the second result goes against the first, so a turn word fits.</p>
-<p><b>Timing.</b> These questions are among the fastest on the test. With the method, aim for about 30 to 45 seconds each, and spend the time you save on the longer reading questions.</p>`,
+<p><b>Timing.</b> These questions are among the fastest on the test. With the method, aim for about 30 to 45 seconds each, and spend the time you save on the longer reading questions.</p>
+<p><b>The 30-second checklist.</b></p><ul>
+<li>See the transition question? Switch from grammar to logic.</li>
+<li>Blank inside the sentence? Slide it to the front.</li>
+<li>Cover the choices and say the link: same way, turn, result or time.</li>
+<li>Cross out the wrong direction, then any twin choices.</li>
+<li>Two left in the same direction? Check what each needs: two subjects, an obstacle, a real cause, a new point, or a detail.</li>
+</ul>`,
       worked: { title: "Worked example: result or example?",
         stem: "Honeybees can learn to recognize individual human faces. ______ bees in one study learned to fly toward a photo of a particular person to get a sugar reward.",
         steps: [

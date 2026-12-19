@@ -12,7 +12,7 @@ const WRONG = `<div class="ch-wrap"><table class="ch-data"><thead><tr><th scope=
 module.exports = {
   h1: "Central ideas and details",
   unit: "Reading and Writing · Unit 4: Information and Ideas · Chapter 1",
-  minutes: 16,
+  minutes: 20,
   lesson: "central-ideas-and-details",
   next: ["command-of-evidence", "Command of evidence: text and data"],
   intro: "This is the full chapter on main idea and detail questions: how to state a text's point in your own words, why the point usually comes after the turn, the five kinds of wrong answer, and how to find a stated detail fast. These questions reward careful reading over clever guessing.",
@@ -33,13 +33,39 @@ module.exports = {
       short: "A main idea has two parts: what the text is about, and the point it makes about that thing.",
       body: `<p>\"Trees\" is a topic, not a main idea. \"A city's tree-planting program had benefits nobody planned\" is a main idea: it names what the text is about and what it says. Every main-idea answer on the SAT has both parts.</p>
 <p>The right answer is also the right <b>size</b>. It covers every sentence of the text, at least loosely, but it doesn't claim more than the text shows. If the text describes one study of one lake, the main idea is about that lake, not about \"all lakes\" or \"climate change everywhere\".</p>
-<p>A quick test: after you choose, ask whether each sentence of the text helps support or explain your answer. If two or three sentences have nothing to do with it, it's too narrow. If your answer says something the text never gets near, it's too broad.</p>`
+<p>A quick test: after you choose, ask whether each sentence of the text helps support or explain your answer. If two or three sentences have nothing to do with it, it's too narrow. If your answer says something the text never gets near, it's too broad.</p>
+<p><b>Text, not brain.</b> School English often rewards bringing in background knowledge and defending a creative reading. The SAT does the opposite. Treat the passage as the only evidence that exists: the right answer says what the text says, and nothing more.</p>
+<p><b>The point-your-finger test.</b> When you're down to two choices, ask: can I point to the exact words that prove this? If your reason starts with "well, in real life…", you've left the text. Cross that choice out.</p>`,
+      labs: [ { type: "sort", title: "In the text, or in your head?",
+        intro: "The text: For centuries, builders wondered why some old stone bridges survived floods that destroyed newer ones. A recent study found that the old bridges' piers were shaped like a boat's bow, which splits the current, while many newer piers were flat-faced. In lab tests, bow-shaped piers faced about a third less water pressure than flat ones. Sort each statement.",
+        bins: ["In the text", "Outside leap"],
+        items: [
+          ["Bow-shaped piers faced less water pressure than flat piers in lab tests.", 0, "The third sentence says this almost word for word."],
+          ["The old builders understood the physics of water pressure.", 1, "The text never says why the builders chose the shape. It might have been tradition or luck."],
+          ["Some newer bridges have flat-faced piers.", 0, "The second sentence says \"many newer piers were flat-faced\"."],
+          ["All new bridges should be rebuilt with bow-shaped piers.", 1, "A recommendation the text never makes, and far too broad."],
+          ["The study compared pier shapes in a lab.", 0, "\"In lab tests, bow-shaped piers…\" tells you this."],
+          ["Flat piers are cheaper to build.", 1, "Could be true in real life, but cost is never mentioned."]
+        ], end: "Every \"in the text\" card has a line you can point to. Every outside leap needs something you brought from your own head." } ]
     },
     {
       id: "turn", title: "Find the turn",
       short: "Many SAT texts set up one idea, then turn with but, however or yet. The main idea usually lives after the turn.",
       body: `<p>Science and history texts on the SAT often follow a pattern: <i>People used to think X. <b>But</b> new research shows Y.</i> The main idea is Y, and how it changes our understanding of X. Background before the turn is there to set up the point, not to be the point.</p>
-<p>Look for turn words: <i>but, however, yet, although, in fact, actually, surprisingly, instead</i>. When you see one, slow down. The sentence after it is usually the most important one in the text.</p>`,
+<p>Look for turn words: <i>but, however, yet, although, in fact, actually, surprisingly, instead</i>. When you see one, slow down. The sentence after it is usually the most important one in the text.</p>
+<p><b>Spine and branches.</b> The central idea is the spine that runs through the whole text. Details are the branches: numbers, examples, dates that support it. A true branch is still the wrong answer to a main-idea question.</p>
+<svg viewBox="0 0 520 150" class="ch-svg ch-geo" role="img" aria-label="Diagram: one main idea box on top, three detail boxes below connected to it">
+<rect x="110" y="12" width="300" height="40" rx="10" class="ch-fillA"/><text x="260" y="37" class="ch-lbl k0" text-anchor="middle">Spine: city songbirds change how they sing</text>
+<line x1="260" y1="52" x2="90" y2="92" class="ch-aux"/><line x1="260" y1="52" x2="260" y2="92" class="ch-aux"/><line x1="260" y1="52" x2="430" y2="92" class="ch-aux"/>
+<rect x="10" y="92" width="160" height="44" rx="8" class="ch-fillB"/><text x="90" y="112" class="ch-lbl" text-anchor="middle">Sing louder</text><text x="90" y="128" class="ch-lbl" text-anchor="middle">at rush hour</text>
+<rect x="180" y="92" width="160" height="44" rx="8" class="ch-fillB"/><text x="260" y="112" class="ch-lbl" text-anchor="middle">Sing at a higher</text><text x="260" y="128" class="ch-lbl" text-anchor="middle">pitch</text>
+<rect x="350" y="92" width="160" height="44" rx="8" class="ch-fillB"/><text x="430" y="112" class="ch-lbl" text-anchor="middle">Young birds copy</text><text x="430" y="128" class="ch-lbl" text-anchor="middle">the louder songs</text></svg>
+<p><b>Three moves before the choices:</b> (1) <b>Subject</b>: who or what keeps coming up? (2) <b>Turn</b>: what changed, or what matters? (3) <b>Predict</b>: say the spine in 10 to 15 plain words.</p>
+<div class="ch-wrap"><table class="ch-data"><thead><tr><th scope="col">Question type</th><th scope="col">How it's asked</th><th scope="col">What to check</th></tr></thead><tbody>
+<tr><th scope="row">Main idea</th><td style="text-align:left">Which choice best states the main idea of the text?</td><td style="text-align:left">Covers the whole text, not one fact</td></tr>
+<tr><th scope="row">Detail</th><td style="text-align:left">According to the text, …</td><td style="text-align:left">Matches one stated fact about the thing named</td></tr>
+<tr><th scope="row">Purpose (different skill)</th><td style="text-align:left">Which choice best states the main purpose of the text?</td><td style="text-align:left">Why it was written, not what it says. See the Text structure chapter.</td></tr>
+</tbody></table></div>`,
       lab: { type: "steps", title: "Main idea walkthrough",
         intro: "Text: An old iron bridge was built to carry freight trains. When rail service ended, the town turned it into a walking path, and it now draws more visitors each year than it ever did as a rail bridge.",
         sets: [
@@ -48,7 +74,16 @@ module.exports = {
             ["It found a new use that is more popular than the old one.", "That's the main idea."],
             ["Too narrow: \"The bridge carried trains.\" Too broad: \"Every old structure should be reused.\"", "Neither covers the whole text."]] }
         ] },
-      trap: { title: "Trap: the true detail", html: `<p>A choice that repeats a fact from the text is tempting because it's true. If it covers only one sentence, it isn't the main idea.</p>` }
+      trap: { title: "Trap: the true detail", html: `<p>A choice that repeats a fact from the text is tempting because it's true. If it covers only one sentence, it isn't the main idea.</p>` },
+      labs: [ { type: "tap", title: "Spine or branch?",
+        intro: "Four sentences from one text. Tap the one that is the spine.",
+        rolesBtn: "Show every role",
+        sets: [ { name: "Songbirds", ask: "Which sentence states the central idea?", parts: [
+          ["Several kinds of songbirds in noisy cities change the way they sing so they can still be heard over traffic.", "Spine", true, "Every other sentence is an example of this."],
+          [" "], ["Recordings in one city found that robins sang noticeably louder during weekday rush hours than on quiet Sunday mornings.", "Branch", false, "One measurement that supports the spine."],
+          [" "], ["Wrens in busy parks shift their songs to a higher pitch, above the low rumble of engines.", "Branch", false, "A second example of the same idea."],
+          [" "], ["Even young sparrows raised near highways copy the louder, higher songs of adults more often than country chicks do.", "Branch", false, "A third example."]],
+          done: "A good prediction: city songbirds change how they sing so traffic doesn't drown them out. Not \"robins sing louder at rush hour\": true, but only a branch." } ] } ]
     },
     {
       id: "wrong", title: "The five kinds of wrong answer",
@@ -61,7 +96,14 @@ module.exports = {
           ["\"Frogs everywhere have become resistant to fungus.\"", "Too broad: the text is about one lake."],
           ["\"A fungus arrived at the lake in 2010.\"", "Too narrow: just the setup."],
           ["\"Researchers created frogs that resist the fungus.\"", "Twisted: the frogs adapted; nobody created them."],
-          ["\"The lake's frogs recovered unexpectedly, apparently by developing resistance.\"", "Covers the whole text at the right size. ✓"]] }
+          ["\"The lake's frogs recovered unexpectedly, apparently by developing resistance.\"", "Covers the whole text at the right size. ✓"]] },
+      labs: [ { type: "choices", title: "Name the trap",
+        intro: "Tap each choice. One is the main idea; each of the others commits a different trap.",
+        sets: [ { name: "Baskets", stem: `<p>Archaeologist Ruth Okoye first sorted the woven baskets from a desert cave by the diamond patterns on their surfaces. Under a microscope, she later found that two unrelated groups of weavers had made identical-looking diamonds using completely different knotting methods. She therefore reorganized the collection by knotting method, though she kept notes on the surface patterns for each basket.</p><p><b>Which choice best states the main idea of the text?</b></p>`, choices: [
+          ["Because identical patterns can come from different weaving methods, a researcher changed how she sorted the baskets.", true, "Covers the whole text: the discovery and the reorganization it caused."],
+          ["Notes on surface patterns can still be useful to people who study the baskets.", false, "Too narrow. True of the last clause, but it's a side detail."],
+          ["Different knotting methods can never produce similar-looking patterns.", false, "Twisted. The text says the opposite: different methods produced identical patterns."],
+          ["Every museum's basket collection is sorted wrongly and must be redone with microscopes.", false, "Too broad. The text is about one collection in one cave."]] } ] } ]
     },
     {
       id: "details", title: "Detail questions",
@@ -83,7 +125,14 @@ module.exports = {
           ["What does she do?", "Walks slowly through the house, touches an old dent, stands listening."],
           ["What do the details show?", "She's lingering over memories, not hurrying to leave."],
           ["Name the feeling.", "Sadness or attachment to the home she's leaving."],
-          ["Main idea.", "\"A character takes a slow, emotional goodbye from a house full of memories.\" Not \"Tamsin describes the layout of the house\"."]] }
+          ["Main idea.", "\"A character takes a slow, emotional goodbye from a house full of memories.\" Not \"Tamsin describes the layout of the house\"."]] },
+      labs: [ { type: "choices", title: "Detail question in a story",
+        intro: "Literary detail questions are still answered from the words on the page. Find the contrast signal.",
+        sets: [ { name: "The delay", stem: `<p>When the storm kept the ferry tied up past noon, Tomas paced the dock, checking the station clock every few minutes and telling anyone nearby that the whole afternoon was wasted. His sister Ines, by contrast, sat on an upturned crate, opened her sketchbook, and began drawing the boats rocking at their ropes.</p><p><b>Based on the text, how does Ines respond differently from Tomas to the delay?</b></p>`, choices: [
+          ["Unlike Tomas, who frets about lost time, Ines calmly uses the wait to draw.", true, "\"By contrast\" sets up the difference: pacing and complaining versus sitting and sketching."],
+          ["Ines becomes even more upset than Tomas and asks the captain to sail.", false, "Twisted. She is calm, and no captain appears."],
+          ["Ines decides to give up drawing because ferries are unreliable.", false, "Outside the text. Nothing suggests she gives anything up."],
+          ["Tomas is so impressed by Ines that he sits down beside her.", false, "Invents a reaction that never happens."]] } ] } ]
     },
     {
       id: "sat", title: "How the SAT makes it harder",

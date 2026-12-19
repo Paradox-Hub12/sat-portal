@@ -17,7 +17,7 @@ const SING = `<div class="ch-wrap"><table class="ch-data"><thead><tr><th scope="
 module.exports = {
   h1: "Subject-verb agreement and verb tense",
   unit: "Reading and Writing · Unit 1: Standard English Conventions · Chapter 2",
-  minutes: 17,
+  minutes: 22,
   lesson: "form-structure-and-sense",
   next: ["pronouns-modifiers-and-apostrophes", "Pronouns, modifiers and apostrophes"],
   intro: "This is the full chapter: why verbs change form, how to find the true subject when the SAT buries it, the subjects that trick almost everyone, and how to choose a tense from the clues around the blank. When all four choices are forms of the same verb, this chapter is what the question is testing.",
@@ -38,7 +38,12 @@ module.exports = {
       short: "In the present tense, a verb's ending changes with its subject. That's what agreement means.",
       body: `<p>In English, verbs change form depending on who is doing the action. With a single third-person subject, present-tense verbs usually take an <b>-s</b>: <i>The river <b>floods</b>.</i> With a plural subject, they don't: <i>The rivers <b>flood</b>.</i> It feels backward, since an -s usually means plural on a noun, but on a verb it marks the singular.</p>
 <p>A few verbs change more: <i>is/are</i>, <i>was/were</i>, <i>has/have</i>, <i>does/do</i>. These are the ones you'll see most often in agreement questions, because the difference is easy to spot in the choices.</p>
-<p>Agreement is easy when the subject sits right next to its verb. The SAT makes it hard by putting a long phrase in between, so that another noun ends up next to the blank. Your ear hears that nearby noun and picks the wrong verb. The fix is to find the subject on purpose instead of trusting your ear.</p>`
+<p>Agreement is easy when the subject sits right next to its verb. The SAT makes it hard by putting a long phrase in between, so that another noun ends up next to the blank. Your ear hears that nearby noun and picks the wrong verb. The fix is to find the subject on purpose instead of trusting your ear.</p>
+<p><b>Start with the choices.</b> Before reading the sentence, glance at the four choices and ask what's changing. If it's a verb's ending, a helper (<i>is</i>, <i>has</i>, <i>had</i>) or its form (<i>having</i>, <i>to be</i>), run three gates in order:</p>
+<ol><li><b>Main verb?</b> Does the clause still need its main verb? If yes, cut every <i>-ing</i> and <i>to</i> form.</li>
+<li><b>True subject?</b> Strip the phrases in the way. Singular subject, singular verb; plural, plural.</li>
+<li><b>Timeline?</b> Match the time set by the other verbs and dates, unless a clue signals a change.</li></ol>
+<p><b>The it/they test.</b> Swap the subject for <i>it</i> or <i>they</i>. Singular verbs go with <i>it</i> (<i>it is, it was, it has, it takes</i>); plural verbs go with <i>they</i> (<i>they are, they were, they have, they take</i>).</p>`
     },
     {
       id: "subject", title: "Finding the true subject",
@@ -65,17 +70,60 @@ module.exports = {
             ["A globe and three old atlases", "Two things joined by and: plural."],
             ["… were a globe and three old atlases.", "Plural verb."]] }
         ] },
-      trap: { title: "Trap: the noun right before the blank", html: `<p>The verb agrees with the subject, not the closest noun. <i>The list of supplies for the trips ______ long</i>: the subject is list, so <b>is</b>, even though trips sits next to the blank.</p>` }
+      trap: { title: "Trap: the noun right before the blank", html: `<p>The verb agrees with the subject, not the closest noun. <i>The list of supplies for the trips ______ long</i>: the subject is list, so <b>is</b>, even though trips sits next to the blank.</p>` },
+      labs: [ { type: "tap", title: "Strip the crowd",
+        intro: "Cross out every phrase standing between the subject and its verb. What's left is the skeleton.",
+        rolesBtn: "Show every label",
+        sets: [ { name: "1", ask: "Tap each phrase that hides the subject. Then decide the verb.", parts: [["Only", null, false], [" one", "Subject", false, "Keep it: this is the subject. One = singular."], [" of the students", "Cross out", true, "A prepositional phrase. The subject can't be inside it."], [" in the back rows", "Cross out", true, "Another prepositional phrase."], [" ______ a spare calculator."]], done: "Skeleton: Only one ___ a spare calculator. Singular: <b>has</b>, not have." },
+{ name: "2", ask: "Tap each phrase that hides the subject. Then decide the verb.", parts: [["The collection", "Subject", false, "Keep it: the subject. Singular."], [" of letters", "Cross out", true, "Prepositional phrase."], [", along with two diaries,", "Cross out", true, "\"Along with\" never makes a subject plural. Lift it out."], [" ______ donated to the library in 1990."]], done: "Skeleton: The collection ___ donated in 1990. Singular and past: <b>was</b>." },
+{ name: "3", ask: "Tap each phrase that hides the subject. Then decide the verb.", parts: [["The pattern", "Subject", false, "The subject. Singular."], [", when it was rebuilt from hundreds of tiny threads,", "Cross out", true, "An interrupting clause between commas. The plural \"threads\" is inside it and can't control the verb."], [" ______ the weavers' method."]], done: "Skeleton: The pattern ___ the weavers' method. Singular: <b>reveals</b> (or revealed in a past-tense passage)." },
+{ name: "4", ask: "Tap each phrase that hides the subject. Then decide the verb.", parts: [["On the shelf above the fireplace", "Cross out", true, "An opening place phrase. The subject comes after the verb in this flipped sentence."], [" ______ "], ["two silver candlesticks", "Subject", false, "The subject: what sits on the shelf? Two candlesticks. Plural."], ["."]], done: "Flipped order: <b>sit</b> (plural), not sits." } ] } ]
     },
     {
       id: "tricky", title: "Subjects that trick almost everyone",
       short: "Each and every are singular, groups are singular, and in flipped sentences the subject comes after the verb.",
       body: `${SING}
 <p><b>Flipped sentences.</b> Sentences that start with <i>There is/There are</i>, or with a place phrase (<i>Under the bridge were…</i>), put the subject after the verb. Ask \"what was there?\" to find it. <i>Under the bridge <b>were</b> a canoe and two paddles</i>: the canoe and paddles were there, so plural.</p>
-<p><b>Either/or and neither/nor.</b> Match the verb to the subject closer to it: <i>Neither the students nor the teacher <b>knows</b></i>, but <i>Neither the teacher nor the students <b>know</b></i>.</p>`,
+<p><b>Either/or and neither/nor.</b> Match the verb to the subject closer to it: <i>Neither the students nor the teacher <b>knows</b></i>, but <i>Neither the teacher nor the students <b>know</b></i>.</p>
+<p><b>Some, any, none, all, most</b> depend on the noun in the <i>of</i> phrase: <i>Most of the cars <b>are</b> parked</i>, but <i>Most of the evidence <b>is</b> clear</i>. This is the one time you look inside the <i>of</i> phrase.</p>
+<p><b>They needs a plural.</b> In everyday speech people say "everyone… they". In SAT grammar questions, <i>they</i>, <i>them</i> and <i>their</i> refer back to a plural noun, so a singular noun like <i>the company</i> takes <i>it</i> and <i>its</i>.</p>`,
       more: `<p><b>Amounts and parts.</b> An amount of money, time or distance treated as one total is singular: <i>Ten dollars <b>is</b> too much for a sandwich. Three hours <b>was</b> enough.</i> With words like <i>half, some, most, all</i> and <i>none</i>, look at the noun after \"of\": <i>Half of the pie <b>is</b> gone</i>, but <i>Half of the pies <b>are</b> gone</i>.</p>
 <p><b>Words that look plural but aren't.</b> <i>News, mathematics, physics, economics</i> and the names of single things like a book title or a country (<i>the United States</i>) take singular verbs: <i>The news <b>was</b> good.</i></p>
-<p><b>Words that look singular but aren't.</b> Some science words keep their Latin or Greek plurals: <i>data, criteria, phenomena, bacteria</i>. On the SAT, treat <i>criteria</i> and <i>phenomena</i> as plural: <i>The criteria <b>are</b> listed below.</i></p>`
+<p><b>Words that look singular but aren't.</b> Some science words keep their Latin or Greek plurals: <i>data, criteria, phenomena, bacteria</i>. On the SAT, treat <i>criteria</i> and <i>phenomena</i> as plural: <i>The criteria <b>are</b> listed below.</i></p>`,
+      labs: [ { type: "sort", title: "Singular or plural?",
+        intro: "Decide the number of each subject before choosing a verb.", bins: ["Singular", "Plural"],
+        items: [
+          ["Neither the director nor the actors", 1, "Neither/nor matches the closer subject: actors, plural."],
+          ["Everybody in the three science labs", 0, "Everybody is always singular, whatever follows."],
+          ["The committee of regional delegates", 0, "A committee is one group."],
+          ["Below the bridge ______ two old canoes", 1, "Flipped sentence: the subject is canoes."],
+          ["Both the pianist and the drummer", 1, "A and B is plural."],
+          ["Most of the research on sleep", 0, "\"Most\" follows the of-noun: research is singular."],
+          ["A number of the volunteers", 1, "\"A number of\" means several: plural."],
+          ["The number of volunteers", 0, "\"The number\" is one number: singular."],
+          ["Restoring the old murals", 0, "An -ing phrase used as a subject is singular."]
+        ] } ]
+    },
+    {
+      id: "verbals", title: "Real verbs and fake verbs",
+      short: "Every sentence needs a real, time-stamped verb. Words ending in -ing and phrases starting with to look like verbs but can't run a sentence alone.",
+      body: `<p>A <b>finite verb</b> shows time and agrees with a subject: <i>led</i>, <i>remains</i>, <i>has shown</i>. Every independent clause needs one. Three look-alikes can't do that job:</p>
+<div class="ch-wrap"><table class="ch-data"><thead><tr><th scope="col">Form</th><th scope="col">Example</th><th scope="col">Can it be the main verb?</th></tr></thead><tbody>
+<tr><th scope="row">Finite verb</th><td style="text-align:left">The images <b>provided</b> evidence.</td><td style="text-align:left">Yes</td></tr>
+<tr><th scope="row">-ing word used as a noun</th><td style="text-align:left"><b>Running</b> clears her head.</td><td style="text-align:left">No. As a subject it's singular.</td></tr>
+<tr><th scope="row">-ing or -ed word used as a description</th><td style="text-align:left">The <b>rising</b> water; a <b>broken</b> gate</td><td style="text-align:left">No, unless a helper comes first (<i>is rising</i>, <i>was broken</i>)</td></tr>
+<tr><th scope="row">to + verb</th><td style="text-align:left">She wanted <b>to explore</b>.</td><td style="text-align:left">Never</td></tr>
+</tbody></table></div>
+<p>So when the choices are <i>provided</i>, <i>providing</i>, <i>to provide</i> and <i>having provided</i>, ask first: does this clause already have its main verb? If not, only the finite form can work. If it does, the blank needs a description, and a finite verb would create a run-on.</p>
+<p>Watch for broken pairs, too: <i>has suggesting</i> and <i>is suggested that</i> mix a helper with the wrong form.</p>`,
+      lab: { type: "views", title: "Sentence or fragment?",
+        intro: "Swap the word in the blank and see whether the clause holds together.",
+        views: [
+          { name: "Needs a main verb", html: `<p class="ch-tapbox">In 1953, the X-ray images <span class="ch-blank">______</span> key evidence about the shape of DNA.</p><p class="ch-read"><span class="ok">provided</span><span class="bad">providing</span><span class="bad">to provide</span><span class="bad">having provided</span></p><p>The sentence has a subject (<i>images</i>) and no main verb yet. Only <i>provided</i> is a real, time-stamped verb, and "1953" makes it past.</p>` },
+          { name: "Already has one", html: `<p class="ch-tapbox">The images, <span class="ch-blank">______</span> by a young chemist, changed how scientists saw DNA.</p><p class="ch-read"><span class="ok">taken</span><span class="bad">were taken</span><span class="bad">they were taken</span></p><p>The main verb is <i>changed</i>. The blank sits inside a description between commas, so it needs a description form, <i>taken</i>. A finite verb here would jam two clauses together.</p>` },
+          { name: "-ing as subject", html: `<p class="ch-tapbox"><span class="ch-hl">Mapping the caves</span> <span class="ch-blank">______</span> three years of careful work.</p><p class="ch-read"><span class="ok">required</span><span class="bad">were requiring</span><span class="bad">requiring</span></p><p>"Mapping the caves" is one activity, so it's singular, and the sentence still needs its main verb.</p>` },
+          { name: "Opening description", html: `<p class="ch-tapbox"><span class="ch-blank">______</span> by heavy rain, the trail was closed for a week.</p><p class="ch-read"><span class="ok">Flooded</span><span class="bad">It was flooded</span><span class="bad">Floods</span></p><p>The main clause (<i>the trail was closed</i>) is complete. The blank opens a description of the trail, so it takes a description form. "It was flooded" would make a comma splice.</p>` }
+        ] }
     },
     {
       id: "tense", title: "Choosing the tense",
@@ -85,7 +133,12 @@ module.exports = {
 <li><b>\"Since\" or \"for\" with an ongoing action:</b> present perfect, has/have + verb. <i>She <b>has coached</b> the team since 2015.</i></li>
 <li><b>\"By the time\" with two past events:</b> past perfect, had + verb, for the earlier one. <i>By the time the guests arrived, the cook <b>had finished</b> the soup.</i> With \"before\" or \"after\" the order is already clear, so the simple past works too (<i>Before the guests arrived, the cook finished the soup</i>). The SAT won't make you choose between those two.</li>
 <li><b>Facts that are always true, or a text's present-tense narration:</b> simple present. <i>Water <b>boils</b> at 100°C at sea level.</i></li></ul>
-<p>When there's no strong clue, match the tense of the other verbs in the passage. A paragraph told in the past stays in the past unless something signals a change.</p>`,
+<p>When there's no strong clue, match the tense of the other verbs in the passage. A paragraph told in the past stays in the past unless something signals a change.</p>
+<div class="ch-wrap"><table class="ch-data"><thead><tr><th scope="col">Time</th><th scope="col">Simple</th><th scope="col">Perfect (finished before a point)</th></tr></thead><tbody>
+<tr><th scope="row">Past</th><td style="text-align:left">was, led: done at a past moment</td><td style="text-align:left">had been, had led: earlier than another past event</td></tr>
+<tr><th scope="row">Present</th><td style="text-align:left">is, remains: now, habits, facts</td><td style="text-align:left">has been, have led: began in the past and continues</td></tr>
+<tr><th scope="row">Future</th><td style="text-align:left">will be, will lead</td><td style="text-align:left">will have been: done before a future point</td></tr>
+</tbody></table></div>`,
       more: `<p><b>Why tense consistency matters.</b> Tense tells the reader when things happened. If a story about 1920 suddenly says <i>the mayor announces</i>, the reader wonders whether something changed. Writers do switch tense on purpose (a historian might say <i>this letter <b>shows</b> that the mayor <b>knew</b></i>, because the letter still exists today), but the switch always matches a real change in time. On the SAT, look for that reason before choosing a different tense from the rest of the passage.</p>
 <p><b>Would and will.</b> When a past-tense sentence talks about something that was still in the future at that time, use <i>would</i>: <i>In 1960, few people guessed that computers <b>would</b> fit in a pocket.</i></p>`,
       worked: { title: "Worked example: which past?",
@@ -94,7 +147,15 @@ module.exports = {
           ["Find the two events.", "The museum reopened (2021), and workers cleaned the windows."],
           ["Which came first?", "The cleaning happened before the reopening."],
           ["Pick the form.", "The earlier of two past events can take had + verb: had cleaned. (Simple past, cleaned, would also be fine after before, but it isn't a choice.)"],
-          ["Check the others.", "\"have cleaned\" links to the present; \"clean\" is present; \"will clean\" is future. None fits a 2021 event."]] }
+          ["Check the others.", "\"have cleaned\" links to the present; \"clean\" is present; \"will clean\" is future. None fits a 2021 event."]] },
+      labs: [ { type: "views", title: "Anchor explorer",
+        intro: "Each sentence has an anchor: a date or another verb that fixes the time. Find it, and the tense follows.",
+        views: [
+          { name: "Earlier past", html: `<p class="ch-tapbox">When the climbers <span class="ch-hl">reached</span> the ridge, the weather station <span class="ch-blank">had recorded</span> a sharp drop in air pressure.</p><p><b>Anchor:</b> <i>reached</i> (past). The drop happened before they arrived, so the earlier event takes <i>had</i> + verb.</p>` },
+          { name: "Past into now", html: `<p class="ch-tapbox"><span class="ch-hl">Since 2019</span>, the food bank <span class="ch-blank">has delivered</span> meals to more than 4,000 families.</p><p><b>Anchor:</b> <i>since 2019</i>. It started in the past and is still going: <i>has</i> + verb.</p>` },
+          { name: "Allowed shift", html: `<p class="ch-tapbox">The novel <span class="ch-hl">was published in 1925</span>, and it <span class="ch-blank">remains</span> one of the most taught books in schools.</p><p>Two times, two clues: the publishing was in 1925 (past); its popularity is true today (present). A tense shift is fine when the text signals it.</p>` },
+          { name: "Always true", html: `<p class="ch-tapbox">In 1662, Robert Boyle showed that a gas <span class="ch-blank">takes up</span> less space when it is squeezed.</p><p>The experiment was in the past, but the rule is a general truth, so it stays in the present.</p>` }
+        ] } ]
     },
     {
       id: "sat", title: "How the SAT makes it harder",

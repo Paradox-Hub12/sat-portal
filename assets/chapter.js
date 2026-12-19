@@ -27,7 +27,8 @@ function balancedOrders(qs){
 
 /* ---------- page ---------- */
 const lessonHref=C.lesson?`/lessons/${C.lesson}.html`:"";
-const nLabs=C.sections.filter(s=>s.lab).length;
+const labsOf=s=>(s.lab?[s.lab]:[]).concat(s.labs||[]);
+const nLabs=C.sections.reduce((n,s)=>n+labsOf(s).length,0);
 function head(){
   return `<nav class="crumbs" aria-label="Breadcrumb"><a href="/study/">Study</a> › <a href="${C.area.path}">${C.area.name}</a> › ${esc(C.h1)}</nav>
   <header class="ch-head stack" style="gap:10px">
@@ -45,16 +46,16 @@ function section(s,i){
     <div class="ch-sec-top"><span class="ch-num">${String(i+1).padStart(2,"0")}</span><h2 id="${s.id}-h">${s.title}</h2></div>
     <p class="ch-short">${s.short}</p>
     <div class="prose ch-body">${s.body}</div>
-    ${s.lab?labShell(s.lab,s.id):""}
+    ${labsOf(s).map((l,k)=>labShell(l,s.id,k)).join("")}
     ${s.trap?`<div class="ch-trap"><b>${s.trap.title}</b>${s.trap.html}</div>`:""}
     ${s.worked?workedHTML(s.worked,s.id):""}
     ${s.more?`<details class="faq ch-more"><summary><span>Go deeper</span></summary><div class="prose">${s.more}</div></details>`:""}
   </section>`;
 }
-function labShell(l,id){
-  const tabs=l.sets?`<div class="ch-tabs" role="tablist" aria-label="${l.title} examples">${l.sets.map((t,i)=>`<button type="button" role="tab" aria-selected="${i?"false":"true"}" data-tab="${i}">${t.name}</button>`).join("")}</div>`:"";
+function labShell(l,id,k){
+  const tabs=(l.sets||l.views)?`<div class="ch-tabs" role="tablist" aria-label="${l.title} examples">${(l.sets||l.views).map((t,i)=>`<button type="button" role="tab" aria-selected="${i?"false":"true"}" data-tab="${i}">${t.name}</button>`).join("")}</div>`:"";
   const presets=l.presets?`<div class="ch-tabs" aria-label="Presets">${l.presets.map((p,i)=>`<button type="button" data-preset="${i}">${p[0]}</button>`).join("")}</div>`:"";
-  return `<div class="panel nb ch-lab" data-lab="${l.type}" data-sec="${id}"><div class="ch-lab-top"><span class="ch-lab-k">Lab</span><h3>${l.title}</h3></div><p class="ch-lab-intro">${l.intro}</p>${tabs}${presets}<div class="ch-lab-body"></div></div>`;
+  return `<div class="panel nb ch-lab" data-lab="${l.type}" data-sec="${id}" data-li="${k||0}"><div class="ch-lab-top"><span class="ch-lab-k">Lab</span><h3>${l.title}</h3></div><p class="ch-lab-intro">${l.intro}</p>${tabs}${presets}<div class="ch-lab-body"></div></div>`;
 }
 function workedHTML(w,id){
   return `<div class="panel nb ch-worked" data-worked="${id}"><h3>${w.title}</h3><p class="ch-stem">${w.stem}</p>
@@ -147,6 +148,91 @@ const LABS={
     }
     el.addEventListener("click",ev=>{ const t=ev.target.closest("[data-tab],[data-mode]"); if(!t) return;
       if(t.dataset.tab!==undefined){ tabSel(el,+t.dataset.tab); set=+t.dataset.tab; mode="hand"; } else mode=t.dataset.mode; draw(); });
+    draw();
+  },
+  /* ---------- generic labs, driven by data in src/chapters/<slug>.js ---------- */
+  /* explore: sliders and presets feed short formulas; the lab shows live readouts, a note, and a graph or figure.
+     Formulas and templates are strings from our own chapter files, run with Math and the helpers in H. */
+  explore(el,l){
+    const body=el.querySelector(".ch-lab-body"), P=l.params||[], T=l.toggles||[];
+    const calc=l.calc?ev(`${l.calc}`):null, read=(l.read||[]).map(r=>Array.isArray(r)?[r[0],tpl(r[1])]:["",tpl(r)]), note=l.note?tpl(l.note):null, svg=l.svg?tpl(l.svg.t):null;
+    body.innerHTML=`<div class="${l.graph||l.svg?"ch-slgrid":""}"><div class="ch-sliders">
+      ${P.map(p=>`<label>${p.label} <b data-pv="${p.k}"></b><input type="range" min="${p.min}" max="${p.max}" step="${p.step||1}" data-p="${p.k}"></label>`).join("")}
+      ${T.length?`<div class="ch-seg ch-wrapseg" role="group" aria-label="Show">${T.map(t=>`<button type="button" data-tog="${t.k}" aria-pressed="${t.v?"true":"false"}">${t.label}</button>`).join("")}</div>`:""}
+      <div class="ch-read" data-r aria-live="polite"></div></div>${l.graph||l.svg?`<div data-g></div>`:""}</div>`;
+    const V={}; P.forEach(p=>V[p.k]=p.v); T.forEach(t=>V[t.k]=!!t.v);
+    const inp=k=>body.querySelector(`[data-p="${k}"]`);
+    function draw(){
+      P.forEach(p=>{ V[p.k]=+inp(p.k).value; body.querySelector(`[data-pv="${p.k}"]`).textContent=p.show?tpl(p.show)(V):H.fmt(V[p.k])+(p.unit||""); });
+      const W=Object.assign({},V, calc?calc(V)||{}:{});
+      body.querySelector("[data-r]").innerHTML=read.map(([c,f])=>`<span class="${c}">${f(W)}</span>`).join("")+(note?`<p>${note(W)}</p>`:"");
+      if(l.graph) body.querySelector("[data-g]").innerHTML=gplot(l.graph,W,l.title);
+      if(svg) body.querySelector("[data-g]").innerHTML=`<svg viewBox="0 0 ${l.svg.w||320} ${l.svg.h||240}" class="ch-svg ch-geo" role="img" aria-label="${esc(l.svg.alt||l.title)}">${svg(W)}</svg>`;
+    }
+    P.forEach(p=>{ const i=inp(p.k); i.value=p.v; i.oninput=draw; });
+    el.addEventListener("click",e=>{ const t=e.target.closest("[data-preset],[data-tog]"); if(!t||t.closest(".ch-lab")!==el) return;
+      if(t.dataset.tog!==undefined){ const k=t.dataset.tog; V[k]=!V[k]; t.setAttribute("aria-pressed",V[k]); }
+      else { const pr=l.presets[+t.dataset.preset][1]; Object.keys(pr).forEach(k=>{ if(inp(k)) inp(k).value=pr[k]; else V[k]=pr[k]; }); el.querySelectorAll("[data-preset]").forEach(b=>b.setAttribute("aria-selected",b===t?"true":"false")); }
+      draw(); });
+    draw();
+  },
+  /* views: tabs that swap short panels. A panel may hold <button data-reveal> followed by <div class="ch-hide">. */
+  views(el,l){
+    const body=el.querySelector(".ch-lab-body"); let i=0;
+    function draw(){ body.innerHTML=`<div class="prose ch-view">${l.views[i].html}</div>`; }
+    el.addEventListener("click",e=>{ const t=e.target.closest("[data-tab],[data-reveal]"); if(!t||t.closest(".ch-lab")!==el) return;
+      if(t.dataset.tab!==undefined){ i=+t.dataset.tab; tabSel(el,i); draw(); }
+      else { const h=t.nextElementSibling; if(h) h.classList.add("show"); t.remove(); } });
+    draw();
+  },
+  /* choices: a short question; every choice explains itself when tapped. */
+  choices(el,l){
+    const body=el.querySelector(".ch-lab-body"); let set=0;
+    function draw(){ const S=l.sets[set];
+      const gate=S.gate?`<div class="ch-gate"><p class="ch-gq"><b>First:</b> ${S.gate.q}</p><div class="ch-tabs">${S.gate.opts.map((o,k)=>`<button type="button" data-g="${k}">${o[0]}</button>`).join("")}</div><div class="ls-fb" data-gfb></div></div>`:"";
+      body.innerHTML=`<div class="ch-stem">${S.stem}</div>${gate}<div class="ch-after"${S.gate?" hidden":""}>${S.ask?`<p class="ch-gq">${S.ask}</p>`:""}<div class="ls-choices">${shuffle(S.choices.map((_,k)=>k)).map((k,n)=>`<button type="button" class="ls-choice" data-c="${k}"><span class="ls-let">${LET[n]}</span><span class="ls-txt">${S.choices[k][0]}</span></button>`).join("")}</div><div class="ls-fb" data-cfb aria-live="polite">Tap a choice to see why it works or fails.</div></div>`; }
+    el.addEventListener("click",e=>{ const t=e.target.closest("[data-tab],[data-c],[data-g]"); if(!t||t.closest(".ch-lab")!==el) return;
+      if(t.dataset.tab!==undefined){ set=+t.dataset.tab; tabSel(el,set); draw(); return; }
+      if(t.dataset.g!==undefined){ const o=l.sets[set].gate.opts[+t.dataset.g], fb=body.querySelector("[data-gfb]"); t.classList.add(o[1]?"right":"wrong"); fb.className="ls-fb "+(o[1]?"ok":"bad"); fb.innerHTML=`<b>${o[1]?"✓ Yes.":"✗ Not quite."}</b> ${o[2]}`; body.querySelector(".ch-gate .ch-tabs").classList.add("ch-bins"); body.querySelector(".ch-after").hidden=false; return; }
+      const c=l.sets[set].choices[+t.dataset.c], fb=body.querySelector("[data-cfb]");
+      t.classList.add(c[1]?"ok":"bad"); fb.className="ls-fb "+(c[1]?"ok":"bad"); fb.innerHTML=`<b>${c[1]?"✓ Right.":"✗ Trap."}</b> ${c[2]}`; });
+    draw();
+  },
+  /* sort: one card at a time; tap the bin it belongs in. */
+  sort(el,l){
+    const body=el.querySelector(".ch-lab-body"); let order=shuffle(l.items.map((_,i)=>i)), i=0, right=0, done=false;
+    function draw(){
+      if(i>=order.length){ body.innerHTML=`<p class="ls-fb ok"><b>${right} of ${order.length} on the first try.</b> ${l.end||""}</p><button class="btn ghost ch-small" type="button" data-again>Sort again</button>`; return; }
+      const it=l.items[order[i]];
+      body.innerHTML=`<div class="ch-card"><span class="note">Card ${i+1} of ${order.length}</span><div class="ch-cardt">${it[0]}</div></div>
+        <div class="ch-tabs ch-bins">${l.bins.map((b,k)=>`<button type="button" data-bin="${k}">${b}</button>`).join("")}</div><div class="ls-fb" aria-live="polite">${l.ask||"Which group does it belong to?"}</div>`;
+      done=false; tried=false;
+    }
+    let tried=false;
+    el.addEventListener("click",e=>{ const t=e.target.closest("[data-bin],[data-next],[data-again]"); if(!t||t.closest(".ch-lab")!==el) return;
+      if(t.hasAttribute("data-again")){ order=shuffle(order); i=0; right=0; draw(); return; }
+      if(t.hasAttribute("data-next")){ i++; draw(); return; }
+      if(done) return; const it=l.items[order[i]], fb=body.querySelector(".ls-fb"), ok=+t.dataset.bin===it[1];
+      if(ok){ if(!tried) right++; done=true; t.classList.add("right"); fb.className="ls-fb ok"; fb.innerHTML=`<b>✓ ${l.bins[it[1]]}.</b> ${it[2]} <button class="btn ch-small" type="button" data-next>Next card →</button>`; }
+      else { tried=true; t.classList.add("wrong"); t.disabled=true; fb.className="ls-fb bad"; fb.innerHTML=`<b>✗ Not ${l.bins[+t.dataset.bin]}.</b> Look again and try another group.`; }
+    });
+    draw();
+  },
+  /* tap: tap parts of a sentence or passage. Parts are [text, label, hit]; hits are what the question asks for. */
+  tap(el,l){
+    const body=el.querySelector(".ch-lab-body"); let set=0, found=0, show=false;
+    function draw(){ const S=l.sets[set]; found=0; show=false;
+      body.innerHTML=`<p class="ch-stem">${S.ask}</p><div class="ch-tapbox">${S.parts.map((p,k)=>p[1]||p[2]?`<span role="button" tabindex="0" class="ch-part" data-pt="${k}">${p[0]}<em class="ch-tag">${p[1]||""}</em></span>`:`<span>${p[0]}</span>`).join("")}</div>
+        <div class="row" style="gap:8px"><button class="btn ghost ch-small" type="button" data-roles>${l.rolesBtn||"Show every label"}</button></div><div class="ls-fb" aria-live="polite">Tap a highlighted part of the text.</div>`; }
+    el.addEventListener("click",e=>{ const t=e.target.closest("[data-tab],[data-pt],[data-roles]"); if(!t||t.closest(".ch-lab")!==el) return;
+      if(t.dataset.tab!==undefined){ set=+t.dataset.tab; tabSel(el,set); draw(); return; }
+      const S=l.sets[set], fb=body.querySelector(".ls-fb");
+      if(t.hasAttribute("data-roles")){ show=!show; body.querySelector(".ch-tapbox").classList.toggle("roles",show); return; }
+      const p=S.parts[+t.dataset.pt]; t.classList.add("seen", p[2]?"right":"wrong");
+      if(p[2]&&!t.dataset.got){ t.dataset.got=1; found++; }
+      const total=S.parts.filter(x=>x[2]).length;
+      fb.className="ls-fb "+(p[2]?"ok":"bad"); fb.innerHTML=`<b>${p[2]?"✓":"✗"} ${p[1]||""}</b> ${p[3]||""}${p[2]&&found===total?` <b>All found.</b> ${S.done||""}`:""}`; });
+    el.addEventListener("keydown",e=>{ if((e.key==="Enter"||e.key===" ")&&e.target.matches(".ch-part")){ e.preventDefault(); e.target.click(); } });
     draw();
   },
   /* ---------- geometry labs (triangles chapter) ---------- */
@@ -289,6 +375,51 @@ const LABS={
     sliders(); draw();
   }
 };
+/* ---------- helpers for the generic labs ---------- */
+const H={
+  /* tidy number: up to d decimals, real minus sign */
+  fmt(n,d){ if(typeof n!=="number") return n; if(!isFinite(n)) return n>0?"∞":n<0?"−∞":"undefined"; const s=String(+n.toFixed(d===undefined?2:d)); return s.replace(/^-/,"−"); },
+  /* fraction text for a decimal (denominators up to 60) */
+  fr(n){ if(!isFinite(n)) return "undefined"; for(let q=1;q<=60;q++){ const p=Math.round(n*q); if(Math.abs(p/q-n)<1e-9){ const s=p<0?"−":""; return q===1?s+Math.abs(p):`${s}${Math.abs(p)}/${q}`; } } return H.fmt(n); },
+  /* signed term for building expressions: sg(3) = "+ 3", sg(-3) = "− 3" */
+  sg(n,v){ v=v||""; const a=Math.abs(n); return (n<0?"− ":"+ ")+(v&&a===1?"":H.fmt(a))+v; },
+  /* leading term: tm(1,"x") = "x", tm(-2,"x") = "−2x" */
+  tm(n,v){ v=v||""; return (n<0?"−":"")+(v&&Math.abs(n)===1?"":H.fmt(Math.abs(n)))+v; },
+  pt(x,y){ return `(${H.fmt(x)}, ${H.fmt(y)})`; },
+  sind(d){ return Math.sin(d*Math.PI/180); }, cosd(d){ return Math.cos(d*Math.PI/180); }, tand(d){ return Math.tan(d*Math.PI/180); },
+  gcd(a,b){ a=Math.abs(a); b=Math.abs(b); while(b){ [a,b]=[b,a%b]; } return a; },
+  ok(c,t,f){ return `<span class="${c?"ch-yes":"ch-no"}">${c?t:f}</span>`; },
+  /* svg bits for figures: line, text, circle, polygon, arc of an angle */
+  L(x1,y1,x2,y2,c){ return `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" class="${c||"ch-tri"}"/>`; },
+  T(x,y,s,c,a){ return `<text x="${x}" y="${y}" class="ch-lbl ${c||""}"${a?` text-anchor="${a}"`:""}>${s}</text>`; },
+  O(x,y,r,c){ return `<circle cx="${x}" cy="${y}" r="${r}" class="${c||"ch-tri"}"/>`; },
+  G(pts,c){ return `<polygon points="${pts.map(p=>p.map(v=>(+v).toFixed(1)).join(",")).join(" ")}" class="${c||"ch-tri"}"/>`; },
+  R(x,y,w,h,c){ return `<rect x="${x}" y="${y}" width="${w}" height="${h}" class="${c||"ch-tri"}"/>`; },
+  A(cx,cy,r,a1,a2,c){ const P=a=>[cx+r*Math.cos(a*Math.PI/180),cy-r*Math.sin(a*Math.PI/180)], s=P(a1), e=P(a2), big=((a2-a1)%360+360)%360>180?1:0; return `<path d="M ${s[0].toFixed(1)},${s[1].toFixed(1)} A ${r} ${r} 0 ${big} 0 ${e[0].toFixed(1)},${e[1].toFixed(1)}" class="${c||"ch-a1"}" fill="none"/>`; },
+  S(cx,cy,r,a1,a2,c){ const P=a=>[cx+r*Math.cos(a*Math.PI/180),cy-r*Math.sin(a*Math.PI/180)], s=P(a1), e=P(a2), big=((a2-a1)%360+360)%360>180?1:0; return `<path d="M ${cx},${cy} L ${s[0].toFixed(1)},${s[1].toFixed(1)} A ${r} ${r} 0 ${big} 0 ${e[0].toFixed(1)},${e[1].toFixed(1)} Z" class="${c||"ch-fillA"}"/>`; }
+};
+function ev(body){ const f=new Function("V","H","with(Math){with(H){with(V){"+body+"}}}"); return V=>f(V,H); }
+function tpl(t){ const f=new Function("V","H","with(Math){with(H){with(V){return `"+t+"`;}}}"); return V=>f(V,H); }
+function evx(e){ const f=new Function("x","V","H","with(Math){with(H){with(V){return ("+e+");}}}"); return (x,V)=>f(x,V,H); }
+/* graph for explore labs: fns [{f:"expr in x", c:0-3, dash, from, to, shade:"above"|"below"}], pts "expr giving [[x,y,label]]", segs "[[x1,y1,x2,y2,c]]", vl "[x,...]" */
+function gplot(o,V,alt){
+  const W=320,Hh=260,p=24, rng=k=>typeof o[k]==="string"?evx(o[k])(0,V):o[k], xr=rng("x"), yr=rng("y");
+  const X=x=>p+(x-xr[0])/(xr[1]-xr[0])*(W-2*p), Y=y=>Hh-p-(y-yr[0])/(yr[1]-yr[0])*(Hh-2*p);
+  const sx=o.sx||niceStep(xr[1]-xr[0]), sy=o.sy||niceStep(yr[1]-yr[0]); let g="";
+  for(let x=Math.ceil(xr[0]/sx)*sx;x<=xr[1]+1e-9;x+=sx) g+=`<line x1="${X(x)}" x2="${X(x)}" y1="${p}" y2="${Hh-p}" class="gl"/>`+(Math.abs(x)>1e-9?`<text x="${X(x)}" y="${Math.min(Hh-p,Math.max(p,Y(0)))+13}" class="gt" text-anchor="middle">${H.fmt(x)}</text>`:"");
+  for(let y=Math.ceil(yr[0]/sy)*sy;y<=yr[1]+1e-9;y+=sy) g+=`<line y1="${Y(y)}" y2="${Y(y)}" x1="${p}" x2="${W-p}" class="gl"/>`+(Math.abs(y)>1e-9?`<text x="${Math.min(W-p,Math.max(p+18,X(0)))-4}" y="${Y(y)+4}" class="gt" text-anchor="end">${H.fmt(y)}</text>`:"");
+  if(yr[0]<=0&&yr[1]>=0) g+=`<line x1="${p}" x2="${W-p}" y1="${Y(0)}" y2="${Y(0)}" class="ax"/>`;
+  if(xr[0]<=0&&xr[1]>=0) g+=`<line y1="${p}" y2="${Hh-p}" x1="${X(0)}" x2="${X(0)}" class="ax"/>`;
+  const id="c"+Math.random().toString(36).slice(2,7);
+  (o.fns||[]).forEach((fn,i)=>{ if(fn.when&&!evx(fn.when)(0,V)) return; const f=evx(fn.f), a=fn.from!==undefined?Math.max(xr[0],evx(String(fn.from))(0,V)):xr[0], b=fn.to!==undefined?Math.min(xr[1],evx(String(fn.to))(0,V)):xr[1];
+    let d="", pen=false, pts=[]; for(let k=0;k<=240;k++){ const x=a+(b-a)*k/240, y=f(x,V); if(!isFinite(y)||Math.abs(y)>1e6){ pen=false; continue; } const yy=Math.max(-1e4,Math.min(1e4,Y(y))); d+=(pen?"L":"M")+X(x).toFixed(1)+","+yy.toFixed(1)+" "; pen=true; pts.push([X(x),yy]); }
+    if(fn.shade&&pts.length){ const edge=fn.shade==="above"?p:Hh-p; g+=`<path d="M${pts[0][0]},${edge} ${pts.map(q=>"L"+q[0].toFixed(1)+","+q[1].toFixed(1)).join(" ")} L${pts[pts.length-1][0]},${edge} Z" class="sh${fn.c||0}" clip-path="url(#${id})"/>`; }
+    g+=`<path d="${d}" class="fn f${fn.c||0}${fn.dash?" dash":""}" fill="none" clip-path="url(#${id})"/>`; });
+  if(o.vl) evx(o.vl)(0,V).forEach(v=>{ const x=Array.isArray(v)?v[0]:v; if(x>=xr[0]&&x<=xr[1]) g+=`<line x1="${X(x)}" x2="${X(x)}" y1="${p}" y2="${Hh-p}" class="fn f${Array.isArray(v)?v[1]:1}${Array.isArray(v)&&v[2]?" dash":""}"/>`; });
+  if(o.segs) evx(o.segs)(0,V).forEach(s=>{ g+=`<line x1="${X(s[0])}" y1="${Y(s[1])}" x2="${X(s[2])}" y2="${Y(s[3])}" class="${s[4]||"fn f1 dash"}" clip-path="url(#${id})"/>`; });
+  if(o.pts) evx(o.pts)(0,V).forEach(q=>{ if(q[0]<xr[0]||q[0]>xr[1]||q[1]<yr[0]||q[1]>yr[1]) return; g+=`<circle cx="${X(q[0])}" cy="${Y(q[1])}" r="${q[3]==="open"?5:5}" class="poi${q[3]?" "+q[3]:""}"/>`+(q[2]?`<text x="${X(q[0])+8}" y="${Y(q[1])-8}" class="gt gtl">${q[2]}</text>`:""); });
+  return `<svg viewBox="0 0 ${W} ${Hh}" class="ch-svg" role="img" aria-label="${esc(o.alt||alt||"Graph")}"><defs><clipPath id="${id}"><rect x="${p}" y="${p}" width="${W-2*p}" height="${Hh-2*p}"/></clipPath></defs>${g}</svg>`;
+}
 function tabSel(el,i){ el.querySelectorAll("[data-tab]").forEach(b=>b.setAttribute("aria-selected",+b.dataset.tab===i?"true":"false")); }
 
 /* Small SVG graph of straight lines y = m x + b. */
@@ -306,7 +437,7 @@ function plot(o){
 }
 function niceStep(r){ return r<=12?(r<=8?1:2):r<=30?4:r<=60?10:20; }
 
-app.querySelectorAll(".ch-lab").forEach(el=>{ const s=C.sections.find(x=>x.id===el.dataset.sec); LABS[s.lab.type](el,s.lab); });
+app.querySelectorAll(".ch-lab").forEach(el=>{ const s=C.sections.find(x=>x.id===el.dataset.sec), l=labsOf(s)[+el.dataset.li||0]; LABS[l.type](el,l); });
 
 /* ---------- worked examples ---------- */
 app.addEventListener("click",ev=>{
